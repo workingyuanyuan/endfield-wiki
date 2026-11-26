@@ -1,0 +1,1848 @@
+{
+ "id": "e5m3",
+ "name": {
+  "en": "Destination Wuling",
+  "zh-TW": "前往武陵城",
+  "zh-CN": "前往武陵城",
+  "ja": "武陵城へと",
+  "ko": "무릉성으로 이동하기"
+ },
+ "description": {
+  "en": "With the path now opened, Tangtang decides to go to Wuling City with you.",
+  "zh-TW": "通路已開，湯湯決定與管理員一起前往武陵城。",
+  "zh-CN": "通路已开，汤汤决定与管理员一同前往武陵城。",
+  "ja": "道が通れるようになった。タンタンと共に武陵城を目指そう。",
+  "ko": "길이 열렸다. 탕탕은 관리자 일행과 같이 무릉성으로 가겠다고 한다."
+ },
+ "parts": [
+  "e5m3"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 5,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "Lost in the Marsh",
+   "zh-TW": "迷津",
+   "zh-CN": "迷津",
+   "ja": "迷津",
+   "ko": "안개의 나루"
+  }
+ },
+ "prev": {
+  "id": "e5m2",
+  "name": {
+   "en": "Stumbling Into Qingbo Stockade",
+   "zh-TW": "誤入清波寨",
+   "zh-CN": "误入清波寨",
+   "ja": "迷い込んだ清波砦",
+   "ko": "청파채 난입"
+  }
+ },
+ "next": {
+  "id": "e6m1",
+  "name": {
+   "en": "A Glance of Astonishment",
+   "zh-TW": "驚鴻一瞥",
+   "zh-CN": "惊鸿一瞥",
+   "ja": "一瞬の邂逅",
+   "ko": "찰나의 순간"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e5m3_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前行",
+     "zh-CN": "继续前行",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Reactivate the first waterwheel",
+     "zh-TW": "重啟第一處水車",
+     "zh-CN": "重启第一处水车",
+     "ja": "1つ目の水車を起動する",
+     "ko": "첫 번째 물레방아를 작동시키기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m3_0d2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m3_0d2_001",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Wha? You can actually do that?",
+          "zh-TW": "欸，還能這樣？",
+          "zh-CN": "欸，还能这样？",
+          "ja": "あ？　んなやり方あったのか？",
+          "ko": "응? 이렇게도 되는 거야?"
+         }
+        },
+        {
+         "key": "radio_e5m3_0d2_002",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Impressive, Darkmask. Got plenty of tricks up those sleeves of yours.",
+          "zh-TW": "黑面煞，你還藏著這一手啊！",
+          "zh-CN": "黑面煞，你还藏着这一手呀！",
+          "ja": "黒夜叉、やるじゃねーか！",
+          "ko": "검은 가면, 너 좀 한다?"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m3_q#16",
+    "e5m3_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Reactivate the second waterwheel",
+     "zh-TW": "重啟第二處水車",
+     "zh-CN": "重启第二处水车",
+     "ja": "2つ目の水車を起動する",
+     "ko": "두 번째 물레방아를 작동시키기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Reactivate the third waterwheel",
+     "zh-TW": "重啟第三處水車",
+     "zh-CN": "重启第三处水车",
+     "ja": "3つ目の水車を起動する",
+     "ko": "세 번째 물레방아를 작동시키기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Clean out the Aggeloi in the way",
+     "zh-TW": "清理攔路的天使",
+     "zh-CN": "清理拦路的天使",
+     "ja": "道を塞ぐアンゲロスを倒す",
+     "ko": "길을 막고 있는 아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Reactivate the third waterwheel",
+     "zh-TW": "重啟第三處水車",
+     "zh-CN": "重启第三处水车",
+     "ja": "3つ目の水車を起動する",
+     "ko": "세 번째 물레방아를 작동시키기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#23"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前行",
+     "zh-CN": "继续前行",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Tangtang",
+     "zh-TW": "與湯湯交談",
+     "zh-CN": "与汤汤交谈",
+     "ja": "タンタンと話す",
+     "ko": "탕탕과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Wuling City",
+     "zh-TW": "前往武陵城",
+     "zh-CN": "前往武陵城",
+     "ja": "武陵城に向かう",
+     "ko": "무릉성으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggelos in the way",
+     "zh-TW": "打敗攔路的天使",
+     "zh-CN": "击败拦路的天使",
+     "ja": "道を塞ぐアンゲロスを倒す",
+     "ko": "길을 막은 아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m3_12",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m3_12_001",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Harhar. People should start calling us the Invincible Four!",
+          "zh-TW": "哼哼，你我四人，所向無敵啊！",
+          "zh-CN": "哼哼，你我四人，所向无敌啊！",
+          "ja": "へっへーん！　4人揃ってんだ、負けたりしねー！",
+          "ko": "흥흥, 우리 네 명은 무적이라고!"
+         }
+        },
+        {
+         "key": "radio_e5m3_12_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Totally. All thanks to the big bad, it got us joining forces with the Supreme Chief!",
+          "zh-TW": "說起來，要是沒牠，我們豈不是都沒機會投奔大當家了？",
+          "zh-CN": "说起来，要是没它，我们岂不是都没机会投奔大当家了？",
+          "ja": "でもさ、アンゲロスいなかったら……あたしたちも大親分とこ、来てないけどね。",
+          "ko": "그러고 보니, 이 녀석이 없었으면 우리가 대당가를 만날 일도 없었던 거 아니야?"
+         }
+        },
+        {
+         "key": "radio_e5m3_12_003",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Really? Well, I suppose it has fulfilled its karmic duties!",
+          "zh-TW": "真的？那牠還真算得上功德圓滿啦！",
+          "zh-CN": "真的？那它还真算得上功德圆满啦！",
+          "ja": "それもそーだな……あいつもお手柄ってことか！",
+          "ko": "그래? 그럼 이건 이것대로 잘 끝낸 셈이네!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m3_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Continue along the secret path",
+     "zh-TW": "沿著密道繼續行進",
+     "zh-CN": "沿着密道继续行进",
+     "ja": "秘密の通路に沿って進む",
+     "ko": "비밀 통로를 따라 계속 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#4",
+    "e5m3_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Reach the end of the secret tunnel",
+     "zh-TW": "到達密道盡頭",
+     "zh-CN": "到达密道尽头",
+     "ja": "通路のつきあたりまで進む",
+     "ko": "비밀 통로의 끝에 도착하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Mi Fu",
+     "zh-TW": "與弭弗交談",
+     "zh-CN": "与弭弗交谈",
+     "ja": "ミ・フと話す",
+     "ko": "미브와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica",
+     "zh-TW": "與佩麗卡交談",
+     "zh-CN": "与佩丽卡交谈",
+     "ja": "ペリカと話す",
+     "ko": "펠리카와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e5m3_2",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e5m3_2_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Wuling City doesn't seem to be affected at all... What is Nefarith planning?",
+          "zh-TW": "武陵城好像還沒受到什麼影響……聶菲斯究竟在籌劃什麼？",
+          "zh-CN": "武陵城似乎还没受到什么影响……聂菲斯究竟在筹划什么？",
+          "ja": "武陵、まだ大丈夫そうな感じだけど……ネファリス、何考えてるんだろ。",
+          "ko": "무릉성은 별다른 영향을 받지 않은 것 같은데... 네파리스는 도대체 뭘 꾸미고 있는 걸까?"
+         }
+        },
+        {
+         "key": "dlg_e5m3_2_010",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "And from what I recall, Ardashir seems to exercise authority over Nefarith...",
+          "zh-TW": "而且，回憶一下當時的情形，阿達希爾的身分似乎還在聶菲斯之上……",
+          "zh-CN": "而且，回忆一下当时的情形，阿达希尔的身份似乎还在聂菲斯之上……",
+          "ja": "それに、今考えてみれば……アルダシルはネファリスより立場が上のように感じた……",
+          "ko": "그때 상황을 다시 떠올려 보면... 아다시르가 네파리스보다 더 높은 위치에 있는 것 같았어..."
+         }
+        },
+        {
+         "key": "dlg_e5m3_2_011",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Regardless, Wuling City is within reach. We must prepare our countermeasures quickly.",
+          "zh-TW": "無論如何，武陵城近在眼前了。要儘快準備應對措施。",
+          "zh-CN": "无论如何，武陵城近在眼前了。要尽快准备应对措施。",
+          "ja": "とにかく、武陵城まであと少しです。色々と考えておかなければ。",
+          "ko": "어쨌든... 무릉성이 코앞이야, 최대한 빨리 대비책을 세워야 해."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e5m3_2_1_001",
+           "text": {
+            "en": "Mi Fu and Tangtang know each other?",
+            "zh-TW": "弭弗和湯湯彼此認識？",
+            "zh-CN": "弭弗和汤汤彼此认识？",
+            "ja": "ミフとタンタンはどうやって知り合ったの？",
+            "ko": "미브 씨랑 탕탕은... 서로 아는 사이야?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e5m3_2_008",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Everyone knows about their feud. But I don't really know how this all started.",
+              "zh-TW": "她們的宿仇無人不知。不過，具體結過什麼梁子，我也不清楚。",
+              "zh-CN": "她俩的宿仇无人不知。不过，具体结过什么梁子，我也不清楚。",
+              "ja": "仲悪いって有名だったけど……確かにきっかけ、知らないかも。",
+              "ko": "둘이 앙숙이라는 건 모르는 사람이 없을걸? 근데 정확히 무슨 일이 있었던 건지는 나도 잘 몰라."
+             }
+            },
+            {
+             "key": "dlg_e5m3_2_009",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "A fight always breaks out when they see each other. And it's *never* just an ordinary fight. They're really trying to scratch each other's eyes out.",
+              "zh-TW": "兩人只要碰上，一點就炸。打架向來都是下死手。",
+              "zh-CN": "两人只要碰上，一点就炸。打架向来都是下死手。",
+              "ja": "顔合わせたら即ケンカ！……みたいなさ。しかも、本気のやつ。",
+              "ko": "둘은 눈만 마주쳐도 전쟁이거든. 진짜 살벌하게 싸운다니까?"
+             }
+            },
+            {
+             "key": "dlg_e5m3_2_012",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Mi Fu is always trying to chase Tangtang down. But I think...",
+              "zh-TW": "弭弗抓，湯湯跑，一直都這樣，不過我總覺得其實……",
+              "zh-CN": "弭弗抓，汤汤跑，一直都这样，不过我总觉得其实……",
+              "ja": "ミフさんが追いかけて、タンタンが逃げる。ずーっとやってるけど、うーん……",
+              "ko": "미브 언니가 잡으려고 하면, 탕탕은 늘 도망가고... 항상 그랬어. 근데..."
+             }
+            },
+            {
+             "key": "dlg_e5m3_2_013",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "...they're just like Wuling City versus Qingbo Stockade. No one's really trying to get rid of each other.",
+              "zh-TW": "就像是武陵城對待清波寨那樣，從沒真的想過要趕盡殺絕。",
+              "zh-CN": "就像是武陵城对待清波寨那样，从没真想过要赶尽杀绝。",
+              "ja": "武陵城と清波砦みたいに、ちょっと手加減っていうか……なんとなく、本気で潰そうとはしてないのかなって。",
+              "ko": "난 왠지 무릉성이 청파채를 대하는 거랑 비슷한 느낌이 들어. 진심으로 상대방이 죽길 원하진 않는 것 같은..."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e5m3_2_1_002",
+           "text": {
+            "en": "Who's Mi Fu's superior?",
+            "zh-TW": "弭弗的「老大」是誰？",
+            "zh-CN": "弭弗的“头儿”是谁？",
+            "ja": "ミフの「ボス」って誰？",
+            "ko": "미브 씨가 말한 '리더'는 누구야?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e5m3_2_005",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Viceroy Zhuang. Mi Fu is in charge of the Wuling Watchguards and has always reported to the Viceroy directly.",
+              "zh-TW": "就是莊管代。弭弗姐是武陵巡衛負責人，一直都是莊管代的直屬下屬。",
+              "zh-CN": "就是庄管代。弭弗姐是武陵巡卫负责人，一直都是庄管代的直接下属。",
+              "ja": "ゾアン代理だよ。ミフさんは武陵巡衛隊の責任者で、直属の部下なんだ。",
+              "ko": "장 선생님이야. 미브 언니는 무릉 순찰대 책임자인데, 항상 직속상관은 장 선생님이셨거든."
+             }
+            },
+            {
+             "key": "dlg_e5m3_2_007",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Mi Fu is the only one who calls her that.",
+              "zh-TW": "只有弭弗姐會這樣稱呼她。",
+              "zh-CN": "只有弭弗姐会这么称呼她。",
+              "ja": "ボスって呼んでるの、ミフさんだけだけど。",
+              "ko": "장 선생님을 그렇게 부르는 건 미브 언니뿐이야."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e5m3_2_2_001",
+           "text": {
+            "en": "Understood. Let's check up on Mi Fu.",
+            "zh-TW": "瞭解，去弭弗那邊看看吧。",
+            "zh-CN": "了解，去弭弗那边看看吧。",
+            "ja": "なるほどね。ミフのところにも行ってみよう。",
+            "ko": "그렇구나, 미브 씨한테 가보자."
+           },
+           "lines": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m3_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Mi Fu",
+     "zh-TW": "與弭弗交談",
+     "zh-CN": "与弭弗交谈",
+     "ja": "ミ・フと話す",
+     "ko": "미브와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Mi Fu",
+     "zh-TW": "跟隨弭弗",
+     "zh-CN": "跟随弭弗",
+     "ja": "ミ・フの後についていく",
+     "ko": "미브를 따라가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m3_13",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m3_13_001",
+         "speaker": {
+          "en": "Mi Fu",
+          "zh-TW": "弭弗",
+          "zh-CN": "弭弗",
+          "ja": "ミ・フ",
+          "ko": "미브"
+         },
+         "text": {
+          "en": "It won't work without water. We might have some in the watchguards' bottles. Get some from them.",
+          "zh-TW": "沒有水就用不了，巡衛隨身的瓶子裡應該還有點水，可以找他們裝一些。",
+          "zh-CN": "没有水可用不了，巡卫随身的瓶子里应该还有些水，可以找他们取一些。",
+          "ja": "水が無ければ使えない。巡衛員の水筒に多少は残っているだろう。貰ってくればいい。",
+          "ko": "물이 없으면 작동하지 않을 거야. 순찰대원들이 들고 다니는 물병에 물이 좀 남았을 텐데, 그걸 좀 달라고 해 봐."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m3_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Acquire filled Ferrium Bottles from the watchguards",
+     "zh-TW": "從巡衛處獲得裝有水的藍鐵瓶",
+     "zh-CN": "从巡卫处获取装有水的蓝铁瓶",
+     "ja": "巡衛員から水入りの青鉄製ボトルを貰う",
+     "ko": "순찰대원으로부터 물이 들어있는 페리움 병을 획득하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Shoot the mechanism with the jet drone to open a path",
+     "zh-TW": "使用射流無人機射擊機關，打開通道",
+     "zh-CN": "使用射流无人机射击机关，打开通路",
+     "ja": "噴射ドローンで仕掛けを動かして道を作る",
+     "ko": "분사형 드론의 사격 장치를 사용해 통로를 열기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m3_6",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m3_6_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "It worked!",
+          "zh-TW": "果然有效！",
+          "zh-CN": "果然有效！",
+          "ja": "うまくいきましたね……！",
+          "ko": "역시 효과가 있어!"
+         }
+        },
+        {
+         "key": "radio_e5m3_6_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Same approach. Let's do this again.",
+          "zh-TW": "照著這個方式再試試吧。",
+          "zh-CN": "沿着这个思路再试试吧。",
+          "ja": "同じように、やってみましょう。",
+          "ko": "이 방식대로 계속 시도해 보자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m3_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前行",
+     "zh-CN": "继续前行",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Shoot the mechanism with the jet drone to open a path",
+     "zh-TW": "使用射流無人機射擊機關，打開通道",
+     "zh-CN": "使用射流无人机射击机关，打开通路",
+     "ja": "噴射ドローンで仕掛けを動かして道を作る",
+     "ko": "분사형 드론의 사격 장치를 사용해 통로를 열기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m3_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Leave the Field Logistics Depot",
+     "zh-TW": "離開儲備站",
+     "zh-CN": "离开储备站",
+     "ja": "備蓄施設を出る",
+     "ko": "보급소를 떠나기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e5m3_0d7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m3_0d7_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "WE! ARE! HERE!",
+        "zh-TW": "到目的地啦！",
+        "zh-CN": "到地儿啦！",
+        "ja": "着いたぞ！",
+        "ko": "도착했어!"
+       }
+      },
+      {
+       "key": "dlg_e5m3_0d7_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Okay... But \"here\" looks like a wall to me.",
+        "zh-TW": "欸，這不是一堵牆嗎？",
+        "zh-CN": "欸，这不是一堵墙吗？",
+        "ja": "うーん……壁だけど。",
+        "ko": "응? 이건 그냥 벽 아니야?"
+       }
+      },
+      {
+       "key": "dlg_e5m3_0d7_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Pfft. Blow the wall to pieces, and you have a road.",
+        "zh-TW": "牆，炸開，不就是路了嗎？",
+        "zh-CN": "墙，炸开，不就是路了吗？",
+        "ja": "壁？　爆発すりゃ通れんだろ？",
+        "ko": "벽을 터뜨리면 길이 되는 거잖아?"
+       }
+      },
+      {
+       "key": "dlg_e5m3_0d7_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wha? Blow it to pieces?! Hold on—",
+        "zh-TW": "炸、炸開？！等等——",
+        "zh-CN": "炸、炸开？！等等——",
+        "ja": "ば、爆発！？　待って――",
+        "ko": "터, 터뜨린다고?! 잠깐..."
+       }
+      },
+      {
+       "key": "dlg_e5m3_0d7_005",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "WATCH ME!",
+        "zh-TW": "看好囉！",
+        "zh-CN": "看好咯！",
+        "ja": "見とけよ！",
+        "ko": "잘 보라고!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e5m3_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m3_4_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "A jet drone... Jia-type?",
+        "zh-TW": "這是射流無人機……甲型？",
+        "zh-CN": "这是射流无人机……甲型？",
+        "ja": "これは噴射ドローン……甲型？",
+        "ko": "이건 분사형 드론... A형인가요?"
+       }
+      },
+      {
+       "key": "dlg_e5m3_4_002",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "You even know the model...? So, can we use this?",
+        "zh-TW": "你連型號都知道……能用嗎？",
+        "zh-CN": "你连型号都知道……能用上吗？",
+        "ja": "型番まで知っているとは……使えるか？",
+        "ko": "모델명까지 알다니... 사용할 순 있나?"
+       }
+      },
+      {
+       "key": "dlg_e5m3_4_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "An obsolete model. This particular unit has been retired for quite a while...",
+        "zh-TW": "是汰換掉的型號，而且已經報廢了一段時間了……",
+        "zh-CN": "是汰换掉的型号，而且已经报废了一段时间了……",
+        "ja": "随分前に廃盤になって、かなり経ちますから……",
+        "ko": "이미 단종된 모델이에요. 폐기된 지도 한참 됐고요..."
+       }
+      },
+      {
+       "key": "dlg_e5m3_4_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I say we give it a try to find out!",
+        "zh-TW": "不試試怎麼知道！",
+        "zh-CN": "不试试怎么知道！",
+        "ja": "とりあえずさ、やってみようよ！",
+        "ko": "될지 안 될지는 해봐야 아는 거죠!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m3_4_1_001",
+         "text": {
+          "en": "Leave that to me.",
+          "zh-TW": "交給我吧。",
+          "zh-CN": "交给我吧。",
+          "ja": "任せて。",
+          "ko": "나한테 맡겨."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e5m3_4_1_002",
+         "text": {
+          "en": "Perhaps my Originium Arts might work?",
+          "zh-TW": "也許我的源石技藝有用？",
+          "zh-CN": "也许我的源石技艺有用？",
+          "ja": "アーツを使えばやれそうだ。",
+          "ko": "내 오리지늄 아츠가 도움이 되지 않을까?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m3_4_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Whoa, it really worked!",
+        "zh-TW": "沒想到真的有用！",
+        "zh-CN": "没想到真的有用！",
+        "ja": "やった、動いた！",
+        "ko": "진짜 됐네!"
+       }
+      },
+      {
+       "key": "dlg_e5m3_4_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The drone is actually a specialized Arts Unit. A caster can use it to convert liquids into an energy beam.",
+        "zh-TW": "它本身是一款特製的施術單元，施術者可以藉助它把液體轉化成能量束。",
+        "zh-CN": "它本身是一款特制的施术单元，施术者可以借助它把液体转化成能量束。",
+        "ja": "これは、液体をビームに変換できる特殊なアーツユニットなんです。",
+        "ko": "이건 특수 제작된 아츠 유닛이야. 이걸 사용하면 액체를 에너지로 전환할 수 있어."
+       }
+      },
+      {
+       "key": "dlg_e5m3_4_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I believe the Endmin's Originium Arts can further boost its performance.",
+        "zh-TW": "以管理員的源石技藝，想必能更高效地使用它。",
+        "zh-CN": "以管理员的源石技艺，想必能更高效地使用它。",
+        "ja": "管理人のアーツを使えば、うまく扱えるはずです。",
+        "ko": "관리자의 오리지늄 아츠라면, 분명 이 유닛을 훨씬 효율적으로 쓸 수 있겠지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e5m3_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m3_5_001",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "I never thought someone could revive a drone from a pile of scrap, and have it in such good shape... You really opened my eyes.",
+        "zh-TW": "這一堆死氣沉沉的廢鐵裡，還能喚醒一架狀態奇佳的無人機……我也真的算長見識了。",
+        "zh-CN": "这一堆死气沉沉的废铁里，还能唤醒一架状态奇佳的无人机……我也真算长见识了。",
+        "ja": "ガラクタの山から、動くドローンが出てくるとは……わからないものだな。",
+        "ko": "고철 덩어리들 속에서 쓸만한 드론을 찾아낼 줄이야... 대단하네."
+       }
+      },
+      {
+       "key": "dlg_e5m3_5_007",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Anyway, head out here and you'll see Wuling City.",
+        "zh-TW": "從這出去你們就能看到武陵城。",
+        "zh-CN": "从这儿出去你们就能看到武陵城。",
+        "ja": "ここを出れば、武陵城が見えてくる。",
+        "ko": "이쪽 길로 나가면 무릉성이 보일 거야."
+       }
+      },
+      {
+       "key": "dlg_e5m3_5_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Great. I guess this settles our business here. We can finally go and meet Viceroy Zhuang.",
+        "zh-TW": "太好了，這邊的事都解決了，總算可以去見莊管代了。",
+        "zh-CN": "太好了，这边的事都解决了，总算可以去见庄管代了。",
+        "ja": "ありがとうございます。問題も解決しましたし……ゾアン代理に会いに行こうと思います。",
+        "ko": "잘됐네요. 이쪽 문제도 다 정리됐으니, 드디어 장 선생님을 만나러 갈 수 있겠어요."
+       }
+      },
+      {
+       "key": "dlg_e5m3_5_009",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Got a pointer for you. My superior doesn't like people calling her a viceroy. She prefers the title of \"tianshi\" instead.",
+        "zh-TW": "順便提一句，老大不習慣別人叫她「管代」。她更喜歡「天師」這個身分。",
+        "zh-CN": "顺带提一句，头儿不习惯别人叫她“管代”。她更喜欢“天师”这个身份。",
+        "ja": "教えておこう。ボスは「代理」と呼ばれることを嫌がる。「天師」の名を気に入っているんだ。",
+        "ko": "참, 리더는 다른 사람이 '선생'이라고 부르는 거 별로 안 좋아해. '천사'라는 신분을 더 좋아하지."
+       }
+      },
+      {
+       "key": "dlg_e5m3_5_002",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "She's waiting for you at the office. Chen knows how to get there.",
+        "zh-TW": "她會在辦公室等你們，陳千語知道怎麼過去。",
+        "zh-CN": "她会在办公室等你们，陈千语知道怎么过去。",
+        "ja": "ボスのいる場所は、チェン・センユー……知っているな。",
+        "ko": "지금쯤이면 집무실에서 너희를 기다리고 있을 거야. 어떻게 가는지는 진천우한테 물어봐."
+       }
+      },
+      {
+       "key": "dlg_e5m3_5_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "What about you, Mi Fu?",
+        "zh-TW": "弭弗姐呢？",
+        "zh-CN": "弭弗姐呢？",
+        "ja": "ミフさん、一緒に来ないの？",
+        "ko": "미브 언니는 같이 안 가요?"
+       }
+      },
+      {
+       "key": "dlg_e5m3_5_006",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Well... I still have an arrest to make.",
+        "zh-TW": "呵……我不是還有個人要抓嗎？",
+        "zh-CN": "呵……我不是还有个人要抓吗？",
+        "ja": "フン……まだ、饗すべき客がいる。",
+        "ko": "난... 아직 잡아야 할 사람이 있잖아?"
+       }
+      },
+      {
+       "key": "dlg_e5m3_5_010",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Go with peace. You should be able to handle the rest of the journey.",
+        "zh-TW": "前面的路你們能應付得了，放心走吧。",
+        "zh-CN": "前面的路你们能应付得了，放心走吧。",
+        "ja": "この先は、お前たちだけでも大丈夫だ。安心しろ。",
+        "ko": "여기서부턴 너희끼리 가도 문제없을 테니까, 걱정하지 말고 가."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_0d1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_0d1_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "This is the place.",
+        "zh-TW": "就是這裡了。",
+        "zh-CN": "就是这里了。",
+        "ja": "ここだ！",
+        "ko": "바로 여기야."
+       }
+      },
+      {
+       "key": "radio_e5m3_0d1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, the structure on this side seems adjustable.",
+        "zh-TW": "管理員，這邊的結構好像可以調整。",
+        "zh-CN": "管理员，这边的结构似乎可以调整。",
+        "ja": "管理人。ここの仕掛けをうまく動かせば、先に進めそうですが……",
+        "ko": "관리자, 뭔가 구조를 조정할 수 있을 것 같아."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_0d4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_0d4_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "MORE?! Can't these waterbugs just give up?",
+        "zh-TW": "還有？！這些東西怎麼沒完沒了？",
+        "zh-CN": "还有？！这些东西怎么没完没了？",
+        "ja": "あ？　まだいんのかよ……うぜー！",
+        "ko": "또야?! 진짜 지긋지긋하네..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_0d6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_0d6_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Ah, that's more like it.",
+        "zh-TW": "很安靜，這才對嘛。",
+        "zh-CN": "很安静，这才对嘛。",
+        "ja": "これで静かになったな。よし。",
+        "ko": "이제 좀 조용하네, 이래야지."
+       }
+      },
+      {
+       "key": "radio_e5m3_0d6_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Darkmask, this is the last of the waterwheelies.",
+        "zh-TW": "黑面煞，這就是最後一個水車了。",
+        "zh-CN": "黑面煞，这就是最后一个水车了。",
+        "ja": "黒夜叉、これが最後の水車だ！",
+        "ko": "검은 가면, 마지막 물레방아야."
+       }
+      },
+      {
+       "key": "radio_e5m3_0d6_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The people of Yan use these facilities to transport water and irrigate their fields...",
+        "zh-TW": "炎國的人就是依靠這種方式運輸水源，灌溉田地……",
+        "zh-CN": "炎国的人就是依靠这种方式运输水源，灌溉田地……",
+        "ja": "炎国では、こうやって水を運び、田畑を潤していたと聞きました。",
+        "ko": "염국 사람들은 이런 방식으로 수원의 물을 끌어서 밭에 물을 댔던 거구나..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_0d8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_0d8_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "It's moving! Finally!",
+        "zh-TW": "終於動起來了！",
+        "zh-CN": "终于动起来了！",
+        "ja": "動いた！　やったぜ！",
+        "ko": "움직인다!"
+       }
+      },
+      {
+       "key": "radio_e5m3_0d8_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "You hear that? That gate is opening.",
+        "zh-TW": "聽動靜，那邊的門應該是開了。",
+        "zh-CN": "听动静，那边的门应该是开了。",
+        "ja": "音したな……あっちの門が開いたんじゃねーか？",
+        "ko": "들었어? 문이 열린 것 같아."
+       }
+      },
+      {
+       "key": "radio_e5m3_0d8_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I'll go ahead and check things out. RON-DAY-VOO with me over there!",
+        "zh-TW": "我去確認一下，咱們在那邊會合！",
+        "zh-CN": "我去确认一下，咱们在那边会合！",
+        "ja": "見てくる！　あっちで集合な！",
+        "ko": "내가 가서 확인해 볼 테니까, 저쪽에서 만나!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These look like ... stuff from Wuling.",
+        "zh-TW": "這些看上去……都是武陵城的東西。",
+        "zh-CN": "这些看上去……都是武陵城的东西。",
+        "ja": "うーん……どれも武陵城のやつっぽいね。",
+        "ko": "이건... 무릉성의 물건 같은데."
+       }
+      },
+      {
+       "key": "radio_e5m3_1_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "'Cos we're getting real close to town.",
+        "zh-TW": "這裡離武陵城近嘛。",
+        "zh-CN": "这里离武陵城近嘛。",
+        "ja": "トーゼンだろ！　城の目の前なんだからな！",
+        "ko": "그야 여긴 무릉성이랑 가까우니까."
+       }
+      },
+      {
+       "key": "radio_e5m3_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...We're within radio range of Wuling.",
+        "zh-TW": "……進入武陵城的通訊範圍了。",
+        "zh-CN": "……进入武陵城的通信范围了。",
+        "ja": "……武陵城の通信圏内に入ったわ。",
+        "ko": "...무릉성의 통신 범위에 들어왔어."
+       }
+      },
+      {
+       "key": "radio_e5m3_1_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Mm. Let's just hope we can resolve this properly...",
+        "zh-TW": "嗯，但願之後可以妥善解決……",
+        "zh-CN": "嗯，但愿之后可以妥善解决……",
+        "ja": "……うまく、収まるといいけれど……",
+        "ko": "후, 원만하게 잘 해결됐으면 좋겠네..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_2_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Stay alert, Endmin. Something doesn't feel right here.",
+        "zh-TW": "管理員，小心，這裡氣氛不太對。",
+        "zh-CN": "管理员，当心，这里气氛不对劲。",
+        "ja": "管理人、気を付けてください。何か……怪しい気配が……",
+        "ko": "관리자, 조심해. 분위기가 심상치 않아."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_3_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hoho. Look what we have here — a big bad!",
+        "zh-TW": "唔，竟然還藏了隻大傢伙！",
+        "zh-CN": "唔，竟然还藏了只大家伙！",
+        "ja": "ああ？　まだでけーの残ってたのかよ！",
+        "ko": "와, 이렇게 큰 녀석이 숨어 있었다니!"
+       }
+      },
+      {
+       "key": "radio_e5m3_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "It's the same big bad that wrecked our raft!",
+        "zh-TW": "是破壞了我們竹筏的那隻！",
+        "zh-CN": "是破坏了我们竹筏的那只！",
+        "ja": "あ、あれ……あたしたちのいかだ、壊したやつだ！",
+        "ko": "우리 뗏목을 박살냈던 그 녀석이야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin. Aim at that location.",
+        "zh-TW": "管理員，對準那裡。",
+        "zh-CN": "管理员，对准那里。",
+        "ja": "管理人、あれを狙ってください。",
+        "ko": "관리자, 저쪽을 조준해 봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e5m3_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Mi Fu, about those Stockade residents you arrested...",
+        "zh-TW": "弭弗姐，那些被抓的寨民……",
+        "zh-CN": "弭弗姐，那些被抓的寨民……",
+        "ja": "ミフさん、捕まった砦の人ってさ……",
+        "ko": "미브 언니, 그럼 붙잡힌 청파채 주민들은..."
+       }
+      },
+      {
+       "key": "radio_e5m3_7_002",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Don't worry. We'll send the old, weak, and sick back to the Stockade.",
+        "zh-TW": "放心，我有數。老弱病殘會送回去的。",
+        "zh-CN": "放心，我有数。老弱病残会送回去的。",
+        "ja": "安心しろ。年寄りと病人、子供は返す。",
+        "ko": "걱정하지 마, 내가 알아서 할 테니까. 노약자랑 환자들은 돌려보낼 거고..."
+       }
+      },
+      {
+       "key": "radio_e5m3_7_004",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "As for the rest ... we'll keep them in the slammer for five days ... or three. Can't afford to give out too many free meals.",
+        "zh-TW": "別的，關個五天再放……三天吧，免得便宜他們在牢裡吃免費的。",
+        "zh-CN": "别的，关个五天再放……三天吧，免得便宜他们在牢里蹭饭。",
+        "ja": "残りは牢屋だ。5日……いや、3日でいい。タダ飯を食わせるのも無駄だからな。",
+        "ko": "나머지 사람들은 닷새... 아니, 사흘만 뒀다가 내보낼 거야. 괜히 공짜로 밥이나 얻어먹게 둘 순 없으니까."
+       }
+      },
+      {
+       "key": "radio_e5m3_7_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "What about Tangtang?",
+        "zh-TW": "那湯湯？",
+        "zh-CN": "那汤汤？",
+        "ja": "じゃあ、タンタンは？",
+        "ko": "그럼 탕탕은요?"
+       }
+      },
+      {
+       "key": "radio_e5m3_7_005",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "I got some house \"special\" for that brat.",
+        "zh-TW": "我會特別「招待」。",
+        "zh-CN": "我会特别“招待”。",
+        "ja": "特別に「饗して」やる。",
+        "ko": "그 녀석은 내가 특별히 '대접'해 줘야지."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e5m3_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_8_001",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Tsk. Just two days without spanking her, and that Feline brat's already acting up, rubbing her shite all over the place.",
+        "zh-TW": "嘖，兩天不打，小貓崽子又敢騎到我頭上「拉屎」了。",
+        "zh-CN": "啧，两天不打，小猫崽子又敢骑到我头上“拉屎”了。",
+        "ja": "チッ……たった数日だ。クソ猫、調子に乗るな……",
+        "ko": "쳇, 며칠 가만히 놔뒀더니... 고양이 녀석이 내 머리 꼭대기까지 올라가서 날 '우습게'본다 이거지..."
+       }
+      },
+      {
+       "key": "radio_e5m3_8_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ah, hahah, yeah... There goes the peace, I guess.",
+        "zh-TW": "啊哈哈……看來這次又不得消停了。",
+        "zh-CN": "啊哈哈……看来这次也不得消停了。",
+        "ja": "うーん……また、なんかありそうな……",
+        "ko": "아하하하... 이번에도 시끌벅적하겠네요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_10_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Alrighty. We're almost at Wuling City!",
+        "zh-TW": "哇，總算快到武陵城了！",
+        "zh-CN": "哇，总算快到武陵城了！",
+        "ja": "よーっし！　ようやく武陵城だ！",
+        "ko": "와, 무릉성까지 진짜 얼마 안 남았어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_11_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hey! That path takes you to the bailey!",
+        "zh-TW": "喂，那邊是去內寨的路！",
+        "zh-CN": "喂，那边是去内寨的路！",
+        "ja": "おい、そっちはちげーって言ってんだろ！",
+        "ko": "어이, 거긴 내채로 가는 길이야!"
+       }
+      },
+      {
+       "key": "radio_e5m3_11_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I understand that you peeps are curious about Qingbo Stockade... But this is not yet the time!",
+        "zh-TW": "想要見識一下清波寨全貌的心情不是不能理解……但現在不合適！",
+        "zh-CN": "想要见识一下清波寨全貌的心情不是不能理解……但现在不合适！",
+        "ja": "清波砦を全部見てーのはわかるけど……タイミングがあんだろ！",
+        "ko": "당연히 청파채를 구경하고 싶겠지만... 일단 지금은 여기에 집중하라고!"
+       }
+      },
+      {
+       "key": "radio_e5m3_11_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Heheh. Wait till I get my biz in order. My Stockade will make you gawk with wonder! Guaranteed!",
+        "zh-TW": "嘿嘿，等我打點好了，保證寨子讓你驚掉下巴。",
+        "zh-CN": "嘿嘿，等我打点好了，包管寨子让你惊掉下巴。",
+        "ja": "そのうち連れてってやる。驚きすぎて、アゴ外れんじゃねーか？",
+        "ko": "헤헤, 내가 다 준비할 때까지 기다려. 깜짝 놀랄 테니까."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m3_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m3_15_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "See that? These two waterwheelies are connected to the last stretch of the road. Go ahead and show us what you've got, Darkmask.",
+        "zh-TW": "看見沒，這兩個水車連著最後的通路。跟之前一樣，再來一次吧，黑面煞。",
+        "zh-CN": "瞧见没，这俩水车连着最后的通路。跟之前一样，再来一次吧，黑面煞。",
+        "ja": "水車2つが最後の道につながってんだ。おい、黒夜叉！　もう一発行くぞ！",
+        "ko": "자, 보이지? 이 물레방아들이 마지막 길로 가는 열쇠야. 다시 한번 실력을 보여줘 봐, 검은 가면."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e5m3_0d5",
+  "dlg_e5m3_1",
+  "dlg_e5m3_3"
+ ],
+ "notPlayed": [
+  "dlg_e5m3_6"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e5m3.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e5m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

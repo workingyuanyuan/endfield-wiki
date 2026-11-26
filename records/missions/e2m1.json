@@ -1,0 +1,570 @@
+{
+ "id": "e2m1",
+ "name": {
+  "en": "The Mission Continues",
+  "zh-TW": "再度啟程",
+  "zh-CN": "再度启程",
+  "ja": "任務継続",
+  "ko": "다시 출발"
+ },
+ "description": {
+  "en": "Proper preparation is key to handling the crisis effectively.",
+  "zh-TW": "為了更好地應對危機，需要先做好妥善準備。",
+  "zh-CN": "为了更好地应对危机，需要先进行妥善准备。",
+  "ja": "この危機に対応するため、入念に準備を進めよう。",
+  "ko": "다가올 위기에 대비하기 위해 철저한 준비를 해야 한다."
+ },
+ "parts": [
+  "e2m1"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e1m10",
+  "name": {
+   "en": "Maintenance Progress",
+   "zh-TW": "修繕進展",
+   "zh-CN": "修缮进展",
+   "ja": "修繕の進捗",
+   "ko": "수리 진행 상황"
+  }
+ },
+ "next": {
+  "id": "e2m2",
+  "name": {
+   "en": "Cross the Science Park",
+   "zh-TW": "穿越研究園",
+   "zh-CN": "穿越研究园",
+   "ja": "研究パークを越えて",
+   "ko": "연구 구역을 지나서"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m1_q#10",
+    "e2m1_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Reach Authority Level 18",
+     "zh-TW": "將權限等階提升至18級",
+     "zh-CN": "将权限等阶提升至18级",
+     "ja": "行動レベルを18までアップする",
+     "ko": "권한 등급을 18레벨까지 올리기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m1_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Read the message from Andre",
+     "zh-TW": "查看安德烈傳來的訊息",
+     "zh-CN": "查看安德烈发来的消息",
+     "ja": "アンドレイから届いたメッセージを確認する",
+     "ko": "안드레가 보낸 메시지를 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m1_q#2",
+    "e2m1_q#6",
+    "e2m1_q#7",
+    "e2m1_q#5",
+    "e2m1_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Core AIC Area",
+     "zh-TW": "前往集成核心區域",
+     "zh-CN": "前往集成核心区域",
+     "ja": "集成工業エリアに向かう",
+     "ko": "통합 핵심 구역으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m1_q#12",
+    "e2m1_q#Deco_finishDigWork",
+    "e2m1_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Complete Operational Manual missions and earn Operational EXP and rewards",
+     "zh-TW": "完成行動手冊，獲得大量行動資歷與獎勵",
+     "zh-CN": "完成行动手册，获取大量行动资历与奖励",
+     "ja": "案内所で行動遍歴や報酬を獲得する",
+     "ko": "작전 매뉴얼을 완료하고 작전 경력을 올리고 보상을 획득하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m1_q#3",
+    "e2m1_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the landslide",
+     "zh-TW": "前往坍方處",
+     "zh-CN": "前往塌方处",
+     "ja": "落盤現場に向かう",
+     "ko": "붕괴 현장으로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m1_1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m1_1_001",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Come on, everyone! The Prototype is now ready.",
+          "zh-TW": "請快來吧，各位，原型機已經準備好了。",
+          "zh-CN": "请快来吧，各位，原型机已经准备好了。",
+          "ja": "皆、早く……！　試作モデルはもう、準備万端なんだ！",
+          "ko": "어서 오라고! 프로토타입은 이미 준비됐어."
+         }
+        },
+        {
+         "key": "radio_e2m1_1_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Mr. Andre, do we have an exact feasibility of your plan?",
+          "zh-TW": "安德烈先生，這套方案的可行性到底有多高？",
+          "zh-CN": "安德烈先生，这套方案的可行性到底有多高？",
+          "ja": "アンドレイさん。この計画は……実現可能なのでしょうか。",
+          "ko": "안드레 씨, 이 계획의 성공 가능성은 어느 정도라고 생각하시나요?"
+         }
+        },
+        {
+         "key": "radio_e2m1_1_003",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "We have theoretical feasibility. The technological basis for the TA-TA Prototype was formulated at the Æther Test Site. It was built using valuable data that cannot be acquired elsewhere.",
+          "zh-TW": "理論上可行，超域實驗場是TA-TA原型機的技術起點，很多珍貴數據在別處根本拿不到。",
+          "zh-CN": "理论上可行，超域试验场是TA-TA原型机的技术起点，很多珍贵数据在别处根本拿不到。",
+          "ja": "理論上は全く問題ないはずなんだ。でも、試作モデルは超域実験場で開発されたから……重要なデータもほとんどそこにある。",
+          "ko": "이론적으로는 가능해, 초자연 실험장은 TA-TA 프로토타입의 기술 시작점이자, 많은 희귀 데이터를 얻을 수 있는 유일한 곳이거든."
+         }
+        },
+        {
+         "key": "radio_e2m1_1_004",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Yvonne would spend all day arguing with people about the Prototype. Unfortunately, we don't have a chance to field test the thing... But I hope that our theories are correct.",
+          "zh-TW": "伊馮天天跟大家爭論這個。但實踐機會畢竟太少……希望我們的理論是正確的。",
+          "zh-CN": "伊冯天天跟大家争论这个。但实践机会毕竟太少……希望我们的理论是正确的。",
+          "ja": "イヴォンヌは毎日皆と議論はしていたけど、実地検証の機会はほとんどなかったんだよ。だから理論が正しいって、信じるしか……",
+          "ko": "항상 이본이 이걸로 사람들이랑 싸워댔는데 말이야, 물론 제대로 테스트할 기회는 별로 없었지만... 우리의 이론이 맞았으면 좋겠는데."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e2m1_2d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m1_2d5_018",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Endministrator!! Supervisor Perlica!!",
+        "zh-TW": "管理員！！佩麗卡監督！！",
+        "zh-CN": "管理员！！佩丽卡监督！！",
+        "ja": "管理人！！　ペリカ監察官！！",
+        "ko": "관리자!! 펠리카 감독관!!"
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_019",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Hooo... The Power Plateau! Something terrible's happened there! Blight reactions everywhere! All readings are going beyond the threshold!",
+        "zh-TW": "哈啊……哈……供能高地出大事了，侵蝕反應到處都是！所有儀錶都快被撐報廢了！",
+        "zh-CN": "哈……哈……供能高地出大事了，侵蚀反应到处都是！所有仪表都快被撑报废了！",
+        "ja": "ハア……ハア……エネルギー高地が、大変なんだ！　侵蝕反応があちこちで起きてて……装置の針が振り切れて……全部、壊れちゃうよ……！",
+        "ko": "하... 하... 에너지 공급 고지가 위험해. 침식 반응이 사방에 퍼지고 있다고! 모든 설비가 고장 나기 직전이야!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m1_2d5_0d5_001",
+         "text": {
+          "en": "Blight reactions?",
+          "zh-TW": "侵蝕反應？",
+          "zh-CN": "侵蚀反应？",
+          "ja": "侵蝕反応？",
+          "ko": "침식 반응이요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m1_2d5_042",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "When the Ætherside comes in contact with realspace, it creates a rift and triggers a Blight reaction.",
+        "zh-TW": "如果超域和現實空間接觸，就會製造裂隙，引發侵蝕。",
+        "zh-CN": "如果超域和现实空间接触，就会制造裂隙，引发侵蚀。",
+        "ja": "……超域が現実空間に接触すると、裂け目が発生して侵蝕を引き起こします。",
+        "ko": "초자연이랑 현실 공간이 만나게 되면 균열이 만들어지고 침식이 일어나."
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_044",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Nefarith may have energized the previously stable Æther rift at the Power Plateau... She has planned this deliberate act of sabotage.",
+        "zh-TW": "聶菲斯可能激化了供能高地那條穩定的超域裂隙……這是早有預謀的破壞。",
+        "zh-CN": "聂菲斯可能激化了供能高地那条稳定的超域裂隙……这是早有预谋的破坏。",
+        "ja": "ネファリスが安定していた裂け目を意図的に活性化した可能性があります。最初からこれが狙いだったなら……",
+        "ko": "네파리스가 에너지 공급 고지에서 안정된 상태로 있던 초자연 균열을 활성화한 것 같아... 이건 계획된 공격이 분명해."
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_043",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "What we're seeing right now is similar to an eruption of a dormant volcano! Except this one spits the Blight, and it's way more dangerous than lava!",
+        "zh-TW": "現在的狀況就像死火山噴發，但侵蝕可比岩漿危險多了！",
+        "zh-CN": "现在的情况就像死火山喷发，但侵蚀可比岩浆危险多了！",
+        "ja": "休火山が噴火した、みたいなものだけど……侵蝕はマグマなんかとは比べ物にならないんだ！",
+        "ko": "지금 상황은 죽어있던 화산이 활동하기 시작한 거랑 똑같다고, 근데 침식은 마그마 같은 것보다 백배 더 위험하다는 거 알지?!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m1_2d5_0d8_001",
+         "text": {
+          "en": "Some UWST personnel may still be at the Power Plateau.",
+          "zh-TW": "應該還有工團成員在供能高地。",
+          "zh-CN": "应该还有工团成员在供能高地。",
+          "ja": "エネルギー高地にはまだ工業団員が残っているはずだ。",
+          "ko": "에너지 공급 고지에서 나오지 못한 공단 직원이 있을 거예요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m1_2d5_0d8_002",
+         "text": {
+          "en": "We must initiate rescue operations at once.",
+          "zh-TW": "我們要儘快展開救援。",
+          "zh-CN": "我们要尽快展开救援。",
+          "ja": "急いで助けに向かわないと。",
+          "ko": "최대한 빨리 구조 작업을 진행해야 해요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m1_2d5_027",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Director Qin, we need an evacuation plan.",
+        "zh-TW": "秦工程師，我們需要一個避難方案。",
+        "zh-CN": "秦工程师，我们需要一个避难方案。",
+        "ja": "シン主任、避難計画を立てましょう。",
+        "ko": "진 선생님, 대피 시에 사용할 수 있는 계획이 필요해요."
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_028",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "The Hub area is safe for now, but with such violent Æther activities going on, the spreading Blight might soon reach this place.",
+        "zh-TW": "樞紐區基地暫時還是安全的，但超域活動這麼劇烈，侵蝕很快就會蔓延過來。",
+        "zh-CN": "枢纽区基地暂时还是安全的，但超域活动这么剧烈，侵蚀很快就会蔓延过来。",
+        "ja": "今はまだ中枢基地に影響はありませんが、この規模では侵蝕が広がるのも時間の問題です。",
+        "ko": "거점 지역 기지가 지금은 안전하겠지만 초자연 활동이 이렇게까지 격렬하다면... 침식이 금방이라도 이쪽까지 퍼져오겠죠."
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_029",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "If the Blight destroys more of our roads and transport routes, the results would be disastrous...",
+        "zh-TW": "如果更多道路被侵蝕切斷，後果不堪設想……",
+        "zh-CN": "如果更多道路被侵蚀切断，后果不堪设想……",
+        "ja": "侵蝕で道が分断されれば、手の打ちようがありません……",
+        "ko": "지금보다도 더 많은 길이 침식으로 막히게 된다면, 그 영향이 상당히 클 거예요..."
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_033",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Hold! HOLD ON! I got a solution! Do you remember the TA-TA Prototype we were working on?",
+        "zh-TW": "對、對了！還有辦法！你們還記得TA-TA原型機嗎？",
+        "zh-CN": "对、对了！还有办法！你们还记得TA-TA原型机吗？",
+        "ja": "そ……そうだ！　あの子がいる！　TA-TA試作モデル……覚えてる？？",
+        "ko": "아, 맞다! 방법이 있어! 다들 TA-TA 프로토타입 기억하고 있지?"
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_034",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "The Prototype can stabilize Æther energy fluctuations. If we can get it close enough to the rupture rift, we might contain its spread!",
+        "zh-TW": "它可以中和超域能量的波動。只要離那道裂隙夠近，也許能把擴張控制住！",
+        "zh-CN": "它可以中和超域能量的波动。只要离那道裂隙够近，也许能把扩张控制住！",
+        "ja": "あの子なら、超域エネルギーの中和ができるはずだ。裂け目に近づくことができれば……食い止めることもできるかもしれない。",
+        "ko": "프로토타입은 초자연 에너지의 파동을 중화할 수 있어. 균열에 가까이 접근할 수만 있다면 확장을 억제할 수 있을지도 몰라!"
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_045",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "I can even adjust its large area Arts Unit. This will let the Prototype get rid of localized Blight... Oh yes, this is totally doable!",
+        "zh-TW": "我還可以調整它的廣域施術單元，局部消除侵蝕現象……嗯，應該能做到！",
+        "zh-CN": "我还可以调整它的广域施术单元，局部消除侵蚀现象……嗯，应该能做到！",
+        "ja": "それに、広域アーツユニットを調整したら……侵蝕現象を局所的に打ち消すことも……うん、できるはずだ！",
+        "ko": "내가 프로토타입의 광역 아츠 유닛을 조절해 볼게. 그럼, 부분적이긴 해도 침식 현상을 제거할 수도 있을 거야... 음, 할 수 있다고!"
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_046",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Really?! That chunky bot can do that?",
+        "zh-TW": "真的嗎？！那台機器這麼厲害？",
+        "zh-CN": "真的吗？！那台机器这么厉害？",
+        "ja": "それ、ほんと？　あれ、そんなすごいやつだったんだ……",
+        "ko": "진짜요?! 그 기계가 그렇게 대단해요?"
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_040",
+       "speaker": {
+        "en": "Vannikov",
+        "zh-TW": "萬尼科夫",
+        "zh-CN": "万尼科夫",
+        "ja": "ヴァンニコフ",
+        "ko": "반니코프"
+       },
+       "text": {
+        "en": "Director Qin, we've cleared the road to the Originium Science Park. The situation at that place isn't looking too good either.",
+        "zh-TW": "秦主管，去源石研究園的路已經挖通了，但那邊的情況也不妙！",
+        "zh-CN": "秦主管，去源石研究园的路已经挖通了，但那边的情况也不妙！",
+        "ja": "シン主任、源石研究パークへの道は開通したぞ！　でも、あっちも相当厳しそうだ……",
+        "ko": "진 주임님! 오리지늄 연구 구역으로 가는 길을 뚫었어요, 하지만 저쪽 상황도 좋지가 않아요."
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_041",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Time is critical. Have your crew move the Prototype there, now.",
+        "zh-TW": "沒時間挑剔了，請安排工人把原型機運過去。",
+        "zh-CN": "没时间挑剔了，请安排工人把原型机运过去。",
+        "ja": "迷っている時間はありません。急いで試作モデルを運ばなければ……作業員を手配してください。",
+        "ko": "지체할 시간이 없어요, 어서 작업자를 동원해서 프로토타입을 운송하세요."
+       }
+      },
+      {
+       "key": "dlg_e2m1_2d5_047",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Endministrator! Supervisor Perlica! We'll meet up with you at Vannikov's site.",
+        "zh-TW": "管理員，佩麗卡監督，我們直接在萬尼科夫那裡和你們會合。",
+        "zh-CN": "管理员，佩丽卡监督，我们直接在万尼科夫那里和你们会合。",
+        "ja": "それでは皆さん、ヴァンニコフのところに直接向かいましょう。",
+        "ko": "관리자님, 펠리카 감독관님, 반니코프 씨 쪽에서 합류하시죠."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e2m1_1",
+  "dlg_e2m1_2",
+  "dlg_e2m1_3"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e2m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e2m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

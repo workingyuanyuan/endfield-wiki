@@ -1,0 +1,1202 @@
+{
+ "id": "c27m1",
+ "name": {
+  "en": "A River Restless in Still Winds",
+  "zh-TW": "風平水不靜",
+  "zh-CN": "风平水不静",
+  "ja": "凪ぐ風、騒ぐ波",
+  "ko": "잠잠한 바람, 요동치는 물결"
+ },
+ "description": {
+  "en": "Having received Mi Fu's request, the Endmin visits Qingbo Bailey to look for Tangtang.",
+  "zh-TW": "應弭弗的請求，管理員前往清波寨外寨尋找湯湯。",
+  "zh-CN": "应弭弗的请求，管理员前往清波寨外寨寻找汤汤。",
+  "ja": "ミ・フの頼みに応じ、清波砦外郭にタンタンを捜しに行こう。",
+  "ko": "미브의 부탁을 받아 청파채 외곽으로 이동하여, 탕탕을 찾는다."
+ },
+ "parts": [
+  "c27m1"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 7,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "The Long Feud",
+   "zh-TW": "鬩牆",
+   "zh-CN": "阋墙",
+   "ja": "永き因縁",
+   "ko": "내부 분열"
+  }
+ },
+ "prev": {
+  "id": "e7m4",
+  "name": {
+   "en": "Surging From a Withered Spring",
+   "zh-TW": "舊泉涸處新潮生",
+   "zh-CN": "旧泉涸处新潮生",
+   "ja": "泉涸れて潮生ず",
+   "ko": "고갈된 터전의 새로운 물결"
+  }
+ },
+ "next": {
+  "id": "c27m2",
+  "name": {
+   "en": "Another Wave Comes Crashing In",
+   "zh-TW": "又是一波起",
+   "zh-CN": "又是一波起",
+   "ja": "再びの一波",
+   "ko": "또 한 차례의 파도"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "c27m1_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Inform Mi Fu of Tangtang's situation",
+     "zh-TW": "告知弭弗湯湯的情況",
+     "zh-CN": "告知弭弗汤汤的情况",
+     "ja": "ミ・フにタンタンの状況を伝える",
+     "ko": "미브에게 탕탕의 상황을 알리기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m1_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Qingbo Bailey and find Tangtang",
+     "zh-TW": "前往清波寨外寨尋找湯湯",
+     "zh-CN": "前往清波寨外寨寻找汤汤",
+     "ja": "清波砦外郭に向かいタンタンを捜す",
+     "ko": "청파채 외곽으로 이동하여 탕탕을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m1_q#4",
+    "c27m1_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Ask He Lao about Tangtang's whereabouts",
+     "zh-TW": "向河佬詢問湯湯的去向",
+     "zh-CN": "向河佬询问汤汤的去向",
+     "ja": "フーラオにタンタンの行方を尋ねる",
+     "ko": "하로에게 탕탕의 행방을 물어보기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_c27m1_2",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_c27m1_2_001",
+         "speaker": {
+          "en": "He Lao",
+          "zh-TW": "河佬",
+          "zh-CN": "河佬",
+          "ja": "フーラオ",
+          "ko": "하로"
+         },
+         "text": {
+          "en": "Darkmask...? Why are you here?",
+          "zh-TW": "黑面煞……您怎麼來了？",
+          "zh-CN": "黑面煞……您怎么来了？",
+          "ja": "黒夜叉……どうしてここに？",
+          "ko": "검은 가면... 여긴 무슨 일이야?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_c27m1_2_1_001",
+           "text": {
+            "en": "Looking for the Chief.",
+            "zh-TW": "我想找大當家。",
+            "zh-CN": "我想找大当家。",
+            "ja": "大親分を探している。",
+            "ko": "대당가를 만나러 왔어요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_c27m1_2_003",
+         "speaker": {
+          "en": "He Lao",
+          "zh-TW": "河佬",
+          "zh-CN": "河佬",
+          "ja": "フーラオ",
+          "ko": "하로"
+         },
+         "text": {
+          "en": "*Sigh*. After that incident, the Chief became really busy. Sometimes even we don't know where to find her.",
+          "zh-TW": "唉，出事後大當家整天忙得不見人影，有時我們也不清楚她在哪裡。",
+          "zh-CN": "唉，出事后大当家整天忙得不见人影，有时我们也不清楚她在哪里。",
+          "ja": "……今回の件で、お頭は忙しくしてる。ずっと姿を見てないし、俺たちもどこにいるかわからないんだ。",
+          "ko": "하... 그 일이 있고 나서 대당가가 엄청나게 바빠졌거든... 우리도 자주 못 봐. 어디 있는지 모를 때도 많고."
+         }
+        },
+        {
+         "key": "dlg_c27m1_2_004",
+         "speaker": {
+          "en": "He Lao",
+          "zh-TW": "河佬",
+          "zh-CN": "河佬",
+          "ja": "フーラオ",
+          "ko": "하로"
+         },
+         "text": {
+          "en": "Did she holler you?",
+          "zh-TW": "那她有主動聯絡過您嗎？",
+          "zh-CN": "那她有主动联系过您吗？",
+          "ja": "お頭からの連絡はないのか？",
+          "ko": "대당가한테서 연락이 온 거야?"
+         }
+        },
+        {
+         "key": "dlg_c27m1_2_005",
+         "speaker": {
+          "en": "He Lao",
+          "zh-TW": "河佬",
+          "zh-CN": "河佬",
+          "ja": "フーラオ",
+          "ko": "하로"
+         },
+         "text": {
+          "en": "Now that'd make things difficult.",
+          "zh-TW": "這下難辦了。",
+          "zh-CN": "这下难办了。",
+          "ja": "そうか……",
+          "ko": "그렇구나..."
+         }
+        },
+        {
+         "key": "dlg_c27m1_2_006",
+         "speaker": {
+          "en": "He Lao",
+          "zh-TW": "河佬",
+          "zh-CN": "河佬",
+          "ja": "フーラオ",
+          "ko": "하로"
+         },
+         "text": {
+          "en": "Say, why don't you ... send a message to the Chief? See how she's doing?",
+          "zh-TW": "要不然……您先問一下大當家，看看情況？",
+          "zh-CN": "要不……您先问一下大当家，看看情况？",
+          "ja": "……なら、お頭に一度連絡して状況を確認してみたらどうだ？",
+          "ko": "그럼... 네가 직접 연락해 보는 게 어때?"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "c27m1_q#10",
+    "c27m1_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Ask He Lao again for Tangtang's whereabouts",
+     "zh-TW": "再次向河佬詢問湯湯的去向",
+     "zh-CN": "再次向河佬询问汤汤的去向",
+     "ja": "もう一度フーラオにタンタンの行方を尋ねる",
+     "ko": "하로에게 탕탕의 행방을 다시 한번 물어보기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m1_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Go near the waterwheel",
+     "zh-TW": "前往水車附近",
+     "zh-CN": "前往水车附近",
+     "ja": "水車の近くに行く",
+     "ko": "물레방아 근처로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m1_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat Ruan Yi's loyalists",
+     "zh-TW": "擊敗阮一殘黨",
+     "zh-CN": "击败阮一残党",
+     "ja": "ルアン・イーの残党を倒す",
+     "ko": "원일의 잔당을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m1_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Tangtang",
+     "zh-TW": "與湯湯交談",
+     "zh-CN": "与汤汤交谈",
+     "ja": "タンタンと話す",
+     "ko": "탕탕과 대화하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m1_10",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m1_10_4_001",
+         "text": {
+          "en": "She's not toasting back.",
+          "zh-TW": "她還是沒回覆。",
+          "zh-CN": "她还是没回消息。",
+          "ja": "まだ返事がないよ。",
+          "ko": "음... 연락을 해봐도 답장이 없어서..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m1_10_001",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "Didn't toast you back? *Sigh*... I'll just tell you the truth, Darkmask. Chief gave her orders. She does not want to see anyone.",
+        "zh-TW": "沒回？唉……黑面煞，我就跟您說實話吧，大當家確實囑咐過，誰來了也不見。",
+        "zh-CN": "没回？唉……黑面煞，我就跟您说实话吧，大当家确实嘱咐过，谁来了也不见。",
+        "ja": "返事がない、か……黒夜叉、正直に話すと、お頭に止められてるんだ。誰が来ても会わないと。",
+        "ko": "아, 그래? 음... 검은 가면, 그냥 솔직하게 말할게. 아마 만날 수 없을 거야, 대당가가 누가 오든 절대 만나지 않겠다고 그랬거든."
+       }
+      },
+      {
+       "key": "dlg_c27m1_10_002",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "She said if anybody comes asking, get them to help. And that means gathering at least ninety-nine thousand, nine hundred and ninety-nine Redjade Ginseng.",
+        "zh-TW": "如果有人來找，要麼幫忙做事，最起碼採九萬九千九百九十九個瓊葉蔘。",
+        "zh-CN": "如果有人来找，要么帮忙干活，最起码采上九万九千九百九十九个琼叶参。",
+        "ja": "もし誰か来たら、無理やり働かせるか……999,999本の玉葉人参を採りに行かせるか……",
+        "ko": "하지만 그래도 꼭 만나야겠다면 우리 일을 도와줘. 적어도... 홍옥 인삼 99,999개 정도는 채집해 줘야해."
+       }
+      },
+      {
+       "key": "dlg_c27m1_10_003",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "That, or grab a gong from the warehouse and bang it as loud as you can while walking round the Stockade, shouting: \"Fire the fiery flare! Tangtang the Supreme Chief, come meet us here!\"",
+        "zh-TW": "要麼去倉庫拿一面鑼，繞著寨子一直喊：「一支穿雲箭，湯湯大當家來相見！」",
+        "zh-CN": "要么去仓库拿面锣，绕着寨子一直喊：“一支穿云箭，汤汤大当家来相见！”",
+        "ja": "もしくは、倉庫から銅羅を引っ張り出して「お頭に会いに来たぞ！」と叫びながら砦を周らせろと。",
+        "ko": "아니면 큰 징을 들고 청파채를 계속 돌면서 '구름을 뚫는 화살, 대당가 탕탕님을 만나 뵙습니다!'라고 외치던가."
+       }
+      },
+      {
+       "key": "dlg_c27m1_10_005",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "And if you're sincere enough with the noise you make, Chief Tangtang will be there to give you a kick or two.",
+        "zh-TW": "等到誠意打動了大當家，她自然會出來踹你兩腳。",
+        "zh-CN": "等到诚意打动了大当家，她自然会出来踹你两脚。",
+        "ja": "で、誠意が伝われば……「表に出てきて、蹴飛ばしてやる」そうだ。",
+        "ko": "네 진심이 대당가한테 닿는다면 혹시 모르지, 직접 나와서 발길질이라도 해줄지."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m1_10_2_001",
+         "text": {
+          "en": "Not doing the gong. This is urgent.",
+          "zh-TW": "別難為我了，真的有急事。",
+          "zh-CN": "别难为我了，真的有急事。",
+          "ja": "無茶な話だ。本当に急いでいるんだよ。",
+          "ko": "장난치러 온 거 아니에요, 진짜 급한 일이 있다고요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_c27m1_10_2_002",
+         "text": {
+          "en": "Got another idea? One that's quicker?",
+          "zh-TW": "呃……還有沒有不費時間的辦法？",
+          "zh-CN": "呃……还有没有不费时间的办法？",
+          "ja": "……もっと簡単な方法はないのかな。",
+          "ko": "음... 시간이 좀 덜 드는 방법은 없나요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m1_10_006",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "Please don't make it hard for me. Nobody wants the Chief to plant her boot in our faces.",
+        "zh-TW": "您就別問我了，我是真的不想被大當家踢屁股。",
+        "zh-CN": "您就别问我了，我是真不想被大当家踢屁股。",
+        "ja": "そう言われてもな。俺だって、お頭に蹴られるのは御免だ。",
+        "ko": "나한테 묻지 마. 괜히 대당가한테 걷어차이고 싶지 않다고."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m1_10_3_001",
+         "text": {
+          "en": "I must meet her. It's about Ruan Yi's people.",
+          "zh-TW": "事關阮一的手下，我必須見她一面。",
+          "zh-CN": "事关阮一的手下，我必须见她一面。",
+          "ja": "ルアン・イーの手下に関することだよ。タンタンに会わないと……",
+          "ko": "원일 씨의 부하랑 관련된 일이라서 탕탕을 꼭 만나야 해요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_c27m1_10_3_002",
+         "text": {
+          "en": "I'm really worried. Just do us this favor.",
+          "zh-TW": "我是真的擔心她，就幫個忙吧。",
+          "zh-CN": "我是真的担心她，就帮个忙吧。",
+          "ja": "本当にタンタンが心配だから、力を貸してほしい。",
+          "ko": "탕탕이 정말 걱정돼서 그래요, 조금만 도와줘요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m1_10_007",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "*Sigh*... Fine.",
+        "zh-TW": "唉……不然這樣吧。",
+        "zh-CN": "唉……这样吧。",
+        "ja": "まったく……じゃあ、こうしよう。",
+        "ko": "하... 그렇다면..."
+       }
+      },
+      {
+       "key": "dlg_c27m1_10_008",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "I can't tell you how, but I can't stop you from accidentally overhearing things.",
+        "zh-TW": "我不能跟您說，但您自己聽到了，那就是另一回事。",
+        "zh-CN": "我不能和您说，但您自己听到了，那就是另一回事。",
+        "ja": "俺は、あんたに話すことはできない。でも、勝手に聞いたっていうなら、それは別の話だ。",
+        "ko": "난 절대 입을 안 열겠지만... 다른 사람이 말하는 걸 네가 '우연히' 엿듣는다면 그건 또 다른 얘기겠지."
+       }
+      },
+      {
+       "key": "dlg_c27m1_10_009",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "Here goes. Someone actually saw the Chief recently ... near these parts.",
+        "zh-TW": "吶，這附近啊……有人才剛見過大當家。",
+        "zh-CN": "喏，这附近啊……有人才见过大当家。",
+        "ja": "この近くで……ついさっき、お頭を見かけたやつがいるんだよ。",
+        "ko": "그러니까... 이 근처에 대당가를 목격했다는 사람이 있어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m1_11",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_c27m1_11_001",
+       "speaker": {
+        "en": "Suspicious-Looking Stockade Resident{c27-Suspicious-Looking Stockade Resident}",
+        "zh-TW": "神色有異的寨民{c27-神色有異的寨民}",
+        "zh-CN": "神色有异的寨民{c27-神色有异的寨民}",
+        "ja": "様子がおかしい砦の住民{c27-様子がおかしい砦の住人}",
+        "ko": "수상한 표정의 청파채 주민{c27 - 수상한 표정의 청파채 주민}"
+       },
+       "text": {
+        "en": "Job's done. Gotta carry this to Wuling. The Fam is...",
+        "zh-TW": "東西做好了，就等著往武陵運了，弟兄們已經……",
+        "zh-CN": "东西做好了，就等着往武陵运了，弟兄们已经……",
+        "ja": "モノが完成すりゃ、あとは武陵に運ぶだけだ。あいつらがもう……",
+        "ko": "물건은 다 만들었으니, 무릉으로 옮기기만 하면 돼. 그리고 형제들은 이미..."
+       }
+      },
+      {
+       "key": "dlg_c27m1_11_002",
+       "speaker": {
+        "en": "Cautious Stockade Resident{c27-Cautious Stockade Resident}",
+        "zh-TW": "小心謹慎的寨民{c27-小心謹慎的寨民}",
+        "zh-CN": "小心谨慎的寨民{c27-小心谨慎的寨民}",
+        "ja": "用心深い砦の住民{c27-用心深い砦の住民}",
+        "ko": "조심스러운 청파채 주민{c27 - 조심스러운 청파채 주민}"
+       },
+       "text": {
+        "en": "Doing this behind the Younger Dame's back feels a little...",
+        "zh-TW": "我總覺得背著二姑娘做這事，有點……",
+        "zh-CN": "我总觉得背着二姑娘做这事，有点……",
+        "ja": "でも、お嬢に隠れてこんなことして……本当にいいのかって……",
+        "ko": "근데... 꼬마 아씨 몰래 이런 일을 하려니까, 좀 그렇네..."
+       }
+      },
+      {
+       "key": "dlg_c27m1_11_006",
+       "speaker": {
+        "en": "Suspicious-Looking Stockade Resident{c27-Suspicious-Looking Stockade Resident}",
+        "zh-TW": "神色有異的寨民{c27-神色有異的寨民}",
+        "zh-CN": "神色有异的寨民{c27-神色有异的寨民}",
+        "ja": "様子がおかしい砦の住民{c27-様子がおかしい砦の住人}",
+        "ko": "수상한 표정의 청파채 주민{c27 - 수상한 표정의 청파채 주민}"
+       },
+       "text": {
+        "en": "Younger Dame?! Why are you still calling her that?",
+        "zh-TW": "二姑娘……你還叫她二姑娘！",
+        "zh-CN": "二姑娘……你还叫她二姑娘！",
+        "ja": "「お嬢」……まだそんな呼び方してんのか！？",
+        "ko": "꼬마 아씨? 아직도 그렇게 부르는 거야?"
+       }
+      },
+      {
+       "key": "dlg_c27m1_11_003",
+       "speaker": {
+        "en": "Suspicious-Looking Stockade Resident{c27-Suspicious-Looking Stockade Resident}",
+        "zh-TW": "神色有異的寨民{c27-神色有異的寨民}",
+        "zh-CN": "神色有异的寨民{c27-神色有异的寨民}",
+        "ja": "様子がおかしい砦の住民{c27-様子がおかしい砦の住人}",
+        "ko": "수상한 표정의 청파채 주민{c27 - 수상한 표정의 청파채 주민}"
+       },
+       "text": {
+        "en": "We should also give her a serving of this good stuff. That'll do Big Bro some well-deserved justice!",
+        "zh-TW": "我看這份大禮也該送她一份，給阮哥出口惡氣！",
+        "zh-CN": "我看这份大礼也该送她一份，给阮哥出口恶气！",
+        "ja": "ルアンの兄貴の恨みを晴らす……そのために「贈り物」をあいつにくれてやるんだろ！",
+        "ko": "흥, 탕탕한테도 이 선물을 보내줘야겠어. 원일 형님의 한을 풀어드려야지!"
+       }
+      },
+      {
+       "key": "dlg_c27m1_11_004",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "(Good stuff...)",
+        "zh-TW": "（大禮……）",
+        "zh-CN": "（大礼……）",
+        "ja": "（「贈り物」……）",
+        "ko": "(선물...)"
+       }
+      },
+      {
+       "key": "dlg_c27m1_11_005",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "(I must find Tangtang quickly.)",
+        "zh-TW": "（要快點找到湯湯。）",
+        "zh-CN": "（我得赶紧找到汤汤。）",
+        "ja": "（急いでタンタンを捜さないと……）",
+        "ko": "(빨리 탕탕을 찾아야 해.)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m1_12",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_c27m1_12_001",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "AHEM... Chief is really working herself to the bone! Hardly see her nowadays.",
+        "zh-TW": "咳咳……大當家最近實在是太辛苦了！整天不見人影。",
+        "zh-CN": "咳咳……大当家最近实在是太辛苦了！整天不见人影。",
+        "ja": "あー……お頭は最近、本当に忙しいな！　一日中姿を見せねえ！",
+        "ko": "크흠... 대당가가 너무 바빠서 큰일이야! 하루 종일 그림자도 안 보이고!"
+       }
+      },
+      {
+       "key": "dlg_c27m1_12_002",
+       "speaker": {
+        "en": "Lang Tou",
+        "zh-TW": "浪頭",
+        "zh-CN": "浪头",
+        "ja": "ラントウ",
+        "ko": "랑두"
+       },
+       "text": {
+        "en": "Chief's got no choice, bro. Ruan Yi's underlings are recruiting more to their side. Said they wanted revenge... That's some serious trouble on her hands.",
+        "zh-TW": "沒辦法，阮一的手下在招攬人手，說要報復咱們……她心煩啊。",
+        "zh-CN": "没办法，阮一的手下在招揽人手，说要报复咱们……她心里烦啊。",
+        "ja": "そうだな！　ルアンの手下が人を集めて、復讐するって言ってるらしいからよ……お頭も、気が重くなって当然だろ。",
+        "ko": "어쩔 수 없지, 원일 형님의 부하들이 우리한테 복수하겠다고 벼르고 있잖아. 대당가도 심란하겠지..."
+       }
+      },
+      {
+       "key": "dlg_c27m1_12_003",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "If only there was someone to keep her company and talk with her!",
+        "zh-TW": "要是有個人能陪大當家說說話就好了！",
+        "zh-CN": "要是有个人能陪大当家说说话就好了！",
+        "ja": "誰か……お頭の相談相手にでもなってくれたらいいのによ！",
+        "ko": "에휴... 누가 대당가랑 얘기라도 좀 나눠주면 참 좋을 텐데!"
+       }
+      },
+      {
+       "key": "dlg_c27m1_12_004",
+       "speaker": {
+        "en": "Lang Tou",
+        "zh-TW": "浪頭",
+        "zh-CN": "浪头",
+        "ja": "ラントウ",
+        "ko": "랑두"
+       },
+       "text": {
+        "en": "Yeah. If someone like that were around, Chief wouldn't be all alone on her own near the waterwheel!",
+        "zh-TW": "是啊，有這樣的人，大當家也不至於一個人孤零零待在水車邊了！",
+        "zh-CN": "是啊，有这样的人，大当家也不至于一个人孤零零待在水车边上了！",
+        "ja": "ほんとにな！　そうすれば、お頭もひとり寂しく水車にいるなんてことも、なくなるはずだぜ！",
+        "ko": "그러게 말이야! 그런 사람이 있으면, 대당가 혼자 물레방아 옆에서 외로워하진 않을 텐데!"
+       }
+      },
+      {
+       "key": "dlg_c27m1_12_005",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "(The waterwheel... Thanks.)",
+        "zh-TW": "（水車……謝了。）",
+        "zh-CN": "（水车……谢了。）",
+        "ja": "（水車か……助かったよ。）",
+        "ko": "(물레방아... 나중에 고맙다고 해야겠네.)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m1_13",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m1_13_1_001",
+         "text": {
+          "en": "Are you leaving Qingbo Stockade?",
+          "zh-TW": "你們要離開清波寨嗎？",
+          "zh-CN": "你们要离开清波寨吗？",
+          "ja": "君たちは清波砦を出るのかな。",
+          "ko": "청파채를 떠나시려는 건가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m1_13_001",
+       "speaker": {
+        "en": "Stockade Resident Packing Things Up{c27-Stockade Resident Packing Things Up}",
+        "zh-TW": "收拾東西的寨民{c27-收拾東西的寨民}",
+        "zh-CN": "收拾东西的寨民{c27-收拾东西的寨民}",
+        "ja": "物を片付ける砦の住民{c27-物を片付ける砦の住民}",
+        "ko": "물건을 정리하는 청파채 주민{c27 - 물건을 정리하는 청파채 주민}"
+       },
+       "text": {
+        "en": "Yeah. Why bother staying? Big Bro is dead. There's nothing to care about anymore.",
+        "zh-TW": "留著有什麼用呢，阮哥一死，人心都散了。",
+        "zh-CN": "留着有什么用呢，阮哥一死，人心都散了。",
+        "ja": "残っても仕方ない……ルアンの兄貴は死んだ。みんなの心もバラバラだ……",
+        "ko": "여기 남아서 뭘 할 수 있겠어, 원일 형님이 죽고... 사람들도 전부 예전 같지 않다고."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m1_13_2_001",
+         "text": {
+          "en": "Did you talk to the Chief about ... this?",
+          "zh-TW": "你們跟大當家……說過嗎？",
+          "zh-CN": "你们和大当家……说过吗？",
+          "ja": "大親分とは……話した？",
+          "ko": "대당가랑은... 이야기해 보셨나요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m1_13_002",
+       "speaker": {
+        "en": "Stockade Resident Packing Things Up{c27-Stockade Resident Packing Things Up}",
+        "zh-TW": "收拾東西的寨民{c27-收拾東西的寨民}",
+        "zh-CN": "收拾东西的寨民{c27-收拾东西的寨民}",
+        "ja": "物を片付ける砦の住民{c27-物を片付ける砦の住民}",
+        "ko": "물건을 정리하는 청파채 주민{c27 - 물건을 정리하는 청파채 주민}"
+       },
+       "text": {
+        "en": "Talk to the Chief? I can't just go up to her face and tell her we're leaving...",
+        "zh-TW": "這要走的事，我也不好跟大當家提啊……",
+        "zh-CN": "这要走的事，我也不好和大当家提啊……",
+        "ja": "出ていくなんて、お頭にはとても……",
+        "ko": "여길 나가겠다는 말을 어떻게 해..."
+       }
+      },
+      {
+       "key": "dlg_c27m1_13_003",
+       "speaker": {
+        "en": "Sad-Sounding Stockade Resident{c27-Sad-Sounding Stockade Resident}",
+        "zh-TW": "語氣憂傷的寨民{c27-語氣憂傷的寨民}",
+        "zh-CN": "语气忧伤的寨民{c27-语气忧伤的寨民}",
+        "ja": "口調が寂しげな砦の住民{c27-口調が寂しげな砦の住民}",
+        "ko": "슬픈 말투의 청파채 주민{c27 - 슬픈 말투의 청파채 주민}"
+       },
+       "text": {
+        "en": "Yeah... And we could hardly talk to her anyway. I barely see her taking any breaks recently.",
+        "zh-TW": "而且……想說也抓不到她啊，這幾天我就沒見她能坐下休息。",
+        "zh-CN": "而且……想说也抓不到她啊，这几天我就没见她能坐下歇会儿。",
+        "ja": "それに……話したくても無理なのよ。ここ数日、座って休んでいるところさえ見てないんだから。",
+        "ko": "애초에... 만날 수가 있어야지. 요 며칠은 앉아 있는 걸 본 적이 없어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m1_14",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m1_14_1_001",
+         "text": {
+          "en": "There are Stockaders who don't like the Chief?",
+          "zh-TW": "寨子裡有人不服大當家嗎？",
+          "zh-CN": "寨子里有人不服大当家吗？",
+          "ja": "砦の中に大親分に従わない人がいるってこと？",
+          "ko": "아직도 청파채에 대당가를 못 마땅해 하는 사람들이 있나요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m1_14_001",
+       "speaker": {
+        "en": "Somber-Looking Stockade Resident{c27-Somber-Looking Stockade Resident}",
+        "zh-TW": "臉色嚴肅的寨民{c27-臉色嚴肅的寨民}",
+        "zh-CN": "脸色严肃的寨民{c27-脸色严肃的寨民}",
+        "ja": "険しい顔つきの砦の住民{c27-険しい顔つきの砦の住民}",
+        "ko": "근엄한 표정의 청파채 주민{c27 - 근엄한 표정의 청파채 주민}"
+       },
+       "text": {
+        "en": "Yeah. These are hard times. Not only did they refuse to help, but they're also trying to mess things up.",
+        "zh-TW": "是啊，這節點上，他們不僅不幫忙，還會添亂。",
+        "zh-CN": "是啊，这节骨眼上，他们不仅不帮忙，还会添乱。",
+        "ja": "ああ。こんなに大変なときなのに、助けもせずに……面倒事ばかり増やす。",
+        "ko": "있지, 이렇게 위급한 순간에 도움이 되기는커녕 방해만 하는 녀석들이야."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m1_14_2_001",
+         "text": {
+          "en": "Okay. Does the Chief know about this?",
+          "zh-TW": "那……大當家知道嗎？",
+          "zh-CN": "那……大当家知道吗？",
+          "ja": "……大親分はそれを知っているのかな。",
+          "ko": "그럼... 대당가도 그런 사람들이 있다는 걸 알고 있나요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m1_14_002",
+       "speaker": {
+        "en": "Dejected Stockade Resident{c27-Dejected Stockade Resident}",
+        "zh-TW": "垂頭喪氣的寨民{c27-垂頭喪氣的寨民}",
+        "zh-CN": "垂头丧气的寨民{c27-垂头丧气的寨民}",
+        "ja": "しょんぼりした砦の住民{c27-しょんぼりした砦の住民}",
+        "ko": "풀이 죽은 청파채 주민{c27 - 풀이 죽은 청파채 주민}"
+       },
+       "text": {
+        "en": "Of course she does. Sometimes I see her all alone, head hung real low, looking sad and all.",
+        "zh-TW": "知道啊。有時我看大當家一個人，低著頭，蠻沮喪的。",
+        "zh-CN": "知道啊。有时我看大当家一个人，耷拉着头，挺沮丧的。",
+        "ja": "もちろんです。たまに、1人で落ち込んでうなだれている姿を見ます……",
+        "ko": "당연히 알지. 저번에 봤을 때, 혼자서 고개를 푹 숙이고 있던데... 얼마나 우울해 보이던지."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m1_14_3_001",
+         "text": {
+          "en": "Where did you last see her?",
+          "zh-TW": "你上次看見她是在哪裡？",
+          "zh-CN": "你上次看见她是在哪儿。",
+          "ja": "最後に見かけた場所を教えて。",
+          "ko": "마지막으로 본 게 어디였나요?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_c27m1_14_3_002",
+         "text": {
+          "en": "Where would she hang out if she wants to be alone?",
+          "zh-TW": "她一個人會去哪裡？",
+          "zh-CN": "她一个人会去哪儿？",
+          "ja": "1人で行く場所があるの？",
+          "ko": "혼자서 어디로 간 건가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m1_14_003",
+       "speaker": {
+        "en": "Dejected Stockade Resident{c27-Dejected Stockade Resident}",
+        "zh-TW": "垂頭喪氣的寨民{c27-垂頭喪氣的寨民}",
+        "zh-CN": "垂头丧气的寨民{c27-垂头丧气的寨民}",
+        "ja": "しょんぼりした砦の住民{c27-しょんぼりした砦の住民}",
+        "ko": "풀이 죽은 청파채 주민{c27 - 풀이 죽은 청파채 주민}"
+       },
+       "text": {
+        "en": "Well ... when she realized that I saw her, she no longer went there anymore. I don't know where she is.",
+        "zh-TW": "唉，她發現我看到她了，就沒再去那個地方了。現在我也不清楚。",
+        "zh-CN": "唉，她发现我看到她了，就没再去那个地方了。现在我也不清楚。",
+        "ja": "見られたと気づいたら、同じ場所には行かなくなってしまうんです。だから、今はそこには……",
+        "ko": "아... 그게, 내가 쳐다보는 걸 알고는 다른 데로 가 버렸어. 그래서 지금은 나도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m1_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m1_2_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "BAS — TARD!",
+        "zh-TW": "混——蛋！",
+        "zh-CN": "混——蛋！",
+        "ja": "クソ野郎ッーーー！！！",
+        "ko": "이 바보야!"
+       }
+      },
+      {
+       "key": "radio_c27m1_2_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "(Was that Tangtang?)",
+        "zh-TW": "（湯湯的聲音？）",
+        "zh-CN": "（汤汤的声音？）",
+        "ja": "（タンタンの声……？）",
+        "ko": "(이건 탕탕의 목소리잖아?)"
+       }
+      },
+      {
+       "key": "radio_c27m1_2_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "BLOODY — BLIGHTED — BASTARD!",
+        "zh-TW": "殺——千——刀——的——混——蛋！",
+        "zh-CN": "杀——千——刀——的——混——蛋！",
+        "ja": "何回殴っても殴りたりねーよ……バカアホクソ野郎ーーー！！！",
+        "ko": "바보 멍청아!"
+       }
+      },
+      {
+       "key": "radio_c27m1_2_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "YOU — THRICE — FRIED — BLOODY — BLIGHTED — BASTARD!",
+        "zh-TW": "丟——油——鍋——裡——滾——三——遍——的——混——蛋！",
+        "zh-CN": "扔——油——锅——里——滚——三——遍——的——混——蛋！",
+        "ja": "油の中に突っ込んで燃やしてやる……バカアホクソマヌケ野郎ーーー！！！",
+        "ko": "끓는 기름에 확 데어 버려라!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m1_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m1_3_001",
+       "speaker": {
+        "en": "Suspicious-Looking Stockade Resident{c27-Suspicious-Looking Stockade Resident}",
+        "zh-TW": "神色有異的寨民{c27-神色有異的寨民}",
+        "zh-CN": "神色有异的寨民{c27-神色有异的寨民}",
+        "ja": "様子がおかしい砦の住民{c27-様子がおかしい砦の住人}",
+        "ko": "수상한 표정의 청파채 주민{c27 - 수상한 표정의 청파채 주민}"
+       },
+       "text": {
+        "en": "Job's done. Gotta carry this to Wuling...",
+        "zh-TW": "東西做好了，就等著往武陵運了……",
+        "zh-CN": "东西做好了，就等着往武陵运了……",
+        "ja": "モノは完成した。あとは武陵に運ぶだけ……",
+        "ko": "물건은 문제 없겠네... 자, 이제 이걸 어떻게 무릉으로 옮기느냐인데..."
+       }
+      },
+      {
+       "key": "radio_c27m1_3_002",
+       "speaker": {
+        "en": "Cautious Stockade Resident{c27-Cautious Stockade Resident}",
+        "zh-TW": "小心謹慎的寨民{c27-小心謹慎的寨民}",
+        "zh-CN": "小心谨慎的寨民{c27-小心谨慎的寨民}",
+        "ja": "用心深い砦の住民{c27-用心深い砦の住民}",
+        "ko": "조심스러운 청파채 주민{c27 - 조심스러운 청파채 주민}"
+       },
+       "text": {
+        "en": "Shhh! Keep it down. There are people nearby.",
+        "zh-TW": "噓，先別說，附近有人。",
+        "zh-CN": "嘘，先别说，附近有人。",
+        "ja": "しっ……静かに。近くに人がいる。",
+        "ko": "쉿, 근처에 사람이 있어."
+       }
+      },
+      {
+       "key": "radio_c27m1_3_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "(These people look suspicious. I should find a hiding spot and listen in.)",
+        "zh-TW": "（這幾個人不對勁……躲起來聽聽。）",
+        "zh-CN": "（这几人不对劲……躲起来听听。）",
+        "ja": "（この人たち、怪しい……隠れて話を聞いてみよう。）",
+        "ko": "(이 사람들, 뭔가 수상해... 숨어서 대화를 들어봐야겠어.)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m1_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m1_4_001",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "AHEM... Our Chief is so busy. People keep looking around for her. Lucky for us we know where she is!",
+        "zh-TW": "咳咳……大當家太忙了，難找啊。還好我們知道在哪裡！",
+        "zh-CN": "咳咳……大当家太忙了，难找啊。还好我们知道在哪里！",
+        "ja": "――お頭、忙しすぎて全然会えねえなあ。でも、どこにいるか俺たちは知ってるけどよ！",
+        "ko": "크흠... 요즘 대당가가 그렇게 바쁘다며? 얼굴 한번 보기 어렵네. 그래도 우리는 대당가가 어디 있는지 알고 있어서 다행이야."
+       }
+      },
+      {
+       "key": "radio_c27m1_4_002",
+       "speaker": {
+        "en": "Lang Tou",
+        "zh-TW": "浪頭",
+        "zh-CN": "浪头",
+        "ja": "ラントウ",
+        "ko": "랑두"
+       },
+       "text": {
+        "en": "Oh yeah! The real bros know where she is.",
+        "zh-TW": "對，兄弟們知道！",
+        "zh-CN": "对，哥几个知道！",
+        "ja": "ああ、俺たちみんな知ってるぜ！",
+        "ko": "그래, 맞아. 우린 다 알지!"
+       }
+      },
+      {
+       "key": "radio_c27m1_4_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "(I think I'm starting to accidentally overhear certain things...)",
+        "zh-TW": "（自己聽到了，就是另一回事……）",
+        "zh-CN": "（自己听到了，就是另一回事……）",
+        "ja": "（勝手に聞いたなら、それは別の話……）",
+        "ko": "(아... 얘기를 엿듣는다는 건 또 다른 얘기라는 게 바로 이 뜻인가...)"
+       }
+      },
+      {
+       "key": "radio_c27m1_4_004",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "(Better find a hiding spot and listen in.)",
+        "zh-TW": "（躲起來聽聽。）",
+        "zh-CN": "（躲起来听听。）",
+        "ja": "（こっそり隠れて聞こう。）",
+        "ko": "(들어봐야겠어.)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m1_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m1_5_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "(I wonder how Tangtang is doing...)",
+        "zh-TW": "（不知道湯湯怎麼樣了……）",
+        "zh-CN": "（不知道汤汤怎么样了……）",
+        "ja": "（タンタン、大丈夫かな……）",
+        "ko": "탕탕... 이젠 좀 괜찮을까?"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_c27m1_7",
+  "dlg_c27m1_9"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/c27m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/c27m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

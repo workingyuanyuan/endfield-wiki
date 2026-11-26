@@ -424,12 +424,12 @@ for (const { id } of pages.filter((p) => /^(?:[a-z-]+\/)?story\/(?!index$)[^/]+$
 //     and every speaker, line and option of the dialogues and radio in records/missions/
 //     appear unchanged in the page's text.
 const missionTexts = (rec, lang) => {
-	const out = [rec.name[lang], rec.description[lang]];
+	const out = [rec.name[lang], rec.description?.[lang]];
 	const walk = (items) =>
 		items.forEach((it) => {
 			if (it.option) it.option.forEach((o) => (out.push(o.text[lang], o.male?.[lang]), walk(o.lines)));
 			else if (it.branch) it.branch.forEach(walk);
-			else out.push(it.speaker[lang], it.text[lang], it.male?.[lang]);
+			else out.push(it.speaker?.[lang], it.title?.[lang], it.text[lang], it.male?.[lang]);
 		});
 	for (const s of rec.steps) {
 		out.push(...s.objectives.map((o) => o[lang]));
@@ -438,7 +438,7 @@ const missionTexts = (rec, lang) => {
 	for (const g of rec.other) g.items.forEach((d) => walk(d.lines));
 	return out.filter(Boolean);
 };
-for (const { id } of pages.filter((p) => /^missions\/(?!index$)[^/]+$/.test(bareId(p.id)))) {
+for (const { id } of pages.filter((p) => /^missions\/(?!index$|prologue$|chapter-\d+$)[^/]+$/.test(bareId(p.id)))) {
 	await closeWindows();
 	const mid = bareId(id).slice('missions/'.length);
 	const rec = JSON.parse(readFileSync(new URL(`../records/missions/${mid}.json`, import.meta.url), 'utf8'));

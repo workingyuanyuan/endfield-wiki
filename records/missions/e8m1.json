@@ -1,0 +1,1820 @@
+{
+ "id": "e8m1",
+ "name": {
+  "en": "Like Fire and Ice",
+  "zh-TW": "水火不容",
+  "zh-CN": "水火不容",
+  "ja": "水と油",
+  "ko": "물과 불은 함께할 수 없다"
+ },
+ "description": {
+  "en": "Go to the Marker Stone Flats and verify the situation with Mi Fu.",
+  "zh-TW": "前往界石坪，向弭弗確認目前的情況。",
+  "zh-CN": "前往界石坪，向弭弗确认目前的情况。",
+  "ja": "界石広場に向かい、ミ・フに現在の状況を確認しよう。",
+  "ko": "경계석 평원으로 이동하여 미브에게 현재 상황을 확인한다."
+ },
+ "parts": [
+  "e8m1"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 8,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Tales of Old",
+   "zh-TW": "舊話",
+   "zh-CN": "旧话",
+   "ja": "昔話",
+   "ko": "과거의 이야기"
+  }
+ },
+ "prev": {
+  "id": "c27m5",
+  "name": {
+   "en": "'Twas One River That Gave Us Drink",
+   "zh-TW": "共飲一江水",
+   "zh-CN": "共饮一江水",
+   "ja": "山川同天",
+   "ko": "같은 강물을 마시며"
+  }
+ },
+ "next": {
+  "id": "e8m2",
+  "name": {
+   "en": "A Lethal Invitation",
+   "zh-TW": "致命邀約",
+   "zh-CN": "致命邀约",
+   "ja": "死地への誘い",
+   "ko": "치명적인 초대"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e8m1_q#0d7"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Marker Stone Flats and find Mi Fu",
+     "zh-TW": "前往界石坪尋找弭弗",
+     "zh-CN": "前往界石坪寻找弭弗",
+     "ja": "界石広場に行ってミ・フを探す",
+     "ko": "경계석 평원으로 이동하여 미브를 찾기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m1_17",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m1_17_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Endmin, Wuling sent us a message. They're initiating a targeted search for Nefarith and Ardashir.",
+          "zh-TW": "管理員，武陵傳來訊息，他們打算對聶菲斯和阿達希爾展開針對性搜捕。",
+          "zh-CN": "管理员，武陵发来了消息，他们打算对聂菲斯和阿达希尔展开针对性搜捕。",
+          "ja": "管理人、武陵から連絡がありました。ネファリスとアルダシルの捜索を強化するとのことです。",
+          "ko": "관리자, 무릉에서 연락이 왔어. 네파리스랑 아다시르에 대한 수색을 시작하려는 것 같아."
+         }
+        },
+        {
+         "key": "radio_e8m1_17_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Mi Fu is the one in charge, right?",
+          "zh-TW": "是弭弗姐負責指揮吧？",
+          "zh-CN": "是弭弗姐负责指挥吧？",
+          "ja": "指揮、ミフさんかな。",
+          "ko": "이번 작전은 미브 언니가 지휘하는 거야?"
+         }
+        },
+        {
+         "key": "radio_e8m1_17_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Yes. Let's meet her at the Marker Stone Flats and verify the situation.",
+          "zh-TW": "嗯，去找她確認情況吧。集合地點應該在界石坪。",
+          "zh-CN": "嗯，去找她确认情况吧。集合地点应该在界石坪。",
+          "ja": "ええ。界石広場にいるそうよ。話を聞きに行きましょう。",
+          "ko": "응, 미브 씨한테 가서 상황을 한번 알아보자. 지금 경계석 평원에 계실 거야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Main Pillar Office",
+     "zh-TW": "前往總樁辦公室",
+     "zh-CN": "前往总桩办公室",
+     "ja": "総杭執務室に向かう",
+     "ko": "주 기둥 사무실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m1_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Lingshui Way and enter the Marker Stone area",
+     "zh-TW": "前往陵水道，進入首墩區域",
+     "zh-CN": "前往陵水道，进入首墩区域",
+     "ja": "陵水道に行って首礎区域に入る",
+     "ko": "능수길로 이동하여, 수돈 구역으로 진입하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e8m1_4",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e8m1_4_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Endmin, this is the Marker Stone area.",
+          "zh-TW": "管理員，前面就是首墩區域了。",
+          "zh-CN": "管理员，前面就是首墩区域了。",
+          "ja": "管理人、もうすぐ首礎だよ。",
+          "ko": "관리자, 저 앞이 수돈 구역이야."
+         }
+        },
+        {
+         "key": "dlg_e8m1_4_016",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "The very beginning of the Xiranite Dam. The structure then extends downwards along the rift to mend the gaping wound of the land...",
+          "zh-TW": "就是從這裡開始，息壤堰沿著裂隙的方向延伸下去，縫補大地的創口……",
+          "zh-CN": "就是从这里开始，息壤堰沿着裂隙的方向延伸下去，缝补大地的创口……",
+          "ja": "息壌堰が裂け目に向かって延び、大地の傷跡を縫い合わせているような……",
+          "ko": "여기서부터 식양언이 균열 방향으로 뻗어나가면서 대지의 상처를 꿰매고 있네..."
+         }
+        },
+        {
+         "key": "dlg_e8m1_4_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Hmm. Didn't they say she was gonna meet up with us?",
+          "zh-TW": "嗯……不是說她會來接應我們嗎？",
+          "zh-CN": "唔，不是说她会来接应我们吗？",
+          "ja": "あれ、ここで待ってるはずじゃ……",
+          "ko": "음... 분명 여기서 기다리고 있다고 했었는데..."
+         }
+        },
+        {
+         "key": "dlg_e8m1_4_006",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "She's the type of person who'd arrive hours ahead of time and wait... Or maybe it's not her after all.",
+          "zh-TW": "她是那種會提前幾個小時就在這裡等著的性格才對……難道真不是她？",
+          "zh-CN": "她是那种会提前几个小时就在这里等着的性格才对……难道真不是她？",
+          "ja": "約束より何時間も早く来るタイプのはずだから……やっぱ、人違いかなあ。",
+          "ko": "걔 성격이라면 몇 시간 전부터 기다리고 있어야 정상인데... 정말 내가 아는 그 사람이 아닌 건가?"
+         }
+        },
+        {
+         "key": "dlg_e8m1_4_017",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Chen, what are you mumbling about?",
+          "zh-TW": "陳，你在說什麼呢？",
+          "zh-CN": "陈，你嘀咕什么呢？",
+          "ja": "チェン、どうしたの？",
+          "ko": "천우야, 방금 뭐라고 했어?"
+         }
+        },
+        {
+         "key": "dlg_e8m1_4_014",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "...Welp. Not my problem!",
+          "zh-TW": "……不管了！",
+          "zh-CN": "……不管了！",
+          "ja": "……うーん、まあ、いっか！",
+          "ko": "...에이, 됐어!"
+         }
+        },
+        {
+         "key": "dlg_e8m1_4_015",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I know the way. Let's just head in already!",
+          "zh-TW": "我認識路，先進去再說！",
+          "zh-CN": "我认识路，先进去再说！",
+          "ja": "あたし、道わかるしさ。先に進もうよ。",
+          "ko": "길은 내가 아니까, 일단 우리끼리 들어가자!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Marker Stone area",
+     "zh-TW": "進入首墩區域",
+     "zh-CN": "进入首墩区域",
+     "ja": "首礎区域に入る",
+     "ko": "수돈 구역으로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m1_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Keep going towards the Marker Stone area",
+     "zh-TW": "繼續向首墩區域前進",
+     "zh-CN": "继续向首墩区域前进",
+     "ja": "さらに首礎区域へ進む",
+     "ko": "계속해서 수돈 구역으로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m1_q#1d5"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica and Chen",
+     "zh-TW": "與佩麗卡、陳千語交談",
+     "zh-CN": "与佩丽卡和陈千语交谈",
+     "ja": "ペリカ、チェン・センユーと話す",
+     "ko": "펠리카 및 진천우와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e8m1_2",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e8m1_2_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "We're finally going to face Ardashir.",
+          "zh-TW": "我們終於要面對阿達希爾了。",
+          "zh-CN": "我们终于要直面阿达希尔了。",
+          "ja": "いよいよ、アルダシルと正面から向き合うことになりますね。",
+          "ko": "드디어 아다시르와 정면으로 맞붙게 되겠네."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e8m1_2_1_001",
+           "text": {
+            "en": "If only we had more intel.",
+            "zh-TW": "如果有更多情報就好了。",
+            "zh-CN": "如果有更多情报就好了。",
+            "ja": "もっと情報があればいいんだけど。",
+            "ko": "정보가 더 있었으면 좋았을 텐데."
+           },
+           "lines": [
+            {
+             "key": "dlg_e8m1_2_002",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "True. But even with Endfield's clearance levels provided by the Band Accord, we've still found nothing on him...",
+              "zh-TW": "是啊。但是以終末地在《環帶公約》內的權限，都找不到關於他的線索……",
+              "zh-CN": "是啊。但以终末地在《环带公约》内的权限，都找不到关于他的线索……",
+              "ja": "そうですね……ただ、「文明地帯協定」の権限を使っても、何の情報も掴めませんでした。",
+              "ko": "응... 근데 엔드필드의 <밴드 협약> 내 권한으로도 아무런 정보를 찾을 수가 없었어..."
+             }
+            },
+            {
+             "key": "dlg_e8m1_2_003",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Perhaps he only appeared recently, just like Nefarith.",
+              "zh-TW": "也許，他是近幾年才出現的危險分子，和聶菲斯一樣。",
+              "zh-CN": "也许，他是近些年才出现的危险分子，和聂菲斯一样。",
+              "ja": "ネファリスのように、突如現れた危険分子という可能性もありますが……",
+              "ko": "어쩌면, 네파리스처럼 최근에 나타난 인물일지도 몰라."
+             }
+            },
+            {
+             "key": "dlg_e8m1_2_008",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Or maybe he's been lurking for ages... And has been around longer than the Civilization Band itself.",
+              "zh-TW": "又或者，他是蟄伏已久的敵人……久到比文明環帶本身還要古老。",
+              "zh-CN": "又或者，他是蛰伏已久的敌人……久到比文明环带本身还要古老。",
+              "ja": "もしかすると、ずっと息を潜めて機会を待ち続けていたのかもしれません……或いは、文明地帯ができるよりも前から……",
+              "ko": "아니면, 아주 오래전부터 존재했지만 모습을 드러내지 않았던 존재... 문명 밴드보다도 더 오래된 존재일 수도 있고."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e8m1_2_1_002",
+           "text": {
+            "en": "Is there a link between Ardashir and Nefarith?",
+            "zh-TW": "你覺得阿達希爾和聶菲斯有什麼關聯？",
+            "zh-CN": "你觉得阿达希尔和聂菲斯有什么关联？",
+            "ja": "アルダシルとネファリスの関係が気になる。",
+            "ko": "아다시르와 네파리스는 무슨 관계일까?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e8m1_2_004",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "It's hard to say. But for now, there is no question that they are allies and have their gaze set upon the Very Large Rift.",
+              "zh-TW": "不好說，至少目前，他們毫無疑問聯手了，都覬覦著甚大裂隙。",
+              "zh-CN": "不好说，至少目前，他们毫无疑问联手了，都觊觎着甚大裂隙。",
+              "ja": "正確なことはわかりませんが……2人が手を組んで、巨大な裂け目を狙っていることは事実です。",
+              "ko": "잘 모르겠어, 지금 확실한 건... 그 둘이 손을 잡았다는 것과 대균열을 노리고 있다는 사실이야."
+             }
+            },
+            {
+             "key": "dlg_e8m1_2_009",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "And this is what truly confounds me ... their obsession with the Ætherside.",
+              "zh-TW": "不過我真正疑惑的……是他們對超域的執著。",
+              "zh-CN": "不过我真正疑惑的……是他们对超域的执着。",
+              "ja": "ただ、なぜあそこまで超域に固執するのかということは、少し気になっていて……",
+              "ko": "그리고 무엇보다도... 그 둘은 너무 초자연에 집착하고 있어, 이상할 정도로."
+             }
+            },
+            {
+             "key": "dlg_e8m1_2_011",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "The fact that they have means of manipulating Æther is very disturbing as well.",
+              "zh-TW": "而且他們能藉助一些手段利用超域，這點令人很不安。",
+              "zh-CN": "而且他们能借助一些手段利用超域，这点令人很不安。",
+              "ja": "それに、超域を利用できるとなれば、決して楽観視できる状況ではありませんから……",
+              "ko": "게다가 초자연을 사용하는 방법을 알고 있다는 게, 너무 불안해."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e8m1_2_1_003",
+           "text": {
+            "en": "Are you worried about me?",
+            "zh-TW": "你還在擔心我？",
+            "zh-CN": "你还在担心我？",
+            "ja": "まだ、心配してくれているのかな。",
+            "ko": "아직도 내가 걱정 돼?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e8m1_2_006",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "I am. When facing Nefarith ... you forcibly used your powers that weren't fully recovered.",
+              "zh-TW": "嗯，在面對聶菲斯的時候……你強行驅使了自己尚未恢復的力量。",
+              "zh-CN": "嗯，在面对聂菲斯的时候……你强行驱使了自己尚未恢复的力量。",
+              "ja": "はい……ネファリスとの戦いでも、あなたは回復していない身体で、限界まで力を使って……",
+              "ko": "응, 네파리스를 상대했을 때... 넌 아직 회복되지도 않은 힘을 무리하게 사용했어."
+             }
+            },
+            {
+             "key": "dlg_e8m1_2_007",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Thankfully the suppressor restrained you. Otherwise, you ... it was likely that you might have gone down with her.",
+              "zh-TW": "要不是抑制器限制了你，你很可能……很可能會和她同歸於盡。",
+              "zh-CN": "要不是抑制器限制了你，你很可能……很可能会和她同归于尽。",
+              "ja": "もしリミッターがなかったら……あなたもきっと、ネファリスと一緒に……",
+              "ko": "만약 억제기가 없었다면, 넌... 네파리스랑 같이 소멸해 버렸을지도 몰라."
+             }
+            },
+            {
+             "key": "dlg_e8m1_2_010",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "This definitely isn't what Endfield wants ... and I really hope you can avoid these risks moving forward, Endmin.",
+              "zh-TW": "這不是終末地想要的結果……我也不希望你繼續鋌而走險，管理員。",
+              "zh-CN": "这不是终末地想要的结果……我也不希望你继续铤而走险，管理员。",
+              "ja": "それは、エンドフィールドの望む未来ではありません。私も、あなたがあんな無茶をする姿は、もう見たくないのです……",
+              "ko": "이건 엔드필드가 바라는 결말이 아니야... 나도 네가 또다시 이런 위험에 빠지지 않았으면 좋겠어, 관리자."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e8m1_2_1_004",
+           "text": {
+            "en": "The decision has been made. Let's go.",
+            "zh-TW": "事已至此，出發吧。",
+            "zh-CN": "事已至此，出发吧。",
+            "ja": "ここまで来たんだ……行こう。",
+            "ko": "이제 출발하자."
+           },
+           "lines": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e8m1_3",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e8m1_3_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Endmin. Ready to move...?",
+          "zh-TW": "管理員，要行動了嗎……？",
+          "zh-CN": "管理员，要行动了吗……？",
+          "ja": "管理人、もう行くの……？",
+          "ko": "관리자, 이제 가려고...?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e8m1_3_1_001",
+           "text": {
+            "en": "You're not excited about Zhuang's special task leader.",
+            "zh-TW": "莊天師說起那個隊長時，你有點不太對勁。",
+            "zh-CN": "庄天师说起那个队长时，你有些不太对劲。",
+            "ja": "「隊長」の話が出たとき、少し様子が変だった。",
+            "ko": "장 천사님이 아까 그 대장이라는 사람을 언급했을 때, 너 뭔가 이상했었어."
+           },
+           "lines": [
+            {
+             "key": "dlg_e8m1_3_010",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Of ... of course I am! Haha...",
+              "zh-TW": "哪、哪有，哈哈……",
+              "zh-CN": "哪、哪有，哈哈……",
+              "ja": "あ、えっ……と、そんなことない！　へへっ……",
+              "ko": "무, 무슨 소리야... 하하..."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e8m1_3_1_002",
+           "text": {
+            "en": "Guess you're not friends with that task leader.",
+            "zh-TW": "你和那個人有過節？",
+            "zh-CN": "你和那个人有过节？",
+            "ja": "昔、何かあったの？",
+            "ko": "그 사람이랑 무슨 일이라도 있었어?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e8m1_3_011",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Not friends? That's not true... It's just ... well... Maybe I was thinking about someone else!",
+              "zh-TW": "過節？那倒是算不上……就是……哎呀，說不定我認錯了人呢！",
+              "zh-CN": "过节？那倒算不上……就是……哎呀，说不定我认错了人呢！",
+              "ja": "えーっと、全然！　別に、そんなんじゃないって……ちょっと勘違いしちゃったかも！",
+              "ko": "일, 일은 무슨... 그런 건 아니고... 에이, 어쩌면 내가 아는 그 사람이 아닐 수도 있어!"
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "key": "dlg_e8m1_3_005",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Anyways, it's just that, uh, I think I might know them. That's all!",
+          "zh-TW": "總而言之，或許，大概，我和那個人認識，只是這樣而已！",
+          "zh-CN": "总而言之，或许，大概，我和那个人认识，只是这样而已！",
+          "ja": "とにかく、もしかしたら知ってる人かもって……それだけ！",
+          "ko": "어쨌든, 그러니까... 어쩌면 그 사람이랑 그냥 쪼오금 아는 사이일지도 모른다고나 할까?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e8m1_3_2_001",
+           "text": {
+            "en": "Might know that person? That's all?",
+            "zh-TW": "真的只是認識嗎……",
+            "zh-CN": "真的只是认识吗……",
+            "ja": "本当にそれだけ？",
+            "ko": "진짜 단순히 아는 사이라..."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e8m1_3_2_002",
+           "text": {
+            "en": "Heard you were part of the YSTF...",
+            "zh-TW": "你之前也是應龍特勤隊的……",
+            "zh-CN": "你之前也是应龙特勤队的……",
+            "ja": "君も応龍特殊部隊にいたはずだ……",
+            "ko": "너도 전에 응룡 특수부대에 있었지?"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e8m1_3_007",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I guess we'll know when we meet! Aiyo, things will always straighten themselves out.",
+          "zh-TW": "見面了就知道了！哎呀，船到橋頭自然直嘛！",
+          "zh-CN": "见面了就知道了！哎呀，船到桥头自然直嘛！",
+          "ja": "もうさ、会えばわかるんだし！　うんうん、そうだって！",
+          "ko": "만나보면 알겠지! 하하, 뭐든 때가 되면 다 잘 풀리게 되는 법이니까!"
+         }
+        },
+        {
+         "key": "dlg_e8m1_3_009",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Let's just set off already! Our mission won't wait!",
+          "zh-TW": "趕快出發吧，任務緊急！",
+          "zh-CN": "赶紧出发吧，任务紧要！",
+          "ja": "ほらほら、早く行こ！　任務だよ！",
+          "ko": "얼른 출발하는 게 좋겠어, 임무가 급하잖아? 출발, 출발!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#5d5"
+   ],
+   "objectives": [
+    {
+     "en": "Find another path to enter the Marker Stone area",
+     "zh-TW": "尋找新路線，進入首墩區域",
+     "zh-CN": "寻找新路线，进入首墩区域",
+     "ja": "新しいルートを探して首礎区域に入る",
+     "ko": "새로운 길을 찾아서 수돈 구역으로 진입하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m1_4",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m1_4_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Aggeloi! I knew it!",
+          "zh-TW": "果然有天使！",
+          "zh-CN": "果然有天使！",
+          "ja": "やっぱり、アンゲロスだ！",
+          "ko": "역시 아겔로스가 있었네!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m1_5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m1_5_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "The reservoir station over there has an inspection elevator.",
+          "zh-TW": "前面的蓄水站有檢修使用的電梯。",
+          "zh-CN": "前面的蓄水站有检修使用的电梯。",
+          "ja": "あの貯水施設に、点検用のリフトがあるよ！",
+          "ko": "앞쪽 저수 시설에 정비용 엘리베이터가 있어."
+         }
+        },
+        {
+         "key": "radio_e8m1_5_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "We can take it to head up directly!",
+          "zh-TW": "靠它就能直接上去！",
+          "zh-CN": "靠它就能直接上去！",
+          "ja": "それで、一気に上まで行けるはず！",
+          "ko": "그걸 타면 바로 올라갈 수 있을 거야!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#6d5"
+   ],
+   "objectives": [
+    {
+     "en": "Take the elevator",
+     "zh-TW": "乘坐電梯",
+     "zh-CN": "乘坐电梯",
+     "ja": "リフトに乗る",
+     "ko": "엘리베이터에 탑승하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m1_6",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m1_6_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "The Marker Stone itself is the biggest, most powerful Tianshi Pillar...",
+          "zh-TW": "首墩本身就是最大、最強力的一座天師樁……",
+          "zh-CN": "首墩本身就是最大、最强力的一座天师桩……",
+          "ja": "首礎ってさ、一番大きくて、一番強い天師杭なんだよ。",
+          "ko": "사실... 수돈 자체가 가장 크고 강력한 천사장이야..."
+         }
+        },
+        {
+         "key": "radio_e8m1_6_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "It can totally stop the Blight Tide on its own.",
+          "zh-TW": "就算它獨立在陣列外，抵擋侵蝕潮也不在話下。",
+          "zh-CN": "就算它独立在阵列外，抵挡侵蚀潮也不在话下。",
+          "ja": "だから陣から離れてても、侵蝕潮くらい防いじゃうんだけど……",
+          "ko": "배열 밖에 혼자 있어도 침식 조류를 막아낼 수 있는 정도지."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m1_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Watchtower Reservoir Station",
+     "zh-TW": "進入望樓蓄水站",
+     "zh-CN": "进入望楼蓄水站",
+     "ja": "貯水施設に入る",
+     "ko": "망루 저수 시설에 들어가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m1_8",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m1_8_005",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Why are there so many Aggeloi here...?",
+          "zh-TW": "這裡怎麼會有這麼多天使……",
+          "zh-CN": "这里怎么会有这么多天使……",
+          "ja": "なんでこんなアンゲロスいるんだろ……",
+          "ko": "왜 여기에 아겔로스가 이렇게 많은 거지..."
+         }
+        },
+        {
+         "key": "radio_e8m1_8_006",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Is Ardashir behind this, too?",
+          "zh-TW": "難道也和阿達希爾有關？",
+          "zh-CN": "难道也和阿达希尔有关？",
+          "ja": "これも、アルダシルがやったのかな……",
+          "ko": "이것도 아다시르랑 관련이 있는 걸까?"
+         }
+        },
+        {
+         "key": "radio_e8m1_8_008",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Let's find out ASAP.",
+          "zh-TW": "儘快確認情況吧。",
+          "zh-CN": "尽快确认情况吧。",
+          "ja": "早く現状を確認しないと。",
+          "ko": "무슨 상황인지 빨리 확인해 봐야겠어."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#8d5"
+   ],
+   "objectives": [
+    {
+     "en": "Go through the Watchtower Reservoir Station",
+     "zh-TW": "穿過望樓蓄水站，繼續前進",
+     "zh-CN": "穿过望楼蓄水站，继续前进",
+     "ja": "貯水施設を抜けて先へ進む",
+     "ko": "망루 저수 시설을 통과하여 계속 앞으로 가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m1_7",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m1_7_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Opening this door isn't too tough.",
+          "zh-TW": "這扇門不難打開。",
+          "zh-CN": "这扇门不难打开。",
+          "ja": "このゲート、開けられそうだね。",
+          "ko": "이 문은 쉽게 열 수 있을 것 같아."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Open the door of the Watchtower Reservoir Station",
+     "zh-TW": "開啟望樓蓄水站的門",
+     "zh-CN": "开启望楼蓄水站的门",
+     "ja": "貯水施設のゲートを開ける",
+     "ko": "망루 저수 시설의 문을 열기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m1_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Go through the Watchtower Reservoir Station",
+     "zh-TW": "穿過望樓蓄水站，繼續前進",
+     "zh-CN": "穿过望楼蓄水站，继续前进",
+     "ja": "貯水施設を抜けて先へ進む",
+     "ko": "망루 저수 시설을 통과하여 계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m1_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way to lower the water level",
+     "zh-TW": "尋找降低水位的辦法",
+     "zh-CN": "寻找降低水位的办法",
+     "ja": "水位を下げる方法を探す",
+     "ko": "물 높이를 낮추는 방법을 찾기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m1_11",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m1_11_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "The mechanism is here!",
+          "zh-TW": "機關就在這裡！",
+          "zh-CN": "机关就在这儿！",
+          "ja": "あった！　これだ！",
+          "ko": "여기 장치가 있어!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Use the mechanism to lower the water level",
+     "zh-TW": "使用機關降低水位",
+     "zh-CN": "使用机关降低水位",
+     "ja": "仕掛けを操作して水位を下げる",
+     "ko": "장치를 이용하여 물 높이를 낮추기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m1_q#13",
+    "e8m1_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Leave the watchtower reservoir station",
+     "zh-TW": "離開望樓蓄水站",
+     "zh-CN": "离开望楼蓄水站",
+     "ja": "貯水施設を離れる",
+     "ko": "망루 저수 시설을 떠나기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m1_15",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m1_15_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "We can help!",
+          "zh-TW": "我們來幫你！",
+          "zh-CN": "我们来帮你！",
+          "ja": "助けにきたよ！",
+          "ko": "저희가 지원할게요!"
+         }
+        },
+        {
+         "key": "radio_e8m1_15_006",
+         "speaker": {
+          "en": "Furious Tianshi {Xi Mo}",
+          "zh-TW": "憤怒的天師{奚墨}",
+          "zh-CN": "愤怒的天师{奚墨}",
+          "ja": "激怒している天師{シ・モウ}",
+          "ko": "분노한 천사{해묵}"
+         },
+         "text": {
+          "en": "It's hiding again! Look around!",
+          "zh-TW": "那東西又躲起來了，小心！",
+          "zh-CN": "那东西又躲起来了，当心！",
+          "ja": "また消えやがった。気を付けろ！",
+          "ko": "그 녀석이 또 어디론가 숨었어, 조심해!"
+         }
+        },
+        {
+         "key": "radio_e8m1_15_007",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "That ... is not an Aggelos.",
+          "zh-TW": "那……不是天使。",
+          "zh-CN": "那……不是天使。",
+          "ja": "あれは……アンゲロスではないようですね。",
+          "ko": "방금 그건... 아겔로스가 아니야."
+         }
+        },
+        {
+         "key": "radio_e8m1_15_008",
+         "speaker": {
+          "en": "Furious Tianshi {Xi Mo}",
+          "zh-TW": "憤怒的天師{奚墨}",
+          "zh-CN": "愤怒的天师{奚墨}",
+          "ja": "激怒している天師{シ・モウ}",
+          "ko": "분노한 천사{해묵}"
+         },
+         "text": {
+          "en": "I don't care what it is, as long as it's dead!",
+          "zh-TW": "管牠是什麼，滅了再說！",
+          "zh-CN": "管它是什么，灭了再说！",
+          "ja": "そんな話はあとだ。まずはこいつらを始末する！",
+          "ko": "저 녀석이 뭐든 알 바 아니야, 없애버리면 그만이니까!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m1_q#15",
+    "e8m1_q#15d5"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the enemy",
+     "zh-TW": "擊敗敵人",
+     "zh-CN": "击败敌人",
+     "ja": "敵を倒す",
+     "ko": "적을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m1_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Arcane to the Security Section",
+     "zh-TW": "跟隨訣，前往保衛科",
+     "zh-CN": "跟随诀，前往保卫科",
+     "ja": "オクギについて行き警備課に向かう",
+     "ko": "결을 따라 방위과로 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e8m1_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e8m1_5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This material ... Precipitation Acid?",
+        "zh-TW": "這是……沉積酸？",
+        "zh-CN": "这是……沉积酸？",
+        "ja": "これは……沈殿酸？",
+        "ko": "이건... 산성 침적물?"
+       }
+      },
+      {
+       "key": "dlg_e8m1_5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Precipitation acid pools... This place was once stacked with Aggeloid remains.",
+        "zh-TW": "能出現沉積酸池，就意味著這裡曾堆積了大量的天使殘骸。",
+        "zh-CN": "能出现沉积酸池，就意味着这里曾堆积了大量的天使残骸。",
+        "ja": "沈殿酸が存在するということは、ここにはアンゲロスの残骸が大量にあったということ……",
+        "ko": "산성 침적물이 쌓인 웅덩이가 있다는 건... 여기에 수많은 아겔로스의 잔해가 쌓여있었다는 뜻이겠지."
+       }
+      },
+      {
+       "key": "dlg_e8m1_5_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The threats faced by the Wuling Science Expedition were more than just the rift and the Blight Tide.",
+        "zh-TW": "當初武陵科學研究團面對的威脅，恐怕遠不止裂隙和侵蝕潮。",
+        "zh-CN": "当初武陵科考团面对的威胁，恐怕远不止裂隙和侵蚀潮。",
+        "ja": "当時、武陵科学調査隊が直面していた問題は、裂け目や侵蝕潮だけではなかったのですね……",
+        "ko": "그때 무릉 과학 탐사단이 마주했던 위협이 균열이나 침식 조류만은 아니었던 모양이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e8m1_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m1_18_001",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "I got this place covered. Go and help the boss.",
+        "zh-TW": "這邊交給我，你們去幫老大吧。",
+        "zh-CN": "这边交给我，你们去帮头儿吧。",
+        "ja": "ここは私がやる。お前たちは、ボスのところに行け。",
+        "ko": "여긴 내가 맡고 있을게, 너희는 리더한테 가 봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m1_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m1_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Blue fire... That must be Ardashir.",
+        "zh-TW": "藍色的火焰……是阿達希爾。",
+        "zh-CN": "蓝色的火焰……是阿达希尔。",
+        "ja": "青い炎……アルダシルだ。",
+        "ko": "파란색의 불꽃... 아다시르야."
+       }
+      },
+      {
+       "key": "radio_e8m1_3_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "He destroyed the road. He's trying to cut off access to the Marker Stone.",
+        "zh-TW": "他破壞了道路，試圖切斷首墩內外的通路。",
+        "zh-CN": "他破坏了道路，试图切断首墩内外的通路。",
+        "ja": "道を壊して、首礎に繋がるルートを断とうとしている……",
+        "ko": "아다시르가 도로를 파괴했어, 수돈 안팎의 통로를 끊겠다는 거겠지."
+       }
+      },
+      {
+       "key": "radio_e8m1_3_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Chen, do we have another path?",
+        "zh-TW": "陳，還有其他路嗎？",
+        "zh-CN": "陈，还有其他路吗？",
+        "ja": "チェン、他の道は？",
+        "ko": "천우야, 혹시 다른 길은 없어?"
+       }
+      },
+      {
+       "key": "radio_e8m1_3_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Of course. Just take the bottom trail.",
+        "zh-TW": "這簡單，從下面走。",
+        "zh-CN": "这简单，从下面走。",
+        "ja": "うん、下から行けるよ！",
+        "ko": "있지! 밑으로 가면 돼."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m1_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m1_10_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Where's the exit, Chen?",
+        "zh-TW": "陳，這裡的出口在哪裡？",
+        "zh-CN": "陈，这里的出口在哪儿？",
+        "ja": "チェン、出口はどっち？",
+        "ko": "천우야, 나가는 길은 어디야?"
+       }
+      },
+      {
+       "key": "radio_e8m1_10_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The road is probably beneath the water... A mechanism for lowering water levels is definitely nearby.",
+        "zh-TW": "應該是水位過高把路淹沒了……周圍肯定有機關能解決。",
+        "zh-CN": "应该是水位过高把路淹没了……周围肯定有机关能解决。",
+        "ja": "道、沈んじゃったっぽい……どこかに水抜く仕掛け、あると思うんだけど。",
+        "ko": "수위가 너무 높아서 길이 잠긴 것 같아... 분명 주변에 제어 장치가 있을 거야."
+       }
+      },
+      {
+       "key": "radio_e8m1_10_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Before we do that, we gotta take out these Aggeloi!",
+        "zh-TW": "不過，得先把這些天使掃乾淨！",
+        "zh-CN": "不过，得先把这些天使扫干净！",
+        "ja": "まずは、アンゲロスやっちゃわないと！",
+        "ko": "하지만, 그전에 아겔로스를 먼저 처리해야겠어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m1_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m1_12_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It's working.",
+        "zh-TW": "起作用了。",
+        "zh-CN": "起作用了。",
+        "ja": "うまくいきましたね。",
+        "ko": "작동하는 것 같아."
+       }
+      },
+      {
+       "key": "radio_e8m1_12_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, there's a foothold down there.",
+        "zh-TW": "管理員，下面有落腳點。",
+        "zh-CN": "管理员，下面有落脚点。",
+        "ja": "管理人、下に足場ができたよ。",
+        "ko": "관리자, 아래에 발판이 있어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m1_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m1_13_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The door is open. Let's head in.",
+        "zh-TW": "門開了，我們過去吧。",
+        "zh-CN": "门开了，我们过去吧。",
+        "ja": "ゲート、開いたよ。行こう！",
+        "ko": "문이 열렸어, 이동하자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m1_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m1_14_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hoowie. Finally! The exit!",
+        "zh-TW": "哇，總算快出去了！",
+        "zh-CN": "哇，总算快出去了！",
+        "ja": "よーし、やっと外出れるね！",
+        "ko": "와, 드디어 다 왔어!"
+       }
+      },
+      {
+       "key": "radio_e8m1_14_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Is that thunder?! I gotta take a look.",
+        "zh-TW": "雷聲？！我去看看。",
+        "zh-CN": "雷声？！我去看看。",
+        "ja": "ん？……雷？　ちょっと見てくる！",
+        "ko": "천둥소리? 무슨 일이지?!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m1_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m1_16_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Tianshi Zhuang told us that your entire team is here. So where are the others?",
+        "zh-TW": "聽莊天師的意思，你們整隊都調過來了？其他人呢？",
+        "zh-CN": "听庄天师的意思，你们整队都调过来了？其他人呢？",
+        "ja": "あのさ、ゾアン天師に聞いたけど……隊の全員でこっち来たんだよね。他の人は？",
+        "ko": "장 천사님이 말씀하시는 걸 들었는데, 너희 부대가 전부 다 이쪽으로 이동한 거야? 그럼 다른 사람들은?"
+       }
+      },
+      {
+       "key": "radio_e8m1_16_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "You're an Endfielder now. I cannot divulge personnel assignments of the YSTF to you.",
+        "zh-TW": "你現在隸屬於終末地，特勤隊的人員調度我無可奉告。",
+        "zh-CN": "你现在隶属于终末地，特勤队的人员调度我无可奉告。",
+        "ja": "エンドフィールドに所属している人間に、応龍の人員配置については教えられない。",
+        "ko": "당신은 지금 엔드필드 소속입니다. 특수부대의 인원 조정에 대해서는 말할 수 없습니다."
+       }
+      },
+      {
+       "key": "radio_e8m1_16_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I was just ... trying to be nice to my old friends!",
+        "zh-TW": "我只是……只是關心一下老朋友！",
+        "zh-CN": "我只是……只是关心一下老朋友！",
+        "ja": "あたし……ちょっと、みんながどうしてるかなって思っただけ！",
+        "ko": "나, 난 그냥 다른 동료들이 걱정돼서 물어본 것뿐이거든?"
+       }
+      },
+      {
+       "key": "radio_e8m1_16_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "You can be nice *after* they complete their operations.",
+        "zh-TW": "那就等他們行動結束再關心。",
+        "zh-CN": "那就等他们行动结束再关心。",
+        "ja": "それなら、部隊の任務が終わってからにすべきだ。",
+        "ko": "그럼 작전부터 끝낸 다음 말을 걸어주시죠."
+       }
+      },
+      {
+       "key": "radio_e8m1_16_007",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Why you...!",
+        "zh-TW": "你這……！",
+        "zh-CN": "你这……！",
+        "ja": "……！",
+        "ko": "너... 진짜...!"
+       }
+      },
+      {
+       "key": "radio_e8m1_16_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Ahehem. Chen, help me focus on the mission.",
+        "zh-TW": "咳，陳，先把注意力放在任務上。",
+        "zh-CN": "咳，陈，先把注意力放在任务上。",
+        "ja": "……チェン、今は任務に集中して。",
+        "ko": "천우야, 일단 임무에 집중하자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m1_19",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m1_19_001",
+       "speaker": {
+        "en": "Evacuation Broadcast",
+        "zh-TW": "疏散廣播",
+        "zh-CN": "疏散广播",
+        "ja": "避難放送",
+        "ko": "대피 방송"
+       },
+       "text": {
+        "en": "Emergency broadcast. Emergency broadcast. All personnel must evacuate at once!",
+        "zh-TW": "緊急通知，緊急通知，請全體人員迅速撤離！",
+        "zh-CN": "紧急通知，紧急通知，请全体人员迅速撤离！",
+        "ja": "緊急放送、緊急放送。全員、直ちに避難してください。",
+        "ko": "긴급 상황, 긴급 상황, 모든 인원은 신속히 대피하시길 바랍니다."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e8m1_1",
+  "dlg_e8m1_6",
+  "dlg_e8m1_7",
+  "dlg_e8m1_8",
+  "dlg_e8m1_9"
+ ],
+ "notPlayed": [
+  "dlg_e8m1_10"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e8m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e8m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

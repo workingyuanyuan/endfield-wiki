@@ -17,11 +17,10 @@ const slugsIn = (dir) =>
 		.sort();
 const operatorSlugs = slugsIn('operators');
 const storySlugs = new Set(slugsIn('story'));
-// Main missions in the game's order (e1m9 before e1m10): by the numbers in the mission id.
-const missionSlugs = slugsIn('missions').sort((a, b) => {
-	const [x, y] = [a, b].map((s) => s.match(/\d+/g).map(Number));
-	return x[0] - y[0] || x[1] - y[1] || a.localeCompare(b);
-});
+// The main missions have one index page per chapter (pipeline/build_missions.py); the sidebar
+// lists those, not the 72 missions, which would push the start of every page past the first
+// 5,000 characters of its text.
+const missionChapters = ['prologue', 'chapter-1', 'chapter-2'];
 
 export default defineConfig({
 	site: ORIGIN,
@@ -71,7 +70,7 @@ export default defineConfig({
 				{
 					label: 'Main missions',
 					translations: { 'zh-TW': '主線任務', 'zh-CN': '主线任务', ja: 'メイン任務', ko: '메인 임무' },
-					items: [{ slug: 'missions' }, ...missionSlugs.map((s) => ({ slug: `missions/${s}` }))],
+					items: [{ slug: 'missions' }, ...missionChapters.map((s) => ({ slug: `missions/${s}` }))],
 				},
 				{
 					label: 'Systems',

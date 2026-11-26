@@ -1,0 +1,2824 @@
+{
+ "id": "e1m1",
+ "name": {
+  "en": "Break the Siege",
+  "zh-TW": "基地解圍",
+  "zh-CN": "基地解围",
+  "ja": "基地救援",
+  "ko": "기지 구출"
+ },
+ "description": {
+  "en": "Dijiang lost contact with the Hub Base, where strong Aggeloid signals were also detected. Perlica and the Endmin decide to set out early for the Hub Base to investigate.",
+  "zh-TW": "樞紐區基地與帝江號失去了聯絡，並出現了極強的天使訊號。佩麗卡與管理員決定提前啟程來到樞紐區查看究竟。",
+  "zh-CN": "枢纽区基地与帝江号失去了联络，并出现了极强的天使信号。佩丽卡与管理员决定提前启程来到枢纽区查看究竟。",
+  "ja": "中枢基地と帝江号との連絡が途絶えたようだ。非常に強力なアンゲロスの信号も検知されている。ペリカと共に中枢エリアへ向かい、状況を確認しよう。",
+  "ko": "통신이 끊어져 버린 거점 지역 기지와 정체 모를 강한 아겔로스의 신호... 그 불길한 징조에 펠리카와 관리자는 발걸음을 재촉해 거점 지역으로 가서 상황을 파악하려 한다."
+ },
+ "parts": [
+  "e1m1"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 1,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "The Broken Lands",
+   "zh-TW": "碎裂大地",
+   "zh-CN": "碎裂大地",
+   "ja": "砕かれし大地",
+   "ko": "파괴된 대지"
+  }
+ },
+ "prev": {
+  "id": "e0m2",
+  "name": {
+   "en": "Process: Awakening",
+   "zh-TW": "進度·復甦",
+   "zh-CN": "进程·复苏",
+   "ja": "プロセス・復活",
+   "ko": "프로세스 · 복구"
+  }
+ },
+ "next": {
+  "id": "e1m2",
+  "name": {
+   "en": "Valley Reboot",
+   "zh-TW": "谷地重啟",
+   "zh-CN": "谷地重启",
+   "ja": "谷地再開",
+   "ko": "협곡 재가동"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e1m1_q#49"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Hub Base",
+     "zh-TW": "前往樞紐區基地",
+     "zh-CN": "前往枢纽区基地",
+     "ja": "中枢基地に向かう",
+     "ko": "거점 지역 기지로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#01",
+    "e1m1_q#56",
+    "e1m1_q#53",
+    "e1m1_q#57"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#02",
+    "e1m1_q#58"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Hub Base",
+     "zh-TW": "前往樞紐區基地",
+     "zh-CN": "前往枢纽区基地",
+     "ja": "中枢基地に向かう",
+     "ko": "거점 지역 기지로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#03"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way to enter the base",
+     "zh-TW": "尋找進入基地的辦法",
+     "zh-CN": "寻找进入基地的办法",
+     "ja": "基地に入る方法を探す",
+     "ko": "기지에 들어갈 방법을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#34",
+    "e1m1_q#04"
+   ],
+   "objectives": [
+    {
+     "en": "Use the rope to reach the top",
+     "zh-TW": "使用繩索上樓",
+     "zh-CN": "借助绳索上楼",
+     "ja": "ロープで上に行く",
+     "ko": "로프를 타고 올라가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m1_3",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m1_3_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "This should be the way. Let's continue, Endmin.",
+          "zh-TW": "嗯，管理員，從這裡走。",
+          "zh-CN": "嗯，管理员，从这里走。",
+          "ja": "管理人。こっちから行きましょう。",
+          "ko": "관리자, 이쪽이야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m1_q#25"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Hub Base",
+     "zh-TW": "進入樞紐區基地",
+     "zh-CN": "进入枢纽区基地",
+     "ja": "中枢基地に入る",
+     "ko": "거점 지역 기지에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#26"
+   ],
+   "objectives": [
+    {
+     "en": "Use the terminal",
+     "zh-TW": "使用終端",
+     "zh-CN": "使用终端",
+     "ja": "起動装置を使う",
+     "ko": "단말기를 사용하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#05"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Hub Base",
+     "zh-TW": "進入樞紐區基地",
+     "zh-CN": "进入枢纽区基地",
+     "ja": "中枢基地に入る",
+     "ko": "거점 지역 기지에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#47"
+   ],
+   "objectives": [
+    {
+     "en": "Use the terminal",
+     "zh-TW": "使用終端",
+     "zh-CN": "使用终端",
+     "ja": "起動装置を使う",
+     "ko": "단말기를 사용하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#31"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Hub Base",
+     "zh-TW": "進入樞紐區基地",
+     "zh-CN": "进入枢纽区基地",
+     "ja": "中枢基地に入る",
+     "ko": "거점 지역 기지에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#61"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#62",
+    "e1m1_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Hub Base",
+     "zh-TW": "進入樞紐區基地",
+     "zh-CN": "进入枢纽区基地",
+     "ja": "中枢基地に入る",
+     "ko": "거점 지역 기지에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#06",
+    "e1m1_q#30"
+   ],
+   "objectives": [
+    {
+     "en": "Jump down",
+     "zh-TW": "從高處躍下",
+     "zh-CN": "从高处跃下",
+     "ja": "高所から飛び降りる",
+     "ko": "높은 곳에서 뛰어내리기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#07",
+    "e1m1_q#27"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m1_4d5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m1_4d5_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Our Security Division is fighting hard to keep the threat at bay. We must hurry.",
+          "zh-TW": "基地的保全人員正在苦苦支撐，我們必須加快動作了。",
+          "zh-CN": "基地的安保人员正在苦苦支撑，我们必须加快动作了。",
+          "ja": "基地の警備員が全力で耐えてくれている……急ぎましょう。",
+          "ko": "기지의 경비원들이 간신히 버티고 있어. 빨리 서둘러야 해."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m1_q#52",
+    "e1m1_q#09",
+    "e1m1_q#10",
+    "e1m1_q#11",
+    "e1m1_q#43",
+    "e1m1_q#60"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Old Factory",
+     "zh-TW": "前往舊工廠區",
+     "zh-CN": "前往旧工厂区",
+     "ja": "旧工場エリアに向かう",
+     "ko": "옛 공장 구역으로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m1_4d7",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m1_4d7_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "The stabilizing core of the Ankhor is its weakness. Take that out and the entire construct will disintegrate.",
+          "zh-TW": "錨點的弱點在於其穩定核心，只要破壞它，就能讓整個結構解體。",
+          "zh-CN": "锚点的弱点在于其稳定核心，只要破坏它，就能让整个结构解体。",
+          "ja": "アンカーの弱点は安定化コアです。それを壊せば、構造全体が崩れるはずです。",
+          "ko": "앵커의 약점은 코어야. 그것을 파괴하면 전체 구조를 무너뜨릴 수 있어."
+         }
+        },
+        {
+         "key": "radio_e1m1_4d7_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "The core itself is fragile, but the real challenge is the Aggeloi swarming around it. A tough fight is inevitable.",
+          "zh-TW": "核心很脆弱，錨點附近群聚的天使才是拆除工作的難點。惡戰不可避免。",
+          "zh-CN": "核心很脆弱，锚点附近群聚的天使才是拆除工作的难点。恶战不可避免。",
+          "ja": "コア自体は脆いものですが……問題はアンカー付近にいるアンゲロスの群れ。厳しい戦いになるでしょう。",
+          "ko": "코어 자체는 상당히 약해. 진짜 문제는 앵커 주변에 모여 있는 아겔로스들이지. 전투를 피할 수는 없을 거야."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m1_4d8",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m1_4d8_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "A cluster of smaller Aggeloi... We must stop them.",
+          "zh-TW": "是群集的小型天使……得阻止牠們。",
+          "zh-CN": "是集群的小型天使……得阻止它们。",
+          "ja": "小型アンゲロスの群れ……止めないと。",
+          "ko": "무리를 지은 소형 아겔로스들이야... 놈들을 막아야 해."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m1_q#32",
+    "e1m1_q#50"
+   ],
+   "objectives": [
+    {
+     "en": "Gather Buckflowers",
+     "zh-TW": "採集蕎花",
+     "zh-CN": "采集荞花",
+     "ja": "蕎花を採集する",
+     "ko": "메밀꽃을 채집하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#8",
+    "e1m1_q#33",
+    "e1m1_q#38"
+   ],
+   "objectives": [
+    {
+     "en": "Use Crafting to craft Buckflower Powder",
+     "zh-TW": "使用簡易製作，製作蕎花粉末",
+     "zh-CN": "使用简易制作，制作荞花粉末",
+     "ja": "道具製作で蕎花粉末を作る",
+     "ko": "간편 제작을 사용해 메밀꽃 가루를 제작하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#12",
+    "e1m1_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Old Factory and take out the Ankhor",
+     "zh-TW": "前往舊工廠區，破壞錨點",
+     "zh-CN": "前往旧工厂区，破坏锚点",
+     "ja": "旧工場に向かいアンカーを破壊する",
+     "ko": "옛 공장 구역으로 이동하여 앵커를 파괴하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#35"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#28"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Old Factory and take out the Ankhor",
+     "zh-TW": "前往舊工廠區，破壞錨點",
+     "zh-CN": "前往旧工厂区，破坏锚点",
+     "ja": "旧工場に向かいアンカーを破壊する",
+     "ko": "옛 공장 구역으로 이동하여 앵커를 파괴하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#14",
+    "e1m1_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the underground lab",
+     "zh-TW": "前往地下實驗室",
+     "zh-CN": "前往地下实验室",
+     "ja": "地下実験室に向かう",
+     "ko": "지하 실험실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#44"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers",
+     "zh-TW": "擊敗裂地者",
+     "zh-CN": "击败裂地者",
+     "ja": "ランドブレーカーを倒す",
+     "ko": "랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#45"
+   ],
+   "objectives": [
+    {
+     "en": "Use the terminal",
+     "zh-TW": "使用終端",
+     "zh-CN": "使用终端",
+     "ja": "起動装置を使う",
+     "ko": "단말기를 사용하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the lab",
+     "zh-TW": "進入實驗室",
+     "zh-CN": "进入实验室",
+     "ja": "実験室に入る",
+     "ko": "실험실에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#18",
+    "e1m1_q#Deco_HideMaoDian",
+    "e1m1_q#48"
+   ],
+   "objectives": [
+    {
+     "en": "Attack and destroy the Ankhor core",
+     "zh-TW": "攻擊並破壞錨點核心",
+     "zh-CN": "攻击并破坏锚点核心",
+     "ja": "アンカーのコアを攻撃して破壊する",
+     "ko": "앵커 코어를 파괴하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m1_q#54",
+    "e1m1_q#17",
+    "e1m1_q#29",
+    "e1m1_q#59"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreaker Chief",
+     "zh-TW": "擊敗裂地者首領",
+     "zh-CN": "击败裂地者首领",
+     "ja": "ランドブレーカーのリーダーを倒す",
+     "ko": "랜드브레이커 우두머리를 처치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m1_9",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m1_9_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Chen will keep Mr. Andre safe. Let's go and support Director Qin.",
+          "zh-TW": "安德烈先生就交給陳千語吧，我們先去支援秦工程師。",
+          "zh-CN": "安德烈先生就交给陈千语吧，我们先去支援秦工程师。",
+          "ja": "管理人、アンドレイさんのことはチェンに任せて、先にシン主任のところに行きましょう。",
+          "ko": "안드레 씨는 천우한테 맡기고, 우린 먼저 진 선생님 쪽으로 가자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m1_q#20",
+    "e1m1_q#21",
+    "e1m1_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the surface",
+     "zh-TW": "返回地面",
+     "zh-CN": "返回地面",
+     "ja": "地上に戻る",
+     "ko": "지상으로 돌아가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m1_10",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m1_10_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Those Landbreakers... Were they here to loot our base amidst the chaos?",
+          "zh-TW": "裂地者……難道是因為錨點造成混亂，他們來趁火打劫？",
+          "zh-CN": "裂地者……难道是因为锚点造成混乱，他们来趁火打劫？",
+          "ja": "ランドブレーカーは……アンカーが落下した混乱に乗じたのでしょうか。",
+          "ko": "랜드브레이커... 설마 앵커가 혼란을 일으키는 틈을 타서 약탈하러 온 건가?"
+         }
+        },
+        {
+         "key": "radio_e1m1_10_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "But showing up right after the Ankhorfall? That's too much of a coincidence.",
+          "zh-TW": "但錨點才墜落多久？這未免也太剛好了。",
+          "zh-CN": "可锚点才坠落多久？这未免也太凑巧了。",
+          "ja": "でも、アンカーが落下してすぐのことだった……そんなタイミングで……",
+          "ko": "근데 앵커가 추락한 지 얼마나 됐다고... 타이밍이 너무 절묘하잖아."
+         }
+        },
+        {
+         "key": "radio_e1m1_10_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Things could be more complex than we thought.",
+          "zh-TW": "……事情可能比我們想得還要複雜。",
+          "zh-CN": "……事情可能比我们想的还要复杂。",
+          "ja": "……私たちが思っている以上に、状況は複雑になっているかもしれません。",
+          "ko": "...이 일 말이야. 우리가 생각하는 것보다 더 복잡한 거 같아."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m1_11d5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m1_11d5_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Our original plan was to deploy the Protocol Automation-Core nearby and run some tests.",
+          "zh-TW": "按照原計劃，我們應該在附近部署協議核心並測試執行。",
+          "zh-CN": "按照原计划，我们应该在附近进行协议核心的部署并测试运行。",
+          "ja": "元々この近くに協約核心を設置し、稼働テストをする予定でしたが……",
+          "ko": "원래는 근처에 프로토콜 코어를 배치하고 테스트를 진행할 계획이었어."
+         }
+        },
+        {
+         "key": "radio_e1m1_11d5_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "But with the Hub Base severely damaged, we need to get it up and running first.",
+          "zh-TW": "但我沒想到這裡的受襲狀況這麼嚴重……要先恢復樞紐區基地的運作才行。",
+          "zh-CN": "但我没想到这里的受袭情况这么严重……得先恢复枢纽区基地的运作才行。",
+          "ja": "被害状況がこれほどまでとは思いませんでした……先に中枢基地を立て直さなくては……",
+          "ko": "하지만, 이곳의 피해가 이렇게 심각할 줄은 몰랐거든... 일단 거점 지역 기지가 제대로 움직이도록 도와줘야 할 것 같아."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m1_q#23",
+    "e1m1_q#36",
+    "e1m1_q#37",
+    "e1m1_q#39",
+    "e1m1_q#42",
+    "e1m1_q#40",
+    "e1m1_q#41"
+   ],
+   "objectives": [
+    {
+     "en": "Meet Director Qin at the Base entrance",
+     "zh-TW": "前往基地入口與秦茳尺會合",
+     "zh-CN": "前往基地入口与秦茳尺会合",
+     "ja": "基地の入口に向かいシン・ジャンチーと合流する",
+     "ko": "기지 입구로 이동하여 진강척과 합류하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m1_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m1_1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endministrator! You alright? Are you hurt?",
+        "zh-TW": "管理員！你還好嗎？有沒有傷到哪裡？",
+        "zh-CN": "管理员！你还好吗？有没有伤到哪里？",
+        "ja": "管理人、大丈夫ですか！？　怪我は……",
+        "ko": "관리자! 괜찮아? 어디 다친 데는 없어?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m1_1_1_001",
+         "text": {
+          "en": "I'm still good for the mission. What about you?",
+          "zh-TW": "不影響行動，你呢？",
+          "zh-CN": "不影响行动，你呢？",
+          "ja": "大丈夫、動けるよ。そっちは？",
+          "ko": "난 괜찮아, 넌?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m1_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I'm okay, but we'll have to walk the rest of the way.",
+        "zh-TW": "我也沒事，但剩下的路只能步行了。",
+        "zh-CN": "我也没事，但剩下的路只能步行了。",
+        "ja": "私も大丈夫です。ですが……この先は、歩いて行くしかないようですね。",
+        "ko": "나도 괜찮아, 근데... 이제부터는 걸어가야 할 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e1m1_1_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Aggeloi even managed to reach this place. The situation in the field is far more severe than our previous estimates.",
+        "zh-TW": "天使竟然已經深入到了這裡，現場形勢比預估中的還要嚴峻。",
+        "zh-CN": "天使竟然已经深入到了这里，现场形势比评估中的还要严峻。",
+        "ja": "アンゲロスがこんなところにまで……想定より、厳しい状況になっているようです。",
+        "ko": "아겔로스가 여기까지 들어왔을 줄은 몰랐어, 현장 상황이 생각보다 더 심각하네."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m1_1_2_001",
+         "text": {
+          "en": "Seems like a warm welcome from Talos-II.",
+          "zh-TW": "這就是塔衛二對我的歡迎儀式嗎？",
+          "zh-CN": "这就是塔卫二对我的欢迎仪式么？",
+          "ja": "なるほど。タロⅡからの手厚い歓迎だね。",
+          "ko": "이게 탈로스 II의 환영 방식인가?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m1_1_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I actually hoped for a gentler reception than this...",
+        "zh-TW": "真希望歡迎的熱情能減退一些……",
+        "zh-CN": "真希望欢迎的热情能减退一些……",
+        "ja": "それほどまで熱烈に「歓迎」する必要はないのですが……",
+        "ko": "조금은 덜 환영해 주는 것도 좋을 것 같은데 말이지..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m1_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m1_2_001",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Supervisor Perlica! You arrived at just the right time! Our temporary defenses have been breached. If you weren't here...",
+        "zh-TW": "佩麗卡監督！你們來得太及時了！我們的臨時防線出現了缺口，要不是有你們……",
+        "zh-CN": "佩丽卡监督！你们来得太及时了！我们的临时防线出现了缺口，要不是有你们……",
+        "ja": "ペリカ監察官！　本当に……助かりました。防衛線が破られ、一体どうなることかと……",
+        "ko": "펠리카 감독관님! 정말 잘 오셨어요! 마침, 임시 방어선에 구멍이 생겼거든요. 여러분들 아니었으면 정말 큰일 날 뻔했어요..."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "And I'm glad that you're alright, Director Qin. I believe you have a sitrep for me.",
+        "zh-TW": "你們沒事就好，現在情況如何？",
+        "zh-CN": "你们没事就好，现在情况如何？",
+        "ja": "無事で良かったわ。それで、今の状況は？",
+        "ko": "무사하다니 다행이에요. 현재 상황은 어떤가요?"
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_003",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Yes. An Ankhor fell right into the Base. The thing won't stop spawning the Aggeloi...",
+        "zh-TW": "有個錨點突然墜入了基地內部，正在不斷製造天使……",
+        "zh-CN": "有个锚点突然坠入了基地内部，正在不断制造天使……",
+        "ja": "はい。まず、基地内にアンカーが1つ落下し、アンゲロスを生み出し続けています。",
+        "ko": "기지 내부로 앵커가 갑자기 떨어졌고, 끊임없이 아겔로스들을 만들어 내고 있어요..."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_004",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "We've sent all our injured personnel to the Control Tower. There are just too many Aggeloi and they will overrun our Security Division eventually.",
+        "zh-TW": "傷患們都安置在中控塔，但是天使數量太多，防衛科就快撐不住了。",
+        "zh-CN": "伤员们都安置在中控塔，但是天使数量太多，防卫科就快顶不住了。",
+        "ja": "負傷者は中央制御タワーに移動させていますが、アンゲロスの数が多く……警備課もそろそろ限界でしょう。",
+        "ko": "부상자들은 모두 통제탑에 모여 있지만, 아겔로스가 너무 많아서 보안과도 더는 버티지 못할 것 같고요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We must find a way to stop the Ankhor...",
+        "zh-TW": "得想辦法讓錨點停下……",
+        "zh-CN": "得想办法让锚点停下……",
+        "ja": "どうにかして、アンカーを止めなければ……",
+        "ko": "앵커를 멈출 방법을 찾아야 해요..."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_006",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Supervisor Perlica, may I ask who this...",
+        "zh-TW": "佩麗卡監督，這位是？",
+        "zh-CN": "佩丽卡监督，这位是？",
+        "ja": "……ところでペリカ監察官、お隣の方は……？",
+        "ko": "그런데 펠리카 감독관님, 이분은...?"
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Ah, of course... This, is our Endministrator.",
+        "zh-TW": "啊……這位就是管理員。",
+        "zh-CN": "啊……这位就是管理员。",
+        "ja": "……こちらは管理人よ。",
+        "ko": "아... 이분이 바로 그 관리자예요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_008",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Endministrator!? Are we talking about THE Endministrator!?",
+        "zh-TW": "管理員？這就是那位傳聞中的管理員？！",
+        "zh-CN": "管理员？这就是那位传闻中的管理员？！",
+        "ja": "か……管理人！？　噂の、あの「管理人」……ですか？",
+        "ko": "관리자? 이분이 바로 그 말로만 듣던 관리자님이라고요?!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m1_2_1_001",
+         "text": {
+          "en": "\"THE\" Endministrator?",
+          "zh-TW": "「傳聞」？",
+          "zh-CN": "“传闻”？",
+          "ja": "「噂」？",
+          "ko": "'말로만 듣던'...?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m1_2_1_002",
+         "text": {
+          "en": "I wonder how do people talk about me. Just curious.",
+          "zh-TW": "你們平常是怎麼看待我的？",
+          "zh-CN": "你们平时是怎么看待我的？",
+          "ja": "一体、皆にどう思われてるんだろう……",
+          "ko": "평소에 절 어떻게 보고 있는 건가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m1_2_009",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Ah ... apologies. Many operators in Valley IV have never seen you before, Endmin. News of your awakening gave rise to plenty of gossip and rumors.",
+        "zh-TW": "啊……抱歉，四號谷地有很多幹員都沒有看過管理員，聽說了您甦醒的消息，難免有些猜想。",
+        "zh-CN": "啊……抱歉，四号谷地有很多干员都没有见过管理员，听说了您苏醒的消息，难免有些猜想。",
+        "ja": "これは……失礼いたしました。管理人にお会いしたことがないオペレーターがほとんどですから、目覚めたと聞いて、憶測も飛び交い……",
+        "ko": "아... 죄송해요. 4번 협곡에 있는 대부분의 오퍼레이터가 관리자님을 직접 뵌 적이 없다 보니까, 깨어나셨다는 소식에 여러 말들이 오갔거든요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_010",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "When we received the message from Dijiang, the entire crew tried to plan a welcoming ceremony. But just a few days later, we were suddenly attacked... I didn't expect you to arrive here in the midst of the battle.",
+        "zh-TW": "接到帝江號通知時，大家還想準備一個迎接儀式，結果沒過幾天就發生了襲擊……沒想到你們還是來了。",
+        "zh-CN": "接到帝江号通知时，大家还想准备一个迎接仪式，结果没过几天就发生了袭击……没想到你们还是来了。",
+        "ja": "帝江号から連絡を受けて、歓迎会の準備をと……しかし、数日のうちに襲撃とは。それでも、来てくださるとは思いませんでした。",
+        "ko": "제강호의 연락을 받았을 때는 다들 환영식을 준비할 생각으로 가득 찼었는데, 얼마 지나지 않아 습격을 받게 됐죠... 이런 상황에서도 이쪽으로 오실 거라곤 생각지도 못했어요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We're here to help, Director Qin. Do we have any news about the missing personnel? How many of our people are outside the Base?",
+        "zh-TW": "秦工程師，其他失散人員情況怎麼樣，還有多少人在外面？",
+        "zh-CN": "秦工程师，其他失散人员情况怎么样，还有多少人在外面？",
+        "ja": "シン主任、他の行方不明者の状況は？　外に取り残されている人は、どれくらい？",
+        "ko": "진 선생님, 다른 실종자들의 상황은 어때요? 밖에 남아 있는 인원이 얼마나 되죠?"
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_012",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "It's hard to say. The Aggeloi just kept attacking. Security Division can only maintain a limited security perimeter...",
+        "zh-TW": "很難確定，天使源源不斷，防衛科也只能確保這附近的安全……",
+        "zh-CN": "很难确定，天使源源不断，防卫科也只能保证这附近的安全……",
+        "ja": "詳細は把握できていません。アンゲロスが次々と湧き出している状況ですから、警備課の対応範囲もこの周辺に限られてしまい……",
+        "ko": "확실히 말씀드리기 어려워요. 아겔로스들이 끊임없이 몰려오고 있어서, 보안과에서도 간신히 이 부근을 지키고 있는 상황이에요..."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "People here are in danger. I suggest we delay our earlier arrangements, Endministrator.",
+        "zh-TW": "危機迫在眉睫，原定安排就往後推吧，管理員。",
+        "zh-CN": "危机迫在眉睫，原定安排就推后吧，管理员。",
+        "ja": "状況は逼迫している……予定は後ろ倒しにするしかないようですね、管理人。",
+        "ko": "기지가 위험에 처했어. 일단 원래 하려고 했던 건 잠시 미뤄두자, 관리자."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m1_2_2_001",
+         "text": {
+          "en": "Time to \"thank\" these rocky crawlies for their warm welcome.",
+          "zh-TW": "該去「回禮」了。",
+          "zh-CN": "该去“回礼”了。",
+          "ja": "「お礼」をしたいからね。",
+          "ko": "'답례'를 해야지."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m1_2_2_002",
+         "text": {
+          "en": "And I won't let my Endfielders face the dangers alone.",
+          "zh-TW": "總不能看著終末地的成員涉險。",
+          "zh-CN": "总不能坐视终末地的成员涉险。",
+          "ja": "皆が危険な目に遭っているのに、黙っていられないよ。",
+          "ko": "엔드필드의 사람들이 위험에 빠진 걸 두고 볼 순 없으니까."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m1_2_014",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Good, Endministrator. I knew you would say that...",
+        "zh-TW": "嗯，管理員，我就知道你會這樣說……",
+        "zh-CN": "嗯，管理员，我就知道你会这样说……",
+        "ja": "ええ、管理人ならそう言ってくれると思っていました。",
+        "ko": "관리자라면 그렇게 말할 줄 알았어..."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_015",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Director Qin, we'll handle the hostiles in the Base and direct any of your missing staff to the Control Tower for safety.",
+        "zh-TW": "秦工程師，我們會幫忙解決敵人的，也會讓失散的工人們來中控塔避難。",
+        "zh-CN": "秦工程师，我们会帮忙解决敌人的，也会让失散的工人们来中控塔避难。",
+        "ja": "シン主任、まず私たちは敵を片付ける。それから、作業員たちを中央制御タワーへ避難させるよう、誘導します。",
+        "ko": "진 선생님, 저희가 적을 처리하고 흩어진 작업자들을 통제탑 쪽으로 대피시킬게요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_016",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Wonderful... Your help will set my mind at ease. Good luck out there.",
+        "zh-TW": "太好了……這樣我就放心多了，麻煩你們了。",
+        "zh-CN": "太好了……这样我就放心多了，麻烦你们了。",
+        "ja": "ありがとうございます……とても心強いです。お手数をおかけして、申し訳ありません。",
+        "ko": "정말 다행이에요... 이제 마음이 놓이네요. 그럼 잘 좀 부탁드릴게요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_017",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "By the way, I'm not seeing Mr. Andre anywhere. Where is he right now?",
+        "zh-TW": "另外，我沒有看到安德烈先生，他在哪裡？",
+        "zh-CN": "另外，我没有看到安德烈先生，他在哪儿？",
+        "ja": "そういえば、アンドレイさんを見かけないけれど。今、どこに？",
+        "ko": "그러고 보니 안드레 씨가 안 보이네요. 그분은 어디에 계시죠?"
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_018",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "...ARRGGH! That silly old man! He went off trying to be a hero again!",
+        "zh-TW": "……啊啊！這老頭，大概又去逞英雄了！",
+        "zh-CN": "……啊啊！这老头，估计又去逞英雄了！",
+        "ja": "……まったく！　あの爺さんときたら……またヒーロー気取りさ！",
+        "ko": "... 아, 진짜! 그 영감탱이는 아마 또 영웅 행세하러 갔을 거예요!"
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_019",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "That fool never stops treating his projects with far more respect than his own feathery hide!",
+        "zh-TW": "他總是這樣，覺得工作成果比自己的老命還重要！",
+        "zh-CN": "他总是这样，觉得工作成果能比自己的老命还重要！",
+        "ja": "いつもこうだ、自分の命より仕事の成果のほうが大事なんだってさ！",
+        "ko": "항상 그런 식이죠. 자신의 목숨보단 연구 성과가 더 중요하다고 생각한다니까요!"
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_020",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Anyway, if you see that old fool, tie him up and haul him back to the Control Tower... This might be the only safe place left in the Base.",
+        "zh-TW": "要是你們看到他，就立刻把他綁回來中控塔！整個基地裡……現在就這裡最安全了。",
+        "zh-CN": "要是你们见到他，就立刻把他绑回中控塔来！整个基地里……现在就这里最安全了。",
+        "ja": "……もし、アンドレイを見かけたら、縛ってでも中央制御タワーに連れ戻してもらえませんか。基地の中で……ここが一番安全ですから。",
+        "ko": "혹시 그 사람을 만나게 되신다면, 즉시 묶어서 통제탑으로 데려와 주세요... 지금 기지에서 가장 안전한 곳은 이곳이니까요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_021",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We'll find him. Have faith in us.",
+        "zh-TW": "請放心，我們會找到他的。",
+        "zh-CN": "请放心，我们会找到他的。",
+        "ja": "ええ、必ずアンドレイさんを連れて帰るから。安心して。",
+        "ko": "안심하세요, 저희가 찾아볼게요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_2_022",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Ankhor at the Old Factory is still spawning Aggeloi. We must first eliminate this threat. Time to initiate our mission, Endmin.",
+        "zh-TW": "舊工廠區的錨點還在製造天使，必須先解決這個威脅。出發吧，管理員。",
+        "zh-CN": "旧工厂区的锚点还在制造天使，必须先解决这个威胁。出发吧，管理员。",
+        "ja": "旧工場にあるアンカーからアンゲロスが生み出されているようです。まずはこちらの対処が必要ですね……行きましょう、管理人。",
+        "ko": "옛 공장 구역의 앵커가 아직도 아겔로스를 만들어내고 있어, 일단 이쪽부터 해결해야 해. 가자, 관리자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m1_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m1_4_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This is the Ankhor... But its core is not here.",
+        "zh-TW": "這就是錨點……但核心並不在這裡。",
+        "zh-CN": "这就是锚点……但核心并不在这里。",
+        "ja": "これがアンカーです。けれど、コアが見当たらない……",
+        "ko": "앵커야... 하지만 코어는 여기 없는 것 같아."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m1_4_1_001",
+         "text": {
+          "en": "Should we try to break that glowing structure?",
+          "zh-TW": "我們應該破壞那個發光結構嗎？",
+          "zh-CN": "我们应该破坏那个发光结构吗？",
+          "ja": "光っている部分を壊せばいいのかな。",
+          "ko": "우리가 저 빛나는 구조물을 부숴야 하는 거지?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m1_4_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "No. All active Ankhors give off that light... This Ankhor plunged itself deep underground. That's where its core should be.",
+        "zh-TW": "不，那只是錨點在運作的正常反應……錨點扎入了地下，看來核心在更下方。",
+        "zh-CN": "不，那只是锚点在运作的正常反应……锚点扎入了地下，看来核心在更下方。",
+        "ja": "いえ、あれはアンカーが動いていることを示す一般的な反応……アンカーは地下深くに入り込んでいるようです。コアも、この下にあるはず。",
+        "ko": "아니, 그건 앵커가 작동할 때 일어나는 일반적인 반응일 뿐이야... 앵커는 지하 깊숙이 박혀 있으니까, 코어는 더 아래에 있는 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e1m1_4_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I've seen the Hub Base building plans. This Old Factory should have an underground floor that we could reach.",
+        "zh-TW": "我曾經看過樞紐區基地的結構圖，舊工廠區的下方應該有可通行的地下區域。",
+        "zh-CN": "我曾经看过枢纽区基地的结构图，旧工厂区的下方应该有可通行的地下区域。",
+        "ja": "中枢基地の構造図を見たことがあるけれど、確か旧工場エリアの地下には通路があった……",
+        "ko": "예전에 거점 지역 기지의 구조도를 본 적이 있어. 옛 공장 구역 아래에는 통행 가능한 지하 구역이 있을 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m1_4_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "If this basement area is stable, we should be able to reach and destroy the Ankhor core. Let's go, Endmin. This should be the way.",
+        "zh-TW": "只要結構穩定，我們就可以直接去摧毀錨點的核心。走吧，管理員，應該是這條路。",
+        "zh-CN": "只要结构稳定，我们就可以直接去摧毁锚点的核心。走吧，管理员，应该是这条路。",
+        "ja": "構造的にも安定していたはずです。そこを通って、直接アンカーのコアを破壊しに行きましょう。管理人、こちらの道です。",
+        "ko": "구조만 안정적이라면, 앵커의 코어를 직접 파괴할 수 있어. 가자, 관리자, 이쪽일 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m1_4d3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m1_4d3_001",
+       "speaker": {
+        "en": "Miguel",
+        "zh-TW": "米格爾",
+        "zh-CN": "米格尔",
+        "ja": "ミゲル",
+        "ko": "미겔"
+       },
+       "text": {
+        "en": "...This will give me a peace of mind.",
+        "zh-TW": "……這樣我就放心點了。",
+        "zh-CN": "……这样我就放心些了。",
+        "ja": "……これで一安心です。",
+        "ko": "...이제 저도 마음이 좀 놓이네요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_4d3_002",
+       "speaker": {
+        "en": "Miguel",
+        "zh-TW": "米格爾",
+        "zh-CN": "米格尔",
+        "ja": "ミゲル",
+        "ko": "미겔"
+       },
+       "text": {
+        "en": "I'll stay here and care for the injured for now, and then join up with Director Qin when we could start moving again. I look forward to your good news.",
+        "zh-TW": "我會留在這裡照料傷患，然後盡可能和秦主管會合。等你們的好消息。",
+        "zh-CN": "我会留在这里照料伤员，然后尽可能和秦主管会合。期待你们的好消息。",
+        "ja": "私はここに残って負傷者の手当てをします。その後、状況を見てシン主任と合流したいと思います。それでは、良い知らせを待っていますね。",
+        "ko": "저는 여기서 부상자들을 돌본 후에 가능한 한 빨리 진 주임님과 합류하도록 할게요. 좋은 소식을 기대하겠습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e1m1_6d1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m1_6d1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "What's going on, Director Qin...",
+        "zh-TW": "秦工程師，出什麼事……",
+        "zh-CN": "秦工程师，出什么事……",
+        "ja": "シン主任、一体何が……",
+        "ko": "진 선생님, 무슨 일이..."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Landbreakers ... and so many of them.",
+        "zh-TW": "裂地者……這麼多？",
+        "zh-CN": "裂地者……这么多？",
+        "ja": "ランドブレーカーが……こんなに？",
+        "ko": "랜드브레이커가... 이렇게나 많이?"
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d1_004",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "This isn't the worst of it. Look over there.",
+        "zh-TW": "恐怕這還不算最麻煩的，你看。",
+        "zh-CN": "恐怕这还不算最麻烦的，你看。",
+        "ja": "それだけではありません。あちらを……",
+        "ko": "이게 다가 아니에요, 저길 봐주세요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d1_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That place... It's the deployment area we reserved for the Automation-Core.",
+        "zh-TW": "那個方向……是協議核心的預定部署區。",
+        "zh-CN": "那个方向……是协议核心的预定部署区。",
+        "ja": "あれは……協約核心の設置を予定していた場所……",
+        "ko": "저 방향은... 프로토콜 코어를 배치하려고 했던 구역이잖아요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d1_006",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "From the scale of the rising smoke columns, the deployment area has completely fallen.",
+        "zh-TW": "狼煙規模不小，部署區附近已經被完全占領。",
+        "zh-CN": "狼烟规模不小，部署区附近已经被完全占领。",
+        "ja": "煙の上がっている範囲も広く、一帯が占拠されていました。",
+        "ko": "연기가 피어오르는 규모가 상당히 커요. 배치 구역 근처는 이미 완전히 점령당한 것 같아요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d1_007",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "This area was completely surrounded by Aggeloi, yet these bandits still got through... How did they manage to slip in without anyone noticing?",
+        "zh-TW": "明明周圍全都是天使，他們還是滲透到這裡了……為什麼我們一點徵兆都沒發現呢？！",
+        "zh-CN": "明明周围全都是天使，他们还是渗透到这里了……为什么我们一点征兆都没发现呢？！",
+        "ja": "周辺はアンゲロスだらけです。ここまで侵入してくるとは……兆候もありませんでした。一体、どうやって……",
+        "ko": "분명 주변은 아겔로스로 가득할 텐데, 랜드브레이커들이 이 정도까지 침투했다니... 왜 저희는 아무런 징후도 눈치채지 못했던 거죠?!"
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d1_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Those Landbreakers we encountered were probably just their vanguard... Director Qin, is there anything we can use?",
+        "zh-TW": "看來剛才的裂地者只是先頭部隊……秦工程師，有什麼我們能利用的嗎？",
+        "zh-CN": "看来刚才的裂地者只是先头部队……秦工程师，有什么我们能利用的吗？",
+        "ja": "さっきのランドブレーカーは先行部隊だったということね……シン主任、他に新しい情報はある？",
+        "ko": "아무래도 아까 그 랜드브레이커들은 선발대에 불과했던 것 같네요... 진 선생님, 저희가 참고할 만한 단서가 있을까요?"
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d1_009",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Security Division gathered as much intel as they could. I'll sync it with you.",
+        "zh-TW": "防衛科盡可能收集了一些資訊，馬上同步給二位。",
+        "zh-CN": "防卫科尽可能收集了一些信息，这就同步给二位。",
+        "ja": "警備課が可能な限り情報を集めてきてくれました。お二人に共有します。",
+        "ko": "보안과에서 수집한 정보가 있어요, 전달해 드릴게요."
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e1m1_6d2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m1_6d2_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You got a team of pros, Director Qin. Endmin, you saw what I did, right? I know tons about fighting these scummy LBs!",
+        "zh-TW": "不是有我們在嘛。管理員，你也看到了，我對付這些裂地者可是得心應手。",
+        "zh-CN": "不是有我们在嘛。管理员，你也看到了，我对付这些裂地者可是得心应手。",
+        "ja": "あたしがいるんだからさ。管理人も見たよね？　ランドブレーカーくらい、ちょいっとやっちゃうよ！",
+        "ko": "우리가 있잖아요. 관리자는 이미 봐서 알겠지만, 저는 이 랜드브레이커들을 상대하는 데 능숙하니까요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d2_007",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "I'm afraid my creaky bones won't let me swing a weapon... But I can still offer plenty of help with the Automation-Core.",
+        "zh-TW": "這把老骨頭實在沒辦法舞刀弄槍了……不過協議核心的事情，我還是幫得上忙的。",
+        "zh-CN": "这把老骨头实在没法舞刀弄棒了……不过协议核心的事情，我还是帮得上忙的。",
+        "ja": "おれも……歳をとって、戦うのはムリでも……協約核心のことなら、力になれる。",
+        "ko": "이 늙은 몸으로 칼을 휘두르는 건 힘들어도, 프로토콜 코어랑 관련된 건 내가 도와줄 수 있어."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d2_009",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "But ... should we come up with a more ... foolproof plan? There are just so many LBs outside...",
+        "zh-TW": "但是……是不是再計劃一下？外面那麼多敵人……",
+        "zh-CN": "但是……是不是再计划一下？外面那么多敌人……",
+        "ja": "しかし、敵が多いことに変わりはありません。計画の練り直しが必要では……",
+        "ko": "그래도... 좀 더 계획을 세워야 하지 않을까요? 밖에 적이 많은데..."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d2_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Have faith in us, Director Qin.",
+        "zh-TW": "放心吧，秦工程師。",
+        "zh-CN": "放心吧，秦工程师。",
+        "ja": "安心して、シン主任。",
+        "ko": "진 선생님, 걱정하지 마세요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d2_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I'm not just the Supervisor of Endfield Industries. I'm also the acting lead of the Endfield Crisis Team.",
+        "zh-TW": "我不只是終末地的監督，同時，我也是終末地危機處理小組的一員。",
+        "zh-CN": "我不只是终末地的监督，同时，我也是终末地危机处理小组的一员。",
+        "ja": "私は、エンドフィールドの「監察官」であり、そして、エンドフィールド危機対策班の一員でもある。",
+        "ko": "저는 엔드필드의 '감독관'이면서도, 엔드필드 위기 대책팀의 팀원이기도 하니까요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d2_012",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I'm part of it too! Excited to work with you, Endmin! I'm sure there's a lot I can learn from you.",
+        "zh-TW": "現在我也是啦，正式打個招呼——管理員，請不吝賜教！",
+        "zh-CN": "现在我也是啦，正式打个招呼——管理员，请不吝赐教！",
+        "ja": "あたしも、あたしも！　ちゃんと挨拶してなかったね。管理人。改めて、お世話になるね！",
+        "ko": "나도 있다고. 정식으로 인사할게! 관리자, 잘 부탁해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m1_6d3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m1_6d3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Alrighty! Now let's go and teach those pipefaces what happens when you mess with Endfield!",
+        "zh-TW": "好啦，讓我們去教訓一下那些不知天高地厚的面具土匪吧。",
+        "zh-CN": "好嘞，让我们去教训一下那些不知天高地厚的面具土匪吧。",
+        "ja": "よーっし！　じゃあ、話もまとまったことだし。あの怖いもの知らずなマスク泥棒……いっちょ、やっちゃいますか！",
+        "ko": "좋아, 이제 못생긴 마스크를 쓴 놈들을 혼내주러 가자고!"
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d3_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endministrator, I ... I'd actually prefer it if you can just stay and rest here. Fighting the Landbreakers is very different from fighting the Aggeloi. The conditions of your health...",
+        "zh-TW": "管理員，我其實希望你能留在這裡。裂地者和天使截然不同，你現在的狀態……",
+        "zh-CN": "管理员，我其实希望你能留在这里。裂地者和天使截然不同，你现在的状态……",
+        "ja": "管理人……正直に言うと……あなたにはここに残ってもらいたいと思っています。ランドブレーカーはアンゲロスとは違う……それに、今のあなたの状態では……",
+        "ko": "관리자, 난 네가 여기에 남았으면 좋겠어. 랜드브레이커랑 아겔로스는 완전히 달라, 네 지금 상태로는..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m1_6d3_1_001",
+         "text": {
+          "en": "Don't worry. I can handle them.",
+          "zh-TW": "別擔心，我能應對。",
+          "zh-CN": "别担心，我能应对。",
+          "ja": "心配いらない。大丈夫だ。",
+          "ko": "걱정하지 마, 나도 대응할 수 있어."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m1_6d3_1_002",
+         "text": {
+          "en": "I can't simply let you face the dangers alone.",
+          "zh-TW": "我不能光看著你們涉險。",
+          "zh-CN": "我不能光看着你们涉险。",
+          "ja": "君たちだけを危険な目に遭わせられない。",
+          "ko": "너희들이 위험에 빠지는 걸 보고만 있을 수는 없어."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m1_6d3_1_003",
+         "text": {
+          "en": "I'm an Endfielder. I do Endfield stuff.",
+          "zh-TW": "我也是終末地的一員。",
+          "zh-CN": "我也是终末地的一员。",
+          "ja": "私もエンドフィールドの一員だよ。",
+          "ko": "나도 엔드필드의 일원이야."
+         },
+         "male": {
+          "ja": "僕もエンドフィールドの一員だよ。"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m1_6d3_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...Much appreciated, Endmin.",
+        "zh-TW": "……謝謝你。",
+        "zh-CN": "……谢谢你。",
+        "ja": "……ありがとう、ございます……",
+        "ko": "...고마워."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d3_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "So we have a conclusion, Director Qin. The Crisis Team will whittle down enemy forces, deploy the PAC at the designated site, and transmit power back to Base with relay towers to restore Base operations.",
+        "zh-TW": "就是這樣，秦工程師。我們會盡可能解除敵人的力量，在指定地點降下協議核心，利用中繼器運輸電力，恢復基地運轉。",
+        "zh-CN": "就是这样，秦工程师。我们会尽可能解除敌人的力量，在指定地点降下协议核心，通过中继器运输电力，恢复基地运转。",
+        "ja": "それでは、シン主任。まずは可能な限り、敵の戦力を削ぐ。そして、指定の場所に協約核心を設置し、中継タワーを通じて電力を供給する。そうすれば、基地の機能は復旧する……",
+        "ko": "준비됐어요, 진 선생님. 최대한 적의 전력을 무력화해 볼게요. 그리고 지정된 장소에 프로토콜 코어를 배치해서, 중계기를 통해 전력을 공급하는 걸로 기지를 복구시키죠."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d3_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Mr. Andre, I'll contact you once the roads are clear. Apologies for forcing you to travel into the wildlands, but we will need your help.",
+        "zh-TW": "安德烈先生，等確保路線安全，我會再聯絡你。抱歉讓你深入荒野，但我們需要你的幫助。",
+        "zh-CN": "安德烈先生，等确保路线安全，我会再联系你。抱歉让你深入荒野，但我们需要你的帮助。",
+        "ja": "アンドレイさん。安全なルートが確保できたら、また連絡するわ。荒野の奥深くまで来てもらうことになるけれど……あなたの力が必要になる。",
+        "ko": "안드레 씨는 일단 경로가 안전하다고 확인되면 그때 다시 연락드릴게요. 위험한 곳으로 가달라고 해서 죄송하지만, 당신의 도움이 필요해요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d3_006",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "No problem! I feel so much better knowing I can finally help everyone properly this time!",
+        "zh-TW": "沒問題，不如說能幫得上忙，我心裡還舒坦點呢。",
+        "zh-CN": "没问题，不如说能帮得上忙，我心里还舒坦些呢。",
+        "ja": "全然、問題ないよ！　むしろ、手伝えるなら、ちょっと気が楽だし……",
+        "ko": "문제없어. 오히려 도움을 줄 수 있다니까, 속이 다 후련하네."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d3_007",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Stop puffing up your feathers, old man. Endministrator, Supervisor Perlica, and Operator Chen, do be careful out there.",
+        "zh-TW": "先不說這個逞強的老頭，管理員、陳千語幹員、佩麗卡監督，你們要萬分小心。",
+        "zh-CN": "先不说这个逞能的老头，管理员，陈千语干员，佩丽卡监督，你们可要万分小心。",
+        "ja": "この無謀な頑固爺さんのことは置いておいて……管理人、チェン、ペリカ監察官。くれぐれも気をつけてください。",
+        "ko": "이 잘난 척하는 영감탱이는 일단 제쳐두고, 관리자님, 진천우 오퍼레이터, 펠리카 감독관님, 꼭 조심하셔야 해요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d3_008",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Before I forget, the TP Point is not part of the Base's power system. If there's something more than you can handle, just head back to Base and rest.",
+        "zh-TW": "對了，協議傳送點獨立於電力系統運作，如果你們遇到危機，不要勉強，可以回到這裡多做整備。",
+        "zh-CN": "对了，协议传送点独立于电力系统运作，如果你们遇到危机，不要勉强，可以回到这里多做整备。",
+        "ja": "一点。協約転送ポイントは電力とは独立して稼働しています。危険だと判断したら、いつでもここに戻って、準備を整え直してください。",
+        "ko": "참고로 프로토콜 전송 지점은 전력 시스템이랑 별개로 작동되니까, 위험한 상황에선 무리하지 마시고 바로 이곳으로 돌아와서 정비하시면 돼요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_6d3_009",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "...We're counting on you.",
+        "zh-TW": "……就交給你們了。",
+        "zh-CN": "……就交给你们了。",
+        "ja": "……では、頼みましたよ。",
+        "ko": "...이제 여러분들에게 맡길게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_1d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_1d5_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Hub Base still isn't picking up our calls.",
+        "zh-TW": "樞紐區基地還是接不通……",
+        "zh-CN": "枢纽区基地还是接不通……",
+        "ja": "まだ、中枢基地と連絡が取れないなんて……",
+        "ko": "기지에 연락이 여전히 안 되고 있어."
+       }
+      },
+      {
+       "key": "radio_e1m1_1d5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We need to hurry.",
+        "zh-TW": "我們得趕快了。",
+        "zh-CN": "我们得赶快了。",
+        "ja": "少し急ぎましょう。",
+        "ko": "좀 더 빨리 가야 해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_2_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The gate looks severely damaged. I don't think we can open it.",
+        "zh-TW": "這扇門受損嚴重，看樣子是打不開了。",
+        "zh-CN": "这扇门受损严重，看样子是打不开了。",
+        "ja": "このゲートは損傷が激しく……開かないでしょう。",
+        "ko": "여기가 정문인데, 심각하게 손상됐어. 열릴 것 같진 않아."
+       }
+      },
+      {
+       "key": "radio_e1m1_2_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endministrator, let's look for another way around this.",
+        "zh-TW": "管理員，我們看看還有沒有其他路能通過。",
+        "zh-CN": "管理员，我们看看还有没有其他路能通过。",
+        "ja": "管理人、他の道がないか探してみましょう。",
+        "ko": "관리자, 다른 길이 있는지 찾아보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_2d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_2d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This rope looks sturdy... Some of the survivors probably left it here.",
+        "zh-TW": "這條繩索很結實……也許是倖存者留下的。",
+        "zh-CN": "这条绳索很结实……也许是幸存者留下的。",
+        "ja": "丈夫なロープ……生存者が残していったものかもしれません。",
+        "ko": "이 로프는 꽤 튼튼하네... 아마도 생존자가 남긴 걸지도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_3d1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_3d1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That is an Ankhor.",
+        "zh-TW": "那就是錨點。",
+        "zh-CN": "那就是锚点。",
+        "ja": "あれがアンカーです。",
+        "ko": "저게 바로 앵커야."
+       }
+      },
+      {
+       "key": "radio_e1m1_3d1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Ankhors are capable of spawning Aggeloi. They pose a major threat to Talos-II.",
+        "zh-TW": "錨點能夠製造天使，是塔衛二上一大威脅源頭。",
+        "zh-CN": "锚点能够制造天使，是塔卫二上一大威胁源头。",
+        "ja": "アンカーはアンゲロスを生み出すもの。タロⅡの荒野における脅威の源とも言える存在……",
+        "ko": "앵커는 아겔로스를 만들어 낼 수 있어. 탈로스 II의 치명적인 위협이지."
+       }
+      },
+      {
+       "key": "radio_e1m1_3d1_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We must find the survivors, and quickly.",
+        "zh-TW": "我們需要儘快尋找倖存者。",
+        "zh-CN": "我们需要尽快寻找幸存者。",
+        "ja": "早く生存者を探しましょう。",
+        "ko": "가능한 한 빨리 생존자를 찾아야 해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_3d2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_3d2_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The damages are so severe...",
+        "zh-TW": "受損太嚴重了……",
+        "zh-CN": "受损太严重了……",
+        "ja": "被害はかなり深刻ですね……",
+        "ko": "피해가 너무 심각해..."
+       }
+      },
+      {
+       "key": "radio_e1m1_3d2_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Director Qin has always kept the Hub Base in good order. But if she lost control of the area, things inside the base could get bad.",
+        "zh-TW": "秦工程師一向把樞紐區基地管理得井井有條。連這裡都已經失控的話，情況恐怕不容樂觀。",
+        "zh-CN": "秦工程师一向把枢纽区基地管理得井井有条。连这里都已经失控的话，情况恐怕不容乐观。",
+        "ja": "中枢基地はシン主任がしっかりと管理をしています。それでも制御を失っているならば……",
+        "ko": "진 선생님은 항상 거점 지역 기지를 체계적으로 관리해 오셨어. 여기까지 무너진 거라면 정말 위험한 상황이야."
+       }
+      },
+      {
+       "key": "radio_e1m1_3d2_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...I hope for the safety of our people.",
+        "zh-TW": "……但願不要有太多人員傷亡。",
+        "zh-CN": "……但愿不要有太多人员伤亡。",
+        "ja": "皆、無事だと良いのですが……",
+        "ko": "... 제발 많은 사람이 다치지 않았기를."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_3d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_3d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Look there, Endmin! We must act now!",
+        "zh-TW": "看那邊！管理員，快！",
+        "zh-CN": "看那儿！管理员，快！",
+        "ja": "管理人！　あそこに……急いでください！",
+        "ko": "저기 봐! 관리자, 빨리!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e1m1_3d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_3d7_001",
+       "speaker": {
+        "en": "Combatant {e1m1-Hub Base Combat Personnel}",
+        "zh-TW": "作戰人員{e1m1-樞紐區戰鬥人員}",
+        "zh-CN": "作战人员{e1m1-枢纽区战斗人员}",
+        "ja": "戦闘員{e1m1-中枢エリア戦闘員}",
+        "ko": "전투 요원 {e1m1 - 거점 지역 전투 요원}"
+       },
+       "text": {
+        "en": "Blight this nonsense! We got a big one incoming!",
+        "zh-TW": "該死，來了個大傢伙！",
+        "zh-CN": "该死，来了个大家伙！",
+        "ja": "くそ……デカいのが来やがった！",
+        "ko": "젠장, 엄청 커다란 녀석이 왔군!"
+       }
+      },
+      {
+       "key": "radio_e1m1_3d7_002",
+       "speaker": {
+        "en": "Combatant {e1m1-Hub Base Combat Personnel}",
+        "zh-TW": "作戰人員{e1m1-樞紐區戰鬥人員}",
+        "zh-CN": "作战人员{e1m1-枢纽区战斗人员}",
+        "ja": "戦闘員{e1m1-中枢エリア戦闘員}",
+        "ko": "전투 요원 {e1m1 - 거점 지역 전투 요원}"
+       },
+       "text": {
+        "en": "Get to cover! We need to fall back and regroup!",
+        "zh-TW": "撤回掩體，我們必須重整防線！",
+        "zh-CN": "撤回掩体，我们得重整防线！",
+        "ja": "バリケードまで撤退！　防御線を仕切り直すぞ！",
+        "ko": "엄폐물 쪽으로 철수한다, 방어선을 재정비해야 해!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e1m1_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_4_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Leave them to us. Careful, Endmin.",
+        "zh-TW": "這裡先交給我們。管理員，請小心。",
+        "zh-CN": "这里先交给我们。管理员，请小心。",
+        "ja": "……ここは任せてくれていいわ。管理人、気を付けてください。",
+        "ko": "여긴 우리에게 맡기세요. 관리자, 조심해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_5_001",
+       "speaker": {
+        "en": "Miguel",
+        "zh-TW": "米格爾",
+        "zh-CN": "米格尔",
+        "ja": "ミゲル",
+        "ko": "미겔"
+       },
+       "text": {
+        "en": "Stay strong, people! We're winning!",
+        "zh-TW": "撐住！馬上就結束了！",
+        "zh-CN": "坚持住！马上就结束了！",
+        "ja": "耐えましょう！　もうすぐです！",
+        "ko": "버텨! 곧 끝날 거야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e1m1_5d3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_5d3_001",
+       "speaker": {
+        "en": "Miguel",
+        "zh-TW": "米格爾",
+        "zh-CN": "米格尔",
+        "ja": "ミゲル",
+        "ko": "미겔"
+       },
+       "text": {
+        "en": "Two more!",
+        "zh-TW": "還剩兩個！",
+        "zh-CN": "还剩两个！",
+        "ja": "あと2匹！",
+        "ko": "이제 두 놈 남았다!"
+       }
+      },
+      {
+       "key": "radio_e1m1_5d3_002",
+       "speaker": {
+        "en": "Miguel",
+        "zh-TW": "米格爾",
+        "zh-CN": "米格尔",
+        "ja": "ミゲル",
+        "ko": "미겔"
+       },
+       "text": {
+        "en": "Stay in the fight!",
+        "zh-TW": "再撐一下！",
+        "zh-CN": "再坚持一下！",
+        "ja": "あと少しです！",
+        "ko": "조금만 더 버텨보는 거야!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e1m1_4d2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m1_4d2_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Are you alright?",
+        "zh-TW": "你們沒事吧！",
+        "zh-CN": "你们没事吧！",
+        "ja": "皆、大丈夫……？",
+        "ko": "괜찮으세요?"
+       }
+      },
+      {
+       "key": "dlg_e1m1_4d2_001",
+       "speaker": {
+        "en": "Miguel",
+        "zh-TW": "米格爾",
+        "zh-CN": "米格尔",
+        "ja": "ミゲル",
+        "ko": "미겔"
+       },
+       "text": {
+        "en": "Supervisor Perlica? Thank goodness, you're finally here.",
+        "zh-TW": "佩麗卡監督？萬幸，你們總算來了。",
+        "zh-CN": "佩丽卡监督？万幸，你们总算来了。",
+        "ja": "ペリカ監察官？　よかった。ようやく人が来てくれました……",
+        "ko": "펠리카 감독관님? 정말 다행입니다, 드디어 오셨군요."
+       }
+      },
+      {
+       "key": "dlg_e1m1_4d2_002",
+       "speaker": {
+        "en": "Miguel",
+        "zh-TW": "米格爾",
+        "zh-CN": "米格尔",
+        "ja": "ミゲル",
+        "ko": "미겔"
+       },
+       "text": {
+        "en": "We assembled here after the Ankhorfall and managed to hold on to this place... Okay, I guess we held on to this place until five minutes ago.",
+        "zh-TW": "錨點墜落後，我們集合在室內，勉強守住了這裡……好吧，五分鐘前還能守住。",
+        "zh-CN": "锚点坠落后，我们集合在室内，勉强守住了这里……好吧，五分钟前还能守住。",
+        "ja": "アンカーが落ちてきて、屋内に避難してなんとかこの場を守り抜いて……いえ、正確には5分前まで……",
+        "ko": "앵커가 추락하자마자 저희는 건물 안으로 모여서 어떻게든 버티고 있던 상황이었습니다... 하아, 5분 전만 해도 말이죠..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m1_4d2_2_001",
+         "text": {
+          "en": "Head to the Control Tower for safety. Quickly.",
+          "zh-TW": "請儘快返回中控塔避難。",
+          "zh-CN": "请尽快返回中控塔避难。",
+          "ja": "中央制御タワーに避難して。",
+          "ko": "최대한 빨리 통제탑으로 대피하세요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m1_4d2_2_002",
+         "text": {
+          "en": "The place is still dangerous.",
+          "zh-TW": "這裡還很危險。",
+          "zh-CN": "这里还很危险。",
+          "ja": "ここは危ないよ。",
+          "ko": "여긴 아직도 위험해요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m1_4d2_003",
+       "speaker": {
+        "en": "Miguel",
+        "zh-TW": "米格爾",
+        "zh-CN": "米格尔",
+        "ja": "ミゲル",
+        "ko": "미겔"
+       },
+       "text": {
+        "en": "I understand, but I must tend to the wounded... Wait. You're injured as well.",
+        "zh-TW": "我明白，但我得先照顧好這裡的傷患……等等，你們也受傷了？",
+        "zh-CN": "我明白，但我得先照顾好这里的伤员……等等，你们也受伤了？",
+        "ja": "ですが、ここで負傷者の手当をしなければ……待ってください。あなたたちもケガをしていますね。",
+        "ko": "알겠습니다, 하지만... 일단 이곳의 부상자들부터 돌봐야 할 것 같습니다... 근데 잠시만요, 여러분도 다치신 건가요?"
+       }
+      },
+      {
+       "key": "dlg_e1m1_4d2_005",
+       "speaker": {
+        "en": "Miguel",
+        "zh-TW": "米格爾",
+        "zh-CN": "米格尔",
+        "ja": "ミゲル",
+        "ko": "미겔"
+       },
+       "text": {
+        "en": "This is where we grow Buckflowers. Buckflower Powder is a common pharmaceutical ingredient and it's easy to make. Take some. They'll come in useful.",
+        "zh-TW": "這裡就是蕎花的種植點，蕎花粉末是常見的藥品原料，製作起來也很簡單。帶一些吧，會有用的。",
+        "zh-CN": "这里就是荞花的种植点，荞花粉末是常见的药品原料，制作也很简单。带上一些吧，会有用的。",
+        "ja": "ここは蕎花の栽培場所です。蕎花粉末から薬を作ることが出来ますし、作り方も簡単なんですよ。少し持って行ってください。きっと役に立つと思います。",
+        "ko": "마침 여기가 바로 메밀꽃을 재배하는 공간입니다. 메밀꽃 가루는 약품의 원료로 자주 쓰이는 데다가 제작도 상당히 간단한 편이죠. 조금 챙겨가시면 분명 도움이 될 겁니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_5d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_5d7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We are facing more Aggeloi. They must be neutralized so we can push through.",
+        "zh-TW": "天使越來越多了，迅速解決牠們，然後通過這裡！",
+        "zh-CN": "天使越来越多了，迅速解决它们，然后通过这里！",
+        "ja": "アンゲロスの数が多くなっています。迅速に対処して先に進みましょう。",
+        "ko": "아겔로스가 점점 더 많아지고 있어. 빨리 해치우고 여길 통과해야 해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_6_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Landbreakers? What are they doing here?",
+        "zh-TW": "裂地者？他們怎麼會出現在這裡？",
+        "zh-CN": "裂地者？他们怎么会出现在这里？",
+        "ja": "ランドブレーカー……どうしてここに？",
+        "ko": "랜드브레이커? 어떻게 여길?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_6d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_6d5_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "By Talos! Supervisor Perlica! The Ankhor! Take out the Ankhor!",
+        "zh-TW": "總算來人了……佩麗卡監督，錨點！打錨點！",
+        "zh-CN": "可算来人了……佩丽卡监督，锚点！打锚点！",
+        "ja": "やっと来てくれた……！　アンカー！　アンカーを狙うんだよ、ペリカ監察官！",
+        "ko": "드디어 사람이 왔군... 펠리카 감독관, 앵커! 앵커를 공격해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_13_001",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Endmin, let's first activate the tele-protocol point. TP Points will let the team move around faster.",
+        "zh-TW": "管理員，請先啟用協議傳送點吧，這會方便各位之後的行動。",
+        "zh-CN": "管理员，请先激活协议传送点吧，这会方便各位之后的行动。",
+        "ja": "管理人、まず協約転送ポイントを起動してください。今後、何をするにも役に立ちますから。",
+        "ko": "관리자님, 프로토콜 전송 지점부터 활성화해 주세요. 그럼 이후 작전이 조금 더 편해질 거예요."
+       }
+      },
+      {
+       "key": "radio_e1m1_13_002",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "And ... Andre just updated me about your condition... Please keep yourself safe out there.",
+        "zh-TW": "安德烈剛剛和我同步了您的情況……請務必注意自身安全。",
+        "zh-CN": "安德烈刚刚和我同步了您的情况……请务必注意自身安全。",
+        "ja": "つい先ほど、アンドレイから管理人についてお伺いしました。くれぐれも……お気をつけて。",
+        "ko": "안드레가 방금 관리자님의 상황을 제 쪽으로 동기화해 줬어요... 꼭 몸조심하셔야 돼요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_14_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We need to break through here ASAP... Time to adopt team combat tactics, Endmin.",
+        "zh-TW": "必須儘快突破這裡……管理員，我們採用協作戰術吧。",
+        "zh-CN": "必须尽快突破这里……管理员，我们采用协作战术吧。",
+        "ja": "早く突破しなければ……管理人、「連携」戦術を取りましょう。",
+        "ko": "최대한 빨리 돌파해야 해... 관리자, 협동 전술을 사용하자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_15_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Seize the chance to press the attack. Our strikes are more effective when we coordinate.",
+        "zh-TW": "只要把握機會追擊，我們可以互相配合，發動更強的攻勢。",
+        "zh-CN": "只要把握机会追击，我们可以互相配合，发动更强的攻势。",
+        "ja": "タイミングを合わせれば、より強い攻撃を発動できます。",
+        "ko": "적절한 순간에 연계 공격을 하면 더 강력한 공격을 펼칠 수 있어."
+       }
+      },
+      {
+       "key": "radio_e1m1_15_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's take down these enemies together, Endmin.",
+        "zh-TW": "就這樣把牠們全解決掉吧，管理員。",
+        "zh-CN": "就这样把它们全解决掉吧，管理员。",
+        "ja": "では、一気に片付けましょう。管理人。",
+        "ko": "전부 처리해 버리자, 관리자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_16_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This Aggelos looks dangerous. We need to be cautious.",
+        "zh-TW": "這個天使看起來不好對付，請小心。",
+        "zh-CN": "这个天使看起来不好对付，请小心。",
+        "ja": "このアンゲロスは一筋縄ではいかないかもしれません……気を付けてください。",
+        "ko": "이 아겔로스는 만만히 보면 안 되겠어, 조심해."
+       }
+      },
+      {
+       "key": "radio_e1m1_16_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We can focus our attacks to bring down its defenses.",
+        "zh-TW": "我們可以集中火力，擊潰牠的防禦。",
+        "zh-CN": "我们可以集中火力，击溃它的防御。",
+        "ja": "攻撃を集中させれば、防御を崩すことができます。",
+        "ko": "공격을 집중하면 방어를 깨뜨릴 수 있을 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m1_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m1_17_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That's it, Endministrator!",
+        "zh-TW": "就是這樣，管理員。",
+        "zh-CN": "就是这样，管理员。",
+        "ja": "さすがです、管理人。",
+        "ko": "바로 그거야, 관리자."
+       }
+      },
+      {
+       "key": "radio_e1m1_17_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's use the same tactics to take down the remaining enemies.",
+        "zh-TW": "用相同策略解決掉剩下的敵人吧。",
+        "zh-CN": "用相同策略解决掉剩下的敌人吧。",
+        "ja": "同じように、残りの敵も倒してしまいましょう。",
+        "ko": "남은 적들도 같은 방법으로 처리하자."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e1m1_5"
+ ],
+ "notPlayed": [
+  "dlg_e1m1_3",
+  "dlg_e1m1_6",
+  "dlg_e1m1_7"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e1m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e1m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

@@ -1,0 +1,1976 @@
+{
+ "id": "e6m3",
+ "name": {
+  "en": "Of Grace and Gentle Might",
+  "zh-TW": "穆如清風",
+  "zh-CN": "穆如清风",
+  "ja": "清風の如く",
+  "ko": "따뜻하게 불어오는 바람"
+ },
+ "description": {
+  "en": "Zhuang Fangyi invites your group to the Xiranite Central Laboratory within the Tianshi Bureau Academy of Wuling to advance technical collaboration.",
+  "zh-TW": "管理員一行人受莊方宜邀請，前往武陵天師府學院內的息壤中心實驗室，推動技術合作。",
+  "zh-CN": "管理员一行受庄方宜邀请，前往武陵天师府学院内的息壤中心实验室，推进技术合作。",
+  "ja": "ゾアン・ファンイから連絡を受けた。武陵天師府学院の息壌実験センターに向かい、技術協力について相談しよう。",
+  "ko": "관리자 일행이 장방이의 초대를 받는다. 무릉 천사부 학원 내의 식양 중앙 실험실로 이동하여 기술 협력을 추진해야 한다."
+ },
+ "parts": [
+  "e6m3",
+  "e6m3d5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 6,
+  "num": {
+   "en": "Process Ⅱ",
+   "zh-TW": "進度II",
+   "zh-CN": "进程Ⅱ",
+   "ja": "プロセスⅡ",
+   "ko": "프로세스 II"
+  },
+  "name": {
+   "en": "The Way of Water",
+   "zh-TW": "理水",
+   "zh-CN": "理水",
+   "ja": "治水",
+   "ko": "자연의 조화"
+  }
+ },
+ "prev": {
+  "id": "e6m2",
+  "name": {
+   "en": "Ready the Easterlies",
+   "zh-TW": "東風就緒",
+   "zh-CN": "东风就绪",
+   "ja": "来たる東風",
+   "ko": "반격의 바람"
+  }
+ },
+ "next": {
+  "id": "e6m4",
+  "name": {
+   "en": "The Surging Tide",
+   "zh-TW": "潮湧洶洶",
+   "zh-CN": "潮涌汹汹",
+   "ja": "逆巻く潮流",
+   "ko": "거세게 밀려오는 파도"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e6m3_q#1",
+    "e6m3_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Institute of Materials Science",
+     "zh-TW": "前往材料研究所",
+     "zh-CN": "前往材料研究所",
+     "ja": "材料研究所に向かう",
+     "ko": "재료 연구소로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3_q#21",
+    "e6m3_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Xiranite Central Laboratory",
+     "zh-TW": "進入息壤中心實驗室",
+     "zh-CN": "进入息壤中心实验室",
+     "ja": "息壌実験センターに入る",
+     "ko": "식양 중앙 실험실에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Zhuang Fangyi",
+     "zh-TW": "與莊方宜交談",
+     "zh-CN": "与庄方宜交谈",
+     "ja": "ゾアン・ファンイと話す",
+     "ko": "장방이와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Use the flow control node to activate the jet drone",
+     "zh-TW": "使用控流節點，啟動射流無人機",
+     "zh-CN": "使用控流节点，启动射流无人机",
+     "ja": "水制流装置を使用して噴射ドローンを起動する",
+     "ko": "유량 제어 노드를 이용하여, 분사형 드론을 작동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e6m3_10d3",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e6m3_10d3_001",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Aim at the array stabilizing rod. Get its energy level within the range of equilibrium. That'll help control its temperature.",
+          "zh-TW": "對準陣列穩定樁，保證它的能量在平衡狀態，就能控制住它的溫度。",
+          "zh-CN": "对准阵列稳定桩，保证它的能量在平衡状态，就能控制住它的温度。",
+          "ja": "安定杭に狙いを定め、エネルギーの均衡状態を保てれば、温度制御が可能となります。",
+          "ko": "배열의 안정 기둥을 정확하게 겨냥해서 에너지가 균형 상태를 유지하게 만들면 온도를 제어할 수 있어요."
+         }
+        },
+        {
+         "key": "radio_e6m3_10d3_002",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Did you ... activate this drone, Endmin? Its Arts Unit seems to be quite enhanced.",
+          "zh-TW": "這台無人機……是管理員喚醒的吧，它的施術單元好像被強化了。",
+          "zh-CN": "这台无人机……是管理员唤醒的吧，它的施术单元似乎被强化了。",
+          "ja": "このドローンは……蘇らせたのは、管理人でございますね。アーツユニットが強化されています。",
+          "ko": "이 드론... 관리자님이 깨우신 건가요? 드론의 아츠 유닛이 강화된 것 같네요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e6m3_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Harmonize the stabilizing rods with the jet drone",
+     "zh-TW": "使用射流無人機，平衡陣列穩定樁的能量",
+     "zh-CN": "使用射流无人机，平衡阵列稳定桩的能量",
+     "ja": "噴射ドローンを使用して安定杭を均衡状態に保つ",
+     "ko": "분사형 드론을 이용하여, 배열 안정 기둥을 에너지 균형 상태로 만들기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3_q#22",
+    "e6m3_q#5",
+    "e6m3d5_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Zhuang Fangyi",
+     "zh-TW": "與莊方宜交談",
+     "zh-CN": "与庄方宜交谈",
+     "ja": "ゾアン・ファンイと話す",
+     "ko": "장방이와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Zhuang Fangyi",
+     "zh-TW": "跟隨莊方宜",
+     "zh-CN": "跟随庄方宜",
+     "ja": "ゾアン・ファンイについていく",
+     "ko": "장방이를 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Help Zhuang Fangyi find the files",
+     "zh-TW": "幫助莊方宜找到檔案",
+     "zh-CN": "帮助庄方宜找到文件",
+     "ja": "ゾアン・ファンイの資料探しを手伝う",
+     "ko": "장방이를 도와 파일을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Zhuang Fangyi",
+     "zh-TW": "與莊方宜交談",
+     "zh-CN": "与庄方宜交谈",
+     "ja": "ゾアン・ファンイと話す",
+     "ko": "장방이와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Zhuang Fangyi",
+     "zh-TW": "跟隨莊方宜",
+     "zh-CN": "跟随庄方宜",
+     "ja": "ゾアン・ファンイについていく",
+     "ko": "장방이를 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Fangxing Avenue",
+     "zh-TW": "前往方興衢",
+     "zh-CN": "前往方兴衢",
+     "ja": "方興街に向かう",
+     "ko": "방흥거리로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Look for the sky pole",
+     "zh-TW": "尋找天樁的蹤跡",
+     "zh-CN": "寻找天桩的踪迹",
+     "ja": "天杭の行方を追う",
+     "ko": "천장의 흔적을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the child who lost the balloon",
+     "zh-TW": "與失去氣球的孩子交談",
+     "zh-CN": "与失去气球的孩子交谈",
+     "ja": "風船をなくした子どもと話す",
+     "ko": "풍선을 놓친 아이와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Keep looking for the sky pole",
+     "zh-TW": "繼續尋找天樁的蹤跡",
+     "zh-CN": "继续寻找天桩的踪迹",
+     "ja": "天杭の行方を引き続き追う",
+     "ko": "계속 천장의 흔적을 쫓기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Inspect the sprinkler truck",
+     "zh-TW": "檢查灑水車",
+     "zh-CN": "检查洒水车",
+     "ja": "散水車を調べる",
+     "ko": "살수차를 검사하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Zhuang Fangyi",
+     "zh-TW": "與莊方宜交談",
+     "zh-CN": "与庄方宜交谈",
+     "ja": "ゾアン・ファンイと話す",
+     "ko": "장방이와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Follow the sky pole",
+     "zh-TW": "跟隨天樁",
+     "zh-CN": "跟随天桩",
+     "ja": "天杭についていく",
+     "ko": "천장을 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3d5_q#14",
+    "e6m3d5_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Zhuang Fangyi",
+     "zh-TW": "與莊方宜交談",
+     "zh-CN": "与庄方宜交谈",
+     "ja": "ゾアン・ファンイと話す",
+     "ko": "장방이와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m3_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Fangxing Avenue",
+     "zh-TW": "前往方興衢",
+     "zh-CN": "前往方兴衢",
+     "ja": "方興街に向かう",
+     "ko": "방흥거리로 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e6m3_3d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e6m3_3d5_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The area upstairs is the administrative office and labs for various fields of science.",
+        "zh-TW": "樓上是行政區域與專業實驗室。",
+        "zh-CN": "楼上是行政区域与专业实验室。",
+        "ja": "上の階には行政管理区域と実験センターがあります。",
+        "ko": "위층에는 행정 구역과 전문 실험실이 있어요."
+       }
+      },
+      {
+       "key": "dlg_e6m3_3d5_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "However, I believe you'll be more interested in the data room.",
+        "zh-TW": "不過，也許你會對資料室更感興趣。",
+        "zh-CN": "不过，也许你会对资料室更感兴趣。",
+        "ja": "しかし、管理人は資料室にご興味をお寄せになるのではと。",
+        "ko": "아마... 제가 아는 관리자님이라면 자료실에 더 관심이 있으실 것 같네요."
+       }
+      },
+      {
+       "key": "dlg_e6m3_3d5_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Some of your old files and documents are stored there. Would you like to have a look?",
+        "zh-TW": "裡面還保存著你以前留下的檔案，想去看看嗎？",
+        "zh-CN": "里面还保存着你以前留下的文件，想去看看吗？",
+        "ja": "中には、かつての貴方が残した資料もございますよ。ご覧になりますか？",
+        "ko": "관리자님께서 남기셨던 파일들도 거기에 남아 있어요. 한번 가보시는 건 어떠세요?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m3_3d5_1_001",
+         "text": {
+          "en": "Sure.",
+          "zh-TW": "好啊。",
+          "zh-CN": "好啊。",
+          "ja": "うん。",
+          "ko": "좋아요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m3_3d5_004",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "This way, please.",
+        "zh-TW": "請。",
+        "zh-CN": "请。",
+        "ja": "では、ご案内いたします。",
+        "ko": "가시죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e6m3_17",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e6m3_17_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Tianshi Zhuang, Endmin, the blueprints for the Xiranite production facilities are ready. We can now progress to the next phase of our collaboration.",
+        "zh-TW": "莊天師，管理員，息壤生產設備的藍圖已經準備完畢，隨時可以繼續下一步的合作。",
+        "zh-CN": "庄天师，管理员，息壤生产设备的蓝图已经准备完毕，随时可以推进下一步的合作。",
+        "ja": "ゾアン天師、管理人。息壌生産設備の設計図が完成しました。次の段階に進めます。",
+        "ko": "장 천사님, 관리자, 식양 생산 설비의 청사진이 준비됐어요. 언제든지 다음 단계로 진행할 수 있어요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m3_17_1_001",
+         "text": {
+          "en": "Time to seek the answer.",
+          "zh-TW": "正好該去尋找那個答案了。",
+          "zh-CN": "正好该去寻找那个答案了。",
+          "ja": "うん。あの答えを探しに行こう。",
+          "ko": "마침 그 해답을 찾을 때가 온 것 같네요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e6m3_17_1_002",
+         "text": {
+          "en": "At least we're both seeking the same answers.",
+          "zh-TW": "至少我們想要的答案是一樣的。",
+          "zh-CN": "至少我们想要的答案是一样的。",
+          "ja": "少なくとも、目指す答えは同じはずだよ。",
+          "ko": "최소한... 우린 지금 같은 해답을 바라고 있어요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m3_17_005",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "I'm all ready.",
+        "zh-TW": "我隨時就緒。",
+        "zh-CN": "我随时就绪。",
+        "ja": "いつでも行けるよ。",
+        "ko": "준비됐어."
+       }
+      },
+      {
+       "key": "dlg_e6m3_17_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Good. I've notified Chen to make her way to the Core AIC Area. Let's rendezvous there!",
+        "zh-TW": "好，我已經通知陳前往集成核心區域，我們在那裡會合！",
+        "zh-CN": "好，我已经通知陈前往集成核心区域，我们在那里会合！",
+        "ja": "わかりました。集成工業エリアで合流しましょう。チェンにも連絡済です。",
+        "ko": "좋아, 천우한테 통합 핵심 구역에서 모이자고 전해놨어. 그쪽에서 합류하자."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m3_17_2_001",
+         "text": {
+          "en": "Join us at the Core AIC Area?",
+          "zh-TW": "一起去集成核心區域嗎？",
+          "zh-CN": "一起去集成核心区域吗？",
+          "ja": "一緒に集成工業エリアに行かない？",
+          "ko": "같이 갈래요?"
+         },
+         "lines": [
+          {
+           "key": "dlg_e6m3_17_003",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "Thank you, but no... I've already taken my break, so it's time to get myself back to the Institute of Materials Science. Then I'll head to the Main Pillar and monitor the Tianshi Pillar Array.",
+            "zh-TW": "不了……既然忙裡偷閒過了，我也得回到材料研究所，再回總樁監控天師樁陣列。",
+            "zh-CN": "不了……既然忙里偷闲过了，我也得回到材料研究所，再回总桩监控天师桩阵列。",
+            "ja": "いえ。ひとときの休息はもう終わりです。材料研究所に戻った後に総杭に向かい、天師杭陣の観測業務にあたらねばなりません。",
+            "ko": "아뇨... 이 정도 쉬었으면 충분해요. 저도 재료 연구소의 주 기둥으로 돌아가서 천사장 배열의 상태를 확인해 봐야겠어요."
+           }
+          },
+          {
+           "key": "dlg_e6m3_17_006",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "Nevertheless ... do allow me to express my gratitude.",
+            "zh-TW": "不過……讓我最後道一聲謝吧。",
+            "zh-CN": "不过……让我最后道一声谢吧。",
+            "ja": "しかし、最後に一言だけ――ありがとうございます。",
+            "ko": "이 말만은 꼭 전하고 싶어요. 감사해요."
+           }
+          },
+          {
+           "key": "dlg_e6m3_17_007",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "An eternity passed... Yet now, hope stirs again.",
+            "zh-TW": "很久很久了……我從未像現在這樣心懷希望。",
+            "zh-CN": "很久很久了……我从未像现在这样心怀希望。",
+            "ja": "こんなに希望に満ち溢れた気持ちは……すごく、すごく、久しぶりなのです……",
+            "ko": "이렇게 가슴속에 희망이 차오른 건, 정말... 오랜만이에요."
+           }
+          }
+         ]
+        },
+        {
+         "key": "option_dlg_e6m3_17_2_002",
+         "text": {
+          "en": "I hope I can stay for a while.",
+          "zh-TW": "我還想多留一下。",
+          "zh-CN": "我还想多留一会儿。",
+          "ja": "もう少しだけ、一緒にいたい。",
+          "ko": "전 좀 더 둘러보고 싶어요."
+         },
+         "lines": [
+          {
+           "key": "dlg_e6m3_17_004",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "Me too.",
+            "zh-TW": "我也想。",
+            "zh-CN": "我也想。",
+            "ja": "私も……同じ気持ちです……",
+            "ko": "저도 그러고 싶지만..."
+           }
+          },
+          {
+           "key": "dlg_e6m3_17_008",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "But Chang Yun has been sending me data for quite a while. The situation is getting a little hot.",
+            "zh-TW": "但其實從剛才開始，常澐就一直在傳數據給我，看來是按捺不住了。",
+            "zh-CN": "但其实从刚才开始，常沄就一直在给我发数据，看来是按捺不住了。",
+            "ja": "……しかし、先程からチャンがデータをこちらに送り続けているのです。もう、我慢の限界なのでしょう。",
+            "ko": "아까부터 상운이 계속 데이터를 보내오고 있어서, 먼저 가봐야 할 것 같아요."
+           }
+          },
+          {
+           "key": "dlg_e6m3_17_009",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "Next time we meet, I'll get to see the technological wonders of Endfield, right?",
+            "zh-TW": "不過，下次再見，我就能見識到終末地的奇蹟了吧？",
+            "zh-CN": "不过，下次再见，我就能见识到终末地的奇迹了吧？",
+            "ja": "それでは、次に会うときは「エンドフィールドの奇跡」――見せていただけますね？",
+            "ko": "다음에 만날 땐, 엔드필드가 이뤄낸 기적을 직접 제 눈으로 볼 수 있겠죠?"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e6m3_16",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e6m3_16_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Don't you want to spend more time here? There are still some documents in the data room.",
+        "zh-TW": "資料室裡還有一些，不再看看了？",
+        "zh-CN": "资料室里还有一些，不再看看了？",
+        "ja": "まだ資料はございますが、もう少し見ていかれますか？",
+        "ko": "자료실에 다른 파일도 있는데, 더 안 보실래요?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m3_16_1_001",
+         "text": {
+          "en": "Many things have happened since then...",
+          "zh-TW": "過去發生了很多事情……",
+          "zh-CN": "过去发生了很多事情……",
+          "ja": "これまでに、いろんなことがあった……",
+          "ko": "정말 많은 일이 있었네요..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e6m3_16_1_002",
+         "text": {
+          "en": "I'm afraid the answers aren't really here.",
+          "zh-TW": "……現在的我看再多，也很難得到答案。",
+          "zh-CN": "……现在的我看再多，也很难得到答案。",
+          "ja": "……でも、今の自分が見ても、答えは見つからない……",
+          "ko": "...지금의 저라면 아무리 많이 본다고 한들 제대로 된 답을 낼 수는 없을 것 같아요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m3_16_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "That being said, I was busy showing you around the place. I didn't even ask you how you felt about the city.",
+        "zh-TW": "說起來，一直都是我拉著你介紹這介紹那，都沒來得及聽聽你對這座城市的感受。",
+        "zh-CN": "说起来，一直都是我拉着你介绍这介绍那，都没来得及听听你对这座城市的感受。",
+        "ja": "ご案内ばかりで――武陵城についての所感を、お伺いしそびれてしまいましたね。",
+        "ko": "그러고 보니, 제가 일방적으로 소개하기만 했네요. 관리자님이 이 성을 어떻게 생각하시는지는 아직 제대로 들어본 적이 없어요."
+       }
+      },
+      {
+       "key": "dlg_e6m3_16_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "That was pretty rude of me.",
+        "zh-TW": "倒是顯得我有點不近人情。",
+        "zh-CN": "倒是显得我有些不近人情。",
+        "ja": "気が利かず、申し訳ございません。",
+        "ko": "제가 너무 융통성 없는 사람으로 보였던 건 아닐지..."
+       }
+      },
+      {
+       "key": "dlg_e6m3_16_004",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "So, Endmin. What do you think about this place?",
+        "zh-TW": "管理員，你覺得這裡如何？",
+        "zh-CN": "管理员，你觉得这里如何？",
+        "ja": "管理人は、ここを――どう思われましたか。",
+        "ko": "관리자님은... 여기를 어떻게 생각하세요?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m3_16_2_001",
+         "text": {
+          "en": "That's a very vague question!",
+          "zh-TW": "好籠統的問題！",
+          "zh-CN": "好笼统的问题！",
+          "ja": "随分ざっくりした質問だ……",
+          "ko": "너무 막연한 질문 아닌가요?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e6m3_16_2_002",
+         "text": {
+          "en": "I can't really answer that.",
+          "zh-TW": "有點回答不出來。",
+          "zh-CN": "有点答不上来。",
+          "ja": "うまく答えられない。",
+          "ko": "대답하기가 좀 어렵네요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e6m3_16_2_003",
+         "text": {
+          "en": "It's good.",
+          "zh-TW": "還行。",
+          "zh-CN": "还行。",
+          "ja": "まあまあかな……",
+          "ko": "그럭저럭..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m3_16_005",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Haha. Do you think you'll like this place?",
+        "zh-TW": "哈哈，那你會喜歡上這裡嗎？",
+        "zh-CN": "哈哈，那你会喜欢上这里吗？",
+        "ja": "……左様ですか。では、ここを好きになれそうでしょうか。",
+        "ko": "하하, 그럼 관리자님은 여기가 마음에 드시나요?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m3_16_3_001",
+         "text": {
+          "en": "Of course!",
+          "zh-TW": "那當然！",
+          "zh-CN": "那当然！",
+          "ja": "もちろん。",
+          "ko": "그건 당연하죠!"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e6m3_16_3_002",
+         "text": {
+          "en": "It's alright, I guess.",
+          "zh-TW": "也就那樣吧。",
+          "zh-CN": "也就那样吧。",
+          "ja": "なんとも言えないけど、多分。",
+          "ko": "그저 그래요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e6m3_16_3_003",
+         "text": {
+          "en": "Well, me from the past probably did.",
+          "zh-TW": "感覺至少當年我很喜歡這裡。",
+          "zh-CN": "感觉至少当年我很喜欢这里。",
+          "ja": "少なくとも、昔は好きだった気がする。",
+          "ko": "과거의 저였다면 좋아했을 거예요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m3_16_006",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m3_16_4_001",
+         "text": {
+          "en": "Still worried about Endfield's commitment?",
+          "zh-TW": "你還在擔心終末地不會傾力相助？",
+          "zh-CN": "你还在担心终末地不会倾力相助？",
+          "ja": "エンドフィールドがちゃんと協力してくれるか、心配？",
+          "ko": "아직도 엔드필드가 끝까지 돕지 않을까 봐 걱정하시는 건가요?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e6m3_16_4_002",
+         "text": {
+          "en": "We'll do what we can to protect Wuling City.",
+          "zh-TW": "我們會盡全力保護武陵城。",
+          "zh-CN": "我们会尽全力保护武陵城。",
+          "ja": "武陵城を、全力で守るよ。",
+          "ko": "저희는 최선을 다해서 무릉성을 지킬 거예요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m3_16_007",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Never doubted it.",
+        "zh-TW": "我沒懷疑過這一點。",
+        "zh-CN": "我没怀疑过这一点。",
+        "ja": "疑いなど、一切ございません。",
+        "ko": "그것에 대해서는 한 번도 의심한 적이 없어요."
+       }
+      },
+      {
+       "key": "dlg_e6m3_16_008",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I brought you here because I wanted to share a few moments from the past.",
+        "zh-TW": "之所以想帶你來這裡，也只是分享一些當年的回憶。",
+        "zh-CN": "之所以想带你来这里，也只是分享一些当年的回忆。",
+        "ja": "貴方をこちらにご案内して――あの頃の記憶を分かち合いたいと、思ってしまったのです。",
+        "ko": "관리자님과 여길 오고 싶었던 건... 그냥 그때의 추억을 같이 나누고 싶어서 그랬던 거예요."
+       }
+      },
+      {
+       "key": "dlg_e6m3_16_009",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Supervisor Perlica might need a while to get things done. Let's just wait outside.",
+        "zh-TW": "佩麗卡監督那邊好像還得花點時間，我們去外面等等吧。",
+        "zh-CN": "佩丽卡监督那边好像还得花些时间，我们去外面等等吧。",
+        "ja": "ペリカ監察官のほうはもう少し時間がかかるでしょうから、外でお待ちしましょう。",
+        "ko": "펠리카 감독관님 쪽은 아직 더 시간이 걸릴 것 같네요. 우린 밖으로 나가서 기다리죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_2_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Once we get past the Bell of Three Presences of the Tianshi Bureau Academy, we'll be pretty close.",
+        "zh-TW": "過了前面天師府學院的「三到鐘」，就快到了。",
+        "zh-CN": "过了前面天师府学院的“三到钟”，就快到了。",
+        "ja": "あの先、天師府学院の「三訓鐘」のとこ過ぎたら、もうすぐだよ。",
+        "ko": "저 앞에 천사부 학원의 '삼도종'만 지나면 금방 도착이야."
+       }
+      },
+      {
+       "key": "radio_e6m3_2_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Bell of Three Presences?",
+        "zh-TW": "「三到鐘」？",
+        "zh-CN": "“三到钟”？",
+        "ja": "「三訓鐘」？",
+        "ko": "'삼도종'?"
+       }
+      },
+      {
+       "key": "radio_e6m3_2_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "HAS motto. \"See true. Think clear. Practice plenty\". Three presences, see?",
+        "zh-TW": "學院的箴言，「眼到、心到、手到」。",
+        "zh-CN": "学院的箴言，“眼到、心到、手到”。",
+        "ja": "うん。学院の教訓――「目で見て、心で考え、手を動かせ」ってやつ。",
+        "ko": "응. 학원의 학훈이야. '눈도 닿고, 마음도 닿고, 손도 닿아야' 비로소 배움이 만들어진다는 뜻이지."
+       }
+      },
+      {
+       "key": "radio_e6m3_2_007",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Though my HAS friends always joked it meant: \"Eyes glazed. Brain fried. Hands cramped.\"",
+        "zh-TW": "不過，我以前在學院的朋友更喜歡解釋成「困到爆、學到瘋、考到茫」。",
+        "zh-CN": "不过，我以前在学院的朋友更喜欢解释成“困到爆、学到疯、考到蒙”。",
+        "ja": "ちなみにさ……「目を無理やり開き、心と頭に詰め込み、手は試験で止まる」って言ってた人もいたなあ。",
+        "ko": "근데, 학원 친구들은 '졸려서 머리는 책상에 닿고, 밀린 숙제는 천장에 닿고, 정신줄은 저세상에 닿아'서 삼도종이 아니냐고 하긴 해."
+       }
+      },
+      {
+       "key": "radio_e6m3_2_008",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "...Speaking of which, maybe I should reach out for a gathering or something.",
+        "zh-TW": "……話說，是不是該去找大家敘敘舊？",
+        "zh-CN": "……说起来，是不是该去找大伙儿叙叙旧？",
+        "ja": "……うーん、せっかくだし。みんなにちょっと会ってみようかなあ……",
+        "ko": "그러고 보니... 이왕 여기까지 왔으니, 그 친구들도 만나보는 게 좋으려나?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I'm doomed… Now I'll be stuck pulling this ridiculous face every single scan-in?!",
+        "zh-TW": "完了……該不會以後每次刷臉進門都要做鬼臉吧！",
+        "zh-CN": "完了……该不会以后每次刷脸进门都要做鬼脸吧！",
+        "ja": "むう……これからさ、顔認証のとき……ずっと変顔しなきゃってこと？",
+        "ko": "망했다... 그럼 난 앞으로도 계속 그런 웃긴 표정을 지어야 들어올 수 있다는 거야?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_5_004",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Wait... I think I hear a child crying.",
+        "zh-TW": "等等……孩子的哭聲？",
+        "zh-CN": "等等……孩子的哭声？",
+        "ja": "……子どもの泣き声？",
+        "ko": "잠시만요, 아이 우는 소리가 들렸는데..."
+       }
+      },
+      {
+       "key": "radio_e6m3_5_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I can't just ignore this...",
+        "zh-TW": "也不能放著不管……",
+        "zh-CN": "也不能放着不管……",
+        "ja": "放ってはおけませんね。",
+        "ko": "그냥 지나칠 수는... 없겠네요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_6_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "A child lost a balloon...",
+        "zh-TW": "孩子的氣球被捲跑了……",
+        "zh-CN": "孩子的气球被卷跑了……",
+        "ja": "子どもの風船が、飛ばされてしまったのですね……",
+        "ko": "아이가 풍선을 들고 있다가 놓친 것 같아요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_11_001",
+       "speaker": {
+        "en": "Excited Jogger {e6m3-Jogger A}",
+        "zh-TW": "興致勃勃的跑者{e6m3-跑者A}",
+        "zh-CN": "兴致勃勃的跑者{e6m3-跑者A}",
+        "ja": "楽しそうなランナー{e6m3-ランナーA}",
+        "ko": "흥미진진한 러너 {e6m3 - 러너 A}"
+       },
+       "text": {
+        "en": "Tianshi Zhuang? You finally found the time to come jogging with us.",
+        "zh-TW": "莊天師，今天怎麼有空參加我們的活動了？",
+        "zh-CN": "庄天师，今天怎么有空参加我们的活动了？",
+        "ja": "ゾアン天師、イベントに顔を出されるなんて、珍しいですね！",
+        "ko": "장 천사? 오늘 무슨 날이길래, 우리 행사에 올 시간이 났어?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_12_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Institute of Materials Science is up ahead.",
+        "zh-TW": "前面就是材料研究所。",
+        "zh-CN": "前面就是材料研究所。",
+        "ja": "この先が、材料研究所ね。",
+        "ko": "이 앞이 재료 연구소야."
+       }
+      },
+      {
+       "key": "radio_e6m3_12_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wow! They added another lab building in just a few years...",
+        "zh-TW": "哇，幾年之間，又擴建了一座實驗室啊……",
+        "zh-CN": "哇，几年之间，又扩建了一座实验室啊……",
+        "ja": "ほー……知らない間に、また実験室増えてる……",
+        "ko": "와, 몇 년 사이에 새로운 실험실이 또 하나 생겼네..."
+       }
+      },
+      {
+       "key": "radio_e6m3_12_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Out of the numerous HAS proposals for dealing with the Blight, Project Xiranite seems to be getting plenty of attention.",
+        "zh-TW": "看來，在宏科院無數種對抗侵蝕的方案中，「息壤計劃」也頗受重視。",
+        "zh-CN": "看来，在宏科院无数种对抗侵蚀的方案中，“息壤计划”也颇受重视。",
+        "ja": "「息壌プロジェクト」は宏科院における侵蝕対策の中でも、とても重視されているものみたいね。",
+        "ko": "이런 걸 보면, 홍산 과학원의 수많은 침식 대응 방안 중에서 '식양 프로젝트'는 꽤 중요한 위치를 차지하고 있는 것 같아."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_13_001",
+       "speaker": {
+        "en": "Tired Jogger {e6m3-Jogger D}",
+        "zh-TW": "筋疲力盡的跑者{e6m3-跑者D}",
+        "zh-CN": "筋疲力尽的跑者{e6m3-跑者D}",
+        "ja": "疲れ切ったランナー{e6m3-ランナーD}",
+        "ko": "기진맥진한 러너 {e6m3 - 러너 D}"
+       },
+       "text": {
+        "en": "Good ... day ... Tianshi ... Zhuang!",
+        "zh-TW": "莊……天……呃……好……呼！",
+        "zh-CN": "庄……天……呃……好……呼！",
+        "ja": "ゾ……ゾアンてんっ……こんにちは……ふぅっ……！",
+        "ko": "장 천사님, 안녕하세요..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_14_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, have you seen the balloon and sky pole?",
+        "zh-TW": "有看到氣球和天樁嗎？",
+        "zh-CN": "有看到气球和天桩吗？",
+        "ja": "風船と天杭は、どちらに行ってしまったのでしょうか。",
+        "ko": "풍선이랑 천장을 보셨나요?"
+       }
+      },
+      {
+       "key": "radio_e6m3_14_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "I only see a sprinkler truck involved in an accident...",
+        "zh-TW": "只有一輛出事故的灑水車……",
+        "zh-CN": "只有一辆出事故的洒水车……",
+        "ja": "事故を起こした散水車なら、1台見かけたけど……",
+        "ko": "살수차가 사고 난 걸 보긴 했는데..."
+       }
+      },
+      {
+       "key": "radio_e6m3_14_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "It must have been hit by the sky pole...",
+        "zh-TW": "看上去是被天樁撞到了。",
+        "zh-CN": "看上去是被天桩撞到了。",
+        "ja": "天杭と衝突したのではないでしょうか。",
+        "ko": "천장이랑 부딪혔나 보네요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_15_001",
+       "speaker": {
+        "en": "Curious Tianshi {Xiao Han}",
+        "zh-TW": "好奇的天師{小涵}",
+        "zh-CN": "好奇的天师{小涵}",
+        "ja": "興味津々な天師{ハン}",
+        "ko": "궁금해하는 천사 {함이}"
+       },
+       "text": {
+        "en": "Tianshi Zhuang, your new disciple?",
+        "zh-TW": "莊天師，這是你新收的弟子嗎？",
+        "zh-CN": "庄天师，这是你新收的弟子吗？",
+        "ja": "ゾアン天師、そちらは新しいお弟子さんですか？",
+        "ko": "장 천사님, 이분은 새로 들인 제자분이신가요?"
+       }
+      },
+      {
+       "key": "radio_e6m3_15_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Oh, no. This is the Endministrator of Endfield Industries.",
+        "zh-TW": "不，這位是終末地的管理員。",
+        "zh-CN": "不，这位是终末地的管理员。",
+        "ja": "いいえ。エンドフィールドの管理人でございますよ。",
+        "ko": "아니, 이분이 바로 엔드필드의 관리자님이셔."
+       }
+      },
+      {
+       "key": "radio_e6m3_15_003",
+       "speaker": {
+        "en": "Surprised Tianshi {Ah Zi}",
+        "zh-TW": "驚訝的天師{阿子}",
+        "zh-CN": "惊讶的天师{阿子}",
+        "ja": "驚く天師{アズ}",
+        "ko": "놀란 천사 {자이}"
+       },
+       "text": {
+        "en": "The Endministrator?! Seriously...?",
+        "zh-TW": "這位就是管理員？！真的假的……",
+        "zh-CN": "这位就是管理员？！真的假的……",
+        "ja": "この人があの管理人！？　うそ……本物？",
+        "ko": "이분이 그 관리자님이시라고요?! 거짓말..."
+       }
+      },
+      {
+       "key": "radio_e6m3_15_004",
+       "speaker": {
+        "en": "Curious Tianshi {Xiao Han}",
+        "zh-TW": "好奇的天師{小涵}",
+        "zh-CN": "好奇的天师{小涵}",
+        "ja": "興味津々な天師{ハン}",
+        "ko": "궁금해하는 천사 {함이}"
+       },
+       "text": {
+        "en": "Looks really young to me...",
+        "zh-TW": "看起來好年輕……",
+        "zh-CN": "看起来好年轻……",
+        "ja": "随分、お若い方なんですね……",
+        "ko": "엄청 젊어 보이는데..."
+       }
+      },
+      {
+       "key": "radio_e6m3_15_005",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Please don't mind them. Most of the young Tianshi never met you before. Hearsays and written records are all that they have.",
+        "zh-TW": "別介意，年輕天師們大多都沒有看過你本人，都是道聽途說。",
+        "zh-CN": "别介意，年轻天师们大都没有见过你本人，都是道听途说。",
+        "ja": "お気になさらず。学生は人伝に聞いた噂話ばかりを信じているのです。",
+        "ko": "신경 쓰지 마세요. 젊은 천사들은 대부분 관리자님을 소문으로만 알고 있으니까요."
+       }
+      },
+      {
+       "key": "radio_e6m3_15_006",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "In fact, they've been keen to see you after hearing you were coming.",
+        "zh-TW": "其實他們知道你要來，好奇得不得了。",
+        "zh-CN": "其实他们知道你要来，好奇得不得了。",
+        "ja": "実は貴方が来ると知って、皆楽しみにしていたのですよ――",
+        "ko": "사실 저 천사들 모두 관리자님이 오신다는 걸 알고 엄청나게 궁금해했어요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_16_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "It's just up ahead!",
+        "zh-TW": "就在前面！",
+        "zh-CN": "就在前面！",
+        "ja": "もうすぐです。",
+        "ko": "바로 앞에 있어요!"
+       }
+      },
+      {
+       "key": "radio_e6m3_16_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Let's hurry!",
+        "zh-TW": "快點！",
+        "zh-CN": "快点！",
+        "ja": "急ごう。",
+        "ko": "가죠!"
+       }
+      },
+      {
+       "key": "radio_e6m3_16_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Yeah!",
+        "zh-TW": "嗯！",
+        "zh-CN": "嗯！",
+        "ja": "はい！",
+        "ko": "네!"
+       }
+      },
+      {
+       "key": "radio_e6m3_16_004",
+       "speaker": {
+        "en": "Distant Voice {e6m3-Diner A}",
+        "zh-TW": "遠處的聲音{e6m3-食客A}",
+        "zh-CN": "远处的声音{e6m3-食客A}",
+        "ja": "遠くから聞こえる声{e6m3-客A}",
+        "ko": "먼 곳에서 들려온 목소리 {e6m3 - 식당 손님 A}"
+       },
+       "text": {
+        "en": "WOW—! What da...?!",
+        "zh-TW": "哎呀——！什麼東西！",
+        "zh-CN": "哎呀——！什么东西！",
+        "ja": "うわっ――！　なんだ、コレ！",
+        "ko": "으악! 이게 뭐야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_17_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The data room is upstairs from here.",
+        "zh-TW": "從這裡上去就是資料室。",
+        "zh-CN": "从这里上去就是资料室。",
+        "ja": "この階段の先に、資料室がございます。",
+        "ko": "이쪽으로 올라가면 바로 자료실이에요."
+       }
+      },
+      {
+       "key": "radio_e6m3_17_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "You should have full access to all the files.",
+        "zh-TW": "所有的檔案權限都已經向你開放了。",
+        "zh-CN": "所有的档案权限都已经向你开放了。",
+        "ja": "すべての資料における、管理人のアクセス権限を解放いたしました。",
+        "ko": "열람 권한은 제가 이미 열어드렸어요. 모든 파일을 보실 수 있을 거예요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_18_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "You once said that when the city was complete, you'd sprint from the east to west in one breath.",
+        "zh-TW": "你當年說，等到城市建成，要一口氣從城東跑到城西。",
+        "zh-CN": "你当年说，等到城市建成，要一口气从城东跑到城西。",
+        "ja": "仰っていましたね――武陵城が完成した暁には、端から端まで駆け抜けるのだと。",
+        "ko": "전에 관리자님이 성이 완공되면 동쪽 끝에서 서쪽 끝까지 한 번에 달려보겠다고 하신 적이 있어요."
+       }
+      },
+      {
+       "key": "radio_e6m3_18_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "But with all these stairs now... \"In one breath\" might be asking too much.",
+        "zh-TW": "不過現在的台階很多……一口氣，有點太累了。",
+        "zh-CN": "不过现在的台阶很多……一口气，有点太累了。",
+        "ja": "しかし、階段が多くございましょう？　少々骨が折れるかもしれませんね。",
+        "ko": "근데 지금은 계단이 너무 많아져서... 그렇게 하기에는 조금 힘들지도 모르겠네요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_19",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_19_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "We had an intense discussion to name the Xiranite Nexus. The debate actually turned physical.",
+        "zh-TW": "為了幫樞壤儀起名字，大家還動過手。",
+        "zh-CN": "为了给枢壤仪起名字，大家还动过手。",
+        "ja": "「枢壌儀」の名付けの際の揉め事も――覚えております。",
+        "ko": "중추 식양 장치의 이름을 정하는 문제로 다들 한바탕 말다툼을 했던 적도 있죠."
+       }
+      },
+      {
+       "key": "radio_e6m3_19_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Thankfully my mentor won in the end, or we'd have to call it ... *sigh* I still can't bring myself to say it...",
+        "zh-TW": "幸虧老師最後打贏了，不然這台儀器就得叫……嗯，現在也很難說出口。",
+        "zh-CN": "幸亏老师最后打赢了，不然这台仪器就得叫……嗯，现在也很难说出口。",
+        "ja": "結局、先生が拳で意見を通し――しかし、そうしなければ……少し口に出すのが憚られるものに……",
+        "ko": "마지막에 스승님이 이기셔서 다행이지, 아니었으면 이 기기의 이름이... 아, 지금도 입으로 꺼내기가 민망할 정도예요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_20_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Your last departure was so... abrupt. Not even a proper goodbye.",
+        "zh-TW": "你當時離開得很匆忙，沒有告別。",
+        "zh-CN": "你当时离开得很匆忙，没有告别。",
+        "ja": "風のように去った貴方に、お別れさえ叶わず。",
+        "ko": "그때 관리자님은 정말 급하게 떠나셨어요... 작별 인사 한마디도 없이..."
+       }
+      },
+      {
+       "key": "radio_e6m3_20_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "This city might've just been a pause for you... but we're not letting go of what you started here.",
+        "zh-TW": "武陵也許只是你漫長旅途中的一個落腳點，可依然有一群人，決心跟隨你的事業。",
+        "zh-CN": "武陵也许只是你漫长旅途中的一个落脚点，可依然有一群人，决心跟随你的事业。",
+        "ja": "武陵は長い旅の通過点だったかもしれません。それでも、志を継いだ者がここにいる事実に、変わりはございません。",
+        "ko": "무릉은... 어쩌면 관리자님의 긴 여정 속에서 잠시 머물렀던 장소일지도 몰라요. 하지만 관리자님과 뜻을 같이하겠다는 사람들이 여전히 이곳에 남아있다는 걸 기억해 주셨으면 좋겠어요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_24",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_24_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Over here, Endmin.",
+        "zh-TW": "管理員，走這邊。",
+        "zh-CN": "管理员，走这边。",
+        "ja": "管理人、こちらへどうぞ。",
+        "ko": "관리자님, 이쪽이에요."
+       }
+      },
+      {
+       "key": "radio_e6m3_24_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "This happens to be the students' recess. The place might get a little busy.",
+        "zh-TW": "這個時間剛好撞上學生們的休息時間，外面應該蠻熱鬧的。",
+        "zh-CN": "这会儿刚好撞上学生们的休息时间，外面估计挺热闹的。",
+        "ja": "今は休憩時間でございますから、外は一段と賑わっていることでしょうね。",
+        "ko": "마침 학생들이 쉬는 시간이라서 밖으로 나가면 꽤 떠들썩할 거예요."
+       }
+      },
+      {
+       "key": "radio_e6m3_24_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "To be honest, I wouldn't be getting this break if you never came to help us out.",
+        "zh-TW": "話說，這次要不是有你們幫忙，我都很難抽時間出來放鬆一下。",
+        "zh-CN": "说起来，这次要不是有你们帮忙，我都很难抽时间出来放松一下。",
+        "ja": "今回、皆様のお力添え無しでは、このように外に出ることなど、到底叶いませんでした。",
+        "ko": "그러고 보니... 이번에 관리자님께서 도와주지 않으셨다면, 이렇게 쉴 시간도 없었겠네요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_25",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_25_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Keep up with the sky pole, Endmin! Don't let it escape.",
+        "zh-TW": "管理員，跟緊天樁，別讓它跑了。",
+        "zh-CN": "管理员，跟紧天桩，别让它跑了。",
+        "ja": "管理人、天杭を追いましょう。見失ってはなりません。",
+        "ko": "관리자님, 천장을 바짝 따라가 주세요. 놓치면 안 돼요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_26",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_26_001",
+       "speaker": {
+        "en": "Slightly Sweating Jogger {e6m3-Jogger B}",
+        "zh-TW": "微微流汗的跑者{e6m3-跑者B}",
+        "zh-CN": "微微流汗的跑者{e6m3-跑者B}",
+        "ja": "汗をかいているランナー{e6m3-ランナーB}",
+        "ko": "약간 땀나는 러너 {e6m3 - 러너 B}"
+       },
+       "text": {
+        "en": "Wow. You actually brought a friend along, Tianshi Zhuang.",
+        "zh-TW": "咦，莊天師你今天不是一個人？",
+        "zh-CN": "咦，庄天师你今天不是一个人？",
+        "ja": "ゾアン天師、今日はお連れの方がいるんですね！",
+        "ko": "어? 장 천사, 오늘은 혼자가 아니네?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_27",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_27_001",
+       "speaker": {
+        "en": "Chill Jogger {e6m3-Jogger C}",
+        "zh-TW": "尚有餘力的跑者{e6m3-跑者C}",
+        "zh-CN": "尚有余力的跑者{e6m3-跑者C}",
+        "ja": "余裕そうなランナー{e6m3-ランナーC}",
+        "ko": "여유 있는 러너 {e6m3 - 러너 C}"
+       },
+       "text": {
+        "en": "Hoo... Hi there, Tianshi Zhuang...",
+        "zh-TW": "莊天師好……",
+        "zh-CN": "庄天师好……",
+        "ja": "ゾアン天師、こんにちは……",
+        "ko": "장 천사님, 안녕하세요..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m3_28",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m3_28_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Sorry, folks. We really need to pass through this place!",
+        "zh-TW": "不好意思，麻煩大家借過一下！",
+        "zh-CN": "不好意思，麻烦大家让一下！",
+        "ja": "申し訳ございませんが、道を開けてください。",
+        "ko": "다들 미안하지만, 잠깐 길 좀 비켜줘!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e6m3_2",
+  "dlg_e6m3_3",
+  "dlg_e6m3_4",
+  "dlg_e6m3_5",
+  "dlg_e6m3_7",
+  "dlg_e6m3_9",
+  "dlg_e6m3_10",
+  "dlg_e6m3_11",
+  "dlg_e6m3_14",
+  "dlg_e6m3_15"
+ ],
+ "notPlayed": [
+  "dlg_e6m3_6",
+  "dlg_e6m3_12",
+  "dlg_e6m3_13"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e6m3.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e6m3d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e6m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

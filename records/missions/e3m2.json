@@ -1,0 +1,597 @@
+{
+ "id": "e3m2",
+ "name": {
+  "en": "Counterstrike Brewing",
+  "zh-TW": "醞釀反擊",
+  "zh-CN": "酝酿反击",
+  "ja": "反撃の準備",
+  "ko": "반격의 준비"
+ },
+ "description": {
+  "en": "You receive a radio message from Crowe, head of the Originium Power Plant. You decide to head to the coordinates he provided to assess the situation at the power plant.",
+  "zh-TW": "管理員一行人收到了源石發電站負責人克勞的臨時通訊。眾人決定前往克勞傳送的座標，掌握源石發電站的現狀。",
+  "zh-CN": "管理员一行人收到了源石发电站负责人克劳的临时通信。众人决定前往克劳发送的坐标，掌握源石发电站的现状。",
+  "ja": "源石発電所の責任者クロウから非常用通信が届いた。送られてきた座標に向かい、源石発電所の現状について聞こう。",
+  "ko": "관리자 일행이 오리지늄 발전소의 책임자 크로의 임시 통신을 받는다. 그가 보낸 좌표로 이동하여 오리지늄 발전소의 상황을 파악해야 한다."
+ },
+ "parts": [
+  "e3m2"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 4,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Smoking Embers",
+   "zh-TW": "餘火狼煙",
+   "zh-CN": "余火狼烟",
+   "ja": "燻る残り火",
+   "ko": "잔불과 전쟁의 연기"
+  }
+ },
+ "prev": {
+  "id": "e3m1",
+  "name": {
+   "en": "Entering the Endgame",
+   "zh-TW": "初入終局",
+   "zh-CN": "初入终局",
+   "ja": "終局幕開",
+   "ko": "시작과 끝"
+  }
+ },
+ "next": {
+  "id": "e3m3",
+  "name": {
+   "en": "Scaldings of Utjug",
+   "zh-TW": "烙鐵灼痕",
+   "zh-CN": "烙铁灼痕",
+   "ja": "「烙鉄」の灼痕",
+   "ko": "인두의 상흔"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e3m2_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Find Crowe",
+     "zh-TW": "找到克勞",
+     "zh-CN": "找到克劳",
+     "ja": "クロウを捜す",
+     "ko": "크로를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m2_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers blocking your way",
+     "zh-TW": "擊敗攔路的裂地者",
+     "zh-CN": "击败拦路的裂地者",
+     "ja": "道を塞ぐランドブレーカーを倒す",
+     "ko": "길을 막는 랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m2_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Open the rolling gate and go to the lab",
+     "zh-TW": "開啟捲簾門，前往實驗室",
+     "zh-CN": "开启卷帘门，前往实验室",
+     "ja": "ゲートを開けて実験室に向かう",
+     "ko": "철제 문을 열고, 실험실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m2_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Find Crowe",
+     "zh-TW": "找到克勞",
+     "zh-CN": "找到克劳",
+     "ja": "クロウを捜す",
+     "ko": "크로를 찾기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e3m2_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e3m2_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Don't be afraid. We're Endfielders. We got rid of the breakers nearby.",
+        "zh-TW": "別怕，我們是終末地的人，附近的裂地者已經被我們解決了。",
+        "zh-CN": "别怕，我们是终末地的人，附近的裂地者已经被我们解决了。",
+        "ja": "あ、えっと……あたしたち、エンドフィールドだよ。この辺にいたランドブレーカー、全部やっておいたから！",
+        "ko": "무서워하실 필요 없어요. 저희는 엔드필드에서 온 사람들이거든요, 근처를 배회하고 있던 랜드브레이커도 다 처리했고요."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_002",
+       "speaker": {
+        "en": "Angro",
+        "zh-TW": "安格魯",
+        "zh-CN": "安格鲁",
+        "ja": "アンゲル",
+        "ko": "앙그로"
+       },
+       "text": {
+        "en": "Endfield...? Oh, wonderful! I couldn't figure out how to deal with these LBs.",
+        "zh-TW": "終末地……太好了！我正煩惱該怎麼應對他們。",
+        "zh-CN": "终末地……太好了！我正发愁该怎么应对他们。",
+        "ja": "なんと、エンドフィールドでしたか……助かりました！　どうしたものかと、困っていたところで……",
+        "ko": "엔드필드... 정말 다행이에요! 저 녀석들이랑 어떻게 맞서야 할지 걱정이 많았거든요."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Why are you here? This doesn't seem like a good hiding place.",
+        "zh-TW": "這裡不是個避難的好地方，你在這裡幹什麼？",
+        "zh-CN": "这儿不是个避难的好地方，你在这里干什么？",
+        "ja": "こんな危ないとこで何してるの？　早く、避難しなきゃなのに。",
+        "ko": "여긴 별로 숨기 좋은 곳이 아닌데, 왜 여기 계시는 거예요?"
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_004",
+       "speaker": {
+        "en": "Angro",
+        "zh-TW": "安格魯",
+        "zh-CN": "安格鲁",
+        "ja": "アンゲル",
+        "ko": "앙그로"
+       },
+       "text": {
+        "en": "I'm on a mission from Professor Crowe. Almost done, can't afford to screw this up now.",
+        "zh-TW": "就只差一步了，我不能搞砸克勞老師交給我的任務。",
+        "zh-CN": "就只差一步了，我不能搞砸克劳老师交给我的任务。",
+        "ja": "あと一歩なんです……！　クロウ先生に託された任務、絶対に投げ出すわけには……！",
+        "ko": "할 일이 조금 더 남았거든요. 크로 선생님이 저한테 맡겨 주신 임무를 망칠 수는 없으니까요."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Mission?",
+        "zh-TW": "任務？",
+        "zh-CN": "任务？",
+        "ja": "任務？",
+        "ko": "임무요?"
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_006",
+       "speaker": {
+        "en": "Angro",
+        "zh-TW": "安格魯",
+        "zh-CN": "安格鲁",
+        "ja": "アンゲル",
+        "ko": "앙그로"
+       },
+       "text": {
+        "en": "Yeah. I have to dismantle the safety devices of the energy reservoir for the final preparation.",
+        "zh-TW": "我要解除這片區域儲能池的安全裝置，做最後的準備。",
+        "zh-CN": "我要解除这一片区储能池的安全装置，做最后的准备。",
+        "ja": "ここ一帯のエネルギータンクの安全装置を解除してから、最後の準備を……",
+        "ko": "전 에너지 저장소의 안전장치를 해제해야 해요, 최후의 상황을 대비해서 말이죠."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Disable the safety? Hold on. Can you tell me what Mr. Crowe is planning?",
+        "zh-TW": "解除安全裝置？等等，克勞先生到底打算做什麼？",
+        "zh-CN": "解除安全装置？等等，克劳先生到底打算做什么？",
+        "ja": "安全装置を解除？　クロウさんは……何をしようとしているのですか？",
+        "ko": "안전장치를 해제한다고요? 잠시만요, 크로 씨는 대체 뭘 하시려는 거죠?"
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_008",
+       "speaker": {
+        "en": "Angro",
+        "zh-TW": "安格魯",
+        "zh-CN": "安格鲁",
+        "ja": "アンゲル",
+        "ko": "앙그로"
+       },
+       "text": {
+        "en": "We don't have many weapons at this power plant. But ... we can unleash the electrical power stored in the reservoir. This will generate an energy pulse capable of flattening the entire Power Plateau...",
+        "zh-TW": "這座發電站沒有配備太多作戰武器。但是，只要完全釋放儲能池的電能，就能產生足以夷平整個供能高地的能量衝擊……",
+        "zh-CN": "这座发电站没有配备太多作战武器。但是，只要完全释放储能池的电能，就能产生足以夷平整个供能高地的能量冲击……",
+        "ja": "この発電所は、武器の備えが十分ではないのです。しかし、タンク内のエネルギーを放出すれば、エネルギー高地を吹き飛ばせるはずですから……",
+        "ko": "이 발전소에는 작전에 사용할 만한 무기가 많지 않거든요. 하지만, 에너지 저장소의 전력을 완전히 해방하면 에너지 공급 고지를 통째로 쓸어버릴 만한 에너지 충격을 만들어낼 수 있죠..."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_009",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wait, wait, wait! I'm not hearing things, right? An energy pulse? To flatten the entire place?",
+        "zh-TW": "等一下，我沒聽錯吧？什麼能量衝擊？夷平哪裡？",
+        "zh-CN": "等一下，我没听错吧？什么能量冲击？夷平哪里？",
+        "ja": "ん？　待って……エネルギーを放出？　吹き飛ばすって……",
+        "ko": "잠깐만요, 제가 제대로 들은 거죠? 에너지 충격을 어쩐다고요? 어디를 쓸어버려요?"
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_010",
+       "speaker": {
+        "en": "Angro",
+        "zh-TW": "安格魯",
+        "zh-CN": "安格鲁",
+        "ja": "アンゲル",
+        "ko": "앙그로"
+       },
+       "text": {
+        "en": "Don't worry. This is our ultimate counter. We'll evac the survivors first before continuing with this operation.",
+        "zh-TW": "不用擔心，這是最終手段，我們會先找機會把倖存者送出去，再作下一步打算。",
+        "zh-CN": "不用担心，这是最终手段，我们会先找机会把幸存者送出去，再作下一步打算。",
+        "ja": "心配いりませんよ。これは、最後の話ですから。まずは生存者を避難させてから、次の段階に入ります。",
+        "ko": "걱정하지 마세요, 이건 최후의 수단이니까요. 기회를 봐서 생존자들을 안전하게 대피시키는 게 우선이에요. 그다음에 다시 계획을 세울 거고요."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Please calm down. Think carefully: is this really Mr. Crowe's plan? Does he intend to take the Landbreakers down with him?",
+        "zh-TW": "你先冷靜！這……是克勞先生的計劃嗎？他打算和裂地者同歸於盡？",
+        "zh-CN": "你先冷静！这……是克劳先生的计划吗？他打算和裂地者同归于尽？",
+        "ja": "落ち着いて……！　それがクロウさんの計画ですか？　ランドブレーカーと道連れになるつもりで……",
+        "ko": "일단 진정하세요! 그러니까... 이게 크로 씨의 계획이라고요? 크로 씨는 랜드브레이커랑 같이 죽으실 생각인가요?"
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_012",
+       "speaker": {
+        "en": "Angro",
+        "zh-TW": "安格魯",
+        "zh-CN": "安格鲁",
+        "ja": "アンゲル",
+        "ko": "앙그로"
+       },
+       "text": {
+        "en": "We failed to fight off the LBs and they took the entire Power Plateau. So many have died... This is our responsibility.",
+        "zh-TW": "我們沒有阻止裂地者占領整個供能高地，有很多人犧牲了……這是我們的責任。",
+        "zh-CN": "我们没能阻止裂地者占领整个供能高地，有很多人牺牲了……这是我们的责任。",
+        "ja": "ランドブレーカーにエネルギー高地を奪われて、そのせいでたくさんの仲間が犠牲になって……すべて、我々の責任です。",
+        "ko": "저희가 에너지 공급 고지로 몰려오는 랜드브레이커를 제대로 막지 못했기 때문에 많은 사람이 희생된 거니까요... 이건 저희가 마땅히 져야 할 책임이에요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e3m2_1_1_001",
+         "text": {
+          "en": "You shouldn't blame yourself.",
+          "zh-TW": "這不怪你們。",
+          "zh-CN": "这不怪你们。",
+          "ja": "君たちのせいじゃない。",
+          "ko": "당신들의 잘못이 아니에요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e3m2_1_1_002",
+         "text": {
+          "en": "You don't have to go so far to bear this burden.",
+          "zh-TW": "你們不必以這樣的方式承擔責任。",
+          "zh-CN": "你们不必以这样的方式承担责任。",
+          "ja": "そんなやり方で責任を負う必要はない。",
+          "ko": "이런 방식으로 책임을 지지 않아도 돼요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e3m2_1_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It's an accident and none of you should be blaming yourselves. And we certainly don't need to go to such extreme lengths to solve the issue. We're here, and we can take care of the rest.",
+        "zh-TW": "這是一場意外，你們不需要自責，也不需要用這麼極端的方式解決問題。現在我們來了，把後續都交給我們好嗎？",
+        "zh-CN": "这是一场意外，你们不需要自责，也不需要用这么极端的方式解决问题。现在我们来了，把后续都交给我们好吗？",
+        "ja": "これは予測できない事故のようなものです。自分を責める必要も……無謀な選択をする必要もありません。それに、私たちがいます……あとのことは、任せてもらえませんか？",
+        "ko": "예기치 못한 사고였잖아요. 여러분이 자책할 필요도, 이렇게 극단적인 방법으로 문제를 해결하려 할 필요도 없어요. 이제 저희가 왔으니 뒷일은 저희한테 맡겨주지 않으시겠어요?"
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_014",
+       "speaker": {
+        "en": "Angro",
+        "zh-TW": "安格魯",
+        "zh-CN": "安格鲁",
+        "ja": "アンゲル",
+        "ko": "앙그로"
+       },
+       "text": {
+        "en": "But...",
+        "zh-TW": "可是……",
+        "zh-CN": "可是……",
+        "ja": "しかし……",
+        "ko": "하지만..."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_015",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We received a call from Mr. Crowe and we're planning to look for him. Perhaps we should decide upon our next move after we exchange our intel with each other.",
+        "zh-TW": "我們收到了克勞先生的聯絡，正打算去找他。至少先等我們匯總完彼此掌握的情報之後，再做決斷也不遲。",
+        "zh-CN": "我们收到了克劳先生的联络，正打算去找他。至少先等我们汇总完彼此掌握的情报之后，再做决断也不迟。",
+        "ja": "私たちはクロウさんから通信を受けて、これから会いに行くところなんです。お互いの情報を共有してからでも遅くないと思いますから……",
+        "ko": "저희는 지금 크로 씨의 연락을 받고, 직접 만나러 가는 길이에요. 최소한, 먼저 서로가 가진 정보를 정리한 다음에 다시 결정해도 늦지 않잖아요."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_016",
+       "speaker": {
+        "en": "Angro",
+        "zh-TW": "安格魯",
+        "zh-CN": "安格鲁",
+        "ja": "アンゲル",
+        "ko": "앙그로"
+       },
+       "text": {
+        "en": "Okay ... fine. Professor Crowe is in the control room not too far away. But I must stay at my post. Someone has to be here and act quickly once we get a greenlight for the plan.",
+        "zh-TW": "那……好吧。克勞老師就在不遠處的控制室。不過，我還是得守在這裡。一旦確認計劃需要繼續執行，就必須有人立刻做出反應。",
+        "zh-CN": "那……好吧。克劳老师就在不远处的操作间。不过，我还是得守在这里。一旦确认计划需要继续执行，就必须有人立刻做出反应。",
+        "ja": "そうですか……わかりました。クロウ先生は近くの作業場にいます。私は……ここに残ります。計画を実行するとなれば、即座に対応しなければいけませんから。",
+        "ko": "그, 그렇다면... 알겠어요. 크로 선생님은 바로 근처 제어실에 계세요. 그래도 전 여기 계속 남아 있을게요. 만에 하나, 계획을 속행하는 걸로 결론이 난다면... 그 즉시 움직일 사람이 필요하니까요."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_017",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Well, be safe out here. Call for help if you see the breakers. I'll be with you in a flash.",
+        "zh-TW": "那你千萬要小心，如果發現了裂地者，就立馬呼救。我會第一時間趕來。",
+        "zh-CN": "那你千万要小心，如果发现了裂地者，就立马呼救。我会第一时间赶来。",
+        "ja": "でも……もし、ランドブレーカーが来たら、すぐに呼んでね！　あたし、飛んでくるから。",
+        "ko": "그럼 꼭 조심하셔야 해요. 랜드브레이커를 보면 주저 말고 구조 요청을 하시고요. 제가 바로 달려올게요."
+       }
+      },
+      {
+       "key": "dlg_e3m2_1_018",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Perhaps this is what Mr. Crowe warned us about... Endmin, we should look for him quickly.",
+        "zh-TW": "難道說克勞先生的警告指的就是這個嗎……管理員，我們快去找他吧。",
+        "zh-CN": "难道说克劳先生的警告指的就是这个吗……管理员，我们快去找他吧。",
+        "ja": "クロウさんが言っていた「警告」……この話かもしれません。管理人、急いで向かいましょう。",
+        "ko": "설마, 크로 씨가 경고했던 게 이걸 말하는 거였던 걸까... 관리자, 빨리 움직이자."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e3m2_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m2_8_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "This transport belt is huge. Are they using it to move fuel?",
+        "zh-TW": "好大規格的傳送帶，是用來運送燃料的嗎？",
+        "zh-CN": "好大规格的传送带，是用来运送燃料的吗？",
+        "ja": "なんか、すごいベルトコンベアだね。燃料の運搬用なのかな。",
+        "ko": "컨베이어 벨트가 엄청 크네... 연료 운송할 때 쓰이는 건가?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m2_5d2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m2_5d2_001",
+       "speaker": {
+        "en": "Angro",
+        "zh-TW": "安格魯",
+        "zh-CN": "安格鲁",
+        "ja": "アンゲル",
+        "ko": "앙그로"
+       },
+       "text": {
+        "en": "Uhhhh... Who? Who's there?",
+        "zh-TW": "誰？誰進來了！",
+        "zh-CN": "谁？谁进来了！",
+        "ja": "……誰だ？　入ってきたのは誰だ！",
+        "ko": "누, 누구야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m2_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m2_7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Enemies!",
+        "zh-TW": "還有敵人！",
+        "zh-CN": "还有敌人！",
+        "ja": "敵だ！",
+        "ko": "여기도 적이야!"
+       }
+      },
+      {
+       "key": "radio_e3m2_7_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Watch this!",
+        "zh-TW": "看招——!",
+        "zh-CN": "看招——！",
+        "ja": "いくよ――！",
+        "ko": "받아라!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e3m2_2"
+ ],
+ "notPlayed": [
+  "dlg_e3m2_3"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e3m2.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e3m2"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

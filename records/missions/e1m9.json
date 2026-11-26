@@ -14,6 +14,9 @@
   "ja": "谷地通路とエネルギー高地を繋いでいた橋が破壊されてしまった。別の道を探さなくては。",
   "ko": "협곡길과 에너지 공급 고지를 잇는 다리가 파괴됐다. 관리자 일행은 다른 경로를 찾아야 한다."
  },
+ "parts": [
+  "e1m9"
+ ],
  "chapter": {
   "n": 1,
   "num": {
@@ -2718,9 +2721,13 @@
  "notPlayed": [],
  "sources": {
   "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
-  "mission": "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e1m9.json",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e1m9.json"
+  ],
   "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
-  "trees": "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e1m9",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e1m9"
+  ],
   "processes": "https://wiki.biligame.com/zmd/主线任务"
  }
 }

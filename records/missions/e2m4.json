@@ -1,0 +1,1786 @@
+{
+ "id": "e2m4",
+ "name": {
+  "en": "Walk in the Park",
+  "zh-TW": "園區穿行",
+  "zh-CN": "园区穿行",
+  "ja": "エリア進行",
+  "ko": "연구 구역 탐색"
+ },
+ "description": {
+  "en": "You try to make your way across the Originium Science Park but many paths within the Park are blocked by the Blight. You must figure a way to safely navigate through this Blighted mess.",
+  "zh-TW": "管理員一行人試圖穿過源石實驗園區。受到侵蝕的影響，園區內各處難以通行，管理員等人必須設法找出一條能夠通行的路線。",
+  "zh-CN": "管理员一行试图穿过源石实验园区。受到侵蚀的影响，园区内各处难以通行，管理员等人必须设法找出一条能够通行的路线。",
+  "ja": "侵蝕の影響で源石実験エリア内には通れない場所が複数ある。道を探しながら実験エリアを通過しよう。",
+  "ko": "관리자 일행이 오리지늄 실험 구역을 통과하려 한다. 하지만 침식의 영향으로 인해 실험 구역 곳곳이 막혀있는 탓에 통행할 수 있는 경로를 찾아야 한다."
+ },
+ "parts": [
+  "e2m4"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e2m3",
+  "name": {
+   "en": "Park Way Party",
+   "zh-TW": "推開園門",
+   "zh-CN": "推开园门",
+   "ja": "ゲート開門",
+   "ko": "연구 구역 진입"
+  }
+ },
+ "next": {
+  "id": "e2m5",
+  "name": {
+   "en": "Mystery in the Building",
+   "zh-TW": "詭樓尋蹤",
+   "zh-CN": "诡楼寻踪",
+   "ja": "奇楼捜索",
+   "ko": "수상한 건물 탐색"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m4_q#1",
+    "e2m4_q#2",
+    "e2m4_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Originium Science Park",
+     "zh-TW": "進入源石實驗園區",
+     "zh-CN": "进入源石实验园区",
+     "ja": "源石実験エリアに入る",
+     "ko": "오리지늄 실험 구역으로 진입하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m4_2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m4_2_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "The Blight has blocked this path.",
+          "zh-TW": "這裡被侵蝕阻擋了。",
+          "zh-CN": "这里被侵蚀阻挡了。",
+          "ja": "ここは侵蝕で進めない。",
+          "ko": "이쪽 길은 침식 때문에 막혔어."
+         }
+        },
+        {
+         "key": "radio_e2m4_2_002",
+         "speaker": {
+          "en": "Tata {TA-TA Prototype}",
+          "zh-TW": "塔塔{TA-TA原型機}",
+          "zh-CN": "塔塔{TA-TA原型机}",
+          "ja": "タタ{TA-TA試作モデル}",
+          "ko": "타타 {TA-TA 프로토타입}"
+         },
+         "text": {
+          "en": "*Pained emote*",
+          "zh-TW": "（難受的表情）",
+          "zh-CN": "（难受的表情）",
+          "ja": "（つらそうな顔）",
+          "ko": "(괴로운 표정)"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m4_3",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m4_3_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "It seems that Tata isn't doing too good. We should look for another way.",
+          "zh-TW": "塔塔的情況好像不太妙，我們還是找找別的路吧。",
+          "zh-CN": "塔塔的情况似乎不太妙，我们还是找找别的路吧。",
+          "ja": "タタも苦しそうね……他の道を探しましょう。",
+          "ko": "타타의 상태가 안 좋아, 다른 길을 찾아보자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m4_q#4",
+    "e2m4_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way to get through the Originium Science Park",
+     "zh-TW": "尋找穿過源石實驗園區的路",
+     "zh-CN": "寻找穿过源石实验园区的路",
+     "ja": "源石実験エリアを通り抜けられる道を探す",
+     "ko": "오리지늄 실험 구역을 지나가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m4_q#6",
+    "e2m4_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Protocom Signal Tower",
+     "zh-TW": "前往協議通訊電波塔",
+     "zh-CN": "前往协议通讯信号塔",
+     "ja": "協約通信電波塔に向かう",
+     "ko": "프로토콜 통신 신호탑으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m4_q#8",
+    "e2m4_q#9",
+    "e2m4_q#10",
+    "e2m4_q#11",
+    "e2m4_q#12",
+    "e2m4_q#13",
+    "e2m4_q#14",
+    "e2m4_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Go through the underground area",
+     "zh-TW": "穿過地下區域",
+     "zh-CN": "穿过地下区域",
+     "ja": "地下を通り抜ける",
+     "ko": "지하 구역을 통과하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m4_10",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m4_10_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "We can head down here.",
+          "zh-TW": "這裡可以下去。",
+          "zh-CN": "这里可以下去。",
+          "ja": "ここから降りられる。",
+          "ko": "여기로 내려갈 수 있어."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m4_11d5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m4_11d5_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "The area up ahead was used for Originium cultivation.",
+          "zh-TW": "前面是用於培育源石的區域。",
+          "zh-CN": "前面是用于培育源石的区域。",
+          "ja": "この先は源石を培養するエリアよ。",
+          "ko": "저 앞은 오리지늄을 재배하는 구역이야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m4_q#16",
+    "e2m4_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the surface",
+     "zh-TW": "返回地面",
+     "zh-CN": "返回地面",
+     "ja": "地上に戻る",
+     "ko": "지상으로 돌아가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m4_18",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m4_18_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "The elevator is over there!",
+          "zh-TW": "電梯在那邊！",
+          "zh-CN": "电梯在那边！",
+          "ja": "リフト、あっちだね！",
+          "ko": "저쪽에 엘리베이터가 있어!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m4_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Connect Tata to the Protocom Signal Tower",
+     "zh-TW": "連接塔塔與協議通訊電波塔",
+     "zh-CN": "连接塔塔与协议通讯信号塔",
+     "ja": "タタを協約通信電波塔に接続する",
+     "ko": "타타와 프로토콜 통신 신호탑을 연결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m4_q#19",
+    "e2m4_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Attack and destroy the Blight Core",
+     "zh-TW": "攻擊並破壞侵蝕核心",
+     "zh-CN": "攻击并破坏侵蚀核心",
+     "ja": "侵蝕コアを攻撃して破壊する",
+     "ko": "침식 코어를 파괴하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m4_20",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m4_20_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Yvonne, I really wanted to ask this question from the start. Did you make those drone bombers?",
+          "zh-TW": "伊馮，我剛剛就想問了，無人機炸彈是你的手筆嗎？",
+          "zh-CN": "伊冯，我刚刚就想问了，无人机炸弹是你的手笔吗？",
+          "ja": "イヴォンヌ、質問！　気になってたんだけどさ。ドローンの爆弾みたいなやつ、イヴォンヌが作ったの？",
+          "ko": "이본 씨, 아까부터 궁금했는데요. 혹시 드론의 폭탄도 직접 만드신 건가요?"
+         }
+        },
+        {
+         "key": "radio_e2m4_20_002",
+         "speaker": {
+          "en": "Yvonne {Voice Changed Yvonne}",
+          "zh-TW": "伊馮{變聲器伊馮}",
+          "zh-CN": "伊冯{变声器伊冯}",
+          "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+          "ko": "이본 {음성 변조기를 사용한 이본}"
+         },
+         "text": {
+          "en": "Of course I did! I see you've already met my Tweety-Bombs.",
+          "zh-TW": "當然！看來你們已經見過我的小暴鴒了！",
+          "zh-CN": "当然！看来你们已经见过我的小暴鸰了！",
+          "ja": "あ、ボムバチちゃん、見た？　もちろん、アタシの自信作だよ。",
+          "ko": "당연하지! 딱 보니 너희들 내 짹짹이를 이미 만난 모양이네!"
+         }
+        },
+        {
+         "key": "radio_e2m4_20_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Tweety-Bombs?",
+          "zh-TW": "小暴鴒？",
+          "zh-CN": "小暴鸰？",
+          "ja": "ボムバチ……ちゃん？",
+          "ko": "짹짹이요?"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m4_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Yvonne's lab",
+     "zh-TW": "前往伊馮的實驗室",
+     "zh-CN": "前往伊冯的实验室",
+     "ja": "イヴォンヌの実験室に向かう",
+     "ko": "이본의 실험실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m4_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Anomalous Landbreakers",
+     "zh-TW": "擊敗異常的裂地者",
+     "zh-CN": "击败异常的裂地者",
+     "ja": "変異したランドブレーカーを倒す",
+     "ko": "이상 상태인 랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m4_q#23"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Yvonne's lab",
+     "zh-TW": "前往伊馮的實驗室",
+     "zh-CN": "前往伊冯的实验室",
+     "ja": "イヴォンヌの実験室に向かう",
+     "ko": "이본의 실험실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m4_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m4_1_006",
+       "speaker": {
+        "en": "Broadcast {Voice Changed Yvonne}",
+        "zh-TW": "廣播喇叭{變聲器伊馮}",
+        "zh-CN": "喇叭广播{变声器伊冯}",
+        "ja": "放送{イヴォンヌ（変声機）}",
+        "ko": "방송 스피커 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "Intruders! Listen up! This is my turf! I've prepared some serious hell for all of you, furnished with my latest and most powerful defense system!",
+        "zh-TW": "你們這些入侵者都給我聽好了！這裡是我的地盤！我在這裡布置了天羅地網，還有新研發的最強防禦系統——",
+        "zh-CN": "你们这些入侵者都给我听好了！这里是我的地盘！我在这里布置了天罗地网，还有新研发的最强防御系统——",
+        "ja": "侵入者に告ぐ！　ココはアタシのナワバリなんだからね！　バンバントラップ仕掛けといたし、超最強、新開発の防御システム――",
+        "ko": "침입자들 잘 들어! 여긴 내 구역이야! 이곳에 발을 들인 걸 곧 후회하게 될 거야, 새로 개발한 최강의 방어 시스템이 너희를 쓸어버릴 거거든!"
+       }
+      },
+      {
+       "key": "dlg_e2m4_1_007",
+       "speaker": {
+        "en": "Broadcast {Voice Changed Yvonne}",
+        "zh-TW": "廣播喇叭{變聲器伊馮}",
+        "zh-CN": "喇叭广播{变声器伊冯}",
+        "ja": "放送{イヴォンヌ（変声機）}",
+        "ko": "방송 스피커 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "Generation 6 Order of Steel Oath REMAKE... So, for all you dumb-dumb crazies messing up my place! Incineration awaits!",
+        "zh-TW": "重製版第六代鐵誓軍型……無知又狂妄的入侵者們！等著被燒成灰吧！",
+        "zh-CN": "重制版第六代铁誓军型……无知又狂妄的入侵者们！等着被烧成灰吧！",
+        "ja": "第6世代鉄誓軍型・リメイクVer……ココに来たこと、後悔しろー！　燃やして灰にしてやるー！",
+        "ko": "무지하고 오만한 침입자 녀석들! 거기 딱 기다려! 철의 서약군 제6세대 리마스터 버전이... 너희를 재로 만들어 줄 테니까!"
+       }
+      },
+      {
+       "key": "dlg_e2m4_1_008",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "What was that...?",
+        "zh-TW": "這是……",
+        "zh-CN": "这是……",
+        "ja": "これって……",
+        "ko": "이건..."
+       }
+      },
+      {
+       "key": "dlg_e2m4_1_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These emotes look rather familiar. Don't they remind you of Tata?",
+        "zh-TW": "這個表情圖案有點眼熟，是不是有點像塔塔？",
+        "zh-CN": "这个表情图案有点眼熟，是不是有点像塔塔？",
+        "ja": "あの顔さ……なんか、タタっぽいね？",
+        "ko": "이 표정들, 어디서 본 것 같은데... 타타랑 비슷한 것 같지 않아?"
+       }
+      },
+      {
+       "key": "dlg_e2m4_1_004",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Homely emote*",
+        "zh-TW": "（自然的表情）",
+        "zh-CN": "（自然的表情）",
+        "ja": "（いつもの顔）",
+        "ko": "(태연한 표정)"
+       }
+      },
+      {
+       "key": "dlg_e2m4_1_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Hmm... The creator does leave a rather obvious signature in these tiny details.",
+        "zh-TW": "嗯……在這些小細節上，製作者的個人風格體現得還真是明顯。",
+        "zh-CN": "嗯……在这些小细节上，制作者的个人风格体现得还真是明显。",
+        "ja": "ふぅ……作った人の「センス」は、これほど鮮明に見えるものなのね。",
+        "ko": "응... 이런 세밀한 부분에서부터 제작자의 개인 취향이 확실하게 드러나는 것 같네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m4_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m4_3_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Blightflood clogged most of our paths.",
+        "zh-TW": "侵蝕流堵塞了大多數去路。",
+        "zh-CN": "侵蚀流堵塞了大多数去路。",
+        "ja": "流れてきた侵蝕が、ほぼすべての道を塞いでいる……",
+        "ko": "침식 사태 때문에 대부분의 길목이 막혔어."
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Look. That's the building we're trying to reach, but there's no way of us getting through that door.",
+        "zh-TW": "看，我們要去的那棟樓，門口完全沒辦法通行了。",
+        "zh-CN": "看，我们要去的那栋楼，门口完全没法通行了。",
+        "ja": "見て、私たちが向かおうとしていたあの建物……入口が完全に塞がれている。",
+        "ko": "봐, 우리가 가야 하는 건물의 입구도 완전히 막혀 있어."
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Looks like we'll need Tata to run a few more scans. I think it has cooled down enough...",
+        "zh-TW": "只能讓塔塔多掃幾次了，現在好像也冷卻下來了……",
+        "zh-CN": "只能让塔塔多扫几次了，现在好像也冷却下来了……",
+        "ja": "タタに頑張ってもらうしかないのかな。ちょっと、温度は下がってきてるけどさ……",
+        "ko": "타타가 몇 번 더 스캔하는 수밖에 없겠네. 이제 온도도 거의 내려간 것 같아..."
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_004",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Rejection emote*",
+        "zh-TW": "（抗拒的表情）",
+        "zh-CN": "（抗拒的表情）",
+        "ja": "（戸惑っている顔）",
+        "ko": "(싫어하는 표정)"
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Huh...? Tata, are you alright?",
+        "zh-TW": "欸？……塔塔你還好嗎？",
+        "zh-CN": "欸？……塔塔你还好吗？",
+        "ja": "ん……？　タタ、大丈夫？",
+        "ko": "어? 타타... 너 괜찮아?"
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It seems a little hesitant... The previous scan overheated Tata, and it might not hold up if we use it over and over again.",
+        "zh-TW": "它看起來有點牴觸……剛才掃描後就有點過熱了，一路掃過去的話，多半是撐不住的。",
+        "zh-CN": "它看起来有些抵触……刚才扫描后就有些过热了，一路扫过去的话，多半是撑不住的。",
+        "ja": "少し難しそうね……1度のスキャンでもオーバーヒートしたのだから、何度も続けたらもたないかもしれない。",
+        "ko": "타타가 좀 꺼려 하는 것 같아... 좀 전에 스캔할 때도 과열됐으니, 앞으로 계속 스캔하면서 지나가다간 얼마 버티지 못할 거야."
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We need to improve our scanning efficiency to reduce the number of scans. Maybe we can ... find a better position and locate multiple Blight Cores at once?",
+        "zh-TW": "得想辦法提升掃描效率，減少掃描的次數。比如……找到更好的位置，一次解決多個核心？",
+        "zh-CN": "得想办法提升扫描效率，减少扫描的次数。比如……找到更好的位置，一次解决多个核心？",
+        "ja": "どうにかして効率を上げて、スキャンの回数を減らさないと……そうね、1度に複数のコアをスキャンできるような場所を探すとか……",
+        "ko": "스캔 효율을 높이면서 최대한 스캔 횟수를 줄이는 방법을 찾아야 돼. 예를 들어... 좋은 위치에서 스캔 한 번으로 여러 코어를 해결한다든지."
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_008",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The Blight is messing up the radio comms. We lost Andre again.",
+        "zh-TW": "侵蝕影響太嚴重，又聯絡不到安德烈了。",
+        "zh-CN": "侵蚀影响太严重，又联系不上安德烈了。",
+        "ja": "でも、侵蝕のせいで、アンドレイさんとは連絡取れなくなっちゃったし……",
+        "ko": "침식의 영향이 너무 심각하네... 안드레 씨랑 연락도 안 되고."
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_009",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "There's a Protocom Signal Tower in the Park. We can use it to amplify our signals.",
+        "zh-TW": "園區內有協議通訊電波塔，我們可以用它放大訊號。",
+        "zh-CN": "园区内有协议通讯信号塔，我们可以用它放大信号。",
+        "ja": "――実験エリア内には協約通信電波塔があるわ。信号を増幅させれば、通信ができるようになる可能性が……",
+        "ko": "실험 구역 내부에 프로토콜 통신 신호탑이 있어, 그걸 사용하면 신호를 증폭할 수 있을 거야."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m4_3_1_001",
+         "text": {
+          "en": "......",
+          "zh-TW": "……",
+          "zh-CN": "……",
+          "ja": "……",
+          "ko": "......"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m4_3_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "What is it, Endministrator?",
+        "zh-TW": "怎麼了，管理員？",
+        "zh-CN": "怎么了，管理员？",
+        "ja": "どうかしましたか？　管理人。",
+        "ko": "왜 그래, 관리자?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m4_3_2_001",
+         "text": {
+          "en": "I felt it when I touched that radio antenna at the Hub Base.",
+          "zh-TW": "之前接觸基地訊號天線的時候，我就感覺到了。",
+          "zh-CN": "之前接触基地信号天线的时候，我就感觉到了。",
+          "ja": "前、基地のアンテナに触れたときに感じた……",
+          "ko": "전에 기지 신호 안테나에 접촉했을 때 느낀 바가 있어."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m4_3_2_002",
+         "text": {
+          "en": "That tower will amplify more than just our radio signals.",
+          "zh-TW": "電波塔能放大的不只是通訊訊號。",
+          "zh-CN": "信号塔能放大的不止是通讯信号。",
+          "ja": "電波塔で増幅できるものは、他にもあると思う。",
+          "ko": "신호탑이 증폭할 수 있는 건 통신 신호뿐만이 아니야."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m4_3_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Hmm? So you're saying...",
+        "zh-TW": "嗯？管理員的意思是？",
+        "zh-CN": "嗯？管理员的意思是？",
+        "ja": "えっと……それは、どういうことでしょうか……？",
+        "ko": "응? 관리자 그게 무슨 뜻이야?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m4_3_3_001",
+         "text": {
+          "en": "Perhaps we can connect Tata to the signal tower...",
+          "zh-TW": "把塔塔和電波塔連在一起的話……",
+          "zh-CN": "把塔塔和信号塔连到一起的话……",
+          "ja": "タタと電波塔を繋げば……",
+          "ko": "타타를 신호탑이랑 연결하면..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m4_3_3_002",
+         "text": {
+          "en": "Techno-Protocol can expand its scanning range.",
+          "zh-TW": "利用協議技術，可以直接擴大掃描範圍。",
+          "zh-CN": "通过协议技术，可以直接扩大扫描范围。",
+          "ja": "協約技術でスキャン範囲を拡大できるはずだ。",
+          "ko": "프로토콜 기술을 이용해서 스캔 범위를 확대할 수 있어."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m4_3_015",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, did you just remember something? Like you did when you were ... repairing stuff earlier?",
+        "zh-TW": "管理員，你是回想起了什麼嗎？就像……之前修東西時那樣？",
+        "zh-CN": "管理员，你是回想起了什么吗？就像……之前修东西时那样？",
+        "ja": "管理人、なんか思い出したの？　あの……前に修理してたときみたいにさ。",
+        "ko": "관리자, 뭐가 기억나기라도 한 거야? 그... 전에 물건을 수리할 때처럼?"
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Endmin has a far better understanding of Originium circuitry compared to anyone else. Let's have faith in the Endmin's judgment.",
+        "zh-TW": "管理員對源石電路的理解比任何人都更深刻，相信管理員的判斷吧。",
+        "zh-CN": "管理员对源石电路的理解比任何人都更深刻，相信管理员的判断吧。",
+        "ja": "源石回路のことなら……管理人が誰よりも深く理解しているはずです。あなたを信じます。",
+        "ko": "관리자는 오리지늄 회로에 대해서 누구보다 잘 아니까, 관리자의 판단을 믿어보자."
+       }
+      },
+      {
+       "key": "dlg_e2m4_3_014",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We can see the signal tower from here, but the surface roads are blocked. Let's try our luck going through the underground path.",
+        "zh-TW": "從這裡就能看到電波塔。看上去地面已經走不通了，我們從地下過去吧。",
+        "zh-CN": "从这里就能看到信号塔。看上去地面已经走不通了，我们从地下过去吧。",
+        "ja": "ここから電波塔が見えますが……地上から行くのは難しそうですね。地下のルートを使いましょう。",
+        "ko": "여기서도 신호탑이 보이긴 하지만, 지상으로는 갈 수 없을 것 같아. 지하로 가자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e2m4_7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m4_7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The signal tower is undamaged. We can activate it straight away, but ... I don't know if Tata can pull it off in its current state...",
+        "zh-TW": "電波塔沒有受損，直接就能啟動。但以塔塔的狀態，可以嗎……",
+        "zh-CN": "信号塔没有受损，直接就能启动。但以塔塔的状态，能行吗……",
+        "ja": "電波塔は無事だったみたいですね。こちらは起動できそうですが、タタは……",
+        "ko": "다행히 신호탑은 손상되지 않았어, 바로 작동할 수 있는 상태야. 하지만 타타가... 괜찮을까..."
+       }
+      },
+      {
+       "key": "dlg_e2m4_7_002",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Reliable emote*",
+        "zh-TW": "（可靠的表情）",
+        "zh-CN": "（可靠的表情）",
+        "ja": "（頼もしい顔）",
+        "ko": "(믿음직한 표정)"
+       }
+      },
+      {
+       "key": "dlg_e2m4_7_003",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Pained emote*",
+        "zh-TW": "（難受的表情）",
+        "zh-CN": "（难受的表情）",
+        "ja": "（つらそうな顔）",
+        "ko": "(괴로운 표정)"
+       }
+      },
+      {
+       "key": "dlg_e2m4_7_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Incredible! You did it! You're the best!",
+        "zh-TW": "太好了！你做到了！太棒了！",
+        "zh-CN": "太好了！你做到了！太棒了！",
+        "ja": "よしよし、うまくできたね！　バッチリ！",
+        "ko": "우와! 성공했어! 대단해!"
+       }
+      },
+      {
+       "key": "dlg_e2m4_7_005",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Painful emote*",
+        "zh-TW": "（痛苦的表情）",
+        "zh-CN": "（痛苦的表情）",
+        "ja": "（苦しそうな顔）",
+        "ko": "(고통스러운 표정)"
+       }
+      },
+      {
+       "key": "dlg_e2m4_7_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This isn't good. This overheating will burn through the chassis. We should call Yvonne.",
+        "zh-TW": "糟糕，這樣下去外殼都會燒壞的，必須快點聯絡伊馮——",
+        "zh-CN": "糟糕，这样下去外壳都会烧坏的，得赶紧联系伊冯——",
+        "ja": "このままでは、外装まで焼けてしまう……急いでイヴォンヌに連絡を取らないと――",
+        "ko": "큰일이야, 이대로라면 기체 외부가 전부 타 버릴지도 몰라. 얼른 이본 씨한테 연락해야겠어..."
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e2m4_9",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m4_9_004",
+       "speaker": {
+        "en": "Yvonne {Voice Changed Yvonne}",
+        "zh-TW": "伊馮{變聲器伊馮}",
+        "zh-CN": "伊冯{变声器伊冯}",
+        "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+        "ko": "이본 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "Okay, I'll fix this first and settle the scores later! That silly owl gotta write that maintenance manual now. He's got no more excuses!",
+        "zh-TW": "算了，等我搞定了，再找他算帳！這次維護手冊他來寫，賴不掉了！",
+        "zh-CN": "算了，等我搞定了，再找他算账！这次维护手册他来写，赖不掉了！",
+        "ja": "もうイイや。終わったら直接文句言うし。メンテナンス報告書だって書いてもらうし……ゼッタイ……逃さないんだからね！",
+        "ko": "됐어, 내가 수습하고 따지는 건 나중에 하겠어! 이번 유지보수 매뉴얼은 무조건 이 녀석한테 쓰게 할 거야, 절대 못 도망가!"
+       }
+      },
+      {
+       "key": "dlg_e2m4_9_005",
+       "speaker": {
+        "en": "Yvonne {Voice Changed Yvonne}",
+        "zh-TW": "伊馮{變聲器伊馮}",
+        "zh-CN": "伊冯{变声器伊冯}",
+        "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+        "ko": "이본 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "Come find me at my lab! Quickly! And don't use that function again!",
+        "zh-TW": "你們趕快來我的實驗室找我！還有，別再用那個功能！",
+        "zh-CN": "你们赶紧来我的实验室找我！还有，别再用那个功能！",
+        "ja": "あー、とにかく早く実験室に来て！　あと、あの機能は使わないコト！　ゼッタイ！",
+        "ko": "너희들은 얼른 내 실험실로 와! 그리고...! 다시는 그 기능 쓰지 마!"
+       }
+      },
+      {
+       "key": "dlg_e2m4_9_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Got it. Is there anything we should look out for along the way?",
+        "zh-TW": "明白。路上有什麼要注意的嗎？",
+        "zh-CN": "明白。路上有什么要注意的吗？",
+        "ja": "わかったわ。途中で気をつけることはある？",
+        "ko": "알겠어요, 혹시 가는 길에 조심해야 할 게 있나요?"
+       }
+      },
+      {
+       "key": "dlg_e2m4_9_007",
+       "speaker": {
+        "en": "Yvonne {Voice Changed Yvonne}",
+        "zh-TW": "伊馮{變聲器伊馮}",
+        "zh-CN": "伊冯{变声器伊冯}",
+        "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+        "ko": "이본 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "Watch out for the Landbreakers along the way... Wait. Aren't you even worried about me?",
+        "zh-TW": "小心沿途的裂地者……等等，不應該是你們擔心我嗎？",
+        "zh-CN": "小心沿途的裂地者……等等，不应该是你们担心我吗？",
+        "ja": "ランドブレーカーに注意……って、逆じゃない？　普通、アタシの方が心配される側じゃん？",
+        "ko": "랜드브레이커를 꼭 조심해... 잠깐만, 너희가 날 걱정해 줘야 하는 거 아니야?"
+       }
+      },
+      {
+       "key": "dlg_e2m4_9_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I might be concerned if you were somewhere else. But I thought the Park is your territory.",
+        "zh-TW": "其他地方不好說，這裡不是你的地盤嗎？",
+        "zh-CN": "其他地方不好说，这里不是你的地盘吗？",
+        "ja": "他の場所ならともかく……ここは、あなたの「ナワバリ」でしょう？",
+        "ko": "다른 곳은 몰라도, 여긴 이본 씨의 구역이잖아요?"
+       }
+      },
+      {
+       "key": "dlg_e2m4_9_009",
+       "speaker": {
+        "en": "Yvonne {Voice Changed Yvonne}",
+        "zh-TW": "伊馮{變聲器伊馮}",
+        "zh-CN": "伊冯{变声器伊冯}",
+        "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+        "ko": "이본 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "Hmph, obviously. Don't be fooled by the breakers and their ridiculous posturing — they've walked right into my trap. My welcoming party is en route. Keep your eyes peeled for a spectacle.",
+        "zh-TW": "哼，也是。別看他們來勢洶洶，其實早就掉進我的陷阱了。「迎賓隊」馬上就到，順便讓你們開開眼界。",
+        "zh-CN": "哼，那是。别看他们来势汹汹，其实早就掉进我的陷阱了。“迎宾队”马上就到，顺便让你们开开眼界。",
+        "ja": "あ、そーゆーコトね。アイツらバンバン罠に引っかかってたし……あ、あと「おもてなし班」もいるんだった。そろそろ見せ場、作ってあげないと。",
+        "ko": "흥, 그건 맞지! 저 녀석들이 거창하게 밀고 들어오는 것 같아도, 사실은 함정에 빠진 거거든. '환영단'이 곧 도착할 테니까, 구경이나 하라고."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m4_9_1_001",
+         "text": {
+          "en": "Imagine being trapped in such a dangerous building...",
+          "zh-TW": "被困在這麼危險的樓裡……",
+          "zh-CN": "被困在这么危险的楼里……",
+          "ja": "危険な建物の中に閉じ込められてるのに……",
+          "ko": "이렇게 위험한 건물에 갇혀 있다니..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m4_9_1_003",
+         "text": {
+          "en": "Yvonne doesn't really care about personal safety.",
+          "zh-TW": "聽起來，伊馮倒是沒有很在乎自己的安危。",
+          "zh-CN": "听起来，伊冯倒不是很在乎自己的安危。",
+          "ja": "イヴォンヌは、自分のことをあまり気にしていないみたいだ。",
+          "ko": "근데 이본 씨는 자기의 안전에 대해서는 별로 신경을 안 쓰는 것 같네..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m4_9_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That's Yvonne for you.",
+        "zh-TW": "伊馮就是這個性格。",
+        "zh-CN": "伊冯就是这个性格。",
+        "ja": "イヴォンヌは、そういう人ですから。",
+        "ko": "이본 씨는 원래 이런 성격이야."
+       }
+      },
+      {
+       "key": "dlg_e2m4_9_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "What's this Mr. Yvonne like...? I'm so confused.",
+        "zh-TW": "這位伊馮……先生？究竟是……？",
+        "zh-CN": "这位伊冯……先生？究竟是……？",
+        "ja": "あのさ、イヴォンヌ……おじさん？　なんか、よく……",
+        "ko": "그... 이본 선생님은...? 대체 어떤 사람인 거야...?"
+       }
+      },
+      {
+       "key": "dlg_e2m4_9_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "You'll understand once you meet Yvonne face to face...",
+        "zh-TW": "等你見到就明白了……",
+        "zh-CN": "等你见到就明白了……",
+        "ja": "……会えば、すぐにわかるわ。",
+        "ko": "만나보면 알게 될 거야..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m4_11",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m4_11_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Careful!",
+        "zh-TW": "小心！",
+        "zh-CN": "当心！",
+        "ja": "危ない！",
+        "ko": "조심해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m4_12",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m4_12_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Yvonne, we're inside the Research Center.",
+        "zh-TW": "伊馮，我們到研究所裡了。",
+        "zh-CN": "伊冯，我们到研究所里了。",
+        "ja": "イヴォンヌ、研究所に入ったわ。",
+        "ko": "이본 씨, 연구소 안으로 들어왔어요."
+       }
+      },
+      {
+       "key": "dlg_e2m4_12_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "There are a lot of extremely dangerous Landbreakers in this building. Is your lab safe?",
+        "zh-TW": "這棟樓裡面有不少極度危險的裂地者，你的實驗室還安全嗎？",
+        "zh-CN": "这栋楼里面有不少极度危险的裂地者，你的实验室还安全吗？",
+        "ja": "かなり攻撃性の高いランドブレーカーもたくさんいて……実験室の方は無事？",
+        "ko": "건물 안에 위험한 랜드브레이커가 많던데, 그쪽 실험실은 안전한가요?"
+       }
+      },
+      {
+       "key": "dlg_e2m4_12_003",
+       "speaker": {
+        "en": "Yvonne {Voice Changed Yvonne}",
+        "zh-TW": "伊馮{變聲器伊馮}",
+        "zh-CN": "伊冯{变声器伊冯}",
+        "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+        "ko": "이본 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "Don't worry. Those Blighted fools can't reach my place because I got my gadgets. Fixing my Prototype is the top priority now!",
+        "zh-TW": "放心，他們攻不進來，我有的是辦法——現在最重要的是TA-TA原型機！",
+        "zh-CN": "放心，他们攻不进来，我有的是办法——现在最要紧的是TA-TA原型机！",
+        "ja": "全然、安心して。死ぬほど対策してるから、入ってこれるワケないし。とにかく、今はTA-TA試作モデルが最優先！",
+        "ko": "안심해, 쟤들은 못 들어와. 그리고 나한테는 상대할 방법이 많거든. 그것보다 지금 가장 중요한 건 TA-TA 프로토타입이야!"
+       }
+      },
+      {
+       "key": "dlg_e2m4_12_004",
+       "speaker": {
+        "en": "Yvonne {Voice Changed Yvonne}",
+        "zh-TW": "伊馮{變聲器伊馮}",
+        "zh-CN": "伊冯{变声器伊冯}",
+        "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+        "ko": "이본 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "You need to take it to the Power Plateau, yeah? Well, then. You better hurry!",
+        "zh-TW": "你們要把它帶去供能高地吧？那就得趕快了！",
+        "zh-CN": "你们要把它带去供能高地吧？那就得赶快了！",
+        "ja": "エネルギー高地に連れてくんでしょ？　時間ないんだし、早く！",
+        "ko": "에너지 공급 고지로 데려가겠다며? 그럼 빨리 서둘러야 해!"
+       }
+      },
+      {
+       "key": "dlg_e2m4_12_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We're making our way to the second floor. We should follow your guide drone, right?",
+        "zh-TW": "我們馬上就到二樓去——跟著你的指引無人機，對吧？",
+        "zh-CN": "我们这就到二楼去——跟着你的指引无人机，对吧？",
+        "ja": "今すぐ2階に向かうわ。ガイドドローンについていけばいいのね？",
+        "ko": "가이드 드론을 따라 가면 되는 거죠? 지금 2층으로 갈게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m4_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "This entire place got really messed up. I don't think the map is gonna help anymore.",
+        "zh-TW": "裡面都亂成這樣了，地圖一定沒用了。",
+        "zh-CN": "里面都乱成这样了，地图肯定没用了。",
+        "ja": "中、めちゃくちゃだ……マップ、もう使えなさそうだね。",
+        "ko": "구역 내부가 아주 엉망이야, 지도는 이제 쓸모가 없겠어."
+       }
+      },
+      {
+       "key": "radio_e2m4_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's just walk around this place. We'll find a way.",
+        "zh-TW": "我們在這裡走一走，找一條路吧。",
+        "zh-CN": "我们在这里走一走，找一条路吧。",
+        "ja": "少し周りを歩いてみて、道を探しましょう。",
+        "ko": "가면서 길을 좀 찾아보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m4_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_5_001",
+       "speaker": {
+        "en": "Broadcast {Voice Changed Yvonne}",
+        "zh-TW": "廣播喇叭{變聲器伊馮}",
+        "zh-CN": "喇叭广播{变声器伊冯}",
+        "ja": "放送{イヴォンヌ（変声機）}",
+        "ko": "방송 스피커 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "You can't hide! But you can definitely die!",
+        "zh-TW": "你們躲不掉的，只有死路一條！",
+        "zh-CN": "你们躲不掉的，只有死路一条！",
+        "ja": "オマエたち、ゼッタイに逃さないぞ！　もう死ぬしかないぞー！",
+        "ko": "도망쳐봤자 소용없어, 너희들을 기다리는 건 죽음뿐이야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m4_5d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_5d7_001",
+       "speaker": {
+        "en": "Broadcast {Voice Changed Yvonne}",
+        "zh-TW": "廣播喇叭{變聲器伊馮}",
+        "zh-CN": "喇叭广播{变声器伊冯}",
+        "ja": "放送{イヴォンヌ（変声機）}",
+        "ko": "방송 스피커 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "Will you end up as carbonized BBQ or drown in Originium solutions? Take a guess!",
+        "zh-TW": "你們是會變成燒焦的烤肉，還是會淹死在源石溶液裡？猜猜看？",
+        "zh-CN": "你们是会变成烧焦的烤肉，还是会淹死在源石溶液里？猜猜看？",
+        "ja": "丸焦げの焼き肉になるか、源石溶液で溺れ死ぬか……オマエの運命は、どっちだー！",
+        "ko": "불에 타서 바비큐가 될래, 아니면 오리지늄 용액에 빠져서 허우적댈래? 응?"
+       }
+      },
+      {
+       "key": "radio_e2m4_5d7_002",
+       "speaker": {
+        "en": "Broadcast {Voice Changed Yvonne}",
+        "zh-TW": "廣播喇叭{變聲器伊馮}",
+        "zh-CN": "喇叭广播{变声器伊冯}",
+        "ja": "放送{イヴォンヌ（変声機）}",
+        "ko": "방송 스피커 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "The answer is — Double whammy of EX-PLO-SIONS!",
+        "zh-TW": "答案是——品嚐爆破！砰！",
+        "zh-CN": "答案是——品尝爆破！砰！",
+        "ja": "正解は――「爆発」だぞーー！　ドッカーン！",
+        "ko": "정답은... 펑~ 하고 폭발하는 거야!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e2m4_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_6_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Okay ... is that really Yvonne's voice? It doesn't match with what I had in mind.",
+        "zh-TW": "這……該不會是那位伊馮的聲音吧？怎麼和印象中不太一樣。",
+        "zh-CN": "这……该不会是那位伊冯的声音吧？怎么和印象中不太一样。",
+        "ja": "こ、これさ……イヴォンヌって人の声、じゃないよね？　なんか思ってたのと違うっていうか……",
+        "ko": "이거... 설마 그 이본이라는 사람 목소리야? 상상했던 거랑 전혀 다른데?"
+       }
+      },
+      {
+       "key": "radio_e2m4_6_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……ええと……そうね……",
+        "ko": "......"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m4_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_8_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These drones... They won't blow us up, right?",
+        "zh-TW": "這些無人機……不會炸到自己人吧？",
+        "zh-CN": "这些无人机……不会炸到自己人吧？",
+        "ja": "このドローン……仲間は攻撃しないよね、さすがに。",
+        "ko": "저 드론들 말이야... 우리까지 공격하진 않겠지?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m4_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_12_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Look! It's a trap! Just like the movies!",
+        "zh-TW": "看，機關！跟電影裡一樣！",
+        "zh-CN": "看，机关！跟电影里一样！",
+        "ja": "見て見て！　なんか仕掛け……ちょっと、映画っぽいね！",
+        "ko": "봐, 비밀 장치야! 영화에서 나오는 것과 똑같아!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m4_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_13_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "UWST defenses tend to be something else. Yvonne probably made these.",
+        "zh-TW": "工團的防禦不是這個風格的，它們大概也是伊馮的作品。",
+        "zh-CN": "工团的防御不是这个风格的，它们多半也是伊冯的作品。",
+        "ja": "工業団の防衛方法ではなさそうだから……たぶん、イヴォンヌが作ったものね。",
+        "ko": "공단의 방어 시스템 같진 않은데, 아마 이본 씨의 작품일 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m4_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_16_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "So, Yvonne's the one who left all these crazy traps around.",
+        "zh-TW": "所以，這些花樣都是伊馮留下的？",
+        "zh-CN": "所以，这些花样都是伊冯留下的？",
+        "ja": "あのさ、この仕掛けって……イヴォンヌが作ったのかな。",
+        "ko": "그래서 이게 다 이본 씨가 해놓은 거라는 거지?"
+       }
+      },
+      {
+       "key": "radio_e2m4_16_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "And from what I'm seeing ... they prove to be rather effective.",
+        "zh-TW": "從結果上來說……做得還不錯。",
+        "zh-CN": "从结果上来说……做得还不错。",
+        "ja": "そうね。それに、今回の結果で言うと……とても良く出来ていると言えそうね。",
+        "ko": "결과적으로는... 잘 풀렸으니까..."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e2m4_16d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_16d5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "So ... what's Operator Yvonne like in real life?",
+        "zh-TW": "那位伊馮幹員……究竟是怎樣的一個人？",
+        "zh-CN": "那位伊冯干员……究竟是怎样的一个人？",
+        "ja": "ちなみに……イヴォンヌって、どんな人？",
+        "ko": "그 이본이라는 오퍼레이터 말이야... 대체 어떤 사람이야?"
+       }
+      },
+      {
+       "key": "radio_e2m4_16d5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Yvonne's someone ... with quite a personality.",
+        "zh-TW": "是個……很有個性的人。",
+        "zh-CN": "是个……很有个性的人。",
+        "ja": "とても……「個性的」な人、よ。",
+        "ko": "음... 자기만의 세상이 있는 사람이라고나 할까?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m4_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_17_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I definitely saw these lasers in a movie... Wow. These lasers can move.",
+        "zh-TW": "我絕對在什麼電影裡看過這個場景……啊，這次的鐳射光會動耶。",
+        "zh-CN": "我绝对在什么电影里见过这个场景……啊，这次的激光会动耶。",
+        "ja": "これさ、絶対なんかの映画で見た気が……あ、今回はレーザー、動いてるね。",
+        "ko": "분명 어떤 영화에서 이 장면을 본 적이 있단 말이지... 레이저도 움직이고 말이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m4_18d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_18d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's try connecting Tata to this signal tower.",
+        "zh-TW": "試試連接這座電波塔吧。",
+        "zh-CN": "试试连接这座信号塔吧。",
+        "ja": "電波塔に繋いでみましょう。",
+        "ko": "이 신호탑을 연결해 봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m4_21",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m4_21_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Their bodies... Are they affected by the denstack haze?",
+        "zh-TW": "他們身上……是巢雕裡的煙霧留下的痕跡嗎？",
+        "zh-CN": "他们身上……是巢雕里的烟雾留下的痕迹吗？",
+        "ja": "あれって……巣彫の煙の痕跡？",
+        "ko": "저놈들 몸에 있는 건... 지옥의 용광로의 연기가 남긴 흔적인가?"
+       }
+      },
+      {
+       "key": "radio_e2m4_21_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Stay sharp! I believe they have lost their minds!",
+        "zh-TW": "他們已經喪失心智了，要小心！",
+        "zh-CN": "他们已经丧失心智了，要当心！",
+        "ja": "理性を失っている……気を付けて！",
+        "ko": "이성을 완전히 잃은 상태야, 조심해!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e2m4_5"
+ ],
+ "notPlayed": [
+  "dlg_e2m4_2",
+  "dlg_e2m4_4",
+  "dlg_e2m4_10"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e2m4.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e2m4"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

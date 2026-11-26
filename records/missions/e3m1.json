@@ -1,0 +1,779 @@
+{
+ "id": "e3m1",
+ "name": {
+  "en": "Entering the Endgame",
+  "zh-TW": "初入終局",
+  "zh-CN": "初入终局",
+  "ja": "終局幕開",
+  "ko": "시작과 끝"
+ },
+ "description": {
+  "en": "Upon reaching the Power Plateau, you spot the Æther Test Site beneath the rift. You decide to pick up the pace toward your final destination.",
+  "zh-TW": "抵達供能高地後，裂隙下方的超域實驗場近在眼前，眾人決定加快腳步，朝著此行的終點前進。",
+  "zh-CN": "抵达供能高地后，裂隙下方的超域试验场近在眼前，众人决定加快脚步，朝着此行的终点前进。",
+  "ja": "ついにエネルギー高地にたどり着いた。裂け目の下にある超域実験場まではあと少しだ。急いで目的地へ向かおう。",
+  "ko": "에너지 공급 고지에 도착하자, 균열 아래의 초자연 실험장이 눈앞에 펼쳐진다. 관리자 일행은 발걸음을 재촉해, 이번 여정의 종착지를 향해 나아간다."
+ },
+ "parts": [
+  "e3m1"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 4,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Smoking Embers",
+   "zh-TW": "餘火狼煙",
+   "zh-CN": "余火狼烟",
+   "ja": "燻る残り火",
+   "ko": "잔불과 전쟁의 연기"
+  }
+ },
+ "prev": {
+  "id": "e2m8d5",
+  "name": {
+   "en": "Eve of Battle",
+   "zh-TW": "臨戰休整",
+   "zh-CN": "临战休整",
+   "ja": "臨戦前夜",
+   "ko": "전투 전 정비"
+  }
+ },
+ "next": {
+  "id": "e3m2",
+  "name": {
+   "en": "Counterstrike Brewing",
+   "zh-TW": "醞釀反擊",
+   "zh-CN": "酝酿反击",
+   "ja": "反撃の準備",
+   "ko": "반격의 준비"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e3m1_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Reach the Power Plateau",
+     "zh-TW": "抵達供能高地",
+     "zh-CN": "抵达供能高地",
+     "ja": "エネルギー高地に到着する",
+     "ko": "에너지 공급 고지에 도착하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m1_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Originium Power Plant",
+     "zh-TW": "進入源石發電站",
+     "zh-CN": "进入源石发电站",
+     "ja": "源石発電所に入る",
+     "ko": "오리지늄 발전소에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m1_q#4",
+    "e3m1_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers blocking your way",
+     "zh-TW": "擊敗攔路的裂地者",
+     "zh-CN": "击败拦路的裂地者",
+     "ja": "道を塞ぐランドブレーカーを倒す",
+     "ko": "길을 막는 랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e3m1_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "detached": 1,
+     "lines": [
+      {
+       "key": "dlg_e3m1_1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We've arrived. This is the power generation center of the UWST, the literal beating heart that keeps the entirety of Valley IV powered.",
+        "zh-TW": "我們到了。這裡就是工團的電力中心，四號谷地跳動的能源心臟。",
+        "zh-CN": "我们到了。这里就是工团的电力中心，四号谷地跳动的能源心脏。",
+        "ja": "ここに、工業団の発電所――四号谷地にとっての、エネルギーの心臓部となっている場所があります。",
+        "ko": "도착했어. 여기가 바로 공단의 전력 중심이야. 4번 협곡의 살아 있는 에너지 심장이라고 할 수 있지."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e3m1_1_1_001",
+         "text": {
+          "en": "The rift in the sky seems so very close...",
+          "zh-TW": "天空中的裂隙彷彿近在咫尺……",
+          "zh-CN": "天空中的裂隙仿佛近在咫尺……",
+          "ja": "裂け目がすぐ目の前だ……",
+          "ko": "하늘의 균열이 꼭 눈앞에 있는 것 같아..."
+         },
+         "lines": [
+          {
+           "key": "dlg_e3m1_1_002",
+           "speaker": {
+            "en": "Perlica",
+            "zh-TW": "佩麗卡",
+            "zh-CN": "佩丽卡",
+            "ja": "ペリカ",
+            "ko": "펠리카"
+           },
+           "text": {
+            "en": "A grave threat that hangs above Valley IV. It will determine the fate of countless lives.",
+            "zh-TW": "那就是懸在四號谷地頭上的利劍，它關係著無數人的安危。",
+            "zh-CN": "那便是悬在四号谷地头上的利剑，它关系着无数人的安危。",
+            "ja": "あの裂け目は、四号谷地に破滅をもたらすもの……ここにいる皆の命を奪いかねません。",
+            "ko": "4번 협곡을 노리는 단두대의 칼날 같은 모습이네, 수많은 생명을 위협하고 있으니까."
+           }
+          },
+          {
+           "key": "dlg_e3m1_1_003",
+           "speaker": {
+            "en": "Perlica",
+            "zh-TW": "佩麗卡",
+            "zh-CN": "佩丽卡",
+            "ja": "ペリカ",
+            "ko": "펠리카"
+           },
+           "text": {
+            "en": "This is the place where we decide our victory, Endministrator.",
+            "zh-TW": "成敗在此一舉，管理員。",
+            "zh-CN": "成败在此一举，管理员。",
+            "ja": "すべてが、私たちにかかっています。管理人。",
+            "ko": "모든 게 여기에 달렸어, 관리자."
+           }
+          },
+          {
+           "key": "dlg_e3m1_1_004",
+           "speaker": {
+            "en": "Perlica",
+            "zh-TW": "佩麗卡",
+            "zh-CN": "佩丽卡",
+            "ja": "ペリカ",
+            "ko": "펠리카"
+           },
+           "text": {
+            "en": "I'm sorry that you have to endanger yourself, but ... the entirety of Valley IV needs you. We need you too.",
+            "zh-TW": "抱歉讓你以身犯險，不過……整個谷地，還有我們，都需要你。",
+            "zh-CN": "抱歉让你以身犯险，不过……整个谷地，还有我们，都需要你。",
+            "ja": "あなたを危険に晒したくはありませんでした……けれど四号谷地にも、そして私たちにとっても、あなたが必要なのです。",
+            "ko": "이렇게 위험한 곳에 널 데려와서 미안해, 하지만... 이 협곡과 우리 모두에게 네가 필요해."
+           }
+          }
+         ]
+        },
+        {
+         "key": "option_dlg_e3m1_1_1_002",
+         "text": {
+          "en": "That's exactly where we're headed.",
+          "zh-TW": "前面就是我們的目的地。",
+          "zh-CN": "前面就是我们的目的地。",
+          "ja": "目的地まではもうすぐだ。",
+          "ko": "여기가 바로 우리의 목적지구나."
+         },
+         "lines": [
+          {
+           "key": "dlg_e3m1_1_007",
+           "speaker": {
+            "en": "Perlica",
+            "zh-TW": "佩麗卡",
+            "zh-CN": "佩丽卡",
+            "ja": "ペリカ",
+            "ko": "펠리카"
+           },
+           "text": {
+            "en": "Yes. And we must bring Tata to that place.",
+            "zh-TW": "嗯，我們必須把塔塔帶到那裡。",
+            "zh-CN": "嗯，我们得把塔塔带到那里。",
+            "ja": "ええ。タタをあそこまで連れて行かなければ……",
+            "ko": "응, 타타를 저곳으로 데려가야 해."
+           }
+          },
+          {
+           "key": "dlg_e3m1_1_008",
+           "speaker": {
+            "en": "Chen Qianyu",
+            "zh-TW": "陳千語",
+            "zh-CN": "陈千语",
+            "ja": "チェン・センユー",
+            "ko": "진천우"
+           },
+           "text": {
+            "en": "This is the final stretch of the road...",
+            "zh-TW": "這就是最後一段路了……",
+            "zh-CN": "这就是最后一段路了……",
+            "ja": "いよいよ、ついにって感じだね……",
+            "ko": "이제 진짜 마지막이네..."
+           }
+          },
+          {
+           "key": "dlg_e3m1_1_009",
+           "speaker": {
+            "en": "Perlica",
+            "zh-TW": "佩麗卡",
+            "zh-CN": "佩丽卡",
+            "ja": "ペリカ",
+            "ko": "펠리카"
+           },
+           "text": {
+            "en": "I'm sorry that you have to endanger yourself, but ... the entirety of Valley IV needs you. We need you too.",
+            "zh-TW": "抱歉讓你以身犯險，不過……整個谷地，還有我們，都需要你。",
+            "zh-CN": "抱歉让你以身犯险，不过……整个谷地，还有我们，都需要你。",
+            "ja": "あなたを危険に晒したくはありませんでした……けれど四号谷地にも、そして私たちにとっても、あなたが必要なのです。",
+            "ko": "이렇게 위험한 곳에 널 데려와서 미안해, 하지만... 이 협곡과 우리 모두에게 네가 필요해."
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e3m1_1_2_001",
+         "text": {
+          "en": "Everyone's taken good care of me.",
+          "zh-TW": "你們把我照顧得很好。",
+          "zh-CN": "你们把我照顾得很好。",
+          "ja": "ここまで来られたのは、皆のおかげだよ。",
+          "ko": "미안해하지 않아도 돼."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e3m1_1_010",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Don't worry. Your entire team is right by your side.",
+        "zh-TW": "放心吧，我們都在呢。",
+        "zh-CN": "放心吧，我们都在呢。",
+        "ja": "うんうん、あたしたちもいるもんね。大丈夫だよ！",
+        "ko": "걱정하지 마, 우리가 있잖아."
+       }
+      },
+      {
+       "key": "dlg_e3m1_1_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That's right. Let's go, Endmin. It's time to put an end to this.",
+        "zh-TW": "嗯，我們走吧。管理員，帶領我們結束這一切。",
+        "zh-CN": "嗯，我们走吧。管理员，带领我们结束这一切。",
+        "ja": "ええ、行きましょう。管理人、私たちを導いてください――すべてを終わらせるために。",
+        "ko": "응, 가자. 관리자, 이 모든 걸 끝내러 가는 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e3m1_1d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e3m1_1d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This is the UWST Originium Power Plant. It has stood for many years, and serves as the symbol of humanity's pioneering efforts in Valley IV.",
+        "zh-TW": "這是工團的源石發電站，它是四號谷地的開拓象徵，經歷過漫長的歲月。",
+        "zh-CN": "这是工团的源石发电站，它是四号谷地的开拓象征，经历过漫长的岁月。",
+        "ja": "ここが工業団の源石発電所です。四号谷地における開拓の象徴として、長い年月を過ごしてきました。",
+        "ko": "여기가 바로 공단의 오리지늄 발전소야, 4번 협곡의 개척 정신을 온몸으로 간직한 채 오랜 시간 이곳을 지켜 온 상징이지."
+       }
+      },
+      {
+       "key": "dlg_e3m1_1d5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We must make our way through the Power Plant to reach the Æther Test Site... That is where the rift is located.",
+        "zh-TW": "穿過發電站，我們才能抵達超域實驗場……也就是裂隙所在之處。",
+        "zh-CN": "穿过发电站，我们才能抵达超域试验场……也就是裂隙所在之处。",
+        "ja": "発電所を抜けなくては、超域実験場――つまり、裂け目には辿り着けません。",
+        "ko": "발전소를 통과해야만 초자연 실험장에 도착할 수 있어... 균열이 있는 그곳에 말이야."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e3m1_1d5_1_001",
+         "text": {
+          "en": "The Power Plant and the Æther Test Site...",
+          "zh-TW": "發電站和超域實驗場，這兩處地方……",
+          "zh-CN": "发电站和超域试验场，这两处地方……",
+          "ja": "発電所と超域実験場、この2つの場所は……",
+          "ko": "발전소랑 초자연 실험장... 이 두 곳은..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e3m1_1d5_1_002",
+         "text": {
+          "en": "Director Qin mentioned these two places.",
+          "zh-TW": "我聽秦茳尺提起過。",
+          "zh-CN": "我听秦茳尺提起过。",
+          "ja": "前にシン主任から聞いた。",
+          "ko": "진 주임님이 얘기해주신 적이 있어."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e3m1_1d5_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "One stands as the past of Valley IV, the other a symbol of its future. They are both important to the UWST.",
+        "zh-TW": "這兩座建築分別代表了四號谷地的過去和未來。它們對於工團而言都很重要。",
+        "zh-CN": "这两座建筑分别代表了四号谷地的过去和未来。它们对于工团而言都很重要。",
+        "ja": "それぞれが、四号谷地の過去と未来を象徴しています。そして、どちらも工業団にとってはかけがえのない存在……",
+        "ko": "이 두 건물은 각각 4번 협곡의 과거랑 미래를 상징해. 공단에 있어 아주 중요한 의미를 가진 곳이지."
+       }
+      },
+      {
+       "key": "dlg_e3m1_1d5_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "But right now, they're both facing a serious threat.",
+        "zh-TW": "但現在，它們都面臨著威脅。",
+        "zh-CN": "但眼下，它们都面临着威胁。",
+        "ja": "今、その両方が危険に晒されています。",
+        "ko": "하지만 지금은 두 곳 모두 위협에 직면해 있어."
+       }
+      },
+      {
+       "key": "dlg_e3m1_1d5_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I see signs of damage all over the place. Those breakers must have launched a major assault on this power plant.",
+        "zh-TW": "周圍到處都有破損的痕跡，看來裂地者曾大舉進攻過這座發電站。",
+        "zh-CN": "周围到处都有破损的痕迹，看来裂地者曾大举进攻过这座发电站。",
+        "ja": "このあたり、あっちもこっちも壊されてるし……ランドブレーカー、一気に攻めてきたってことかな。",
+        "ko": "주변에 파괴된 흔적이 있는 걸 보면, 랜드브레이커가 이 발전소에 대규모 공격을 시도했던 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e3m1_1d5_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "With an attack force this size, the crew can barely hold them off.",
+        "zh-TW": "他們來勢洶洶，工人們恐怕難以抵擋。",
+        "zh-CN": "他们来势汹汹，工人们恐怕难以抵挡。",
+        "ja": "作業員だけで、敵を食い止めるのは難しかったでしょうから……",
+        "ko": "밀려오는 적들을 작업자들이 막아내긴 쉽지 않았겠지."
+       }
+      },
+      {
+       "key": "dlg_e3m1_1d5_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We must assume the worst, team. Expect hostile forces in this facility.",
+        "zh-TW": "裡面可能都是敵人，要做好最壞的打算。",
+        "zh-CN": "里面可能都是敌人，要做好最坏的打算。",
+        "ja": "中は、間違いなく敵だらけになっています。そして、最悪のことも考えておかなければ。",
+        "ko": "이 안쪽은 적으로 가득할지도 몰라, 최악의 상황을 각오해야 해."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e3m1_1d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m1_1d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I'm afraid the Landbreakers have taken over this entire area.",
+        "zh-TW": "恐怕裂地者已經完全占領了這裡。",
+        "zh-CN": "恐怕裂地者已经完全占领了这里。",
+        "ja": "おそらく、発電所内は完全にランドブレーカーの手に落ちています。",
+        "ko": "여긴 랜드브레이커한테 완전히 점령당한 것 같네."
+       }
+      },
+      {
+       "key": "radio_e3m1_1d5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The UWST crew mates are no match for the Bonekrushers. I hope we can find survivors in the Originium Power Plant.",
+        "zh-TW": "工人們不是碾骨氏族的對手，希望源石發電站裡還有倖存者。",
+        "zh-CN": "工人们不是碾骨氏族的对手，希望源石发电站里还有幸存者。",
+        "ja": "作業員がボーンクラッシャーを相手に戦えるかは……でも、きっと生存者はいるはずです。",
+        "ko": "작업자들이 본 크러셔 집단을 상대한다는 건 쉬운 일이 아니야, 오리지늄 발전소에 생존자가 있었으면 좋겠네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e3m1_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e3m1_2_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Those breakers are here as well! Things aren't looking too good for the people inside.",
+        "zh-TW": "連這裡都有裂地者，看來裡面的情況不太樂觀。",
+        "zh-CN": "连这里都有裂地者，看来里面的情况不容乐观。",
+        "ja": "こんなとこにもランドブレーカーいるってことは……中にはもっといるってことだよね。",
+        "ko": "여기에도 랜드브레이커가 있다니, 안쪽 상황이 생각보다 더 나쁠지도 모르겠는걸."
+       }
+      },
+      {
+       "key": "dlg_e3m1_2_003",
+       "speaker": {
+        "en": "Unknown Male Voice {Crowe}",
+        "zh-TW": "來源未知的男聲{克勞}",
+        "zh-CN": "来源未知的男声{克劳}",
+        "ja": "正体不明の男性の声{クロウ}",
+        "ko": "알 수 없는 남성 목소리 {크로}"
+       },
+       "text": {
+        "en": "Hello...? Do you copy? ...What the ... suck a ...",
+        "zh-TW": "喂……？能聽到嗎？……是什……該死……",
+        "zh-CN": "喂……？能听到吗？……是什……该死……",
+        "ja": "おい……聞こえるか？……ときに……ったく……",
+        "ko": "여보세요...? 들리나? 쳇... 뭐가 문... 빌어먹을..."
+       }
+      },
+      {
+       "key": "dlg_e3m1_2_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Was that a radio message? Someone's trying to hail us.",
+        "zh-TW": "通訊器？有人在聯絡我們？",
+        "zh-CN": "通信器？有人在联络我们？",
+        "ja": "通信機……？　もしかして、こっちに連絡してるのかな。",
+        "ko": "통신기? 누가 우리한테 연락하는 것 같은데?"
+       }
+      },
+      {
+       "key": "dlg_e3m1_2_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We should be cautious. An unidentified signal is trying to get into our internal channel. Chen, I need you to secure our perimeter.",
+        "zh-TW": "先別輕舉妄動，有未知身分的訊號接入了我們的內部頻道。陳，警戒一下周圍。",
+        "zh-CN": "先别轻举妄动，有未知身份的讯号接入了我们的内部频段。陈，警戒一下周围。",
+        "ja": "軽率には動けない。それに正体不明の信号が割り込んできている……チェン、警戒して。",
+        "ko": "일단 섣불리 반응하진 말자, 신분이 확인되지 않은 신호로 우리 내부 주파수에 접속한 거야. 천우, 주변을 경계해 줘."
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e3m1_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e3m1_4_019",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Could it be a trap?",
+        "zh-TW": "會不會是個陷阱？",
+        "zh-CN": "会不会是个陷阱？",
+        "ja": "うーん、罠だったり……？",
+        "ko": "설마 함정 같은 건 아니겠지?"
+       }
+      },
+      {
+       "key": "dlg_e3m1_4_020",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "No. It doesn't seem like something that the Bonekrushers would do. Fiona, anything from voice fingerprinting and analysis?",
+        "zh-TW": "這不像是碾骨氏族的作風。菲奧娜，聲紋比對的結果如何？",
+        "zh-CN": "这不像是碾骨氏族的作风。菲奥娜，声纹比对的结果如何？",
+        "ja": "ボーンクラッシャーのやり方とは思えないけれど……フィオナ、音声の照合結果は？",
+        "ko": "최소한 본 크러셔 집단의 스타일은 아니야. 피오나, 음성 감정 결과는 나왔어?"
+       }
+      },
+      {
+       "key": "dlg_e3m1_4_021",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "There's a match with the files that UWST synced with us. We're certain that the caller is indeed Matz Crowe himself.",
+        "zh-TW": "和工團同步給我們的檔案一致，可以確認對方是麥斯·克勞本人。",
+        "zh-CN": "和工团同步给我们的档案一致，可以确认对方是麦斯·克劳本人。",
+        "ja": "工業団のデータと完全に一致したよ。マッツ・クロウ本人で間違いないはず。",
+        "ko": "공단이 저희 쪽에 공유해 준 파일이랑 일치해요. 확실히 매츠 크로 본인이에요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e3m1_4_1_001",
+         "text": {
+          "en": "He warned us. It sounds serious.",
+          "zh-TW": "我很在意他剛才的警告。",
+          "zh-CN": "我很在意他刚才的警告。",
+          "ja": "「警告」という言葉が気になる……",
+          "ko": "방금 그 사람이 경고했던 게 마음에 걸려."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e3m1_4_022",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I agree... I believe we should indeed meet him face-to-face. Perhaps we'll find other UWST survivors there.",
+        "zh-TW": "嗯……我也認為應該去一趟，或許那裡還有其他工團的倖存者。",
+        "zh-CN": "嗯……我也认为应该去一趟，或许那里还有其他工团的幸存者。",
+        "ja": "そうですね……行ってみましょう。工業団の生存者が、他にもいるかもしれません。",
+        "ko": "응... 한번 가보는 게 좋을 것 같아. 거기에 다른 공단의 생존자가 있을지도 모르니까."
+       }
+      },
+      {
+       "key": "dlg_e3m1_4_023",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "And we have the coordinates, right? Let's go.",
+        "zh-TW": "座標已經收到了，那我們走吧。",
+        "zh-CN": "坐标已经收到了，那我们走吧。",
+        "ja": "うんうん。座標も届いたし、出発！",
+        "ko": "좌표 확인했어, 출발하자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m1_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m1_2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Where does this road lead to?",
+        "zh-TW": "這條岔路通往哪裡？",
+        "zh-CN": "这条岔路通往哪里？",
+        "ja": "これ、どっち行けばいいのかな。",
+        "ko": "이 갈림길은 어디로 이어지는 걸까?"
+       }
+      },
+      {
+       "key": "radio_e3m1_2_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This way is out. We have to cut through the power plant instead.",
+        "zh-TW": "前面走不通。我們從源石發電站穿過去。",
+        "zh-CN": "前面走不通。我们从源石发电站穿过去。",
+        "ja": "こっちの先は行き止まりよ。源石発電所を抜けて行きましょう。",
+        "ko": "더 이상 앞으로 갈 수가 없어, 오리지늄 발전소를 통과해서 가야할 것 같아."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e3m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e3m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

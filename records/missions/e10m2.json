@@ -1,0 +1,794 @@
+{
+ "id": "e10m2",
+ "name": {
+  "en": "Patience Makes Greatness",
+  "zh-TW": "大器晚成",
+  "zh-CN": "大器晚成",
+  "ja": "大器晩成",
+  "ko": "대기만성"
+ },
+ "description": {
+  "en": "Follow the appointment and meet with Zhuang Fangyi at the monitoring center.",
+  "zh-TW": "按照約定，前往觀測站，與莊方宜會合。",
+  "zh-CN": "按照约定，前往观测站，与庄方宜会合。",
+  "ja": "約束通りに観測所に向かい、ゾアン・ファンイと合流しよう。",
+  "ko": "약속대로 관측소로 이동해 장방이와 합류한다."
+ },
+ "parts": [
+  "e10m2",
+  "e10m2d5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 10,
+  "num": {
+   "en": "Process VI",
+   "zh-TW": "進度VI",
+   "zh-CN": "进程VI",
+   "ja": "プロセスⅥ",
+   "ko": "프로세스 VI"
+  },
+  "name": {
+   "en": "Ponderous Load",
+   "zh-TW": "千鈞",
+   "zh-CN": "千钧",
+   "ja": "千鈞",
+   "ko": "천근의 무게"
+  }
+ },
+ "prev": {
+  "id": "e10m1",
+  "name": {
+   "en": "A Breach Starts with a Crack",
+   "zh-TW": "牆崩因隙",
+   "zh-CN": "墙崩因隙",
+   "ja": "小さな亀裂",
+   "ko": "균열, 붕괴의 시작"
+  }
+ },
+ "next": {
+  "id": "e10m3",
+  "name": {
+   "en": "Forged at the Very Beginning",
+   "zh-TW": "終則有始",
+   "zh-CN": "终则有始",
+   "ja": "終わり、始まる",
+   "ko": "끝과 시작이 만나는 곳"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e10m2_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Monitoring Center",
+     "zh-TW": "前往觀測站",
+     "zh-CN": "前往观测站",
+     "ja": "観測所に向かう",
+     "ko": "관측소로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition",
+      "script chain"
+     ],
+     "items": [
+      {
+       "id": "dlg_e10m2_1",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e10m2_1_009",
+         "speaker": {
+          "en": "Mi Fu",
+          "zh-TW": "弭弗",
+          "zh-CN": "弭弗",
+          "ja": "ミ・フ",
+          "ko": "미브"
+         },
+         "text": {
+          "en": "Endmin? Why are you here? I'm still monitoring the Blight cleanup at the monitoring center.",
+          "zh-TW": "管理員？你怎麼來了？觀測站的侵蝕清理工作有我盯著呢。",
+          "zh-CN": "管理员？你怎么来了？观测站的侵蚀清理工作有我盯着呢。",
+          "ja": "管理人、どうした？　観測所の侵蝕除去ならば、私が担当だが。",
+          "ko": "관리자? 널 여기서 볼 줄은 몰랐네. 난 이쪽 관측소의 침식 관련 처리를 맡고 있어."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e10m2_1_2_001",
+           "text": {
+            "en": "Tianshi Zhuang and I are getting some data from here.",
+            "zh-TW": "我和莊天師約好來觀測點下載數據。",
+            "zh-CN": "我和庄天师约好来观测点下载数据。",
+            "ja": "ゾアン天師と、観測所でデータを確認する約束をしていたはずなんだけど……",
+            "ko": "장 천사님이랑 약속을 했거든요. 관측 지점에서 데이터를 받기로 했어요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e10m2_1_010",
+         "speaker": {
+          "en": "Mi Fu",
+          "zh-TW": "弭弗",
+          "zh-CN": "弭弗",
+          "ja": "ミ・フ",
+          "ko": "미브"
+         },
+         "text": {
+          "en": "The boss is coming too? Don't see her anywhere.",
+          "zh-TW": "老大也來？沒看到她啊。",
+          "zh-CN": "头儿也来？没看到她啊。",
+          "ja": "ボスが？　見ていないな。",
+          "ko": "리더도 같이 온 건가? 못 봤는데."
+         }
+        },
+        {
+         "key": "dlg_e10m2_1_008",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "I'm right here, Mi Fu.",
+          "zh-TW": "這不是就來了，弭弗。",
+          "zh-CN": "这不是就来了，弭弗。",
+          "ja": "おりますよ、ミフ。",
+          "ko": "나 여기 있어."
+         }
+        },
+        {
+         "key": "dlg_e10m2_1_003",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Our work won't take too long. I hope we're not disrupting the cleanup.",
+          "zh-TW": "我們的工作應該很快就結束，不會影響這裡的清理任務吧？",
+          "zh-CN": "我们的工作应该很快就结束，不会影响这里的清理任务吧？",
+          "ja": "私共の作業は早々に終わると思いますが、そちらの業務に障りは出ませんね。",
+          "ko": "우리 쪽 일은 곧 끝날 것 같아, 근데 우리가 방해한 건 아니지?"
+         }
+        },
+        {
+         "branch": [
+          [
+           {
+            "key": "dlg_e10m2_1_004",
+            "speaker": {
+             "en": "Mi Fu",
+             "zh-TW": "弭弗",
+             "zh-CN": "弭弗",
+             "ja": "ミ・フ",
+             "ko": "미브"
+            },
+            "text": {
+             "en": "Of course not! However, we still have some Blight nearby.",
+             "zh-TW": "怎麼會？不過，觀測點附近還有些侵蝕。",
+             "zh-CN": "怎么会？不过，观测点附近还有些侵蚀。",
+             "ja": "問題はない。しかし、観測点付近には、侵蝕が残っている。",
+             "ko": "방해는 무슨, 근데 아직 관측 지점 근처에 침식이 좀 남아 있는 상태야."
+            }
+           },
+           {
+            "option": [
+             {
+              "key": "option_dlg_e10m2_1_1_001",
+              "text": {
+               "en": "I can clean them up along the way.",
+               "zh-TW": "我們去的時候，可以順手清理乾淨。",
+               "zh-CN": "我们去的时候，可以顺手清理干净。",
+               "ja": "片付けていくよ。",
+               "ko": "저희가 가는 길에 처리할게요."
+              },
+              "lines": []
+             },
+             {
+              "key": "option_dlg_e10m2_1_1_002",
+              "text": {
+               "en": "We'll take care of that as well.",
+               "zh-TW": "順路的事，交給我們吧。",
+               "zh-CN": "顺路的事，交给我们吧。",
+               "ja": "ついでだ。任せて。",
+               "ko": "겸사겸사 저희가 처리할게요."
+              },
+              "lines": []
+             }
+            ]
+           },
+           {
+            "key": "dlg_e10m2_1_005",
+            "speaker": {
+             "en": "Mi Fu",
+             "zh-TW": "弭弗",
+             "zh-CN": "弭弗",
+             "ja": "ミ・フ",
+             "ko": "미브"
+            },
+            "text": {
+             "en": "Sure. Guess I'll tag along as well and try to be helpful.",
+             "zh-TW": "好，那我也過去看看能不能幫上忙。",
+             "zh-CN": "成，那我也过去看看能不能帮上忙。",
+             "ja": "私も行こう。手伝えることがあるかもしれん。",
+             "ko": "좋아, 그러면 나도 가서 도울 게 있는지 한번 볼게."
+            }
+           }
+          ],
+          [
+           {
+            "key": "dlg_e10m2_1_006",
+            "speaker": {
+             "en": "Mi Fu",
+             "zh-TW": "弭弗",
+             "zh-CN": "弭弗",
+             "ja": "ミ・フ",
+             "ko": "미브"
+            },
+            "text": {
+             "en": "Of course not! In fact, most of the Blight masses nearby have been cleared.",
+             "zh-TW": "怎麼會？觀測點附近的侵蝕已經清理得差不多了。",
+             "zh-CN": "怎么会？观测点附近的侵蚀已经清理得差不多了。",
+             "ja": "ああ。観測点付近の侵蝕も、片付いた。",
+             "ko": "방해는 무슨, 관측 지점 근처의 침식도 거의 다 정리된 상태라서 괜찮아."
+            }
+           },
+           {
+            "key": "dlg_e10m2_1_007",
+            "speaker": {
+             "en": "Mi Fu",
+             "zh-TW": "弭弗",
+             "zh-CN": "弭弗",
+             "ja": "ミ・フ",
+             "ko": "미브"
+            },
+            "text": {
+             "en": "Let me tag along. I'll see if I can be helpful.",
+             "zh-TW": "我跟你們一起去，看看能不能幫忙。",
+             "zh-CN": "我和你们一道去，看看能不能帮些忙。",
+             "ja": "私も行こう。手伝えることがあるかもしれん。",
+             "ko": "같이 가자, 혹시 내가 도와줄 수 있는 게 있을지도 모르니까."
+            }
+           }
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "id": "radio_e10m2_7",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e10m2_7_001",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "(Is that ... Mi Fu?)",
+          "zh-TW": "（那是……弭弗？）",
+          "zh-CN": "（那是……弭弗？）",
+          "ja": "（あそこにいるのは……ミフ？）",
+          "ko": "(저건... 미브 씨?)"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e10m2_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Clear the Blight to open up a path",
+     "zh-TW": "清理侵蝕，打開通路",
+     "zh-CN": "清理侵蚀，打开通路",
+     "ja": "侵蝕を取り除いて道を作る",
+     "ko": "침식을 제거하여 통로를 열기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m2_q#14",
+    "e10m2_q#15",
+    "e10m2_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Blight Tide observation point",
+     "zh-TW": "前往侵蝕潮觀測點",
+     "zh-CN": "前往侵蚀潮观测点",
+     "ja": "侵蝕潮の観測点に向かう",
+     "ko": "침식 조류 관측 지점으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m2_q#18",
+    "e10m2d5_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "View the Blight Tide data",
+     "zh-TW": "查看侵蝕潮數據",
+     "zh-CN": "查看侵蚀潮数据",
+     "ja": "侵蝕潮のデータを確認する",
+     "ko": "침식 조류의 데이터를 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m2d5_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Qijian Dais",
+     "zh-TW": "前往棄劍台",
+     "zh-CN": "前往弃剑台",
+     "ja": "放剣台に向かう",
+     "ko": "폐검대로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m2d5_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Travel down the path",
+     "zh-TW": "順路前行",
+     "zh-CN": "顺路前行",
+     "ja": "道に沿って進む",
+     "ko": "계속 앞으로 나아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m2d5_q#7",
+    "e10m2d5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the beasts",
+     "zh-TW": "擊敗野獸",
+     "zh-CN": "击败野兽",
+     "ja": "獣を倒す",
+     "ko": "야수를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m2d5_q#9",
+    "e10m2d5_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Reach the Qijian Dais platform to improve the Xiranite Nexus",
+     "zh-TW": "前往棄劍台高處，改進樞壤儀",
+     "zh-CN": "前往弃剑台高处，改进枢壤仪",
+     "ja": "放剣台の高所に向かって枢壌儀を改良する",
+     "ko": "폐검대 높은 곳으로 이동해 중추 식양 장치 개선하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e10m2_4",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e10m2_4_001",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Test environment is basically stable. Let's head to the platform.",
+          "zh-TW": "實驗環境基本上穩定，我們去前面的平台吧。",
+          "zh-CN": "实验环境基本稳定，我们去前面的平台吧。",
+          "ja": "実験の準備は整いました。それでは、参りましょう。",
+          "ko": "실험 환경은 어느 정도 준비된 것 같으니, 앞쪽 플랫폼으로 가죠."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e10m2d5_q#11",
+    "e10m2d5_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Zhuang Fangyi",
+     "zh-TW": "與莊方宜交談",
+     "zh-CN": "与庄方宜交谈",
+     "ja": "ゾアン・ファンイと話す",
+     "ko": "장방이와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e10m2_7",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e10m2_7_001",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "Endmin, how was that test you performed with Tianshi Zhuang? I heard something really loud ... it got me worried.",
+          "zh-TW": "管理員，您和莊天師的實驗結果如何？我剛剛聽到好大的動靜……很擔心。",
+          "zh-CN": "管理员，您和庄天师的实验结果如何？我刚刚听到好大的动静……很担心。",
+          "ja": "管理人、実験はどうでしたか？　さっき、すごく大きな音がして……ちょっと、心配で。",
+          "ko": "관리자님, 장 천사님이랑 하신다던 실험은 잘 끝나셨어요? 방금 굉장한 소리가 들리던데... 걱정이 돼서요."
+         }
+        },
+        {
+         "key": "dlg_e10m2_7_002",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "If you never told me to stay put, I would've rushed in at once.",
+          "zh-TW": "要不是你們叮囑過，我差點就上去了。",
+          "zh-CN": "要不是你们叮嘱过，我差点儿就上去了。",
+          "ja": "もし、さっき話を聞いてなかったら、見に行っちゃうところでした。",
+          "ko": "미리 저한테 말씀해 주시지 않았다면 바로 뛰어가 봤을 거예요."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e10m2_7_1_001",
+           "text": {
+            "en": "Both of us are actually pleased with the results.",
+            "zh-TW": "嗯，我和莊天師都對成果很滿意。",
+            "zh-CN": "嗯，我和庄天师都对成果很满意。",
+            "ja": "うん。ゾアン天師も実験結果に満足していたよ。",
+            "ko": "네, 저희 둘 다 만족할 만한 결과가 나왔어요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e10m2_7_003",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "That's great...",
+          "zh-TW": "那就好……",
+          "zh-CN": "那就好……",
+          "ja": "それなら、よかったです……！",
+          "ko": "그럼, 다행이네요."
+         }
+        },
+        {
+         "key": "dlg_e10m2_7_004",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "Tianshi Zhuang hardly asks anyone to assist her work.",
+          "zh-TW": "莊天師做事，我很少看到她向人求助。",
+          "zh-CN": "庄天师做事，我很少见到她向人求助。",
+          "ja": "ゾアン天師が誰かを頼るなんて、すごく珍しいことですから。",
+          "ko": "사실 장 천사님께서 누구한테 도움을 청하는 건 거의 처음 보거든요."
+         }
+        },
+        {
+         "key": "dlg_e10m2_7_005",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "It's just ... that area's not really my specialty. I couldn't help even if I wanted to.",
+          "zh-TW": "唉，我能力有限，能做的不多，想幫她也幫不到。",
+          "zh-CN": "唉，我能力有限，能做的不多，想帮她也帮不到。",
+          "ja": "僕はまだ力がなくて、できることも少ないですし……助けたいと思っても、無理なんです。",
+          "ko": "근데 전 실력이 부족해서 도와드릴 수 있는 게 별로 없어요."
+         }
+        },
+        {
+         "key": "dlg_e10m2_7_006",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "But we're so lucky to have you around, Endmin. Thanks a lot for helping her.",
+          "zh-TW": "不過，幸好還有您在她身邊。多謝您能幫她，管理員。",
+          "zh-CN": "不过，幸好还有您在她身边。多谢您能帮她，管理员。",
+          "ja": "でも、今はゾアン天師のそばに管理人がいてくれますから！　本当に、ありがとうございます。",
+          "ko": "그래도 관리자님이 곁에 계셔서 정말 다행이에요. 감사합니다, 관리자님."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e10m2_7_2_001",
+           "text": {
+            "en": "Why thank me? She's the one getting my help.",
+            "zh-TW": "我幫她的忙，你謝我幹嘛？",
+            "zh-CN": "我帮她的忙，你谢我干嘛？",
+            "ja": "どうして、君がお礼を言うの？",
+            "ko": "제가 도와준 건 장 천사님인데, 왜 여풍 씨가 고마워하시는 거죠?"
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e10m2_7_2_002",
+           "text": {
+            "en": "Why, thank you too for keeping people away.",
+            "zh-TW": "你代她謝謝我，我也代她謝謝你幫忙疏散人。",
+            "zh-CN": "你代她谢谢我，我也代她谢谢你帮忙疏散来人。",
+            "ja": "じゃあ、彼女の代わりに「中に誰も入れなかったこと」にお礼を言うよ。",
+            "ko": "음, 그럼 저도 대신해서 감사를 전할게요. 시민들을 도와줘서 고마워요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e10m2_7_007",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "Tianshi Zhuang has taken care of me for years... It's the least I could do.",
+          "zh-TW": "莊天師這幾年對我照顧有加嘛……都是我應該的。",
+          "zh-CN": "庄天师这些年对我照顾有加嘛……都是我应该的。",
+          "ja": "ゾアン天師には、ずっとお世話になってましたから。そんなの、当たり前です！",
+          "ko": "장 천사님께서 그동안 절 많이 도와주셨으니... 당연히 제가 도와야죠."
+         }
+        },
+        {
+         "key": "dlg_e10m2_7_008",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "Since the test is over, I think I should get going. See you later.",
+          "zh-TW": "既然實驗已經結束，那我就先走了，再見。",
+          "zh-CN": "既然实验已经结束，那我就先走了，回见了。",
+          "ja": "実験が終わったなら、僕、もう行きますね！　では、また！",
+          "ko": "실험이 끝났다면 전 이만 가볼게요, 다음에 봬요!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e10m2_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the Tianshi in the Bureau of Swordmancers",
+     "zh-TW": "與選劍局的天師們交談",
+     "zh-CN": "与选剑局的天师们交谈",
+     "ja": "選剣局の天師たちと話す",
+     "ko": "선검국의 천사들과 대화하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m2_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m2_5_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "This islet was set aside early on as a test site. But it was abandoned when the Blight Tide flooded it.",
+        "zh-TW": "這座島，我們很早就計劃作為實驗場地，但被侵蝕潮淹沒後只能放棄。",
+        "zh-CN": "这座岛，我们很早就计划作为实验场地，但被侵蚀潮淹没后只能放弃。",
+        "ja": "ここを実験場にという計画は、以前よりございました。しかし、侵蝕潮に呑まれ、断念せざるを得ず――",
+        "ko": "사실 예전부터 실험 장소로 쓰려고 했던 곳인데, 침식 조류의 영향을 받으면서 포기했던 곳이에요."
+       }
+      },
+      {
+       "key": "radio_e10m2_5_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Now that the Blight Tide has subsided, we can use it to test the Xiranite Nexus.",
+        "zh-TW": "現在侵蝕潮退去，剛好用來實驗樞壤儀。",
+        "zh-CN": "现在侵蚀潮退去，正好用来试验枢壤仪。",
+        "ja": "今は侵蝕潮も引き、枢壌儀の実験にはうってつけでしょう。",
+        "ko": "지금은 침식 조류도 물러났으니, 중추 식양 장치의 실험 장소로 적당할 거예요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m2_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m2_6_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Dead beasts... Was someone here?",
+        "zh-TW": "野獸屍體……有人來過？",
+        "zh-CN": "野兽尸体……有人来过？",
+        "ja": "獣の死骸……先客でしょうか。",
+        "ko": "야수의 시체가 있네요... 누가 다녀간 걸까요?"
+       }
+      },
+      {
+       "key": "radio_e10m2_6_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Well, that someone did the work for us. Before we start the test, let's clean the rest of the place.",
+        "zh-TW": "不管是誰，多謝他了。實驗開始前，先把剩下的清理乾淨吧。",
+        "zh-CN": "不管是谁，多谢他了。实验开始前，先把剩下的清理干净吧。",
+        "ja": "何にせよ、感謝せねばなりませんね。実験前に、片付ける必要がございましたので。",
+        "ko": "누군지는 모르겠지만, 덕분에 수고를 덜었네요. 실험을 시작하기 전에 나머지 야수들도 미리 처리해 두죠."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e10m2_2",
+  "dlg_e10m2_3",
+  "dlg_e10m2_4",
+  "dlg_e10m2_5",
+  "dlg_e10m2_6"
+ ],
+ "notPlayed": [
+  "dlg_e10m2_8"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e10m2.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e10m2d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e10m2"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

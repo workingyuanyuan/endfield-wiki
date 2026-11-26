@@ -1,0 +1,927 @@
+{
+ "id": "e2m3",
+ "name": {
+  "en": "Park Way Party",
+  "zh-TW": "推開園門",
+  "zh-CN": "推开园门",
+  "ja": "ゲート開門",
+  "ko": "연구 구역 진입"
+ },
+ "description": {
+  "en": "After Aleeza Collins gives you an access card, you continue to make your way to the Originium Science Park.",
+  "zh-TW": "從艾萊札·柯林斯處獲得權限卡後，管理員一行人繼續前往源石實驗園區。",
+  "zh-CN": "从艾莱扎·柯林斯处获得权限卡后，管理员一行继续前往源石实验园区。",
+  "ja": "アリーザ・コリンズから貰ったアクセスカードを持って、源石実験エリアに向かおう。",
+  "ko": "알리자 콜린스한테서 액세스 카드를 획득한 후, 관리자 일행은 오리지늄 실험 구역으로 계속 향한다."
+ },
+ "parts": [
+  "e2m3"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e2m2",
+  "name": {
+   "en": "Cross the Science Park",
+   "zh-TW": "穿越研究園",
+   "zh-CN": "穿越研究园",
+   "ja": "研究パークを越えて",
+   "ko": "연구 구역을 지나서"
+  }
+ },
+ "next": {
+  "id": "e2m4",
+  "name": {
+   "en": "Walk in the Park",
+   "zh-TW": "園區穿行",
+   "zh-CN": "园区穿行",
+   "ja": "エリア進行",
+   "ko": "연구 구역 탐색"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m3_q#1",
+    "e2m3_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Originium Science Park",
+     "zh-TW": "前往源石實驗園區",
+     "zh-CN": "前往源石实验园区",
+     "ja": "源石実験エリアに向かう",
+     "ko": "오리지늄 실험 구역으로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m3_2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m3_2_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "These buildings are incredibly tough...",
+          "zh-TW": "這些建築真是結實……",
+          "zh-CN": "这些建筑可真结实……",
+          "ja": "なんか、頑丈そうだね……",
+          "ko": "여기 건물들은 참 튼튼하네..."
+         }
+        },
+        {
+         "key": "radio_e2m3_2_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "The Research Center is the most conspicuous one in there.",
+          "zh-TW": "最顯眼的那一棟就是研究所大樓了。",
+          "zh-CN": "最显眼的那一栋就是研究所大楼了。",
+          "ja": "一番先に目に入る、大きな建物が研究所よ。",
+          "ko": "가장 눈에 띄는 저 건물이 연구소야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m3_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Get Amethyst Parts and put them in the Backpack",
+     "zh-TW": "準備紫晶零件並放入背包",
+     "zh-CN": "准备紫晶零件并放入背包",
+     "ja": "紫晶部品を用意して道具箱に入れる",
+     "ko": "자수정 부품을 생산하여 가방에 보관하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m3_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Repair the generator",
+     "zh-TW": "修復發電機",
+     "zh-CN": "修复发电机",
+     "ja": "発電機を修理する",
+     "ko": "발전기를 수리하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m3_1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m3_1_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "We'll probably have to fight our way through mobs of Landbreakers.",
+          "zh-TW": "這一路上肯定還要打不少裂地者。",
+          "zh-CN": "这一路上肯定还得打不少裂地者。",
+          "ja": "この先、ランドブレーカーとはいっぱい戦うことになるよね。",
+          "ko": "가는 길에 분명히 더 많은 랜드브레이커를 상대해야 할 거야."
+         }
+        },
+        {
+         "key": "radio_e2m3_1_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Nefarith definitely has some surprises for us.",
+          "zh-TW": "聶菲斯一定還有「驚喜」留給我們。",
+          "zh-CN": "聂菲斯一定还有“惊喜”留给我们。",
+          "ja": "ネファリスさ、絶対なんか……仕掛けてくると思うんだ。",
+          "ko": "네파리스가 또 다른 '깜짝 선물'을 준비해 놨겠지."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m3_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Use Amethyst Parts to repair the generator",
+     "zh-TW": "使用紫晶零件修復發電機",
+     "zh-CN": "使用紫晶零件修复发电机",
+     "ja": "紫晶部品で発電機を修理する",
+     "ko": "자수정 부품을 이용하여 발전기를 수리하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m3_q#8",
+    "e2m3_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Open the gate of the Originium Science Park",
+     "zh-TW": "開啟源石實驗園區大門",
+     "zh-CN": "开启源石实验园区大门",
+     "ja": "源石実験エリアのゲートを開く",
+     "ko": "오리지늄 실험 구역의 대문을 열기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m3_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m3_1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It won't budge... Its power is out.",
+        "zh-TW": "啟動不了……是斷電了。",
+        "zh-CN": "启动不了……是断电了。",
+        "ja": "起動できない……電力が繋がっていないみたいね。",
+        "ko": "작동이 안 되네... 전기가 끊긴 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e2m3_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "According to the design plans, this gate is powered by 3 electric generators nearby. We should look around.",
+        "zh-TW": "根據設計規劃，這個大門是靠附近的三個發電機供能的，我們逐一檢查過去吧。",
+        "zh-CN": "根据设计规划，这个大门是靠附近的三个发电机供能的，我们逐一检查过去吧。",
+        "ja": "設計計画によると、このゲートは近くにある3つの発電機から電力が供給されているみたいね。1つずつ確認していきましょう。",
+        "ko": "설계도에 따르면, 이 대문은 근처에 있는 세 개의 발전기에서 전력 공급을 받고 있어. 하나씩 점검해 보자."
+       }
+      },
+      {
+       "key": "dlg_e2m3_1_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Since when did you get your hands on UWST blueprints?",
+        "zh-TW": "你什麼時候連工團的規劃圖都拿到了？",
+        "zh-CN": "你什么时候连工团的规划图都拿到啦？",
+        "ja": "工業団の計画書なんて、いつ手に入れたの？",
+        "ko": "언제 공단의 설계도까지 챙긴 거야?"
+       }
+      },
+      {
+       "key": "dlg_e2m3_1_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This gate features a standard UWST architecture for frontier facilities. In fact, Endfield also constructed a few of these for them.",
+        "zh-TW": "這種大門是工團在開拓區的標準設計，終末地也幫助建設過一些。",
+        "zh-CN": "这种大门是工团在开拓区的标准设计，终末地也帮助建设过一些。",
+        "ja": "これは開拓エリアにおける工業団の標準的なゲートで、エンドフィールドも少し建設を手伝ったことがある。",
+        "ko": "이런 대문은 공단이 개척 지역에서 사용하는 표준 설계야. 예전에 엔드필드에서도 일부 건설에 참여한 적이 있지."
+       }
+      },
+      {
+       "key": "dlg_e2m3_1_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Some of our own facilities are built with the same designs.",
+        "zh-TW": "我們自己的部分設施也是這樣的結構。",
+        "zh-CN": "我们自己的部分设施也是这样的结构。",
+        "ja": "エンドフィールドの施設にも、似たような構造のものがあるわ。",
+        "ko": "그래서 우리 쪽 시설도 몇 개는 이런 구조로 되어 있고."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m3_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m3_3_001",
+       "speaker": {
+        "en": "Fabian Collins",
+        "zh-TW": "法比安·柯林斯",
+        "zh-CN": "法比安·柯林斯",
+        "ja": "ファビアン・コリンズ",
+        "ko": "파비안 콜린스"
+       },
+       "text": {
+        "en": "Endfielders... I guess this hasn't been the smoothest of your journeys.",
+        "zh-TW": "終末地的各位……看來，這一路並不太平。",
+        "zh-CN": "终末地的各位……看来，这一路并不太平。",
+        "ja": "エンドフィールド……随分、苦労したみたいだな。",
+        "ko": "엔드필드 여러분... 예상보다는 좀 더 고전하신 것 같군요."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_002",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "Come on, Fabian. They just eliminated the Blight and got us out safely.",
+        "zh-TW": "法比安，他們剛才消除了侵蝕，把我們救了出來。",
+        "zh-CN": "法比安，他们刚才消除了侵蚀，把我们救了出来。",
+        "ja": "ファビアン、この人たちが侵蝕を消して、助けてくれたんだよ。",
+        "ko": "파비안, 이분들이 침식을 제거하겠다고 얼마나 고생하셨는지 알아?"
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_003",
+       "speaker": {
+        "en": "Fabian Collins",
+        "zh-TW": "法比安·柯林斯",
+        "zh-CN": "法比安·柯林斯",
+        "ja": "ファビアン・コリンズ",
+        "ko": "파비안 콜린스"
+       },
+       "text": {
+        "en": "Eliminated the Blight? Well, I've heard about Endfield tech, but didn't expect them to... In any case, you have my most sincere gratitude.",
+        "zh-TW": "消除了侵蝕？終末地的技術我倒是有所耳聞，沒想到還能……總之，還是謝謝你們了。",
+        "zh-CN": "消除了侵蚀？终末地的技术我倒是有所耳闻，没想到还能……总之，还是谢谢你们了。",
+        "ja": "侵蝕を……？　エンドフィールドの技術は噂では聞いていたが……そこまでとは思わなかった。感謝するよ。",
+        "ko": "침식을 제거했다고? 엔드필드의 기술을 들어본 적은 있지만, 그 정도일 줄은 몰랐네요... 어쨌든, 도와주셔서 정말 감사합니다."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "And thank you for the access card.",
+        "zh-TW": "也謝謝你們的權限卡。",
+        "zh-CN": "也谢谢你们的权限卡。",
+        "ja": "こちらこそ、アクセスカードを貸してくれて、助かりました。",
+        "ko": "액세스 카드를 빌려 주셨으니, 저희가 더 감사해야죠."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Yeah, but ... we didn't run into many survivors along the way.",
+        "zh-TW": "不過，我們這一路上沒有遇到多少倖存者。",
+        "zh-CN": "不过，我们这一路上没有遇到多少幸存者。",
+        "ja": "でも……途中、誰とも会わなかったんだ。",
+        "ko": "근데, 여기까지 오면서 다른 생존자는 많이 못 만났어요..."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_006",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "Only a few successfully evacced to the sentry post... The sitch in the Park ... is probably not too pretty.",
+        "zh-TW": "能撤到哨站的只是少數……園區內……恐怕情況並不樂觀。",
+        "zh-CN": "能撤到哨站的只是少数……园区内……恐怕情况并不乐观。",
+        "ja": "警備所まで逃げてきたのは、本当に一部だけで……だから実験エリアは……正直厳しいかもしれない。",
+        "ko": "초소까지 피신할 수 있었던 사람은 일부뿐이니까요... 실험 구역 내부는... 아마 더 상황이 안 좋을지도 몰라요."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_007",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "The crew mates told us that some escaped to the Infra-Station, while others were probably trapped in the underground areas.",
+        "zh-TW": "工人們說，一部分人逃往了基建前站，還有一部分人被困在了地下區域。",
+        "zh-CN": "工人们说，一部分人逃往了基建前站，还有一部分人被困在了地下区域。",
+        "ja": "作業員に聞いた話だと、建設基地に逃げた人もいるみたいなんだ。それに、地下に取り残されてる人もいるって。",
+        "ko": "작업자분들 말로는 기초 건설 주둔지로 도망친 사람들도 있지만, 지하 구역에 갇혀 계신 분들도 적지 않다고 했거든요."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_008",
+       "speaker": {
+        "en": "Fabian Collins",
+        "zh-TW": "法比安·柯林斯",
+        "zh-CN": "法比安·柯林斯",
+        "ja": "ファビアン・コリンズ",
+        "ko": "파비안 콜린스"
+       },
+       "text": {
+        "en": "Underground? But the breakers are down there too...",
+        "zh-TW": "地下？可是裂地者也在裡面……",
+        "zh-CN": "地下？可裂地者也在里面……",
+        "ja": "地下？　ランドブレーカーもいるはずだ……",
+        "ko": "지하? 근데 그럼 랜드브레이커들도 그 안에 있을 텐데..."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_009",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "Well, we can only hope those modified devices do their job.",
+        "zh-TW": "只能指望那些被改造過的裝置能派上用場了。",
+        "zh-CN": "只能指望那些被改造过的装置能派上用场了。",
+        "ja": "改造した装置があるから……なんとかなると思う……うん。",
+        "ko": "개조된 장치들이 제 역할을 해주길 바라야지..."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_010",
+       "speaker": {
+        "en": "Fabian Collins",
+        "zh-TW": "法比安·柯林斯",
+        "zh-CN": "法比安·柯林斯",
+        "ja": "ファビアン・コリンズ",
+        "ko": "파비안 콜린스"
+       },
+       "text": {
+        "en": "Staying here and praying won't do anything. Let's go.",
+        "zh-TW": "在這裡祈禱也沒什麼用，我們走。",
+        "zh-CN": "在这里祈祷也没什么用，我们走。",
+        "ja": "ここで祈ってても無駄だ。助けに行くぞ。",
+        "ko": "여기서 기도만 하고 있을 순 없어, 가자."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_011",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You're heading back to the Park?",
+        "zh-TW": "你們還要回實驗園區？",
+        "zh-CN": "你们还要回实验园区？",
+        "ja": "また実験エリア、行くの？",
+        "ko": "실험 구역으로 다시 돌아가시려고요?"
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_012",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "As of now, half of our people are still unaccounted for.",
+        "zh-TW": "截至目前，還有一半人沒確認狀態。",
+        "zh-CN": "截至目前，还有一半人没确认状态。",
+        "ja": "まだ安否がわからない人が、半分以上残ってるんだ。",
+        "ko": "아직 절반이 넘는 사람들의 생사를 확인하지 못한 상황이니까요."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_013",
+       "speaker": {
+        "en": "Fabian Collins",
+        "zh-TW": "法比安·柯林斯",
+        "zh-CN": "法比安·柯林斯",
+        "ja": "ファビアン・コリンズ",
+        "ko": "파비안 콜린스"
+       },
+       "text": {
+        "en": "If they live, we guide them out. If they fall, we carry them back. The United Syndicates leaves no one behind.",
+        "zh-TW": "活著的，帶走；倒下的，背回去。聯盟工團沒人會被落下。",
+        "zh-CN": "活着的，带走；倒下的，背回去。联盟工团没人会被落下。",
+        "ja": "生きていれば、連れて帰る。亡くなったとしても、背負って帰る。工業団連盟は、誰も置いていかない。",
+        "ko": "살아있으면 데리고 나가고, 쓰러졌다면 업어서 나갈 겁니다. 연맹 공단은 그 누구도 포기하지 않아요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m3_3_1_001",
+         "text": {
+          "en": "Why don't we move as a team?",
+          "zh-TW": "那不如一起行動，互相照應？",
+          "zh-CN": "那不如一起行动，互相照应？",
+          "ja": "だったら、一緒に行こうか？",
+          "ko": "그럼 같이 움직이죠, 서로 도와가면서."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m3_3_014",
+       "speaker": {
+        "en": "Fabian Collins",
+        "zh-TW": "法比安·柯林斯",
+        "zh-CN": "法比安·柯林斯",
+        "ja": "ファビアン・コリンズ",
+        "ko": "파비안 콜린스"
+       },
+       "text": {
+        "en": "No. This is our mission. You carry a far greater responsibility — we can't afford to hold you back. The fate of Valley IV ... rests in your hands.",
+        "zh-TW": "不，這是我們的任務。你們的使命更重要，整個四號谷地的命運……現在都握在你們手上。",
+        "zh-CN": "不，这是我们的任务。你们的使命更重要，整个四号谷地的命运……现在都握在你们手上。",
+        "ja": "いや、これは俺たちの仕事だ。それに、アンタたちの任務のほうがずっと重要だ……四号谷地の未来がかかっているんだからな。",
+        "ko": "아니요, 이건 저희 임무예요. 여러분한테는 더 중요한 사명이 있으시잖아요. 4번 협곡 전체의 운명이... 여러분 손에 달려있어요."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_015",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Then we'll do our best to clear out the Landbreakers in the Park.",
+        "zh-TW": "我們會盡可能清理掉園區裡的裂地者。",
+        "zh-CN": "我们会尽可能清理掉园区里的裂地者。",
+        "ja": "できるだけ、実験エリアのランドブレーカーは倒しておきます。",
+        "ko": "실험 구역 내부에 있는 랜드브레이커를 저희가 최대한 처리해 볼게요."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_016",
+       "speaker": {
+        "en": "Fabian Collins",
+        "zh-TW": "法比安·柯林斯",
+        "zh-CN": "法比安·柯林斯",
+        "ja": "ファビアン・コリンズ",
+        "ko": "파비안 콜린스"
+       },
+       "text": {
+        "en": "That will definitely help us a lot. We'll be right behind your team and search the areas you've passed through.",
+        "zh-TW": "那再好不過了，我們會緊盯著你們的行進路線，優先搜尋你們途經的區域。",
+        "zh-CN": "那再好不过了，我们会紧盯着你们的行进路线，优先搜寻你们途经的区域。",
+        "ja": "それはありがたいな。アンタたちのルートは常に確認しておくよ。通過した場所を優先的に捜索させてもらう。",
+        "ko": "그럼 더 바랄 게 없죠. 저희는 여러분의 뒤를 따라가면서 지나간 구역부터 먼저 수색하도록 할게요."
+       }
+      },
+      {
+       "key": "dlg_e2m3_3_017",
+       "speaker": {
+        "en": "Fabian Collins",
+        "zh-TW": "法比安·柯林斯",
+        "zh-CN": "法比安·柯林斯",
+        "ja": "ファビアン・コリンズ",
+        "ko": "파비안 콜린스"
+       },
+       "text": {
+        "en": "Try to stay on guard. The road ahead isn't easy.",
+        "zh-TW": "這條路不好走，務必小心。",
+        "zh-CN": "这条路不好走，务必小心。",
+        "ja": "この先は危険だ……くれぐれも注意したほうがいい。",
+        "ko": "여긴 길이 험하니까, 부디 조심하세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m3_3d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m3_3d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We need Amethyst Parts to repair these generators, Endmin. Let's make some.",
+        "zh-TW": "管理員，修復這些發電機需要使用紫晶零件，可以製作一些。",
+        "zh-CN": "管理员，修复这些发电机需要使用紫晶零件，可以制作一些。",
+        "ja": "管理人、発電機を修理するには紫晶部品が必要です。少し作っておきましょう。",
+        "ko": "관리자, 이 발전기들을 수리하려면 자수정 부품이 필요해. 이것부터 준비하자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m3_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m3_5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Looks like the LBs only messed with the generators.",
+        "zh-TW": "裂地者好像只破壞了這些發電機。",
+        "zh-CN": "裂地者好像只破坏了这些发电机。",
+        "ja": "なんかさ。ランドブレーカー、発電機だけ狙ってるっぽいよね。",
+        "ko": "랜드브레이커들이 발전기만 골라서 파괴한 것 같아."
+       }
+      },
+      {
+       "key": "radio_e2m3_5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "They've directed their attacks on key targets... And they acted quickly.",
+        "zh-TW": "他們的打擊點很精確……動作也很迅速。",
+        "zh-CN": "他们的打击点很精确……动作也很迅速。",
+        "ja": "狙いを明確に定めて……しかも、動きも早い。",
+        "ko": "속도도 상당히 빨랐어, 게다가 또 정확해..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m3_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m3_13_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "All done! We can finally get inside the Science Park!",
+        "zh-TW": "全部搞定，終於能進到實驗園區了！",
+        "zh-CN": "全部搞定，终于能进到实验园区了！",
+        "ja": "よっし！　これでやっと実験エリア、入れるね！",
+        "ko": "끝! 드디어 실험 구역 안으로 들어갈 수 있겠네!"
+       }
+      },
+      {
+       "key": "radio_e2m3_13_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Don't lower your guard. We might encounter more enemies and the Blight inside the place.",
+        "zh-TW": "不要掉以輕心，裡面可能會有更多的敵人和侵蝕。",
+        "zh-CN": "不要掉以轻心，里面可能会有更多的敌人和侵蚀。",
+        "ja": "気を抜かないで。中にはまだ敵や侵蝕が残っている可能性があるから……",
+        "ko": "방심하면 안 돼, 안쪽에는 적이랑 침식이 더 많을 수도 있어."
+       }
+      },
+      {
+       "key": "radio_e2m3_13_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ah... Yeah. I hope Operator Yvonne is alright.",
+        "zh-TW": "啊……希望伊馮幹員沒事。",
+        "zh-CN": "啊……希望伊冯干员没事。",
+        "ja": "うーん……「イヴォンヌさん」、無事かなあ。",
+        "ko": "아... 이본 씨가 무사했으면 좋겠는데..."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e2m3_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m3_14_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Look at these... Why would the breakers sabotage the generators?",
+        "zh-TW": "這些痕跡……裂地者為什麼要破壞發電機？",
+        "zh-CN": "这些痕迹……裂地者为什么要破坏发电机？",
+        "ja": "ランドブレーカーさ……なんでわざわざ発電機、狙うんだろ。",
+        "ko": "이 흔적들... 랜드브레이커가 왜 발전기를 파괴한 걸까?"
+       }
+      },
+      {
+       "key": "radio_e2m3_14_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The gate can be controlled from the inside. Perhaps the breakers were trying to prevent the UWST from sealing the gate.",
+        "zh-TW": "大門可以從內部控制，裂地者或許是想阻止工團關上這扇門。",
+        "zh-CN": "大门可以从内部控制，裂地者或许是想阻止工团关上这扇门。",
+        "ja": "ゲートは内側から操作できるから……工業団が使うのを止めたかったのかもしれないわ。",
+        "ko": "내부에서 대문을 조작할 수 있거든. 아마 랜드브레이커는 공단이 문을 닫지 못하게 만들려고 했던 것 같아."
+       }
+      },
+      {
+       "key": "radio_e2m3_14_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Glad the UWST still pulled it off. The breakers trapped inside will be having a hard time.",
+        "zh-TW": "但工團還是成功了，這下頭痛的是被鎖在裡面的裂地者了。",
+        "zh-CN": "但工团还是成功了，这下头疼的是被锁在里面的裂地者了。",
+        "ja": "でも、工業団の勝ちだよね。だって逆にランドブレーカー、閉じ込められちゃってるし。",
+        "ko": "그래도 결국 공단이 문을 닫았잖아. 그럼 이제 안에 갇힌 랜드브레이커만 골치 아프게 된 거네?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m3_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m3_18_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Over there! Our operators are in danger!",
+        "zh-TW": "看那邊！我們的幹員有危險！",
+        "zh-CN": "看那边！我们的干员有危险！",
+        "ja": "あっち、大変なことになってるよ！",
+        "ko": "저쪽 봐! 오퍼레이터가 위험해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m3_19",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m3_19_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hey! Look! Something's up ahead!",
+        "zh-TW": "欸，你們看！那邊也有狀況！",
+        "zh-CN": "哎，你们看！那边也有情况！",
+        "ja": "あっ、そっちにもなんかあるっぽいよ！",
+        "ko": "앗, 저기 봐! 저쪽도 상황이 급해!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e2m3.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e2m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

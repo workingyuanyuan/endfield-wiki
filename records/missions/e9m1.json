@@ -1,0 +1,187 @@
+{
+ "id": "e9m1",
+ "name": {
+  "en": "Thus Rise the Wave and Wind",
+  "zh-TW": "浪白風初起",
+  "zh-CN": "浪白风初起",
+  "ja": "白波立ちて、風起こる",
+  "ko": "불어오는 바람, 몰아치는 파도"
+ },
+ "description": {
+  "en": "Go to the Main Pillar Office to verify the current situation.",
+  "zh-TW": "前往總樁辦公室，確認目前的情況。",
+  "zh-CN": "前往总桩办公室，确认目前的情况。",
+  "ja": "総杭執務室に向かい、現在の状況を確認しよう。",
+  "ko": "주 기둥 사무실로 이동해 현재 상황을 확인한다."
+ },
+ "parts": [
+  "e9m1"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 9,
+  "num": {
+   "en": "Process Ⅴ",
+   "zh-TW": "進度V",
+   "zh-CN": "进程Ⅴ",
+   "ja": "プロセスⅤ",
+   "ko": "프로세스 V"
+  },
+  "name": {
+   "en": "Wrothful Tide",
+   "zh-TW": "怒潮",
+   "zh-CN": "怒潮",
+   "ja": "怒潮",
+   "ko": "노도"
+  }
+ },
+ "prev": {
+  "id": "e8m5",
+  "name": {
+   "en": "Free Will",
+   "zh-TW": "自由意志",
+   "zh-CN": "自由意志",
+   "ja": "固き意志",
+   "ko": "자유의지"
+  }
+ },
+ "next": {
+  "id": "e9m2",
+  "name": {
+   "en": "Tremors of the Crashing Tide",
+   "zh-TW": "陣外潮起聲猶震",
+   "zh-CN": "阵外潮起声犹震",
+   "ja": "陣外震わす潮",
+   "ko": "배열을 울리는 조류의 폭풍"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e9m1_q#4",
+    "e9m1_q#1",
+    "e9m1_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Main Pillar Office",
+     "zh-TW": "前往總樁辦公室",
+     "zh-CN": "前往总桩办公室",
+     "ja": "総杭執務室に向かう",
+     "ko": "주 기둥 사무실로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e9m1_1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e9m1_1_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "The signal is cut... Everything is unfolding as we predicted.",
+          "zh-TW": "通訊中斷了……和我們預料的一樣。",
+          "zh-CN": "通信中断了……和我们预料的一样。",
+          "ja": "通信が切れてしまいました……それに予想通り、と言うべきでしょうか。",
+          "ko": "통신이 끊겼어... 우리가 예상한 대로야."
+         }
+        },
+        {
+         "key": "radio_e9m1_1_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Nefarith's goal must be the same as Ardashir's — to destroy the Xiranite Dam and tear open the Very Large Rift.",
+          "zh-TW": "她的目的應該和阿達希爾一致——摧毀息壤堰，撕開甚大裂隙。",
+          "zh-CN": "她的目的应该和阿达希尔一致——摧毁息壤堰，撕开甚大裂隙。",
+          "ja": "ネファリスの目的は、アルダシルと同じ……息壌堰を破壊し、裂け目を開くことのはずです。",
+          "ko": "네파리스의 목적은 아다시르랑 같을 거야. 식양언을 파괴하고, 대균열을 여는 거겠지."
+         }
+        },
+        {
+         "key": "radio_e9m1_1_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "She wants to drown this precious place in Blight. Endfield will not stand by and let it happen.",
+          "zh-TW": "她想用侵蝕荼毒如此難能可貴的家園，終末地就絕不能坐視不管。",
+          "zh-CN": "她想用侵蚀荼毒如此难能可贵的家园，终末地就绝不能坐视不管。",
+          "ja": "侵蝕を利用し、皆の家を引き裂こうとするなんて……エンドフィールドが、見過ごすことはできません。",
+          "ko": "네파리스는 지금 침식으로 이 대지를 더럽히려고 해, 이런 걸... 엔드필드가 가만히 보고만 있을 수는 없어."
+         }
+        },
+        {
+         "key": "radio_e9m1_1_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "A decisive engagement is imminent.",
+          "zh-TW": "決戰近在眼前了。",
+          "zh-CN": "决战近在眼前了。",
+          "ja": "戦いは、もう目前です――",
+          "ko": "이제... 결전의 순간이야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "other": [],
+ "leftOut": [],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e9m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

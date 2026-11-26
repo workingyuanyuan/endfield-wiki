@@ -1,0 +1,524 @@
+{
+ "id": "e0m2",
+ "name": {
+  "en": "Process: Awakening",
+  "zh-TW": "進度·復甦",
+  "zh-CN": "进程·复苏",
+  "ja": "プロセス・復活",
+  "ko": "프로세스 · 복구"
+ },
+ "description": {
+  "en": "Endmin must relearn everything about themselves.",
+  "zh-TW": "管理員需要重新瞭解關於自己的一切。",
+  "zh-CN": "管理员需要重新了解关于自己的一切。",
+  "ja": "自分自身に関するすべてを、もう一度知る必要がある。",
+  "ko": "관리자는 잃어버린 자신을 되찾아야 한다."
+ },
+ "parts": [
+  "e0m2"
+ ],
+ "chapter": {
+  "n": 0,
+  "num": {
+   "en": "Prologue",
+   "zh-TW": "序章",
+   "zh-CN": "序章",
+   "ja": "序章",
+   "ko": "프롤로그"
+  },
+  "name": {
+   "en": "A Dead Second",
+   "zh-TW": "跳秒",
+   "zh-CN": "跳秒",
+   "ja": "失われし刹那",
+   "ko": "초단위 도약"
+  }
+ },
+ "process": {
+  "ep": 0,
+  "num": null,
+  "name": {
+   "en": "Force Start",
+   "zh-TW": "強啟動",
+   "zh-CN": "硬启动",
+   "ja": "再起動",
+   "ko": "강제 가동"
+  }
+ },
+ "prev": {
+  "id": "e0m0",
+  "name": {
+   "en": "Process: Cold Start",
+   "zh-TW": "進度·冷啟動",
+   "zh-CN": "进程·冷启动",
+   "ja": "プロセス・冷起動",
+   "ko": "프로세스 · 냉가동"
+  }
+ },
+ "next": {
+  "id": "e1m1",
+  "name": {
+   "en": "Break the Siege",
+   "zh-TW": "基地解圍",
+   "zh-CN": "基地解围",
+   "ja": "基地救援",
+   "ko": "기지 구출"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e0m2_q#2",
+    "e0m2_q#3",
+    "e0m2_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Perlica to the Bridge",
+     "zh-TW": "跟隨佩麗卡前往艦橋",
+     "zh-CN": "跟随佩丽卡前往舰桥",
+     "ja": "ペリカについてブリッジに向かう",
+     "ko": "펠리카를 따라 갑판으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e0m2_1",
+     "kind": "dialog",
+     "cutscenes": 2,
+     "lines": [
+      {
+       "key": "dlg_e0m2_1_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "It's alright... We're at a safe place.",
+        "zh-TW": "沒事的……我們在安全的地方。",
+        "zh-CN": "没事的……我们在安全的地方。",
+        "ja": "大丈夫……ここは安全ですから。",
+        "ko": "괜찮아... 여긴 안전해."
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Where am I...?",
+        "zh-TW": "這裡是……？",
+        "zh-CN": "这里是……？",
+        "ja": "ここは……？",
+        "ko": "여긴...?"
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_003",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "This is the OMV Dijiang, the base of Endfield Industries — and our home.",
+        "zh-TW": "這裡是O.M.V.帝江號，終末地工業的基地——也是我們的「家」。",
+        "zh-CN": "这里是O.M.V.帝江号，终末地工业的基地——也是我们的“家”。",
+        "ja": "ここはO.M.V.帝江号。エンドフィールド工業の拠点で――私たちの「家」でもあります。",
+        "ko": "여긴 O.M.V.제강호야. 엔드필드 공업의 기지이자, 우리의 '집'이지."
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_004",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Dijiang...? Endfield Industries...?",
+        "zh-TW": "帝江號，終末地工業……",
+        "zh-CN": "帝江号，终末地工业……",
+        "ja": "帝江号……エンドフィールド……",
+        "ko": "제강호, 엔드필드 공업..."
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_006",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "This mask is a suppressor for stabilizing your vitals. You've slept for ten years, and your conditions aren't exactly stable yet.",
+        "zh-TW": "這個抑制器可以幫你穩定生命徵象，你已經沉睡了十年，身體狀況很不穩定。",
+        "zh-CN": "这个抑制器可以帮你稳定体征，你已经沉睡了十年，身体状况很不稳定。",
+        "ja": "そのリミッターで体調を保てます。10年も眠っていて、まだ不安定なはずですから。",
+        "ko": "십 년이나 잠들었으니까, 몸 상태가 불안정한 게 당연해. 이 억제기가 네 바이탈 사인을 안정시키는 데 도움을 줄 거야."
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_007",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "I can hardly recall anything.",
+        "zh-TW": "……我好像，忘記了很多事情。",
+        "zh-CN": "……我好像，忘记了很多事情。",
+        "ja": "……たくさんのことを忘れてしまっているみたいだ。",
+        "ko": "...나, 아주 많은 일들을 잊어버린 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_008",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Who are you...?",
+        "zh-TW": "你是……？",
+        "zh-CN": "你是……？",
+        "ja": "君は……？",
+        "ko": "근데... 넌 누구야?"
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I am the Supervisor of Endfield Industries. While you get re-acquainted with this place, I will also be in charge of your well-being.",
+        "zh-TW": "我是終末地工業的監督。在你熟悉這裡之前，我也會負責照顧你。",
+        "zh-CN": "我是终末地工业的监督。在你熟悉这里之前，我也会负责照顾你。",
+        "ja": "エンドフィールドの監察官です。あなたが慣れるまで、そばにいます。",
+        "ko": "엔드필드 공업의 감독관이지. 네가 이곳에서 잘 적응할 수 있도록... 내가 책임지고 도와줄게."
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "You might not remember this either, but you've always been the leader of Endfield Industries. You are the paragon and most important companion of every Endfielder.",
+        "zh-TW": "你也許不記得了，一直以來，你都是終末地工業的領導者，也是我們最重要的夥伴。",
+        "zh-CN": "你也许不记得了，一直以来，你都是终末地工业的领导者，也是我们最重要的伙伴。",
+        "ja": "あなたは……エンドフィールドのリーダーであり、最も大切な存在でした。",
+        "ko": "기억이 안 날 수도 있겠지만... 넌 지금까지 엔드필드 공업을 이끌어 온 존재이자, 우리의 가장 소중한 동료야."
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_013",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "*Sigh* Apologies, my mind's completely blank...",
+        "zh-TW": "……我確實什麼也想不起來了。",
+        "zh-CN": "……我确实什么也想不起来了。",
+        "ja": "……本当に、何も思い出せない。",
+        "ko": "...아무것도 기억나지 않아."
+       }
+      },
+      {
+       "key": "dlg_e0m2_1_014",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e0m2_4",
+     "kind": "dialog",
+     "cutscenes": 1,
+     "lines": [
+      {
+       "key": "dlg_e0m2_4_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Your physical examinations are complete. We can now take you on a tour.",
+        "zh-TW": "你的生命徵象監控流程已經結束，我們現在可以四處轉轉了。",
+        "zh-CN": "你的体征监控流程已经结束，我们现在可以四处转转了。",
+        "ja": "健康状態のモニタリングに問題はありませんでした。少し、この辺りを見て周りましょう。",
+        "ko": "바이탈 사인 체크도 끝났겠다, 우리 이제 주변을 좀 둘러보자."
+       }
+      },
+      {
+       "key": "dlg_e0m2_4_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This is our HQ. She is the pinnacle of human science and technology. Originium-powered Multi-surface Vessel — Dijiang.",
+        "zh-TW": "這就是我們的總部，人類科學技術的至高結晶，源石動力航太作業船——「帝江號」。",
+        "zh-CN": "这就是我们的总部，人类科学技术的至高结晶，源石动力空天作业船——“帝江号”。",
+        "ja": "ここが、私たちの拠点――科学技術を結集した、源石を動力とする宇宙作業船「帝江号」です。",
+        "ko": "여기가 바로 우리의 본부이자, 인류 과학기술의 정수가 담긴 오리지늄 동력 우주 함선, '제강호'야."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e0m2_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m2_1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "There was a time when we were close to losing Dijiang. But we followed your lead and saved the ship.",
+        "zh-TW": "曾經，帝江號陷入過重大危機。當時，我們就是在你的帶領下挽救了它。",
+        "zh-CN": "曾经，帝江号陷入过重大危机。当时，我们就是在你的带领下挽救了它。",
+        "ja": "――かつて、絶体絶命の危機に直面した帝江号は、管理人の指揮で窮地を脱しました。",
+        "ko": "예전에 아주 큰 위기가 제강호를 덮친 적이 있었어, 그 위기에서 우릴 구해낸 게 바로 너고."
+       }
+      },
+      {
+       "key": "radio_e0m2_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Dijiang survived the day. Ever since then, we've kept her at low orbit and minimum power.",
+        "zh-TW": "在那之後，逃出生天的帝江號就一直以低功耗維護狀態在近地軌道運行。",
+        "zh-CN": "自那之后，逃出生天的帝江号就一直以低功耗维护状态在近地轨道运行。",
+        "ja": "それ以来、省電力状態で低軌道を周回しています。",
+        "ko": "그렇게... 위기에서 벗어난 제강호는 지금까지 계속 최소한의 에너지로 저궤도를 돌고 있는 상태야."
+       }
+      },
+      {
+       "key": "radio_e0m2_1_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We're now repairing Dijiang using ground-supplied materials. The ship is also where we develop new technologies.",
+        "zh-TW": "我們依靠從地面送回的物資逐步修復艦船，也在這裡研發新的技術。",
+        "zh-CN": "我们依靠从地面送回的物资逐步修复舰船，也在这里研发新的技术。",
+        "ja": "少しずつ船を修復し、そして技術開発も進めて……",
+        "ko": "우린 지상에서 보내온 자원을 사용해서 조금씩 함선을 수리하고 있어, 또... 새로운 기술을 연구하기도 하고."
+       }
+      },
+      {
+       "key": "radio_e0m2_1_004",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Sorry ... I remember nothing at all.",
+        "zh-TW": "抱歉……我都不記得了。",
+        "zh-CN": "抱歉……我都不记得了。",
+        "ja": "ごめん……何も覚えてない。",
+        "ko": "미안... 아무것도 기억이 안 나."
+       }
+      },
+      {
+       "key": "radio_e0m2_1_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Don't blame yourself, Endministrator. Follow me.",
+        "zh-TW": "不必自責，管理員，請跟我來。",
+        "zh-CN": "不必自责，管理员，请跟我来。",
+        "ja": "大丈夫ですよ。管理人、こちらへ。",
+        "ko": "미안해할 것 없어. 자, 날 따라와."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e0m2_6",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e0m2_6_001",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "Initiating alignment. Target: Valley IV.",
+        "zh-TW": "校準開始，目標四號谷地。",
+        "zh-CN": "校准开始，目标四号谷地。",
+        "ja": "位置座標確認――目標地点、四号谷地。",
+        "ko": "조준 시작... 목표, 4번 협곡."
+       }
+      },
+      {
+       "key": "dlg_e0m2_6_002",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "All systems green for landing!",
+        "zh-TW": "著陸準備就緒！",
+        "zh-CN": "着陆准备就绪！",
+        "ja": "準備完了！",
+        "ko": "착륙 준비 완료!"
+       }
+      },
+      {
+       "key": "dlg_e0m2_6_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Fire away.",
+        "zh-TW": "出發吧。",
+        "zh-CN": "出发吧。",
+        "ja": "行きましょう。",
+        "ko": "가자."
+       }
+      },
+      {
+       "key": "dlg_e0m2_6_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Destination: Talos-II.",
+        "zh-TW": "去塔衛二。",
+        "zh-CN": "去塔卫二。",
+        "ja": "タロⅡへ――",
+        "ko": "탈로스 II로."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e0m2_5"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e0m2.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e0m2"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

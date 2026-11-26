@@ -44,13 +44,13 @@ export default {
 			const out = {};
 			for (const l of Object.keys(rec.name)) {
 				out[`c${l}`] = `${rec.chapter.num[l]} ${rec.chapter.name[l]}`;
-				out[`p${l}`] = `${rec.process.num[l]} ${rec.process.name[l]}`;
+				out[`p${l}`] = rec.process.num ? `${rec.process.num[l]} ${rec.process.name[l]}` : rec.process.name[l];
 			}
 			return [{ [lang]: out[`c${lang}`] }, { [lang]: out[`p${lang}`] }];
 		};
-		if (bare === 'missions/') {
+		if (bare === 'missions/' || /^missions\/(prologue|chapter-\d+)\/$/.test(bare)) {
 			const recs = readdirSync(new URL('../records/missions/', import.meta.url)).filter((f) => f.endsWith('.json')).map((f) => json(`records/missions/${f}`));
-			return lines(recs.flatMap((r) => [r.name, ...placeOf(r)]), lang);
+			return lines(recs.flatMap((r) => [r.name, r.chapter.name, r.process.name, ...placeOf(r)]), lang);
 		}
 		const mission = /^missions\/([a-z0-9]+)\/$/.exec(bare);
 		if (mission && existsSync(new URL(`../records/missions/${mission[1]}.json`, import.meta.url))) {
@@ -60,7 +60,7 @@ export default {
 				items.forEach((it) => {
 					if (it.option) it.option.forEach((o) => (texts.push(o.text, o.male || {}), walk(o.lines)));
 					else if (it.branch) it.branch.forEach(walk);
-					else texts.push(it.speaker, it.text, it.male || {});
+					else texts.push(it.speaker || {}, it.title || {}, it.text, it.male || {});
 				});
 			for (const st of rec.steps) {
 				texts.push(...st.objectives);

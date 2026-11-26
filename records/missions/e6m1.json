@@ -1,0 +1,2678 @@
+{
+ "id": "e6m1",
+ "name": {
+  "en": "A Glance of Astonishment",
+  "zh-TW": "驚鴻一瞥",
+  "zh-CN": "惊鸿一瞥",
+  "ja": "一瞬の邂逅",
+  "ko": "찰나의 순간"
+ },
+ "description": {
+  "en": "Your group prepares to enter Wuling City to meet with Viceroy Zhuang Fangyi, and establish cooperation.",
+  "zh-TW": "管理員一行人準備進入武陵城，與管代莊方宜見面，並與之達成合作。",
+  "zh-CN": "管理员一行人准备进入武陵城，面见管代庄方宜，并与之达成合作。",
+  "ja": "準備を整えて武陵城のゾアン・ファンイ代理のところに向かい、協力関係を結んでほしいと頼みに行こう。",
+  "ko": "관리자 일행은 무릉성에 들어가, 책임자인 장방이를 만나 그녀와 협력하려 한다."
+ },
+ "parts": [
+  "e6m1"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 6,
+  "num": {
+   "en": "Process Ⅱ",
+   "zh-TW": "進度II",
+   "zh-CN": "进程Ⅱ",
+   "ja": "プロセスⅡ",
+   "ko": "프로세스 II"
+  },
+  "name": {
+   "en": "The Way of Water",
+   "zh-TW": "理水",
+   "zh-CN": "理水",
+   "ja": "治水",
+   "ko": "자연의 조화"
+  }
+ },
+ "prev": {
+  "id": "e5m3",
+  "name": {
+   "en": "Destination Wuling",
+   "zh-TW": "前往武陵城",
+   "zh-CN": "前往武陵城",
+   "ja": "武陵城へと",
+   "ko": "무릉성으로 이동하기"
+  }
+ },
+ "next": {
+  "id": "e6m2",
+  "name": {
+   "en": "Ready the Easterlies",
+   "zh-TW": "東風就緒",
+   "zh-CN": "东风就绪",
+   "ja": "来たる東風",
+   "ko": "반격의 바람"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e6m1_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Rafting Dock",
+     "zh-TW": "前往竹筏站點",
+     "zh-CN": "前往竹筏站点",
+     "ja": "いかだ乗り場に向かう",
+     "ko": "뗏목 나루터로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Board the raft",
+     "zh-TW": "乘坐竹筏",
+     "zh-CN": "乘坐竹筏",
+     "ja": "いかだに乗る",
+     "ko": "뗏목에 탑승하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the next Rafting Dock",
+     "zh-TW": "前往下一處竹筏站點",
+     "zh-CN": "前往下一处竹筏站点",
+     "ja": "次の渡し場に向かう",
+     "ko": "다음 뗏목 나루터로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#10",
+    "e6m1_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Tianshi Pillar Array",
+     "zh-TW": "進入天師樁陣列",
+     "zh-CN": "进入天师桩阵列",
+     "ja": "天師杭陣に入る",
+     "ko": "천사장 배열에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊退天使",
+     "zh-CN": "击退天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Tianshi Pillar Array",
+     "zh-TW": "進入天師樁陣列",
+     "zh-CN": "进入天师桩阵列",
+     "ja": "天師杭陣に入る",
+     "ko": "천사장 배열에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Enter Wuling City",
+     "zh-TW": "進入武陵城",
+     "zh-CN": "进入武陵城",
+     "ja": "武陵城に入る",
+     "ko": "무릉성에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Main Pillar and meet up with Zhuang Fangyi",
+     "zh-TW": "前往總樁，與莊方宜會面",
+     "zh-CN": "前往总桩，与庄方宜会面",
+     "ja": "総杭に向かいゾアン・ファンイを訪ねる",
+     "ko": "주 기둥으로 이동하여, 장방이와 합류하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#9",
+    "e6m1_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Main Pillar",
+     "zh-TW": "進入總樁",
+     "zh-CN": "进入总桩",
+     "ja": "総杭に入る",
+     "ko": "주 기둥에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Main Pillar Office",
+     "zh-TW": "進入總樁辦公室",
+     "zh-CN": "进入总桩办公室",
+     "ja": "総杭執務室に入る",
+     "ko": "주 기둥 사무실에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Mi Fu",
+     "zh-TW": "與弭弗交談",
+     "zh-CN": "与弭弗交谈",
+     "ja": "ミ・フと話す",
+     "ko": "미브와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e6m1_6",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e6m1_6_001",
+         "speaker": {
+          "en": "Mi Fu",
+          "zh-TW": "弭弗",
+          "zh-CN": "弭弗",
+          "ja": "ミ・フ",
+          "ko": "미브"
+         },
+         "text": {
+          "en": "Can I help you?",
+          "zh-TW": "還有別的事？",
+          "zh-CN": "还有别的事？",
+          "ja": "話か？",
+          "ko": "무슨 일이지?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e6m1_6_1_001",
+           "text": {
+            "en": "So, Tangtang...",
+            "zh-TW": "湯湯……",
+            "zh-CN": "汤汤……",
+            "ja": "タンタンについて……",
+            "ko": "탕탕..."
+           },
+           "lines": [
+            {
+             "key": "dlg_e6m1_6_002",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Mi Fu, did you catch Tangtang?",
+              "zh-TW": "弭弗姐，剛才抓到湯湯了嗎？",
+              "zh-CN": "弭弗姐，刚才抓到汤汤了吗？",
+              "ja": "あのさ……タンタン、捕まえたの？",
+              "ko": "미브 언니, 탕탕은 잡으셨어요?"
+             }
+            },
+            {
+             "key": "dlg_e6m1_6_003",
+             "speaker": {
+              "en": "Mi Fu",
+              "zh-TW": "弭弗",
+              "zh-CN": "弭弗",
+              "ja": "ミ・フ",
+              "ko": "미브"
+             },
+             "text": {
+              "en": "I got caught up by something urgent midway, so I had to let her off the hook.",
+              "zh-TW": "中途有個急事，只能先放她一馬。",
+              "zh-CN": "中途过来个急事，只能先放她一马。",
+              "ja": "途中で外せない用件が入った……今回は見逃してやることにしたよ。",
+              "ko": "중간에 급한 일이 생겨서, 이번엔 그냥 한번 봐 줬어."
+             }
+            },
+            {
+             "key": "dlg_e6m1_6_004",
+             "speaker": {
+              "en": "Mi Fu",
+              "zh-TW": "弭弗",
+              "zh-CN": "弭弗",
+              "ja": "ミ・フ",
+              "ko": "미브"
+             },
+             "text": {
+              "en": "You'd better keep your distance from Tangtang. She's full of nasty tricks.",
+              "zh-TW": "你們記得少跟湯湯來往，她壞心眼很多。",
+              "zh-CN": "你们记得少跟汤汤来往，她坏心眼很多。",
+              "ja": "タンタンとあまり関わるな。たちの悪いクソ猫だ。",
+              "ko": "탕탕과 너무 친하게 지내지 마, 꿍꿍이가 많은 녀석이니까."
+             }
+            },
+            {
+             "key": "dlg_e6m1_6_005",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Looks like Tangtang got away.",
+              "zh-TW": "看來是被湯湯跑掉了。",
+              "zh-CN": "看来是给汤汤跑掉了。",
+              "ja": "……タンタン、逃げたみたいだね……",
+              "ko": "잘 빠져나갔네..."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e6m1_6_1_002",
+           "text": {
+            "en": "So, Zhuang Fangyi...",
+            "zh-TW": "莊方宜……",
+            "zh-CN": "庄方宜……",
+            "ja": "ゾアン・ファンイは……",
+            "ko": "장 천사님..."
+           },
+           "lines": [
+            {
+             "key": "dlg_e6m1_6_006",
+             "speaker": {
+              "en": "Mi Fu",
+              "zh-TW": "弭弗",
+              "zh-CN": "弭弗",
+              "ja": "ミ・フ",
+              "ko": "미브"
+             },
+             "text": {
+              "en": "Are you nervous? Don't worry, she won't bite.",
+              "zh-TW": "緊張？放心吧，她又不會吃人。",
+              "zh-CN": "紧张？放心吧，她又不会吃人。",
+              "ja": "緊張するか？　安心しろ、取って食うようなことはせん。",
+              "ko": "긴장하는 거야? 걱정하지 마, 리더가 사람을 잡아먹진 않거든."
+             }
+            },
+            {
+             "key": "dlg_e6m1_6_008",
+             "speaker": {
+              "en": "Mi Fu",
+              "zh-TW": "弭弗",
+              "zh-CN": "弭弗",
+              "ja": "ミ・フ",
+              "ko": "미브"
+             },
+             "text": {
+              "en": "Go.",
+              "zh-TW": "去吧。",
+              "zh-CN": "去吧。",
+              "ja": "……行ってこい。",
+              "ko": "겁낼 거 없어."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e6m1_6_1_003",
+           "text": {
+            "en": "I don't have anymore questions.",
+            "zh-TW": "我沒有別的要問的了。",
+            "zh-CN": "我没有别的要问的了。",
+            "ja": "聞きたいことはもうない。",
+            "ko": "더 물어볼 건 없어요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e6m1_6_009",
+             "speaker": {
+              "en": "Mi Fu",
+              "zh-TW": "弭弗",
+              "zh-CN": "弭弗",
+              "ja": "ミ・フ",
+              "ko": "미브"
+             },
+             "text": {
+              "en": "Then hurry along. My boss will probably be quite pleased to see you.",
+              "zh-TW": "那就趕快去吧。老大見到你們，應該會很高興的。",
+              "zh-CN": "那就赶紧去吧。头儿见到你们，应该挺高兴的。",
+              "ja": "早く行け。ボスも、お前たちが来るのを今かと待っていることだろう。",
+              "ko": "그럼 얼른 가 봐. 너희를 보면 리더도 분명 반가워할 테니까."
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e6m1_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Mi Fu and leave the office",
+     "zh-TW": "與弭弗交談，離開辦公室",
+     "zh-CN": "与弭弗交谈，离开办公室",
+     "ja": "ミ・フと話し執務室を出る",
+     "ko": "미브와 대화하고, 사무실을 떠나기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Tianshi Pillar Array",
+     "zh-TW": "進入天師樁陣列",
+     "zh-CN": "进入天师桩阵列",
+     "ja": "天師杭陣に入る",
+     "ko": "천사장 배열에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Main Pillar Office",
+     "zh-TW": "進入總樁辦公室",
+     "zh-CN": "进入总桩办公室",
+     "ja": "総杭執務室に入る",
+     "ko": "주 기둥 사무실에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e6m1_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the people in Wuling City",
+     "zh-TW": "與武陵城中的人們聊一聊",
+     "zh-CN": "与武陵城中的人们聊一聊",
+     "ja": "武陵城の人と話す",
+     "ko": "무릉성 내의 사람들과 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e6m1_16",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "branch": [
+          [
+           {
+            "key": "dlg_e6m1_16_001",
+            "speaker": {
+             "en": "Chen Qianyu",
+             "zh-TW": "陳千語",
+             "zh-CN": "陈千语",
+             "ja": "チェン・センユー",
+             "ko": "진천우"
+            },
+            "text": {
+             "en": "Awww, Xiaowu! We actually just got to Wuling.",
+             "zh-TW": "曉霧姐！其實我們也是剛到武陵。",
+             "zh-CN": "晓雾姐！其实我们也是刚到武陵。",
+             "ja": "……シャオウー姉だ！　あたしたち、さっき着いたとこで……",
+             "ko": "효무 언니! 저희는 방금 무릉에 도착했어요."
+            }
+           },
+           {
+            "key": "dlg_e6m1_16_007",
+            "speaker": {
+             "en": "Perlica",
+             "zh-TW": "佩麗卡",
+             "zh-CN": "佩丽卡",
+             "ja": "ペリカ",
+             "ko": "펠리카"
+            },
+            "text": {
+             "en": "Chen, could you please introduce this Tianshi to us?",
+             "zh-TW": "陳，這位天師怎麼稱呼？",
+             "zh-CN": "陈，这位天师怎么称呼？",
+             "ja": "チェン、こちらの天師は……",
+             "ko": "천우야, 이분은...?"
+            }
+           },
+           {
+            "key": "dlg_e6m1_16_002",
+            "speaker": {
+             "en": "Lian Xiaowu",
+             "zh-TW": "連曉霧",
+             "zh-CN": "连晓雾",
+             "ja": "レン・シャオウー",
+             "ko": "연효무"
+            },
+            "text": {
+             "en": "Oh, are you Chen's friends? Please just call me Xiaowu like she does!",
+             "zh-TW": "你們是小陳的朋友？那跟著她一起叫我曉霧姐就行。",
+             "zh-CN": "你们是小陈的朋友？那跟着她一起叫我晓雾姐就行。",
+             "ja": "チェンちゃんの友達かい？　「シャオウー姉」って呼んでもらっていいよ！",
+             "ko": "너희는 천우의 친구들이구나? 그럼 너무 예의 차릴 필요 없어, 편하게 불러."
+            }
+           },
+           {
+            "key": "dlg_e6m1_16_003",
+            "speaker": {
+             "en": "Lian Xiaowu",
+             "zh-TW": "連曉霧",
+             "zh-CN": "连晓雾",
+             "ja": "レン・シャオウー",
+             "ko": "연효무"
+            },
+            "text": {
+             "en": "Back just in time! Let's go to the Bureau of Swordmancers. We should test the new batch of swords together!",
+             "zh-TW": "回來得正好！一起跟我去選劍局試試新一批刀劍。",
+             "zh-CN": "回来得正好！一起跟我去选剑局试试新一批刀剑。",
+             "ja": "それにしても、ちょうどいいときに戻ってきたね！　選剣局に行って、新しい剣を試していかないかい？",
+             "ko": "마침 잘 왔어, 천우야. 같이 무기 대장간으로 가서 새로 만든 칼들을 한번 봐 줄래?"
+            }
+           },
+           {
+            "key": "dlg_e6m1_16_004",
+            "speaker": {
+             "en": "Chen Qianyu",
+             "zh-TW": "陳千語",
+             "zh-CN": "陈千语",
+             "ja": "チェン・センユー",
+             "ko": "진천우"
+            },
+            "text": {
+             "en": "Would love to — ah, wait, no, we've got to meet Tianshi Zhuang first. Work stuff.",
+             "zh-TW": "求之不得——啊，不對，我們還要先去見莊天師。有公務。",
+             "zh-CN": "求之不得——啊，不对，我们还要先去见庄天师。有公务。",
+             "ja": "やった――って、ダメなんだった……先に、ゾアン天師のとこ行かなきゃ。",
+             "ko": "당연하죠! 아... 아니다. 저희가 지금 일 때문에... 장 천사님한테 먼저 가봐야 해서요."
+            }
+           },
+           {
+            "key": "dlg_e6m1_16_005",
+            "speaker": {
+             "en": "Lian Xiaowu",
+             "zh-TW": "連曉霧",
+             "zh-CN": "连晓雾",
+             "ja": "レン・シャオウー",
+             "ko": "연효무"
+            },
+            "text": {
+             "en": "Tch. Fangyi stealing my people again... Whatever, fine.",
+             "zh-TW": "嘖，阿莊又和我搶人……算了算了。",
+             "zh-CN": "啧，阿庄又和我抢人……算了算了。",
+             "ja": "まったく、またファンイに先を越されたよ……いいけどね！",
+             "ko": "쳇... 장방이 얘는 또 내 손님을 뺏어가네... 뭐, 됐어."
+            }
+           },
+           {
+            "key": "dlg_e6m1_16_006",
+            "speaker": {
+             "en": "Lian Xiaowu",
+             "zh-TW": "連曉霧",
+             "zh-CN": "连晓雾",
+             "ja": "レン・シャオウー",
+             "ko": "연효무"
+            },
+            "text": {
+             "en": "Don't forget to swing by later! I've got some real goodies to show you.",
+             "zh-TW": "之後可別忘記來，我這裡有不少好東西。",
+             "zh-CN": "之后可别忘记来，我这里可有不少好东西。",
+             "ja": "後でまた来なよ！　いいモノ、たくさん揃えてるからさ！",
+             "ko": "잊지 말고 나중에 꼭 한번 들러, 내가 좋은 물건들 많이 갖다 놨거든."
+            }
+           }
+          ],
+          [
+           {
+            "key": "dlg_e6m1_16_006",
+            "speaker": {
+             "en": "Lian Xiaowu",
+             "zh-TW": "連曉霧",
+             "zh-CN": "连晓雾",
+             "ja": "レン・シャオウー",
+             "ko": "연효무"
+            },
+            "text": {
+             "en": "Don't forget to swing by later! I've got some real goodies to show you.",
+             "zh-TW": "之後可別忘記來，我這裡有不少好東西。",
+             "zh-CN": "之后可别忘记来，我这里可有不少好东西。",
+             "ja": "後でまた来なよ！　いいモノ、たくさん揃えてるからさ！",
+             "ko": "잊지 말고 나중에 꼭 한번 들러, 내가 좋은 물건들 많이 갖다 놨거든."
+            }
+           }
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e6m1_17",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "branch": [
+          [
+           {
+            "key": "dlg_e6m1_17_001",
+            "speaker": {
+             "en": "Chen Qianyu",
+             "zh-TW": "陳千語",
+             "zh-CN": "陈千语",
+             "ja": "チェン・センユー",
+             "ko": "진천우"
+            },
+            "text": {
+             "en": "Tianshi Ge? Getting flak from your students again?",
+             "zh-TW": "葛天師？你怎麼又在被學生批評啊？",
+             "zh-CN": "葛天师？你怎么又在挨学生批评啊？",
+             "ja": "グー天師……また、学生に怒られちゃったの？",
+             "ko": "갈 천사님? 왜 또 학생이랑 싸우고 계세요?"
+            }
+           },
+           {
+            "key": "dlg_e6m1_17_002",
+            "speaker": {
+             "en": "Ge Yipu",
+             "zh-TW": "葛一樸",
+             "zh-CN": "葛一朴",
+             "ja": "グー・イプ",
+             "ko": "갈일박"
+            },
+            "text": {
+             "en": "Ahem, how is this... This is purely academic exchange...!",
+             "zh-TW": "咳，怎麼是批評！這都是學術交流……",
+             "zh-CN": "咳，怎么是批评！这都是学术交流……",
+             "ja": "怒られてなんか……！　いわゆる、学術的なコミュニケーション……",
+             "ko": "크흠, 싸우긴 뭘 싸운다고 그래! 그냥 학술 교류를 하고 있는 거야!"
+            }
+           },
+           {
+            "key": "dlg_e6m1_17_003",
+            "speaker": {
+             "en": "Ge Yipu",
+             "zh-TW": "葛一樸",
+             "zh-CN": "葛一朴",
+             "ja": "グー・イプ",
+             "ko": "갈일박"
+            },
+            "text": {
+             "en": "Hold on, Chen?! What brings you back to Wuling?",
+             "zh-TW": "不對，小陳？！你怎麼回武陵來了？",
+             "zh-CN": "不对，小陈？！你怎么回武陵来了？",
+             "ja": "ま、待て！　チェン？　君、戻ってきてたのか？",
+             "ko": "잠깐만... 천우?! 언제 무릉으로 돌아왔어?"
+            }
+           },
+           {
+            "key": "dlg_e6m1_17_004",
+            "speaker": {
+             "en": "Chen Qianyu",
+             "zh-TW": "陳千語",
+             "zh-CN": "陈千语",
+             "ja": "チェン・センユー",
+             "ko": "진천우"
+            },
+            "text": {
+             "en": "I'm here on behalf of Endfield this time.",
+             "zh-TW": "我這次是代表終末地來的。",
+             "zh-CN": "我这次是代表终末地来的。",
+             "ja": "うんうん、エンドフィールドの一員としてね。",
+             "ko": "헤헤, 방금요. 이번에는 엔드필드를 대표해서 온 거예요."
+            }
+           },
+           {
+            "key": "dlg_e6m1_17_005",
+            "speaker": {
+             "en": "Ge Yipu",
+             "zh-TW": "葛一樸",
+             "zh-CN": "葛一朴",
+             "ja": "グー・イプ",
+             "ko": "갈일박"
+            },
+            "text": {
+             "en": "Endfield? You joined Endfield Industries?",
+             "zh-TW": "終末地？你加入終末地工業了？",
+             "zh-CN": "终末地？你加入终末地工业了？",
+             "ja": "エンドフィールド？　エンドフィールド工業に入ったのか？",
+             "ko": "엔드필드? 엔드필드 공업에 들어갔다고?"
+            }
+           },
+           {
+            "key": "dlg_e6m1_17_008",
+            "speaker": {
+             "en": "Ge Yipu",
+             "zh-TW": "葛一樸",
+             "zh-CN": "葛一朴",
+             "ja": "グー・イプ",
+             "ko": "갈일박"
+            },
+            "text": {
+             "en": "...Oh, I'm so happy for you!",
+             "zh-TW": "……那可太好了！",
+             "zh-CN": "……那可太好了！",
+             "ja": "……すごいじゃないか！",
+             "ko": "...정말 잘 됐구나!"
+            }
+           },
+           {
+            "key": "dlg_e6m1_17_006",
+            "speaker": {
+             "en": "Ge Yipu",
+             "zh-TW": "葛一樸",
+             "zh-CN": "葛一朴",
+             "ja": "グー・イプ",
+             "ko": "갈일박"
+            },
+            "text": {
+             "en": "Come on, come on, perfect timing! You can help me check on the project progress at the Research Center!",
+             "zh-TW": "走走走，剛好去研究所幫我看看研究進展！",
+             "zh-CN": "走走走，正好去研究所帮我看看项目进展！",
+             "ja": "よしよし、研究所に招待するよ！　プロジェクトの進捗を見て貰いたくて……",
+             "ko": "자자, 얼른 가자고. 마침 연구소에 도움이 필요한 프로젝트가 있거든!"
+            }
+           },
+           {
+            "option": [
+             {
+              "key": "option_dlg_e6m1_17_1_001",
+              "text": {
+               "en": "Sorry... We have to meet Tianshi Zhuang first.",
+               "zh-TW": "抱歉……我們得先去見莊天師。",
+               "zh-CN": "抱歉……我们得先去见庄天师。",
+               "ja": "申し訳ないけど、ゾアン天師のところに行かないと……",
+               "ko": "아... 죄송하지만 장 천사님을 먼저 만나러 가야 해서요."
+              },
+              "lines": []
+             }
+            ]
+           },
+           {
+            "key": "dlg_e6m1_17_007",
+            "speaker": {
+             "en": "Ge Yipu",
+             "zh-TW": "葛一樸",
+             "zh-CN": "葛一朴",
+             "ja": "グー・イプ",
+             "ko": "갈일박"
+            },
+            "text": {
+             "en": "Ah, what a shame...",
+             "zh-TW": "唉，可惜了……",
+             "zh-CN": "唉，可惜了……",
+             "ja": "なんと……残念。",
+             "ko": "아, 아쉽네..."
+            }
+           },
+           {
+            "key": "dlg_e6m1_17_009",
+            "speaker": {
+             "en": "Ge Yipu",
+             "zh-TW": "葛一樸",
+             "zh-CN": "葛一朴",
+             "ja": "グー・イプ",
+             "ko": "갈일박"
+            },
+            "text": {
+             "en": "Alright, be sure to drop by when you have time.",
+             "zh-TW": "有空了記得來看看啊。",
+             "zh-CN": "有空了记得来看看啊。",
+             "ja": "時間があれば、また来てくれよ。",
+             "ko": "시간이 나면 꼭 한번 들러."
+            }
+           }
+          ],
+          [
+           {
+            "key": "dlg_e6m1_17_009",
+            "speaker": {
+             "en": "Ge Yipu",
+             "zh-TW": "葛一樸",
+             "zh-CN": "葛一朴",
+             "ja": "グー・イプ",
+             "ko": "갈일박"
+            },
+            "text": {
+             "en": "Alright, be sure to drop by when you have time.",
+             "zh-TW": "有空了記得來看看啊。",
+             "zh-CN": "有空了记得来看看啊。",
+             "ja": "時間があれば、また来てくれよ。",
+             "ko": "시간이 나면 꼭 한번 들러."
+            }
+           }
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e6m1_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e6m1_1_003",
+       "speaker": {
+        "en": "Watchguard {Lu Gang the Watchguard}",
+        "zh-TW": "巡衛{巡衛陸綱}",
+        "zh-CN": "巡卫{巡检陆纲}",
+        "ja": "巡衛員{巡衛員ルー・ガン}",
+        "ko": "순찰대원{순찰대원 육강}"
+       },
+       "text": {
+        "en": "Why's the alarm still going?",
+        "zh-TW": "警報還沒解除？",
+        "zh-CN": "警报还没解除？",
+        "ja": "警報はまだ解かれていないようです。",
+        "ko": "경보가 아직도 울린다고?"
+       }
+      },
+      {
+       "key": "dlg_e6m1_1_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Depth readings haven't stabilized. There might be more trouble coming...",
+        "zh-TW": "深度沒有恢復正常，可能還會有危險……",
+        "zh-CN": "深度没有恢复正常，可能还会有危险……",
+        "ja": "深度が正常値に戻らない……まだ、何か来るかもしれません……",
+        "ko": "심도가 아직 정상으로 돌아오지 않았어요. 방심하기에는 일러요..."
+       }
+      },
+      {
+       "key": "dlg_e6m1_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We got this. Go, get inside the city!",
+        "zh-TW": "我們殿後，你們就先避難去吧！",
+        "zh-CN": "我们殿后，你们就先避难去吧！",
+        "ja": "ここはあたしたちがなんとかするから、先に避難して！",
+        "ko": "뒤는 저희가 맡을게요. 여러분은 먼저 안전한 곳으로 대피하세요!"
+       }
+      },
+      {
+       "key": "dlg_e6m1_1_002",
+       "speaker": {
+        "en": "Merchant {Pu Yuan the Simple Vendor}",
+        "zh-TW": "行商{平民行商蒲元}",
+        "zh-CN": "行商{平民行商蒲元}",
+        "ja": "行商人{一般行商人プー・ユェン}",
+        "ko": "상인{민간인 상인 포원}"
+       },
+       "text": {
+        "en": "O-Okay... Stay safe out here!",
+        "zh-TW": "好、好吧！你們保重！",
+        "zh-CN": "好、好吧！你们保重！",
+        "ja": "わ、わかりました……お気をつけて！",
+        "ko": "알, 알겠습니다! 몸조심하세요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e6m1_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m1_2_1_001",
+         "text": {
+          "en": "Who is she...?",
+          "zh-TW": "她是……？",
+          "zh-CN": "她是……？",
+          "ja": "あの人は……？",
+          "ko": "방금 그 사람은...?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m1_2_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "She's Zhuang Fangyi, the Viceroy of Wuling.",
+        "zh-TW": "……是武陵區管代，莊方宜。",
+        "zh-CN": "……是武陵区管代，庄方宜。",
+        "ja": "……武陵科学発展区の、ゾアン・ファンイ代理です。",
+        "ko": "...무릉 구역의 책임자, 장 천사님이야."
+       }
+      },
+      {
+       "key": "dlg_e6m1_2_007",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "That Tianshi Bureau Lei Fa (Thunder Arts) — barely anyone in the entire HAS can match her!",
+        "zh-TW": "那一手天師府雷法，整個宏科院，沒幾個人能出其右！",
+        "zh-CN": "那一手天师府雷法，整个宏科院，没几个人能出其右！",
+        "ja": "天師府の雷法、すごいっていうか……宏山科学院でも、「右に出るものはいない」って！",
+        "ko": "방금 그 천사부 뇌법은 전체 홍산 과학원을 통틀어도 이분을 능가할 사람이 없을걸?"
+       }
+      },
+      {
+       "key": "dlg_e6m1_2_015",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Truly exceptional. I have reviewed her basic information in SOW, but I did not realize her Originium Arts could be so ... remarkable.",
+        "zh-TW": "嗯，S.O.W.有她的基本資料。只是沒想到她的源石技藝這麼地……壯觀。",
+        "zh-CN": "嗯，S.O.W.有她的基本信息。只是没想到她的源石技艺这么地……壮观。",
+        "ja": "S.O.W.で基本情報は確認していたけれど……ただ、アーツがあれほど「壮観」なものだとは……",
+        "ko": "맞아, S.O.W.에도 장 천사님에 대한 기본적인 정보는 등록되어 있어. 근데 오리지늄 아츠의 능력이 이렇게까지... 대단할 줄은 몰랐네."
+       }
+      },
+      {
+       "key": "dlg_e6m1_2_016",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wait, if the array's working and watchguards are out, why would Tianshi Zhuang step in herself?",
+        "zh-TW": "話說回來，陣列在正常運作，而且還有巡衛在。居然需要莊天師親自出手嗎？",
+        "zh-CN": "话说回来，阵列在正常运作，而且还有巡卫在。居然需要庄天师亲自出手吗？",
+        "ja": "そういえばさ、陣もあるし、巡衛員もいるのに……ゾアン天師、何で来たんだろ？",
+        "ko": "근데 배열도 제대로 작동 중이고, 순찰대원까지 자리를 잘 지키고 있는데... 장 천사님이 왜 직접 나선 거지?"
+       }
+      },
+      {
+       "key": "dlg_e6m1_2_017",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Hmm... Perhaps things in Wuling are not as stable as they appear.",
+        "zh-TW": "嗯……也許武陵的情況並沒有表面上那麼樂觀。",
+        "zh-CN": "嗯……也许武陵的情况并没有表面上那么乐观。",
+        "ja": "そうね……武陵は、こちらが思っているほど余裕のある状況ではないのかも……",
+        "ko": "음... 어쩌면 무릉의 상황이 생각보다 심각할지도 모르겠어."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m1_2_2_001",
+         "text": {
+          "en": "I think she just looked at me...",
+          "zh-TW": "她剛才看到我了……",
+          "zh-CN": "她刚才看到我了……",
+          "ja": "彼女はこっちを見て……",
+          "ko": "방금 장 천사님이 날 봤어..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e6m1_2_2_002",
+         "text": {
+          "en": "She just smiled...",
+          "zh-TW": "……她笑了。",
+          "zh-CN": "……她笑了。",
+          "ja": "……笑っていた。",
+          "ko": "...장 천사님이 웃었어."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m1_2_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "key": "dlg_e6m1_2_008",
+       "speaker": {
+        "en": "Receptionist",
+        "zh-TW": "迎賓客",
+        "zh-CN": "迎宾客",
+        "ja": "迎賓君",
+        "ko": "영빈객"
+       },
+       "text": {
+        "en": "Identity confirmed. Three guests from Endfield. Data sync complete.",
+        "zh-TW": "身分識別無誤——終末地來客，三位，資料同步完成。",
+        "zh-CN": "身份识别无误——终末地来客，三位，数据同步完成。",
+        "ja": "身分確認完了――エンドフィールドからのご来客3名、データ同期完了。",
+        "ko": "신원 확인 완료. 엔드필드에서 오신 손님입니다. 손님 세 분에 대한 데이터 동기화 완료."
+       }
+      },
+      {
+       "key": "dlg_e6m1_2_009",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "It's the receptionist bot! Awww, I've missed you!",
+        "zh-TW": "迎賓客！好久沒見過了！",
+        "zh-CN": "迎宾客！好久没见过了！",
+        "ja": "迎賓君だ！　久しぶり！",
+        "ko": "영빈객! 진짜 오랜만이다!"
+       }
+      },
+      {
+       "key": "dlg_e6m1_2_010",
+       "speaker": {
+        "en": "Receptionist",
+        "zh-TW": "迎賓客",
+        "zh-CN": "迎宾客",
+        "ja": "迎賓君",
+        "ko": "영빈객"
+       },
+       "text": {
+        "en": "Welcome back to Wuling, Miss Chen Qianyu. Welcome, Supervisor Perlica. And welcome, Endministrator.",
+        "zh-TW": "歡迎回到武陵，陳千語小姐。以及，歡迎佩麗卡監督，歡迎管理員。",
+        "zh-CN": "欢迎回到武陵，陈千语小姐。以及，欢迎佩丽卡监督，欢迎管理员。",
+        "ja": "チェン・センユー様、武陵へのご帰還、歓迎いたします。ペリカ監察官、管理人、ようこそお越しくださいました。",
+        "ko": "무릉에 돌아오신 걸 환영합니다, 진천우 님. 펠리카 감독관님, 관리자님, 무릉에 오신 걸 환영합니다."
+       }
+      },
+      {
+       "key": "dlg_e6m1_2_018",
+       "speaker": {
+        "en": "Receptionist",
+        "zh-TW": "迎賓客",
+        "zh-CN": "迎宾客",
+        "ja": "迎賓君",
+        "ko": "영빈객"
+       },
+       "text": {
+        "en": "Tianshi Zhuang has been informed of your arrival.",
+        "zh-TW": "莊天師已經知道各位的到來。",
+        "zh-CN": "庄天师已经知悉各位的到来。",
+        "ja": "皆様のご来訪について、ゾアン天師には報告いたしました。",
+        "ko": "장 천사님께서 기다리고 계십니다."
+       }
+      },
+      {
+       "key": "dlg_e6m1_2_014",
+       "speaker": {
+        "en": "Receptionist",
+        "zh-TW": "迎賓客",
+        "zh-CN": "迎宾客",
+        "ja": "迎賓君",
+        "ko": "영빈객"
+       },
+       "text": {
+        "en": "Please follow me. She will meet with you formally at the Main Pillar.",
+        "zh-TW": "請跟我來，莊天師會在總樁正式會見各位。",
+        "zh-CN": "请随我来，庄天师会在总桩正式会见各位。",
+        "ja": "では、どうぞこちらへ。ゾアン天師は総杭にて皆様をお待ちしております。",
+        "ko": "절 따라오세요. 장 천사님은 지금 주 기둥에 계십니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e6m1_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e6m1_4_007",
+       "speaker": {
+        "en": "Receptionist",
+        "zh-TW": "迎賓客",
+        "zh-CN": "迎宾客",
+        "ja": "迎賓君",
+        "ko": "영빈객"
+       },
+       "text": {
+        "en": "Distinguished guests, we've arrived at the Main Pillar.",
+        "zh-TW": "各位來賓，總樁到了。",
+        "zh-CN": "各位来宾，总桩到了。",
+        "ja": "皆様、総杭に到着いたしました。",
+        "ko": "여러분, 주 기둥에 도착했습니다."
+       }
+      },
+      {
+       "key": "dlg_e6m1_4_010",
+       "speaker": {
+        "en": "Receptionist",
+        "zh-TW": "迎賓客",
+        "zh-CN": "迎宾客",
+        "ja": "迎賓君",
+        "ko": "영빈객"
+       },
+       "text": {
+        "en": "This concludes our journey. I hope you enjoy your time in Wuling.",
+        "zh-TW": "本次行程已結束，希望各位在武陵過得開心。",
+        "zh-CN": "本次行程已结束，期待各位在武陵过得开心。",
+        "ja": "案内を終了いたします。では、武陵で素敵な時間をお過ごしください。",
+        "ko": "경로 안내를 종료합니다. 무릉에서 즐거운 하루를 보내시길 바랍니다."
+       }
+      },
+      {
+       "key": "dlg_e6m1_4_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Mi Fu! Did you get everything settled?",
+        "zh-TW": "弭弗姐！事情辦完了？",
+        "zh-CN": "弭弗姐！事儿办完了？",
+        "ja": "ミフさん！　用事、終わったの？",
+        "ko": "미브 언니! 일은 다 끝나신 거예요?"
+       }
+      },
+      {
+       "key": "dlg_e6m1_4_002",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Yeah, I heard you guys even pitched in outside the city. Thanks for that.",
+        "zh-TW": "嗯，聽說你們在城外還幫了點忙，多謝了。",
+        "zh-CN": "嗯，听说你们在城外还搭了把手，多谢了。",
+        "ja": "ああ。城の外では世話になったようだな。感謝する。",
+        "ko": "그래. 너희가 성 밖의 사람들을 도와줬다면서? 고마워."
+       }
+      },
+      {
+       "key": "dlg_e6m1_4_003",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "We usually avoid letting guests deal with trouble, but … never mind. Those buggerloids got a taste of the Endministrator's power, it's a good thing.",
+        "zh-TW": "按理說不該讓客人親自動手，但……算了。讓他們見識一下管理員的力量，也是好事。",
+        "zh-CN": "按理说不该让客人亲自动手，但……算了。让他们见识一下管理员的力量，也是好事。",
+        "ja": "来客の手を煩わせた……が、まあ、いいだろう。管理人の力を披露するには、悪くない機会だったよ。",
+        "ko": "원래 손님이 직접 나설 일은 아니지만... 됐어. 이 기회에 녀석들한테 관리자의 힘을 보여주는 것도 나쁘진 않으니까."
+       }
+      },
+      {
+       "key": "dlg_e6m1_4_009",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Alright, come with me. I'll take you to meet the boss.",
+        "zh-TW": "走吧，我帶你們去見老大。",
+        "zh-CN": "走吧，我带你们去见头儿。",
+        "ja": "ボスのところに案内しよう。",
+        "ko": "가자, 리더가 있는 곳까지 데려다줄게."
+       }
+      },
+      {
+       "key": "dlg_e6m1_4_005",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Put your hand out.",
+        "zh-TW": "伸手試試。",
+        "zh-CN": "伸手试试。",
+        "ja": "手を出せ。",
+        "ko": "손을 뻗어봐."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m1_4_1_001",
+         "text": {
+          "en": "What is this?",
+          "zh-TW": "這是？",
+          "zh-CN": "这是？",
+          "ja": "これは？",
+          "ko": "이건 뭔가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m1_4_006",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "It's the key to the boss' office.",
+        "zh-TW": "是去老大辦公室的鑰匙。",
+        "zh-CN": "是去头儿办公室的钥匙。",
+        "ja": "ボスの執務室の鍵だ。",
+        "ko": "리더의 사무실로 가는 열쇠야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e6m1_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e6m1_5_001",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "I'll wait out here.",
+        "zh-TW": "我在外面等你們。",
+        "zh-CN": "我在外面等你们。",
+        "ja": "外で待っている。",
+        "ko": "난 밖에서 기다릴게."
+       }
+      },
+      {
+       "key": "dlg_e6m1_5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Tianshi Zhuang's office ... the very heart of the Main Pillar! I'm getting a little excited!",
+        "zh-TW": "莊天師的辦公室……總樁的核心！有點期待呢！",
+        "zh-CN": "庄天师的办公室……总桩的核心！有点期待呢！",
+        "ja": "ゾアン天師の執務室……総杭の真ん中にあるんだよ！　楽しみだなあ。",
+        "ko": "장 천사님의 사무실이라면... 주 기둥의 핵심이잖아? 왠지 좀 기대된다!"
+       }
+      },
+      {
+       "key": "dlg_e6m1_5_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Heh! Not just anyone gets to waltz in here! I got lucky riding the Endmin's coattails!",
+        "zh-TW": "這地方可不是誰都能進的，嘿嘿，算是沾了管理員的光啦！",
+        "zh-CN": "这地方可不是谁都能进的，嘿嘿，算是沾了管理员的光啦！",
+        "ja": "誰でも入れる場所ってわけじゃないし……うんうん、管理人のおかげってやつだね。",
+        "ko": "여긴 아무나 들어올 수 있는 곳이 아니거든. 헤헤, 관리자 덕분이야!"
+       }
+      },
+      {
+       "key": "dlg_e6m1_5_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, this also serves as Endfield's formal meeting with Wuling. Don't keep her waiting.",
+        "zh-TW": "管理員，這也是我們代表終末地，和武陵的正式會面。別讓她等太久。",
+        "zh-CN": "管理员，这也是我们代表终末地，和武陵的正式会面。别让她等太久。",
+        "ja": "管理人。今回の面会は、エンドフィールドを代表した正式なものです。あまり待たせないようにしなくては……",
+        "ko": "관리자, 이건 엔드필드를 대표해서 무릉과 갖는 공식적인 자리이기도 해. 너무 오래 기다리게 하지 말자."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e6m1_5_1_001",
+         "text": {
+          "en": "What do you think she's like?",
+          "zh-TW": "你覺得她是個什麼樣的人？",
+          "zh-CN": "你觉得她是个什么样的人？",
+          "ja": "どんな人だと思う？",
+          "ko": "넌 장 천사님이 어떤 사람이라고 생각해?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e6m1_5_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "An absolute genius. She took command in crisis and gave everything right till the end.",
+        "zh-TW": "是個天才。臨危受命，鞠躬盡瘁。",
+        "zh-CN": "是个天才。临危受命，鞠躬尽瘁。",
+        "ja": "才能に恵まれた方で……危急の任を受けたにも関わらず、全力を尽くしてきたと思います。",
+        "ko": "천재라고 할까. 위기 상황에서 책임을 임명받고 무릉성을 위해 헌신한 사람이야."
+       }
+      },
+      {
+       "key": "dlg_e6m1_5_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "However...",
+        "zh-TW": "只不過……",
+        "zh-CN": "只不过……",
+        "ja": "ただ……",
+        "ko": "하지만..."
+       }
+      },
+      {
+       "key": "dlg_e6m1_5_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "You'll understand once you meet her.",
+        "zh-TW": "你見到她就會知道了。",
+        "zh-CN": "你见到她就会知道了。",
+        "ja": "……会えば、すぐにわかると思いますよ。",
+        "ko": "만나보면 알게 될 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e6m1_13",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e6m1_13_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hey! What's going on? Need a hand?",
+        "zh-TW": "大哥！發生什麼了，要幫忙嗎？",
+        "zh-CN": "大哥！发生啥了，要帮忙吗？",
+        "ja": "あのさ、何かあったの？　手伝おうか？",
+        "ko": "무슨 일이 생긴 건가요? 혹시 저희가 도울 수 있는 일이 있을까요?"
+       }
+      },
+      {
+       "key": "dlg_e6m1_13_003",
+       "speaker": {
+        "en": "Watchguard {Lu Gang the Watchguard}",
+        "zh-TW": "巡衛{巡衛陸綱}",
+        "zh-CN": "巡卫{巡检陆纲}",
+        "ja": "巡衛員{巡衛員ルー・ガン}",
+        "ko": "순찰대원{순찰대원 육강}"
+       },
+       "text": {
+        "en": "A hand? What I need is for you to scram! Those Aggeloi could hit again any minute!",
+        "zh-TW": "幫什麼忙？還不快走！天使隨時會再次襲擊！",
+        "zh-CN": "帮什么忙？还不快走！天使随时会再次袭击！",
+        "ja": "手伝うなんて言っている場合では……早く逃げてください！　アンゲロスがまた来るかもしれないんですよ！",
+        "ko": "돕긴 뭘 돕겠다는 겁니까? 빨리 안 가고 뭐 하세요! 아겔로스가 언제 또 습격해 올지 모른단 말입니다!"
+       }
+      },
+      {
+       "key": "dlg_e6m1_13_004",
+       "speaker": {
+        "en": "Merchant {Pu Yuan the Simple Vendor}",
+        "zh-TW": "行商{平民行商蒲元}",
+        "zh-CN": "行商{平民行商蒲元}",
+        "ja": "行商人{一般行商人プー・ユェン}",
+        "ko": "상인{민간인 상인 포원}"
+       },
+       "text": {
+        "en": "Oh no, no! My goods!",
+        "zh-TW": "貨！我的貨還沒拿呢！",
+        "zh-CN": "货！我的货还没拿呢！",
+        "ja": "荷物！　私の荷物が、まだ……",
+        "ko": "화물! 내 화물을 아직 다 못 챙겼어요!"
+       }
+      },
+      {
+       "key": "dlg_e6m1_13_006",
+       "speaker": {
+        "en": "Watchguard {Lu Gang the Watchguard}",
+        "zh-TW": "巡衛{巡衛陸綱}",
+        "zh-CN": "巡卫{巡检陆纲}",
+        "ja": "巡衛員{巡衛員ルー・ガン}",
+        "ko": "순찰대원{순찰대원 육강}"
+       },
+       "text": {
+        "en": "Tch! If you really wanna help, then drag his ass into the city!",
+        "zh-TW": "欸！你要是真的想幫忙，就拉他進城！",
+        "zh-CN": "哎！你要真想帮忙，就拉他进城！",
+        "ja": "ああもう……手伝うと言うなら、この人を城まで連れて行ってください！",
+        "ko": "하...! 여러분이 진짜 도와주고 싶으시다면, 저 사람 좀 성안으로 데려가 주시죠!"
+       }
+      },
+      {
+       "key": "dlg_e6m1_13_007",
+       "speaker": {
+        "en": "Panicked Farmer {e6m1-Panicked Farmer}",
+        "zh-TW": "慌張的職農{e6m1-慌張的職農}",
+        "zh-CN": "慌张的职农{e6m1-慌张的职农}",
+        "ja": "慌てている農家{e6m1-慌てる農家}",
+        "ko": "당황한 전문 농업인 {e6m1 - 당황한 전문 농업인}"
+       },
+       "text": {
+        "en": "The alarm's going off again!",
+        "zh-TW": "警報聲又響了！",
+        "zh-CN": "警报声又响了！",
+        "ja": "警報が鳴ったぞ！",
+        "ko": "또... 또 경보음이 울린다!"
+       }
+      },
+      {
+       "key": "dlg_e6m1_13_008",
+       "speaker": {
+        "en": "Worried Farmer {e6m1-Worried Farmer}",
+        "zh-TW": "著急的職農{e6m1-著急的職農}",
+        "zh-CN": "焦急的职农{e6m1-焦急的职农}",
+        "ja": "焦っている農家{e6m1-焦る農家}",
+        "ko": "초조한 전문 농업인 {e6m1 - 초조한 전문 농업인}"
+       },
+       "text": {
+        "en": "Hurry!",
+        "zh-TW": "快走！",
+        "zh-CN": "快走！",
+        "ja": "早く！",
+        "ko": "빨리 가야 돼요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We'll reach Wuling City once we cross this river.",
+        "zh-TW": "過了河就是武陵城了。",
+        "zh-CN": "过了河就是武陵城了。",
+        "ja": "この川渡ったら、もう武陵城だよ。",
+        "ko": "이 강만 지나면 무릉성이야."
+       }
+      },
+      {
+       "key": "radio_e6m1_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Nervous?",
+        "zh-TW": "有點緊張？",
+        "zh-CN": "有点紧张？",
+        "ja": "緊張する？",
+        "ko": "긴장돼?"
+       }
+      },
+      {
+       "key": "radio_e6m1_1_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "A little... It's been a long time since I was last here.",
+        "zh-TW": "嗯……畢竟很久沒回來過了。",
+        "zh-CN": "嗯……毕竟很久没回来过了。",
+        "ja": "うん。戻るの、久しぶりだからさ。",
+        "ko": "응... 아무래도 진짜 오랜만에 돌아오는 거니까."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_2_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, get on the raft!",
+        "zh-TW": "管理員，快上竹筏！",
+        "zh-CN": "管理员，快上竹筏！",
+        "ja": "管理人、いかだ！　早く乗ろうよ！",
+        "ko": "관리자, 얼른 타!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e6m1_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I still remember my first time coming to Wuling. Riding that bamboo raft ... I was so excited!",
+        "zh-TW": "欸，記得我第一次來武陵，乘著竹筏，看到河面上船來船往，超激動的。",
+        "zh-CN": "哎，记得我第一次来武陵，乘着竹筏，看到河面上船来船往，可激动了。",
+        "ja": "うーん、思い出すなあ……初めて武陵に来たとき、川いっぱいに浮かぶいかだに乗って……わくわくしたなって。",
+        "ko": "하아, 무릉에 처음 왔을 때가 생각나네. 뗏목 위에서 강 위를 오가는 배들을 구경했거든. 얼마나 설렜는데."
+       }
+      },
+      {
+       "key": "radio_e6m1_3_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Then a watchguard waved from the bank. Thought he was saying hi.",
+        "zh-TW": "當時還遇到岸邊的巡衛對我打招呼呢。",
+        "zh-CN": "当时还遇到岸边的巡卫冲我打招呼呢。",
+        "ja": "巡衛員も岸から手振ってくれてさ――",
+        "ko": "강가에 서 있던 순찰대원이 인사도 해줬다?"
+       }
+      },
+      {
+       "key": "radio_e6m1_3_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Only later did I realize he was signaling me to keep a safe distance from other rafts.",
+        "zh-TW": "不過後來我才知道，人家只是示意我保持船距。",
+        "zh-CN": "不过后来我才知道，人家只是示意我保持船距。",
+        "ja": "でも、あとで気づいたんだ。あれ、「他のいかだと距離取って」って意味だったんだって。",
+        "ko": "사실은 안전거리를 유지하라는 신호를 보냈던 거라는 걸 나중에야 알게 되긴 했지만, 헤헤..."
+       }
+      },
+      {
+       "key": "radio_e6m1_3_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Weird, it's so quiet today. Where're the other rafts?",
+        "zh-TW": "但今天真的好安靜啊，怎麼都沒看到別的竹筏？",
+        "zh-CN": "但今天真的好安静啊，怎么都没见到别的竹筏？",
+        "ja": "それにしても、なんか静かすぎない？　他のいかだ、全然ないし……",
+        "ko": "근데 오늘은 진짜 조용하네... 왜 다른 뗏목이 하나도 안 보일까?"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e6m1_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_4_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "HELLO? How the heck does this work?",
+        "zh-TW": "喂喂——這東西怎麼用——",
+        "zh-CN": "喂喂——这玩意儿咋用——",
+        "ja": "もしもーし！――このクソ機械、どうやって使うんだよ――",
+        "ko": "여보세요...? 뭔데 이건, 어떻게 쓰는 건데!"
+       }
+      },
+      {
+       "key": "radio_e6m1_4_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Yo! Darkmask! It's me!",
+        "zh-TW": "嘿！黑面煞！是我！",
+        "zh-CN": "嘿！黑面煞！是我！",
+        "ja": "おい、黒夜叉！　俺様だ！",
+        "ko": "들려? 검은 가면! 나야!"
+       }
+      },
+      {
+       "key": "radio_e6m1_4_010",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "That mad woman's on me hard, so I'll cut it real quick!",
+        "zh-TW": "那個紅臉婆追得很緊，我就長話短說了！",
+        "zh-CN": "那个红脸婆追得紧，我就长话短说了！",
+        "ja": "しつけー赤ババアが追いかけてくんだ。ざっくり話す！",
+        "ko": "그 불같은 아줌마가 쫓아오고 있어서, 짧게 말할게!"
+       }
+      },
+      {
+       "key": "radio_e6m1_4_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Things in Wuling City have been acting up lately — splatters, that Blight crap. You stay frosty, alright?",
+        "zh-TW": "最近武陵城那邊怪事很多，又是水花子又是侵蝕，罩子放亮點！",
+        "zh-CN": "最近武陵城那边怪事挺多，又是水花子又是侵蚀，招子放亮点！",
+        "ja": "最近の武陵城はヘンだ！　水飛沫も侵蝕も……気をつけろよ！",
+        "ko": "요즘 무릉성 쪽에서 이상한 일이 엄청 많이 생기고 있어! 수화자부터 침식까지 말이야! 그러니까 정신 똑바로 차려야 해!"
+       }
+      },
+      {
+       "key": "radio_e6m1_4_007",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "If trouble pops off...",
+        "zh-TW": "要是有麻煩——",
+        "zh-CN": "要是有麻烦——",
+        "ja": "ヤバくなったら――",
+        "ko": "혹시 무슨 일이라도 생기면..."
+       }
+      },
+      {
+       "key": "radio_e6m1_4_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "She got cut off... Maybe Mi Fu caught her.",
+        "zh-TW": "訊號中斷了……也許是弭弗追上她了。",
+        "zh-CN": "信号中断了……也许是弭弗追上她了。",
+        "ja": "切れた……もしかして、ミフさんに追いつかれたのかも……",
+        "ko": "신호가 끊겼어... 미브 씨한테 붙잡힌 걸지도 몰라."
+       }
+      },
+      {
+       "key": "radio_e6m1_4_011",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I don't know how I feel about this...",
+        "zh-TW": "心情怎麼有點複雜呢……",
+        "zh-CN": "心情怎么有点复杂呢……",
+        "ja": "うーん、なんか……複雑な気持ちになるなあ……",
+        "ko": "뭔가 마음이 복잡해지네..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_5_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Something's drifting over... Is that a container?",
+        "zh-TW": "什麼東西漂過來了……貨箱？",
+        "zh-CN": "什么东西漂过来了……货箱？",
+        "ja": "ん？　何か流れてきた……荷物？",
+        "ko": "어? 뭔가 떠내려오고 있어... 화물 상자인가?"
+       }
+      },
+      {
+       "key": "radio_e6m1_5_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "This close to Wuling City? Shouldn't be... Did something happen?",
+        "zh-TW": "這麼靠近武陵城的地方，不應該啊……是出了什麼事故嗎？",
+        "zh-CN": "这么靠近武陵城的地方，不应该呀……是出了什么事故吗？",
+        "ja": "城のすぐそばなのに……おかしいなあ。何かあったとか……？",
+        "ko": "저런 게 왜 떠내려오는 거지? 음... 무릉성에 무슨 일이라도 생긴 걸까?"
+       }
+      },
+      {
+       "key": "radio_e6m1_5_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Stay on guard, everyone.",
+        "zh-TW": "……保持警惕。",
+        "zh-CN": "……保持警惕。",
+        "ja": "……気を引き締めていきましょう。",
+        "ko": "...조심해야 할 것 같아."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_7_001",
+       "speaker": {
+        "en": "Watchguard {Lu Gang the Watchguard}",
+        "zh-TW": "巡衛{巡衛陸綱}",
+        "zh-CN": "巡卫{巡检陆纲}",
+        "ja": "巡衛員{巡衛員ルー・ガン}",
+        "ko": "순찰대원{순찰대원 육강}"
+       },
+       "text": {
+        "en": "Keep moving!",
+        "zh-TW": "跟上！",
+        "zh-CN": "跟上！",
+        "ja": "後に続いて！",
+        "ko": "따라오세요!"
+       }
+      },
+      {
+       "key": "radio_e6m1_7_002",
+       "speaker": {
+        "en": "Watchguard {Lu Gang the Watchguard}",
+        "zh-TW": "巡衛{巡衛陸綱}",
+        "zh-CN": "巡卫{巡检陆纲}",
+        "ja": "巡衛員{巡衛員ルー・ガン}",
+        "ko": "순찰대원{순찰대원 육강}"
+       },
+       "text": {
+        "en": "The Tianshi Pillar array ahead can hold off the Blight and the Aggeloi! We'll be safe inside!",
+        "zh-TW": "前面的天師樁陣列就能遏制侵蝕，抵禦天使！進去就安全了！",
+        "zh-CN": "前面的天师桩阵列就能遏制侵蚀，抵御天使！进去就安全了！",
+        "ja": "前へ！　天師杭の陣は侵蝕を食い止めます！　アンゲロスも……中に入れば安全です！",
+        "ko": "앞쪽의 천사장 배열이 침식과 아겔로스를 막아줄 테니, 들어가면 안전할 겁니다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_8_004",
+       "speaker": {
+        "en": "Merchant {Pu Yuan the Simple Vendor}",
+        "zh-TW": "行商{平民行商蒲元}",
+        "zh-CN": "行商{平民行商蒲元}",
+        "ja": "行商人{一般行商人プー・ユェン}",
+        "ko": "상인{민간인 상인 포원}"
+       },
+       "text": {
+        "en": "A-Aggeloi!",
+        "zh-TW": "天、天使！",
+        "zh-CN": "天、天使！",
+        "ja": "ア、アンゲロスだ……！",
+        "ko": "아... 아겔로스다!"
+       }
+      },
+      {
+       "key": "radio_e6m1_8_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We'll hold them off!",
+        "zh-TW": "這裡交給我們！",
+        "zh-CN": "这里交给我们！",
+        "ja": "任せて！",
+        "ko": "저희한테 맡겨주세요!"
+       }
+      },
+      {
+       "key": "radio_e6m1_8_005",
+       "speaker": {
+        "en": "Watchguard {Lu Gang the Watchguard}",
+        "zh-TW": "巡衛{巡衛陸綱}",
+        "zh-CN": "巡卫{巡检陆纲}",
+        "ja": "巡衛員{巡衛員ルー・ガン}",
+        "ko": "순찰대원{순찰대원 육강}"
+       },
+       "text": {
+        "en": "But...",
+        "zh-TW": "可是——",
+        "zh-CN": "可是——",
+        "ja": "でも――",
+        "ko": "하지만..."
+       }
+      },
+      {
+       "key": "radio_e6m1_8_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "No buts! Just keep everyone else safe!",
+        "zh-TW": "別「可是」了！保護好其他人！",
+        "zh-CN": "别“可是”了！保护好其他人！",
+        "ja": "「でも」じゃないよ！　とにかく他の人のこと、守って！",
+        "ko": "'하지만' 같은 건 없어요! 대신 다른 분들을 부탁드릴게요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_9_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hmm, the Tianshi Pillars are really tall... Think we'd see a denstack or something from up there?",
+        "zh-TW": "欸……你說天師樁這麼高，爬上去是不是能發現巢雕或者別的什麼？",
+        "zh-CN": "欸……你说天师桩这么高，爬上去是不是能发现巢雕或者别的什么？",
+        "ja": "うーん……天師杭ってすっごい大きいし、登ったら巣彫とか……見つかりそうじゃない？",
+        "ko": "갑자기 생각난 건데... 천사장이 이 정도로 높으면, 꼭대기에서 지옥의 용광로 같은 것도 볼 수 있지 않을까?"
+       }
+      },
+      {
+       "key": "radio_e6m1_9_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You know, I once climbed one of these, in the dead of night — you could even see the lights of Qingbo Stockade in the far distance.",
+        "zh-TW": "我以前就爬過！當時大半夜的，能看到好遠好遠的清波寨燈火呢……",
+        "zh-CN": "我以前就爬过！当时大半夜的，能看见好远好远的清波寨灯火呢……",
+        "ja": "実は、昔登ってみたことあってさ。夜中だったから、清波砦の光まで見えて……",
+        "ko": "난 예전에 올라가 본 적이 있거든! 한밤중이었는데, 엄청나게 멀리 떨어진 곳에서 반짝이는 청파채의 등불까지 보였어."
+       }
+      },
+      {
+       "key": "radio_e6m1_9_006",
+       "speaker": {
+        "en": "Receptionist",
+        "zh-TW": "迎賓客",
+        "zh-CN": "迎宾客",
+        "ja": "迎賓君",
+        "ko": "영빈객"
+       },
+       "text": {
+        "en": "Attention! New Wuling regulation: unauthorized climbing of the Tianshi Pillars will incur a fine of 500 T-Creds!",
+        "zh-TW": "請注意！武陵新增規定，擅自攀登天師樁罰款五百金票！",
+        "zh-CN": "请注意！武陵新增规定，擅自攀登天师桩罚款五百金票！",
+        "ja": "武陵の新規定にご注意ください。天師杭に無断で登った場合、500金券の罰金が科されます。",
+        "ko": "경고합니다! 무릉의 신설 규정에 따라, 천사장을 무단 등반할 경우 500 골드티켓의 벌금이 부과됩니다!"
+       }
+      },
+      {
+       "key": "radio_e6m1_9_007",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ahem! Wasn't me!",
+        "zh-TW": "咳！我什麼都沒說！",
+        "zh-CN": "咳！我什么都没说！",
+        "ja": "わっ……今の無し！",
+        "ko": "크흠! 난 아무 말도 안 했어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_10_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Look! Uncle Pan's eatery. It's so packed!",
+        "zh-TW": "快看！潘叔的店居然這麼熱鬧——",
+        "zh-CN": "快看！潘叔的店居然这么热闹——",
+        "ja": "見て！　パンじいのお店、すごい人……！",
+        "ko": "우와! 판 아저씨 가게가 이렇게 인기가 많은 줄 몰랐어."
+       }
+      },
+      {
+       "key": "radio_e6m1_10_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "ACHOO!",
+        "zh-TW": "——啊嚏！",
+        "zh-CN": "——阿嚏！",
+        "ja": "――くしゅん！",
+        "ko": "...엣취!"
+       }
+      },
+      {
+       "key": "radio_e6m1_10_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "...Still can't handle the spiciness.",
+        "zh-TW": "……還是受不了這個辣味。",
+        "zh-CN": "……还是受不了这辣味。",
+        "ja": "ん……この鼻がムズムズする感じ、ちょっと苦手だな……",
+        "ko": "...이 매운 냄새는 아직도 적응이 안 되네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_11_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Are there people arguing up ahead?",
+        "zh-TW": "前面有人吵架？",
+        "zh-CN": "前面有人吵架？",
+        "ja": "誰か、ケンカをしているみたいね……？",
+        "ko": "앞에서 누가 싸우고 있는 것 같은데?"
+       }
+      },
+      {
+       "key": "radio_e6m1_11_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Well, we *are* around the academy.",
+        "zh-TW": "學院周圍嘛，不稀奇。",
+        "zh-CN": "学院周围嘛，不稀奇。",
+        "ja": "学院の近くだしね。よくあるっていうか……",
+        "ko": "학원 근처잖아, 자주 저래."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_12_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Phew... We're almost there! The Main Pillar's right up ahead!",
+        "zh-TW": "呼……就快到了！前面就是總樁了！",
+        "zh-CN": "呼……就快到了！前面就是总桩了！",
+        "ja": "よーっし……総杭まで、あとちょっと！",
+        "ko": "으아... 거의 다 왔다! 이 앞이 바로 주 기둥이야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_13_001",
+       "speaker": {
+        "en": "Watchguard {Lu Gang the Watchguard}",
+        "zh-TW": "巡衛{巡衛陸綱}",
+        "zh-CN": "巡卫{巡检陆纲}",
+        "ja": "巡衛員{巡衛員ルー・ガン}",
+        "ko": "순찰대원{순찰대원 육강}"
+       },
+       "text": {
+        "en": "Attention raft, get to shore NOW! Evacuate into the city!",
+        "zh-TW": "竹筏請儘快靠岸！然後立刻進城避難！",
+        "zh-CN": "竹筏请尽快靠岸！然后立刻进城避难！",
+        "ja": "いかだは直ちに岸へ！　速やかに城内に避難せよ！",
+        "ko": "거기 뗏목! 얼른 강가 쪽에 세우세요! 빨리 성안으로 대피하셔야 합니다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_14_001",
+       "speaker": {
+        "en": "Merchant {Pu Yuan the Simple Vendor}",
+        "zh-TW": "行商{平民行商蒲元}",
+        "zh-CN": "行商{平民行商蒲元}",
+        "ja": "行商人{一般行商人プー・ユェン}",
+        "ko": "상인{민간인 상인 포원}"
+       },
+       "text": {
+        "en": "Hey, my saviors! My noble saviors!",
+        "zh-TW": "恩人！諸位恩人！",
+        "zh-CN": "恩人！诸位恩人！",
+        "ja": "おお、恩人様方！",
+        "ko": "어! 절 도와주셨던 은인분들이시군요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_15_001",
+       "speaker": {
+        "en": "Ah Zai",
+        "zh-TW": "阿仔",
+        "zh-CN": "阿仔",
+        "ja": "アザイ",
+        "ko": "자이"
+       },
+       "text": {
+        "en": "Try Wuling's trendy Bamboo Dew Milk Tea! Half off your second cup! One for solitary joy, two to unlock happiness!",
+        "zh-TW": "武陵新潮竹瀝奶茶第二杯半價！一杯獨飲開懷，兩杯開啟幸福。",
+        "zh-CN": "武陵新潮竹沥奶茶第二杯半价！一杯独饮开怀，两杯开启幸福。",
+        "ja": "武陵で大人気の竹ミルクティー、今ならなんと2杯目が半額！　1杯で楽しみ独り占め、2杯で幸せも倍増！",
+        "ko": "무릉에서 가장 유행하는 대나무 진액 밀크티를 두 잔 주문하면 하나는 반값! 혼자 마셔도 좋지만, 둘이 마시면 행복도 두 배!"
+       }
+      },
+      {
+       "key": "radio_e6m1_15_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Too bad there's three of us.",
+        "zh-TW": "可惜我們有三個人。",
+        "zh-CN": "可惜我们有三个人。",
+        "ja": "惜しい！　3人だもんなあ……",
+        "ko": "음... 우린 세 명인데..."
+       }
+      },
+      {
+       "key": "radio_e6m1_15_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin... Let's come back later.",
+        "zh-TW": "……管理員，等一下我們再回來逛逛吧。",
+        "zh-CN": "……管理员，一会儿我们再回来逛逛吧。",
+        "ja": "……管理人。あとでまた一緒に来て、ゆっくり見て回りましょう。",
+        "ko": "...관리자, 우리 이따가 다시 와서 천천히 둘러보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_16_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Whoa—Chen? Is that really you? Since when did you come back?",
+        "zh-TW": "欸，小陳！我沒看錯吧！你什麼時候回來的！",
+        "zh-CN": "哎，小陈！我没看错吧！你什么时候回来的！",
+        "ja": "あれ、チェンちゃんじゃない！　見間違いじゃないね……いつ帰ってきたんだい？",
+        "ko": "어?! 천우야! 내가 잘못 본 거 아니지? 언제 돌아온 거야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_17_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Blight? This close?!",
+        "zh-TW": "侵蝕？這麼近？！",
+        "zh-CN": "侵蚀？这么近？！",
+        "ja": "侵蝕……こんな近くに？",
+        "ko": "침식? 이렇게 가까운 곳에?!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_18_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Whew, I feel so relaxed now that we're inside the city!",
+        "zh-TW": "呼，城內還是那麼讓人安心！",
+        "zh-CN": "呼，城内还是那么让人安心！",
+        "ja": "うんうん、やっぱり城の中は落ち着くなあ。",
+        "ko": "휴, 성안에 들어오니 확실히 마음이 놓이긴 하네."
+       }
+      },
+      {
+       "key": "radio_e6m1_18_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Hmm, the tension out there doesn't seem to have reached here at all.",
+        "zh-TW": "是啊，城外的緊張氣氛好像完全影響不到這裡。",
+        "zh-CN": "是啊，城外的紧张气氛似乎完全影响不到这里。",
+        "ja": "ええ。外の張りつめた空気が嘘みたいに感じるわ。",
+        "ko": "응, 성 밖의 긴장된 분위기가 여기서는 전혀 느껴지지 않아."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_22",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_22_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Please follow me.",
+        "zh-TW": "先隨我來。",
+        "zh-CN": "先随我来。",
+        "ja": "ご案内いたします。",
+        "ko": "절 따라오세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_23",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_23_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I'll let you witness for yourself the innovations Xiranite has brought to this city.",
+        "zh-TW": "息壤為這座城市帶來的革新，留給您親自去發現吧。",
+        "zh-CN": "息壤给这座城市带来的革新，留给您亲自去发现吧。",
+        "ja": "息壌による武陵の変化を、ご自身の目で確かめていただきたく思います。",
+        "ko": "식양이 이 성에 가져온 변화를... 당신의 눈으로 직접 확인해 보세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e6m1_24",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e6m1_24_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endministrator, if you'll come this way.",
+        "zh-TW": "管理員，請隨我來。",
+        "zh-CN": "管理员，请随我来。",
+        "ja": "管理人、こちらに。ご案内いたします。",
+        "ko": "관리자님, 절 따라와 주세요."
+       }
+      },
+      {
+       "key": "radio_e6m1_24_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "You've probably seen how things are outside the city on your way here...",
+        "zh-TW": "你們來的路上也看到了城外目前的情況……",
+        "zh-CN": "你们来的路上也看到了城外目前的情况……",
+        "ja": "城外の状況に関しましては、道中でご覧になりましたね。",
+        "ko": "지금 성 밖이 어떤 상황인지... 보셨을 거예요."
+       }
+      },
+      {
+       "key": "radio_e6m1_24_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "But I'm guessing you haven't seen the full extent of the Blight Tide yet.",
+        "zh-TW": "但想必還沒看過侵蝕潮的全貌。",
+        "zh-CN": "但想必还没见过侵蚀潮的全貌。",
+        "ja": "とはいえ、侵蝕潮の全貌については改めてご確認いただくべきでしょう。",
+        "ko": "하지만... 침식 조류의 전체 모습을 보신 적은 없으시겠죠."
+       }
+      },
+      {
+       "key": "radio_e6m1_24_004",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Here, you should be able to see it more clearly.",
+        "zh-TW": "在這，或許能看得更清楚點。",
+        "zh-CN": "在这儿，或许能看得更清楚些。",
+        "ja": "こちらにどうぞ。",
+        "ko": "여기라면, 조금 더 또렷하게 보실 수 있을 거예요."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e6m1_3",
+  "dlg_e6m1_7",
+  "dlg_e6m1_9",
+  "dlg_e6m1_10",
+  "dlg_e6m1_11",
+  "dlg_e6m1_12"
+ ],
+ "notPlayed": [
+  "dlg_e6m1_14",
+  "dlg_e6m1_15"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e6m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e6m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

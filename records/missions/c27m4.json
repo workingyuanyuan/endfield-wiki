@@ -1,0 +1,1480 @@
+{
+ "id": "c27m4",
+ "name": {
+  "en": "Purity Reveals the Stubborn Stone",
+  "zh-TW": "水清頑石現",
+  "zh-CN": "水清顽石现",
+  "ja": "水澄めば、石見え",
+  "ko": "맑아진 물 아래 잠든 암석"
+ },
+ "description": {
+  "en": "Accompany Tangtang to the riverbank and locate the hideout of Ruan Yi's loyalists.",
+  "zh-TW": "與湯湯一起前往河邊，尋找阮一殘黨的藏身處。",
+  "zh-CN": "与汤汤一起前往河边，寻找阮一残党的藏身处。",
+  "ja": "タンタンと一緒に川辺へ向かい、ルアン・イーの残党が潜む隠れ家を探そう。",
+  "ko": "탕탕과 함께 강가로 이동하여, 원일의 잔당의 은신처를 찾는다."
+ },
+ "parts": [
+  "c27m4",
+  "c27m4d5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 7,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "The Long Feud",
+   "zh-TW": "鬩牆",
+   "zh-CN": "阋墙",
+   "ja": "永き因縁",
+   "ko": "내부 분열"
+  }
+ },
+ "prev": {
+  "id": "c27m3",
+  "name": {
+   "en": "Ripples Spread Throughout the Flow",
+   "zh-TW": "逐波向水中",
+   "zh-CN": "逐波向水中",
+   "ja": "渦中へと",
+   "ko": "물결을 따라 물속으로"
+  }
+ },
+ "next": {
+  "id": "c27m5",
+  "name": {
+   "en": "'Twas One River That Gave Us Drink",
+   "zh-TW": "共飲一江水",
+   "zh-CN": "共饮一江水",
+   "ja": "山川同天",
+   "ko": "같은 강물을 마시며"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "c27m4_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the riverbank",
+     "zh-TW": "前往河邊",
+     "zh-CN": "前往河边",
+     "ja": "川辺に向かう",
+     "ko": "강가로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the hideout of Ruan Yi's loyalists",
+     "zh-TW": "前往阮一殘黨的藏身處",
+     "zh-CN": "前往阮一残党的藏身处",
+     "ja": "ルアン・イーの残党の隠れ家に向かう",
+     "ko": "원일의 잔당이 숨은 은신처로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the riverbank",
+     "zh-TW": "前往河邊",
+     "zh-CN": "前往河边",
+     "ja": "川辺に向かう",
+     "ko": "강가로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#2",
+    "c27m4d5_q#16",
+    "c27m4d5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go deeper into the hideout of Ruan Yi's loyalists",
+     "zh-TW": "進入阮一殘黨的藏身處",
+     "zh-CN": "进入阮一残党的藏身处",
+     "ja": "ルアン・イーの残党の隠れ家に入る",
+     "ko": "원일의 잔당이 있는 은신처로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Find another path",
+     "zh-TW": "尋找其他道路",
+     "zh-CN": "寻找其他道路",
+     "ja": "他の道を探す",
+     "ko": "다른 통로를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#5",
+    "c27m4d5_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Meet up with Tangtang",
+     "zh-TW": "與湯湯會合",
+     "zh-CN": "与汤汤会合",
+     "ja": "タンタンと合流する",
+     "ko": "탕탕과 합류하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_c27m4_23",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_c27m4_23_001",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Hoo. This place is so big ... and so close to home. Why didn't I notice it before?",
+          "zh-TW": "欸，這麼大的地方……就在眼皮子底下，我竟然一點都沒發現？",
+          "zh-CN": "哎，这么大的地方……就在眼皮子底下，我竟然一点儿没发现？",
+          "ja": "チッ……こんなでけー隠れ家が近くにあったってのか？　全然気づかなかったぜ……",
+          "ko": "음, 바로 코앞에 이렇게 넓은 곳이 있었는데도... 전혀 몰랐네..."
+         }
+        },
+        {
+         "key": "radio_c27m4_23_002",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "What kind of Chief am I?",
+          "zh-TW": "這大當家我到底是怎麼當的？",
+          "zh-CN": "这大当家我到底是怎么当的？",
+          "ja": "これで「大親分」だなんて、笑っちまう……",
+          "ko": "내가 너무 안일했었나..."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "c27m4d5_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Find the path forward",
+     "zh-TW": "找到前進的路",
+     "zh-CN": "找到前进的路",
+     "ja": "進む道を探す",
+     "ko": "앞으로 나아갈 수 있는 길을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat Ruan Yi's loyalists",
+     "zh-TW": "擊敗阮一殘黨",
+     "zh-CN": "击败阮一残党",
+     "ja": "ルアン・イーの残党を倒す",
+     "ko": "원일의 잔당을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#13",
+    "c27m4d5_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Find the path forward",
+     "zh-TW": "找到前進的路",
+     "zh-CN": "找到前进的路",
+     "ja": "進む道を探す",
+     "ko": "앞으로 나아갈 수 있는 길을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續深入",
+     "zh-CN": "继续深入",
+     "ja": "さらに進む",
+     "ko": "계속 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Search the room",
+     "zh-TW": "搜尋房間",
+     "zh-CN": "搜寻房间",
+     "ja": "部屋を調べる",
+     "ko": "방 안에서 수색하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續深入",
+     "zh-CN": "继续深入",
+     "ja": "さらに進む",
+     "ko": "계속 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Parley with Ruan Yi's loyalists",
+     "zh-TW": "與阮一殘黨談判",
+     "zh-CN": "与阮一残党谈判",
+     "ja": "ルアン・イーの残党と交渉する",
+     "ko": "원일의 잔당과 협상하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat Ruan Yi's loyalists",
+     "zh-TW": "擊敗阮一殘黨",
+     "zh-CN": "击败阮一残党",
+     "ja": "ルアン・イーの残党を倒す",
+     "ko": "원일의 잔당을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4d5_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Parley with Ruan Yi's loyalists again",
+     "zh-TW": "再次與阮一殘黨談判",
+     "zh-CN": "再次与阮一残党谈判",
+     "ja": "もう一度ルアン・イーの残党と交渉する",
+     "ko": "원일의 잔당과 다시 협상하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the hideout of Ruan Yi's loyalists",
+     "zh-TW": "前往阮一殘黨的藏身處",
+     "zh-CN": "前往阮一残党的藏身处",
+     "ja": "ルアン・イーの残党の隠れ家に向かう",
+     "ko": "원일의 잔당이 숨은 은신처로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Ancestral Spring",
+     "zh-TW": "前往祖泉",
+     "zh-CN": "前往祖泉",
+     "ja": "祖泉に向かう",
+     "ko": "선조의 샘으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m4_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Bury Ruan Yi's horn",
+     "zh-TW": "埋葬阮一的角",
+     "zh-CN": "埋葬阮一的角",
+     "ja": "ルアン・イーの角を埋める",
+     "ko": "원일의 뿔을 땅에 묻기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m4_3",
+     "kind": "dialog",
+     "cutscenes": 2,
+     "lines": [
+      {
+       "key": "dlg_c27m4_3_003",
+       "speaker": {
+        "en": "Arrogant Landbreaker{c27-Arrogant Landbreaker}",
+        "zh-TW": "囂張的裂地者{c27-囂張的裂地者}",
+        "zh-CN": "嚣张的裂地者{c27-嚣张的裂地者}",
+        "ja": "偉そうなランドブレーカー{c27-偉そうなランドブレーカー}",
+        "ko": "건방진 랜드브레이커{c27 - 건방진 랜드브레이커}"
+       },
+       "text": {
+        "en": "Those who ... wanna join, stand with us. There's no future ... hiding in this place.",
+        "zh-TW": "願意和……我們走的，站過來，窩在這裡……沒用。",
+        "zh-CN": "愿意和……我们走的，站过来，窝在这里……没用。",
+        "ja": "俺たちと一緒に来る奴は……こっちに来い。ここに閉じこもってるだけじゃあ……意味がない。",
+        "ko": "우리와 함께할 녀석은 앞으로 나와라... 여기 숨어 봐야 아무 의미 없다."
+       }
+      },
+      {
+       "key": "dlg_c27m4_3_004",
+       "speaker": {
+        "en": "Dirt Rinser",
+        "zh-TW": "洗濁",
+        "zh-CN": "洗浊",
+        "ja": "洗濁",
+        "ko": "선탁"
+       },
+       "text": {
+        "en": "I DARE YOU! No true Stockader will ever join the blighted scum! We're an honorable lot!",
+        "zh-TW": "我看誰敢？和這群人為伍，寨子的臉都要丟光了。",
+        "zh-CN": "我看谁敢？和这群人为伍，寨子的脸都要丢光了。",
+        "ja": "そんな奴、いるわけねえ……お前らみたいな連中とつるむなんて、砦の恥さらしだからなぁ！",
+        "ko": "다들 허튼 생각하지 마. 저딴 녀석들이랑 어울렸다간 우리 청파채 체면이 말이 아닐 거라고."
+       }
+      },
+      {
+       "key": "dlg_c27m4_3_005",
+       "speaker": {
+        "en": "Arrogant Landbreaker{c27-Arrogant Landbreaker}",
+        "zh-TW": "囂張的裂地者{c27-囂張的裂地者}",
+        "zh-CN": "嚣张的裂地者{c27-嚣张的裂地者}",
+        "ja": "偉そうなランドブレーカー{c27-偉そうなランドブレーカー}",
+        "ko": "건방진 랜드브레이커{c27 - 건방진 랜드브레이커}"
+       },
+       "text": {
+        "en": "\"Blighted scum\"...? *Mumble*. Don't forget ... Ruan Yi himself ... *mumble* ... invited us here.",
+        "zh-TW": "這群人……別忘了，我們……阮一自己請來的。",
+        "zh-CN": "这群人……*咕哝*别忘了，我们*咕哝*阮一自己请来的。",
+        "ja": "「お前らみたいな」……グゥ……忘れるな。俺たちは……グッ……ルアン・イーに呼ばれてここに来た……",
+        "ko": "저딴 녀석들...? 쿨럭... 잊지 마라, 우리를 불러들인 게 바로 원일이라는 걸 말이야."
+       }
+      },
+      {
+       "key": "dlg_c27m4_3_006",
+       "speaker": {
+        "en": "Arrogant Landbreaker{c27-Arrogant Landbreaker}",
+        "zh-TW": "囂張的裂地者{c27-囂張的裂地者}",
+        "zh-CN": "嚣张的裂地者{c27-嚣张的裂地者}",
+        "ja": "偉そうなランドブレーカー{c27-偉そうなランドブレーカー}",
+        "ko": "건방진 랜드브레이커{c27 - 건방진 랜드브레이커}"
+       },
+       "text": {
+        "en": "Ruan Yi ... *mumble* ... himself had to come to us for vengeance. Do his minions think they're any better?",
+        "zh-TW": "阮一要報仇……指望我們，別說你們，這些嘍囉。",
+        "zh-CN": "阮一要报仇*咕哝*指望我们，别说你们，这些喽啰。",
+        "ja": "ルアン・イーは復讐を……グェ……結局俺たちに頼るしかなかった。「お前らみたいな」雑魚なら、尚更だ……",
+        "ko": "결국 원일도, 복수를 위해서 우리의 손을 빌릴 수밖에 없었다는 뜻이지. 쿨럭... 근데, 너희 같은 조무래기들이... 뭔가를 할 수 있을 거라고 생각하는 건 아니겠지?"
+       }
+      },
+      {
+       "key": "dlg_c27m4_3_007",
+       "speaker": {
+        "en": "Dirt Rinser",
+        "zh-TW": "洗濁",
+        "zh-CN": "洗浊",
+        "ja": "洗濁",
+        "ko": "선탁"
+       },
+       "text": {
+        "en": "WHY YOU —!",
+        "zh-TW": "你——！",
+        "zh-CN": "你——！",
+        "ja": "この野郎――！",
+        "ko": "너, 이 자식...!"
+       }
+      },
+      {
+       "key": "dlg_c27m4_3_008",
+       "speaker": {
+        "en": "Hesitant Stockade Resident{c27-Hesitant Stockade Resident}",
+        "zh-TW": "猶疑的寨民{c27-猶疑的寨民}",
+        "zh-CN": "犹疑的寨民{c27-犹疑的寨民}",
+        "ja": "ためらっている砦の住民{c27-ためらっている砦の住民}",
+        "ko": "망설이는 청파채 주민{c27 - 망설이는 청파채 주민}"
+       },
+       "text": {
+        "en": "Yeah... Big Bro's dead. Uncle Shang's no match for Wuling on his own.",
+        "zh-TW": "是啊……大哥死了，光憑商叔，鬥得過武陵嗎？",
+        "zh-CN": "是啊……大哥死了，光凭商叔，斗得过武陵吗？",
+        "ja": "……ルアンの兄貴が死んじまって、シャンじいだけで武陵に勝てるのか……？",
+        "ko": "맞아... 형님도 죽고 없는데, 상 씨 삼촌 힘만으로 무릉한테 이길 수 있을까?"
+       }
+      },
+      {
+       "key": "dlg_c27m4_3_009",
+       "speaker": {
+        "en": "Decisive Stockade Resident{c27-Decisive Stockade Resident}",
+        "zh-TW": "果斷的寨民{c27-果斷的寨民}",
+        "zh-CN": "果断的寨民{c27-果断的寨民}",
+        "ja": "思い切りのいい砦の住民{c27-思い切りのいい砦の住民}",
+        "ko": "과감한 청파채 주민{c27 - 과감한 청파채 주민}"
+       },
+       "text": {
+        "en": "I don't give a damn. I'll join anyone who'll help me make Wuling bleed.",
+        "zh-TW": "不管是誰，只要能帶我向武陵復仇，我就跟他走。",
+        "zh-CN": "不管是谁，只要能带我向武陵复仇，我就跟他走。",
+        "ja": "誰だろうと関係ない。武陵に復讐できるってんなら、あたしはそいつに付いていく。",
+        "ko": "무릉에 복수할 수 있게 도와준다면 누구든 상관없어. 난 따라갈 거야."
+       }
+      },
+      {
+       "key": "dlg_c27m4_3_010",
+       "speaker": {
+        "en": "Dirt Rinser",
+        "zh-TW": "洗濁",
+        "zh-CN": "洗浊",
+        "ja": "洗濁",
+        "ko": "선탁"
+       },
+       "text": {
+        "en": "You spineless turncoats...",
+        "zh-TW": "你們這些混帳……",
+        "zh-CN": "你们这些混账……",
+        "ja": "……クズ野郎共が……",
+        "ko": "저 망할 자식들..."
+       }
+      },
+      {
+       "key": "dlg_c27m4_3_011",
+       "speaker": {
+        "en": "Hesitant Stockade Resident{c27-Hesitant Stockade Resident}",
+        "zh-TW": "猶疑的寨民{c27-猶疑的寨民}",
+        "zh-CN": "犹疑的寨民{c27-犹疑的寨民}",
+        "ja": "ためらっている砦の住民{c27-ためらっている砦の住民}",
+        "ko": "망설이는 청파채 주민{c27 - 망설이는 청파채 주민}"
+       },
+       "text": {
+        "en": "What should we do, Rinser? They just walked away with another bunch of our people.",
+        "zh-TW": "洗濁哥……怎麼辦？又一批人和他們走了。",
+        "zh-CN": "洗浊哥……怎么办？又一批人和他们走了。",
+        "ja": "洗濁……どうする？　また仲間が取られちまった……",
+        "ko": "이제 어떡하죠? 랜드브레이커에 합류한 사람들이 늘었으니..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m4_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_c27m4_5_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hmph. Big Bro actually has another \"crib\". This explains why he hardly kept anything at the Stockade.",
+        "zh-TW": "哼，難怪他留在寨子裡的東西這麼少，原來是另外有「家」。",
+        "zh-CN": "哼，难怪他留在寨子里的东西这么少，原来是另外有“家”。",
+        "ja": "チッ、砦にあいつのもんやけに少ねーと思ってた。「家」……もう1つ、あったのか。",
+        "ko": "흥, 어쩐지 청파채엔 물건이 별로 없더라니... 여기에도 '집'이 있었던 거구나."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m4_5_1_001",
+         "text": {
+          "en": "This is Ruan Yi's room?",
+          "zh-TW": "這裡是阮一的房間？",
+          "zh-CN": "这里是阮一的房间？",
+          "ja": "ここはルアン・イーの部屋？",
+          "ko": "여기가 원일 씨의 방이야?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m4_5_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Yeah. It's the smell. That stubborn and Forte-headed stink of his.",
+        "zh-TW": "沒錯，我能聞出來，是他那股死倔的味道。",
+        "zh-CN": "没错，我能闻出来，是他那股子死倔死倔的味儿。",
+        "ja": "間違いねー……匂いがする。クソ頑固者の匂いがよ……",
+        "ko": "그럴 거야, 난 냄새로 알 수 있거든. 오빠의 고집불통 성격이랑 똑 닮은 냄새야."
+       }
+      },
+      {
+       "key": "dlg_c27m4_5_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Erm ... Darkmask? Can you ... wait for a bit?",
+        "zh-TW": "那個……黑面煞，你能等我一下嗎？",
+        "zh-CN": "那个……黑面煞，你能等我一会儿吗？",
+        "ja": "なあ、黒夜叉。ちょっとだけ待っててくれねーか？",
+        "ko": "저기... 잠시만 좀 기다려줄래?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m4_5_2_001",
+         "text": {
+          "en": "Of course.",
+          "zh-TW": "當然了。",
+          "zh-CN": "当然了。",
+          "ja": "もちろんいいよ。",
+          "ko": "물론이지."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m4_5_006",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I wanna take a closer look ... see what he kept at this place.",
+        "zh-TW": "我還是想看看……他都藏了什麼在這裡。",
+        "zh-CN": "我还是想看看……他都藏了什么在这里。",
+        "ja": "どーしても知りてーんだ……あいつが、ここに何隠してたか。",
+        "ko": "오빠가 여기에 뭘 놔뒀는지 한번 보고 싶어서."
+       }
+      },
+      {
+       "key": "dlg_c27m4_5_005",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Tight-lipped people got a lot of stuff in their chest. But no one can hold everything in. Some secrets are bound to spill.",
+        "zh-TW": "嘴巴嚴的人，心裡的事就多，可是人的心就一個拳頭大，肯定有藏不住的。",
+        "zh-CN": "嘴巴严的人，心里的事儿就多，可人的心就一个拳头大，肯定有兜不住的。",
+        "ja": "口の固てーヤツほど、心にしまってるもんが多い。でも、心なんて拳1個分もねー……全部は詰め込めねー……",
+        "ko": "입이 무거울수록 속에 담아두는 게 많은 법이잖아. 근데 사람 마음이란 게 모든 걸 담아둘 순 없다고."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m4_20",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_c27m4_20_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Can you stay a bit ... and help me with something?",
+        "zh-TW": "你能不能……陪我做件事？",
+        "zh-CN": "你能不能……陪我做件事？",
+        "ja": "おい……ちょっと付き合ってもらえねーか？",
+        "ko": "같이 해줬으면 하는 일이 있는데, 혹시 도와줄 수 있어?"
+       }
+      },
+      {
+       "key": "dlg_c27m4_20_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Sure. What is it?",
+        "zh-TW": "你說。",
+        "zh-CN": "你说。",
+        "ja": "どうしたの？",
+        "ko": "응, 뭔데?"
+       }
+      },
+      {
+       "key": "dlg_c27m4_20_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I want to bury my brother's horn near the Ancestral Spring. Could you keep me company while I do that?",
+        "zh-TW": "我哥的角，我想埋在祖泉附近，你可以和我一起去嗎？",
+        "zh-CN": "我哥的角，我想埋在祖泉附近，你可以和我一起去吗？",
+        "ja": "兄貴の角を……祖泉のそばに埋めてやりてーんだ。一緒に来てくれねーか……",
+        "ko": "오빠의 뿔을 선조의 샘 근처에 묻어주고 싶어. 같이 가줄래?"
+       }
+      },
+      {
+       "key": "dlg_c27m4_20_004",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Of course.",
+        "zh-TW": "好。",
+        "zh-CN": "好。",
+        "ja": "いいよ。",
+        "ko": "물론이지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_3_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Trail's pretty rough. Stay close. Don't fall off.",
+        "zh-TW": "路不好走，跟緊我，別掉下去了。",
+        "zh-CN": "路不好走，跟紧我，可别掉下去了。",
+        "ja": "歩きづれーだろ。落ちんじゃねーぞ！",
+        "ko": "길이 험하니까, 잘 따라와. 떨어지지 말고."
+       }
+      },
+      {
+       "key": "radio_c27m4_3_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "If you're scared, you can hold my hand.",
+        "zh-TW": "你要是怕，就抓住我的手。",
+        "zh-CN": "你要是怕，就抓住我的手。",
+        "ja": "怖えーなら、俺様の手つかんどけ。",
+        "ko": "무서우면 내 손 잡아도 돼."
+       }
+      },
+      {
+       "key": "radio_c27m4_3_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "You better watch out, then. If one trips, both of us fall.",
+        "zh-TW": "那你可得小心，萬一走錯了，我們就要一起掉下去了。",
+        "zh-CN": "那你可得小心，万一走岔了，咱俩就要一起掉下去了。",
+        "ja": "じゃあ、タンタンも気をつけないと。道を踏み外したら、2人一緒に落ちてしまうってことだからね。",
+        "ko": "그럼 대당가만 믿는다? 길을 잘못 들기라도 하면 같이 물에 빠질 테니까."
+       }
+      },
+      {
+       "key": "radio_c27m4_3_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Don't jinx it!",
+        "zh-TW": "呸呸呸！",
+        "zh-CN": "呸呸呸！",
+        "ja": "……チッ、縁起でもねー！",
+        "ko": "그게 뭐야, 불길하게!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_5_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Alrighty! Come on in!",
+        "zh-TW": "好嘞！快進來！",
+        "zh-CN": "好嘞！快进来！",
+        "ja": "よし！　さっさと入れ！",
+        "ko": "좋았어! 빨리 들어와!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_6_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Damn you ... and your vengeance! It's all you cared about!",
+        "zh-TW": "混帳……你為了復仇，還真是不管不顧。",
+        "zh-CN": "混账……你为了复仇，还真是不管不顾。",
+        "ja": "バカ兄貴……復讐のためなら、全部どーでもいーって言うのかよ。",
+        "ko": "오빤 바보야. 복수에 눈이 멀어서 말도 안 되는 짓을 벌이다니..."
+       }
+      },
+      {
+       "key": "radio_c27m4_6_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Darkmask, if Uncle Shang hates the breakers too, we might get a chance to talk with him.",
+        "zh-TW": "黑面煞，如果商叔他們也討厭這些裂地者，說不定，我們能好好聊聊。",
+        "zh-CN": "黑面煞，如果商叔他们也讨厌这些裂地者，说不定，我们能好好聊聊。",
+        "ja": "黒夜叉。叔父貴もランドブレーカーを嫌ってんなら、案外話せるかもしんねー。",
+        "ko": "상 씨 삼촌 쪽 사람들도 랜드브레이커를 싫어한다면... 우리랑 얘기가 좀 통할지도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_c27m4_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_8_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "There's an elevator on the other side. Send me over first.",
+        "zh-TW": "對面有電梯，你先送我過去。",
+        "zh-CN": "对面有电梯，你先送我过去。",
+        "ja": "向こうにリフト……まずは俺様が先に行けるよーにしろ！",
+        "ko": "반대편에 엘리베이터가 있어, 일단 날 먼저 저쪽으로 보내줘."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_c27m4_24",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_24_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "The way down is blocked. We must figure out a way to head up.",
+        "zh-TW": "樓下走不通，得想個辦法到樓上去。",
+        "zh-CN": "楼下走不通，得想个办法到楼上去。",
+        "ja": "下は行き止まりだ……どーにかして上に行くしかねーな。",
+        "ko": "아래쪽으로는 못 갈 것 같네, 위쪽으로 갈 방법을 찾아야 해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_9_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Nope! Can't go up! Elevator has no juice!",
+        "zh-TW": "不行！不能上去，電梯沒動力！",
+        "zh-CN": "不行！没法上去，电梯没动力！",
+        "ja": "ダメだ！　使えねー。電源が繋がってねーのか？",
+        "ko": "어? 안 될 것 같아! 엘리베이터에 동력이 없어서 올라갈 수가 없어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_11_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "On the double! Before their \"feast\" grows cold!",
+        "zh-TW": "跑起來，別讓他們「久等」了！",
+        "zh-CN": "跑起来，可别让他们“久等”了！",
+        "ja": "走るぞ！　あいつらを……待たせたらわりーしな！",
+        "ko": "빨리 가자, '잔치' 시작하기 전에!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_13_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "They're waiting for us! Up ahead!",
+        "zh-TW": "他們就在前面等著！",
+        "zh-CN": "他们就在前面等着！",
+        "ja": "おい、前にあいつらがいんぞ！",
+        "ko": "저기 앞에서 기다리고 있어!"
+       }
+      },
+      {
+       "key": "radio_c27m4_13_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I guess there's no dodging this big fight.",
+        "zh-TW": "看來最後，還是免不了一場硬仗。",
+        "zh-CN": "看来最后，还是免不了一场硬仗。",
+        "ja": "結局、やり合うしかねーんだよな。",
+        "ko": "결국... 싸움을 피할 수는 없겠네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_14_001",
+       "speaker": {
+        "en": "Angry Stockade Resident",
+        "zh-TW": "憤恨的寨民",
+        "zh-CN": "愤恨的寨民",
+        "ja": "怒りに駆られている砦の住民",
+        "ko": "분노한 청파채 주민"
+       },
+       "text": {
+        "en": "Come on, fam! Time to avenge Big Bro!",
+        "zh-TW": "兄弟們，來幫個忙！幫阮哥報仇！",
+        "zh-CN": "兄弟们，来搭把手！给阮哥报仇！",
+        "ja": "野郎ども！　手貸せ！　ルアンの兄貴の敵討ちだ！",
+        "ko": "형제들이여, 원일 형님의 복수를 하는 거다!"
+       }
+      },
+      {
+       "key": "radio_c27m4_14_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Careful! Some of them are hiding up there!",
+        "zh-TW": "小心，他們還有人埋伏在高處！",
+        "zh-CN": "当心，他们还有人埋伏在高处！",
+        "ja": "気を付けろ！　上にも潜んでやがる！",
+        "ko": "조심해, 높은 곳에 잠복해 있어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_15_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "More of them!",
+        "zh-TW": "又來了！",
+        "zh-CN": "又来了！",
+        "ja": "また来たよ！",
+        "ko": "또 몰려오고 있어!"
+       }
+      },
+      {
+       "key": "radio_c27m4_15_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Fft. I rode the river as a baby! I've endured all sorts of storms and waves!",
+        "zh-TW": "我可是河流送來的，什麼風浪沒見過！",
+        "zh-CN": "我可是河流送来的，什么风浪没见过！",
+        "ja": "俺様は川から来た！　どんな荒波だって、怖がったりしねー！",
+        "ko": "내가 이래 봬도 강에서 떠내려온 몸이잖아. 이미 온갖 일은 다 겪어봤다고!"
+       }
+      },
+      {
+       "key": "radio_c27m4_15_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Bring it on!",
+        "zh-TW": "還怕你這一波又一波！",
+        "zh-CN": "还怕你这一波又一波！",
+        "ja": "てめーらが波になって押し寄せても、ビビるかよ！",
+        "ko": "아무리 몰려와도 무섭지 않아!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_16_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "How's that? Who's still hating on the Chief? Join the party!",
+        "zh-TW": "怎麼樣？你們還有不服的嗎？一起來吧！",
+        "zh-CN": "怎么样？你们还有不服的吗？一起来吧！",
+        "ja": "おい！　まだ納得できねーってヤツいるか？　まとめてかかってこい！",
+        "ko": "어때? 아직 더 싸우고 싶은 사람 있으면 나와 봐!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_c27m4_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_20_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Stop right there! They got some serious bruisers here!",
+        "zh-TW": "先別過來！我在這邊遇到幾個難搞的！",
+        "zh-CN": "先别过来！我在这边遇上几个硬茬儿！",
+        "ja": "とりあえず待ってろ！　めんどくせーヤツらがいる！",
+        "ko": "일단 들어오지 마! 상대하기 까다로운 녀석들이 있으니까!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_c27m4_22",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_22_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Chief, don't forget about me!",
+        "zh-TW": "大當家，你別把我忘了！",
+        "zh-CN": "大当家，你别把我忘了！",
+        "ja": "大親分……どうやってそっちに行けばいいの？",
+        "ko": "대당가, 나 여기 있는 거 잊으면 안 돼!"
+       }
+      },
+      {
+       "key": "radio_c27m4_22_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Look around! There must be a trail!",
+        "zh-TW": "你找找，附近肯定有小路。",
+        "zh-CN": "你找找，附近肯定有小路。",
+        "ja": "抜け道が絶対ある！　探せ！",
+        "ko": "주변에 다른 길이 있을 거야, 잘 찾아봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_21",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_21_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "I found it!",
+        "zh-TW": "我找到了！",
+        "zh-CN": "我找到了！",
+        "ja": "――見つけたよ！",
+        "ko": "찾았어!"
+       },
+       "male": {
+        "en": "I found it"
+       }
+      },
+      {
+       "key": "radio_c27m4_21_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Great. Heading over right now!",
+        "zh-TW": "好，我這就去接應你！",
+        "zh-CN": "好，我这就去接应你！",
+        "ja": "よっしゃ、すぐ行く！　待ってろ！",
+        "ko": "좋아! 그럼 내가 그쪽으로 갈게!"
+       }
+      },
+      {
+       "key": "radio_c27m4_21_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I knew it! My Big Bro is cautious type. His secret base will have quite a few escape routes.",
+        "zh-TW": "就說嘛，我哥這人心眼多，他的秘密據點裡，肯定不會只留一條路。",
+        "zh-CN": "就说嘛，我哥这人心眼多，他的秘密据点里，肯定不会只留一条路。",
+        "ja": "やっぱな。兄貴は用心深いっつーか……抜け道がねーわけねーと思ってよ。",
+        "ko": "역시 뭔가 있을 줄 알았어. 신중한 오빠가 비밀 거점에 길을 하나만 냈을 리가 없지!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_25",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_25_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "The fog is lifting... We've arrived.",
+        "zh-TW": "霧散開了……我們到了。",
+        "zh-CN": "雾散开了……我们到了。",
+        "ja": "霧が晴れたな……ここだ。",
+        "ko": "안개 밖으로 나왔어... 여기야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_26",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_26_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Tsk. The dirty scum took the only raft. We gotta look for another way.",
+        "zh-TW": "嘖，唯一的筏子被划走了，我們得另外找路過去。",
+        "zh-CN": "嘁，唯一的筏子被开走了，我们得另外找路过去。",
+        "ja": "クソッ、いかだはあれだけか……別の道探さねーと……",
+        "ko": "쳇, 하나밖에 없는 뗏목이었는데... 얼른 다른 길을 찾아보자."
+       }
+      },
+      {
+       "key": "radio_c27m4_26_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Layers within layers... Big Bro probably designed this place himself. So many gates. So secretive. Just like him.",
+        "zh-TW": "這地方裡三層外三層……肯定是我哥主導修建的。一條路三道門，和他一樣。",
+        "zh-CN": "这地方里三层外三层……肯定是我哥主持修的。一条路三道门，和他一样。",
+        "ja": "このめんどくせーモヤモヤする感じ……絶対兄貴だ。道は1本、入口が3つ……兄貴で間違いねー。",
+        "ko": "여긴 내부랑 외부가 삼중으로 되어 있어... 분명 오빠가 직접 설계했을 거야, 한쪽 길에 문을 세 개나 만드는 건 딱 오빠 성격이거든."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m4_27",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m4_27_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Darkmask! Need some help here! This crate is locked!",
+        "zh-TW": "黑面煞，這箱子上鎖了，過來幫我一下！",
+        "zh-CN": "黑面煞，这箱子上锁了，过来帮把手！",
+        "ja": "黒夜叉！　鍵かかってる箱がある！　こっち来て手貸してくれ！",
+        "ko": "여기 상자가 잠겨 있어. 와서 나 좀 도와줘!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_c27m4_4",
+  "dlg_c27m4_6",
+  "dlg_c27m4_8",
+  "dlg_c27m4_9",
+  "dlg_c27m4_10",
+  "dlg_c27m4_11",
+  "dlg_c27m4_13",
+  "dlg_c27m4_17",
+  "dlg_c27m4_21"
+ ],
+ "notPlayed": [
+  "dlg_c27m4_14",
+  "dlg_c27m4_15",
+  "dlg_c27m4_16",
+  "dlg_c27m4_19",
+  "dlg_c27m4_22"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/c27m4.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/c27m4d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/c27m4"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

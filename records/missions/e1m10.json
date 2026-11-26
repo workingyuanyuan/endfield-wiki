@@ -14,6 +14,9 @@
   "ja": "帝江号の修復は、予想以上に順調に進んでいるようだ。協約転送で帝江号へ戻り、ザイヒの報告を聞こう。",
   "ko": "제강호의 수리가 예상보다 빠르게 진행됐다. 프로토콜 전송을 이용하여 제강호로 돌아가 오퍼레이터 자이히의 보고를 들어봐야 한다."
  },
+ "parts": [
+  "e1m10"
+ ],
  "chapter": {
   "n": 1,
   "num": {
@@ -1250,9 +1253,13 @@
  ],
  "sources": {
   "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
-  "mission": "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e1m10.json",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e1m10.json"
+  ],
   "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
-  "trees": "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e1m10",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e1m10"
+  ],
   "processes": "https://wiki.biligame.com/zmd/主线任务"
  }
 }

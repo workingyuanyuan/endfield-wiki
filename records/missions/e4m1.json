@@ -1,0 +1,1021 @@
+{
+ "id": "e4m1",
+ "name": {
+  "en": "Mysterious Signal",
+  "zh-TW": "神秘訊號",
+  "zh-CN": "神秘信号",
+  "ja": "不思議な信号",
+  "ko": "신비한 신호"
+ },
+ "description": {
+  "en": "Valley IV remains plagued by Blight issues. Go to the Originium Science Park and seek advice from Yvonne.",
+  "zh-TW": "四號谷地仍有許多侵蝕引發的問題需要解決。前往源石研究園，尋求伊馮的意見。",
+  "zh-CN": "四号谷地仍有许多侵蚀引发的问题需要解决。前往源石研究园，寻求伊冯的意见。",
+  "ja": "四号谷地には、依然として侵蝕による問題が多く残されている。源石研究パークへ行き、イヴォンヌの意見を聞こう。",
+  "ko": "4번 협곡에는 여전히 침식으로 인한 문제가 많이 남아 있다. 오리지늄 연구 구역으로 이동해 이본의 생각을 물어봐야 한다."
+ },
+ "parts": [
+  "e4m1"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 4,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Smoking Embers",
+   "zh-TW": "餘火狼煙",
+   "zh-CN": "余火狼烟",
+   "ja": "燻る残り火",
+   "ko": "잔불과 전쟁의 연기"
+  }
+ },
+ "prev": {
+  "id": "e3m6",
+  "name": {
+   "en": "Temporary Peace",
+   "zh-TW": "餘波暫平",
+   "zh-CN": "余波暂平",
+   "ja": "余波の凪",
+   "ko": "잠깐의 평온함"
+  }
+ },
+ "next": {
+  "id": "e4m1d5",
+  "name": {
+   "en": "Conference of the Four",
+   "zh-TW": "四方會議",
+   "zh-CN": "四方会议",
+   "ja": "四方会議",
+   "ko": "사방 회의"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e4m1_q#7",
+    "e4m1_q#14",
+    "e4m1_q#2d1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Originium Science Park and talk to Yvonne",
+     "zh-TW": "前往源石研究園，與伊馮交談",
+     "zh-CN": "前往源石研究园，与伊冯交谈",
+     "ja": "源石研究パークに向かいイヴォンヌと話す",
+     "ko": "오리지늄 연구 구역으로 이동하여 이본과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e4m1_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the first Protocom Signal Tower",
+     "zh-TW": "前往第一座協議通訊電波塔",
+     "zh-CN": "前往第一座协议通讯信号塔",
+     "ja": "1つ目の協約通信電波塔に向かう",
+     "ko": "첫 번째 프로토콜 통신 신호탑으로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition",
+      "script chain"
+     ],
+     "items": [
+      {
+       "id": "dlg_e4m1_105",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e4m1_105_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Yvonne, we've connected to the Signal Tower.",
+          "zh-TW": "伊馮，我們已經接上電波塔了。",
+          "zh-CN": "伊冯，我们已经接上信号塔了。",
+          "ja": "イヴォンヌ、電波塔に接続したわ。",
+          "ko": "이본 씨, 신호탑이랑 연결했어요."
+         }
+        },
+        {
+         "key": "dlg_e4m1_105_002",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "I'm on it. Synchronizing timestamps and resetting the signal codes... This will take a while. I'll need you to maintain the connection for a bit.",
+          "zh-TW": "馬上馬上，同步時鐘，重設訊號編碼……得花點時間，你們保持連接。",
+          "zh-CN": "马上马上，同步时钟，重设信号编码……得花点时间，你们保持连接。",
+          "ja": "はいはーい。クロック同期、エンコード再設定っと……ちょっと時間かかるかもだから、そのまま繋いどいて。",
+          "ko": "잠깐만! 금방 할게. 시간을 동기화하고, 신호 코드를 재설정하고... 시간이 좀 더 걸릴 것 같은데, 연결 상태를 계속 유지해 줘."
+         }
+        },
+        {
+         "key": "dlg_e4m1_105_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Back then, the Blight and Landbreakers showed up here. If we'd failed to stop the creeping Blight, it would have blocked our access and support to the other areas.",
+          "zh-TW": "當時侵蝕和裂地者一起出現在這裡，如果沒有阻止侵蝕蔓延，我們對其他地區的支援都會被中斷。",
+          "zh-CN": "当时侵蚀和裂地者一起出现在这里，如果没有阻止侵蚀蔓延，我们对其他地区的支援都会被掐断。",
+          "ja": "あのときは、侵蝕とランドブレーカーが同時に襲ってきて……侵蝕が止められなければ、他の場所への支援も断たれていたかもしれない……",
+          "ko": "전에 침식이랑 랜드브레이커가 여기에 같이 나타났었을 때... 만약 침식이 퍼지는 걸 막지 못했다면 우린 다른 지역을 도우러 가지 못했을 거예요."
+         }
+        },
+        {
+         "key": "dlg_e4m1_105_004",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Tata almost shut down here. Thank goodness you helped out on time. We wouldn't have made it to the Power Plateau otherwise.",
+          "zh-TW": "塔塔差點就當機了，多虧你及時幫忙，不然我們就到不了供能高地了。",
+          "zh-CN": "塔塔差点就宕机了，多亏你及时帮忙，不然我们可到不了供能高地。",
+          "ja": "タタもさ、危ないとこだったんだよね。イヴォンヌのおかげで、なんとかエネルギー高地に入れたけどさ。",
+          "ko": "타타도 멈추기 직전이었거든요. 이본 씨가 그때 도와주지 않았다면 우린 에너지 공급 고지에 가지도 못했겠죠."
+         }
+        },
+        {
+         "key": "dlg_e4m1_105_005",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "And it's all because Andre messed up with the... Tsk. I'll let it go. That old boy owes me a lot of lunches.",
+          "zh-TW": "那是因為安德烈他亂調……算了，反正他還欠我好幾頓飯呢。",
+          "zh-CN": "那是因为安德烈他乱调……算了，反正他还欠我好几顿饭呢。",
+          "ja": "それは、アンドレイが勝手にいじったから……ま、どうせまた後でご飯奢ってもらうから、イイけどね。",
+          "ko": "안드레가 마음대로 조절해 놓는 바람에... 됐어, 지금까지 이런 게 한두 번도 아니고."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e4m1_105_1_001",
+           "text": {
+            "en": "Go easy on him.",
+            "zh-TW": "對他好一點吧。",
+            "zh-CN": "对他好一点吧。",
+            "ja": "もう少し優しくしてあげたらどう？",
+            "ko": "조금 더 친절하게 대해도 좋지 않을까요."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e4m1_105_1_002",
+           "text": {
+            "en": "At least he paid for the spare parts.",
+            "zh-TW": "至少他出了零件的錢。",
+            "zh-CN": "至少他出了零件的钱。",
+            "ja": "少なくとも、部品代は出してくれたんだから。",
+            "ko": "그래도 안드레 씨가 부품 살 돈은 내셨잖아요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e4m1_105_006",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "I know. I'm just ... ugh. Fine. You're right.",
+          "zh-TW": "我知道，我就是……好吧，聽你的。",
+          "zh-CN": "我知道，我就是……行吧，听你的。",
+          "ja": "でも……んー……わかったって。管理人に免じてね。",
+          "ko": "그건 나도 안다고, 그냥... 됐어, 그렇게 할게."
+         }
+        },
+        {
+         "key": "dlg_e4m1_105_007",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "The next step is to connect to the Signal Tower at the Origin Lodespring. Really appreciate your field work out there.",
+          "zh-TW": "接下來是礦脈源區的那座電波塔，辛苦你們再跑一段路了。",
+          "zh-CN": "接下来是矿脉源区的那座信号塔，辛苦你们再跑一段路了。",
+          "ja": "じゃ、次は鉱山エリアの電波塔ね。ちょっと面倒かもだけど……ひとっ走り、よろしくー。",
+          "ko": "이제 남은 건 광맥 구역에 있는 신호탑이야. 조금만 더 고생해 줘."
+         }
+        }
+       ]
+      },
+      {
+       "id": "radio_e4m1_6",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e4m1_6_001",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "I'm getting data on my end... This plan is working out great.",
+          "zh-TW": "我這裡收到數據了……這辦法行得通。",
+          "zh-CN": "我这儿收到数据了……这办法行得通。",
+          "ja": "あ、データ届いたっぽい。うん……やっぱイケそう。",
+          "ko": "데이터를 수신했어... 문제없을 거야."
+         }
+        },
+        {
+         "key": "radio_e4m1_6_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Yvonne, we need to talk to you about a few things once this is over.",
+          "zh-TW": "伊馮，等這件事結束，我們有些情況得跟你交代。",
+          "zh-CN": "伊冯，等这件事结束，我们有些情况得和你交代。",
+          "ja": "あのさ、イヴォンヌ……終わったら、話したいことあるんだ。",
+          "ko": "이본 씨, 이 일이 다 끝나면... 전하고 싶은 말이 있어요."
+         }
+        },
+        {
+         "key": "radio_e4m1_6_003",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "Geez, what's got you so serious... Just focus on the task and complete the positioning process.",
+          "zh-TW": "嗯？搞得這麼嚴肅……先儘快完成定位吧。",
+          "zh-CN": "嗯？搞得这么严肃……先尽快完成定位吧。",
+          "ja": "んー？　急にマジメな声……とにかく今は、先に位置特定しなきゃだから。",
+          "ko": "응? 근데 뭘 그렇게 심각한 목소리로... 우선 위치 확인부터 빨리해 줘."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e4m1_q#3d1",
+    "e4m1_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the second Protocom Signal Tower",
+     "zh-TW": "前往第二座協議通訊電波塔",
+     "zh-CN": "前往第二座协议通讯信号塔",
+     "ja": "2つ目の協約通信電波塔に向かう",
+     "ko": "두 번째 프로토콜 통신 신호탑으로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e4m1_106",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e4m1_106_001",
+         "speaker": {
+          "en": "Royle",
+          "zh-TW": "羅伊爾",
+          "zh-CN": "罗伊尔",
+          "ja": "ロイル",
+          "ko": "로일"
+         },
+         "text": {
+          "en": "Ah! You're back! Wonderful. I never had the chance to properly express my gratitude. Thank you for saving my friends!",
+          "zh-TW": "啊，是你們幾位。太好了，我還沒來得及當面和你們道謝，多謝你們救了我的隊友！",
+          "zh-CN": "啊，是你们几位。太好了，我还没来得及当面和你们道谢，多谢你们救了我的队友！",
+          "ja": "あ、皆さん！　会えてよかったです……仲間も助けてくれたのに、お礼も言えないままで……ありがとうございました！",
+          "ko": "아, 여러분이시군요. 잘 됐네요, 직접 감사 인사를 전할 기회가 다시 올 거라곤 생각지도 못했거든요. 동료들을 구해주셔서 정말 감사합니다."
+         }
+        },
+        {
+         "key": "dlg_e4m1_106_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "It's only been a short while. You sure you don't need more R&R?",
+          "zh-TW": "這才過去多久，你確定不先休養一陣子？",
+          "zh-CN": "这才过去多久，你确定不先休养一阵子？",
+          "ja": "もうちょっと休んだほうがいいんじゃない？　無理しないでさ。",
+          "ko": "벌써 다시 일 하시는 거예요? 조금 더 쉬시는 게 좋을 것 같은데...?"
+         }
+        },
+        {
+         "key": "dlg_e4m1_106_003",
+         "speaker": {
+          "en": "Royle",
+          "zh-TW": "羅伊爾",
+          "zh-CN": "罗伊尔",
+          "ja": "ロイル",
+          "ko": "로일"
+         },
+         "text": {
+          "en": "I'm okay for now. The shockwaves and Aggeloi made a royal mess of the Origin Lodespring... We gotta fix the infrastructure, and clear the roads for the supply trucks at the very least.",
+          "zh-TW": "礦脈源區被震盪波和天使破壞得一塌糊塗……我們得儘早把基礎設施修好，起碼要先疏通出一條方便物資運輸的路。",
+          "zh-CN": "矿脉源区被震荡波和天使破坏得一塌糊涂……我们得尽早把基础设施修好，起码要先疏通出一条方便物资运输的路。",
+          "ja": "今、鉱山エリアはパルス波とアンゲロスのせいでめちゃくちゃですから……少しでも早くインフラを復旧させて、少なくとも物資運搬ルートは確保しないと。",
+          "ko": "광맥 구역이 충격파랑 아겔로스 때문에 엉망이 됐으니까요... 최대한 빨리 기반 시설을 복구해야죠. 아무리 못해도 물자 운반이 가능한 길은 있어야 하거든요."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e4m1_106_1_001",
+           "text": {
+            "en": "Rebuilding will be a major undertaking.",
+            "zh-TW": "重建工作會是個大工程。",
+            "zh-CN": "重建工作会是个大工程。",
+            "ja": "随分大掛かりになりそうだね。",
+            "ko": "재건 작업이라는 게 쉽지가 않네요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e4m1_106_004",
+         "speaker": {
+          "en": "Royle",
+          "zh-TW": "羅伊爾",
+          "zh-CN": "罗伊尔",
+          "ja": "ロイル",
+          "ko": "로일"
+         },
+         "text": {
+          "en": "Thanks to you neutralizing the local Blight, we were able to jump right into rebuilding! I've lived here for ages, but I've never seen anyone wipe out the Blight like that!",
+          "zh-TW": "全靠你們消除了這一帶的侵蝕，我們才可以立刻投入到重建工作裡。在這裡生活了這麼久，我從來沒看過有人能這麼快地消除掉侵蝕。",
+          "zh-CN": "全靠你们消除了这一带的侵蚀，我们才得以立刻投入到重建工作里。在这里生活了这么久，我从来没有见过有人能这么快地消除掉侵蚀。",
+          "ja": "でも、皆さんが侵蝕を片付けてくれたので、すぐに復旧作業に着手できているんです！　あんな方法……生まれて初めて見ましたよ。",
+          "ko": "그래도 여러분이 이 근처의 침식을 제거해 주신 덕분에 저희가 바로 재건 작업을 진행할 수 있었던 겁니다. 저도 여기에서 꽤 오래 지냈는데, 이렇게 빨리 침식을 제거하는 건 처음 봐요."
+         }
+        },
+        {
+         "key": "dlg_e4m1_106_008",
+         "speaker": {
+          "en": "Royle",
+          "zh-TW": "羅伊爾",
+          "zh-CN": "罗伊尔",
+          "ja": "ロイル",
+          "ko": "로일"
+         },
+         "text": {
+          "en": "Everyone's real curious on how you pulled that off. Having tech like yours would make our survey and SAR work a lot easier.",
+          "zh-TW": "大家都很好奇你們是怎麼做到的。如果有了這種技術，以後進行探查和搜救就沒那麼危險了。",
+          "zh-CN": "大家都很好奇你们是怎么做到的。如果有了这种技术，以后进行探查和搜救可就没那么危险了。",
+          "ja": "皆、話してました。どんな仕組みなんだろうって……あの技術があれば、探索だろうと救助だろうと、もっと安全にできるでしょうから。",
+          "ko": "다들 여러분이 어떻게 처리한 건지 궁금해하고 있습니다. 이런 기술이 있다면 앞으로의 탐사랑 구조 작업이 조금 더 안전해질 수 있을 텐데 말이죠."
+         }
+        },
+        {
+         "key": "dlg_e4m1_106_005",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Ah, yeah...",
+          "zh-TW": "啊……",
+          "zh-CN": "啊……",
+          "ja": "え……っと……",
+          "ko": "어..."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e4m1_106_2_001",
+           "text": {
+            "en": "......",
+            "zh-TW": "……",
+            "zh-CN": "……",
+            "ja": "……",
+            "ko": "......"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e4m1_106_006",
+         "speaker": {
+          "en": "Royle",
+          "zh-TW": "羅伊爾",
+          "zh-CN": "罗伊尔",
+          "ja": "ロイル",
+          "ko": "로일"
+         },
+         "text": {
+          "en": "Uh... In any case, such advanced tech wouldn't reach mass production any time soon. I just hope the UWST can strengthen its partnership with you, Endfielders.",
+          "zh-TW": "不過也是，想必這種技術也不是這麼快就能投入量產的，希望工團多加強跟你們的合作。",
+          "zh-CN": "不过也是，想必这种技术也不是这么快就能投入量产的，希望工团多加强跟你们的合作。",
+          "ja": "そうですよね。素晴らしい技術でも、すぐに実用化できるとは限りませんから。今後、工業団との協力体制をもっと強化していただけるなら、とてもありがたいです！",
+          "ko": "아... 역시 그런 기술이 금방 대량 생산되긴 어렵겠죠. 공단이 여러분이랑 조금 더 적극적으로 협력했으면 좋겠네요."
+         }
+        },
+        {
+         "key": "dlg_e4m1_106_007",
+         "speaker": {
+          "en": "Royle",
+          "zh-TW": "羅伊爾",
+          "zh-CN": "罗伊尔",
+          "ja": "ロイル",
+          "ko": "로일"
+         },
+         "text": {
+          "en": "Once again, thank you for everything you've done for us! I gotta run and check on a few other places. Feel free and do your thing.",
+          "zh-TW": "再次謝過幾位了！我還得去其他地方看看，你們先忙。",
+          "zh-CN": "再次谢过几位了！我还得去其他地方看看，你们先忙。",
+          "ja": "では、僕は他の現場に行かなければなりませんので。改めて、ありがとうございました！",
+          "ko": "다시 한번 감사합니다! 저는 또 다른 장소를 확인해야 해서요, 먼저 가보겠습니다."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e4m1_q#11",
+    "e4m1_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Go back to the Originium Science Park and talk to Yvonne",
+     "zh-TW": "返回源石研究園，與伊馮交談",
+     "zh-CN": "返回源石研究园，与伊冯交谈",
+     "ja": "源石研究パークに戻りイヴォンヌと話す",
+     "ko": "오리지늄 연구 구역으로 돌아간 후, 이본과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e4m1_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Reach 1F of the Research Center",
+     "zh-TW": "前往研究所一樓",
+     "zh-CN": "前往研究所一楼",
+     "ja": "研究所の1階に向かう",
+     "ko": "연구소 1층으로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e4m1_3",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e4m1_3_001",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "This device is special. It simulates Blight wavelengths to quickly make glops of Blight.",
+          "zh-TW": "這是一台透過模擬侵蝕波長，在短時間內形成侵蝕的特殊裝置。",
+          "zh-CN": "这是一台通过模拟侵蚀波长，在短时间内形成侵蚀的特殊装置。",
+          "ja": "コレ、波長をシミュレートして、擬似的に侵蝕を作れる装置なんだ。",
+          "ko": "이건 침식의 파장을 시뮬레이션해서 단시간 내에 침식을 생성할 수 있는 특수 장치야."
+         }
+        },
+        {
+         "key": "dlg_e4m1_3_002",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "Careful now! I did say \"simulate\" but Blight glops is unpredictable. So, I kept the simulator here for safety considerations. Heh, never thought I would be activating it today.",
+          "zh-TW": "小心點喔！雖然說是模擬，但侵蝕這東西的性質難以預測。出於安全考慮，我一直將它安置在這，沒想到有再次啟動它的一天。",
+          "zh-CN": "小心点哦！虽说是模拟，但侵蚀这玩意儿的性质难以预测。出于安全考虑，我一直将它安置在这儿，没想到有再次启动它的一天。",
+          "ja": "気を付けてよね！　シミュレートって言っても、侵蝕自体、性質も含め予測が難しいから。安全性も微妙だし、とりあえずって置いといたヤツ……まさか、使うコトになるなんてね。",
+          "ko": "조심해야 해! 시뮬레이션이라고는 해도, 침식의 성질을 완벽하게 예측할 수는 없거든. 안전을 고려해서 여기에 놔둔 건데, 이걸 다시 사용하게 될 날이 올 줄은 몰랐네."
+         }
+        },
+        {
+         "key": "dlg_e4m1_3_003",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "I've completed all the pre-operational checks. I'll activate the simulator and let you test out the component's scanning feature. Let's see if you can locate the Blight Core with the new component.",
+          "zh-TW": "事前檢查我已經做完了。在我啟動後，你們就可以測試實驗組件的掃描功能，看看是否能找出侵蝕核心。",
+          "zh-CN": "事前检查我已经做完了。在我启动后，你们就可以测试试验组件的扫描功能，看看是否能找出侵蚀核心。",
+          "ja": "とりあえず、事前チェックは終わってるから。起動したらテスト用コンポーネントのスキャン機能を使って、侵蝕コアが見つかるか確認してみて。",
+          "ko": "사전 점검은 이미 끝냈어. 내가 설비를 작동할 테니까, 너희들은 실험용 부품의 스캔 기능을 사용해서 침식 코어를 찾을 수 있는지 한번 봐봐."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e4m1_3_1_001",
+           "text": {
+            "en": "Sounds easy and all, but ... is this dangerous?",
+            "zh-TW": "你說得很輕鬆，會有風險嗎？",
+            "zh-CN": "你说得很轻松，会有风险吗？",
+            "ja": "簡単そうに言っているけど、危なくないのかな。",
+            "ko": "엄청 쉬운 것처럼 말하는데, 혹시 위험한 건가요?"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e4m1_3_004",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "Just stay in the containment zone and you'll be safe. I'm here so there's no need to be afraid.",
+          "zh-TW": "反正別離開這個隔離區域就行。有我在，不會有事的。",
+          "zh-CN": "反正别离开这个隔离区域就行。有我在，不会有事的。",
+          "ja": "とにかく、範囲内から出ないこと！　他はアタシがいるから問題ナシ。",
+          "ko": "이 격리 구역 밖으로 나가지만 않으면 괜찮아. 내가 있으니까, 아무 문제 없을 거야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e4m1_q#9",
+    "e4m1_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Use the test component to locate the Blight Core",
+     "zh-TW": "使用實驗組件找出侵蝕核心",
+     "zh-CN": "使用试验组件找出侵蚀核心",
+     "ja": "テスト用コンポーネントで侵蝕コアを見つけ出す",
+     "ko": "실험용 부품을 이용하여 침식 코어를 찾아내기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e4m1_q#6",
+    "e4m1_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Originium Power Plant",
+     "zh-TW": "前往源石發電站",
+     "zh-CN": "前往源石发电站",
+     "ja": "源石発電所に向かう",
+     "ko": "오리지늄 발전소로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e4m1_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Go deeper and explore",
+     "zh-TW": "深入探索",
+     "zh-CN": "深入探索",
+     "ja": "調査を進める",
+     "ko": "깊은 곳을 탐색하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e4m1_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e4m1_5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I thought the signal was next to the Power Plant... Yvonne, you sure you gave us the right coordinates?",
+        "zh-TW": "我還以為訊號只是在發電站邊上呢……伊馮，定位沒錯吧？",
+        "zh-CN": "我还以为信号只是在发电站边上呢……伊冯，定位没错吧？",
+        "ja": "信号ってさ、発電所の近くって言ってなかった？　イヴォンヌ、場所合ってる？",
+        "ko": "발전소 부근에서 신호가 온 건 줄 알았는데... 이본 씨, 정확한 위치가 맞는 거죠?"
+       }
+      },
+      {
+       "key": "dlg_e4m1_5_002",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Data feedback looks stable. There shouldn't be any problems...",
+        "zh-TW": "回傳讀數很穩定，應該不會有問題……",
+        "zh-CN": "回传读数很稳定，应该不会有问题……",
+        "ja": "んー、データは安定してるし、問題もないっぽいけど……",
+        "ko": "데이터 회신은 안정적이야. 별다른 문제는 없는 것 같은데..."
+       }
+      },
+      {
+       "key": "dlg_e4m1_5_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "What's that? Did some machine just explode?",
+        "zh-TW": "嗯？設備出故障了？不像啊？",
+        "zh-CN": "嗯？设备出故障了？不像啊？",
+        "ja": "ん？　何？　機械の故障……じゃないよね？",
+        "ko": "어? 설비가 고장 난 건가요? 아닌 거 같은데..."
+       }
+      },
+      {
+       "key": "dlg_e4m1_5_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "No. It's a battle!",
+        "zh-TW": "不對，是戰鬥！",
+        "zh-CN": "不对，是战斗！",
+        "ja": "これは、戦闘の音……！",
+        "ko": "아니, 이건 싸우는 소리야!"
+       }
+      },
+      {
+       "key": "dlg_e4m1_5_006",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "What?! You gotta go and check it out! I'll be with you in a bit!",
+        "zh-TW": "啊？！你們快去看看，我馬上就到！",
+        "zh-CN": "啊？！你们快去看看，我马上就到！",
+        "ja": "え……ちょっと、先に行ってて！　アタシもすぐそっち行くから！",
+        "ko": "뭐?! 나 거의 다 왔으니까, 먼저 가서 확인해 봐!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e4m1_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e4m1_3_001",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Data retrieval success. Oh. By. Talos... You guys really went through the wringer, didn't you?",
+        "zh-TW": "數據回傳成功。我的天……你們都經歷了什麼？",
+        "zh-CN": "数据回传成功。我的天……你们都经历了什么？",
+        "ja": "送られてきたデータ見てるけど……てか、アンタたち……何したの？",
+        "ko": "데이터 모두 받았어... 어? 세상에... 너희들 대체 무슨 일을 겪었던 거야?"
+       }
+      },
+      {
+       "key": "radio_e4m1_3_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Origin Lodespring had to deal with massive Blight formations. Tata played an instrumental role in helping us reach the Power Plateau on time.",
+        "zh-TW": "礦脈源區的侵蝕規模很大。我們能及時趕到供能高地，和塔塔的努力是分不開的。",
+        "zh-CN": "矿脉源区的侵蚀规模很大。我们能及时赶到供能高地，和塔塔的努力是分不开的。",
+        "ja": "鉱山エリアの侵蝕はかなり広範囲で……エネルギー高地まで辿り着けたのは、タタのおかげよ。",
+        "ko": "광맥 구역의 침식 규모가 아주 컸어요. 에너지 공급 고지에 제때 도착할 수 있었던 건, 타타가 있었기 때문이고요."
+       }
+      },
+      {
+       "key": "radio_e4m1_3_003",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "I gotta start analyzing all this data! Come find me at the lab!",
+        "zh-TW": "我先開始分析，你們快來實驗室找我！",
+        "zh-CN": "我先开始分析，你们快来实验室找我！",
+        "ja": "そっか……うん、じゃアタシは先に解析に入るから。アンタたちも早く実験室に来てよね。",
+        "ko": "난 일단 데이터를 분석하고 있을게, 너희들은 얼른 실험실로 돌아와."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e4m1_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e4m1_4_001",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "There's a low-power simulation device underneath the Research Center. We'll need it to perform our test run.",
+        "zh-TW": "研究所下方有一台小功率的模擬裝置，我們需要用它測試一下。",
+        "zh-CN": "研究所下方有一台小功率的模拟装置，我们需要用它测试一下。",
+        "ja": "研究所の下に、小型の模擬装置があるから。まずはそれでテストしよっか。",
+        "ko": "연구소 아래쪽에 출력이 약한 시뮬레이터가 있어, 그걸로 한번 테스트해 보자."
+       }
+      },
+      {
+       "key": "radio_e4m1_4_002",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Follow me.",
+        "zh-TW": "你們跟我來。",
+        "zh-CN": "你们跟我来。",
+        "ja": "こっちこっち！　アタシについてきて。",
+        "ko": "따라와."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e4m1_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e4m1_5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Success. The scan has revealed the Blight Core.",
+        "zh-TW": "成功了，掃描出了侵蝕核心。",
+        "zh-CN": "成功了，扫描出了侵蚀核心。",
+        "ja": "できた……侵蝕コアをスキャンできたわ。",
+        "ko": "성공했어요, 침식 코어를 스캔해 냈어요."
+       }
+      },
+      {
+       "key": "radio_e4m1_5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Awesome!",
+        "zh-TW": "太好了！",
+        "zh-CN": "太好了！",
+        "ja": "ほーん、すごいじゃん！",
+        "ko": "잘 됐다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e4m1_104",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e4m1_104_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This place feels pretty hot... Was a caster here?",
+        "zh-TW": "好高的溫度……有術師來過？",
+        "zh-CN": "好高的温度……有术师来过？",
+        "ja": "ものすごい温度ね……これは、術師？",
+        "ko": "엄청난 고온이야... 캐스터가 있었던 건가?"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e4m1_105",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e4m1_105_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These look like cuts left by a sword...",
+        "zh-TW": "是劍痕……",
+        "zh-CN": "是剑痕……",
+        "ja": "これ、剣の跡だ……",
+        "ko": "이건 검의 흔적이야..."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e4m1_2",
+  "dlg_e4m1_4",
+  "dlg_e4m1_101",
+  "dlg_e4m1_102"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e4m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e4m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

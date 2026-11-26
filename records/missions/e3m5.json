@@ -1,0 +1,105 @@
+{
+ "id": "e3m5",
+ "name": {
+  "en": "Undying Cinders",
+  "zh-TW": "未熄火種",
+  "zh-CN": "未熄火种",
+  "ja": "消えぬ火種",
+  "ko": "꺼지지 않는 불씨"
+ },
+ "description": {
+  "en": "The Æther Test Site is just ahead. Get ready for battle — it's time to end this.",
+  "zh-TW": "眼前就是超域實驗場，做好作戰準備，該進去做個了斷了。",
+  "zh-CN": "眼前就是超域试验场，做好作战准备，该进去做个了断了。",
+  "ja": "超域実験場はすぐ目の前だ。準備を整えて、決着をつけよう。",
+  "ko": "초자연 실험장이 바로 앞에 있다. 마지막 전투를 위해 작전 준비를 해야 한다."
+ },
+ "parts": [
+  "e3m5"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 4,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Smoking Embers",
+   "zh-TW": "餘火狼煙",
+   "zh-CN": "余火狼烟",
+   "ja": "燻る残り火",
+   "ko": "잔불과 전쟁의 연기"
+  }
+ },
+ "prev": {
+  "id": "e3m4",
+  "name": {
+   "en": "Frontline Rush",
+   "zh-TW": "前線奔襲",
+   "zh-CN": "前线奔袭",
+   "ja": "いざ前線へ",
+   "ko": "전선 돌파"
+  }
+ },
+ "next": {
+  "id": "e3m6",
+  "name": {
+   "en": "Temporary Peace",
+   "zh-TW": "餘波暫平",
+   "zh-CN": "余波暂平",
+   "ja": "余波の凪",
+   "ko": "잠깐의 평온함"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e3m5_q#3",
+    "e3m5_q#1",
+    "e3m5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica",
+     "zh-TW": "與佩麗卡交談",
+     "zh-CN": "与佩丽卡交谈",
+     "ja": "ペリカと話す",
+     "ko": "펠리카와 대화하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [],
+ "leftOut": [],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e3m5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

@@ -1,0 +1,2197 @@
+{
+ "id": "e10m4",
+ "name": {
+  "en": "Kindred Souls Who Share a Vision",
+  "zh-TW": "志同道合",
+  "zh-CN": "志同道合",
+  "ja": "同じ道征く者",
+  "ko": "같은 방향을 바라보며"
+ },
+ "description": {
+  "en": "Follow Zhuang Fangyi and approach the rift.",
+  "zh-TW": "跟著莊方宜一同前進，靠近裂隙。",
+  "zh-CN": "跟着庄方宜一同前进，靠近裂隙。",
+  "ja": "ゾアン・ファンイについて先へ進み、裂け目に近づこう。",
+  "ko": "장방이를 따라 함께 이동해 균열에 접근한다."
+ },
+ "parts": [
+  "e10m4",
+  "e10m4d5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 10,
+  "num": {
+   "en": "Process VI",
+   "zh-TW": "進度VI",
+   "zh-CN": "进程VI",
+   "ja": "プロセスⅥ",
+   "ko": "프로세스 VI"
+  },
+  "name": {
+   "en": "Ponderous Load",
+   "zh-TW": "千鈞",
+   "zh-CN": "千钧",
+   "ja": "千鈞",
+   "ko": "천근의 무게"
+  }
+ },
+ "prev": {
+  "id": "e10m3",
+  "name": {
+   "en": "Forged at the Very Beginning",
+   "zh-TW": "終則有始",
+   "zh-CN": "终则有始",
+   "ja": "終わり、始まる",
+   "ko": "끝과 시작이 만나는 곳"
+  }
+ },
+ "next": {
+  "id": "e11m1",
+  "name": {
+   "en": "Bravely Breach the Hostile Winds",
+   "zh-TW": "長風破浪",
+   "zh-CN": "长风破浪",
+   "ja": "荒波を越えて",
+   "ko": "파도를 가르는 거센 바람"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e10m4_q#2",
+    "e10m4d5_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Underground Array",
+     "zh-TW": "前往地下陣列",
+     "zh-CN": "前往地下阵列",
+     "ja": "地下陣に向かう",
+     "ko": "지하 배열로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#4",
+    "e10m4d5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the rift",
+     "zh-TW": "向裂隙前進",
+     "zh-CN": "向裂隙前进",
+     "ja": "裂け目に向かって進む",
+     "ko": "균열을 향해 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the scroll",
+     "zh-TW": "進入畫卷",
+     "zh-CN": "进入画卷",
+     "ja": "絵巻に入る",
+     "ko": "그림에 진입가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#5",
+    "e10m4d5_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way to exit the scroll",
+     "zh-TW": "尋找離開畫卷的通道",
+     "zh-CN": "寻找离开画卷的通道",
+     "ja": "絵巻から出る通路を探す",
+     "ko": "그림에서 나갈 통로를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Leave the scroll",
+     "zh-TW": "離開畫卷",
+     "zh-CN": "离开画卷",
+     "ja": "絵巻から出る",
+     "ko": "그림을 떠나기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the rift",
+     "zh-TW": "向裂隙前進",
+     "zh-CN": "向裂隙前进",
+     "ja": "裂け目に向かって進む",
+     "ko": "균열을 향해 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#23",
+    "e10m4d5_q#27"
+   ],
+   "objectives": [
+    {
+     "en": "Keep going towards the rift",
+     "zh-TW": "繼續向裂隙前進",
+     "zh-CN": "继续向裂隙前进",
+     "ja": "裂け目に向かってさらに進む",
+     "ko": "균열을 향해 계속 나아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#31"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the rift",
+     "zh-TW": "向裂隙前進",
+     "zh-CN": "向裂隙前进",
+     "ja": "裂け目に向かって進む",
+     "ko": "균열을 향해 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#32"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#33"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the rift",
+     "zh-TW": "向裂隙前進",
+     "zh-CN": "向裂隙前进",
+     "ja": "裂け目に向かって進む",
+     "ko": "균열을 향해 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the scroll",
+     "zh-TW": "進入畫卷",
+     "zh-CN": "进入画卷",
+     "ja": "絵巻に入る",
+     "ko": "그림에 진입가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#10",
+    "e10m4d5_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way to exit the scroll",
+     "zh-TW": "尋找離開畫卷的通道",
+     "zh-CN": "寻找离开画卷的通道",
+     "ja": "絵巻から出る通路を探す",
+     "ko": "그림에서 나갈 통로를 찾기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e10m4_46",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e10m4_46_001",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "...Time to leave, Endmin.",
+          "zh-TW": "……該離開了，管理員。",
+          "zh-CN": "……该离开了，管理员。",
+          "ja": "……参りましょう、管理人。",
+          "ko": "...이제 가죠, 관리자님."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e10m4d5_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Leave the scroll",
+     "zh-TW": "離開畫卷",
+     "zh-CN": "离开画卷",
+     "ja": "絵巻から出る",
+     "ko": "그림을 떠나기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#26",
+    "e10m4d5_q#28"
+   ],
+   "objectives": [
+    {
+     "en": "Keep going towards the rift",
+     "zh-TW": "繼續向裂隙前進",
+     "zh-CN": "继续向裂隙前进",
+     "ja": "裂け目に向かってさらに進む",
+     "ko": "균열을 향해 계속 나아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#34",
+    "e10m4d5_q#35"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the rift",
+     "zh-TW": "向裂隙前進",
+     "zh-CN": "向裂隙前进",
+     "ja": "裂け目に向かって進む",
+     "ko": "균열을 향해 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#36"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the rift",
+     "zh-TW": "向裂隙前進",
+     "zh-CN": "向裂隙前进",
+     "ja": "裂け目に向かって進む",
+     "ko": "균열을 향해 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the scroll",
+     "zh-TW": "進入畫卷",
+     "zh-CN": "进入画卷",
+     "ja": "絵巻に入る",
+     "ko": "그림에 진입가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#15",
+    "e10m4d5_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way to exit the scroll",
+     "zh-TW": "尋找離開畫卷的通道",
+     "zh-CN": "寻找离开画卷的通道",
+     "ja": "絵巻から出る通路を探す",
+     "ko": "그림에서 나갈 통로를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Leave the scroll",
+     "zh-TW": "離開畫卷",
+     "zh-CN": "离开画卷",
+     "ja": "絵巻から出る",
+     "ko": "그림을 떠나기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Keep going towards the rift",
+     "zh-TW": "繼續向裂隙前進",
+     "zh-CN": "继续向裂隙前进",
+     "ja": "裂け目に向かってさらに進む",
+     "ko": "균열을 향해 계속 나아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Keep going towards the rift",
+     "zh-TW": "繼續向裂隙前進",
+     "zh-CN": "继续向裂隙前进",
+     "ja": "裂け目に向かってさらに進む",
+     "ko": "균열을 향해 계속 나아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Escort Zhuang to the rift",
+     "zh-TW": "護送莊方宜靠近裂隙",
+     "zh-CN": "护送庄方宜靠近裂隙",
+     "ja": "ゾアン・ファンイを護衛しながら裂け目に近づく",
+     "ko": "장방이를 보호하며 균열 근처로 접근하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4d5_q#22",
+    "e10m4d5_q#24",
+    "e10m4d5_q#25",
+    "e10m4d5_q#29",
+    "e10m4d5_q#30",
+    "e10m4d5_q#37",
+    "e10m4d5_q#38",
+    "e10m4d5_q#39",
+    "e10m4d5_q#40"
+   ],
+   "objectives": [
+    {
+     "en": "Keep going towards the rift",
+     "zh-TW": "繼續向裂隙前進",
+     "zh-CN": "继续向裂隙前进",
+     "ja": "裂け目に向かってさらに進む",
+     "ko": "균열을 향해 계속 나아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m4_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the surface with Zhuang",
+     "zh-TW": "與莊方宜一同返回地面",
+     "zh-CN": "与庄方宜一同返回地面",
+     "ja": "ゾアン・ファンイと一緒に地上に戻る",
+     "ko": "장방이와 함께 지면으로 돌아가기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e10m4_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m4_1_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The Æther energy is getting more powerful.",
+        "zh-TW": "超域能量更加猛烈了。",
+        "zh-CN": "超域能量更加猛烈了。",
+        "ja": "超域エネルギーが一層激しさを増しています。",
+        "ko": "초자연 에너지가 점점 더 강렬해지고 있어요."
+       }
+      },
+      {
+       "key": "dlg_e10m4_1_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "...And this is within the Tianshi Pillar Array itself.",
+        "zh-TW": "……這可是在天師樁陣列之中。",
+        "zh-CN": "……这可是在天师桩阵列之中。",
+        "ja": "……天師杭陣の内部だというのに。",
+        "ko": "여긴 천사장 배열 내부인데..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m4_1_1_001",
+         "text": {
+          "en": "Keep going. We'll find out why soon enough.",
+          "zh-TW": "繼續往前，我們就能知道原因了。",
+          "zh-CN": "继续往前，我们就能知道原因了。",
+          "ja": "先に進めば、理由もわかるはずだ。",
+          "ko": "앞으로 가다보면 이유를 알 수 있을 거예요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e10m4_1_1_002",
+         "text": {
+          "en": "This isn't the best time to stop and think.",
+          "zh-TW": "現在不是停下來思索原因的時候。",
+          "zh-CN": "眼下不是停下来思索原因的时候。",
+          "ja": "今は立ち止まって考えている場合じゃない。",
+          "ko": "지금은 제자리에서 이유를 생각할 때가 아니에요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e10m4_1_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "True. Let's try to get closer to the rift.",
+        "zh-TW": "嗯，我們先儘量靠近裂隙吧。",
+        "zh-CN": "嗯，我们先尽量靠近裂隙吧。",
+        "ja": "ええ、まずは裂け目に近づかねばなりませんね。",
+        "ko": "그렇네요... 일단 균열 쪽으로 최대한 접근하죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e10m4_12",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m4_12_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Just as I expected. Æther energy has changed this place. The area within the scroll is in chaos.",
+        "zh-TW": "和我預計的一樣，因為超域能量的影響，畫卷內的場景也變得混亂了。",
+        "zh-CN": "和我预计的一样，因为超域能量的影响，画卷内的场景也变得混乱了。",
+        "ja": "予測通りです。超域エネルギーの影響を受け、絵巻の内部も混沌とし――",
+        "ko": "예상대로예요. 초자연 에너지의 영향으로 그림 내부의 장소들이 혼란스럽게 변했어요."
+       }
+      },
+      {
+       "key": "dlg_e10m4_12_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Familiar ... yet completely transformed...",
+        "zh-TW": "似曾相識……卻也面目全非……",
+        "zh-CN": "似曾相识……却也面目全非……",
+        "ja": "知っているようで……まるで知らないような……",
+        "ko": "익숙하면서도... 낯서네요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m4_12_1_001",
+         "text": {
+          "en": "Our path is blocked by these stones.",
+          "zh-TW": "我們的路被這些石塊擋住了。",
+          "zh-CN": "我们的路被这些石块挡住了。",
+          "ja": "道が塞がれている。",
+          "ko": "돌들이 길을 막고 있네요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e10m4_12_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The stones don't look like Science Station building materials. They look like ... Xiranite of the underground array.",
+        "zh-TW": "這些石塊並非科研站的建材，反而更像……地下陣列中的息壤。",
+        "zh-CN": "这些石块并非科考站的建材，反倒更像……地下阵列中的息壤。",
+        "ja": "これは、研究基地のものではございません。むしろ、地下陣の息壌に近しいものでしょう。",
+        "ko": "이 돌들은 연구 기지의 건축 재료로 사용된 자재라기 보다는... 지하 배열의 식양에 더 가까운 것 같아요."
+       }
+      },
+      {
+       "key": "dlg_e10m4_12_004",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The two spaces have blended within the scroll. This is my first time seeing it... But the Xiranite in here looks inert.",
+        "zh-TW": "這兩處場景相互融合地出現在畫卷裡，還是第一次碰到……不過，畫卷中的息壤似乎失去了能量。",
+        "zh-CN": "这两处场景相互融合地出现在画卷里，还是第一次碰见……不过，画卷中的息壤似乎失去了能量。",
+        "ja": "2つの景色が混ざり合うなど、初めてのこと……さらに、この息壌は力を失っているようです。",
+        "ko": "두 장소의 장면이 동시에 뒤섞여서 나타나다니, 이런 건 처음 봐요. 근데, 그림 속 식양이 에너지를 잃은 것 같아요."
+       }
+      },
+      {
+       "key": "dlg_e10m4_12_005",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "But if it's Xiranite, we can simply energize it and I'll be able to move them.",
+        "zh-TW": "但既然是息壤，只要能將能量導入其中，我就可以操縱它們移動。",
+        "zh-CN": "但既然是息壤，只要能将能量导入其中，我就可以操纵它们移动。",
+        "ja": "なれど、息壌は息壌。エネルギーを注ぎ込めば、動かせるでしょう。",
+        "ko": "그래도 본질은 식양이니까, 에너지를 주입하면 다시 움직일 수 있을 거예요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m4_12_2_001",
+         "text": {
+          "en": "Easy. I can do that.",
+          "zh-TW": "放心，我來。",
+          "zh-CN": "放心，我来。",
+          "ja": "任せて。やってみる。",
+          "ko": "걱정 말고, 저에게 맡기세요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e10m4_12_007",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Alright. I'm leaving it to you.",
+        "zh-TW": "嗯，交給你了。",
+        "zh-CN": "嗯，交给你了。",
+        "ja": "感謝いたします。",
+        "ko": "네, 부탁드릴게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e10m4_15",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m4_15_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "...Ten years ago. Multiple buildings at the Science Station were destroyed. This is the only monitoring station left.",
+        "zh-TW": "……十年前，科研站多數建築被毀，這裡是唯一保留下來的監測站。",
+        "zh-CN": "……十年前，科考站多数建筑被毁，这里是唯一保留下来的监测站。",
+        "ja": "……10年前、研究基地の大半は破壊され、ここが唯一残った観測所でございました。",
+        "ko": "...십 년 전, 연구 기지 대부분의 건물이 파괴됐어요. 여긴 유일하게 남은 관측소죠."
+       }
+      },
+      {
+       "key": "dlg_e10m4_15_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "When the SAR team arrived, they were positive about finding survivors.",
+        "zh-TW": "當時搜救人員來到這裡，還心存期待，以為會有人倖存。",
+        "zh-CN": "当时搜救人员来到这里，还心存期待，以为会有人幸存。",
+        "ja": "救助隊員は、生存者がいるかもしれないと一縷の望みを抱いておりましたが――",
+        "ko": "구조대원이 도착했을 때, 전 그런 희망을 품기도 했어요. 혹시 누군가 살아 있을지도 모른다고..."
+       }
+      },
+      {
+       "key": "dlg_e10m4_15_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "But the tragedy only revealed itself when they delved downwards. They learned that ... fortune had never paid a visit.",
+        "zh-TW": "直到大家繼續深入，見識到真正的慘狀，才知道……幸運從一開始，就未曾光顧。",
+        "zh-CN": "直到大家继续深入，见识到真正的惨状，才知道……幸运从一开始，就未曾光顾。",
+        "ja": "奥に進み、その惨状を目の当たりにするにつれ……「幸運」など初めから無かったのだと、理解したのです。",
+        "ko": "하지만 깊은 곳까지 들어가 진짜 참상을 보고 나서야 깨달았죠... 그런 행운은, 처음부터 존재하지 않았다는걸."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e10m4_18",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m4_18_001",
+       "text": {
+        "en": "A stack of documents that include a few signed letters of informed consent, letters of delegation, and a report for evaluating the risks of some experiment.",
+        "zh-TW": "一大疊文件，放著幾份簽署過的知情書與交接書，還有一份實驗風險的評估報告。",
+        "zh-CN": "一沓文件，放着几份签署过的知情书与交接书，还有一份实验风险的评估报告。",
+        "ja": "書類の束だ。署名済みの実験説明書と数通の業務引継書、それと実験リスクの評価報告書が含まれている。",
+        "ko": "서류 더미. 그 안에는 서명된 사전 고지서 몇 부와 인계서, 그리고 실험 위험 평가 보고서가 들어 있다."
+       }
+      },
+      {
+       "key": "dlg_e10m4_18_002",
+       "text": {
+        "en": "Zhuang Fangyi left some comments at the last page of the report.",
+        "zh-TW": "報告最後一頁有莊方宜的備註——",
+        "zh-CN": "报告最后一页有庄方宜的批注——",
+        "ja": "報告書の最後には、ゾアン・ファンイのメモが残されている――",
+        "ko": "보고서 마지막 페이지에는 장방이의 주석이 남겨져 있다."
+       }
+      },
+      {
+       "key": "dlg_e10m4_18_003",
+       "text": {
+        "en": "\"Two can look out for each other, yet both will bear the same risks.\"",
+        "zh-TW": "「兩人同去雖能相互照應，但危險也需兩人共同承擔。」",
+        "zh-CN": "“两人同去虽能相互照应，但危险也需两人共同承担。”",
+        "ja": "「2人ならば、互いに支え合うことができる。なれど、危険もまた2人で背負わねばならぬのです。」",
+        "ko": "'두 사람이 함께 가면 서로를 돌볼 수는 있겠지만, 위험 또한 함께 감당해야 해요.'"
+       }
+      },
+      {
+       "key": "dlg_e10m4_18_004",
+       "text": {
+        "en": "\"The Xiranite Nexus has been improved. I'll make sure that Wuling is safe.\"",
+        "zh-TW": "「樞壤儀已經改進，我會確保武陵安然無恙。」",
+        "zh-CN": "“枢壤仪已经改进，我会确保武陵安然无恙。”",
+        "ja": "「枢壌儀は改良を終えました。私一人で、武陵の安寧を守ります。」",
+        "ko": "'중추 식양 장치는 이미 개량되었고, 저는 무릉이 무사하도록 반드시 지켜 낼 거예요.'"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e10m4_19",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m4_19_001",
+       "text": {
+        "en": "A bamboo brew gourd, filled with the year's new tea of Wuling.",
+        "zh-TW": "竹露的瓶子，裡面新添了武陵今年的新茶。",
+        "zh-CN": "竹露的瓶子，里面新添了武陵今年的新茶。",
+        "ja": "竹露の瓶には、武陵で今年採れた新茶が新たに入れられている。",
+        "ko": "죽로 병 안에는 무릉의 올해 햇차가 담겨 있었다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e10m4_20",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m4_20_001",
+       "text": {
+        "en": "A thick compilation of scientific theses. Someone has flipped through it religiously. Detailed notes have been left at every page. The reader really got into the details.",
+        "zh-TW": "厚厚的論文冊，曾被頻繁翻閱，每一頁都留有詳細的筆記，看得出閱覽者十分用心。",
+        "zh-CN": "厚厚的论文册，曾被频繁翻阅，每一页都留有详细的笔记，看得出阅览者十分用心。",
+        "ja": "分厚い論文集だ。何度もめくられて至るところに折り目が付き、ページごとに細かく書き込みがされている。読み手の真剣さが伝わってくる。",
+        "ko": "두툼한 논문집입니다. 자주 넘겨 본 흔적이 있었고, 페이지마다 자세한 메모가 남아 있어 읽은 이가 얼마나 공들였는지 알 수 있습니다."
+       }
+      },
+      {
+       "key": "dlg_e10m4_20_002",
+       "text": {
+        "en": "There is also a bookmark with a chubby fowlbeast drawn on it.",
+        "zh-TW": "書頁中還夾著一枚書籤，上面畫了隻胖嘟嘟的羽獸。",
+        "zh-CN": "书页中还夹着一枚书签，上面绘了只胖乎乎的羽兽。",
+        "ja": "中にはしおりが挟まれており、丸々とした羽獣が描かれている。",
+        "ko": "책장 사이에는 책갈피 한 장도 끼워져 있는데, 통통한 파울비스트 한 마리가 그려져 있습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e10m4_22",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m4_22_001",
+       "text": {
+        "en": "An application for the usage of Xiranite Nexus.",
+        "zh-TW": "一份有關樞壤儀的請示報告。",
+        "zh-CN": "一份有关枢壤仪的请示报告。",
+        "ja": "枢壌儀に関する伺い書だ。",
+        "ko": "중추 식양 장치와 관련된 요청 보고서 한 부."
+       }
+      },
+      {
+       "key": "dlg_e10m4_22_002",
+       "text": {
+        "en": "The underground rift beneath Wuling City is expanding. Given the nature of its location, various rift-sealing measures have been deemed less than ideal as the consequences might be severe.",
+        "zh-TW": "武陵城地下的裂隙正在擴張，因位置特殊，種種應對方案均不理想，可能造成嚴重後果。",
+        "zh-CN": "武陵城地下的裂隙正在扩张，因位置特殊，种种应对方案均不理想，可能造成严重后果。",
+        "ja": "「武陵城の地下にある裂け目が広がっておりますが、位置の特殊性等の原因により、いずれの対応策も有効とは言い難い状況です。このままでは、最悪の事態を招く恐れがあります。」",
+        "ko": "무릉성 지하의 균열은 지금도 확장되고 있으며, 그 위치가 워낙 특수한 탓에 어떤 대응책도 만족스럽지 못해 심각한 결과를 초래할 가능성이 있었다."
+       }
+      },
+      {
+       "key": "dlg_e10m4_22_003",
+       "text": {
+        "en": "The Tianshi has finally decided to use the Xiranite Nexus to seal the rift. But the user of the Xiranite Nexus must be in close proximity to the rift. Risk levels are exceptionally high.",
+        "zh-TW": "最終，天師們只能決定取出樞壤儀強行關閉裂隙。可是操作樞壤儀需使用者靠近裂隙，異常危險。",
+        "zh-CN": "最终，天师们只能决定取出枢壤仪强行关闭裂隙。可操作枢壤仪需使用者靠近裂隙，异常危险。",
+        "ja": "「最終結論として、天師たちは枢壌儀を取り出して強引に裂け目を閉じるという決断をしました。しかし枢壌儀の操作の際、使用者が裂け目に可能な限り接近する必要があり、極めて危険性が高いです。」",
+        "ko": "결국 천사들은 중추 식양 장치를 꺼내 균열을 강제로 봉쇄하는 수밖에 없다고 판단했다. 그러나 중추 식양 장치를 조작하려면 사용자가 균열 가까이 접근해야 했고, 그건 매우 위험했다."
+       }
+      },
+      {
+       "key": "dlg_e10m4_22_004",
+       "text": {
+        "en": "Despite knowing the dangers involved, many Tianshi still volunteered. The candidates have yet to be finalized.",
+        "zh-TW": "知曉此事後，雖有許多天師自告奮勇，但前往人選至今未確定。",
+        "zh-CN": "知晓此事后，虽有许多天师自告奋勇，但前往人选至今未确定。",
+        "ja": "「本件を知った多くの天師が志願しましたが、いまだに担当者は決定していません。」",
+        "ko": "이 사실이 알려진 뒤, 많은 천사가 자원했지만 파견 인원은 지금까지도 확정되지 못한 상태였다."
+       }
+      },
+      {
+       "key": "dlg_e10m4_22_005",
+       "text": {
+        "en": "To that, Zhuang Fangyi has left a simple comment.",
+        "zh-TW": "莊方宜只留下簡單批示——",
+        "zh-CN": "庄方宜只留下简单批示——",
+        "ja": "ゾアン・ファンイは簡潔に回答を書き残した――",
+        "ko": "이에 대해 장방이는 짧은 지시만을 남겼다..."
+       }
+      },
+      {
+       "key": "dlg_e10m4_22_006",
+       "text": {
+        "en": "\"I'll go.\"",
+        "zh-TW": "「我去。」",
+        "zh-CN": "“我去。”",
+        "ja": "「私が参ります。」",
+        "ko": "'제가 가겠습니다.'"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e10m4_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_9_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "My seniors ... I made it...",
+        "zh-TW": "前輩們……要我做的，我都做到了……",
+        "zh-CN": "前辈们……要我做的，我都做到了……",
+        "ja": "先輩方……やるべきことを、果たしました……",
+        "ko": "선배님들이 부탁하신 건... 전부 해냈어요..."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e10m4_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_10_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "All these years ... I didn't fail you...",
+        "zh-TW": "這些年……沒有辜負大家的託付……",
+        "zh-CN": "这些年……没有辜负大家的托付……",
+        "ja": "この10年、皆に託された願いを零すことなく……",
+        "ko": "지난 세월 동안... 단 한 번도 잊은 적이 없죠..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e10m4_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_13_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I have to carry their dreams... How could I simply ... stop right here?",
+        "zh-TW": "背負著大家的期望……怎麼能在這裡……就停下。",
+        "zh-CN": "背负着大家的期望……怎么能在这里……就停下。",
+        "ja": "皆の期待を背負っていながら……此処で止まるなど、有り得ぬこと。",
+        "ko": "모두의 기대를 짊어지고... 이렇게 멈출 순 없어요."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e10m4_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_14_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I must see it... The future that everyone is willing to sacrifice everything for.",
+        "zh-TW": "我還要去看……去看看那個大家願意付出一切的未來。",
+        "zh-CN": "我还要去看……去看看那个大家愿意付出一切的未来。",
+        "ja": "皆がすべてを捧げて望んだ未来を――見届けなければなりません。",
+        "ko": "전 확인해야 돼요... 모두가 바라던 그 미래가 펼쳐지는걸...!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_17_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "This is my path, and I will not allow anything to stop me...",
+        "zh-TW": "這條路上，我絕不允許，有任何阻礙……",
+        "zh-CN": "这条路上，我决不允许，有任何阻碍……",
+        "ja": "道を阻むものを、許すことはございません。",
+        "ko": "이 길에서 그 무엇도 제 앞을 막게 두지 않겠어요..."
+       }
+      },
+      {
+       "key": "radio_e10m4_17_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Especially not this ... puny rift!",
+        "zh-TW": "更何況是一道……小小的裂隙！",
+        "zh-CN": "更何况是一道……小小的裂隙！",
+        "ja": "まして、これしきの取るに足らぬ裂け目など！",
+        "ko": "그게 고작 균열 따위라면 더더욱!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e10m4_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_18_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "This shield can counter the Æther energy up ahead.",
+        "zh-TW": "這防護罩可與前方的超域能量對抗。",
+        "zh-CN": "这防护罩可与前方的超域能量对抗。",
+        "ja": "この防護アーツは、前方の超域エネルギーを防ぎます。",
+        "ko": "이 보호막으로 전방의 초자연 에너지에 대항할 수 있어요."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e10m4_19",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_19_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Try to stay behind the shield.",
+        "zh-TW": "盡可能躲在防護罩後。",
+        "zh-CN": "尽可能躲在防护罩后。",
+        "ja": "可能な限り、防護アーツに身を隠してください。",
+        "ko": "최대한 보호막 뒤에 숨으세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_23",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_23_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Begone!",
+        "zh-TW": "落！",
+        "zh-CN": "落！",
+        "ja": "落ちよ！",
+        "ko": "떨어져라!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_25",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_25_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, don't stray too far.",
+        "zh-TW": "管理員，別走太遠。",
+        "zh-CN": "管理员，别走太远。",
+        "ja": "あまり遠くへ行かぬよう、お願いいたします。",
+        "ko": "관리자님, 너무 멀리 가지 마세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_29",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_29_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I can take it...",
+        "zh-TW": "我還撐得住……",
+        "zh-CN": "我还撑得住……",
+        "ja": "まだ戦えます……",
+        "ko": "아직 버틸 수 있어요..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_30",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_30_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The shield is damaged... We must be careful.",
+        "zh-TW": "防護罩受損了……我們得加倍小心。",
+        "zh-CN": "防护罩受损了……我们得加倍小心。",
+        "ja": "防護アーツが損傷しました……警戒が必要です。",
+        "ko": "보호막이 손상됐어요... 좀 더 조심하면서 나아가죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_36",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_36_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The lab...",
+        "zh-TW": "實驗室……",
+        "zh-CN": "实验室……",
+        "ja": "実験センター……",
+        "ko": "실험실..."
+       }
+      },
+      {
+       "key": "radio_e10m4_36_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "What should I expect...? Which memory fragment will I see this time?",
+        "zh-TW": "不知道這次碰到的……又會是哪一段回憶。",
+        "zh-CN": "不知道这次碰到的……又会是哪一段回忆。",
+        "ja": "此度は――どの記憶に触れるのでしょうか。",
+        "ko": "이번엔 뭘 만나게 될지... 어떤 기억이 나타날지 모르겠네요..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_37",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_37_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Is that the start of the drawing you mentioned?",
+        "zh-TW": "這就是你說的落筆之處？",
+        "zh-CN": "这就是你说的落笔之处？",
+        "ja": "ここが、「筆の止まる先」？",
+        "ko": "여기가 먹이 시작된 곳인가요?"
+       }
+      },
+      {
+       "key": "radio_e10m4_37_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Yes. Where the drawing starts, changes give birth to opportunities.",
+        "zh-TW": "正是，落筆生變，有變化才有機遇。",
+        "zh-CN": "正是，落笔生变，有变化才有机遇。",
+        "ja": "ええ。筆が止まれば変化が生まれ、変化こそ好機――",
+        "ko": "네. 모든 변화는 먹이 시작된 곳에서부터 시작되고, 그 변화 속에서 새로운 가능성이 열리죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_39",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_39_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I see the portal. It's at the bottom of the column.",
+        "zh-TW": "我看到通道了，就在柱子底部。",
+        "zh-CN": "我看到通道了，就在柱子底部。",
+        "ja": "通路が見えました。柱の台座部分です。",
+        "ko": "통로가 보여요, 기둥 아래예요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_40",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_40_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "We've arrived.",
+        "zh-TW": "我們到了。",
+        "zh-CN": "我们到了。",
+        "ja": "到着です。",
+        "ko": "도착했어요."
+       }
+      },
+      {
+       "key": "radio_e10m4_40_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "They're...",
+        "zh-TW": "那是……",
+        "zh-CN": "那是……",
+        "ja": "あれは……",
+        "ko": "저건..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e10m4_41",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_41_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "If my guess is right, this should lead to the meeting room.",
+        "zh-TW": "如果沒猜錯，這裡應該是通往……會議室的路？",
+        "zh-CN": "如果没猜错，这里应该是通往……会议室的路？",
+        "ja": "推測が正しければ、ここは会議室へ通じる道……",
+        "ko": "아마 이쪽 길은... 회의실로 가는 길 같아요."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e10m4_67",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_67_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "We need to eliminate the Blight before we can move the Xiranite blocks.",
+        "zh-TW": "得消除侵蝕，息壤塊才能移動。",
+        "zh-CN": "得消除侵蚀，息壤块才能移动。",
+        "ja": "息壌ブロックを動かすならば、侵蝕を消さねばなりません。",
+        "ko": "침식을 제거해야 식양 덩어리를 이동시킬 수 있어요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_42",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_42_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Hmm. I know this filing room. It's on the way to the meeting room.",
+        "zh-TW": "是了，我記得這間檔案室，就在去會議室的路上。",
+        "zh-CN": "是了，我记得这间档案室，就在去会议室的路上。",
+        "ja": "間違いございません。この資料室は、会議室に向かう道にあったのです。",
+        "ko": "맞는 것 같네요, 제 기억이 맞다면 회의실로 가는 길에 자료실이 있었거든요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_43",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_43_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Looks like we'll have to take an \"unconventional\" route to the meeting room.",
+        "zh-TW": "看來這次去會議室，要走些「不尋常」的路了。",
+        "zh-CN": "看来这次去会议室，要走些“不寻常”的路了。",
+        "ja": "今回は、「通常とは異なる」道を往く必要がありそうですね。",
+        "ko": "이번엔 회의실로 가려면... 꽤 '특이한' 길로 가야 할 것 같네요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_44",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_44_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Let's head down the elevator shaft, Endmin.",
+        "zh-TW": "順著電梯井往前走吧，管理員。",
+        "zh-CN": "顺着电梯井往前走吧，管理员。",
+        "ja": "ここを進みましょう。",
+        "ko": "엘리베이터 통로를 따라가죠, 관리자님."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_45",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_45_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "We're at the meeting room.",
+        "zh-TW": "我們到會議室了。",
+        "zh-CN": "我们到会议室了。",
+        "ja": "ここが会議室です……",
+        "ko": "회의실에 도착했어요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e10m4_47",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_47_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The data room... The SAR team used it as a resting stop.",
+        "zh-TW": "資料室……記得當時被當作救援人員的休息室了。",
+        "zh-CN": "资料室……记得当时被当作救援人员的休息室了。",
+        "ja": "資料室……当時、救助隊員の休憩所として使用されていました。",
+        "ko": "자료실... 그땐 구조대원의 휴게실로 썼었죠."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e10m4_48",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_48_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, the path to the monitoring station is upstairs.",
+        "zh-TW": "管理員，樓上就是進入監測站的路。",
+        "zh-CN": "管理员，楼上就是进入监测站的路。",
+        "ja": "この先が、観測所に繋がる通路です。",
+        "ko": "관리자님, 위층이 바로 관측소로 가는 길이에요."
+       }
+      },
+      {
+       "key": "radio_e10m4_48_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "We must don proper Blight protection to enter the monitoring station, and get through three authentication doors.",
+        "zh-TW": "當時進入監測站前，不僅要做好防侵蝕措施，還要通過三道防護門的驗證。",
+        "zh-CN": "当时进入监测站前，不仅要做好防侵蚀防护，还得通过三道防护门的验证。",
+        "ja": "当時、観測所に入る際は、侵蝕防護服を着用した上で、三重の防護扉の認証を通過する必要がございました。",
+        "ko": "예전엔 관측소에 들어가려면 침식 방호 장비를 갖추고, 방호문을 지나며 세 단계의 엄격한 인증을 통과해야 했죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_49",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_49_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, I can send you up there with Xiranite.",
+        "zh-TW": "管理員，我可以用息壤送你上去。",
+        "zh-CN": "管理员，我可以用息壤送你上去。",
+        "ja": "息壌の力で、上へお連れいたします。",
+        "ko": "관리자님, 제가 식양으로 올려보내 드릴게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_50",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_50_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Do you still get dizzy from this inversion?",
+        "zh-TW": "現在掉轉方向還會暈嗎？",
+        "zh-CN": "现在掉转方向还会晕吗？",
+        "ja": "目眩は、大丈夫でしょうか？",
+        "ko": "지금도 어지러우신가요?"
+       }
+      },
+      {
+       "key": "radio_e10m4_50_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Already got used to it.",
+        "zh-TW": "已經習慣了。",
+        "zh-CN": "已经习惯了。",
+        "ja": "もう慣れたよ。",
+        "ko": "이젠 익숙해진 것 같아요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_51",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_51_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "There's Xiranite over there. I can send you up.",
+        "zh-TW": "那邊有息壤，我可以送你上去。",
+        "zh-CN": "那边有息壤，我可以送你上去。",
+        "ja": "息壌で、上に向かえます。",
+        "ko": "저기 식양이 있네요. 제가 위쪽으로 보내드릴게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_52",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_52_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Blight eliminated. Let's keep going.",
+        "zh-TW": "侵蝕消除了，我們繼續吧。",
+        "zh-CN": "侵蚀消除了，我们继续吧。",
+        "ja": "侵蝕の除去は完了です。進みましょう。",
+        "ko": "침식이 사라졌어요, 계속 이동하죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_53",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_53_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "This is the safety door that we just passed through.",
+        "zh-TW": "這是我們來時穿過的防護門。",
+        "zh-CN": "这是我们来时穿过的防护门。",
+        "ja": "先程通過した、防護扉ですね……",
+        "ko": "이건 저희가 들어올 때 지났던 방호문이네요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_54",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_54_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "We're much faster this time.",
+        "zh-TW": "這次快多了。",
+        "zh-CN": "这次快多了。",
+        "ja": "今回は早かったね。",
+        "ko": "이번엔 훨씬 빠르네요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_55",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_55_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Do we just ... leave \"her\" in this place?",
+        "zh-TW": "我們……就這樣把「她」留在這裡嗎？",
+        "zh-CN": "我们……就这样把“她”留在这里吗？",
+        "ja": "このまま……「彼女」を置いていっていいの？",
+        "ko": "저렇게... 그냥 놔두고 가도 되나요?"
+       }
+      },
+      {
+       "key": "radio_e10m4_55_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "It's alright, Endmin. Some pain ... is destined to be left in the past.",
+        "zh-TW": "管理員，沒關係的。有些痛苦……注定只能留在過去。",
+        "zh-CN": "管理员，没关系的。有些痛苦……注定只能留在过去。",
+        "ja": "良いのです。過去の痛みは……過去に留まるもの。",
+        "ko": "괜찮아요, 어떤 고통은... 과거에 머물러야 하기도 하거든요."
+       }
+      },
+      {
+       "key": "radio_e10m4_55_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "There's no need to turn back. I've decided to move along ... carrying their unfulfilled dreams.",
+        "zh-TW": "不必回頭，因為我選擇帶去未來的……是大家未竟的夢想。",
+        "zh-CN": "不必回头，因为我选择带去未来的……是大家未竟的梦想。",
+        "ja": "振り返る必要はございません。私が未来に携えるのは、皆の夢なのですから。",
+        "ko": "뒤돌아볼 필요 없어요. 제가 미래로 가져가겠다고 선택한 건, 우리가 이루지 못한 꿈이니까요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_56",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_56_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, the way out has been illustrated by the Proxy. The butterfly shall take us to the start of the drawing.",
+        "zh-TW": "管理員，離開這裡的指示，代理人早已繪出。蝴蝶會帶我們到落筆之處。",
+        "zh-CN": "管理员，离开这里的指示，代理人早已绘出。蝴蝶会带我们到落笔之处。",
+        "ja": "道は代理人が描いてくれます。筆の止まる先へと、蝶が導いてくれるでしょう。",
+        "ko": "관리자님, 여기서 나가는 길은 대리인이 인도해 줄 거예요. 나비가 저희를 먹이 시작된 곳으로 인도해 주겠죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_58",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_58_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The butterfly is going downstairs?",
+        "zh-TW": "蝴蝶往樓下飛了？",
+        "zh-CN": "蝴蝶往楼下去了？",
+        "ja": "蝶が下へ？",
+        "ko": "나비가 아래로 내려간 건가요?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_61",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_61_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The hall is now clean of the Blight. We can proceed now.",
+        "zh-TW": "大廳裡的侵蝕已經消除，我們可以往前了。",
+        "zh-CN": "大厅里的侵蚀已经消除，我们可以往前去了。",
+        "ja": "此処の侵蝕も除去できましたね。これで先に進めます。",
+        "ko": "홀 내부를 잠식하던 침식도 제거됐으니, 계속 앞으로 가시죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_62",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_62_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, the Aggeloi will keep spawning around the rift.",
+        "zh-TW": "管理員，裂隙周圍會不斷產生天使。",
+        "zh-CN": "管理员，裂隙周围会不断产生天使。",
+        "ja": "裂け目の付近では、アンゲロスが増えて参ります。",
+        "ko": "관리자님, 균열 주변에 계속 아겔로스가 나타나고 있어요."
+       }
+      },
+      {
+       "key": "radio_e10m4_62_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I'm afraid a hard battle is waiting for us.",
+        "zh-TW": "接下來恐怕有一番苦戰。",
+        "zh-CN": "接下来恐怕有一番苦战。",
+        "ja": "この先、厳しい戦いとなるでしょう。",
+        "ko": "꽤 힘든 전투가 되겠네요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_64",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_64_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Let's keep moving.",
+        "zh-TW": "繼續往前吧。",
+        "zh-CN": "继续往前吧。",
+        "ja": "先へと進みましょう。",
+        "ko": "계속 앞으로 가죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_68",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_68_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "There's only a short distance to go.",
+        "zh-TW": "前面的路只剩一小半了。",
+        "zh-CN": "前面的路只剩一小半了。",
+        "ja": "道は、残り僅か。",
+        "ko": "이제 조금만 더 가면 돼요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m4_69",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m4_69_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "The energy ahead is getting stronger. Getting closer might be risky.",
+        "zh-TW": "前方能量越發強烈，就這樣靠近，恐怕會有危險。",
+        "zh-CN": "前方能量愈发强烈，就这么靠近，恐怕会有危险。",
+        "ja": "強いエネルギーを感じる……このまま近づくと、危ないかもしれない。",
+        "ko": "앞쪽의 에너지가 점점 강해지고 있어요. 이렇게 계속 가까이 다가가다간 위험할지도 몰라요."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e10m4_2",
+  "dlg_e10m4_3",
+  "dlg_e10m4_4",
+  "dlg_e10m4_5",
+  "dlg_e10m4_6",
+  "dlg_e10m4_8"
+ ],
+ "notPlayed": [
+  "dlg_e10m4_10",
+  "dlg_e10m4_21",
+  "dlg_e10m4_22copy"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e10m4.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e10m4d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e10m4"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

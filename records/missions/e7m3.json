@@ -1,0 +1,2820 @@
+{
+ "id": "e7m3",
+ "name": {
+  "en": "The Flow Splits Course",
+  "zh-TW": "分道揚鑣",
+  "zh-CN": "分道扬镳",
+  "ja": "別離の時",
+  "ko": "각자의 길"
+ },
+ "description": {
+  "en": "Reach the heart of Qingbo Stockade to uncover the truth of the Stockade uprising.",
+  "zh-TW": "向清波寨深處前進，調查清波寨動亂的真相。",
+  "zh-CN": "向清波寨深处前进，调查清波寨动乱的真相。",
+  "ja": "清波砦の奥へと進み、騒ぎの真相を調べよう。",
+  "ko": "청파채의 안쪽으로 들어가서 청파채 사건의 진상을 조사해야 한다."
+ },
+ "parts": [
+  "e7m3"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 7,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "The Long Feud",
+   "zh-TW": "鬩牆",
+   "zh-CN": "阋墙",
+   "ja": "永き因縁",
+   "ko": "내부 분열"
+  }
+ },
+ "prev": {
+  "id": "e7m2",
+  "name": {
+   "en": "Deep in the Mire",
+   "zh-TW": "深入迷局",
+   "zh-CN": "深入迷局",
+   "ja": "混迷、極める",
+   "ko": "뒤엉킨 심연"
+  }
+ },
+ "next": {
+  "id": "e7m4",
+  "name": {
+   "en": "Surging From a Withered Spring",
+   "zh-TW": "舊泉涸處新潮生",
+   "zh-CN": "旧泉涸处新潮生",
+   "ja": "泉涸れて潮生ず",
+   "ko": "고갈된 터전의 새로운 물결"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e7m3_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go further into Qingbo Stockade",
+     "zh-TW": "繼續深入清波寨",
+     "zh-CN": "继续深入清波寨",
+     "ja": "清波砦をさらに進む",
+     "ko": "청파채의 안쪽으로 계속 들어가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Open sluice gate to adjust the water level",
+     "zh-TW": "打開排水閘調整水位",
+     "zh-CN": "打开排水闸调整水位",
+     "ja": "排水レバーで水位を調整する",
+     "ko": "배수문을 열어서 수위를 조절하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go further into Qingbo Stockade",
+     "zh-TW": "繼續深入清波寨",
+     "zh-CN": "继续深入清波寨",
+     "ja": "清波砦をさらに進む",
+     "ko": "청파채의 안쪽으로 계속 들어가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#34",
+    "e7m3_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Rotate the bridge to create a path",
+     "zh-TW": "旋轉橋梁，搭建通路",
+     "zh-CN": "旋转桥梁，搭建通路",
+     "ja": "橋を回転させて通路を繋ぐ",
+     "ko": "다리를 회전시켜 통로를 만들기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#3",
+    "e7m3_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Go deeper into Qingbo Stockade and find Tangtang",
+     "zh-TW": "深入清波寨，尋找湯湯",
+     "zh-CN": "深入清波寨，寻找汤汤",
+     "ja": "清波砦の奥へ進んでタンタンを捜す",
+     "ko": "청파채의 안쪽으로 들어가서 탕탕을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Lower the bridge",
+     "zh-TW": "降下橋梁",
+     "zh-CN": "降下桥梁",
+     "ja": "橋を降ろす",
+     "ko": "다리를 내리기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Go further into Qingbo Stockade",
+     "zh-TW": "深入清波寨",
+     "zh-CN": "深入清波寨",
+     "ja": "清波砦を奥へと進む",
+     "ko": "청파채의 안쪽으로 들어가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition",
+      "script chain"
+     ],
+     "items": [
+      {
+       "id": "radio_e7m3_2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e7m3_2_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "There are a lot of them!",
+          "zh-TW": "人還真不少！",
+          "zh-CN": "人还真不少！",
+          "ja": "多いなあ……！",
+          "ko": "왜 이렇게 많지?!"
+         }
+        },
+        {
+         "key": "radio_e7m3_2_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Watch out! These ones are tougher!",
+          "zh-TW": "這些傢伙比之前的厲害，小心！",
+          "zh-CN": "这些家伙比之前的厉害，小心！",
+          "ja": "さっきのより強いよ！　気を付けて！",
+          "ko": "아까 봤던 사람들보다 훨씬 더 강한데? 조심해!"
+         }
+        }
+       ]
+      },
+      {
+       "id": "radio_e7m3_1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e7m3_1_001",
+         "speaker": {
+          "en": "Mad Stockade Resident{Pebble}",
+          "zh-TW": "癲狂的寨民{石子}",
+          "zh-CN": "癫狂的寨民{石子}",
+          "ja": "狂気じみている砦の住民{シーズ}",
+          "ko": "광기의 청파채 주민 {석자}"
+         },
+         "text": {
+          "en": "Hmph, coward... You actually got some skills...",
+          "zh-TW": "呃啊！呵，你這個懦夫……還有點本事……",
+          "zh-CN": "呃啊！呵，你这个懦夫……还有点本事……",
+          "ja": "ぐあっ！　くっ、負け犬のくせに……少しはやるな……",
+          "ko": "으아악! 으윽, 겁쟁이인 줄 알았는데... 그래도 실력은 좀 있네..."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e7m3_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the enemies",
+     "zh-TW": "擊敗敵人",
+     "zh-CN": "击败敌人",
+     "ja": "敵を倒す",
+     "ko": "적을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#10",
+    "e7m3_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Find Tangtang",
+     "zh-TW": "尋找湯湯",
+     "zh-CN": "寻找汤汤",
+     "ja": "タンタンを捜す",
+     "ko": "탕탕을 찾기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map",
+      "script chain"
+     ],
+     "items": [
+      {
+       "id": "dlg_e7m3_2",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e7m3_2_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Is everyone alright?",
+          "zh-TW": "各位……都沒事吧？",
+          "zh-CN": "各位……都没事吧？",
+          "ja": "皆……大丈夫ですか？",
+          "ko": "다들... 괜찮아?"
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_016",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I'm okay. Hmph, they're actually pretty good at fighting. I thought Tangtang and Mi Fu were the only great warriors round here.",
+          "zh-TW": "這些傢伙的身手，真不賴，我還以為湯湯和弭弗姐算是特例。",
+          "zh-CN": "这些家伙的身手，真不算赖，我还以为汤汤和弭弗姐算是特例。",
+          "ja": "てかさ、結構やるじゃん！　タンタンとミフさん、特別なのかなって思ってたよ。",
+          "ko": "이 사람들 몸놀림이 제법인걸? 탕탕이랑 미브 언니만 특별한 줄 알았는데."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_017",
+         "speaker": {
+          "en": "Calm Stockade Resident",
+          "zh-TW": "穩健的寨民",
+          "zh-CN": "稳健的寨民",
+          "ja": "落ち着いている砦の住民",
+          "ko": "침착한 청파채 주민"
+         },
+         "text": {
+          "en": "Ugh... Ssss —! It's all about survival. Our fighting skills have been passed down for generations. They could hold their own.",
+          "zh-TW": "呃……嘶——這都是為了活命，口耳相傳的把式，差不到哪裡去。",
+          "zh-CN": "呃……嘶——这都是为了活命，口口相传的把式，差不到哪里去。",
+          "ja": "うっ……くっ……生きるために受け継がれてきた技です……馬鹿にしないでくださいよ……",
+          "ko": "으윽... 쓰읍... 다들 살아남기 위해서 조금씩 배우고 익혀뒀으니까, 몸 지킬 정도는 되지."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_018",
+         "speaker": {
+          "en": "Calm Stockade Resident",
+          "zh-TW": "穩健的寨民",
+          "zh-CN": "稳健的寨民",
+          "ja": "落ち着いている砦の住民",
+          "ko": "침착한 청파채 주민"
+         },
+         "text": {
+          "en": "So what about my fool of a baby brother...?",
+          "zh-TW": "我那個傻兄弟……",
+          "zh-CN": "我那个傻兄弟……",
+          "ja": "あのバカ、どこに……",
+          "ko": "그, 내 바보 같은 동생은..."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_019",
+         "speaker": {
+          "en": "Mi Fu",
+          "zh-TW": "弭弗",
+          "zh-CN": "弭弗",
+          "ja": "ミ・フ",
+          "ko": "미브"
+         },
+         "text": {
+          "en": "...No idea. Maybe he sneaked away during the chaos.",
+          "zh-TW": "……不知道。也許趁亂溜走了。",
+          "zh-CN": "……不知道。也许趁乱溜走了。",
+          "ja": "知らん。逃げ出したんだろうよ。",
+          "ko": "...글쎄다, 어쩌면 혼란을 틈타 도망쳤을지도 모르지."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_020",
+         "speaker": {
+          "en": "Calm Stockade Resident",
+          "zh-TW": "穩健的寨民",
+          "zh-CN": "稳健的寨民",
+          "ja": "落ち着いている砦の住民",
+          "ko": "침착한 청파채 주민"
+         },
+         "text": {
+          "en": "Ugh... I should go... He must be found.",
+          "zh-TW": "……唉，我去找他……還是得去找他。",
+          "zh-CN": "……唉，我去找他……还是得去找他。",
+          "ja": "……捜しに行くか……ええ、そうするしか……",
+          "ko": "...하아, 녀석을 찾으러 가봐야겠어. 꼭... 찾아야 해."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_021",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "...Grrrr! Sheesh! This is so frustrating! What is Nefarith planning to do to Qingbo Stockade?",
+          "zh-TW": "……啊啊！煩死了！那個聶菲斯，她到底想把清波寨怎麼樣啊？！",
+          "zh-CN": "……啊啊！憋屈死了！那个聂菲斯，她到底想把清波寨怎么样啊？！",
+          "ja": "ほんと、ネファリス……清波砦のことさ、どうするつもりなんだろ……！",
+          "ko": "...아아! 답답해 죽겠어! 네파리스는 도대체 청파채를 어떻게 만들려는 거야?!"
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_022",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "She is manipulating hate ... and turning this place into a permanent thorn in Wuling's side... We must find Tangtang.",
+          "zh-TW": "利用仇恨，把這裡變成武陵城躲不開的一根刺……無論如何，必須馬上救出湯湯。",
+          "zh-CN": "利用仇恨，把这儿变成武陵城躲不开的一根刺……无论如何，必须马上救出汤汤。",
+          "ja": "憎しみを煽り、武陵城を刺す剣として使おうとしている……まずはタンタンを捜さないと……",
+          "ko": "사람들의 증오를 이용해서 이곳을 무릉성을 향해 꽂히는 칼날로 만들려는 거야... 최대한 빨리 탕탕을 구해야 해."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_023",
+         "speaker": {
+          "en": "Mi Fu",
+          "zh-TW": "弭弗",
+          "zh-CN": "弭弗",
+          "ja": "ミ・フ",
+          "ko": "미브"
+         },
+         "text": {
+          "en": "Judging from that mob we just fought, I believe most of the Stockade traitors have gathered nearby.",
+          "zh-TW": "而且看剛才的形勢，叛徒們都聚在了這附近。",
+          "zh-CN": "而且看刚才的阵势，叛徒们都聚在了这附近。",
+          "ja": "……どうも、裏切り者はこの辺りで群れているようだな。",
+          "ko": "아까 상황을 봤을 땐, 배신자들이 다 여기 모여 있는 것 같더군."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_024",
+         "speaker": {
+          "en": "Mi Fu",
+          "zh-TW": "弭弗",
+          "zh-CN": "弭弗",
+          "ja": "ミ・フ",
+          "ko": "미브"
+         },
+         "text": {
+          "en": "That's why areas outside the Stockade have been so quiet... These traitors must be planning something up ahead.",
+          "zh-TW": "難怪清波寨周邊這麼安靜……他們一定在前方密謀著什麼。",
+          "zh-CN": "难怪清波寨外围这么安静……他们一定在前方密谋着什么。",
+          "ja": "清波砦の外は随分と静かだった……この先で、何を企んでいるか。",
+          "ko": "청파채 외곽이 그렇게 조용한 이유가 있었어... 분명 저 앞에서 뭔가를 꾸미고 있는 거야."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e7m3_2_2_001",
+           "text": {
+            "en": "In any case, it is time to press our advance.",
+            "zh-TW": "總之，可以繼續前進了。",
+            "zh-CN": "总之，可以继续前进了。",
+            "ja": "とにかく、先に行くしかない。",
+            "ko": "어쨌든 계속 앞으로 갈 수 있게 됐네요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e7m3_2_025",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Yes, but we don't know how many enemies we'll be facing next...",
+          "zh-TW": "嗯，只是不知道前方的路上還會有多少敵人……",
+          "zh-CN": "嗯，只是不知道前方的路上还会有多少敌人……",
+          "ja": "ええ……けれど、状況がどうなっているか……",
+          "ko": "응, 하지만 앞쪽에 적이 얼마나 더 있을지..."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_006",
+         "speaker": {
+          "en": "Waterbell",
+          "zh-TW": "水鈴",
+          "zh-CN": "水铃",
+          "ja": "スイリン",
+          "ko": "수영"
+         },
+         "text": {
+          "en": "Is it ... all over?",
+          "zh-TW": "……都、都結束了嗎？",
+          "zh-CN": "……都、都结束了吗？",
+          "ja": "……お、終わった？",
+          "ko": "...다, 다 끝난 거지?"
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_007",
+         "speaker": {
+          "en": "Mi Fu",
+          "zh-TW": "弭弗",
+          "zh-CN": "弭弗",
+          "ja": "ミ・フ",
+          "ko": "미브"
+         },
+         "text": {
+          "en": "Waterbell? Weren't you trying to find Ruan Yi?",
+          "zh-TW": "水鈴？你不是去找阮一了嗎？",
+          "zh-CN": "水铃？你不是去找阮一了吗？",
+          "ja": "スイリン……ルアン・イーはどうした？",
+          "ko": "수영? 원일을 찾으러 간 거 아니었나?"
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_008",
+         "speaker": {
+          "en": "Waterbell",
+          "zh-TW": "水鈴",
+          "zh-CN": "水铃",
+          "ja": "スイリン",
+          "ko": "수영"
+         },
+         "text": {
+          "en": "Brother Ruan should be up ahead...",
+          "zh-TW": "……阮一哥，應該，就在前面。",
+          "zh-CN": "……阮一哥，应该，就在前面。",
+          "ja": "……ルアン兄様はたぶん、この先にいるはず。",
+          "ko": "...오라버니는 아마 이 앞쪽에 있을 거야."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_009",
+         "speaker": {
+          "en": "Waterbell",
+          "zh-TW": "水鈴",
+          "zh-CN": "水铃",
+          "ja": "スイリン",
+          "ko": "수영"
+         },
+         "text": {
+          "en": "But they also posted stronger guards. I was worried about not getting past them when you started a battle here.",
+          "zh-TW": "前面的看守越來越嚴密，我還在煩惱過不去，你們就殺出來了。",
+          "zh-CN": "前面的看守越来越严密，我正愁过不去，你们就杀出来了。",
+          "ja": "でも、見張りがかなり厳しくなってて……どうしようって思ってたら、あんたたちが出てきたの。",
+          "ko": "경비가 너무 삼엄해서 못 지나가고 있었는데... 마침 너희가 온 거고."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_026",
+         "speaker": {
+          "en": "Mi Fu",
+          "zh-TW": "弭弗",
+          "zh-CN": "弭弗",
+          "ja": "ミ・フ",
+          "ko": "미브"
+         },
+         "text": {
+          "en": "Since there are enemies up ahead, this path must be the right one.",
+          "zh-TW": "有敵人，說明路是對的。",
+          "zh-CN": "有敌人，说明路是对的。",
+          "ja": "敵がいる。つまり、この道は正解だ。",
+          "ko": "경비라... 거의 다 왔나 보네."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_010",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "This also means that you won't get in on your own.",
+          "zh-TW": "如果是這樣，你不能再獨自深入了。",
+          "zh-CN": "如果是这样，你不能再独自深入了。",
+          "ja": "これ以上、1人で先に行かせるわけには……",
+          "ko": "그렇다는 건, 더 이상 수영 씨 혼자 들어가서는 안 된다는 뜻이기도 하죠."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_011",
+         "speaker": {
+          "en": "Waterbell",
+          "zh-TW": "水鈴",
+          "zh-CN": "水铃",
+          "ja": "スイリン",
+          "ko": "수영"
+         },
+         "text": {
+          "en": "...Yeah, that battle raised quite a commotion. Their reinforcements are probably on the way.",
+          "zh-TW": "……可是剛才打那一架動靜不小，我擔心更多援兵已經在路上了。",
+          "zh-CN": "……可是刚才打那一架动静不小，我担心更多援兵已经在路上了。",
+          "ja": "……さっき結構派手にやっちゃってたし、援軍がこっちに向かってるかもしれない。",
+          "ko": "...근데 방금 싸움 소리가 꽤 컸어, 어쩌면 추가 지원군이 오고 있을지도 몰라."
+         }
+        },
+        {
+         "key": "dlg_e7m3_2_012",
+         "speaker": {
+          "en": "Waterbell",
+          "zh-TW": "水鈴",
+          "zh-CN": "水铃",
+          "ja": "スイリン",
+          "ko": "수영"
+         },
+         "text": {
+          "en": "What about this... I'll lead the way and try to avoid alerting them. We'll first check on the Chief and then decide on our next move!",
+          "zh-TW": "不然這樣……我來帶路，儘量避開他們的注意，先去確認大當家的安危，然後再見機行事！",
+          "zh-CN": "这样……我来带路，尽量避开他们的注意，先去确认大当家的安危，然后再见机行事！",
+          "ja": "私、道案内するよ。なるべく目立たないルートを通って、まずはお頭を助ける。あとは状況次第で！",
+          "ko": "내가 길을 안내할게. 최대한 눈에 띄지 않게 이동해서 대당가를 먼저 구하고, 다시 상황을 봐서 움직이는 거야."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e7m3_2_3_001",
+           "text": {
+            "en": "Sounds like a plan. Let's do it.",
+            "zh-TW": "那就出發吧。",
+            "zh-CN": "那就出发吧。",
+            "ja": "じゃあ、出発しよう。",
+            "ko": "그럼 출발하죠."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e7m3_2_3_002",
+           "text": {
+            "en": "Gotta let the Chief take command ASAP.",
+            "zh-TW": "要請大當家快點出來主事了。",
+            "zh-CN": "得让大当家赶紧出来主事了。",
+            "ja": "早く大親分を助けて、ここを仕切ってもらわないと。",
+            "ko": "대당가가 빨리 나와야 상황을 정리할 수 있을 테니까요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e7m3_2_015",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Avoiding direct encounters will also keep the hostages safe... We'll follow your lead.",
+          "zh-TW": "避開正面衝突，也能確保人質的安全……麻煩你帶路了。",
+          "zh-CN": "避开正面冲突，也能保证人质的安全……麻烦你带路了。",
+          "ja": "正面衝突も避けられるし、人質の安全も確保できそうね……道案内、お願いするわ。",
+          "ko": "정면 충돌을 피할 수만 있다면, 인질들의 안전도 보장할 수 있겠죠... 잘 부탁드려요."
+         }
+        }
+       ]
+      },
+      {
+       "id": "radio_e7m3_3",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e7m3_3_001",
+         "speaker": {
+          "en": "Waterbell",
+          "zh-TW": "水鈴",
+          "zh-CN": "水铃",
+          "ja": "スイリン",
+          "ko": "수영"
+         },
+         "text": {
+          "en": "They locked the Chief up there.",
+          "zh-TW": "大當家就被關在那上面。",
+          "zh-CN": "大当家就被关在那上面。",
+          "ja": "お頭がいるのは、あそこの上だよ！",
+          "ko": "대당가는 저기 위쪽에 갇혀 있어."
+         }
+        },
+        {
+         "key": "radio_e7m3_3_004",
+         "speaker": {
+          "en": "Waterbell",
+          "zh-TW": "水鈴",
+          "zh-CN": "水铃",
+          "ja": "スイリン",
+          "ko": "수영"
+         },
+         "text": {
+          "en": "Wo gotta hurry!",
+          "zh-TW": "得快點！",
+          "zh-CN": "得快点！",
+          "ja": "急ごう！",
+          "ko": "서둘러야 돼!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e7m3_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Rescue Tangtang",
+     "zh-TW": "營救湯湯",
+     "zh-CN": "营救汤汤",
+     "ja": "タンタンを救い出す",
+     "ko": "탕탕을 구출하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#26"
+   ],
+   "objectives": [
+    {
+     "en": "Find Tangtang",
+     "zh-TW": "尋找湯湯",
+     "zh-CN": "寻找汤汤",
+     "ja": "タンタンを捜す",
+     "ko": "탕탕을 찾기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition",
+      "script chain"
+     ],
+     "items": [
+      {
+       "id": "radio_e7m3_6",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e7m3_6_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "They shouldn't be too far off.",
+          "zh-TW": "他們應該還沒走太遠。",
+          "zh-CN": "他们应该还没走太远。",
+          "ja": "まだ、そんな遠くまで行ってないはず！",
+          "ko": "아직 멀리 가진 못했을 거야."
+         }
+        },
+        {
+         "key": "radio_e7m3_6_003",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Then let's hurry! We should catch up to them with this trail.",
+          "zh-TW": "那速度快點，從這邊應該能追上他們。",
+          "zh-CN": "那速度快点，从这边应该能追上他们。",
+          "ja": "早く、こっちから回れば追いつけんだろ！",
+          "ko": "그럼 빨리 서두르자, 이쪽으로 가면 따라잡을 수 있을 거야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e7m3_q#27",
+    "e7m3_q#13",
+    "e7m3_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Catch up to Ardashir and Ruan Yi",
+     "zh-TW": "追上阿達希爾和阮一",
+     "zh-CN": "追上阿达希尔和阮一",
+     "ja": "アルダシルとルアン・イーを追いかける",
+     "ko": "아다시르와 원일을 쫓아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#28",
+    "e7m3_q#30"
+   ],
+   "objectives": [
+    {
+     "en": "Go further into Qingbo Stockade",
+     "zh-TW": "繼續深入清波寨",
+     "zh-CN": "继续深入清波寨",
+     "ja": "清波砦をさらに進む",
+     "ko": "청파채의 안쪽으로 계속 들어가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e7m3_14",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e7m3_14_001",
+         "speaker": {
+          "en": "Liu Han",
+          "zh-TW": "劉瀚",
+          "zh-CN": "刘瀚",
+          "ja": "リュウ・ハン",
+          "ko": "유한"
+         },
+         "text": {
+          "en": "You! Masked one! I see you are amongst those who can think for themselves!",
+          "zh-TW": "戴面具的，一看你就是有想法的人！",
+          "zh-CN": "戴面具的，一看你就是有想法的人！",
+          "ja": "おい、仮面野郎。一目でわかったぜ。お前は上に行く欲のある奴だってなあ……",
+          "ko": "거기 가면을 쓴 녀석, 딱 봐도 야심이 있어 보이는데!"
+         }
+        },
+        {
+         "key": "dlg_e7m3_14_002",
+         "speaker": {
+          "en": "Liu Han",
+          "zh-TW": "劉瀚",
+          "zh-CN": "刘瀚",
+          "ja": "リュウ・ハン",
+          "ko": "유한"
+         },
+         "text": {
+          "en": "Free your lord and master from this place, and I shall name thee... High Protector of Qingbo Stockade!",
+          "zh-TW": "現在幫老子出來，清波寨大護法就是你！",
+          "zh-CN": "现在帮老子出来，清波寨大护法就是你！",
+          "ja": "ここから出してくれよ。そうすりゃ、清波砦の「大護法」の座をくれてやる……！",
+          "ko": "지금 이몸을 꺼내주면 청파채 대호법의 자리를 너한테 주겠다!"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e7m3_14_1_001",
+           "text": {
+            "en": "......",
+            "zh-TW": "……",
+            "zh-CN": "……",
+            "ja": "……",
+            "ko": "......"
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e7m3_14_1_002",
+           "text": {
+            "en": "Who are you?",
+            "zh-TW": "你誰……",
+            "zh-CN": "你谁……",
+            "ja": "誰……？",
+            "ko": "누구시죠...?"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e7m3_14_003",
+         "speaker": {
+          "en": "Liu Han",
+          "zh-TW": "劉瀚",
+          "zh-CN": "刘瀚",
+          "ja": "リュウ・ハン",
+          "ko": "유한"
+         },
+         "text": {
+          "en": "Hark! Your lord speaketh! The ancestors have spoken to me in a dream! ONLY I can end the troubles of the Stockade!",
+          "zh-TW": "聽著，老祖宗託夢給老子，要解決寨子的麻煩，非老子不可！",
+          "zh-CN": "听着，老祖宗托梦给老子，要解决寨子的麻烦，非老子不可！",
+          "ja": "いいか、よく聞け。ご先祖様に夢の中で託されたんだよ！　砦を救えるのは俺だけだってなあ！",
+          "ko": "조상님께서 나한테 말씀하셨다... 청파채의 문제를 해결하려면 바로 이몸이 나서야 한다고 말이야!"
+         }
+        },
+        {
+         "key": "dlg_e7m3_14_004",
+         "speaker": {
+          "en": "Liu Han",
+          "zh-TW": "劉瀚",
+          "zh-CN": "刘瀚",
+          "ja": "リュウ・ハン",
+          "ko": "유한"
+         },
+         "text": {
+          "en": "Ruan Yi and Tangtang are LOSERS! We must be HARD and MERCILESS!",
+          "zh-TW": "阮一、湯湯都不行，就得來硬的！",
+          "zh-CN": "阮一、汤汤都不得行，就得来硬的！",
+          "ja": "ルアン・イーもタンタンも役に立たねえ！　こういうときは、力で押さえつけねえと……",
+          "ko": "원일이나 탕탕만으로는 부족해, 이젠 결단을 내려야할 때야!"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e7m3_14_2_001",
+           "text": {
+            "en": "Sure. How did they lock you up?",
+            "zh-TW": "……那你怎麼被關進去的？",
+            "zh-CN": "……那你怎么被关进去的？",
+            "ja": "……じゃあ、なんで捕まったの？",
+            "ko": "...근데 뭐하다가 갇히신 거죠?"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e7m3_14_005",
+         "speaker": {
+          "en": "Liu Han",
+          "zh-TW": "劉瀚",
+          "zh-CN": "刘瀚",
+          "ja": "リュウ・ハン",
+          "ko": "유한"
+         },
+         "text": {
+          "en": "......",
+          "zh-TW": "……",
+          "zh-CN": "……",
+          "ja": "……",
+          "ko": "......"
+         }
+        },
+        {
+         "key": "dlg_e7m3_14_006",
+         "speaker": {
+          "en": "Liu Han",
+          "zh-TW": "劉瀚",
+          "zh-CN": "刘瀚",
+          "ja": "リュウ・ハン",
+          "ko": "유한"
+         },
+         "text": {
+          "en": "END THE FOOLISH TALK! RELEASE ME!",
+          "zh-TW": "別廢話，放不放！",
+          "zh-CN": "别废话，放不放！",
+          "ja": "うるせえ！　出すのか出さねえのか、どっちだ！",
+          "ko": "쓸데없는 소리 말고, 풀어줄 거냐 말거냐!"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e7m3_14_3_001",
+           "text": {
+            "en": "Not interested.",
+            "zh-TW": "沒興趣。",
+            "zh-CN": "没兴趣。",
+            "ja": "興味ない。",
+            "ko": "별로...? 그러고 싶진 않은데요."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e7m3_14_3_002",
+           "text": {
+            "en": "Sure, I'll let you out.",
+            "zh-TW": "好，我放你出來。",
+            "zh-CN": "好，我放你出来。",
+            "ja": "わかった。出してあげるよ。",
+            "ko": "좋아요, 풀어드릴게요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e7m3_14_007",
+             "speaker": {
+              "en": "Liu Han",
+              "zh-TW": "劉瀚",
+              "zh-CN": "刘瀚",
+              "ja": "リュウ・ハン",
+              "ko": "유한"
+             },
+             "text": {
+              "en": "I AM FREE!",
+              "zh-TW": "好！",
+              "zh-CN": "好！",
+              "ja": "よし……！",
+              "ko": "좋아!"
+             }
+            },
+            {
+             "key": "dlg_e7m3_14_008",
+             "speaker": {
+              "en": "Liu Han",
+              "zh-TW": "劉瀚",
+              "zh-CN": "刘瀚",
+              "ja": "リュウ・ハン",
+              "ko": "유한"
+             },
+             "text": {
+              "en": "DEATH to the blighted breakers who triggered the war and ruined our Stockade! Ruan Yi and Tangtang shall also be judged for being spineless, stupid LOSERS!",
+              "zh-TW": "寨子亂成這樣，那些煽風點火的裂地者頭罪！阮一、湯湯當軟蛋同罪！",
+              "zh-CN": "寨子乱成这样，那些煽风点火的裂地者头罪！阮一、汤汤当软蛋同罪！",
+              "ja": "砦が混乱してんのはランドブレーカーのせいなんだよ！　腰抜けのルアン・イーとタンタンも同罪だけどな！",
+              "ko": "청파채가 이렇게 된 건, 사람들을 선동하는 랜드브레이커 녀석들 때문이다! 그리고... 원일이나 탕탕은 제대로 대처하지 못했으니, 똑같은 녀석들이라고 할 수 있지!"
+             }
+            },
+            {
+             "key": "dlg_e7m3_14_009",
+             "speaker": {
+              "en": "Liu Han",
+              "zh-TW": "劉瀚",
+              "zh-CN": "刘瀚",
+              "ja": "リュウ・ハン",
+              "ko": "유한"
+             },
+             "text": {
+              "en": "I shall rain divine punishment on the breakers! Then I shall overthrow Ruan Yi and Tangtang!",
+              "zh-TW": "老子先去揍裂地者，再去掀了阮一、湯湯！",
+              "zh-CN": "老子先去干裂地者，再去掀了阮一、汤汤！",
+              "ja": "まずはランドブレーカーからだ。そのあと、ルアン・イーとタンタンを叩き潰してやる！",
+              "ko": "이몸은 일단 랜드브레이커 녀석들을 처리할 것이다. 그리고, 그다음은 바로 원일과 탕탕이다!"
+             }
+            },
+            {
+             "option": [
+              {
+               "key": "option_dlg_e7m3_14_4_001",
+               "text": {
+                "en": "......",
+                "zh-TW": "……",
+                "zh-CN": "……",
+                "ja": "……",
+                "ko": "......"
+               },
+               "lines": []
+              }
+             ]
+            },
+            {
+             "key": "dlg_e7m3_14_010",
+             "speaker": {
+              "en": "Liu Han",
+              "zh-TW": "劉瀚",
+              "zh-CN": "刘瀚",
+              "ja": "リュウ・ハン",
+              "ko": "유한"
+             },
+             "text": {
+              "en": "And I shall ALSO liberate every prisoner who follows my lead!",
+              "zh-TW": "周圍被關的，願意跟著的，老子也一起救了！",
+              "zh-CN": "周围被关的，愿意跟着干的，老子也一并救了！",
+              "ja": "閉じ込められてる奴らも、俺に従うなら、まとめて出してやらんこともねえ！",
+              "ko": "그전에, 여기 갇힌 녀석 중에 이몸을 따르기를 원하는 자들을 구원해주지..."
+             }
+            },
+            {
+             "key": "dlg_e7m3_14_011",
+             "speaker": {
+              "en": "Liu Han",
+              "zh-TW": "劉瀚",
+              "zh-CN": "刘瀚",
+              "ja": "リュウ・ハン",
+              "ko": "유한"
+             },
+             "text": {
+              "en": "Masked one! Here is my special relic... TAKE IT! Once I become Supreme Chief, you shall become the High Protector of my realms!",
+              "zh-TW": "戴面具的，老子珍藏的東西……提前賞你了！等當了大當家，老子再回來封你大護法！",
+              "zh-CN": "戴面具的，老子珍藏的东西……提前赏你了！等当了大当家，老子再回来封你大护法！",
+              "ja": "おい、仮面野郎。とっておきの物をやろうじゃねえか。お頭になった暁には、改めて「大護法」の座を用意してやるからよ！",
+              "ko": "가면을 쓴 녀석, 이몸이 오랫동안 아껴둔걸... 미리 상으로 주마! 내가 대당가가 되면, 그때 너한테 대호법의 자리를 내리겠노라!"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e7m3_q#31"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the rakerbeast",
+     "zh-TW": "擊敗彪獸",
+     "zh-CN": "击败彪兽",
+     "ja": "彪獣を倒す",
+     "ko": "레이커비스트를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#15",
+    "e7m3_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Catch up to Ardashir and Ruan Yi",
+     "zh-TW": "追上阿達希爾和阮一",
+     "zh-CN": "追上阿达希尔和阮一",
+     "ja": "アルダシルとルアン・イーを追いかける",
+     "ko": "아다시르와 원일을 쫓아가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e7m3_21",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e7m3_21_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "It's just ahead!",
+          "zh-TW": "就在前面！",
+          "zh-CN": "就在前面！",
+          "ja": "あっち！",
+          "ko": "바로 앞이야!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e7m3_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Tangtang",
+     "zh-TW": "與湯湯交談",
+     "zh-CN": "与汤汤交谈",
+     "ja": "タンタンと話す",
+     "ko": "탕탕과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Mi Fu",
+     "zh-TW": "與弭弗交談",
+     "zh-CN": "与弭弗交谈",
+     "ja": "ミ・フと話す",
+     "ko": "미브와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#29",
+    "e7m3_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Ancestral Spring",
+     "zh-TW": "前往祖泉",
+     "zh-CN": "前往祖泉",
+     "ja": "祖泉に向かう",
+     "ko": "선조의 샘으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the enemies",
+     "zh-TW": "擊敗敵人",
+     "zh-CN": "击败敌人",
+     "ja": "敵を倒す",
+     "ko": "적을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m3_q#21",
+    "e7m3_q#22",
+    "e7m3_q#23",
+    "e7m3_q#25",
+    "e7m3_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Ancestral Spring",
+     "zh-TW": "前往祖泉",
+     "zh-CN": "前往祖泉",
+     "ja": "祖泉に向かう",
+     "ko": "선조의 샘으로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition",
+      "script chain"
+     ],
+     "items": [
+      {
+       "id": "radio_e7m3_30",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e7m3_30_001",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "What is this?! Wood?",
+          "zh-TW": "這、這是什麼？！木頭？",
+          "zh-CN": "这、这是什么？！木头？",
+          "ja": "ど、どーなってんだ、これ！　木……？",
+          "ko": "이, 이게 뭐야?! 나무?"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e7m3_q#32",
+    "e7m3_q#33",
+    "e7m3_q#35",
+    "e7m3_q#36"
+   ],
+   "objectives": [
+    {
+     "en": "Go further into Qingbo Stockade",
+     "zh-TW": "繼續深入清波寨",
+     "zh-CN": "继续深入清波寨",
+     "ja": "清波砦をさらに進む",
+     "ko": "청파채의 안쪽으로 계속 들어가기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e7m3_6d2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e7m3_6d2_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Why are there so many weapons and explosives here...?",
+        "zh-TW": "怎麼囤了這麼多武器炸藥……",
+        "zh-CN": "怎么囤了这么多武器炸药……",
+        "ja": "なんでこんなたくさん武器とか爆薬とかあんだよ……",
+        "ko": "어디서 이렇게 많은 무기랑 폭약을 가져온 거지?"
+       }
+      },
+      {
+       "key": "dlg_e7m3_6d2_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "What's this? A plan?",
+        "zh-TW": "這是什麼？計劃圖？",
+        "zh-CN": "这是什么？计划图？",
+        "ja": "なんだ、これ……計画……？",
+        "ko": "이건... 계획도?"
+       }
+      },
+      {
+       "key": "dlg_e7m3_6d2_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Looks like Wuling from the layouts and shapes. So that attack was planned in advance.",
+        "zh-TW": "看結構像是武陵城，之前的襲擊果然是有預謀的。",
+        "zh-CN": "看结构像是武陵城，之前的袭击果然是有预谋的。",
+        "ja": "これ、武陵城の形っぽいけど……ってことはさ、前のやつもやっぱ仕組まれてたってことだよね。",
+        "ko": "구조를 봤을 때는... 무릉성인 것 같아. 이전에 있던 공격들은 역시 계획된 습격이었던 거야."
+       }
+      },
+      {
+       "key": "dlg_e7m3_6d2_006",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "key": "dlg_e7m3_6d2_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Try to give her some time, Chen.",
+        "zh-TW": "陳，給她一點時間吧。",
+        "zh-CN": "陈，给她一点时间吧。",
+        "ja": "チェン……少し時間をあげましょう。",
+        "ko": "탕탕한테도 시간이 필요해."
+       }
+      },
+      {
+       "key": "dlg_e7m3_6d2_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Perhaps Ruan Yi never gave up vengeance.",
+        "zh-TW": "也許，阮一從來都沒放棄報仇。",
+        "zh-CN": "也许，阮一从来都没放弃报仇。",
+        "ja": "ルアンさんは心の中で、ずっと復讐の炎を燃やし続けていたのかもしれない……",
+        "ko": "어쩌면, 원일 씨는 지금까지 단 한 번도 복수를 잊은 적이 없었던 걸지도 몰라."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e7m3_6d2_1_001",
+         "text": {
+          "en": "He used to do everything for Tangtang...",
+          "zh-TW": "他以前只是為了湯湯……",
+          "zh-CN": "他以前只是为了汤汤……",
+          "ja": "これまでは、タンタンのために……",
+          "ko": "전에는 그냥 탕탕을 위했던 거였어..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e7m3_6d2_1_002",
+         "text": {
+          "en": "Why make his move now? It's so sudden.",
+          "zh-TW": "現在他怎麼突然下定了決心？",
+          "zh-CN": "怎么现在他突然下定了决心？",
+          "ja": "どうして急に覚悟を決めたんだろう。",
+          "ko": "근데 왜 지금 갑자기 마음을 먹은 걸까?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e7m3_6d2_009",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We'll learn soon enough.",
+        "zh-TW": "我們很快就知道了。",
+        "zh-CN": "我们很快就知道了。",
+        "ja": "答えは、すぐにわかるはずです。",
+        "ko": "곧 알아낼 수 있을 거야..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e7m3_36",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_36_003",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "We should activate this mechanism first.",
+        "zh-TW": "得先啟動這個機關。",
+        "zh-CN": "得先启动这个机关。",
+        "ja": "まずはあれを動かすと……",
+        "ko": "먼저 이 장치를 가동해야겠군."
+       }
+      },
+      {
+       "key": "radio_e7m3_36_002",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Time to unleash your drone, Endmin.",
+        "zh-TW": "管理員，靠你的無人機了。",
+        "zh-CN": "管理员，靠你的无人机了。",
+        "ja": "管理人、出番だ。",
+        "ko": "관리자, 부탁하지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e7m3_9",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e7m3_9_001",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "It's working. Those two didn't lie to us...",
+        "zh-TW": "成功了，那兩個傢伙確實沒騙我們……",
+        "zh-CN": "成了，那俩家伙确实没骗我们……",
+        "ja": "動いたか。あの2人、嘘を吐いてはいなかったようだ……",
+        "ko": "됐군. 그래도 그 두 녀석이 거짓말을 하진 않았네."
+       }
+      },
+      {
+       "key": "dlg_e7m3_9_002",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Hm? Where did they go?",
+        "zh-TW": "嗯？他們人呢？",
+        "zh-CN": "嗯？他们人呢？",
+        "ja": "……どこに行った？",
+        "ko": "음? 근데 어디로 갔지?"
+       }
+      },
+      {
+       "key": "dlg_e7m3_9_003",
+       "speaker": {
+        "en": "Iron Boatswain",
+        "zh-TW": "鐵錨子",
+        "zh-CN": "铁锚子",
+        "ja": "ビョウ",
+        "ko": "철묘"
+       },
+       "text": {
+        "en": "NOW!",
+        "zh-TW": "趁現在！",
+        "zh-CN": "趁现在！",
+        "ja": "よし、今だ！",
+        "ko": "지금이에요!"
+       }
+      },
+      {
+       "key": "dlg_e7m3_9_004",
+       "speaker": {
+        "en": "Rusty Hook",
+        "zh-TW": "鏽鉤子",
+        "zh-CN": "锈钩子",
+        "ja": "カギ",
+        "ko": "수구"
+       },
+       "text": {
+        "en": "RUN FOR IT!",
+        "zh-TW": "快跑！",
+        "zh-CN": "扯呼！",
+        "ja": "ずらかれ！",
+        "ko": "도망쳐!"
+       }
+      },
+      {
+       "key": "dlg_e7m3_9_006",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "key": "dlg_e7m3_9_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "It's alright, Mi Fu. We gotta save Tangtang first.",
+        "zh-TW": "算了，弭弗姐，先救湯湯要緊。",
+        "zh-CN": "算了，弭弗姐，先救汤汤要紧。",
+        "ja": "うーん……とりあえずさ、タンタン助けに行こうよ。",
+        "ko": "됐어요, 미브 언니. 지금은 탕탕을 구하는 게 먼저니까요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_14_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Is that a cage? Looks like something super strong tore it open.",
+        "zh-TW": "這是籠子？像是被什麼力量撕開了。",
+        "zh-CN": "这是笼子？像是被什么力量撕开了。",
+        "ja": "これ、檻だよね。なんか……すごい力で壊されたって感じだけど……",
+        "ko": "이것도 우리인가? 엄청 강한 힘에 찢긴 것 같아..."
+       }
+      },
+      {
+       "key": "radio_e7m3_14_002",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "It's a beast cage...",
+        "zh-TW": "是關野獸的籠子……",
+        "zh-CN": "是关野兽的笼子……",
+        "ja": "獣を入れておく檻だな。",
+        "ko": "야수를 잡아두는 우리인가 보군."
+       }
+      },
+      {
+       "key": "radio_e7m3_14_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Man, the Stockaders tried to tame wildlife this ferocious?",
+        "zh-TW": "呃，寨民不會想要馴服牠們吧？",
+        "zh-CN": "呃，寨民不会想要驯服它们吧？",
+        "ja": "うーん……「獣を手懐ける」って、本気なのかな。",
+        "ko": "설마... 청파채 주민들이 야수를 길들이려는 걸까요?"
+       }
+      },
+      {
+       "key": "radio_e7m3_14_004",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "...They're probably planning to use the beasts in battle. Why are they so intent on starting a conflict?",
+        "zh-TW": "……想用野獸來補充兵力，難道他們鐵了心要挑起爭端嗎？",
+        "zh-CN": "……想用野兽来补充兵力，难道他们铁了心要挑起争端吗？",
+        "ja": "獣で戦力を補うとでも？　チッ……本気で戦う気か？",
+        "ko": "야수로 병력을 보충한다라... 진짜 전쟁이라도 일으키겠다는 건가?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_15_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "A rakerbeast?!",
+        "zh-TW": "彪獸？！",
+        "zh-CN": "彪兽？！",
+        "ja": "わっ……彪獣！？",
+        "ko": "레이커비스트?!"
+       }
+      },
+      {
+       "key": "radio_e7m3_15_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "There's no other way through here. Let's get rid of it.",
+        "zh-TW": "這裡也沒有其他的路，很難繞過去。解決牠吧。",
+        "zh-CN": "这里也没有其他的路，很难绕过去。解决它吧。",
+        "ja": "他に道はないし、避けることも……倒すしかなさそうね。",
+        "ko": "여기서는 다른 길로 빠질 수도 없고, 돌아가기도 힘들어. 처리할 수밖에 없겠네..."
+       }
+      },
+      {
+       "key": "radio_e7m3_15_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "It looks really angry.",
+        "zh-TW": "牠看起來很生氣。",
+        "zh-CN": "它看上去很生气。",
+        "ja": "なんか……怒ってる？",
+        "ko": "엄청 화가 난 것 같은데..."
+       }
+      },
+      {
+       "key": "radio_e7m3_15_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wait. Could this be the pet that escaped?",
+        "zh-TW": "啊，不會就是逃出來的那隻吧？",
+        "zh-CN": "啊，不会就是逃出来的那只吧？",
+        "ja": "うーん、もしかして……逃げたって言ってたやつ？",
+        "ko": "아, 설마 도망쳤다는 그 동반자 녀석 아니야?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_17_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "They got more Stockade prisoners here!",
+        "zh-TW": "這裡還有被困住的寨民！",
+        "zh-CN": "这里还有被困住的寨民！",
+        "ja": "こっち、捕まってる人いるよ！",
+        "ko": "여기 청파채 주민들이 갇혀 있어요!"
+       }
+      },
+      {
+       "key": "radio_e7m3_17_002",
+       "speaker": {
+        "en": "Waterbell",
+        "zh-TW": "水鈴",
+        "zh-CN": "水铃",
+        "ja": "スイリン",
+        "ko": "수영"
+       },
+       "text": {
+        "en": "I have to free my fam. You go on ahead!",
+        "zh-TW": "我留下救他們出來，你們先上去。",
+        "zh-CN": "我留下救他们出来，你们先上去。",
+        "ja": "ここは私にまかせて！　あんたたちは先に行って。",
+        "ko": "이 사람들은 내가 구할게, 너희 먼저 올라가."
+       }
+      },
+      {
+       "key": "radio_e7m3_17_003",
+       "speaker": {
+        "en": "Waterbell",
+        "zh-TW": "水鈴",
+        "zh-CN": "水铃",
+        "ja": "スイリン",
+        "ko": "수영"
+       },
+       "text": {
+        "en": "I'll see you soon!",
+        "zh-TW": "等一下見！",
+        "zh-CN": "一会儿见！",
+        "ja": "またあとで！",
+        "ko": "나중에 봐!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_18_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "She's safer here.",
+        "zh-TW": "她在這裡更安全。",
+        "zh-CN": "她在这儿更安全。",
+        "ja": "ここにいれば、彼女も安全だね。",
+        "ko": "여기 있는 게 더 안전할 거야."
+       }
+      },
+      {
+       "key": "radio_e7m3_18_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "That voice... It's Ardashir!",
+        "zh-TW": "這個聲音……是阿達希爾！",
+        "zh-CN": "这个声音……是阿达希尔！",
+        "ja": "この声……アルダシルだ！",
+        "ko": "이 목소리는... 아다시르야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_19",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_19_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Gotta ride the waterwheel. Just hop on.",
+        "zh-TW": "要過去就得搭水車了，直接上吧。",
+        "zh-CN": "要过去就得搭水车了，直接上吧。",
+        "ja": "向こう行くには水車使うしかねー……飛び乗るぞ！",
+        "ko": "여길 건너가려면 이 물레방아에 타야 해, 바로 올라가자."
+       }
+      },
+      {
+       "key": "radio_e7m3_19_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "This looks really awesome from up close.",
+        "zh-TW": "——近距離看，也太壯觀了。",
+        "zh-CN": "——近距离看，真够壮观的。",
+        "ja": "ほー……やっぱさ、近くで見ると迫力あるね。",
+        "ko": "가까이서 보니까, 진짜 장관이네."
+       }
+      },
+      {
+       "key": "radio_e7m3_19_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Ugh. We should have... WAIT! Did we make some kind of promise?",
+        "zh-TW": "唉，本來應該……等等！我們是不是有過約定來著？",
+        "zh-CN": "唉，本来应该……等等！我们是不是有过约定来着？",
+        "ja": "チッ……ほんとなら俺様がよー……あ？　待てよ……なんか約束したな？",
+        "ko": "아, 그거 원래는... 잠깐만! 우리 뭐 약속하지 않았어?"
+       }
+      },
+      {
+       "key": "radio_e7m3_19_019",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You finally remembered.",
+        "zh-TW": "你總算想起來了。",
+        "zh-CN": "你总算想起来了。",
+        "ja": "あ、やっと思い出したんだ。",
+        "ko": "이제야 생각난 거야?"
+       }
+      },
+      {
+       "key": "radio_e7m3_19_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I'm sorry, Darkmask. I was gonna get it done... But things in the Stockade just blew up in my face.",
+        "zh-TW": "抱、抱歉了，黑面煞，我不是想失約……只是寨子的變故，我也沒料到。",
+        "zh-CN": "抱、抱歉了，黑面煞，我没想失约……只是寨子的变故，我也没料到。",
+        "ja": "く、黒夜叉……わりー。約束破るなんてよ……けど、砦がゴタついて……さすがの俺様でも……",
+        "ko": "미... 미안해, 검은 가면... 약속을 어길 생각은 없었어. 청파채에 이런 일이 생길 줄은 나도 몰랐단 말이야."
+       }
+      },
+      {
+       "key": "radio_e7m3_19_006",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Hmph. Five minutes ago you were talking in your sleep, and now you're bouncing around...",
+        "zh-TW": "哼，剛才還在說夢話，現在就活蹦亂跳的……",
+        "zh-CN": "哼，刚才还在说梦话，现在就活蹦乱跳的……",
+        "ja": "さっきまで夢の中で寝言を言っていた奴が……随分偉そうだな。",
+        "ko": "흥, 방금 전까지는 잠꼬대하는 것 같더니... 이젠 좀 정신을 차렸나?"
+       }
+      },
+      {
+       "key": "radio_e7m3_19_007",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I-I never talk in my sleep, mad woman! And I never asked for your help! Shoo, shoo!",
+        "zh-TW": "誰、誰說夢話了，紅臉婆！姑奶奶沒要你幫忙，別跟上來！",
+        "zh-CN": "谁、谁说梦话了，红脸婆！姑奶奶没要你帮忙，别跟上来！",
+        "ja": "う、うるせー赤ババア！　俺様はお前には頼んでねーからな。ついてくんな！",
+        "ko": "누, 누가 잠꼬대를 했다고 그래! 이... 불같은 아줌마! 이몸은 혼자서도 다 할 수 있으니까, 따라오지 마!"
+       }
+      },
+      {
+       "key": "radio_e7m3_19_008",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Back on topic. Those weirdos are using me to threaten my Big Bro... Despicable! Disgusting!",
+        "zh-TW": "話說回來，那些怪人居然敢用我威脅我哥……卑鄙！無恥！",
+        "zh-CN": "话说回来，那些怪人居然敢用我威胁我哥……卑鄙！无耻！",
+        "ja": "てかよ、あの妙なヤツら……俺様をダシに、兄貴を脅すなんて……マジで許せねー。",
+        "ko": "그것보다도, 그 녀석들이 감히 날 이용해서 오빠를 협박해? 비열해! 치사해!"
+       }
+      },
+      {
+       "key": "radio_e7m3_19_017",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Nefarith is giving Stockade residents the power to oppose and fight Wuling... This is exactly what she did to the Bonekrushers.",
+        "zh-TW": "聶菲斯給了寨民能夠挑釁武陵城的力量……就像她對碾骨氏族做的那樣。",
+        "zh-CN": "聂菲斯给了寨民能够挑衅武陵城的力量……就像她对碾骨氏族做的那样。",
+        "ja": "ネファリスは砦の人々に、武陵城に向かっていく力を与えた……ボーンクラッシャーと同じように……",
+        "ko": "네파리스가 청파채 주민들한테 무릉성을 공격할 힘을 준 거야... 꼭, 예전에 본 크러셔 집단한테 했던 것처럼."
+       }
+      },
+      {
+       "key": "radio_e7m3_19_018",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Stockaders are already desperate to act, and she's just handed them a knife.",
+        "zh-TW": "她把刀塞給了那些本就蠢蠢欲動的寨民。",
+        "zh-CN": "她把刀塞给了那些本就蠢蠢欲动的寨民。",
+        "ja": "小さな不満を抱えていた人たちを焚き付けて……剣を握らせた。",
+        "ko": "이미 흔들리고 있던 주민들한테 칼을 쥐여준 거지."
+       }
+      },
+      {
+       "key": "radio_e7m3_19_015",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "...Big Bro, please don't do anything stupid...",
+        "zh-TW": "……哥，你別做傻事……",
+        "zh-CN": "……哥，你别干傻事……",
+        "ja": "……兄貴……バカなこと考えんじゃねーぞ……",
+        "ko": "오빠... 절대 바보 같은 선택은 하면 안 돼..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_20_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Tangtang, I heard that ... some Tianshi killed Ruan Yi's father...",
+        "zh-TW": "湯湯，聽說……阮一的父親是死在天師手上……",
+        "zh-CN": "汤汤，听说……阮一的父亲是死在天师手上……",
+        "ja": "タンタン、あのさ……聞いたよ。ルアンのお父さん、天師となんかあって、死んじゃったって……",
+        "ko": "탕탕, 그... 원일 씨의 아버지가 천사 때문에 돌아가셨다는 말을 들었어..."
+       }
+      },
+      {
+       "key": "radio_e7m3_20_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "And Qingbo Stockade was also affected by the rift event ten years ago...",
+        "zh-TW": "還有，十年前的那場裂隙事故也波及了清波寨……",
+        "zh-CN": "还有，十年前的那场裂隙事故也波及了清波寨……",
+        "ja": "それに、10年前の災害では……清波砦も巻き込まれたって。",
+        "ko": "그리고, 십 년 전에 발생한 균열 사건이 청파채에도 영향을 끼쳤다고..."
+       }
+      },
+      {
+       "key": "radio_e7m3_20_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "This is why they...",
+        "zh-TW": "所以這次，他們才……",
+        "zh-CN": "所以这次，他们才……",
+        "ja": "だから、今回のも……もしかしてって……",
+        "ko": "그래서 주민들이 지금..."
+       }
+      },
+      {
+       "key": "radio_e7m3_20_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "...That's just ancient history that doesn't matter anymore.",
+        "zh-TW": "……關係不大。那都是些陳年舊事。",
+        "zh-CN": "……关系不大。那都是些陈芝麻烂谷子的事儿。",
+        "ja": "……関係ねー。そんなクソ昔の話はどーでもいーんだ。",
+        "ko": "...다 옛날얘기야. 별로 관계는 없어."
+       }
+      },
+      {
+       "key": "radio_e7m3_20_005",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Everyone had it really tough back then. Even Zhuang the Lightning Rod.",
+        "zh-TW": "那個時候誰都沒有好日子過，姓莊的自己不是也一樣。",
+        "zh-CN": "那个时候谁都没有好日子过，姓庄的自己不也一样。",
+        "ja": "あんときは大変じゃねーヤツなんていなかった。ゾアンってやつもそーだったんだろ。",
+        "ko": "그때는 다들 힘들었거든, 그건 장 씨도 마찬가지였을 거고."
+       }
+      },
+      {
+       "key": "radio_e7m3_20_008",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I don't like Wuling and I got a list of serious grudges to settle with them!",
+        "zh-TW": "姑奶奶是不喜歡武陵，遲早和他們新仇舊恨一併算了！",
+        "zh-CN": "姑奶奶是不喜欢武陵，迟早和他们新仇旧恨一并算咯！",
+        "ja": "俺様は武陵なんて嫌いだ。そのうち、まとめて仕返ししてやろーと思ってんだよ！",
+        "ko": "이몸도 무릉을 좋아하진 않아, 언젠간... 원한이라는 원한은 싹 다 모아서 되돌려 줄 거거든!"
+       }
+      },
+      {
+       "key": "radio_e7m3_20_009",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "...But not today! And definitely not in such a manner!",
+        "zh-TW": "……但不是今天，也不是以這種方式。",
+        "zh-CN": "……但不是今天，也不是以这种方式。",
+        "ja": "……でも、今じゃねー。こんなやり方でもねー……",
+        "ko": "...하지만 최소한 그게 오늘은 아니야, 이런 방식으로 돌려줄 생각도 없어."
+       }
+      },
+      {
+       "key": "radio_e7m3_20_006",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "...Thanks for that.",
+        "zh-TW": "……謝了。",
+        "zh-CN": "……谢了。",
+        "ja": "……すまない。",
+        "ko": "...고마워."
+       }
+      },
+      {
+       "key": "radio_e7m3_20_007",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Shut up, mad woman! It's none of your business!",
+        "zh-TW": "紅臉婆！關你什麼事！",
+        "zh-CN": "红脸婆！有你什么事！",
+        "ja": "赤ババア！　お前には関係ねーだろ！",
+        "ko": "아줌마한테 한 말 아니거든?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_22",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_22_001",
+       "speaker": {
+        "en": "Excited Stockader{e7m3-Excited Stockader}",
+        "zh-TW": "興奮的寨民{e7m3-興奮的寨民}",
+        "zh-CN": "兴奋的寨民{e7m3-兴奋的寨民}",
+        "ja": "興奮している砦の住民{e7m3-興奮している砦の住民}",
+        "ko": "흥분한 청파채 주민 {e7m3 - 흥분한 청파채 주민}"
+       },
+       "text": {
+        "en": "In *all* of the Big Three...?",
+        "zh-TW": "連三巨頭都？",
+        "zh-CN": "连三巨头都？",
+        "ja": "三巨頭にまで？",
+        "ko": "세 세력에도?"
+       }
+      },
+      {
+       "key": "radio_e7m3_22_002",
+       "speaker": {
+        "en": "Excited Landbreaker{e7m3-Excited Landbreaker}",
+        "zh-TW": "興奮的裂地者{e7m3-興奮的裂地者}",
+        "zh-CN": "兴奋的裂地者{e7m3-兴奋的裂地者}",
+        "ja": "興奮しているランドブレーカー{e7m3-興奮しているランドブレーカー}",
+        "ko": "흥분한 랜드브레이커 {e7m3 - 흥분한 랜드브레이커}"
+       },
+       "text": {
+        "en": "We have secret allies ... *mumbles* ... throughout the lands...",
+        "zh-TW": "蟄伏的盟友……遍布大地……",
+        "zh-CN": "蛰伏的盟友*咕哝*遍布大地……",
+        "ja": "味方は隠れて……グェ……そこら中にいる……",
+        "ko": "이 대지에는 쿨럭... 우리들의 수많은 동맹이 숨어 있다..."
+       }
+      },
+      {
+       "key": "radio_e7m3_22_003",
+       "speaker": {
+        "en": "Excited Landbreaker{e7m3-Excited Landbreaker}",
+        "zh-TW": "興奮的裂地者{e7m3-興奮的裂地者}",
+        "zh-CN": "兴奋的裂地者{e7m3-兴奋的裂地者}",
+        "ja": "興奮しているランドブレーカー{e7m3-興奮しているランドブレーカー}",
+        "ko": "흥분한 랜드브레이커 {e7m3 - 흥분한 랜드브레이커}"
+       },
+       "text": {
+        "en": "You will see them soon.",
+        "zh-TW": "很快你們也會見識到的。",
+        "zh-CN": "很快你们也会见识到的。",
+        "ja": "てめぇらも、すぐに思い知ることになるぜ……",
+        "ko": "곧 너희도 그 모습을 볼 수 있게 될테지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_23",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_23_002",
+       "speaker": {
+        "en": "Excited Stockader{e7m3-Excited Stockader}",
+        "zh-TW": "興奮的寨民{e7m3-興奮的寨民}",
+        "zh-CN": "兴奋的寨民{e7m3-兴奋的寨民}",
+        "ja": "興奮している砦の住民{e7m3-興奮している砦の住民}",
+        "ko": "흥분한 청파채 주민 {e7m3 - 흥분한 청파채 주민}"
+       },
+       "text": {
+        "en": "Enemies! Don't let them pass!",
+        "zh-TW": "不，不能放她們過去！",
+        "zh-CN": "不，不能放她们过去！",
+        "ja": "ダメだ、奴らを行かせるな！",
+        "ko": "지, 지나가게 둬선 안 돼!"
+       },
+       "male": {
+        "zh-TW": "不，不能放他們過去！",
+        "zh-CN": "不，不能放他们过去！"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_24",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_24_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Almost there. That's where they went!",
+        "zh-TW": "快到了，他們剛剛就是從這邊走的！",
+        "zh-CN": "快到了，他们刚刚就是从这边走的！",
+        "ja": "もうちょっと……さっき、ここ通ってたし。",
+        "ko": "방금 이쪽으로 갔어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_28",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_28_001",
+       "speaker": {
+        "en": "Iron Boatswain",
+        "zh-TW": "鐵錨子",
+        "zh-CN": "铁锚子",
+        "ja": "ビョウ",
+        "ko": "철묘"
+       },
+       "text": {
+        "en": "It's moving! WHEEYYYY!",
+        "zh-TW": "動了，動了！",
+        "zh-CN": "动了，动了！",
+        "ja": "おお、動いたな！",
+        "ko": "움직인다, 움직여요! 형님!"
+       }
+      },
+      {
+       "key": "radio_e7m3_28_002",
+       "speaker": {
+        "en": "Iron Boatswain",
+        "zh-TW": "鐵錨子",
+        "zh-CN": "铁锚子",
+        "ja": "ビョウ",
+        "ko": "철묘"
+       },
+       "text": {
+        "en": "You got a really useful device right there!",
+        "zh-TW": "你們這玩意兒真是好用！",
+        "zh-CN": "你们这玩意儿真是好使！",
+        "ja": "ほんとに便利だな、それ。",
+        "ko": "여러분이 갖고 계신 드론... 정말 범상치가 않네요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_31",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_31_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Waterbell... She really likes my Big Bro, but she never confessed her feelings.",
+        "zh-TW": "水鈴……其實很喜歡我哥，但是從來不敢說出來。",
+        "zh-CN": "水铃……其实很喜欢我哥，但是从来不敢说出来。",
+        "ja": "スイリン……兄貴のこと、好きだったんだぜ。でも、ずっと言えなかったんだ……",
+        "ko": "수영은... 사실 오빠를 많이 좋아해, 한 번도 직접 말한 적은 없었지만..."
+       }
+      },
+      {
+       "key": "radio_e7m3_31_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "She always defended him.",
+        "zh-TW": "無論好事壞事，她都會幫我哥說話。",
+        "zh-CN": "无论好事坏事，她都会替我哥说话。",
+        "ja": "何だろーと全部、兄貴の味方してた。",
+        "ko": "좋은 일이든, 나쁜 일이든... 항상 오빠 편을 들었지."
+       }
+      },
+      {
+       "key": "radio_e7m3_31_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "But now he's pushing our Stockade to war, hurting those who love him most...",
+        "zh-TW": "把寨子推上絕路，傷害愛他的人……",
+        "zh-CN": "把寨子推上绝路，伤害爱他的人……",
+        "ja": "砦をめちゃくちゃにして、しかも、スイリンの想いまでブチ壊すなんてよ……",
+        "ko": "청파채를 궁지로 몰아넣은 것도 모자라, 자기를 사랑하는 사람까지 다치게 한다니..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e7m3_32",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_32_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "This is where we trained together when we were kids. Now it's ruined...",
+        "zh-TW": "這是小時候我們一起練武的地方，連這裡都被……",
+        "zh-CN": "这是小时候我们一起练武的地方，连这里都被……",
+        "ja": "昔、兄貴と稽古してた場所じゃねーか……ここも……",
+        "ko": "여긴 어릴 때 같이 무술 연습을 하던 곳인데..."
+       }
+      },
+      {
+       "key": "radio_e7m3_32_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Big Bro... How did you change into this...",
+        "zh-TW": "哥，你怎麼會變成這樣……",
+        "zh-CN": "哥，你怎么会变成这样……",
+        "ja": "……兄貴。どーしちまったんだよ……",
+        "ko": "어쩌다가 이렇게까지 하게 된 거야, 오빠..."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e7m3_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_7_007",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Maybe it's Ardashir and Nefarith who lied to him...",
+        "zh-TW": "如果是阿達希爾和聶菲斯騙了他呢？",
+        "zh-CN": "如果是阿达希尔和聂菲斯骗了他呢？",
+        "ja": "アルダシルとネファリスに騙されてんのか……？",
+        "ko": "아다시르랑 네파리스가 오빠를 속인 건 아닐까?"
+       }
+      },
+      {
+       "key": "radio_e7m3_7_008",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "...but maybe he's the one who lied to me...",
+        "zh-TW": "……如果，是他騙了我呢？",
+        "zh-CN": "……如果，是他骗了我呢？",
+        "ja": "もし……兄貴が俺様を騙してたんなら……",
+        "ko": "...아니면 오빠가 날 속인 걸까?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_33",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_33_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Are those two gonna be okay?",
+        "zh-TW": "弭弗姐，那兩兄弟真的能逃出去嗎？",
+        "zh-CN": "弭弗姐，那两兄弟真能逃出去吗？",
+        "ja": "ミフさん、あの2人……ちゃんと逃げられたかな。",
+        "ko": "미브 언니, 아까 두 사람... 안전한 곳으로 잘 피할 수 있겠죠?"
+       }
+      },
+      {
+       "key": "radio_e7m3_33_003",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "I hope so. Regular folks like them who love to goof around... They're the Stockaders I know.",
+        "zh-TW": "但願吧。他們那樣吊兒郎當的普通人，才是我熟悉的清波寨民。",
+        "zh-CN": "但愿吧。他们那样混不吝的普通人，才是我熟悉的清波寨民。",
+        "ja": "だといいがな。ああいう馬鹿で粗野な人間こそ、私の知る清波砦の人間だ……",
+        "ko": "그랬으면 좋겠네... 거칠고 허술하지만, 마음만은 인색하지 않은... 저런 평범한 사람들이 내가 아는 청파채 주민들이니까."
+       }
+      },
+      {
+       "key": "radio_e7m3_33_004",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Let's find Tangtang first.",
+        "zh-TW": "還是先找到湯湯吧。",
+        "zh-CN": "还是先找到汤汤吧。",
+        "ja": "とにかく、今はタンタンだ。",
+        "ko": "일단 탕탕부터 찾자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_35",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_35_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We need to lower the bridge, but that mechanism looks really hard to reach.",
+        "zh-TW": "得把橋放下來才行，但那邊的機關好像不太容易碰到。",
+        "zh-CN": "得把桥放下来才行，但那边的机关好像不太容易够到。",
+        "ja": "橋、下げなきゃだけど……あそこまで届くかなあ……",
+        "ko": "다리를 내려야 할 것 같은데... 저쪽 장치는 좀 먼 곳에 있네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_37",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_37_001",
+       "speaker": {
+        "en": "Rusty Hook",
+        "zh-TW": "鏽鉤子",
+        "zh-CN": "锈钩子",
+        "ja": "カギ",
+        "ko": "수구"
+       },
+       "text": {
+        "en": "It's finally done.",
+        "zh-TW": "總算好了。",
+        "zh-CN": "总算好了。",
+        "ja": "よし、イケたぜ！",
+        "ko": "끝났습니다!"
+       }
+      },
+      {
+       "key": "radio_e7m3_37_002",
+       "speaker": {
+        "en": "Rusty Hook",
+        "zh-TW": "鏽鉤子",
+        "zh-CN": "锈钩子",
+        "ja": "カギ",
+        "ko": "수구"
+       },
+       "text": {
+        "en": "Time to break our Supreme Chief out of jail!",
+        "zh-TW": "趕快過去救大當家吧！",
+        "zh-CN": "赶紧过去救大当家吧！",
+        "ja": "急いでお頭を助けにいくぞ！",
+        "ko": "얼른 가서 대당가님을 구해주십쇼!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e7m3_39",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_39_001",
+       "speaker": {
+        "en": "Iron Boatswain",
+        "zh-TW": "鐵錨子",
+        "zh-CN": "铁锚子",
+        "ja": "ビョウ",
+        "ko": "철묘"
+       },
+       "text": {
+        "en": "It's turning!",
+        "zh-TW": "轉了！",
+        "zh-CN": "转了！",
+        "ja": "回ったな！",
+        "ko": "움직여요, 형님!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e7m3_27",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_27_002",
+       "speaker": {
+        "en": "Iron Boatswain",
+        "zh-TW": "鐵錨子",
+        "zh-CN": "铁锚子",
+        "ja": "ビョウ",
+        "ko": "철묘"
+       },
+       "text": {
+        "en": "There are two more rotating mechanisms. We'll go to the bridge and point them out to you!",
+        "zh-TW": "還剩下兩個轉動機關，我們去橋上指給你看！",
+        "zh-CN": "还剩下两个转动机关，我们去桥上指给你看！",
+        "ja": "あと2つだな。橋の上から場所を教えてやるよ！",
+        "ko": "이제 남은 회전 장치는 두 개예요, 저희가 다리 위로 올라가서 위치를 알려드릴게요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m3_40",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m3_40_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Nice! It's working!",
+        "zh-TW": "不錯不錯，奏效了！",
+        "zh-CN": "不错不错，奏效了！",
+        "ja": "よしよし、うまくいったね！",
+        "ko": "오오... 됐다!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e7m3_1",
+  "dlg_e7m3_2d5",
+  "dlg_e7m3_3",
+  "dlg_e7m3_4",
+  "dlg_e7m3_5",
+  "dlg_e7m3_6",
+  "dlg_e7m3_7",
+  "dlg_e7m3_8",
+  "dlg_e7m3_17"
+ ],
+ "notPlayed": [
+  "dlg_e7m3_11",
+  "dlg_e7m3_12",
+  "dlg_e7m3_13",
+  "dlg_e7m3_15",
+  "dlg_e7m3_16"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e7m3.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e7m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

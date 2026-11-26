@@ -1,0 +1,933 @@
+{
+ "id": "e11m5",
+ "name": {
+  "en": "Warily Returns the Wandering Vigile",
+  "zh-TW": "異鄉歸人",
+  "zh-CN": "异乡归人",
+  "ja": "帰り来る者たち",
+  "ko": "타향에서 돌아온 자"
+ },
+ "description": {
+  "en": "Arcane falls into the gorge alone. Already injured, the accident worsens her condition. Arcane decides to find a way out on her own.",
+  "zh-TW": "訣獨自落入溝壑，原本負傷的身體更加難以支撐。她決定獨自尋找離開的方法。",
+  "zh-CN": "诀独自落入沟壑，原本负伤的身体更加难以支撑。她决定独自寻找离开的方法。",
+  "ja": "オクギは独り谷へ落ちた。手負いの体はさらに限界に近づいている。自力で脱出方法を探そう。",
+  "ko": "결은 홀로 협곡 깊은 곳에 떨어지고, 다친 몸은 점점 한계에 다다른다. 결은 홀로 이곳을 벗어날 방법을 찾기로 결심한다."
+ },
+ "parts": [
+  "e11m5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 11,
+  "num": {
+   "en": "Process VII",
+   "zh-TW": "進度VII",
+   "zh-CN": "进程VII",
+   "ja": "プロセスⅦ",
+   "ko": "프로세스 VII"
+  },
+  "name": {
+   "en": "Ruins in the Miasma",
+   "zh-TW": "墟煙",
+   "zh-CN": "墟烟",
+   "ja": "墟の煙",
+   "ko": "폐허의 연기"
+  }
+ },
+ "prev": {
+  "id": "e11m4",
+  "name": {
+   "en": "Same Old Faces in a Place Transformed",
+   "zh-TW": "物非人是",
+   "zh-CN": "物非人是",
+   "ja": "景色変われど人は在り",
+   "ko": "환경은 바뀌어도 사람은 그대로구나"
+  }
+ },
+ "next": {
+  "id": "e11m6",
+  "name": {
+   "en": "Finally Breaks the Hanging Clouds",
+   "zh-TW": "撥雲見日",
+   "zh-CN": "拨云见日",
+   "ja": "雲間に差す光",
+   "ko": "걷힌 구름 뒤의 빛"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e11m5_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Chase the echoes of the past",
+     "zh-TW": "追逐過去的迴響",
+     "zh-CN": "追逐过去的回响",
+     "ja": "過去の残響を追いかける",
+     "ko": "과거의 메아리를 쫓기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m5_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the enemy",
+     "zh-TW": "擊敗敵人",
+     "zh-CN": "击败敌人",
+     "ja": "敵を倒す",
+     "ko": "적을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Find the exit",
+     "zh-TW": "尋找出口",
+     "zh-CN": "寻找出口",
+     "ja": "出口を探す",
+     "ko": "출구를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Follow the Shadow of the Past",
+     "zh-TW": "跟隨昔日的影子",
+     "zh-CN": "跟随昔日的影子",
+     "ja": "かつての影を追う",
+     "ko": "옛 그림자를 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m5_q#4",
+    "e11m5_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Investigate the source of the tremor",
+     "zh-TW": "前去查看震盪的源頭",
+     "zh-CN": "前去查看震荡的源头",
+     "ja": "震動の発生源を調べに行く",
+     "ko": "진동의 근원을 확인하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m5_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_17_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Ugh...",
+        "zh-TW": "嗯……",
+        "zh-CN": "唔……",
+        "ja": "ぐっ……",
+        "ko": "으윽..."
+       }
+      },
+      {
+       "key": "radio_e11m5_17_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Hngh ... my body's getting heavy...",
+        "zh-TW": "……身體好重……",
+        "zh-CN": "哈……身体好沉……",
+        "ja": "身体が……重い……",
+        "ko": "하아... 몸이 너무 무거워..."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e11m5_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_1_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The others ... are they alright...?",
+        "zh-TW": "其他人……都還好嗎……",
+        "zh-CN": "其他人……都还好吗……",
+        "ja": "皆、無事だろうか……",
+        "ko": "다른 사람들은... 다 무사한 건가..."
+       }
+      },
+      {
+       "key": "radio_e11m5_1_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The Endmin and Chen are there. They should...",
+        "zh-TW": "有管理員和陳千語在，應該……",
+        "zh-CN": "有管理员和陈千语在，应该……",
+        "ja": "管理人とチェン・センユーがいる。平気だ……",
+        "ko": "관리자님과 진천우 씨가 있으니, 아마..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m5_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_7_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "These people are fixed to a moment prior to the disaster.",
+        "zh-TW": "這些人……定格在了事故發生前的樣子。",
+        "zh-CN": "这些人……定格在了事故发生前的样子。",
+        "ja": "ここにいる人たちは……事故が起きる前の姿のままだ。",
+        "ko": "여기 사람들은... 사고가 일어나기 전의 모습으로 멈춰 있네요."
+       }
+      },
+      {
+       "key": "radio_e11m5_7_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "How is this possible? But ... I actually know this face...",
+        "zh-TW": "這怎麼可能？但是，這張臉，我的確有印象……",
+        "zh-CN": "这怎么可能？但是，这张脸，我的确有印象……",
+        "ja": "こんなことはあり得ない。しかし、見覚えのある顔ばかりだ……",
+        "ko": "어떻게 그런 일이... 하지만, 이 얼굴들... 확실히 기억납니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_2_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Instructor Zhu...? And...",
+        "zh-TW": "竺老師……？還有……",
+        "zh-CN": "竺老师……？还有……",
+        "ja": "アツ先生……？　それに……",
+        "ko": "축 교관님...? 그리고..."
+       }
+      },
+      {
+       "key": "radio_e11m5_2_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "You...",
+        "zh-TW": "你們……",
+        "zh-CN": "你们……",
+        "ja": "皆……",
+        "ko": "모두..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_3_001",
+       "speaker": {
+        "en": "Gentle Pale Blightshade{e11-Gentle Pale Blightshade}",
+        "zh-TW": "溫柔的蝕影{e11-溫柔的白色蝕影}",
+        "zh-CN": "温柔的蚀影{e11-温柔的白色蚀影}",
+        "ja": "優しい蝕影{e11-優しい白い蝕影}",
+        "ko": "온화한 침식의 그림자{e11-온화한 흰색의 그림자}"
+       },
+       "text": {
+        "en": "Hold on to me...",
+        "zh-TW": "抓住我……",
+        "zh-CN": "抓住我……",
+        "ja": "私につかまって……",
+        "ko": "내 손잡아..."
+       }
+      },
+      {
+       "key": "radio_e11m5_3_002",
+       "speaker": {
+        "en": "Urgent Pale Blightshade{e11-Urgent Pale Blightshade}",
+        "zh-TW": "著急的蝕影{e11-著急的白色蝕影}",
+        "zh-CN": "焦急的蚀影{e11-焦急的白色蚀影}",
+        "ja": "焦る蝕影{e11-焦る白い蝕影}",
+        "ko": "초조한 침식의 그림자{e11-초조한 흰색의 그림자}"
+       },
+       "text": {
+        "en": "Just ... go! Save the children!",
+        "zh-TW": "你們……走！救孩子！",
+        "zh-CN": "你们……走！救孩子！",
+        "ja": "お前たちは……行け！　子どもを救うんだ！",
+        "ko": "어서... 아이를 구해!"
+       }
+      },
+      {
+       "key": "radio_e11m5_3_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Blightshades... Are they trying to escape?",
+        "zh-TW": "這些蝕影……在向前逃？",
+        "zh-CN": "这些蚀影……在向前逃？",
+        "ja": "この蝕影は……逃げている？",
+        "ko": "침식의 그림자들이... 앞쪽으로 도망치고 있는 건가?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_4_002",
+       "speaker": {
+        "en": "Confused Pale Blightshade{e11-Confused Pale Blightshade}",
+        "zh-TW": "迷茫的蝕影{e11-迷茫的白色蝕影}",
+        "zh-CN": "迷茫的蚀影{e11-迷茫的白色蚀影}",
+        "ja": "迷う蝕影{e11-迷う白い蝕影}",
+        "ko": "막막해하는 침식의 그림자{e11-막막해하는 흰색의 그림자}"
+       },
+       "text": {
+        "en": "Bear with it! Let them pass!",
+        "zh-TW": "堅持住！讓他們過去！",
+        "zh-CN": "坚持住！让他们过去！",
+        "ja": "耐えろ……皆が逃げるまで！",
+        "ko": "버텨! 길을 만들어 줘야 해!"
+       }
+      },
+      {
+       "key": "radio_e11m5_4_005",
+       "speaker": {
+        "en": "Confused Pale Blightshade{e11-Confused Pale Blightshade}",
+        "zh-TW": "迷茫的蝕影{e11-迷茫的白色蝕影}",
+        "zh-CN": "迷茫的蚀影{e11-迷茫的白色蚀影}",
+        "ja": "迷う蝕影{e11-迷う白い蝕影}",
+        "ko": "막막해하는 침식의 그림자{e11-막막해하는 흰색의 그림자}"
+       },
+       "text": {
+        "en": "I need more people! Now!",
+        "zh-TW": "還有人嗎？快！",
+        "zh-CN": "还有人吗？快！",
+        "ja": "まだ誰かいるか？　急げ！",
+        "ko": "더 없나? 어서!"
+       }
+      },
+      {
+       "key": "radio_e11m5_4_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "They created a path...",
+        "zh-TW": "他們開闢了一條路……",
+        "zh-CN": "他们开辟了一条路……",
+        "ja": "彼らが、道を作ってくれたんだ……",
+        "ko": "길을 열어주고 있는 건가요..."
+       }
+      },
+      {
+       "key": "radio_e11m5_4_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "A fragment from ten years ago, the Exclusion Zone disaster.",
+        "zh-TW": "……這是十年前，北部禁區那場災難的碎片。",
+        "zh-CN": "……这是十年前，北部禁区那场灾难的碎片。",
+        "ja": "これはあの時の……10年前の封鎖区域だ……",
+        "ko": "...이건 10년 전, 북쪽 금지 구역에서 일어난 재앙의 파편입니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_5_002",
+       "speaker": {
+        "en": "Strong Pale Blightshade{e11-Strong Pale Blightshade}",
+        "zh-TW": "強壯的蝕影{e11-強壯的白色蝕影}",
+        "zh-CN": "强壮的蚀影{e11-强壮的白色蚀影}",
+        "ja": "屈強な蝕影{e11-屈強な白い蝕影}",
+        "ko": "건장한 침식의 그림자{e11-건장한 흰색의 그림자}"
+       },
+       "text": {
+        "en": "I'm done... This is all I could do...",
+        "zh-TW": "這是我……最後能做的了……",
+        "zh-CN": "这是我……最后能做的了……",
+        "ja": "俺にできるのは……ここまでだ……",
+        "ko": "이게 내가... 마지막으로 해줄 수 있는 거다..."
+       }
+      },
+      {
+       "key": "radio_e11m5_5_004",
+       "speaker": {
+        "en": "Strong Pale Blightshade{e11-Strong Pale Blightshade}",
+        "zh-TW": "強壯的蝕影{e11-強壯的白色蝕影}",
+        "zh-CN": "强壮的蚀影{e11-强壮的白色蚀影}",
+        "ja": "屈強な蝕影{e11-屈強な白い蝕影}",
+        "ko": "건장한 침식의 그림자{e11-건장한 흰색의 그림자}"
+       },
+       "text": {
+        "en": "You must ... live on...",
+        "zh-TW": "一定要……活下去……",
+        "zh-CN": "一定要……活下去……",
+        "ja": "絶対に……生き延びろ……",
+        "ko": "반드시... 살아남아야 해..."
+       }
+      },
+      {
+       "key": "radio_e11m5_5_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "It's over for him...",
+        "zh-TW": "他已經不行了……",
+        "zh-CN": "他已经不行了……",
+        "ja": "もう、助からない……",
+        "ko": "...이미 틀렸습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_6_005",
+       "speaker": {
+        "en": "Gentle Pale Blightshade{e11-Gentle Pale Blightshade}",
+        "zh-TW": "溫柔的蝕影{e11-溫柔的白色蝕影}",
+        "zh-CN": "温柔的蚀影{e11-温柔的白色蚀影}",
+        "ja": "優しい蝕影{e11-優しい白い蝕影}",
+        "ko": "온화한 침식의 그림자{e11-온화한 흰색의 그림자}"
+       },
+       "text": {
+        "en": "I'm exhausted ... I just need a break...",
+        "zh-TW": "我只是累了……想要稍微休息一下……",
+        "zh-CN": "我只是累了……想要稍微休息一下……",
+        "ja": "疲れただけよ……少し休んでから行くわ……",
+        "ko": "그냥 좀 힘들어서... 조금만 쉬려고..."
+       }
+      },
+      {
+       "key": "radio_e11m5_6_001",
+       "speaker": {
+        "en": "Gentle Pale Blightshade{e11-Gentle Pale Blightshade}",
+        "zh-TW": "溫柔的蝕影{e11-溫柔的白色蝕影}",
+        "zh-CN": "温柔的蚀影{e11-温柔的白色蚀影}",
+        "ja": "優しい蝕影{e11-優しい白い蝕影}",
+        "ko": "온화한 침식의 그림자{e11-온화한 흰색의 그림자}"
+       },
+       "text": {
+        "en": "Don't turn around! Keep moving!",
+        "zh-TW": "不要回頭，向前！",
+        "zh-CN": "不要回头，向前！",
+        "ja": "振り返っては駄目！　前を向いて！",
+        "ko": "뒤돌아보지 마, 그대로 앞으로 가!"
+       }
+      },
+      {
+       "key": "radio_e11m5_6_004",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "The Blightshades... They were those who fell in the past.",
+        "zh-TW": "這些蝕影……是過去的犧牲者？",
+        "zh-CN": "这些蚀影……是过去的牺牲者？",
+        "ja": "この蝕影は……昔、ここで亡くなった人たち……？",
+        "ko": "이 침식의 그림자들은... 과거의 희생자들인가요?"
+       }
+      },
+      {
+       "key": "radio_e11m5_6_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The rupture of the Very Large Rift didn't kill everyone instantly.",
+        "zh-TW": "……甚大裂隙的爆發不是在一瞬間殺死所有人的。",
+        "zh-CN": "……甚大裂隙的爆发不是在一瞬间杀死所有人的。",
+        "ja": "……裂け目の爆発は、皆の命を一瞬で奪ったわけではない。",
+        "ko": "...대균열의 폭발이 한순간에 모두의 목숨을 앗아간 건 아니었으니까요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_10_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Endmin, about just then...",
+        "zh-TW": "管理員，剛才的事情……",
+        "zh-CN": "管理员，刚才的事情……",
+        "ja": "管理人、さっきの件だ……",
+        "ko": "관리자님, 방금은..."
+       }
+      },
+      {
+       "key": "radio_e11m5_10_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Our Task Leader would never cry. I saw nothing.",
+        "zh-TW": "訣隊長沒哭，我知道。",
+        "zh-CN": "诀队长没哭，我明白。",
+        "ja": "オクギ隊長は泣いていなかった。そうだよね。",
+        "ko": "결 대장님이 눈물을 보인 적은 없었죠."
+       }
+      },
+      {
+       "key": "radio_e11m5_10_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Don't let Chen know ... or Summit.",
+        "zh-TW": "別告訴陳千語……也別告訴峰。",
+        "zh-CN": "别告诉陈千语……也别告诉峰。",
+        "ja": "チェン・センユーには言うな……ミネにも。",
+        "ko": "진천우 씨한테는 비밀로 해주시겠습니까... 봉한테도..."
+       }
+      },
+      {
+       "key": "radio_e11m5_10_005",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "What you saw should ... stay with you.",
+        "zh-TW": "……只有你一個人看見的話。",
+        "zh-CN": "……只有你一个人看见的话。",
+        "ja": "見たのが……管理人だけなら……",
+        "ko": "...관리자님만 본 거라면 괜찮습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_13_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "*Hakk*... I'm seeing things... the Miasma...",
+        "zh-TW": "咳……侵蝕瘴的……幻覺……",
+        "zh-CN": "咳……侵蚀瘴的……幻觉……",
+        "ja": "……侵蝕霧の……幻覚……",
+        "ko": "쿨럭... 침식 안개에 의한... 환각인가..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_14_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Tsk. Of all times...",
+        "zh-TW": "嘖，真不是時候……",
+        "zh-CN": "啧，真不是时候……",
+        "ja": "くっ、間が悪い……",
+        "ko": "쳇, 하필 이럴 때..."
+       }
+      },
+      {
+       "key": "radio_e11m5_14_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Fine, bring it on...!",
+        "zh-TW": "來吧……！",
+        "zh-CN": "来吧……！",
+        "ja": "来い……！",
+        "ko": "덤벼라...!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_15_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "I did some scouting and found a trail.",
+        "zh-TW": "探路的時候，我發現了一條小道。",
+        "zh-CN": "探路的时候，我发现了一条小道。",
+        "ja": "さっき、通れそうな道を見つけた。",
+        "ko": "아까 길을 둘러보면서 작은 길을 하나 찾았어요."
+       }
+      },
+      {
+       "key": "radio_e11m5_15_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "We should head down that way.",
+        "zh-TW": "朝著那裡前進吧。",
+        "zh-CN": "朝着那里前进吧。",
+        "ja": "行ってみよう。",
+        "ko": "그쪽으로 가보죠."
+       }
+      },
+      {
+       "key": "radio_e11m5_15_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Agreed...",
+        "zh-TW": "嗯……",
+        "zh-CN": "嗯……",
+        "ja": "ああ……",
+        "ko": "네, 알겠습니다..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_16_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Where ... where are you going...?",
+        "zh-TW": "你們……這是要去哪裡……",
+        "zh-CN": "你们……这是要去哪里……",
+        "ja": "どこへ……行くつもりだ……",
+        "ko": "모두... 어디로 가는 겁니까..."
+       }
+      },
+      {
+       "key": "radio_e11m5_16_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Wait for me...",
+        "zh-TW": "等等我……",
+        "zh-CN": "等等我……",
+        "ja": "待ってくれ……",
+        "ko": "같이 가..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m5_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m5_18_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Wait ... where are you taking me...?",
+        "zh-TW": "等等……你要帶我去哪……",
+        "zh-CN": "等等……你要带我去哪儿……",
+        "ja": "待て……どこに連れていく……",
+        "ko": "잠깐... 날 어디로 데려가려는 거지..."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e11m5_1",
+  "dlg_e11m5_2",
+  "dlg_e11m5_3",
+  "dlg_e11m5_7",
+  "dlg_e11m5_8",
+  "dlg_e11m5_9",
+  "dlg_e11m5_14",
+  "dlg_e11m5_15",
+  "dlg_e11m5_16",
+  "dlg_e11m5_17"
+ ],
+ "notPlayed": [
+  "dlg_e11m5_10",
+  "dlg_e11m5_11",
+  "dlg_e11m5_12",
+  "dlg_e11m5_13",
+  "dlg_e11m5_18",
+  "dlg_e11m5_19"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e11m5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e11m5"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

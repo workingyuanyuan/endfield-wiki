@@ -1,0 +1,1497 @@
+{
+ "id": "e2m5",
+ "name": {
+  "en": "Mystery in the Building",
+  "zh-TW": "詭樓尋蹤",
+  "zh-CN": "诡楼寻踪",
+  "ja": "奇楼捜索",
+  "ko": "수상한 건물 탐색"
+ },
+ "description": {
+  "en": "You must head to a lab on 2F of the Research Center and find Yvonne.",
+  "zh-TW": "管理員一行人需要前往研究所二樓的實驗室找到伊馮。",
+  "zh-CN": "管理员一行需要前往研究所二楼的实验室找到伊冯。",
+  "ja": "イヴォンヌに会うため、研究所2階にある実験室に向かおう。",
+  "ko": "관리자 일행은 연구소 2층의 실험실로 가서 이본을 찾아야 한다."
+ },
+ "parts": [
+  "e2m5"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e2m4",
+  "name": {
+   "en": "Walk in the Park",
+   "zh-TW": "園區穿行",
+   "zh-CN": "园区穿行",
+   "ja": "エリア進行",
+   "ko": "연구 구역 탐색"
+  }
+ },
+ "next": {
+  "id": "e2m5d5",
+  "name": {
+   "en": "Down the Hill",
+   "zh-TW": "山道下行",
+   "zh-CN": "山道下行",
+   "ja": "山道下行",
+   "ko": "산길을 따라"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m5_q#1",
+    "e2m5_q#2",
+    "e2m5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Reach 2F of the Research Center",
+     "zh-TW": "前往研究所二樓",
+     "zh-CN": "前往研究所二楼",
+     "ja": "研究所2階に向かう",
+     "ko": "연구소 2층으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#4",
+    "e2m5_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Yvonne's lab",
+     "zh-TW": "前往伊馮的實驗室",
+     "zh-CN": "前往伊冯的实验室",
+     "ja": "イヴォンヌの実験室に向かう",
+     "ko": "이본의 실험실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Find another way through",
+     "zh-TW": "尋找其他通道",
+     "zh-CN": "寻找其他通路",
+     "ja": "他の道を探す",
+     "ko": "다른 통로를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#7",
+    "e2m5_q#8",
+    "e2m5_q#9",
+    "e2m5_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Yvonne's lab",
+     "zh-TW": "前往伊馮的實驗室",
+     "zh-CN": "前往伊冯的实验室",
+     "ja": "イヴォンヌの実験室に向かう",
+     "ko": "이본의 실험실로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m5_8",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m5_8_001",
+         "speaker": {
+          "en": "Yvonne {Voice Changed Yvonne}",
+          "zh-TW": "伊馮{變聲器伊馮}",
+          "zh-CN": "伊冯{变声器伊冯}",
+          "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+          "ko": "이본 {음성 변조기를 사용한 이본}"
+         },
+         "text": {
+          "en": "Just go down the corridor and you'll find my lab. There's a control panel at the doorway. Perlica's Supervisor Authority Level should grant you access.",
+          "zh-TW": "順著通道就可以過來，我的實驗室門口有一個控制面板，靠佩麗卡監督的權限就能進來了。",
+          "zh-CN": "顺着通道就可以过来，我的实验室门口有一个操作面板，靠佩丽卡监督的权限就能进来了。",
+          "ja": "通路を進んだら、アタシの実験室はつきあたりにあるよ。入口に操作パネルがあるけど、ペリカ監察官の権限で入れるから。",
+          "ko": "통로를 따라오면 돼. 내 실험실 문 앞에 조작 패널이 하나 있는데, 펠리카 감독관의 권한이면 들어올 수 있을 거야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m5_q#21",
+    "e2m5_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Anomalous Landbreakers",
+     "zh-TW": "擊敗異常的裂地者",
+     "zh-CN": "击败异常的裂地者",
+     "ja": "変異したランドブレーカーを倒す",
+     "ko": "이상 상태인 랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Open the lab door",
+     "zh-TW": "開啟實驗室大門",
+     "zh-CN": "开启实验室大门",
+     "ja": "実験室のゲートを開く",
+     "ko": "실험실의 문을 열기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Meet Yvonne",
+     "zh-TW": "初見伊馮",
+     "zh-CN": "初见伊冯",
+     "ja": "イヴォンヌと対面する",
+     "ko": "이본과 처음으로 만나기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Yvonne's lab",
+     "zh-TW": "前往伊馮的實驗室",
+     "zh-CN": "前往伊冯的实验室",
+     "ja": "イヴォンヌの実験室に向かう",
+     "ko": "이본의 실험실로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m5_5d7",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m5_5d7_001",
+         "speaker": {
+          "en": "Yvonne {Voice Changed Yvonne}",
+          "zh-TW": "伊馮{變聲器伊馮}",
+          "zh-CN": "伊冯{变声器伊冯}",
+          "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+          "ko": "이본 {음성 변조기를 사용한 이본}"
+         },
+         "text": {
+          "en": "See the drones? I usually have them move stuff around this room for me.",
+          "zh-TW": "看到無人機了嗎？平常我也靠它們在這個房間裡搬運設備。",
+          "zh-CN": "看到无人机了吗？平时我也靠它们在这个房间里搬运设备。",
+          "ja": "ドローン見える？　普段、その子たちもこの部屋で設備の運搬とか手伝ってくれてるんだ。",
+          "ko": "드론 봤지? 이 방에서 설비를 옮길 때는 나도 얘네들한테 맡기거든."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m5_q#23",
+    "e2m5_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Pick a vinyl for Yvonne",
+     "zh-TW": "幫伊馮挑選唱片",
+     "zh-CN": "帮伊冯挑选唱片",
+     "ja": "イヴォンヌのためにレコードを選ぶ",
+     "ko": "이본을 위해 선곡하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m5_2d7",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m5_2d7_001",
+         "text": {
+          "en": "Pick a vinyl for Yvonne ——",
+          "zh-TW": "為伊馮挑選一張唱片——",
+          "zh-CN": "为伊冯挑选一张唱片——",
+          "ja": "イヴォンヌのためにレコードを選ぼう――",
+          "ko": "이본을 위해 선곡하기."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e2m5_2d7_4_003",
+           "text": {
+            "en": "Retro style vinyl",
+            "zh-TW": "復古風格的唱片",
+            "zh-CN": "复古风格的唱片",
+            "ja": "レトロなレコード",
+            "ko": "레트로 스타일의 음반."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e2m5_2d7_4_004",
+           "text": {
+            "en": "Brand new, unopened vinyl",
+            "zh-TW": "未開封的唱片",
+            "zh-CN": "未开封的唱片",
+            "ja": "未開封のレコード",
+            "ko": "개봉하지 않은 새 음반."
+           },
+           "lines": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m5_18d7",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m5_18d7_001",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "Hmm. Why don't you search the crate next to the table? Now that would be my special collection!",
+          "zh-TW": "去書桌旁的箱子裡找找？那裡面都是我的珍藏！",
+          "zh-CN": "去书桌旁的箱子里找找？那里面都是我的珍藏！",
+          "ja": "机の横にある箱から探してみてくれる？　それ、アタシのお気に入りばっかだから。",
+          "ko": "책상 옆에 상자 한번 봐볼래? 거긴 다 내 소장품들이거든!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m5_q#25",
+    "e2m5_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Look for Yvonne's other vinyls",
+     "zh-TW": "尋找伊馮的其他唱片",
+     "zh-CN": "寻找伊冯的其他唱片",
+     "ja": "イヴォンヌの他のレコードを探す",
+     "ko": "이본의 기타 음반을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#26",
+    "e2m5_q#27",
+    "e2m5_q#28",
+    "e2m5_q#29",
+    "e2m5_q#31",
+    "e2m5_q#32"
+   ],
+   "objectives": [
+    {
+     "en": "Play the vinyl again",
+     "zh-TW": "再次播放唱片",
+     "zh-CN": "再次播放唱片",
+     "ja": "レコードをもう1回再生する",
+     "ko": "음반을 다시 재생하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m5_3",
+       "kind": "dialog",
+       "cutscenes": 1,
+       "lines": [
+        {
+         "key": "dlg_e2m5_3_008",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "My progression is faster than expected! You helped a lot, Endmin!",
+          "zh-TW": "進度比我想像中快很多，也有你的功勞喔，管理員！",
+          "zh-CN": "进度比我想象的快很多，也有你的功劳哦，管理员！",
+          "ja": "思ってたよりずっと早く終わったね。管理人のおかげ。ありがとー！",
+          "ko": "생각보다 진행이 훨씬 빨랐어, 다 관리자 덕분이야!"
+         }
+        },
+        {
+         "key": "dlg_e2m5_3_009",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "Thanks for the music! And VOILA! Job done! Let's go!",
+          "zh-TW": "謝謝你的音樂。我也搞定了，出發出發！",
+          "zh-CN": "谢谢你的音乐。我也搞定了，出发出发！",
+          "ja": "音楽もめっちゃ助かったよ。アタシも準備できたし……じゃ、行こっか！",
+          "ko": "음악 고마워. 나도 이제 준비 다 됐으니까 출발하자고!"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e2m5_3_3_001",
+           "text": {
+            "en": "Alrighty. Lead the way.",
+            "zh-TW": "好，你帶路。",
+            "zh-CN": "好，你带路。",
+            "ja": "うん。案内して。",
+            "ko": "좋아요, 따라갈게요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e2m5_3_011",
+             "speaker": {
+              "en": "Yvonne",
+              "zh-TW": "伊馮",
+              "zh-CN": "伊冯",
+              "ja": "イヴォンヌ",
+              "ko": "이본"
+             },
+             "text": {
+              "en": "Just be careful. There are still Landbreakers in the building.",
+              "zh-TW": "樓裡還有一些裂地者，要小心喔！",
+              "zh-CN": "楼里还有一些裂地者，要小心哦！",
+              "ja": "まだランドブレーカーがいるかもだから、気をつけてね！",
+              "ko": "건물 안에 아직 랜드브레이커들이 있으니까, 조심해!"
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e2m5_3_3_002",
+           "text": {
+            "en": "Hold on. I need to get prepared.",
+            "zh-TW": "稍等，我再準備一下。",
+            "zh-CN": "稍等，我再准备一下。",
+            "ja": "もう少し準備がしたい。",
+            "ko": "잠깐만요, 좀 더 준비해야겠어요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e2m5_3_012",
+             "speaker": {
+              "en": "Yvonne",
+              "zh-TW": "伊馮",
+              "zh-CN": "伊冯",
+              "ja": "イヴォンヌ",
+              "ko": "이본"
+             },
+             "text": {
+              "en": "Okay. I'll wait for you!",
+              "zh-TW": "好，我等你！",
+              "zh-CN": "好，我等你！",
+              "ja": "オッケー。じゃ、待ってるね。",
+              "ko": "응, 기다릴게!"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m5_3d5",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m5_3d5_001",
+         "speaker": {
+          "en": "Yvonne",
+          "zh-TW": "伊馮",
+          "zh-CN": "伊冯",
+          "ja": "イヴォンヌ",
+          "ko": "이본"
+         },
+         "text": {
+          "en": "The tools are set, and the parts are ready. My baby bot is gonna get a complete makeover!",
+          "zh-TW": "工具就位，零件就緒。我的寶貝小車馬上要脫胎換骨啦！",
+          "zh-CN": "工具就位，零件就绪。我的宝贝小车马上要脱胎换骨啦！",
+          "ja": "工具セットに、パーツの準備も完了！　いよいよ、クルマちゃんが生まれ変わるときが来たよー！",
+          "ko": "도구도 준비됐고, 부품도 문제없어. 우리 씽씽이가 완전히 새로 태어날 시간이야!"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e2m5_3d5_1_001",
+           "text": {
+            "en": "Alright. Let's be off.",
+            "zh-TW": "好，我們出發吧。",
+            "zh-CN": "好，咱们出发吧。",
+            "ja": "よし、行こう。",
+            "ko": "좋아요, 출발하죠."
+           },
+           "lines": [
+            {
+             "key": "dlg_e2m5_3d5_002",
+             "speaker": {
+              "en": "Yvonne",
+              "zh-TW": "伊馮",
+              "zh-CN": "伊冯",
+              "ja": "イヴォンヌ",
+              "ko": "이본"
+             },
+             "text": {
+              "en": "Just be careful. There are still Landbreakers in the building.",
+              "zh-TW": "樓裡還有一些裂地者，要小心喔！",
+              "zh-CN": "楼里还有一些裂地者，要小心哦！",
+              "ja": "まだランドブレーカーがいるかもだから、気をつけてね！",
+              "ko": "건물 안에 아직 랜드브레이커들이 있어, 조심해야 해!"
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e2m5_3d5_1_002",
+           "text": {
+            "en": "Hold on. I need to get prepared.",
+            "zh-TW": "稍等，我再準備一下。",
+            "zh-CN": "稍等，我再准备一下。",
+            "ja": "もう少し準備がしたい。",
+            "ko": "잠깐만요, 좀 더 준비해야겠어요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e2m5_3d5_003",
+             "speaker": {
+              "en": "Yvonne",
+              "zh-TW": "伊馮",
+              "zh-CN": "伊冯",
+              "ja": "イヴォンヌ",
+              "ko": "이본"
+             },
+             "text": {
+              "en": "Okay. I'll wait for you!",
+              "zh-TW": "好，我等你！",
+              "zh-CN": "好，我等你！",
+              "ja": "オッケー。じゃ、待ってるね。",
+              "ko": "응, 기다릴게!"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m5_q#30",
+    "e2m5_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the repair platform",
+     "zh-TW": "前往維修平台",
+     "zh-CN": "前往检修平台",
+     "ja": "修理プラットフォームに向かう",
+     "ko": "점검대로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Anomalous Landbreakers",
+     "zh-TW": "擊敗異常的裂地者",
+     "zh-CN": "击败异常的裂地者",
+     "ja": "変異したランドブレーカーを倒す",
+     "ko": "이상 상태인 랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m5_22",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m5_22_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Looks like we've cleared the building. It's time to commence repairs.",
+          "zh-TW": "大樓裡的敵人清理得差不多了，開始修理工作吧。",
+          "zh-CN": "大楼里的敌人清理得差不多了，开始修理工作吧。",
+          "ja": "建物内にいた敵はほぼ片付けられた。修理作業を始めましょう。",
+          "ko": "건물 안의 적들은 거의 다 처리했어. 이제 수리 작업을 시작하자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m5_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the repair platform",
+     "zh-TW": "前往維修平台",
+     "zh-CN": "前往检修平台",
+     "ja": "修理プラットフォームに向かう",
+     "ko": "점검대로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Repair Tata",
+     "zh-TW": "修理塔塔",
+     "zh-CN": "修理塔塔",
+     "ja": "タタを修理する",
+     "ko": "타타를 수리하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Defend Tata",
+     "zh-TW": "守衛塔塔",
+     "zh-CN": "守卫塔塔",
+     "ja": "タタを守る",
+     "ko": "타타를 지키기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5_q#19",
+    "e2m5_q#34"
+   ],
+   "objectives": [
+    {
+     "en": "Leave Yvonne for now and keep going",
+     "zh-TW": "暫別伊馮，繼續前進",
+     "zh-CN": "暂别伊冯，继续前进",
+     "ja": "イヴォンヌと別れて先へ進む",
+     "ko": "이본과 작별하고 계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m5_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m5_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We reached the second floor. Which way should we go?",
+        "zh-TW": "我們到二樓了，接下來怎麼走？",
+        "zh-CN": "我们到二楼了，接下来怎么走？",
+        "ja": "2階に着いたよ。どこ、行けばいいの？",
+        "ko": "2층에 도착했어요. 이제 어디로 가야 하죠?"
+       }
+      },
+      {
+       "key": "dlg_e2m5_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The lab is to our right, but the Blight clogged the way—",
+        "zh-TW": "實驗室在右邊，但通道被侵蝕堵塞了——",
+        "zh-CN": "实验室在右边，但通道被侵蚀堵塞了——",
+        "ja": "実験室は右にあるけれど、通路が侵蝕に塞がれて——",
+        "ko": "실험실은 오른쪽에 있지만, 통로가 침식에 막혀 있어요..."
+       }
+      },
+      {
+       "key": "dlg_e2m5_1_003",
+       "speaker": {
+        "en": "Yvonne {Voice Changed Yvonne}",
+        "zh-TW": "伊馮{變聲器伊馮}",
+        "zh-CN": "伊冯{变声器伊冯}",
+        "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+        "ko": "이본 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "So take the path with no Blight, durh! I've sent new guide drones to your place. Just follow their lights.",
+        "zh-TW": "走另一條路！我派了新的指引無人機，跟著它們的燈光走就好啦。",
+        "zh-CN": "走另一条路！我派了新的指引无人机，跟着它们的灯光走就好啦。",
+        "ja": "なら別のルートだね。新しいガイドドローンを送ったから、その光を追っていけばオッケー。",
+        "ko": "그럼 다른 길로 가야지! 내가 다른 가이드 드론을 보내줄게, 걔네 불빛만 잘 따라가면 돼."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m5_2d8",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m5_2d8_001",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Wow! Your taste is exactly the same as Andre's! He's the one that left that vinyl here.",
+        "zh-TW": "哇！你的口味怎麼跟安德烈一模一樣！這張還是他放在這的呢。",
+        "zh-CN": "哇！你的口味怎么跟安德烈一模一样！这张还是他落在这儿的呢。",
+        "ja": "あれ？　これ、アンドレイが置いてったヤツだ。管理人の趣味はアンドレイと一緒ってコトかー。",
+        "ko": "와! 완전 안드레랑 똑같은 취향이네! 그거 안드레가 놔두고 간 거거든!"
+       }
+      },
+      {
+       "key": "dlg_e2m5_2d8_002",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Andre couldn't stop talking about you, especially when he started going off on his \"heroic achievements\". He kept squawking about how the two of you planned out the AIC Factory blahblahblah... And it seems like he wasn't exaggerating.",
+        "zh-TW": "安德烈提起他過去的「英雄事蹟」，三句話離不開你，說你們兩個當年對集成工業系統的討論如何如何……看來他還真的沒吹牛。",
+        "zh-CN": "安德烈提起他过去的“英雄事迹”，三句话离不开你，说你们俩当年对集成工业系统的讨论如何如何……看来他还真没吹牛。",
+        "ja": "アンドレイ、昔の「武勇伝」語り始めると、3回に1回は管理人が出てくるんだよね。集成工業システムについてあーだこーだ話し合ったもんだって――あの話、別に盛ってなかったんだ。",
+        "ko": "그러고 보니 안드레가 자기 옛날 '영웅담'을 꺼낼 때마다 네 얘기가 빠지질 않았어. 둘이서 통합 공업 시스템을 두고 엄청 열심히 토론했다나 뭐라나... 허풍만은 아니었나 보네."
+       }
+      },
+      {
+       "key": "dlg_e2m5_2d8_003",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "This music really does fit someone your age. Did you and Andre listen to this together?",
+        "zh-TW": "這音樂確實跟你們兩個的年紀很搭。不會是你們當年一起聽的吧！",
+        "zh-CN": "这音乐确实跟你们俩的年纪很搭。不会是你们当年一起听的吧！",
+        "ja": "まあ……世代的にはピッタリの曲かも？　2人で一緒に聞いてたりとか？",
+        "ko": "확실히, 너희 나이랑도 꽤 잘 어울리는 음악인 것 같아. 설마 예전에 같이 들었던 거 아니야?"
+       }
+      },
+      {
+       "key": "dlg_e2m5_2d8_004",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Buuut ... it's not the best music for work! Can we switch to something else?",
+        "zh-TW": "但……跟工作氛圍太不搭了！還是換一首吧！",
+        "zh-CN": "但……跟工作氛围太不搭了！还是换一首吧！",
+        "ja": "でも……仕事って感じじゃなくない？　別の曲にしよーっと。",
+        "ko": "근데... 작업 분위기랑은 전혀 안 맞잖아! 다른 노래로 바꿔줘!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m5_2d9",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m5_2d9_001",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Ooh! That one was delivered last week! I didn't even have a chance to listen to it yet.",
+        "zh-TW": "哦？這是上週剛到的，我還沒聽過呢。",
+        "zh-CN": "哦？这是上周刚到的，我还没听过呢。",
+        "ja": "あ、コレ！　先週届いて、まだ聞いてなかったヤツ。",
+        "ko": "어? 그거 저번 주에 도착한 건데, 나도 아직 못 들어봤어."
+       }
+      },
+      {
+       "key": "dlg_e2m5_2d9_002",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Hmm... It's pretty nice, but also a little boring! My Tweety-Bombs would probably switch to sleep mode immediately if they listen to this!",
+        "zh-TW": "嗯……的確蠻好聽的，但也太沉悶了吧！我的小暴鴒聽到這個大概都會直接睡著！",
+        "zh-CN": "嗯……确实蛮好听的，但也太沉闷了吧！我的小暴鸰听到这个估计都会直接睡着！",
+        "ja": "んー……イイ曲だけど、ちょっと静かすぎない？　ボムバチちゃんも、コレ聞いたら秒で寝落ちしちゃうかも。",
+        "ko": "음... 나쁘진 않은데 좀 지루하달까? 우리 짹짹이가 들으면 아마 바로 자버릴걸?"
+       }
+      },
+      {
+       "key": "dlg_e2m5_2d9_003",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "But then again ... this might be Perlica's kind of music.",
+        "zh-TW": "不過……應該是佩麗卡喜歡的類型。",
+        "zh-CN": "不过……应该是佩丽卡喜欢的类型。",
+        "ja": "でも……なーんか、ペリカ監察官はこういうの、好きそう。",
+        "ko": "하지만... 펠리카라면 좋아할 스타일이야."
+       }
+      },
+      {
+       "key": "dlg_e2m5_2d9_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "What type of music does Perlica like again?",
+        "zh-TW": "佩麗卡喜歡什麼風格的音樂？",
+        "zh-CN": "佩丽卡喜欢什么风格的音乐？",
+        "ja": "ペリカって、どんな曲好きなの？",
+        "ko": "펠리카가 어떤 스타일을 좋아하는데요?"
+       }
+      },
+      {
+       "key": "dlg_e2m5_2d9_005",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Music that's just like her. Quiet and serene. Her playlist is just a couple of the same old songs. People say that the Endmin ——",
+        "zh-TW": "跟她本人一樣，安安靜靜的那種。而且她翻來覆去就聽那幾首，聽說以前是管理員——",
+        "zh-CN": "跟她本人一样，安安静静的那种。而且她翻来覆去就听那几首，听说以前是管理员——",
+        "ja": "いかにもって感じの静かな曲。しかも、同じ曲ずーっとリピートしてるらしいんだよね。噂だと、もともと管理人が――",
+        "ko": "본인 성격처럼 조용조용한 그런 거? 그리고 펠리카는 계속 몇 곡만 반복해서 듣는단 말이야. 듣기로는 예전에 관리자가..."
+       }
+      },
+      {
+       "key": "dlg_e2m5_2d9_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The music is certainly something I prefer. It reminds me of the past.",
+        "zh-TW": "我確實蠻喜歡的。會想起過去的景色。",
+        "zh-CN": "我确实挺喜欢的。会想起过去的景色。",
+        "ja": "確かに好きね。昔見た景色が目に浮かぶようで。",
+        "ko": "확실히 제 스타일이네요. 옛날 생각도 나고요."
+       }
+      },
+      {
+       "key": "dlg_e2m5_2d9_007",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "See? I'm right! But this music is a little slow. Having this as the work-BGM is gonna halve my work performance! Let's switch to something else!",
+        "zh-TW": "就說吧？但這節奏實在是太慢了，聽這個我工作進度都要降速一半！還是換一首吧！",
+        "zh-CN": "就说吧？但这节奏实在太慢了，听这个我工作进度都要降速一半！还是换一首吧！",
+        "ja": "ほらね？　でも、テンポ遅くて作業効率ガタ落ち……ってことで、やっぱ別のにしよ！",
+        "ko": "내 말이 맞지? 근데 이것도 박자가 너무 느려, 이걸 듣다간 내 작업 효율이 절반으로 뚝 떨어질 것 같아! 다른 곡으로 바꿔줘!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m5_3d7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m5_3d7_001",
+       "text": {
+        "en": "(Hmm. Looks like something Yvonne might prefer...)",
+        "zh-TW": "（嗯，這應該是伊馮喜歡的類型……）",
+        "zh-CN": "（嗯，这应该是伊冯喜欢的类型……）",
+        "ja": "（これは、イヴォンヌが好きそうだ……）",
+        "ko": "(음, 이본 씨가 좋아할 스타일이야...)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "By Talos! What happened to these LBs?",
+        "zh-TW": "這些裂地者……到底發生了什麼？！",
+        "zh-CN": "这些裂地者……到底发生了什么？！",
+        "ja": "ここのランドブレーカー……なんか、変だよ！",
+        "ko": "이 랜드브레이커들... 도대체 무슨 일이 일어난 거야?!"
+       }
+      },
+      {
+       "key": "radio_e2m5_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Wulfgard was right. They absorbed residues of Æther-containing materials.",
+        "zh-TW": "狼衛說得沒錯，他們將帶有超域能量的殘留物攝入了體內。",
+        "zh-CN": "狼卫说得没错，他们将带有超域能量的残留物摄入了体内。",
+        "ja": "ウルフガードの言っていた通りね。超域エネルギーを含む残留物を体内に取り込んでいる……",
+        "ko": "울프가드가 말했던 대로네. 초자연 에너지가 담긴 잔여물을 체내로 흡수한 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "...WHOA!",
+        "zh-TW": "……啊！",
+        "zh-CN": "……啊！",
+        "ja": "……わっ！",
+        "ko": "...으악!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_2d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_2d5_001",
+       "speaker": {
+        "en": "Yvonne {Voice Changed Yvonne}",
+        "zh-TW": "伊馮{變聲器伊馮}",
+        "zh-CN": "伊冯{变声器伊冯}",
+        "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+        "ko": "이본 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "You guys okay?",
+        "zh-TW": "你們還好吧？！",
+        "zh-CN": "你们还好吧？！",
+        "ja": "……ちょっと、大丈夫！？",
+        "ko": "무슨 일이야?!"
+       }
+      },
+      {
+       "key": "radio_e2m5_2d5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Just got ambushed by some stupid goons... We're on it!",
+        "zh-TW": "被藏起來的敵人嚇了一跳……還好。",
+        "zh-CN": "被藏起来的敌人吓了一跳……还好。",
+        "ja": "急に出てきたから、びっくりした……助かったあ……",
+        "ko": "숨어 있던 적 때문에 깜짝 놀란 것뿐이에요... 괜찮아요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We got movement!",
+        "zh-TW": "有響動！",
+        "zh-CN": "有响动！",
+        "ja": "何か音する！",
+        "ko": "무슨 소리가 들려!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_3d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_3d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin! Watch out!",
+        "zh-TW": "管理員，小心！",
+        "zh-CN": "管理员，当心！",
+        "ja": "管理人、危ない！",
+        "ko": "관리자, 조심해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_4_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Geez, this is like a horror movie!",
+        "zh-TW": "哇啊！跟恐怖電影一樣！",
+        "zh-CN": "哇啊！跟恐怖电影一样！",
+        "ja": "おっと……！　なんか、ホラー映画っぽいね！",
+        "ko": "아이, 깜짝이야! 공포영화인 줄 알았네!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_5d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_5d5_001",
+       "speaker": {
+        "en": "Yvonne {Voice Changed Yvonne}",
+        "zh-TW": "伊馮{變聲器伊馮}",
+        "zh-CN": "伊冯{变声器伊冯}",
+        "ja": "イヴォンヌ{イヴォンヌ（変声機）}",
+        "ko": "이본 {음성 변조기를 사용한 이본}"
+       },
+       "text": {
+        "en": "This room connects to the maintenance corridor. Use it to reach my place.",
+        "zh-TW": "從這個房間可以進入檢修通道，順著通道走，就到我的房間了。",
+        "zh-CN": "从这个房间可以进入检修通道，顺着通道走，就到我的房间了。",
+        "ja": "その部屋から点検用の通路に入れるからね。そのまま進んだら、アタシの実験室に到着！",
+        "ko": "그 방에서 점검 통로로 들어갈 수 있어. 통로만 잘 따라오면 내 방에 도착할 수 있을 거야."
+       }
+      },
+      {
+       "key": "radio_e2m5_5d5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Looks like we'll have to jump onto these platforms to get to the corridor.",
+        "zh-TW": "看來我們得從這些台子上跳著過去。",
+        "zh-CN": "看来咱们得从这些台子上跳着过去。",
+        "ja": "このリフトから、ジャンプして行くしかなさそうかな。",
+        "ko": "이동용 플랫폼들을 뛰어넘어가야 할 것 같네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_6d3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_6d3_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Yvonne, have you been using this room as a storage depot?",
+        "zh-TW": "伊馮，你一直在把這個房間當倉庫用嗎？",
+        "zh-CN": "伊冯，你一直在把这个房间当仓库用吗？",
+        "ja": "……イヴォンヌ。あなたはこの部屋をずっと、倉庫として使っていたの？",
+        "ko": "이본 씨, 이 방을 계속 창고로 사용한 건가요?"
+       }
+      },
+      {
+       "key": "radio_e2m5_6d3_002",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Oh, well, yea... But Supervisor Perlica, I don't need to submit a late application form, do I?",
+        "zh-TW": "呃，嗯……佩麗卡監督，這應該不用補寫申請表吧？",
+        "zh-CN": "呃，嗯……佩丽卡监督，这应该不用补填申请表吧？",
+        "ja": "あっ……えへへ……ペリカ監察官、申請書は必要ない……です、よね？",
+        "ko": "아, 응... 펠리카 감독관, 그 정도는 따로 추가 신청서를 작성하지 않아도 되겠지...?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Watch out! Enemy above!",
+        "zh-TW": "小心上面！",
+        "zh-CN": "当心上面！",
+        "ja": "上、なんか来るよ！",
+        "ko": "위쪽이야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_9_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "That's the control panel. It's just like the one we saw at the gate of the Park.",
+        "zh-TW": "那邊就是控制面板了，和園區大門前那個一樣耶。",
+        "zh-CN": "那边就是操作面板了，和园区大门前那个一样耶。",
+        "ja": "操作パネル、あれだね！　実験エリア入ったとこのやつと同じかな。",
+        "ko": "저기 조작 패널이 있어. 실험 구역 정문 앞에 있는 것과 똑같아 보여."
+       }
+      },
+      {
+       "key": "radio_e2m5_9_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's take care of the enemies first.",
+        "zh-TW": "先解決敵人。",
+        "zh-CN": "先解决敌人。",
+        "ja": "まずは敵を片付けてしまいましょう。",
+        "ko": "먼저 적을 처리하자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_19",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_19_001",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Blighted LBs, they turned this place into a dump... Ugh. I won't let them get away with this!",
+        "zh-TW": "裂地者把這棟樓搞得這麼亂……啊，我可不會輕易放過他們！",
+        "zh-CN": "裂地者把这栋楼搞得这么乱……啊，我可不会轻易放过他们！",
+        "ja": "ランドブレーカーのヤツ、研究所の建物がぐちゃぐちゃじゃん……もー、タダじゃ済まさないんだからね！",
+        "ko": "랜드브레이커들이 건물을 엉망진창으로 만들었네... 진짜 가만 안 두겠어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5_24",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5_24_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "They're after the Prototype!",
+        "zh-TW": "他們衝著原型機來了！",
+        "zh-CN": "他们冲着原型机来了！",
+        "ja": "試作モデルが狙われている！",
+        "ko": "놈들이 프로토타입을 노리고 있어!"
+       }
+      },
+      {
+       "key": "radio_e2m5_24_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I know! We gotta keep Tata safe!",
+        "zh-TW": "我知道——可要保護好塔塔！",
+        "zh-CN": "我知道——可得保护好塔塔！",
+        "ja": "わかってる――タタを守るよ！",
+        "ko": "알고 있어. 타타를 꼭 지켜야 해!"
+       }
+      },
+      {
+       "key": "radio_e2m5_24_003",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Hey! Keep this pink-haired genius safe as well!",
+        "zh-TW": "也要保護好我這個天才啦！",
+        "zh-CN": "也要保护好我这个天才啦！",
+        "ja": "ついでに、超大天才のアタシのことも守ってよー！",
+        "ko": "나 같은 천재도 지켜주는 거 잊지 말고!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e2m5_2",
+  "dlg_e2m5_4",
+  "dlg_e2m5_5"
+ ],
+ "notPlayed": [
+  "dlg_e2m5_6"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e2m5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e2m5"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

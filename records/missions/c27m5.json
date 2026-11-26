@@ -1,0 +1,806 @@
+{
+ "id": "c27m5",
+ "name": {
+  "en": "'Twas One River That Gave Us Drink",
+  "zh-TW": "共飲一江水",
+  "zh-CN": "共饮一江水",
+  "ja": "山川同天",
+  "ko": "같은 강물을 마시며"
+ },
+ "description": {
+  "en": "Accept Tangtang's invitation and look for her.",
+  "zh-TW": "應湯湯邀請，前去尋找。",
+  "zh-CN": "应汤汤邀请，前去寻找。",
+  "ja": "タンタンと約束した場所に向かおう。",
+  "ko": "탕탕의 메시지 따라 찾으러 간다."
+ },
+ "parts": [
+  "c27m5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 7,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "The Long Feud",
+   "zh-TW": "鬩牆",
+   "zh-CN": "阋墙",
+   "ja": "永き因縁",
+   "ko": "내부 분열"
+  }
+ },
+ "prev": {
+  "id": "c27m4",
+  "name": {
+   "en": "Purity Reveals the Stubborn Stone",
+   "zh-TW": "水清頑石現",
+   "zh-CN": "水清顽石现",
+   "ja": "水澄めば、石見え",
+   "ko": "맑아진 물 아래 잠든 암석"
+  }
+ },
+ "next": {
+  "id": "e8m1",
+  "name": {
+   "en": "Like Fire and Ice",
+   "zh-TW": "水火不容",
+   "zh-CN": "水火不容",
+   "ja": "水と油",
+   "ko": "물과 불은 함께할 수 없다"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "c27m5_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Read Tangtang's message",
+     "zh-TW": "查看湯湯傳來的訊息",
+     "zh-CN": "查看汤汤发来的消息",
+     "ja": "タンタンから届いたメッセージを確認する",
+     "ko": "탕탕이 보낸 메시지를 확인하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_c27m5_1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_c27m5_1_001",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Fancy Arvaynew... I guess she's trying to type Fangxing Avenue.",
+          "zh-TW": "方興衡……她說的是方興衢吧？",
+          "zh-CN": "方兴衡……她说的是方兴衢吧？",
+          "ja": "方向街……方興街のことかな。",
+          "ko": "방흥괴리... 방흥거리를 말하는 거겠지?"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "c27m5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Fangxing Avenue",
+     "zh-TW": "前往方興衢",
+     "zh-CN": "前往方兴衢",
+     "ja": "方興街に向かう",
+     "ko": "방흥거리로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m5_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Buy a balloon for Tangtang",
+     "zh-TW": "幫湯湯買一個氣球",
+     "zh-CN": "为汤汤买一个气球",
+     "ja": "タンタンに風船を買ってあげる",
+     "ko": "탕탕을 위해 풍선을 구매하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m5_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Get some food for Tangtang",
+     "zh-TW": "帶湯湯去吃點東西",
+     "zh-CN": "带汤汤去吃点东西",
+     "ja": "タンタンを食事に連れていく",
+     "ko": "탕탕을 데리고 밥 먹으러 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m5_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the hot pot eatery",
+     "zh-TW": "前往火鍋店",
+     "zh-CN": "前往火锅店",
+     "ja": "火鍋屋に向かう",
+     "ko": "훠궈집으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m5_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Main Pillar Office",
+     "zh-TW": "前往總樁辦公室",
+     "zh-CN": "前往总桩办公室",
+     "ja": "総杭執務室に向かう",
+     "ko": "주 기둥 사무실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Escort Tangtang back to Qingbo Stockade",
+     "zh-TW": "送湯湯返回清波寨",
+     "zh-CN": "送汤汤返回清波寨",
+     "ja": "タンタンを清波砦まで送る",
+     "ko": "탕탕을 청파채로 데려다 주기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_c27m5_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_c27m5_1_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hey, kiddo! See these super runes? I'll trade them for the balloon!",
+        "zh-TW": "小孩，我拿這張符跟你換這個氣球！",
+        "zh-CN": "小孩儿，我拿这张符和你换这个气球！",
+        "ja": "おい、ガキ！　このお守りやる。その風船と交換だ！",
+        "ko": "꼬마야, 네 풍선이랑 내 호신부랑 바꾸자!"
+       }
+      },
+      {
+       "key": "dlg_c27m5_1_002",
+       "speaker": {
+        "en": "Xiao Xiang{Xiao Xiang}",
+        "zh-TW": "小橡{小祥}",
+        "zh-CN": "小橡{小祥}",
+        "ja": "シアン{シアン}",
+        "ko": "상이{상이}"
+       },
+       "text": {
+        "en": "No way! Your runes are super buggly.",
+        "zh-TW": "不要，它畫得好醜。",
+        "zh-CN": "不要，它画得好丑。",
+        "ja": "やだよ。そんなヘンなのいらない。",
+        "ko": "싫어요, 못 생겼잖아요."
+       }
+      },
+      {
+       "key": "dlg_c27m5_1_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "'Cos you got no idea what it can do! These are runes of protection! They're real expensive, you know!",
+        "zh-TW": "你這就是不懂行了！這張符能保平安的，很貴重！",
+        "zh-CN": "你这就是不懂行了！这张符能保平安的，很贵重！",
+        "ja": "わかってねーな。これは命を守ってくれんだ！　すげー貴重なんだぞ！",
+        "ko": "얘가 뭘 모르네! 이건 안전하게 지켜주는 호신부라고, 엄청 귀한 거야!"
+       }
+      },
+      {
+       "key": "dlg_c27m5_1_004",
+       "speaker": {
+        "en": "Xiao Xiang{Xiao Xiang}",
+        "zh-TW": "小橡{小祥}",
+        "zh-CN": "小橡{小祥}",
+        "ja": "シアン{シアン}",
+        "ko": "상이{상이}"
+       },
+       "text": {
+        "en": "Mama warned me about nice strangers! Thieves and cheats!",
+        "zh-TW": "媽媽說，無事獻殷勤，非奸即盜。",
+        "zh-CN": "妈妈说，无事献殷勤，非奸即盗。",
+        "ja": "おかあさんが言ってたもん。「タダでいいものくれる人はあやしい」って。",
+        "ko": "엄마가 아무 이유 없이 잘해주는 사람은 꿍꿍이가 있는 거라고 그랬어요."
+       }
+      },
+      {
+       "key": "dlg_c27m5_1_005",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Your Mama is wrong! I'm the Chief of Qingbo! A true hero!",
+        "zh-TW": "胡說！我可是清波寨大當家！光明磊落！",
+        "zh-CN": "胡说！我可是清波寨大当家！光明磊落！",
+        "ja": "そんなことねー！　俺様は清波砦の大親分だぞ！　怪しくねーぞ！",
+        "ko": "꿍꿍이가 있다니! 난 청파채의 대당가란 말이야, 떳떳하다고!"
+       }
+      },
+      {
+       "key": "dlg_c27m5_1_006",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Ugh... Am I that bad? And why does Darkmask get more popularity points while wearing that mean-looking mask?",
+        "zh-TW": "……我有那麼討人厭嗎？明明黑面煞看起來比我兇多了，憑什麼那傢伙就那麼受歡迎。",
+        "zh-CN": "（嘀咕）……我有那么讨人厌吗？明明黑面煞看着比我凶多了，凭什么那家伙就那么受欢迎。",
+        "ja": "……んでだよ……黒夜叉のほーがよっぽどヘンで怖えーカッコしてんのによ……あいつだけチヤホヤされて……",
+        "ko": "내가 그렇게 싫은가? 생긴 건 검은 가면이 나보다 더 험상궂게 생겼는데, 왜 다들 걔를 더 좋아하는 거지."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m5_1_1_001",
+         "text": {
+          "en": "'Cos this is my turf, kiddo.",
+          "zh-TW": "因為這裡是我的地盤啊。",
+          "zh-CN": "因为这里是我的地盘啊。",
+          "ja": "ここは自分の縄張りだからね。",
+          "ko": "왜냐면 여긴 내 구역이니까."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_c27m5_1_1_002",
+         "text": {
+          "en": "You're too majestic for most people, Chief.",
+          "zh-TW": "因為大當家氣勢非凡，不是一般人能夠承受的。",
+          "zh-CN": "因为大当家气势非凡，不是一般人能够承受的。",
+          "ja": "大親分の気迫はすごい。普通の人ならビビっちゃうかも。",
+          "ko": "왜냐면 대당가의 기세라는 건 대단해서, 평범한 사람이 감당할 수 있는 게 아니거든."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m5_1_009",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "When did you arrive?!",
+        "zh-TW": "你什麼時候來的？",
+        "zh-CN": "你什么时候来的？",
+        "ja": "……お前、いつからいたんだよ！",
+        "ko": "언제 왔어?!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m5_1_2_001",
+         "text": {
+          "en": "While you're trying to steal that kid's balloon.",
+          "zh-TW": "在你騙小孩的時候。",
+          "zh-CN": "在你骗小孩的时候。",
+          "ja": "子どもを騙そうとしていたときから。",
+          "ko": "네가 꼬마를 속이고 있을 때?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_c27m5_1_2_002",
+         "text": {
+          "en": "While you're being a nice stranger.",
+          "zh-TW": "在你獻殷勤的時候。",
+          "zh-CN": "在你献殷勤的时候。",
+          "ja": "子どもに媚びを売っていたときから。",
+          "ko": "네가 아무 이유없이 잘해주고 있을 때?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m5_1_012",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "You're supposed to be my underling! How could you just stand by and watch?",
+        "zh-TW": "你還是我手下呢，就光看著，也不幫幫我！",
+        "zh-CN": "你还是我手下呢，就光看着，也不帮帮我！",
+        "ja": "チッ、子分のくせに……黙ってねーで、手伝え！",
+        "ko": "뭐야, 그럼 날 좀 도와줬어야지! 넌 내 부하잖아!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m5_1_3_002",
+         "text": {
+          "en": "Of course, Chief. At your service, Chief.",
+          "zh-TW": "馬上為大當家排憂解難。",
+          "zh-CN": "这就为大当家排忧解难。",
+          "ja": "大親分のご要望とあらば。",
+          "ko": "알았어. 그럼 이제부터 대당가의 근심을 해결해 줄게."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m5_1_013",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hmph.",
+        "zh-TW": "哼。",
+        "zh-CN": "哼。",
+        "ja": "ふん……",
+        "ko": "흥."
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_c27m5_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_c27m5_2_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Thanks a lot, Darkmask! I already got my eyes on this cute chubby thing! Always wanted to steal one for myself whenever I visit the city.",
+        "zh-TW": "謝啦，黑面煞！我早就看這小玩意兒可愛了，以前來武陵城，一直想偷一隻回去。",
+        "zh-CN": "谢啦，黑面煞！我早就瞅这小玩意儿可爱了，以前来武陵城，一直想偷一只回去。",
+        "ja": "ありがとな、黒夜叉！　これ、ずっと目つけてて……1つパクってやろーって前から狙ってたんだ。",
+        "ko": "고마워! 헤헤, 이게 너무 귀여워서 무릉성에 올 때마다 몰래 하나 가져가고 싶을 정도였다니까."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m5_2_1_001",
+         "text": {
+          "en": "So, why are you swaggering about in Wuling City?",
+          "zh-TW": "話說，你今天怎麼大搖大擺出現在武陵城了。",
+          "zh-CN": "话说，你今天怎么大摇大摆出现在武陵城了。",
+          "ja": "そういえば、今日はどうして堂々と武陵城に？",
+          "ko": "그나저나 오늘은 무슨 일로 무릉성에 온 거야?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m5_2_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hee. I didn't sneak here. I actually got an invite from the mad woman.",
+        "zh-TW": "今天可不是我偷跑來的，是紅臉婆請我進來的。",
+        "zh-CN": "今天可不是我偷跑来的，是红脸婆请我进来的。",
+        "ja": "赤ババアに呼ばれたんだよ。だから今日は忍び込んだりしてねーぞ！",
+        "ko": "몰래 들어온 건 아니야, 그 불같은 아줌마가 날 불렀거든."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m5_2_2_001",
+         "text": {
+          "en": "Mi Fu invited you in?",
+          "zh-TW": "弭弗請你？",
+          "zh-CN": "弭弗请你？",
+          "ja": "ミフに呼ばれた？",
+          "ko": "미브 씨가 널 불렀다고?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m5_2_011",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Yes she did. Mad woman got some really important biz for me!",
+        "zh-TW": "對啊，紅臉婆今天要請我辦件重要的大事！",
+        "zh-CN": "对啊，红脸婆今天要请我办件要紧的大事！",
+        "ja": "おう。なんか大事な用事があって、俺様に「ぜひお願い」したいらしーぜ。",
+        "ko": "응! 뭔가 엄청 중요한 일을 부탁하겠대!"
+       }
+      },
+      {
+       "key": "dlg_c27m5_2_012",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I ... uh ... rushed here ... and skipped my lunch...",
+        "zh-TW": "但我來得比較急……沒吃飯……",
+        "zh-CN": "但我来得急……没吃饭……",
+        "ja": "チッ、急いで来たから……メシ食いっぱぐれて……",
+        "ko": "아, 너무 급하게 오는 바람에, 밥 먹는 걸 깜빡했네..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m5_2_4_001",
+         "text": {
+          "en": "Let's grab something to eat.",
+          "zh-TW": "我先帶你去吃點東西吧。",
+          "zh-CN": "我先带你去吃点什么吧。",
+          "ja": "まずは何か食べに行こう。",
+          "ko": "그럼 지금 뭐 좀 먹으러 가자."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m5_2_015",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "YEH!! Mi Fu told me everything's on her tab! Let's grab a real feast and bankrupt that angry pink mop!",
+        "zh-TW": "好啊，弭弗說我吃什麼記她帳上。今天我一定把她吃成窮光蛋。",
+        "zh-CN": "好啊，弭弗说我吃什么记她账上。今天我非给她吃成穷光蛋。",
+        "ja": "よし！　赤ババアのツケでいーって言ってたしよ。今日は食いまくって、財布スッカラカンにしてやろーぜ！",
+        "ko": "좋아! 아줌마가 뭘 먹든 괜찮으니까 다 자기 이름 앞으로 달아두라고 했어. 오늘 아주 파산시켜 버려야지!"
+       }
+      },
+      {
+       "key": "dlg_c27m5_2_014",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "But ... this is also my very first time not sneaking around the city. BRRR —",
+        "zh-TW": "不過……第一次來這裡不用偷偷摸摸的，噫——",
+        "zh-CN": "不过……头一次来这儿不用偷偷摸摸的，噫——",
+        "ja": "でも、ここで普通にしてんの初めてすぎて……あー……",
+        "ko": "근데... 매번 숨어서 다니기만 해서 그런가, 뭐랄까..."
+       }
+      },
+      {
+       "key": "dlg_c27m5_2_016",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "This doesn't feel right at all.",
+        "zh-TW": "還真的有點不自在。",
+        "zh-CN": "还真有点不自在。",
+        "ja": "逆に、落ち着かねー。",
+        "ko": "좀 어색하네..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m5_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m5_3_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Yummy-yummy hits my soul! Rumbly, tumbly my tummy roars —",
+        "zh-TW": "香氣來把魂兒勾，姑奶奶肚裡打鼓忙——",
+        "zh-CN": "香气来把魂儿勾，姑奶奶肚里打鼓忙——",
+        "ja": "心ふわふわ、香りわくわく、お腹グーグー俺様……",
+        "ko": "바람을 타고 불어오는 맛있는 냄새 내 마음 설레게 하네, 이몸의 배는 꼬르르륵..."
+       }
+      },
+      {
+       "key": "radio_c27m5_3_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hey. I think I've been here...",
+        "zh-TW": "嗯？這條路怎麼有點眼熟……",
+        "zh-CN": "嗯？这条路咋有点眼熟……",
+        "ja": "あ？　この道、なんか見覚えあんな……",
+        "ko": "응? 이 길... 왠지 익숙한데?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m5_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m5_5_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Darkmask... Lead the way!",
+        "zh-TW": "你……你帶路！",
+        "zh-CN": "你……你带路！",
+        "ja": "お、お前……案内しろ！",
+        "ko": "네... 네가 앞장 서!"
+       }
+      },
+      {
+       "key": "radio_c27m5_5_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "You sure you aren't nervous?",
+        "zh-TW": "真的不是緊張嗎？",
+        "zh-CN": "真不是紧张吗？",
+        "ja": "本当は緊張しているよね。",
+        "ko": "진짜 긴장 안 하는 거 맞아?"
+       }
+      },
+      {
+       "key": "radio_c27m5_5_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Nonsense, kiddo! Your Chief never felt nervous in her life! Nuh-uh!",
+        "zh-TW": "胡扯！姑奶奶生下來就不知道「緊張」這兩個字怎麼寫！",
+        "zh-CN": "胡扯！姑奶奶生下来就不知道“紧张”俩字儿怎么写！",
+        "ja": "黙れ！　俺様の頭ん中に「緊張」なんて言葉はねー！",
+        "ko": "당연하지! 이몸은 '긴장'이라는 글자를 쓸 줄도 모른다고!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m5_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m5_6_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "That Zhuang just kept going and going and going... Qingbo City ... Wuling Stockade... My brain feels like jelly right now.",
+        "zh-TW": "想不到那個姓莊的那麼能講……什麼清波城、武陵寨，我腦子裡都快成一團漿糊了。",
+        "zh-CN": "想不到那个姓庄的那么能讲……什么清波城、武陵寨，我脑子里都快成一团糨糊了。",
+        "ja": "おい、あのゾアンってヤツ……すげー喋るじゃねーか……清波城、武陵砦……頭がぐわんぐわんする……",
+        "ko": "난... 장 씨가... 이렇게 말을 잘하는 사람일 줄 몰랐어... 청파성, 무릉채... 머리가 어질어질해..."
+       }
+      },
+      {
+       "key": "radio_c27m5_6_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I'm finished, Darkmask... We gotta find a nice comfy place to take a proper nap.",
+        "zh-TW": "不行了……黑面煞，我們得找個地方好好休息一下。",
+        "zh-CN": "不行了……黑面煞，我们得找个地方好好休息下。",
+        "ja": "もー限界だ……黒夜叉、どっかで休もーぜ……",
+        "ko": "안 되겠다, 검은 가면. 우리 좀 쉬자."
+       }
+      },
+      {
+       "key": "radio_c27m5_6_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I... I'm so dizzy right now...",
+        "zh-TW": "我、我頭暈……",
+        "zh-CN": "我、我犯晕乎……",
+        "ja": "お、俺様……目がチカチカすんぜ……",
+        "ko": "너무 어지러워."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_c27m5_4",
+  "dlg_c27m5_8",
+  "dlg_c27m5_9",
+  "dlg_c27m5_10"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/c27m5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/c27m5"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

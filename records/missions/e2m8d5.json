@@ -1,0 +1,326 @@
+{
+ "id": "e2m8d5",
+ "name": {
+  "en": "Eve of Battle",
+  "zh-TW": "臨戰休整",
+  "zh-CN": "临战休整",
+  "ja": "臨戦前夜",
+  "ko": "전투 전 정비"
+ },
+ "description": {
+  "en": "You have arrived at the shaft leading to the Power Plateau, but the path ahead is even more perilous. Perlica advises making thorough preparations before moving on.",
+  "zh-TW": "管理員一行人抵達了通往供能高地的索道，但接下來的道路更加危機四伏，佩麗卡建議管理員做好準備後再繼續前進。",
+  "zh-CN": "管理员一行人抵达了通往供能高地的索道，但接下来的道路更加危机四伏，佩丽卡建议管理员做足准备后再继续前进。",
+  "ja": "エネルギー高地へと続くロープがある場所に到着した。この先には、さらなる危険が待ち受けている。ペリカは準備を整えてから進むようにと言った。",
+  "ko": "관리자 일행은 에너지 공급 고지로 통하는 집라인에 도착했다. 앞으로 다가올 위기를 대비하기 위해 펠리카는 충분히 재정비하고 출발할 것을 제안한다."
+ },
+ "parts": [
+  "e2m8d5"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e2m8",
+  "name": {
+   "en": "Cradle of the Ages",
+   "zh-TW": "世代搖籃",
+   "zh-CN": "世代摇篮",
+   "ja": "時代揺籠",
+   "ko": "세대의 요람"
+  }
+ },
+ "next": {
+  "id": "e3m1",
+  "name": {
+   "en": "Entering the Endgame",
+   "zh-TW": "初入終局",
+   "zh-CN": "初入终局",
+   "ja": "終局幕開",
+   "ko": "시작과 끝"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m8d5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica",
+     "zh-TW": "與佩麗卡交談",
+     "zh-CN": "与佩丽卡交谈",
+     "ja": "ペリカと話す",
+     "ko": "펠리카와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m8d5_1",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m8d5_1_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Endmin, we're getting closer to Nefarith...",
+          "zh-TW": "管理員，我們距離聶菲斯已經越來越近了……",
+          "zh-CN": "管理员，我们距离聂菲斯已经越来越近了……",
+          "ja": "管理人。ネファリスのところまで、あとわずかです……",
+          "ko": "관리자, 네파리스가 있는 곳에 점점 더 가까워지고 있어..."
+         }
+        },
+        {
+         "key": "dlg_e2m8d5_1_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "A terrible battle may be inevitable... We should be fully prepared before we approach the Landbreakers.",
+          "zh-TW": "到時候與她必定又有一場大戰……還是做足準備再出發吧。",
+          "zh-CN": "到时候与她必定又有一场大战……还是做足准备再出发吧。",
+          "ja": "間違いなく、厳しい戦いになります。しっかり準備を整えてから、出発しましょう。",
+          "ko": "힘든 싸움이 될 거야... 만반의 준비를 하고 다시 출발하는 게 어때?"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m8d5_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Reach Authority Level 34",
+     "zh-TW": "將權限等階提升至34級",
+     "zh-CN": "将权限等阶提升至34级",
+     "ja": "行動レベルを34までアップする",
+     "ko": "권한 등급을 34레벨까지 올리기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m8d5_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Once you are fully prepared, talk to Perlica",
+     "zh-TW": "準備充足後與佩麗卡交談",
+     "zh-CN": "准备充足后与佩丽卡交谈",
+     "ja": "準備ができたらペリカと話す",
+     "ko": "준비를 끝낸 다음 펠리카와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m8d5_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica",
+     "zh-TW": "與佩麗卡交談",
+     "zh-CN": "与佩丽卡交谈",
+     "ja": "ペリカと話す",
+     "ko": "펠리카와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m8d5_4",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m8d5_4_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Ready to go, Endmin?",
+          "zh-TW": "管理員，你已經做好準備了嗎？",
+          "zh-CN": "管理员，你已经做好准备了吗？",
+          "ja": "管理人、準備はできましたか？",
+          "ko": "관리자, 준비 다 됐어?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e2m8d5_4_1_001",
+           "text": {
+            "en": "Ready to roll.",
+            "zh-TW": "已經準備完畢。",
+            "zh-CN": "已经准备完毕。",
+            "ja": "うん。",
+            "ko": "준비됐어."
+           },
+           "lines": [
+            {
+             "key": "dlg_e2m8d5_4_003",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Alright then. Let's roll, team.",
+              "zh-TW": "好，那我們這就出發。",
+              "zh-CN": "好，那我们这就出发。",
+              "ja": "では、出発しましょう。",
+              "ko": "좋아, 그럼 바로 출발하자."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e2m8d5_4_1_002",
+           "text": {
+            "en": "Not yet. Give me some time.",
+            "zh-TW": "還需要一點時間。",
+            "zh-CN": "还需要一点时间。",
+            "ja": "もう少しだけ、待って欲しい。",
+            "ko": "시간이 조금 더 필요할 것 같아."
+           },
+           "lines": [
+            {
+             "key": "dlg_e2m8d5_4_005",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Sure. I also believe we should rest here for a while. Let's move out once everyone's ready.",
+              "zh-TW": "沒關係，我們也需要在這裡休息一下，等萬事俱備後再繼續前進吧。",
+              "zh-CN": "没事，我们也需要在这里休整一下，等万事俱备后再继续前进吧。",
+              "ja": "問題ありません。私たちも少し休みたいと思っていましたから……準備ができたら、出発しましょう。",
+              "ko": "그래, 우리도 조금 더 쉬어야 하니까, 모든 준비가 끝나면 다시 출발하자."
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m8d5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Power Plateau",
+     "zh-TW": "前往供能高地",
+     "zh-CN": "前往供能高地",
+     "ja": "エネルギー高地に向かう",
+     "ko": "에너지 공급 고지로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m8d5_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Complete Operational Manual missions and earn Operational EXP and rewards",
+     "zh-TW": "完成行動手冊，獲得大量行動資歷與獎勵",
+     "zh-CN": "完成行动手册，获取大量行动资历与奖励",
+     "ja": "案内所で行動遍歴や報酬を獲得する",
+     "ko": "작전 매뉴얼을 완료하고 작전 경력을 올리고 보상을 획득하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [],
+ "leftOut": [],
+ "notPlayed": [
+  "dlg_e2m8d5_2",
+  "dlg_e2m8d5_3"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e2m8d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e2m8d5"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

@@ -1,0 +1,1656 @@
+{
+ "id": "e1m2",
+ "name": {
+  "en": "Valley Reboot",
+  "zh-TW": "谷地重啟",
+  "zh-CN": "谷地重启",
+  "ja": "谷地再開",
+  "ko": "협곡 재가동"
+ },
+ "description": {
+  "en": "Activating the Protocol Resonance Tower will restore power to the Hub Base. Head to the reserved location outside the base and deploy the Protocol Automation-Core.",
+  "zh-TW": "啟動協議共振塔能夠恢復樞紐區基地的供電。前往基地外的預留地點，部署協議核心。",
+  "zh-CN": "启动协议共振塔能够恢复枢纽区基地的供电。前往基地外的预留地点，部署协议核心。",
+  "ja": "協約共振タワーを起動すれば、中枢基地への電力供給が復旧する。基地の外にある設置予定場所へ向かい、協約核心を設置しよう。",
+  "ko": "프로토콜 공명탑을 가동하면 거점 지역 기지의 전력 공급을 회복할 수 있다. 기지 밖에 미리 봐둔 곳으로 이동하여 프로토콜 코어를 배치해야 한다."
+ },
+ "parts": [
+  "e1m2"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 1,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "The Broken Lands",
+   "zh-TW": "碎裂大地",
+   "zh-CN": "碎裂大地",
+   "ja": "砕かれし大地",
+   "ko": "파괴된 대지"
+  }
+ },
+ "prev": {
+  "id": "e1m1",
+  "name": {
+   "en": "Break the Siege",
+   "zh-TW": "基地解圍",
+   "zh-CN": "基地解围",
+   "ja": "基地救援",
+   "ko": "기지 구출"
+  }
+ },
+ "next": {
+  "id": "e1m3",
+  "name": {
+   "en": "Rally and Unite",
+   "zh-TW": "重整旗鼓",
+   "zh-CN": "重整旗鼓",
+   "ja": "仕切り直し",
+   "ko": "재출발"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e1m2_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Activate the TP Point",
+     "zh-TW": "啟用協議傳送點",
+     "zh-CN": "激活协议传送点",
+     "ja": "協約転送ポイントを起動する",
+     "ko": "프로토콜 전송 지점을 활성화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m2_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the base outskirts",
+     "zh-TW": "前往基地外圍",
+     "zh-CN": "前往基地外围",
+     "ja": "基地の外に出る",
+     "ko": "기지 외곽으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m2_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the deployment area",
+     "zh-TW": "前往預定部署區域",
+     "zh-CN": "前往预定部署区域",
+     "ja": "設置予定エリアに向かう",
+     "ko": "배치 예정 구역으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m2_q#13",
+    "e1m2_q#4",
+    "e1m2_q#5",
+    "e1m2_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreaker mob",
+     "zh-TW": "擊敗裂地者群集",
+     "zh-CN": "击败裂地者集群",
+     "ja": "ランドブレーカーの集団を倒す",
+     "ko": "랜드브레이커 무리를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m2_q#6",
+    "e1m2_q#7",
+    "e1m2_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Deploy the Protocol Automation-Core",
+     "zh-TW": "部署協議核心",
+     "zh-CN": "部署协议核心",
+     "ja": "協約核心を設置する",
+     "ko": "프로토콜 코어를 배치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m2_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Rescue the trapped UWST crew mates",
+     "zh-TW": "解救受困的工團成員",
+     "zh-CN": "解救遇困的工团成员",
+     "ja": "囲まれた工業団員を助ける",
+     "ko": "위험에 처한 공단 직원을 구출하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m2_q#28",
+    "e1m2_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Start power transmission from the PAC",
+     "zh-TW": "從協議核心開始運輸電力",
+     "zh-CN": "从协议核心开始电力运输",
+     "ja": "協約核心から送電を始める",
+     "ko": "프로토콜 코어에서 전력 운송을 시작하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m2_q#21",
+    "e1m2_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Plug the power transmission cable into the Relay Tower",
+     "zh-TW": "為中繼器供電",
+     "zh-CN": "为中继器供电",
+     "ja": "中継タワーに電力を供給する",
+     "ko": "중계기에 전력을 공급하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m2_q#22",
+    "e1m2_q#8",
+    "e1m2_q#11",
+    "e1m2_q#10",
+    "e1m2_q#15",
+    "e1m2_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Transmit power to the Protocol Resonance Tower",
+     "zh-TW": "運輸電力至協議共振塔",
+     "zh-CN": "运输电力至协议共振塔",
+     "ja": "電力を協約共振タワーに送る",
+     "ko": "전력을 프로토콜 공명탑으로 운송하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m2_13",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m2_13_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Endmin, now that the Automation-Core has been deployed, we can finally access various features of our Protocol Synchronizers.",
+          "zh-TW": "管理員，部署協議核心後，協議同步器的各項功能已經可以使用。",
+          "zh-CN": "管理员，部署协议核心后，协议同步器的各项功能已经可以使用。",
+          "ja": "管理人。協約核心が設置されたことで、協約同期装置の各機能が使えるようになりました。",
+          "ko": "관리자, 프로토콜 코어가 배치됐으니 프로토콜 동기화 장치의 여러 기능을 사용할 수 있을 거야."
+         }
+        },
+        {
+         "key": "radio_e1m2_13_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "We can now instantly travel to the PAC as well as various TP Points. This teleportal tech will be extremely helpful for our subsequent operations.",
+          "zh-TW": "我們可以快速到達協議核心和協議傳送點了，協議傳送技術會成為我們接下來的重要助力。",
+          "zh-CN": "我们可以快速到达协议核心和协议传送点了，协议传送技术会成为我们接下来的重要助力。",
+          "ja": "協約核心、そして協約転送ポイントへの移動も可能です。協約転送技術は、今後の任務を遂行するために、欠かせないものになるはずです。",
+          "ko": "이제 프로토콜 코어랑 프로토콜 전송 지점을 빠르게 이동할 수 있어, 프로토콜 전송 기술이 앞으로 우리한테 아주 큰 도움이 될 거야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m2_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m2_1_1_001",
+         "text": {
+          "en": "Are you alright? Did you get hurt?",
+          "zh-TW": "你還好嗎？有受傷嗎？",
+          "zh-CN": "你还好么？有受伤么？",
+          "ja": "君、大丈夫？怪我はない？",
+          "ko": "괜찮으세요? 어디 다치신 곳은 없으신가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m2_1_001",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Hammer Crew}",
+        "zh-TW": "工團成員{e1m2_員工錘}",
+        "zh-CN": "工团成员{e1m2_员工锤}",
+        "ja": "工業団員{e1m2_作業員ハンマー}",
+        "ko": "공단 직원 {e1m2 - 망치를 든 직원}"
+       },
+       "text": {
+        "en": "Hooo... I'm okay. Those LB scab eaters won't beat me that easily. Wait. You're Endfielders! I saw that Ankhor fall right into your Base. I was just thinking about helping you out!",
+        "zh-TW": "還好……我還不至於被這樣幾個裂地者打垮。等等，你們是終末地的人！太好了，我看到錨點落到你們基地裡，還在想要不要去幫忙呢。",
+        "zh-CN": "还好……我还不至于被这么几个裂地者打垮。等等，你们是终末地的人！太好了，我看到锚点落到你们基地里，还在想要不要去帮忙呢。",
+        "ja": "平気だ……この程度のランドブレーカーに負けるほど弱くない……ちょっと待て。もしかして、エンドフィールドか？　アンカーが基地に落ちたのを見た。それで、助けに行こうと思ってたんだ。",
+        "ko": "괜찮아요... 고작 몇몇 랜드브레이커 놈들한테 당할 정도는 아니에요. 잠깐, 엔드필드에서 오신 분들이시군요! 잘됐네요, 안 그래도 당신들 기지로 앵커가 떨어지는 걸 보고, 지원하러 갈까 생각하던 참이었거든요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m2_1_2_001",
+         "text": {
+          "en": "How's the UWST doing?",
+          "zh-TW": "工團的情況怎麼樣了？",
+          "zh-CN": "工团的情况怎么样了？",
+          "ja": "工業団の状況はどう？",
+          "ko": "공단의 상황은 어떤가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m2_1_003",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Hammer Crew}",
+        "zh-TW": "工團成員{e1m2_員工錘}",
+        "zh-CN": "工团成员{e1m2_员工锤}",
+        "ja": "工業団員{e1m2_作業員ハンマー}",
+        "ko": "공단 직원 {e1m2 - 망치를 든 직원}"
+       },
+       "text": {
+        "en": "The Aggeloi and LBs kept trying to get into this place while tearing apart everything we built. We could barely hold them, and had no choice but to beat a fighting retreat...",
+        "zh-TW": "天使和裂地者接二連三地往這跑，實在是招架不住。他們一路破牆拆窗的，我們只能邊打邊撤……",
+        "zh-CN": "天使和裂地者接二连三地往这儿跑，实在招架不住。他们一路破墙拆窗的，我们只能边打边撤……",
+        "ja": "アンゲロスとランドブレーカーが次々に湧いてきて、抑えきれなかった。壁はぶっこ抜く、窓は割るで……結局、退くだけでやっとだった。",
+        "ko": "아겔로스랑 랜드브레이커가 끊임없이 몰려들어서 도저히 버틸 수가 없었어요. 벽을 부수고, 창문을 박살 내며 밀고 들어오는 통에... 저희는 싸우면서 조금씩 후퇴하는 수밖에는 없었죠..."
+       }
+      },
+      {
+       "key": "dlg_e1m2_1_004",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Hammer Crew}",
+        "zh-TW": "工團成員{e1m2_員工錘}",
+        "zh-CN": "工团成员{e1m2_员工锤}",
+        "ja": "工業団員{e1m2_作業員ハンマー}",
+        "ko": "공단 직원 {e1m2 - 망치를 든 직원}"
+       },
+       "text": {
+        "en": "Anyway, appreciate the help! I gotta fix our facilities here. Once I'm done with that, I'll go bandit-smashing with my hammer right here.",
+        "zh-TW": "總之，謝謝你們！我得先修好這裡的設施，然後回去敲死這群土匪強盜。",
+        "zh-CN": "总之，谢谢你们！我得先修好这里的设施，然后回去敲死这群土匪强盗。",
+        "ja": "とにかく、助かったよ。俺はまず施設を修理する。それが終わったら、強盗の野郎をぶん殴ってやるんだ。",
+        "ko": "아무튼 정말 감사해요! 전 일단 여기 시설부터 수리해 놓고, 다시 그 강도 녀석들을 혼내주러 돌아가야겠어요."
+       }
+      },
+      {
+       "key": "dlg_e1m2_1_007",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Hammer Crew}",
+        "zh-TW": "工團成員{e1m2_員工錘}",
+        "zh-CN": "工团成员{e1m2_员工锤}",
+        "ja": "工業団員{e1m2_作業員ハンマー}",
+        "ko": "공단 직원 {e1m2 - 망치를 든 직원}"
+       },
+       "text": {
+        "en": "I still have two buddies out there. If you see an Elafia and Forte, tell them to bring their arsenal. I'll get myself ready for a major slugfest!",
+        "zh-TW": "我還有兩個兄弟，要是你們在路上看到一個埃拉菲亞和一個豐蹄，記得讓他們帶上傢伙，我先準備起來！",
+        "zh-CN": "我还有两个兄弟，要是你们在路上见到一个埃拉菲亚和一个丰蹄，记得让他们带上家伙什儿，我先准备起来！",
+        "ja": "それから、俺には2人仲間がいるんだ。道中、エラフィアとフォルテを見かけたら、武器を持ってくるように伝えてほしい。俺は先に準備をしておくからさ。",
+        "ko": "아, 그리고... 혹시 이동하시는 중에 엘라피아랑 포르테를 보신다면 꼭 장비를 챙겨와 달라고 말을 좀 전해주세요. 그럼 전 먼저 준비하고 있겠습니다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m2_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m2_2_001",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Wrench Crew}",
+        "zh-TW": "工團成員{e1m2_員工扳手}",
+        "zh-CN": "工团成员{e1m2_员工扳手}",
+        "ja": "工業団員{e1m2_作業員レンチ}",
+        "ko": "공단 직원 {e1m2 - 스패너를 든 직원}"
+       },
+       "text": {
+        "en": "Thank you so much... I got jumped by these pipefaced rascals... Darn it, that was embarrassing.",
+        "zh-TW": "謝謝你們……真丟臉……竟然被這些小毛賊抓起來羞辱……",
+        "zh-CN": "谢谢你们……真丢脸……竟然被这些小毛贼抓起来羞辱……",
+        "ja": "感謝する……まったく、つまらない姿を見せたな。まさか、こんなケチな野郎共に捕まって恥を晒すとは……",
+        "ko": "감사합니다... 정말 창피하네요... 저따위 좀도둑한테 잡혀서 이런 수모를 당하다니..."
+       }
+      },
+      {
+       "key": "dlg_e1m2_2_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Rascals...? Well, Landbreakers can be rather dangerous to the ordinary folk, you know...",
+        "zh-TW": "小毛賊……裂地者對於普通人而言，還是蠻危險的一群人吧……",
+        "zh-CN": "小毛贼……裂地者对于普通人而言，还是挺危险的一群人吧……",
+        "ja": "「ケチな野郎」かあ……ランドブレーカーってさ、やっぱり普通の人から見たら怖いって感じなのかな。",
+        "ko": "좀도둑이라니... 그래도 보통 민간인에게는 랜드브레이커가 꽤나 위험한 존재일 텐데요..."
+       }
+      },
+      {
+       "key": "dlg_e1m2_2_003",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Wrench Crew}",
+        "zh-TW": "工團成員{e1m2_員工扳手}",
+        "zh-CN": "工团成员{e1m2_员工扳手}",
+        "ja": "工業団員{e1m2_作業員レンチ}",
+        "ko": "공단 직원 {e1m2 - 스패너를 든 직원}"
+       },
+       "text": {
+        "en": "Dangerous indeed. You look like Endfielders. I guess you ... took care of your Ankhor problem.",
+        "zh-TW": "嗯？看樣子，你們是終末地的人？那看來錨點的事情解決了？",
+        "zh-CN": "嗯？看模样，你们是终末地的人？那看来锚点的事儿解决了？",
+        "ja": "ん？　その格好は……エンドフィールドか？　アンカーの件は、もう大丈夫なのか？",
+        "ko": "음? 모습을 보니 엔드필드에서 오셨군요? 그럼 앵커는 이미 해결된 건가요?"
+       }
+      },
+      {
+       "key": "dlg_e1m2_2_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Our Base is safe for now. However, we also had to fight off an unexpected Landbreaker raid. We're out here to solve the issue.",
+        "zh-TW": "基地暫時安全。不過裂地者的入侵仍是意料之外，我們正是來解決這個問題的。",
+        "zh-CN": "基地暂时安全。不过裂地者的入侵仍是意料之外，我们正是来解决这个问题的。",
+        "ja": "基地のことなら、今は無事よ。でも、その後に来たランドブレーカーの件で……ここに来た。",
+        "ko": "기지는 지금은 안전해요. 하지만 랜드브레이커의 침입은 확실히 예상 밖의 일이었어요. 저희는 바로 이 문제를 해결하러 온 거고요."
+       }
+      },
+      {
+       "key": "dlg_e1m2_2_005",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Wrench Crew}",
+        "zh-TW": "工團成員{e1m2_員工扳手}",
+        "zh-CN": "工团成员{e1m2_员工扳手}",
+        "ja": "工業団員{e1m2_作業員レンチ}",
+        "ko": "공단 직원 {e1m2 - 스패너를 든 직원}"
+       },
+       "text": {
+        "en": "Solve the issue? That means every last one of those breaker scum, right?",
+        "zh-TW": "幹掉所有裂地者？",
+        "zh-CN": "干掉所有裂地者？",
+        "ja": "ランドブレーカーを全員やるのか？",
+        "ko": "랜드브레이커들을 모조리 해치우는 건가요?"
+       }
+      },
+      {
+       "key": "dlg_e1m2_2_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I am totally for that, but ... I guess our priority is to secure the roads. Since so many of our people are injured, we should restore Base operations first.",
+        "zh-TW": "這我倒是沒意見……不過當務之急是確保路線安全。基地裡現在到處都是傷患，我們得趕快恢復基地運作。",
+        "zh-CN": "这我倒是没意见……不过当务之急是确保路线安全。基地里现在到处都是伤员，我们得赶紧恢复基地运作。",
+        "ja": "おっ……それ、いいね？……じゃなくて、今はとりあえず道の安全、確保しに来たんだ。基地、ケガしてる人でいっぱいだしさ。早く復旧させないと。",
+        "ko": "그것도 필요하긴 하죠... 하지만 지금 가장 중요한 건 이동 경로를 확보하는 거예요. 기지 내부에 부상자들이 너무 많아서 한시라도 빨리 기지의 정상 운영을 회복해야 하거든요."
+       }
+      },
+      {
+       "key": "dlg_e1m2_2_007",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Wrench Crew}",
+        "zh-TW": "工團成員{e1m2_員工扳手}",
+        "zh-CN": "工团成员{e1m2_员工扳手}",
+        "ja": "工業団員{e1m2_作業員レンチ}",
+        "ko": "공단 직원 {e1m2 - 스패너를 든 직원}"
+       },
+       "text": {
+        "en": "...Agreed. You bailed me out of a bad sitch. I won't let that happen again.",
+        "zh-TW": "……好。丟了一次臉，這次不能再給你們添麻煩了。",
+        "zh-CN": "……好。丢了一次脸，这次不能再给你们添麻烦了。",
+        "ja": "……そうか。さっき1回恥ずかしいところを見せたしな。これ以上迷惑はかけられない。",
+        "ko": "...알겠어요. 이미 한번 못난 모습을 보였으니, 더 이상 여러분에게 폐를 끼칠 순 없죠."
+       }
+      },
+      {
+       "key": "dlg_e1m2_2_009",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Wrench Crew}",
+        "zh-TW": "工團成員{e1m2_員工扳手}",
+        "zh-CN": "工团成员{e1m2_员工扳手}",
+        "ja": "工業団員{e1m2_作業員レンチ}",
+        "ko": "공단 직원 {e1m2 - 스패너를 든 직원}"
+       },
+       "text": {
+        "en": "I'll head back once I've verified the facilities are alright. If you see my two other brothers out there, tell 'em to look for me.",
+        "zh-TW": "等我確定設施沒事，就立刻回去。路上見到我其他兩個兄弟的話，就叫他們找我。",
+        "zh-CN": "等我确认设施没事，就立刻回去。路上见到我其他两个兄弟的话，就喊他们找我。",
+        "ja": "施設の無事が確認できたら、すぐに戻る。もし、途中で俺の兄弟2人に会ったら……俺のところに来るように伝えてほしい。",
+        "ko": "그럼 저는 시설 상태만 확인하고 돌아갈게요. 혹시 가시는 길에 제 두 형제를 만나시면 저를 찾아오라고 전해주세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m2_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m2_3_001",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Mallet Crew}",
+        "zh-TW": "工團成員{e1m2_員工榔頭}",
+        "zh-CN": "工团成员{e1m2_员工榔头}",
+        "ja": "工業団員{e1m2_作業員トンカチ}",
+        "ko": "공단 직원 {e1m2 - 쇠 지렛대를 든 직원}"
+       },
+       "text": {
+        "en": "Joining the party...? Oh... You're Endfielders. I thought you're with them.",
+        "zh-TW": "嗯？我還以為是他們兩個……你們是終末地的人？",
+        "zh-CN": "嗯？我还以为是他们两个……你们是终末地的人？",
+        "ja": "ん？　あいつら2人かと思ったよ……お前たち、エンドフィールドだな？",
+        "ko": "음? 동생들인 줄 알았는데... 당신들은 엔드필드에서 오신 분들인가요?"
+       }
+      },
+      {
+       "key": "dlg_e1m2_3_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Yes, we're Endfielders. You're wounded... And ... did you do all this?",
+        "zh-TW": "是，你受傷了……這是你做的？",
+        "zh-CN": "是，你受伤了……这是你干的？",
+        "ja": "うん……って、ケガしてるよ！　それに、これ……やったの？",
+        "ko": "네. 다치신 것 같은데... 여기 이거 다 당신이 한 거예요?"
+       }
+      },
+      {
+       "key": "dlg_e1m2_3_003",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Mallet Crew}",
+        "zh-TW": "工團成員{e1m2_員工榔頭}",
+        "zh-CN": "工团成员{e1m2_员工榔头}",
+        "ja": "工業団員{e1m2_作業員トンカチ}",
+        "ko": "공단 직원 {e1m2 - 쇠 지렛대를 든 직원}"
+       },
+       "text": {
+        "en": "I probably did. I got no ideas on fighting the buggerloids, but these raiders? Pfft. All muscle but no brains. I fought worthier opponents in the underground arenas of the Asphalt Roundabout.",
+        "zh-TW": "算是吧。天使我對付不了，但這些流寇空有一身蠻力，還不如在艾什柏環島打黑拳的。",
+        "zh-CN": "算是吧。天使我对付不来，但这些流寇空有一身蛮力，还不如在艾什柏环岛打黑拳的。",
+        "ja": "まあ、そうだ。アンゲロスはさすがに無理だが……こんな非力な強盗じゃ、地下闘技場の連中には、到底及ばねえからな。",
+        "ko": "그런 셈이죠. 제가 아겔로스는 상대할 방법이 없어도, 이런 무식하게 힘만 쓰는 놈들이라면 아스팔트 라운드어바웃에 있는 녀석들보다 한참 못해요."
+       }
+      },
+      {
+       "key": "dlg_e1m2_3_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We're trying to create a safe route to the Hub Base. You can go there to receive medical treatment.",
+        "zh-TW": "我們會確保一條相對安全的路線通向樞紐區基地。你可以回到那裡接受治療。",
+        "zh-CN": "我们会确保一条相对安全的路线通向枢纽区基地。你可以回到那里接受治疗。",
+        "ja": "中枢基地まで、比較的安全なルートを今すぐ確保する。すぐに治療を受けなければ……",
+        "ko": "저희가 거점 지역 기지로 가는 비교적 안전한 경로를 확보할 거예요. 그곳으로 가셔서 치료를 받으시면 돼요."
+       }
+      },
+      {
+       "key": "dlg_e1m2_3_006",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Mallet Crew}",
+        "zh-TW": "工團成員{e1m2_員工榔頭}",
+        "zh-CN": "工团成员{e1m2_员工榔头}",
+        "ja": "工業団員{e1m2_作業員トンカチ}",
+        "ko": "공단 직원 {e1m2 - 쇠 지렛대를 든 직원}"
+       },
+       "text": {
+        "en": "Great. Oh, by the way, I kindly asked this pipeface here a few questions before he passed out. Blightbrain could hardly form a coherent sentence, but he sounds northern.",
+        "zh-TW": "對了，這傢伙昏過去前我問了他兩句，他話都說不清楚，但似乎是從北邊來的。",
+        "zh-CN": "对了，这家伙晕过去前我问了他两句，他话都说不清楚，但似乎是从北边来的。",
+        "ja": "そうだ、こいつが倒れる前に聞いたんだが。北の方から来たと言ってた。まあ、話がまともにできる状態じゃなかったけどな……",
+        "ko": "아 참, 이놈이 기절하기 전에 제가 뭐 좀 물어봤는데요. 말은 제대로 못했지만, 아마도 북쪽에서 온 것 같더라고요."
+       }
+      },
+      {
+       "key": "dlg_e1m2_3_007",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Mallet Crew}",
+        "zh-TW": "工團成員{e1m2_員工榔頭}",
+        "zh-CN": "工团成员{e1m2_员工榔头}",
+        "ja": "工業団員{e1m2_作業員トンカチ}",
+        "ko": "공단 직원 {e1m2 - 쇠 지렛대를 든 직원}"
+       },
+       "text": {
+        "en": "I could faintly make out signs of trouble up north, but I have other business to take care of here...",
+        "zh-TW": "北邊好像隱隱能看到些什麼。不過現在我可管不了了……",
+        "zh-CN": "北边好像隐隐能看到些什么。不过现在我可管不了了……",
+        "ja": "北のほうに、うっすら何か見える気はするが……こんな状況だ、俺にはどうにもできない。",
+        "ko": "북쪽에서는 뭔가 어렴풋이 보인다고 하는 것 같은데... 하지만 저는 지금 그걸 신경 쓸 여유가 없어요..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m2_9",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m2_9_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Woohoo! It's wonderful! It's just like what I've envisaged! We can totally deploy the PAC further north and push into the frontiers...",
+        "zh-TW": "啊……！真是太棒了，和預想的完全一致，這下往更北邊的地方投放協議核心也完全沒問題……",
+        "zh-CN": "啊……！真是太棒了，和预想的完全一致，这下往更北边的地方投放协议核心也完全没问题……",
+        "ja": "おお……！　これはすごい、予想通りだ！　これなら、もっと北にも協約核心を設置して……それでも全く問題は……",
+        "ko": "아...! 정말 완벽해, 예상했던 그대로야. 이제 북쪽 지역에다가 프로토콜 코어를 배치하는 것도 전혀 문제없겠어..."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ahem.",
+        "zh-TW": "咳咳。",
+        "zh-CN": "咳咳。",
+        "ja": "……んんっ……",
+        "ko": "큼큼."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_003",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Ah, sorry. I just got a little too excited. Haha...",
+        "zh-TW": "啊，抱歉，有點太激動了，哈哈……",
+        "zh-CN": "啊，抱歉，有点太激动了，哈哈……",
+        "ja": "おお、すまん……興奮しすぎたな。",
+        "ko": "아이고, 미안해. 내가 너무 흥분했지, 하하..."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_009",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "With the Protocol Automation-Core deployed, this place is now the Core AIC Area. We can begin setting up our tele-protocol network.",
+        "zh-TW": "部署協議核心之後，這裡已經成為了集成核心區域，開始建立協議傳送網路。",
+        "zh-CN": "部署协议核心之后，这里已经成为了集成核心区域，开始建立协议传送网络。",
+        "ja": "協約核心の設置が終わり――ここは「集成工業エリア」となりました。同時に、協約転送ネットワークも構築済みです。",
+        "ko": "프로토콜 코어가 배치되면서 여긴 통합 핵심 구역이 됐어, 이제부터 프로토콜 전송 네트워크의 구축이 시작될 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The AIC Factory will need the Core AIC Area to perform production work. It will also be able to support and satisfy resource needs in its area.",
+        "zh-TW": "集成工業系統依託集成核心區域進行生產運作，能第一時間支援所在地區的各項需求。",
+        "zh-CN": "集成工业系统依托集成核心区域进行生产运作，能第一时间支援所在地区的各项需求。",
+        "ja": "集成工業システムはここを中心として、各地のあらゆる問題に迅速に対応できるようになりました。",
+        "ko": "통합 공업 시스템은 통합 핵심 구역을 기반으로 생산을 진행하게 돼, 해당 지역의 각종 요구에 즉각적으로 대응할 수 있게 되는 거야."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m2_9_1_001",
+         "text": {
+          "en": "Sounds like a very practical idea.",
+          "zh-TW": "很務實的想法。",
+          "zh-CN": "很务实的想法。",
+          "ja": "随分と実用的なんだね。",
+          "ko": "엄청 실용적인데."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m2_9_1_002",
+         "text": {
+          "en": "I think I'm starting to know how it works.",
+          "zh-TW": "我開始明白它的用途了。",
+          "zh-CN": "我开始明白它的用途了。",
+          "ja": "ようやく、用途がわかってきたよ。",
+          "ko": "이제 이걸 뭘 위해 써야 할지 알 것 같아."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m2_9_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "\"Now that we've seen the stars, we should plant our feet on solid ground.\" You reminded us with this line on more than one occasion.",
+        "zh-TW": "「已經仰望過星空，更應該腳踏實地。」這是你曾經反覆叮囑我們的。",
+        "zh-CN": "“已经仰望过星空，更应该脚踏实地。”这是你曾经反复叮嘱我们的。",
+        "ja": "「星空を仰ぐならば、地に足をつけるべきだ」――あなたが何度も話してくれました。",
+        "ko": "'별을 품고 이상을 그리는 것만큼이나, 현실에서 내딛는 한 걸음도 중요하다'... 이건 네가 우리한테 자주 했던 말이야."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Don't worry, Endmin. We have not forgotten your lesson.",
+        "zh-TW": "請放心，管理員，我們從沒忘記這一點。",
+        "zh-CN": "请放心，管理员，我们从没忘记这一点。",
+        "ja": "管理人、私たちは今も――その言葉を忘れていません。",
+        "ko": "안심해, 관리자. 우린 단 한 번도 이걸 잊은 적이 없으니까."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Protocol Automation-Core and the entire AIC Factory it supports will give rise to new hope.",
+        "zh-TW": "從協議核心，以及它支撐起的整套集成工業系統當中，會誕生出新的希望。",
+        "zh-CN": "从协议核心，以及它支撑起的整套集成工业系统当中，会诞生出新的希望。",
+        "ja": "協約核心、そして集成工業システム、そのすべてから――きっと、新たな希望が生まれるはずです。",
+        "ko": "프로토콜 코어가 다져놓은 대지에 지어진 통합 공업 시스템이 새로운 희망을 탄생시키게 될 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_004",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "I'm gonna give the Automation-Core a few tweaks. Just deploy the Relay Towers and transmit power to the Protocol Resonance Tower. This will let us force restart the Originium power facilities within the Hub Base.",
+        "zh-TW": "我來調整協議核心，麻煩各位把中繼器架設到協議共振塔，這樣就能強行啟動基地內的源石能源了。",
+        "zh-CN": "我来调试协议核心，麻烦各位把中继器架设到协议共振塔，这样就能强行启动基地内的源石能源了。",
+        "ja": "よし、おれは協約核心の調整をするぞ。皆には、中継タワーを共振タワーまで繋いできてもらいたいんだ。そうすれば、基地内の源石エネルギーを強制的に起動できるようになる。",
+        "ko": "내가 프로토콜 코어를 조정할 테니까, 자네들은 중계기를 프로토콜 공명탑에 연결해 줘. 그러면 기지 내부의 오리지늄 에너지를 강제로 작동시킬 수 있을 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I've allocated a batch of Relay Tower from our stockpile. We can now deploy these facilities any time at the required locations.",
+        "zh-TW": "我已經協調了一批中繼器的儲備。現在，我們隨時可以在需要的位置建造這些設備。",
+        "zh-CN": "我已经协调了一批中继器的储备。现在，我们随时可以在需要的位置建造这些设备。",
+        "ja": "中継タワーはいくつか準備しておきました。すぐに設置できる状態になっています。",
+        "ko": "미리 여분의 중계기를 준비해 놓았어. 지금부터 우린 언제든지 원하는 위치에 이 설비들을 건설할 수 있을 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wow! That sounds awesome! How does it work?",
+        "zh-TW": "這麼厲害？什麼原理？",
+        "zh-CN": "这么厉害？什么原理？",
+        "ja": "ほー……でもそれ、どうやってやるの？",
+        "ko": "진짜? 대단한데? 그건 어떤 원리야?"
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_007",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Oh, you can treat it as a form of facility \"printing\" based on the properties of Originium. As for what the Automation-Core can really do — this is just the tip of the iceberg.",
+        "zh-TW": "呃，你可以理解為基於源石特性的一種「列印」行為。不過，這只是協議核心的冰山一角。",
+        "zh-CN": "呃，你可以理解为基于源石特性的一种“打印”行为。不过，这只是协议核心的冰山一角。",
+        "ja": "そうだなあ……源石の特性を応用して、「プリント」するっていうか……でも、協約核心はもっといろんなことができるんだ。",
+        "ko": "음... 오리지늄의 특성에 기반한 일종의 '인쇄' 기술이라고 이해하면 돼. 하지만, 이건 프로토콜 코어가 가진 능력의 극히 일부분일 뿐이지."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9_008",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "By using the reverse internalization technology, the Automation-Core can serve even greater purposes... But right now, let's focus on the problem at hand.",
+        "zh-TW": "利用這些逆轉性內化技術，協議核心還能完成更重要的使命……不過先解決當下的問題吧。",
+        "zh-CN": "利用这些戗性内化技术，协议核心还能完成更重要的使命……不过先解决眼下的问题吧。",
+        "ja": "「逆内化技術」を使えば、もっと大きな使命を果たせるようになるし……でも、それよりもまず、目の前の問題から解決しなくちゃね。",
+        "ko": "이런 창성 내화 기술을 이용하면 프로토콜 코어는 더 중요한 사명을 완수할 수 있어... 하지만 일단 지금은 눈앞의 문제부터 해결하자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m2_9d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m2_9d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Both the PAC and relay tower seem to be in working order. Now we just need to deploy more relay towers and transmit power to the Resonance Tower.",
+        "zh-TW": "看來協議核心和中繼器都能夠順利運作，接下來只要一路鋪設中繼器，把電力輸送給協議共振塔，就大功告成了。",
+        "zh-CN": "看来协议核心和中继器都能够顺利运作，接下来只要一路铺设中继器，把电力输送给协议共振塔，就大功告成了。",
+        "ja": "協約核心と中継タワーは問題なく動いているみたいですね。あとは中継タワーを繋いで共振タワーに電力を供給できれば、作業は完了です。",
+        "ko": "프로토콜 코어랑 중계기 모두 순조롭게 작동하는 것 같네. 이제 중계기를 이어서 연결해서 프로토콜 공명탑으로 전력을 공급하기만 하면 돼."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9d5_002",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Well, looks like my work here is done! Supervisor Perlica, I guess I'll head over there to do some inspection work.",
+        "zh-TW": "這裡好像暫時不需要我了。佩麗卡監督，我先去那邊幫忙做點檢查工作。",
+        "zh-CN": "这里好像暂时不需要我了。佩丽卡监督，我先去那边帮忙做点检查工作。",
+        "ja": "よし、おれの出番は終わりだな。ペリカ監察官、先にあっちで点検作業を手伝ってくるよ。",
+        "ko": "이 부분은 내가 도와줄 게 없을 것 같은데? 펠리카 감독관, 그러면 난 먼저 저쪽으로 가서 점검 작업을 좀 도와주고 있을게."
+       }
+      },
+      {
+       "key": "dlg_e1m2_9d5_003",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Using the Protocol Resonance Tower to force-activate Originium might damage our facilities. If we're not careful with this, we might fry every Originium facility in the area.",
+        "zh-TW": "用協議共振塔強行啟動源石容易損傷設備。要是不做好準備，我們會把整個地區的源石設備都燒壞的。",
+        "zh-CN": "用协议共振塔强行激活源石容易损伤设备。要是不做好准备，我们会把整个地区的源石设备都烧坏的。",
+        "ja": "共振タワーで源石を強制的に起動すると、設備に負担がかかるんだ。ちゃんと準備しておかないと、この辺の設備が全部ダメになっちゃうかもしれないから。",
+        "ko": "프로토콜 공명탑을 사용해서 오리지늄을 강제로 활성화하게 되면 설비가 손상되기 쉬워. 아무런 준비 없이 진행한다면 우리가 이 지역의 모든 오리지늄 설비를 고장내 버릴 거라고!"
+       }
+      },
+      {
+       "key": "dlg_e1m2_9d5_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Okay, then. Time to split our forces.",
+        "zh-TW": "嗯，那我們就分頭行動吧。",
+        "zh-CN": "嗯，那我们就分头行动吧。",
+        "ja": "ええ。では、分かれて行動しましょう。",
+        "ko": "감사해요, 그럼 나눠서 행동하도록 하죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m2_10",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m2_10_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Good, connection interfaces look normal. I was worried about compatibility issues between our old and new equipment.",
+        "zh-TW": "線路接口正常，我之前還擔心新舊設備的搭配問題……",
+        "zh-CN": "线路接口正常，我之前还担心新旧设备的匹配问题……",
+        "ja": "配線の接続は問題ないな。新しい設備と古い設備の相性が心配だったが……よかったよかった。",
+        "ko": "전력 공급 라인은 별문제 없는 것 같네. 새로운 설비와 기존 설비 간에 연결이 원활하지 않을까 봐 걱정했는데..."
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_002",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Hammer Crew}",
+        "zh-TW": "工團成員{e1m2_員工錘}",
+        "zh-CN": "工团成员{e1m2_员工锤}",
+        "ja": "工業団員{e1m2_作業員ハンマー}",
+        "ko": "공단 직원 {e1m2 - 망치를 든 직원}"
+       },
+       "text": {
+        "en": "I thought you Endfielders would never finish that project of yours. But you just deployed it in a flash... This tech is incredible.",
+        "zh-TW": "看你們終末地弄了這麼多年，沒想到用起來真的就是一眨眼的工夫……這技術太厲害了。",
+        "zh-CN": "看你们终末地鼓捣了这么多年，没想到用起来真就是一眨眼的工夫……这技术太厉害了。",
+        "ja": "エンドフィールドが何年もかけて開発してたことは知っていたが、こんな一瞬とは……本当にすごい技術だ。",
+        "ko": "엔드필드에서 그렇게 오랫동안 준비하더니... 이렇게 한순간에 끝내버릴 줄이야, 정말 엄청난 기술이네요."
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_005",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "We now only need a single night to construct a proper shelter in the wildlands — This is the future that we want to achieve with our AIC Factory technology.",
+        "zh-TW": "只需要一夜，荒野裡也能建起庇護所——這就是集成工業技術想要達成的未來。",
+        "zh-CN": "只消一夜，荒野里也能建起庇护所——这就是集成工业技术想要达成的未来。",
+        "ja": "一晩で荒野に避難所を建てる――これこそ、集成工業技術が目指す未来なんだ！",
+        "ko": "하룻밤만 있으면 황무지에 대피소를 지을 수도 있다고. 이게 바로 통합 공업 기술이 꿈꾸는 미래라는 말씀!"
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_010",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "What was once our dream ... has finally made a major stride forward.",
+        "zh-TW": "……我們當年的夢想，終於又邁出了一大步。",
+        "zh-CN": "……我们当年的梦想，终于又迈出了一大步。",
+        "ja": "……おれたちの夢。ようやく、一歩踏み出せたよ。",
+        "ko": "...우리가 그때 함께 꾸던 꿈 말이야, 드디어 이렇게 큰 한 걸음을 내디뎠다네."
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You did a great job, Big Owl ... oh, uh, I ... I mean, Mr. Andre.",
+        "zh-TW": "做得不錯嘛，胖大鳥……呃……安德烈先生！",
+        "zh-CN": "干得不错嘛，胖大鸟……呃……安德烈先生！",
+        "ja": "うんうん、やったね。毛玉……じゃなくて、アンドレイ先生！",
+        "ko": "정말 고생하셨어요, 부엉이 삼촌... 앗... 안드레 씨!"
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_007",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Oh ho, why so polite today, Master Chen? You got my feathers tingling and fluffed. I can hardly recall the last time you called me Mister Andre.",
+        "zh-TW": "千語大俠今天怎麼這麼有禮貌，我都不習慣了。除了剛見面那時，你總共叫過我幾次「先生」？",
+        "zh-CN": "千语大侠今天怎么这么有礼貌，我都不习惯了。除了刚见面那会儿，你总共喊过我几次“先生”？",
+        "ja": "ちょっとちょっと、やめてよ、センちゃん……いや、大侠客様って呼んだほうがいい？　なんだか、いつもよりいい子って感じ……変なの。最初に会ったときくらいしかアンドレイ「先生」なんて、呼んでないのに。",
+        "ko": "우리 천우 대협님이 오늘따라 왜 이렇게 예의를 차릴까? 너 되게 낯설다? 처음 만났을 때 빼고, 계속 나를 '안드레 씨'라고 부르네?"
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_008",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Uh ... I've always been like this!",
+        "zh-TW": "……我沒有！",
+        "zh-CN": "……我没有！",
+        "ja": "むう……そんなことない！",
+        "ko": "...아니거든요!"
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_011",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Endmin! Supervisor Perlica! Power is back online at the Hub Base! Thank you so much!",
+        "zh-TW": "管理員、佩麗卡監督，樞紐區基地已經恢復供電了，非常感謝各位！",
+        "zh-CN": "管理员，佩丽卡监督，枢纽区基地已经恢复供电了，非常感谢各位！",
+        "ja": "管理人、ペリカ監察官、中枢基地の電力が復旧しました。本当にありがとうございました！",
+        "ko": "관리자님, 펠리카 감독관님, 거점 지역 기지의 전력이 정상적으로 돌아왔어요. 정말 감사드려요!"
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Roger that, Director Qin. The Automation-Core is working well. Perhaps we can run a few more tests. Is there anything else we can help with?",
+        "zh-TW": "收到。秦工程師，協議核心運作狀況良好，也許我們可以進行更多的測試。還有什麼需要幫忙的地方嗎？",
+        "zh-CN": "收到。秦工程师，协议核心运作状况良好，也许我们可以进行更多的测试。还有什么需要帮忙的地方吗？",
+        "ja": "よかったわ。シン主任、協約核心も安定的に稼働していて、他の検証も進められるかもしれない。何かできることはある？",
+        "ko": "다행이에요. 진 선생님, 프로토콜 코어가 정상적으로 작동되고 있어서 조금 더 테스트를 진행할 수 있을 것 같은데, 혹시 또 도움이 필요하신 곳이 있나요?"
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_009",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Yes, we could definitely use the support. The comms node is still under repair, so we can't contact other regions yet. And we're short-handed across the entire Hub.",
+        "zh-TW": "我們剛開始修理通訊節點，暫時無法聯絡其他區域，樞紐區也到處都人手不足。",
+        "zh-CN": "我们刚开始修理通讯节点，暂时无法联络其他区域，枢纽区也到处都人手不足。",
+        "ja": "中枢基地は人手不足のうえ、通信システムの修理を始めたばかりで、他のエリアと連絡が取れず……",
+        "ko": "이제 막 통신 노드를 수리하기 시작해서 아직 다른 구역이랑 연락할 방법이 없어요. 거점 지역 대부분이 인력 부족을 호소하는 상황이기도 하고요."
+       }
+      },
+      {
+       "key": "dlg_e1m2_10_013",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Right now, the biggest problem is the Originium Byproduct Processing Center. If anything happens to that place, the results could be disastrous... I'm forwarding information on the site to you.",
+        "zh-TW": "當下最麻煩的是源石副產物中心。如果那裡出現意外，後果不可估量……我現在就把現場資料傳給大家。",
+        "zh-CN": "眼下最麻烦的是源石副产物中心。如果那里出现意外，后果不可估量……我这就把现场资料传给大家。",
+        "ja": "今、気がかりなのは「源石副産物センター」です。もし問題が起きれば、その影響は計りしれず……現場の資料を送らせていただきます。",
+        "ko": "지금 봤을 때... 가장 문제 되는 곳은 오리지늄 부산물 센터예요. 센터에 문제가 생긴다면 그 피해는 상상조차 할 수 없거든요... 지금 바로 현장 자료를 보내드릴게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Those Landbreakers are giving us a show of force... It's rare to see LBs this arrogant.",
+        "zh-TW": "真是好大的陣仗……這麼囂張的裂地者不多見啊。",
+        "zh-CN": "真是好大的阵仗……这么嚣张的裂地者不多见啊。",
+        "ja": "すっごい規模……ここまでやりたい放題のランドブレーカー、見たことないよ。",
+        "ko": "진짜 어마어마하네... 이렇게까지 날뛰는 랜드브레이커는 보기 드문데."
+       }
+      },
+      {
+       "key": "radio_e1m2_2_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Of the three major Landbreaker clans, the Bonekrushers are the ones who actively respect violence.",
+        "zh-TW": "在裂地者三大氏族之中，碾骨氏族是最崇尚暴力的一支。",
+        "zh-CN": "在裂地者三大氏族之中，碾骨氏族是最崇尚暴力的一支。",
+        "ja": "ランドブレーカーの三大クランの中で、特に暴力を良しとするのがボーンクラッシャーです。",
+        "ko": "본 크러셔 집단은 랜드브레이커 삼대 집단 중에서도 폭력을 최고로 숭배하는 집단이거든."
+       }
+      },
+      {
+       "key": "radio_e1m2_2_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "According to intel from the SOW, this clan has suddenly stopped their extended infighting, and launched multiple raids on other minor factions.",
+        "zh-TW": "根據S.O.W.的情報，近幾個月，該氏族突然停止了長期的內部爭鬥，對其他小型組織發動了數次襲擊。",
+        "zh-CN": "根据S.O.W.的情报，近几个月，该氏族突然停止了长期的内部争斗，对其他小型组织发动了数次袭击。",
+        "ja": "S.O.W.の情報では、ここ数カ月で長年続いていた内部抗争が突然終わり、小規模な組織に対して襲撃を行うようになったと……",
+        "ko": "S.O.W.의 정보에 따르면, 이들은 최근 몇 달 사이에 갑자기 내부 싸움을 멈추고 작은 조직들을 연속적으로 습격했다고 해."
+       }
+      },
+      {
+       "key": "radio_e1m2_2_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We don't have any further intel yet. The only thing we can confirm is that a \"leader\" has emerged and united the entire Bonekrusher Clan.",
+        "zh-TW": "我們暫時還沒有獲得更多細節。唯一能確認的是，有一位「領袖」突然出現並統一了碾骨氏族。",
+        "zh-CN": "我们暂时还没有获得更多细节。唯一能确认的是，有一位“领袖”突然出现并统一了碾骨氏族。",
+        "ja": "現時点では、これ以上の情報はありません。わかっているのは、「リーダー」と呼ばれる人物が突如現れ、ボーンクラッシャーをまとめているということだけです。",
+        "ko": "더 자세한 정보는 아직 얻지 못했어. 하지만 확실한 건, 새롭게 모습을 드러낸 어떤 '리더'가 본 크러셔 집단을 하나로 통합했다는 거지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_3_001",
+       "speaker": {
+        "en": "UWST Crew Mate {e1m2_Hammer Crew}",
+        "zh-TW": "工團成員{e1m2_員工錘}",
+        "zh-CN": "工团成员{e1m2_员工锤}",
+        "ja": "工業団員{e1m2_作業員ハンマー}",
+        "ko": "공단 직원 {e1m2 - 망치를 든 직원}"
+       },
+       "text": {
+        "en": "Come get some, you blight-eating scabs! Workers of the U-double-U will never back down!",
+        "zh-TW": "來啊！你們這些混帳東西！我今天要是退縮了，我就不是個工團人！",
+        "zh-CN": "来啊！你们这些混账东西！我今天要是怂了，我就不是个工团人！",
+        "ja": "この野郎、かかってこい！　俺だって、工業団の一員だ……ビビってたまるか！",
+        "ko": "와봐! 이 망할 놈들아! 내가 오늘 이 자리에서 한 발짝이라도 물러서면 더는 공단 사람이 아니다!"
+       }
+      },
+      {
+       "key": "radio_e1m2_3_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "He's with the UWST! We've gotta save him first!",
+        "zh-TW": "是工團的工人！先救人！",
+        "zh-CN": "是工团的工人！先救人！",
+        "ja": "工業団員が……助けなくては！",
+        "ko": "공단 직원이야! 빨리 가서 구하자!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_4_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The raiders have taken a UWST crew mate prisoner. We must defeat them!",
+        "zh-TW": "有工團成員被俘虜了，先擊潰這些裂地者！",
+        "zh-CN": "有工团成员被俘虏了，先击溃这些裂地者！",
+        "ja": "工業団の作業員が……ランドブレーカーを片付けましょう。",
+        "ko": "포로로 잡힌 공단 직원이 있어. 어서 저 랜드브레이커들을 처리하자!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_6_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "North...? There is a refugee camp north of here trying to work for the UWST. But these raiders came from that direction too?",
+        "zh-TW": "……北方？那邊的確有試圖融入工團的難民聚落，但這些裂地者也是從北方來的？",
+        "zh-CN": "……北方？那边确实有试图融入工团的难民聚落，但这些裂地者也是从北方来的？",
+        "ja": "……北？　北には、工業団が受け入れを予定していた流浪者の集落があるけれど……このランドブレーカーも同じく、北からやってきたと……？",
+        "ko": "...북쪽? 거기엔 확실히 공단에 합류하고 싶어 하는 유랑자 집단들이 있긴 한데, 이 랜드브레이커들도 북쪽에서 왔다고?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_8d8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_8d8_001",
+       "speaker": {
+        "en": "Panicked Landbreaker {e1-Panicked Landbreaker}",
+        "zh-TW": "慌張的裂地者{e1-慌張的裂地者}",
+        "zh-CN": "慌张的裂地者{e1-慌张的裂地者}",
+        "ja": "慌てふためくランドブレーカー{e1-慌てふためくランドブレーカー}",
+        "ko": "당황한 랜드브레이커 {e1 - 당황한 랜드브레이커}"
+       },
+       "text": {
+        "en": "Cut the wires! Break the switches! Then SMASH the crates!",
+        "zh-TW": "切電線！砸開關！砸掉盒子！",
+        "zh-CN": "切电线！砸开关！砸掉盒子！",
+        "ja": "線を切れ！　スイッチを壊せ！　機械も全部だ！",
+        "ko": "전선은 다 잘라버려! 스위치도 부숴버리고! 상자도 다 때려 부수는 거야!"
+       }
+      },
+      {
+       "key": "radio_e1m2_8d8_002",
+       "speaker": {
+        "en": "Panicked Landbreaker {e1-Panicked Landbreaker}",
+        "zh-TW": "慌張的裂地者{e1-慌張的裂地者}",
+        "zh-CN": "慌张的裂地者{e1-慌张的裂地者}",
+        "ja": "慌てふためくランドブレーカー{e1-慌てふためくランドブレーカー}",
+        "ko": "당황한 랜드브레이커 {e1 - 당황한 랜드브레이커}"
+       },
+       "text": {
+        "en": "Don't let baws *swallows* wait too long! You know what happens when baws waits too long!",
+        "zh-TW": "別讓頭領……等太久！你們知道下場！",
+        "zh-CN": "别让头领，*咕哝*，等太久！你们知道下场！",
+        "ja": "お頭を……グゥ……待たせるんじゃねえ……！　どうなるかわかってんだろ！",
+        "ko": "리더를... 쿨럭... 오래 기다리게 하지 말란 말이야! 안 그럼 무슨 꼴을 보게 될지 모르는 건 아니겠지!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e1m2_9d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_9d7_001",
+       "speaker": {
+        "en": "Panicked Landbreaker {e1-Panicked Landbreaker}",
+        "zh-TW": "慌張的裂地者{e1-慌張的裂地者}",
+        "zh-CN": "慌张的裂地者{e1-慌张的裂地者}",
+        "ja": "慌てふためくランドブレーカー{e1-慌てふためくランドブレーカー}",
+        "ko": "당황한 랜드브레이커 {e1 - 당황한 랜드브레이커}"
+       },
+       "text": {
+        "en": "I'll go get help! *Swallows*. Hold them off, boys!",
+        "zh-TW": "我去叫人！……撐住！",
+        "zh-CN": "我去喊人！*咕哝*撑住！",
+        "ja": "応援呼んでやる……グァ……それまでうまくやれよォ……！",
+        "ko": "동료를 더 불러와야겠어! 쿨럭... 잘 버티고 있으라고!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e1m2_9d4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_9d4_001",
+       "speaker": {
+        "en": "Landbreaker {e1m2-Crazy Landbreaker A}",
+        "zh-TW": "裂地者{e1m2-瘋狂的裂地者A}",
+        "zh-CN": "裂地者{e1m2-疯狂的裂地者A}",
+        "ja": "ランドブレーカー{e1m2-狂気的なランドブレーカーA}",
+        "ko": "랜드브레이커 {e1m2 - 광기의 랜드브레이커 A}"
+       },
+       "text": {
+        "en": "Fresh meat! We got fresh meat coming! YEEHAW!",
+        "zh-TW": "獵物！自己來了！咿哈！",
+        "zh-CN": "猎物！自己来了！噫哈！",
+        "ja": "エモノだぁ！　エモノのほうから飛び込んで来やがった！　ヒャハハ！",
+        "ko": "사냥감이다! 제 발로 찾아 왔군! 하하하!"
+       }
+      },
+      {
+       "key": "radio_e1m2_9d4_002",
+       "speaker": {
+        "en": "Landbreaker {e1m2-Quiet Landbreaker A}",
+        "zh-TW": "裂地者{e1m2-沉悶的裂地者A}",
+        "zh-CN": "裂地者{e1m2-沉闷的裂地者A}",
+        "ja": "ランドブレーカー{e1m2-陰気なランドブレーカーA}",
+        "ko": "랜드브레이커 {e1m2 - 침울한 랜드브레이커 A}"
+       },
+       "text": {
+        "en": "Draw steel, boys! KRUSH 'EM! KRUSH 'EM ALL!",
+        "zh-TW": "抄傢伙！全部幹掉！幹掉！",
+        "zh-CN": "抄家伙！全部干掉！干掉！",
+        "ja": "武器を取れ……皆殺し……やっちまえ……！",
+        "ko": "무기를 들라고! 전부 죽여버려! 쓸어버리는 거야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_9d8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_9d8_001",
+       "speaker": {
+        "en": "Landbreaker {e1m2-Crazy Landbreaker B}",
+        "zh-TW": "裂地者{e1m2-瘋狂的裂地者B}",
+        "zh-CN": "裂地者{e1m2-疯狂的裂地者B}",
+        "ja": "ランドブレーカー{e1m2-狂気的なランドブレーカーB}",
+        "ko": "랜드브레이커 {e1m2 - 광기의 랜드브레이커 B}"
+       },
+       "text": {
+        "en": "Hah! We're all around ya!",
+        "zh-TW": "哈哈！你們被包圍啦！",
+        "zh-CN": "哈哈！你们被包围啦！",
+        "ja": "ガハハ！　囲まれちまったなァ！？",
+        "ko": "하하하! 다 잡은 먹잇감이군!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_10_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Nicely done. Our next step is to start power transmission from the PAC.",
+        "zh-TW": "好的，接下來，只要從協議核心開始電力運輸……",
+        "zh-CN": "好嘞，接下来，只要从协议核心开始电力运输……",
+        "ja": "よし！　あとは、協約核心から電力の供給ができれば……",
+        "ko": "좋았어, 그럼 이제 프로토콜 코어에서 전력을 운송하기만 하면..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_10d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_10d5_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Endmin, just plug the cable in right here!",
+        "zh-TW": "這裡！管理員！連到這裡來！",
+        "zh-CN": "这儿！管理员！连到这里来！",
+        "ja": "管理人、こっちこっち。ここに繋ぐんだ！",
+        "ko": "여기야, 관리자! 이쪽으로 연결해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_11_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Completing the Automated Industry Complex is a top priority for Endfield Industries. It is our core solution for dealing with the hazards of Talos-II.",
+        "zh-TW": "完成集成工業系統是終末地最重要的使命之一，它是終末地應對塔衛二危機的核心方案。",
+        "zh-CN": "完成集成工业系统是终末地最重要的使命之一，它是终末地应对塔卫二危机的核心方案。",
+        "ja": "集成工業システムの完成は、エンドフィールドにとって最も重要な使命の1つ……タロⅡの危機を救う要になるからです。",
+        "ko": "통합 공업 시스템을 완성하는 건, 엔드필드의 중요한 사명 중 하나야. 엔드필드가 탈로스 II의 위기에 대응하기 위한 핵심 계획 중 하나지."
+       }
+      },
+      {
+       "key": "radio_e1m2_11_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endfield completed basic verifications of the PAC technology several years ago. However, we encountered a crucial bottleneck that delayed our progress ... until recently.",
+        "zh-TW": "終末地數年之前就完成了協議核心技術的基礎驗證。不過，最關鍵的難關卻遲遲無法突破……直到最近。",
+        "zh-CN": "终末地数年之前就完成了协议核心技术的基础验证。不过，最关键的难关却迟迟无法突破……直到最近。",
+        "ja": "我々は数年前に、協約核心技術の基礎検証を完了させていました。けれど、最難関の壁を突破できず……",
+        "ko": "엔드필드는 수년 전에 이미 프로토콜 코어 기술의 기초 검증을 마쳤어. 하지만, 가장 결정적인 난제는 제대로 해결하지 못했었지... 얼마 전까지는 말이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m2_11d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m2_11d7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We're almost there, Endmin.",
+        "zh-TW": "只差一步了，管理員。",
+        "zh-CN": "只差一步了，管理员。",
+        "ja": "管理人……あと、もう一歩なのです。",
+        "ko": "거의 다 왔어, 관리자."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e1m2_5",
+  "dlg_e1m2_5d5",
+  "dlg_e1m2_8",
+  "dlg_e1m2_9d7"
+ ],
+ "notPlayed": [
+  "dlg_e1m2_6",
+  "dlg_e1m2_7"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e1m2.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e1m2"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

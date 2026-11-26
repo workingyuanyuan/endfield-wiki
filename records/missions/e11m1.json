@@ -1,0 +1,3946 @@
+{
+ "id": "e11m1",
+ "name": {
+  "en": "Bravely Breach the Hostile Winds",
+  "zh-TW": "長風破浪",
+  "zh-CN": "长风破浪",
+  "ja": "荒波を越えて",
+  "ko": "파도를 가르는 거센 바람"
+ },
+ "description": {
+  "en": "Zhuang Fangyi toasts a message to the Endmin. Her Xiranite Nexus research project has made progress.",
+  "zh-TW": "樞壤儀的研究取得了進展，莊方宜向管理員傳來訊息。",
+  "zh-CN": "枢壤仪的研究取得了进展，庄方宜向管理员发来消息。",
+  "ja": "枢壌儀の研究に進展があったというゾアン・ファンイからのメッセージを確認しよう。",
+  "ko": "중추 식양 장치 연구가 진전을 보여, 장방이가 관리자에게 메시지를 보낸다."
+ },
+ "parts": [
+  "e11m1"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 11,
+  "num": {
+   "en": "Process VII",
+   "zh-TW": "進度VII",
+   "zh-CN": "进程VII",
+   "ja": "プロセスⅦ",
+   "ko": "프로세스 VII"
+  },
+  "name": {
+   "en": "Ruins in the Miasma",
+   "zh-TW": "墟煙",
+   "zh-CN": "墟烟",
+   "ja": "墟の煙",
+   "ko": "폐허의 연기"
+  }
+ },
+ "prev": {
+  "id": "e10m4",
+  "name": {
+   "en": "Kindred Souls Who Share a Vision",
+   "zh-TW": "志同道合",
+   "zh-CN": "志同道合",
+   "ja": "同じ道征く者",
+   "ko": "같은 방향을 바라보며"
+  }
+ },
+ "next": {
+  "id": "e11m2",
+  "name": {
+   "en": "Thus Begins the Homeward March",
+   "zh-TW": "歸途之始",
+   "zh-CN": "归途之始",
+   "ja": "帰路の始まり",
+   "ko": "귀환 개시"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e11m1_q#21",
+    "e11m1_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Read the message from Zhuang Fangyi",
+     "zh-TW": "查看莊方宜傳來的訊息",
+     "zh-CN": "查看庄方宜发来的消息",
+     "ja": "ゾアン・ファンイから届いたメッセージを確認する",
+     "ko": "장방이가 보낸 메시지를 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#34"
+   ],
+   "objectives": [
+    {
+     "en": "Return to Dijiang and talk to Zhuang Fangyi",
+     "zh-TW": "返回帝江號，與莊方宜交談",
+     "zh-CN": "返回帝江号，与庄方宜交谈",
+     "ja": "帝江号に戻ってゾアン・ファンイと話す",
+     "ko": "제강호로 돌아가 장방이와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#2",
+    "e11m1_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Sit on the Reception Room chair and rest",
+     "zh-TW": "在會客室的椅子上休息",
+     "zh-CN": "在会客室的椅子上休息",
+     "ja": "応接室の椅子に座って休憩する",
+     "ko": "응접실 의자에서 휴식하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#5",
+    "e11m1_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Meet up with the awakened Arcane",
+     "zh-TW": "與甦醒的訣會合",
+     "zh-CN": "与苏醒的诀会合",
+     "ja": "目覚めたオクギと合流する",
+     "ko": "깨어난 결과 합류하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#6",
+    "e11m1_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Yinglung Pass",
+     "zh-TW": "前往應龍關",
+     "zh-CN": "前往应龙关",
+     "ja": "応龍関へ向かう",
+     "ko": "응룡 관문으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#40"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#41"
+   ],
+   "objectives": [
+    {
+     "en": "Open up a path",
+     "zh-TW": "打開通路",
+     "zh-CN": "打开通路",
+     "ja": "道を通れるようにする",
+     "ko": "통로를 열기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#55"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#56"
+   ],
+   "objectives": [
+    {
+     "en": "Open up a path",
+     "zh-TW": "打開通路",
+     "zh-CN": "打开通路",
+     "ja": "道を通れるようにする",
+     "ko": "통로를 열기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the enemies",
+     "zh-TW": "擊敗敵人",
+     "zh-CN": "击败敌人",
+     "ja": "敵を倒す",
+     "ko": "적을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Arcane and go to the prison",
+     "zh-TW": "與訣交談，前往監牢",
+     "zh-CN": "与诀交谈，前往监牢",
+     "ja": "オクギと話して牢獄へ向かう",
+     "ko": "결과 대화 후, 감옥으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the prison and talk to Ardashir",
+     "zh-TW": "進入監牢，與阿達希爾交談",
+     "zh-CN": "进入监牢，与阿达希尔交谈",
+     "ja": "牢獄に入ってアルダシルと話す",
+     "ko": "감옥에 진입하여 아다시르와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Interrogate Ardashir",
+     "zh-TW": "審問阿達希爾",
+     "zh-CN": "审问阿达希尔",
+     "ja": "アルダシルに話を聞く",
+     "ko": "아다시르를 심문하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#33"
+   ],
+   "objectives": [
+    {
+     "en": "Leave this place",
+     "zh-TW": "離開此處",
+     "zh-CN": "离开此处",
+     "ja": "ここから離れる",
+     "ko": "이곳을 떠나기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Si",
+     "zh-TW": "與祀交談",
+     "zh-CN": "与祀交谈",
+     "ja": "スーと話す",
+     "ko": "사와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Talk with Si to start the ritual",
+     "zh-TW": "與祀交談，開啟儀式",
+     "zh-CN": "与祀交谈，开启仪式",
+     "ja": "スーと話して儀式を始める",
+     "ko": "사와 대화하여 의식을 시작하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#23"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the first Balepyre Tower",
+     "zh-TW": "前往第一座烽燧樁",
+     "zh-CN": "前往第一座烽燧桩",
+     "ja": "1つ目の烽火杭に向かう",
+     "ko": "첫 번째 봉수장으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Ignite the altars",
+     "zh-TW": "點燃祭壇",
+     "zh-CN": "点燃祭坛",
+     "ja": "祭壇に火をつける",
+     "ko": "제단에 불붙이기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#25",
+    "e11m1_q#35",
+    "e11m1_q#36",
+    "e11m1_q#37",
+    "e11m1_q#38",
+    "e11m1_q#39"
+   ],
+   "objectives": [
+    {
+     "en": "Activate the first Balepyre Tower",
+     "zh-TW": "啟動第一座烽燧樁",
+     "zh-CN": "启动第一座烽燧桩",
+     "ja": "1つ目の烽火杭を起動する",
+     "ko": "첫 번째 봉수장을 가동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e11m1_15",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e11m1_15_001",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "Can't you see I'm occupied...? What do you want?",
+          "zh-TW": "我現在很忙……幹嘛？",
+          "zh-CN": "我现在很忙……干嘛？",
+          "ja": "わらわは忙しいんじゃ……何か用か？",
+          "ko": "나 지금 엄청 바쁘거든... 왜?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e11m1_15_1_001",
+           "text": {
+            "en": "Just realized we didn't thank you properly for helping.",
+            "zh-TW": "你幫了不少忙，還沒來得及說謝謝。",
+            "zh-CN": "你帮了不少忙，还没来得及说谢谢。",
+            "ja": "助けてもらったのに、お礼を言っていなかったと思って。",
+            "ko": "도와주셔서 감사해요. 제대로 인사를 못 드린 것 같아서요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e11m1_15_005",
+             "speaker": {
+              "en": "Si",
+              "zh-TW": "祀",
+              "zh-CN": "祀",
+              "ja": "スー",
+              "ko": "사"
+             },
+             "text": {
+              "en": "There are way more things you have not done properly.",
+              "zh-TW": "你沒來得及做的事情可不只這一件。",
+              "zh-CN": "你没来得及做的事情可不止这一件。",
+              "ja": "それだけか？　他にもあるじゃろう？",
+              "ko": "네가 제대로 못 한 게 어디 그것뿐이겠어."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e11m1_15_1_002",
+           "text": {
+            "en": "Apologies. I've forgotten quite a lot of things.",
+            "zh-TW": "抱歉，有些事情，我真的不記得了。",
+            "zh-CN": "抱歉，有些事情，我确实不记得了。",
+            "ja": "本当に覚えていないこともあって……申し訳ないよ。",
+            "ko": "죄송해요. 어떤 건 정말 기억나지 않아서..."
+           },
+           "lines": [
+            {
+             "key": "dlg_e11m1_15_006",
+             "speaker": {
+              "en": "Si",
+              "zh-TW": "祀",
+              "zh-CN": "祀",
+              "ja": "スー",
+              "ko": "사"
+             },
+             "text": {
+              "en": "And when do you plan to start remembering?",
+              "zh-TW": "那你打算什麼時候想起來？",
+              "zh-CN": "那你打算什么时候想起来？",
+              "ja": "ならば、いつ思い出す？",
+              "ko": "그럼, 언제쯤 기억해 낼 건데?"
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "key": "dlg_e11m1_15_003",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "Whatever. I shouldn't be hard on an amnesiac. Especially at moments like these.",
+          "zh-TW": "好了，我用不著為難一個失憶的人，尤其是在這種時候。",
+          "zh-CN": "好了，我犯不着为难一个失忆的人，尤其是在这种时候。",
+          "ja": "もう良い。記憶を失った者を責めるなど、趣味の悪いことはせぬ。ましてや、こんな時じゃ……",
+          "ko": "됐다, 기억도 없는 사람 곤란하게 만들어서 뭐 하겠어. 특히 이런 때 말이야."
+         }
+        },
+        {
+         "key": "dlg_e11m1_15_004",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "Go busy yourself with something else. Come back only when you're done.",
+          "zh-TW": "先去忙其他事吧，都搞定了再來找我。",
+          "zh-CN": "先去忙其他事吧，都搞定了再来找我。",
+          "ja": "先にやるべきことがあるならば、行け。終わってから、また来るのじゃ。",
+          "ko": "가서 다른 일부터 끝내고, 다시 와."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e11m1_16",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e11m1_16_001",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "I told you I'm busy!",
+          "zh-TW": "都說我很忙了！",
+          "zh-CN": "都说我很忙了！",
+          "ja": "わらわは忙しいのじゃ！　阿呆め！",
+          "ko": "바쁘다고 했잖아!"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e11m1_17",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e11m1_17_001",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "Hmm?",
+          "zh-TW": "嗯？",
+          "zh-CN": "嗯？",
+          "ja": "……む？",
+          "ko": "응?"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e11m1_18",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e11m1_18_001",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "Oh?",
+          "zh-TW": "啊。",
+          "zh-CN": "啊。",
+          "ja": "ああ。",
+          "ko": "어."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e11m1_19",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e11m1_19_001",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "...Just go already.",
+          "zh-TW": "……快去。",
+          "zh-CN": "……快去。",
+          "ja": "……早く行くがよい。",
+          "ko": "...빨리 가라고."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e11m1_q#42",
+    "e11m1_q#26",
+    "e11m1_q#27",
+    "e11m1_q#28",
+    "e11m1_q#43",
+    "e11m1_q#29",
+    "e11m1_q#30",
+    "e11m1_q#31",
+    "e11m1_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the second Balepyre Tower",
+     "zh-TW": "前往第二座烽燧樁",
+     "zh-CN": "前往第二座烽燧桩",
+     "ja": "2つ目の烽火杭に向かう",
+     "ko": "두 번째 봉수장으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#32"
+   ],
+   "objectives": [
+    {
+     "en": "Augment the Xiranite Nexus",
+     "zh-TW": "強化樞壤儀",
+     "zh-CN": "强化枢壤仪",
+     "ja": "枢壌儀を強化する",
+     "ko": "중추 식양 장치를 강화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Defend the Xiranite Nexus",
+     "zh-TW": "保護樞壤儀",
+     "zh-CN": "保护枢壤仪",
+     "ja": "枢壌儀を守る",
+     "ko": "중추 식양 장치를 보호하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Si",
+     "zh-TW": "與祀交談",
+     "zh-CN": "与祀交谈",
+     "ja": "スーと話す",
+     "ko": "사와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Arcane",
+     "zh-TW": "與訣交談",
+     "zh-CN": "与诀交谈",
+     "ja": "オクギと話す",
+     "ko": "결과 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e11m1_11",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e11m1_11_001",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "The Xiranite Nexus is ready. The North Wuling Exclusion Gate is open. Once the forces are mustered, we can set off.",
+          "zh-TW": "樞壤儀準備完畢，北部禁門已經打開，等後續部隊抵達，我們就出發。",
+          "zh-CN": "枢壤仪准备完毕，北部禁门已经打开，等后续部队抵达，我们就出发。",
+          "ja": "枢壌儀の準備は整い、北部封門も開いた。後続の部隊が到着次第、我々もここを発つ。",
+          "ko": "중추 식양 장치 준비 완료, 북쪽 금지 구역 입구 개방 확인. 후속 부대가 도착하는 대로 출발하겠습니다."
+         }
+        },
+        {
+         "key": "dlg_e11m1_11_005",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "I had Summit prepare a few things that might help. You can go talk to him now.",
+          "zh-TW": "剛才我讓峰準備了一些東西，也許對你們有幫助，去找他吧。",
+          "zh-CN": "刚才我让峰准备了一些东西，也许对你们有帮助，去找他吧。",
+          "ja": "今後のために、ミネに用意させたものがある。受け取ってくるといい。",
+          "ko": "방금 봉한테 여러분께 도움이 될 수 있는 것들을 준비하라고 해뒀으니, 한번 찾아가 보시죠."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e11m1_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Summit",
+     "zh-TW": "與峰交談",
+     "zh-CN": "与峰交谈",
+     "ja": "ミネと話す",
+     "ko": "봉과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m1_q#20",
+    "e11m1_q#44",
+    "e11m1_q#45",
+    "e11m1_q#46",
+    "e11m1_q#47",
+    "e11m1_q#48",
+    "e11m1_q#49",
+    "e11m1_q#50",
+    "e11m1_q#51",
+    "e11m1_q#52",
+    "e11m1_q#53",
+    "e11m1_q#54"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Zhuang Fangyi and depart for the North Wuling Exclusion Zone",
+     "zh-TW": "與莊方宜交談，前往北部禁區",
+     "zh-CN": "与庄方宜交谈，前往北部禁区",
+     "ja": "ゾアン・ファンイと話して北部封鎖区域へ向かう",
+     "ko": "장방이와 대화하여 북쪽 금지 구역으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m1_106",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_106_001",
+       "speaker": {
+        "en": "Summit {Shen Jiao'e}",
+        "zh-TW": "峰{沈驕峨}",
+        "zh-CN": "峰{沈骄峨}",
+        "ja": "ミネ{シェン・ジャオエ}",
+        "ko": "봉 {심교아}"
+       },
+       "text": {
+        "en": "Blightshades sighted! Stay in formation! Full alert!",
+        "zh-TW": "觀察到蝕影顯現，保持隊形，警戒！",
+        "zh-CN": "观察到蚀影显现，保持队形，警戒！",
+        "ja": "蝕影の出現を確認。隊列を維持し、警戒を続けよ！",
+        "ko": "침식의 그림자 출현! 대열을 유지하고 경계해라!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e11m1_19",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_19_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Blightshades... Why did they show up here?",
+        "zh-TW": "蝕影……為什麼會出現在這裡？",
+        "zh-CN": "蚀影……为什么会出现在这里？",
+        "ja": "蝕影……なぜ、こんなところに？",
+        "ko": "침식의 그림자가... 왜 여기에?"
+       }
+      },
+      {
+       "key": "radio_e11m1_19_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "We'll handle these enemies.",
+        "zh-TW": "敵人就交給我們。",
+        "zh-CN": "敌人就交给我们。",
+        "ja": "私たちに任せろ。",
+        "ko": "녀석들은 저희가 맡겠습니다."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e11m1_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_9_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These people... Why did they...?",
+        "zh-TW": "這些人是……怎麼會……",
+        "zh-CN": "这些人是……怎么会……",
+        "ja": "なんで……この人たちって……",
+        "ko": "저 사람들이... 어떻게..."
+       }
+      },
+      {
+       "key": "radio_e11m1_9_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Not people. They're just enemies.",
+        "zh-TW": "不，他們只是敵人。",
+        "zh-CN": "不，他们只是敌人。",
+        "ja": "もはや、ただの敵でしかない。",
+        "ko": "아니요, 이제 적일 뿐입니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m1_35",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_35_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The prison is down this way.",
+        "zh-TW": "監牢在這個方向。",
+        "zh-CN": "监牢在这个方向。",
+        "ja": "牢獄はあっちだ。",
+        "ko": "감옥은 이쪽입니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m1_26",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_26_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin... Don't let him affect you.",
+        "zh-TW": "管理員……不要被他影響。",
+        "zh-CN": "管理员……不要被他影响。",
+        "ja": "管理人……アルダシルの言うことを真に受けないでください。",
+        "ko": "관리자... 저 말에 휘둘리면 안 돼."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e11m1_14",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e11m1_14_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hm? A powered raft? Here?",
+        "zh-TW": "欸，動力竹筏？",
+        "zh-CN": "欸，动力竹筏？",
+        "ja": "あれ、動力いかだ？",
+        "ko": "어, 동력 뗏목이야."
+       }
+      },
+      {
+       "key": "dlg_e11m1_14_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Our way into the underground channels of Yinglung Pass.",
+        "zh-TW": "這是通往應龍關的地下水路。",
+        "zh-CN": "这是通往应龙关的地下水路。",
+        "ja": "この地下水路は応龍関に通じている。",
+        "ko": "여긴 응룡 관문으로 통하는 지하 수로입니다."
+       }
+      },
+      {
+       "key": "dlg_e11m1_14_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "After the environment of the North Wuling Exclusion Zone worsened, the surface of the EZ has become unsafe.",
+        "zh-TW": "北部禁區的情況惡化後，地表已經不再安全。",
+        "zh-CN": "北部禁区的情况恶化后，地表已经不再安全。",
+        "ja": "封鎖区域の状況はかなり悪化している。地上から向かうのは得策ではない。",
+        "ko": "북쪽 금지 구역의 상황이 안 좋아져서 지상은 더 이상 안전하지 않거든요."
+       }
+      },
+      {
+       "key": "dlg_e11m1_14_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The raft will bring us there. It's faster.",
+        "zh-TW": "我們坐竹筏過去，這樣更快。",
+        "zh-CN": "我们坐竹筏过去，这样更快。",
+        "ja": "これを使った方が早い。",
+        "ko": "이 뗏목을 타시죠. 이게 더 빠를 겁니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e11m1_21",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e11m1_21_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Before activating a Balepyre Tower, you must first ignite the three altars linked to it.",
+        "zh-TW": "啟動烽燧樁之前，需要點燃與它相關的三座祭壇。",
+        "zh-CN": "启动烽燧桩之前，需要点燃与它相关的三座祭坛。",
+        "ja": "烽火杭を起動するには、3つの祭壇に火を灯さねばならぬ。",
+        "ko": "봉수장을 가동하려면, 먼저 봉수장과 연결된 세 개의 제단에 불을 붙여야 해."
+       }
+      },
+      {
+       "key": "dlg_e11m1_21_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "The trails in the Pass are unique. If you slip and fall into the gorge, no one can save you.",
+        "zh-TW": "關隘內部的道路特殊，你走的時候要是不小心摔進谷裡，可沒人能救你。",
+        "zh-CN": "关隘内部的道路特殊，你走的时候要是不小心摔进谷里，可没人能救你。",
+        "ja": "関所の中の道は少々変わっておるからのう。うっかり谷に落ちぬよう気をつけよ。誰も助けてはくれぬぞ。",
+        "ko": "관문 안쪽 길은 좀 특수해. 실수로 골짜기에 떨어지면 나도 못 구해줘."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e11m1_22",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e11m1_22_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, you've returned. We verified the details. Our Arsenal Engineers have cleared out some space and started the tests.",
+        "zh-TW": "管理員，你回來了。我們確認過了細節，武庫工程師已經空出場所，著手開始實驗。",
+        "zh-CN": "管理员，你回来了。我们确认过了细节，武库工程师已经腾出场所，着手开始试验。",
+        "ja": "管理人、お疲れ様です。武庫をはじめ、各種準備は完了しています。実験はすぐに始められますよ。",
+        "ko": "왔어? 세부적인 건 다 확인했고, 지금 공학자분께서 실험해 보시는 중이야."
+       }
+      },
+      {
+       "key": "dlg_e11m1_22_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Dijiang is literally the largest \"Protocol-Originium\" of Talos-II. I believe this tuning run will conclude with quick success.",
+        "zh-TW": "帝江號相當於是塔衛二上最巨大的「協議源石」，我相信這次調試能很快成功。",
+        "zh-CN": "帝江号相当于是塔卫二上最巨大的“协议源石”，我相信这次调试能很快成功。",
+        "ja": "帝江号は、タロⅡでも最大級の「協約源石」にあたります。調整も滞りなくできるでしょう。",
+        "ko": "이번 조율은 분명 성공할 거예요. 제강호는 탈로스 II에서 가장 거대한 '프로토콜 오리지늄'이나 마찬가지니까요."
+       }
+      },
+      {
+       "key": "dlg_e11m1_22_004",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Need me to help with the testing?",
+        "zh-TW": "需要我去協助測試嗎？",
+        "zh-CN": "需要我去协助试验吗？",
+        "ja": "手伝おうか？",
+        "ko": "제가 도와드릴 부분이 있나요?"
+       }
+      },
+      {
+       "key": "dlg_e11m1_22_005",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "You already did back in Wuling. Now, all we need is to wait patiently.",
+        "zh-TW": "在武陵的時候，你已經幫過忙了，現在，只需要耐心等待就好。",
+        "zh-CN": "在武陵的时候，你已经帮过忙了，现在，只需要耐心等待就好。",
+        "ja": "いえ。武陵で十分ご協力いただきました故、今回はお待ちくだされば。",
+        "ko": "무릉에 계실 때 많이 도와주셨잖아요. 지금은 그냥 기다려 주시는 걸로 충분해요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e11m1_22_1_001",
+         "text": {
+          "en": "Just wait patiently...?",
+          "zh-TW": "只是等著嗎……",
+          "zh-CN": "只是等着吗……",
+          "ja": "ただ待つだけか……",
+          "ko": "그냥 기다리기만 하면 되나요...?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e11m1_22_1_002",
+         "text": {
+          "en": "I can hardly wait.",
+          "zh-TW": "我有點坐不住了。",
+          "zh-CN": "我有点坐不住了。",
+          "ja": "じっとしていられそうにない。",
+          "ko": "가만히 있으려니 좀 어색하네요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e11m1_22_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Actually, we asked you back not just for work. There is a personal side to it as well.",
+        "zh-TW": "讓管理員回一趟帝江號，其實也有我們兩個的私心。",
+        "zh-CN": "让管理员回一趟帝江号，其实也有我们俩的私心。",
+        "ja": "帝江号に戻っていただいたのは、私たち2人のわがままでもあるんです。",
+        "ko": "사실 널 제강호로 부르는 게 우리 목적이었거든."
+       }
+      },
+      {
+       "key": "dlg_e11m1_22_007",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Supervisor Perlica made a complaint. Peace has returned to Wuling, but you seem unwilling to take a break...",
+        "zh-TW": "佩麗卡監督抱怨過，即便武陵事了，你好像依然不願意好好休息……",
+        "zh-CN": "佩丽卡监督抱怨过，即便武陵事了，你好像依然不愿意好好休息……",
+        "ja": "ええ、ペリカ監察官が不服そうなお顔で――武陵の件が終わっても、貴方には「休む」という選択肢がないのだと。",
+        "ko": "펠리카 감독관님이 걱정하시더라고요. 무릉의 일이 끝났는데도 도무지 쉴 생각을 안 하신다면서요."
+       }
+      },
+      {
+       "key": "dlg_e11m1_22_008",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "You know that once the Xiranite Nexus is ready, we will head straight to our next battlefield.",
+        "zh-TW": "樞壤儀一旦完成準備，我們就會奔赴下一處戰場。",
+        "zh-CN": "枢壤仪一旦完成准备，我们就会奔赴下一处战场。",
+        "ja": "枢壌儀の準備が整い次第、私共は次なる戦場へと赴かねばなりません。",
+        "ko": "중추 식양 장치가 준비되면 저희는 바로 다음 전장으로 향하게 될 거예요."
+       }
+      },
+      {
+       "key": "dlg_e11m1_22_009",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "So for now, we want you to take a proper rest under our watch. It is necessary.",
+        "zh-TW": "所以至少現在，確保你能在我們眼前好好睡上一覺，也是有必要的。",
+        "zh-CN": "所以至少现在，确保你能在我们眼前好好睡上一觉，也是有必要的。",
+        "ja": "ならば、今は目の届くところで――しっかりと休養を取っていただきたいと思ったのですよ。",
+        "ko": "그래서 이렇게라도... 관리자님께 쉴 시간을 만들어 드리고 싶었어요."
+       }
+      },
+      {
+       "key": "dlg_e11m1_22_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Take a good rest, Endmin. We'll see you shortly.",
+        "zh-TW": "好好休息吧，等下見，管理員。",
+        "zh-CN": "好好休息吧，一会儿见，管理员。",
+        "ja": "管理人、今は休んでください。またあとでお話しましょう。",
+        "ko": "푹 쉬어. 나중에 봐, 관리자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_1_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Why...?",
+        "zh-TW": "為什麼……",
+        "zh-CN": "为什么……",
+        "ja": "どうして……",
+        "ko": "어째서..."
+       }
+      },
+      {
+       "key": "radio_e11m1_1_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "My young sister...",
+        "zh-TW": "年幼的姊妹啊……",
+        "zh-CN": "年幼的姊妹啊……",
+        "ja": "幼き姉妹よ……",
+        "ko": "어린 자매여..."
+       },
+       "male": {
+        "en": "My young brother...",
+        "zh-TW": "年幼的兄弟啊……",
+        "zh-CN": "年幼的兄弟啊……",
+        "ja": "幼き兄弟よ……",
+        "ko": "어린 형제여..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_3_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endministrator, Endmin...",
+        "zh-TW": "管……員……",
+        "zh-CN": "管……员……",
+        "ja": "管……人……",
+        "ko": "관리자, 관리자..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Yinglung Pass...",
+        "zh-TW": "應龍關……",
+        "zh-CN": "应龙关……",
+        "ja": "応龍関……",
+        "ko": "응룡 관문이라..."
+       }
+      },
+      {
+       "key": "radio_e11m1_5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "If my results back then were different, I'd probably be defending the Pass right now...",
+        "zh-TW": "如果當年是另一個結果，現在我應該也在那裡守著吧……",
+        "zh-CN": "如果当年是另一个结果，现在我应该也在那里守着吧……",
+        "ja": "もしあのとき、ああじゃなかったら……あたしも、あそこに……",
+        "ko": "그때 시험을 통과했다면, 지금쯤 나도 거길 지키고 있었겠지..."
+       }
+      },
+      {
+       "key": "radio_e11m1_5_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ah! I really like Endfield a whole lot better, Endmin! I'm just ... curious, that's all.",
+        "zh-TW": "啊！我當然更喜歡終末地啦，管理員！我只是……有點好奇。",
+        "zh-CN": "啊！我当然更喜欢终末地啦，管理员！我只是……有些好奇。",
+        "ja": "あ、もちろんエンドフィールドの方が好きだけど！　でも、ちょっと……言ってみただけ。",
+        "ko": "아! 물론 난 엔드필드가 더 좋아! 그냥... 좀 궁금해서."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_6_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "No one on duty... This isn't normal.",
+        "zh-TW": "執勤的人不見了……有情況。",
+        "zh-CN": "执勤的人不见了……有情况。",
+        "ja": "警備はどこだ……様子がおかしい。",
+        "ko": "근무자가 안 보이는데... 무슨 일이 생긴 것 같군요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_8_001",
+       "speaker": {
+        "en": "Summit {Shen Jiao'e}",
+        "zh-TW": "峰{沈驕峨}",
+        "zh-CN": "峰{沈骄峨}",
+        "ja": "ミネ{シェン・ジャオエ}",
+        "ko": "봉 {심교아}"
+       },
+       "text": {
+        "en": "Formation! Block the Blight Miasma!",
+        "zh-TW": "列陣！擋住侵蝕瘴！",
+        "zh-CN": "列阵！挡住侵蚀瘴！",
+        "ja": "隊列を組め！　侵蝕霧を止める！",
+        "ko": "진형을 갖춰라! 침식 안개를 막아!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_10_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This empty patch of land... We might be able to deploy our AIC Factory here to handle the local Miasma.",
+        "zh-TW": "這塊空地……或許之後我們可以藉助集成工業系統，處理這裡的瘴氣。",
+        "zh-CN": "这块空地……或许之后我们可以借助集成工业系统，处理这里的瘴气。",
+        "ja": "ここで集成工業システムを使えば……霧を浄化できるかもしれません。",
+        "ko": "여긴 나중에 통합 공업 시스템을 활용해서 이곳의 안개를 처리할 수 있을지도 몰라."
+       }
+      },
+      {
+       "key": "radio_e11m1_10_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Yinglung Pass is an extension of the Xiranite Dam. Your PAC might just come in useful...",
+        "zh-TW": "應龍關本就是息壤堰的延伸，協議核心可當大用……",
+        "zh-CN": "应龙关本就是息壤堰的延伸，协议核心可当大用……",
+        "ja": "応龍関は、息壌堰の延長だ。協約核心は、役に立つ場面が多いだろう……",
+        "ko": "응룡 관문은 원래 식양언의 연장선이라, 프로토콜 코어가 있으면 큰 도움이 될 겁니다만..."
+       }
+      },
+      {
+       "key": "radio_e11m1_10_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Let's save that for later.",
+        "zh-TW": "稍後再考慮。",
+        "zh-CN": "稍后再考虑。",
+        "ja": "後で考えておく。",
+        "ko": "그건 나중에 고민하도록 하죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_11_001",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Endministrator.",
+        "zh-TW": "管理員。",
+        "zh-CN": "管理员。",
+        "ja": "ああ、管理人……",
+        "ko": "관리자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m1_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_12_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Every Balepyre Tower bears an important meaning... This one is called \"Peace for the Bastion\".",
+        "zh-TW": "每座烽燧樁都有自己的象徵意義……這座是「邊城無恙」。",
+        "zh-CN": "每座烽燧桩都有自己的象征意义……这座是“边城无恙”。",
+        "ja": "烽火杭にはそれぞれ意味がある……これは「辺境が無事であるように」。",
+        "ko": "모든 봉수장에는 상징적인 의미가 있습니다. 이건 '변방이 무탈하길 바란다'는 의미가 있죠."
+       }
+      },
+      {
+       "key": "radio_e11m1_12_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The Exclusion Zone is a bastion of Wuling. Thus, this tower carries the wish of us Yinglungs.",
+        "zh-TW": "北部禁區就是武陵的邊城。所以，這也是應龍的願望。",
+        "zh-CN": "北部禁区就是武陵的边城。所以，这也是应龙的愿望。",
+        "ja": "封鎖区域は武陵の辺境にある。これは、応龍の願いと同じだ。",
+        "ko": "북쪽 금지 구역은 무릉의 변방이니, 이건 응룡이 바라는 염원이기도 합니다."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e11m1_36",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_36_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Time to activate the next Balepyre Tower.",
+        "zh-TW": "去啟動下一座烽燧樁吧。",
+        "zh-CN": "去启动下一座烽燧桩吧。",
+        "ja": "次の烽火杭を起動しに行こう。",
+        "ko": "다음 봉수장을 가동하러 가시죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m1_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_13_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "This Balepyre Tower represents \"Peace for the Lands\".",
+        "zh-TW": "這座烽燧樁代表著「山河無恙」。",
+        "zh-CN": "这座烽燧桩代表着“山河无恙”。",
+        "ja": "この烽火杭には「山河が無事であるように」という意味がある。",
+        "ko": "이 봉수장은 '온 대지가 무탈하길 바란다'는 의미가 있습니다."
+       }
+      },
+      {
+       "key": "radio_e11m1_13_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "For Yinglung Pass that watches over the ruins of the Zone, it also serves as a warning.",
+        "zh-TW": "對眺望著北部禁區廢墟的應龍關而言，甚至算得上一種警示。",
+        "zh-CN": "对眺望着北部禁区废墟的应龙关而言，甚至算得上一种警示。",
+        "ja": "封鎖区域の廃墟を望むこの応龍関にとっては、ある種の教訓と言えるだろう。",
+        "ko": "북쪽 금지 구역의 폐허가 보이는 이곳에 세워져 있으니, 일종의 경고라고 볼 수 있죠."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e11m1_62",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_62_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The Feranmut Power is even brighter now. Incredible!",
+        "zh-TW": "巨獸權能變得更明亮了，好厲害。",
+        "zh-CN": "巨兽权能变得更明亮了，好厉害。",
+        "ja": "なんか……巨獣の力、強くなったね。",
+        "ko": "베헤모스의 권능이 더 밝아졌어, 대단해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m1_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_14_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "This Balepyre Tower is a symbol of \"Peace for Great Yan\".",
+        "zh-TW": "這一座烽燧樁代表著「大炎無恙」。",
+        "zh-CN": "这一座烽燧桩代表着“大炎无恙”。",
+        "ja": "この烽火杭に込められた意味は、「炎国が無事であるように」……",
+        "ko": "이 봉수장은 '염국이 무탈하길 바란다'는 의미가 있습니다."
+       }
+      },
+      {
+       "key": "radio_e11m1_14_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "HAS is indeed the only Band faction that admits its political affiliation with Terra...",
+        "zh-TW": "宏科院的確是唯一承認自己在政治上從屬泰拉國家的環帶陣營……",
+        "zh-CN": "宏科院的确是唯一承认自己在政治上从属泰拉国家的环带阵营……",
+        "ja": "宏科院は確かに、テラの国に属していると政治的に認めている、文明地帯唯一の陣営。",
+        "ko": "홍산 과학원은 밴드 진영 중 유일하게 자신들이 정치적으로 테라 국가에 속해 있다고 인정하는 곳이죠..."
+       }
+      },
+      {
+       "key": "radio_e11m1_14_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Its emblem also marks itself as the \"twenty-second administrative division of Yan\".",
+        "zh-TW": "宏科院的標誌，也代表著「大炎的第二十二個行政區」。",
+        "zh-CN": "宏科院的标志，也代表着“大炎的第二十二个行政区”。",
+        "ja": "宏科院のマークは、「炎国の22番目の行政区画」であると示すものでもあって……",
+        "ko": "홍산 과학원의 표식은 '염국의 22번째 행정 구역'을 뜻하기도 하고요."
+       }
+      },
+      {
+       "key": "radio_e11m1_14_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "They've been stranded for more than a century. Will they ever see it again?",
+        "zh-TW": "不知道這些離鄉百年的遊子，還能不能回家。",
+        "zh-CN": "不知道这些离乡百年的游子，还能不能回家。",
+        "ja": "けれど、100年もの間離れた故郷に……帰ることができるのかは……",
+        "ko": "고향을 떠나 백 년을 떠돌았던 이들이 돌아갈 수 있을지 모르겠네요."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e11m1_39",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_39_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Feranmut Power focusing complete. Bring it back.",
+        "zh-TW": "巨獸權能匯聚完畢了，帶回來吧。",
+        "zh-CN": "巨兽权能汇聚完毕了，带回来吧。",
+        "ja": "巨獣の力は集まった。戻って来い。",
+        "ko": "베헤모스의 권능이 다 모였어, 갖고 와."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_20_001",
+       "speaker": {
+        "en": "Panicking Yinglung Task Force Member{e11m1-Panicking Yinglung Task Force Member}",
+        "zh-TW": "慌亂的應龍隊員{e11m1-慌亂的應龍隊員}",
+        "zh-CN": "慌乱的应龙队员{e11m1-慌乱的应龙队员}",
+        "ja": "取り乱した応龍隊員{e11m1-取り乱した応龍の隊員}",
+        "ko": "당황한 응룡 대원{e11m1-당황한 응룡 대원}"
+       },
+       "text": {
+        "en": "Power's low. We won't be able to hold!",
+        "zh-TW": "能量耗盡，要攔不住了！",
+        "zh-CN": "能量耗尽，要拦不住了！",
+        "ja": "エネルギーが切れた！　もう止められない！",
+        "ko": "에너지 고갈! 더는 막을 수 없습니다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_21",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_21_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wait. Look at the gate.",
+        "zh-TW": "等等，大門那邊……",
+        "zh-CN": "等等，大门那边……",
+        "ja": "ん？　門が……",
+        "ko": "잠깐만, 대문 쪽에..."
+       }
+      },
+      {
+       "key": "radio_e11m1_21_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "We've got a sitch. On your toes.",
+        "zh-TW": "有情況，提高警戒。",
+        "zh-CN": "有情况，提高警戒。",
+        "ja": "何か変だ。警戒しろ。",
+        "ko": "뭔가 일이 생긴 것 같군요. 조심하십시오."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_22",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_22_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The Blightshades will disrupt the ritual.",
+        "zh-TW": "蝕影的存在會干擾儀式。",
+        "zh-CN": "蚀影的存在会干扰仪式。",
+        "ja": "儀式を妨害するならば……",
+        "ko": "침식의 그림자가 의식을 방해하고 있습니다."
+       }
+      },
+      {
+       "key": "radio_e11m1_22_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Take them out.",
+        "zh-TW": "得把他們全都清除掉。",
+        "zh-CN": "得把他们全都清除掉。",
+        "ja": "排除する。",
+        "ko": "모두 처리하겠습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_23",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_23_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "An artificial water channel beneath the Marker Stone...",
+        "zh-TW": "首墩下居然有一條人造河……",
+        "zh-CN": "首墩下居然有一条人造河……",
+        "ja": "首礎の下に、人工の川が……",
+        "ko": "수돈 아래에 이런 곳이 있을 줄이야..."
+       }
+      },
+      {
+       "key": "radio_e11m1_23_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Ten years ago, the Tianshi dredged the underground river to repurpose Yinglung Pass.",
+        "zh-TW": "十年前，為了改建應龍關，天師們疏浚了地下暗流。",
+        "zh-CN": "十年前，为了改建应龙关，天师们疏浚了地下暗流。",
+        "ja": "10年前、応龍関の改修のために天師が作った。",
+        "ko": "십 년 전, 응룡 관문을 개축하면서 지하 물길도 같이 정비한 걸로 알고 있습니다."
+       }
+      },
+      {
+       "key": "radio_e11m1_23_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "It is now part of the Pass's defensive system.",
+        "zh-TW": "如今它也是關隘防禦系統的一部分。",
+        "zh-CN": "如今它也是关隘防御系统的一部分。",
+        "ja": "今では、防御の一翼を担っている。",
+        "ko": "지금은 이곳도 관문 방어 시스템의 일부죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_24",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_24_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I haven't seen any Yinglungs so far...",
+        "zh-TW": "一路上都沒有看到應龍隊員……",
+        "zh-CN": "一路上都没有见到应龙队员……",
+        "ja": "まだ隊員、1人も見てないけど……",
+        "ko": "근데 오면서 응룡 대원을 한 명도 못 봤는데..."
+       }
+      },
+      {
+       "key": "radio_e11m1_24_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "They're a small force, but strong enough to face the Zone.",
+        "zh-TW": "即使人數不多，他們也有應對禁區的能力。",
+        "zh-CN": "即使人数不多，他们也有应对禁区的能力。",
+        "ja": "応龍は数が少ない。ただ、ここを守る力は十分ある。",
+        "ko": "인원은 적지만, 금지 구역의 작전에 대처할 능력은 충분히 갖추고 있습니다."
+       }
+      },
+      {
+       "key": "radio_e11m1_24_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "And she should be arriving soon...",
+        "zh-TW": "而且，她應該也快到了……",
+        "zh-CN": "而且，她应该也快到了……",
+        "ja": "それに、彼女も間もなく来るはずだ……",
+        "ko": "그리고, 그분도 곧 도착할 테니까요..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_25",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_25_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Arcane here... Roger. We'll be there at once.",
+        "zh-TW": "這裡是訣……收到，我們馬上就到。",
+        "zh-CN": "这里是诀……收到，我们马上就到。",
+        "ja": "こちらオクギ……承知した、すぐに向かう。",
+        "ko": "여기는 결... 확인, 거기로 가도록 하지."
+       }
+      },
+      {
+       "key": "radio_e11m1_25_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The Yinglung guarding the prison told me... Ardashir did not resist at all.",
+        "zh-TW": "看守監牢的隊員說……阿達希爾的確沒有反抗。",
+        "zh-CN": "看守监牢的队员说……阿达希尔的确没有反抗。",
+        "ja": "牢獄の担当からだ……アルダシルは、全く抵抗しなかったらしい。",
+        "ko": "감옥을 지키는 대원 말로는... 아다시르가 아무런 반항도 하지 않았다고 합니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m1_27",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_27_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Only those selected by Lady Si can see these paths.",
+        "zh-TW": "只有祀小姐指定的人才能看到這些道路。",
+        "zh-CN": "只有祀小姐指定的人才能看到这些道路。",
+        "ja": "この道は、代理人に選ばれた者のみに見える。",
+        "ko": "이 길은 사 님이 허락한 사람만 볼 수 있습니다."
+       }
+      },
+      {
+       "key": "radio_e11m1_27_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "We have her power with us. It is safe to proceed.",
+        "zh-TW": "我們攜帶了她的權能，放心前進吧。",
+        "zh-CN": "我们携带了她的权能，放心前进吧。",
+        "ja": "彼女の力が働いている。安心していい。",
+        "ko": "우린 그분의 권능을 지니고 있으니, 안심하고 가시죠."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e11m1_78",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_78_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Is that the power she brought out? Looks like a tiny ember to me.",
+        "zh-TW": "那就是被引出的權能？好像一個小火苗。",
+        "zh-CN": "那就是被引出的权能？好像一个小火苗。",
+        "ja": "あれが「引き出された力」？　なんか、火花っぽいね。",
+        "ko": "저게 권능을 끌어낸 거야? 꼭 작은 불꽃 같네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_29",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_29_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Blightshades! Here too!",
+        "zh-TW": "蝕影……這裡也有！",
+        "zh-CN": "蚀影……这里也有！",
+        "ja": "蝕影……こっちにもいる！",
+        "ko": "여기도 침식의 그림자가 있어!"
+       }
+      },
+      {
+       "key": "radio_e11m1_29_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Don't let them damage the altar! Attack!",
+        "zh-TW": "別讓他們傷到祭壇！動手！",
+        "zh-CN": "别让他们伤到祭坛！动手！",
+        "ja": "祭壇に傷をつけるわけにはいかない。行くぞ！",
+        "ko": "제단을 파괴하게 둬선 안 됩니다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_30",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_30_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Thank goodness... The altar is unscathed.",
+        "zh-TW": "還好……祭壇沒有損傷。",
+        "zh-CN": "还好……祭坛没有损伤。",
+        "ja": "よし……祭壇は無事だ。",
+        "ko": "다행히... 제단은 무사하군요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_31",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_31_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I never knew Yinglung Pass to have so much open space...",
+        "zh-TW": "原來應龍關這麼寬闊……",
+        "zh-CN": "原来应龙关这么宽阔……",
+        "ja": "応龍関、こんな広かったんだ。",
+        "ko": "응룡 관문이 이렇게 넓었구나..."
+       }
+      },
+      {
+       "key": "radio_e11m1_31_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I remember the place only having a fortified gate...",
+        "zh-TW": "我以前的印象裡，感覺只有一道城門。",
+        "zh-CN": "我以前的印象里，感觉只有一道城门。",
+        "ja": "なんか、ただ城門がある場所って思ってたけど……",
+        "ko": "여긴 성문밖에 없는 줄 알았는데."
+       }
+      },
+      {
+       "key": "radio_e11m1_31_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "I actually find the place cramped.",
+        "zh-TW": "我倒是時常覺得束手束腳。",
+        "zh-CN": "我倒是时常觉得束手束脚。",
+        "ja": "私にとっては、窮屈に感じる場所だ。",
+        "ko": "전 오히려 답답하다고 느꼈습니다만."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_32",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_32_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Everything's set!",
+        "zh-TW": "萬事俱備！",
+        "zh-CN": "万事俱备！",
+        "ja": "万事滞りなしじゃ！",
+        "ko": "준비 다 됐어."
+       }
+      },
+      {
+       "key": "radio_e11m1_32_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Now let me see if this Xiranite Nexus can take the heat!",
+        "zh-TW": "讓我看看，樞壤儀這小玩意，經不經得起折騰！",
+        "zh-CN": "让我看看，枢壤仪这小玩意，经不经得起折腾！",
+        "ja": "枢壌儀よ……どれほど耐えられるか、見せてもらおうぞ！",
+        "ko": "이 조그만 녀석이 얼마나 버틸 수 있는지 한번 볼까?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_33",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_33_001",
+       "speaker": {
+        "en": "Summit {Shen Jiao'e}",
+        "zh-TW": "峰{沈驕峨}",
+        "zh-CN": "峰{沈骄峨}",
+        "ja": "ミネ{シェン・ジャオエ}",
+        "ko": "봉 {심교아}"
+       },
+       "text": {
+        "en": "Endmin, could you come here for a second!",
+        "zh-TW": "管理員，可以來一下嗎？",
+        "zh-CN": "管理员，可以来一下吗？",
+        "ja": "管理人、こちらに。",
+        "ko": "관리자님, 잠시 이쪽으로 와주시겠습니까?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_34",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_34_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "A ritual for augmenting the Xiranite Nexus? Can it get even stronger?",
+        "zh-TW": "強化樞壤儀的儀式？它還能變得更厲害嗎？",
+        "zh-CN": "强化枢壤仪的仪式？它还能变得更厉害吗？",
+        "ja": "枢壌儀の儀式って……まだ、すごくなるのかな。",
+        "ko": "중추 식양 장치 강화 의식? 그게 더 강해질 수도 있는 거였어?"
+       }
+      },
+      {
+       "key": "radio_e11m1_34_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Have faith in the Proxy. Let's look for Arcane first.",
+        "zh-TW": "就相信代理人吧。我們先去找訣。",
+        "zh-CN": "就相信代理人吧。我们先去找诀。",
+        "ja": "代理人を信じて、まずはオクギのところに行きましょう。",
+        "ko": "일단 대리인을 믿고, 우린 결 씨한테 가보자."
+       }
+      },
+      {
+       "key": "radio_e11m1_34_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We must get details of that battle and Yinglung Pass's current status.",
+        "zh-TW": "剛才那場戰鬥的詳情，應龍關的現狀，我們都有必要掌握。",
+        "zh-CN": "刚才那场战斗的详情，应龙关的现状，我们都有必要掌握。",
+        "ja": "先程のことも、応龍関のことも、把握しておかなければ……",
+        "ko": "방금 전투에 대한 자세한 정보랑 응룡 관문의 상황을 파악해야 해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_38",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_38_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This is the last Balepyre Tower.",
+        "zh-TW": "這是最後一座烽燧樁了。",
+        "zh-CN": "这是最后一座烽燧桩了。",
+        "ja": "これで最後ね。",
+        "ko": "이제 마지막 봉수장이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_40",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_40_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "This building is huge...",
+        "zh-TW": "好高大的建築……",
+        "zh-CN": "好高大的建筑……",
+        "ja": "おっきい建物……",
+        "ko": "건물이 엄청 높네..."
+       }
+      },
+      {
+       "key": "radio_e11m1_40_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "It used to be the Wuling Records Hall, but now it forms part of the pillar array.",
+        "zh-TW": "它曾經是武陵的檔案館，禁區事故後，被改造成了樁陣的一部分。",
+        "zh-CN": "它曾经是武陵的档案馆，禁区事故后，被改造成了桩阵的一部分。",
+        "ja": "武陵の資料館を、封鎖区域の一件があったあと、陣の一部として作り変えた。",
+        "ko": "한때 무릉의 문서 기록관이었죠. 금지 구역의 사고 이후, 장진의 일부로 개조됐습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_41",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_41_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These \"master hermits\" must be the acquaintances mentioned by Lady Si.",
+        "zh-TW": "這裡提到的「隱士」，就是祀小姐的熟人吧。",
+        "zh-CN": "这里提到的“隐士”，就是祀小姐的熟人吧。",
+        "ja": "ここに書いてある「隠者」って、スーさんの知り合いなんだよね。",
+        "ko": "여기 적힌 '은사'라는 게 사 님이 말한 '아는 사람'이겠지?"
+       }
+      },
+      {
+       "key": "radio_e11m1_41_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Li, have you met them before?",
+        "zh-TW": "李織煙，你見過嗎？",
+        "zh-CN": "李织烟，你见过吗？",
+        "ja": "あのさ、チーエンは会ったことあるの？",
+        "ko": "넌 본 적 있어?"
+       }
+      },
+      {
+       "key": "radio_e11m1_41_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "No. The only thing I've heard is that they're always roaming around.",
+        "zh-TW": "沒有，只聽說他們一直在四處遊歷。",
+        "zh-CN": "没有，只听说他们一直在四处游历。",
+        "ja": "無い。方々を渡り歩いていると聞いたことがあるだけだ。",
+        "ko": "그냥 이곳저곳을 유랑하신다고만 들었습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_42",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_42_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin! Watch out!",
+        "zh-TW": "管理員，小心！",
+        "zh-CN": "管理员，当心！",
+        "ja": "管理人、危ない！",
+        "ko": "관리자, 조심해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_43",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_43_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Keep going down this direction and you'll reach Yinglung Pass.",
+        "zh-TW": "順著這個方向前進，就能到應龍關。",
+        "zh-CN": "顺着这个方向前进，就能到应龙关。",
+        "ja": "このまま進めば、応龍関に着く。",
+        "ko": "응룡 관문은 이쪽입니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_44",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_44_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This ... is very impressive.",
+        "zh-TW": "這……真壯觀。",
+        "zh-CN": "这……真壮观。",
+        "ja": "――これは……",
+        "ko": "정말... 엄청나네요."
+       }
+      },
+      {
+       "key": "radio_e11m1_44_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "We're here. The quarantine line of the Exclusion Zone. The Bastion of Wuling —",
+        "zh-TW": "我們到了。北部禁區的封鎖線，武陵城的屏障——",
+        "zh-CN": "我们到了。北部禁区的封锁线，武陵城的屏障——",
+        "ja": "到着だ。封鎖区域の防衛線、武陵城を守る盾――",
+        "ko": "도착했습니다. 여기가 북쪽 금지 구역의 봉쇄선이자, 무릉성의 보호벽인..."
+       }
+      },
+      {
+       "key": "radio_e11m1_44_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "—Yinglung Pass.",
+        "zh-TW": "應龍關。",
+        "zh-CN": "应龙关。",
+        "ja": "応龍関だ。",
+        "ko": "응룡 관문입니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_45",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_45_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "More enemies...!",
+        "zh-TW": "敵人還在增多……！",
+        "zh-CN": "敌人还在增多……！",
+        "ja": "また増えてる……！",
+        "ko": "계속 늘어나잖아...!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_49",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_49_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "One more left.",
+        "zh-TW": "還剩下一座。",
+        "zh-CN": "还剩下一座。",
+        "ja": "残りは1つだ。",
+        "ko": "하나 남았습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_50",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_50_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Faster than I thought. You still held on to some of your skills.",
+        "zh-TW": "比想像中快，看來還是保留了點本事的嘛。",
+        "zh-CN": "比想象中快，看来还是保留了点本事的嘛。",
+        "ja": "思ったより早かったのう。実力は変わりないようじゃな。",
+        "ko": "생각보다 빠르네. 실력은 여전한걸?"
+       }
+      },
+      {
+       "key": "radio_e11m1_50_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Now go, and activate the Balepyre Tower.",
+        "zh-TW": "快，去啟動烽燧樁吧。",
+        "zh-CN": "快，去启动烽燧桩吧。",
+        "ja": "さあ、早く烽火杭を起動せい。",
+        "ko": "빨리 가서 봉수장을 가동해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_51",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_51_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Notice the increase in power?",
+        "zh-TW": "注意到權能增強了嗎？",
+        "zh-CN": "注意到权能增强了吗？",
+        "ja": "どうじゃ？　力が増したのがわかるか？",
+        "ko": "권능이 강해진 게 느껴져?"
+       }
+      },
+      {
+       "key": "radio_e11m1_51_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "You can now see more ahead of you.",
+        "zh-TW": "現在你能看到更遠處的道路了。",
+        "zh-CN": "现在你能看到更远处的道路了。",
+        "ja": "これで、より遠くの道まで見えるようになったはずじゃ。",
+        "ko": "이제 더 멀리 있는 길도 잘 보일 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_52",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_52_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Battle formation! The Blightshades have made their way inside!",
+        "zh-TW": "蝕影入侵到了內部……列陣，準備戰鬥！",
+        "zh-CN": "蚀影入侵到了内部……列阵，准备战斗！",
+        "ja": "蝕影が内部まで……構えろ！",
+        "ko": "침식의 그림자가 여기까지 침투하다니... 전원 전투 준비!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_53",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_53_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Careful!",
+        "zh-TW": "小心！",
+        "zh-CN": "小心！",
+        "ja": "気をつけるんじゃ！",
+        "ko": "조심해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_54",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_54_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Good. Your reflexes are pretty quick...",
+        "zh-TW": "不錯，反應還是蠻快的……",
+        "zh-CN": "不错，反应还是挺快的……",
+        "ja": "ふむ、反応が速い……悪くないのう。",
+        "ko": "하... 반응 속도는 꽤 빠르네..."
+       }
+      },
+      {
+       "key": "radio_e11m1_54_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Some of the roads are out because of the Miasma. Watch your step.",
+        "zh-TW": "因為瘴氣，有些道路斷開了，走的時候留神點。",
+        "zh-CN": "因为瘴气，有些道路断开了，走的时候留神点。",
+        "ja": "霧で道が途切れておる。注意して進め。",
+        "ko": "안개 때문에 길이 끊어졌어, 조심해서 다녀."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_55",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_55_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "We should keep things rolling and go to the next altar.",
+        "zh-TW": "趁熱打鐵，前往下一座祭壇吧。",
+        "zh-CN": "趁热打铁，前往下一座祭坛吧。",
+        "ja": "次の祭壇に向かう。急げ。",
+        "ko": "바로 다음 제단으로 이동하죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_56",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_56_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Careful! Blightshades!",
+        "zh-TW": "有蝕影，小心！",
+        "zh-CN": "有蚀影，当心！",
+        "ja": "蝕影だよ！",
+        "ko": "침식의 그림자야, 조심해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_57",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_57_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Got it! Wait. We gotta light two more...",
+        "zh-TW": "搞定啦！不對，還有兩座……",
+        "zh-CN": "搞定啦！不对，还有两座……",
+        "ja": "よし！　でも、うーん。あと2つかあ……",
+        "ko": "다 됐다! 아, 아니지... 아직 두 개 더 남았지..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_58",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_58_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Powerful enemy. Get ready.",
+        "zh-TW": "強敵，做好準備。",
+        "zh-CN": "强敌，做好准备。",
+        "ja": "強敵だ。準備を整えろ。",
+        "ko": "조심하세요, 만만한 상대가 아닙니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_59",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_59_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Hmm... We must figure out a way to get across...",
+        "zh-TW": "嗯……需要找一下過去的辦法……",
+        "zh-CN": "嗯……需要找一下过去的办法……",
+        "ja": "……何とかして通る方法を見つけないと……",
+        "ko": "음... 넘어갈 방법을 찾아야겠어..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_64",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_64_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Didn't quite expect this, right?",
+        "zh-TW": "有沒有很意外？",
+        "zh-CN": "有没有很意外？",
+        "ja": "驚いたか？",
+        "ko": "어때, 놀랐어?"
+       }
+      },
+      {
+       "key": "radio_e11m1_64_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Hey, are you excited that we ran into trouble...?",
+        "zh-TW": "你是不是有點幸災樂禍……",
+        "zh-CN": "你是不是有些幸灾乐祸……",
+        "ja": "人の不幸を見て笑うのはよくないよ……",
+        "ko": "뭔가 재밌어하시는 것 같은데요..."
+       }
+      },
+      {
+       "key": "radio_e11m1_64_003",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Hmhmph. Try looking around.",
+        "zh-TW": "嗯哼。往四周看看吧。",
+        "zh-CN": "嗯哼。往四周看看吧。",
+        "ja": "ふんっ……周りを見るがいい。",
+        "ko": "흐흥, 주변을 둘러봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_66",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_66_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "An ambush! To arms!",
+        "zh-TW": "小心，有埋伏！",
+        "zh-CN": "当心，有埋伏！",
+        "ja": "罠だ！",
+        "ko": "매복입니다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_67",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_67_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wow. Do we have to jump on these rocks?",
+        "zh-TW": "哇，要跳到這些石塊上嗎？",
+        "zh-CN": "哇，要跳到这些石块上吗？",
+        "ja": "ほー、あの岩まで跳んでかなきゃかなあ。",
+        "ko": "와, 저 돌 위로 뛰어가야 하는 거야?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_68",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_68_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "That altar is actually ... in mid-air...",
+        "zh-TW": "那座祭壇，居然在空中……",
+        "zh-CN": "那座祭坛，居然在空中……",
+        "ja": "祭壇、浮いてる……",
+        "ko": "저 제단은 공중에 떠 있네..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_69",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_69_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "One altar left, Endmin. Let's get it done.",
+        "zh-TW": "只剩一座祭壇了，管理員，一鼓作氣吧。",
+        "zh-CN": "只剩一座祭坛了，管理员，一鼓作气吧。",
+        "ja": "残りは1つだ。早く片付けよう。",
+        "ko": "이제 하나 남았습니다. 단숨에 끝내시죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_70",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_70_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Lady Si has quite the bite, but she's actually really nice and secretly helping us...",
+        "zh-TW": "雖然祀小姐嘴上不饒人，但其實一直在默默指引我們……",
+        "zh-CN": "虽然祀小姐嘴上不饶人，但其实一直在默默指引我们……",
+        "ja": "スーさん、なんかいろいろ言ってたけど……実は、ちゃんと案内してくれてたんだね。",
+        "ko": "말투는 좀 그래도, 계속 우릴 도와주고 계시는데?"
+       }
+      },
+      {
+       "key": "radio_e11m1_70_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "I-I'm overseeing your work!",
+        "zh-TW": "這、這叫監工！",
+        "zh-CN": "这、这叫监工！",
+        "ja": "なっ……見張っておっただけじゃ！",
+        "ko": "이, 이건 감독하는 거야!"
+       }
+      },
+      {
+       "key": "radio_e11m1_70_003",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Cut the chit-chat. Hurry up some more.",
+        "zh-TW": "有工夫閒聊，不如再快些如何？",
+        "zh-CN": "有工夫闲聊，不如再快些如何？",
+        "ja": "喋るヒマがあるなら、早く終わらせるがよい！",
+        "ko": "한가하게 떠들 시간 있으면, 좀 더 서두르지?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_72",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_72_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "This is it. The last one.",
+        "zh-TW": "就是它了，最後一座。",
+        "zh-CN": "就是它了，最后一座。",
+        "ja": "あれが最後の祭壇だ。",
+        "ko": "마지막 제단이군요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_75",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_75_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "All altars have been lit. We should head back to the Balepyre Tower.",
+        "zh-TW": "所有的祭壇都點燃啦，我們回烽燧樁那邊吧。",
+        "zh-CN": "所有的祭坛都点燃啦，我们回烽燧桩那边吧。",
+        "ja": "よーっし！　これで終わりだね。烽火杭のとこ戻ろう。",
+        "ko": "불은 다 붙였으니, 봉수장 쪽으로 돌아가자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_76",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_76_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Arcane, are the Proxy and Ardashir still in the Scroll?",
+        "zh-TW": "訣，那位代理人和阿達希爾，依然在畫卷裡嗎？",
+        "zh-CN": "诀，那位代理人和阿达希尔，依然在画卷里吗？",
+        "ja": "オクギ、代理人とアルダシルは、まだ絵巻の中にいるの？",
+        "ko": "대리인이랑 아다시르는 아직도 그림 속에 있는 건가요?"
+       }
+      },
+      {
+       "key": "radio_e11m1_76_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "That Ardashir could be hiding some nasty tricks...",
+        "zh-TW": "雖然阿達希爾展現力量的手段匪夷所思……",
+        "zh-CN": "虽然阿达希尔展现力量的手段匪夷所思……",
+        "ja": "アルダシルの力は予想を遥かに超えるものだったが……",
+        "ko": "그럴 거라고 추측하고 있습니다. 아다시르의 힘에 대해 자세히는 몰라도..."
+       }
+      },
+      {
+       "key": "radio_e11m1_76_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "...but he's no match for the Proxy.",
+        "zh-TW": "但我無法想像代理人會輸。",
+        "zh-CN": "但我无法想象代理人会输。",
+        "ja": "代理人が負けることはない。",
+        "ko": "솔직히 대리인이 지는 모습은 상상이 안 가거든요."
+       }
+      },
+      {
+       "key": "radio_e11m1_76_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "According to the records, there were entities on Terra who wielded Feranmut Powers with incredible capabilities...",
+        "zh-TW": "根據記載，泰拉有許多能使用巨獸權能的存在，祂們展現出了各種不可思議的能力……",
+        "zh-CN": "根据记载，泰拉有许多能使用巨兽权能的存在，祂们展现出了各种不可思议的能力……",
+        "ja": "テラでは巨獣の力を使える者は複数存在していて、その能力も様々であったと……",
+        "ko": "기록에 따르면, 테라엔 베헤모스의 권능을 사용하는 존재가 많았대. 저마다 불가사의한 능력을 보여줬다고도 하고..."
+       }
+      },
+      {
+       "key": "radio_e11m1_76_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "If they were all on Talos-II, maybe we wouldn't have to do all this heavy lifting.",
+        "zh-TW": "要是祂們都在塔衛二，是不是我們就不用這麼辛苦啦？",
+        "zh-CN": "要是祂们都在塔卫二，是不是我们就不用这么辛苦啦？",
+        "ja": "もしその人たち全員タロⅡにいたら、あたしたちも楽できたのかなあ。",
+        "ko": "그 권능을 사용하는 존재가 전부 탈로스 II에 있었으면, 우리가 이렇게 고생할 필요도 없겠네?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_77",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_77_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Use my authority level to create a path.",
+        "zh-TW": "用我的權限打開通路吧。",
+        "zh-CN": "用我的权限打开通路吧。",
+        "ja": "私の権限で開けられる。",
+        "ko": "우선 제 권한으로 통로를 열겠습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_80",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_80_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Keep them off. Don't let them near the Xiranite Nexus!",
+        "zh-TW": "拖住他們，別讓他們靠近樞壤儀！",
+        "zh-CN": "拖住他们，别让他们靠近枢壤仪！",
+        "ja": "引きつけよ！　枢壌儀に近づけるでない！",
+        "ko": "녀석들을 막아, 장치에 접근하게 둬선 안 돼!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_81",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_81_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Endmin! The ritual cannot be interrupted!",
+        "zh-TW": "管理員，別讓儀式中斷！",
+        "zh-CN": "管理员，别让仪式中断！",
+        "ja": "管理人、儀式を中断するな！",
+        "ko": "관리자님, 어서 막아야 합니다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_82",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_82_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Energy dissipation... We can't let this go on!",
+        "zh-TW": "能量在逸散……不能再這樣下去了！",
+        "zh-CN": "能量在逸散……不能再这样下去了！",
+        "ja": "エネルギーが漏れている……このままでは……！",
+        "ko": "에너지가 흩어지고 있어... 이대론 안 돼!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_83",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_83_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Very good. We're halfway through. The Tianshi did improve after these years.",
+        "zh-TW": "不錯不錯，已經過半了，天師們這些年還是有進步的。",
+        "zh-CN": "不错不错，已经过半了，天师们这些年还是有进步的。",
+        "ja": "ふむ、もう半分終わったぞ。この数年、天師もサボっていたわけではなさそうじゃ。",
+        "ko": "나쁘지 않네, 이제 절반밖에 안 남았어. 그동안 실력이 늘긴 했나 봐?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_84",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_84_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "How annoying! Be gone!",
+        "zh-TW": "……煩死了，退開！",
+        "zh-CN": "……烦死了，退开！",
+        "ja": "……下がれ！　鬱陶しい！",
+        "ko": "...짜증 나게, 꺼져!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_85",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_85_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "I can help a little. Endmin, allow me.",
+        "zh-TW": "空出了點手，管理員，我來協助你。",
+        "zh-CN": "腾出了点手，管理员，我来协助你。",
+        "ja": "少し余裕ができた。管理人、手伝ってやろう。",
+        "ko": "내가 도와줄게, 관리자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e11m1_86",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_86_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Such tedious foes!",
+        "zh-TW": "無趣！",
+        "zh-CN": "无趣！",
+        "ja": "退屈だ！",
+        "ko": "시시한걸?"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e11m1_91",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_91_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Hmph.",
+        "zh-TW": "哼。",
+        "zh-CN": "哼。",
+        "ja": "ふん……",
+        "ko": "흥."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_88",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_88_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Stroke the ferrite scroll, cataclysm calls.",
+        "zh-TW": "銀鉤鐵畫，海沸山搖。",
+        "zh-CN": "银钩铁画，海沸山摇。",
+        "ja": "海沸き山揺らせ、一筆入魂！",
+        "ko": "은빛 고리와 철의 선율로, 대양은 요동치고 봉우리는 무너지리라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_90",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_90_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "I'll handle the mob. You take out their chief. Any questions?",
+        "zh-TW": "走卒交給我，你解決領頭的，沒問題吧？",
+        "zh-CN": "走卒交给我，你解决领头的，没问题吧？",
+        "ja": "ザコはわらわが引き受ける。お主は頭をやれ。よいな？",
+        "ko": "잔챙이들은 내가 처리해 줄 테니까, 넌 저 녀석을 처리해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_92",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_92_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Know your place?",
+        "zh-TW": "還敢越矩？",
+        "zh-CN": "还敢越矩？",
+        "ja": "身の程知らずが！",
+        "ko": "감히 어딜!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_103",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_103_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "I'll go over our objective again: help Lady Si complete the Xiranite Nexus augmentation ritual.",
+        "zh-TW": "重申一次任務目標，協助祀小姐完成強化樞壤儀的儀式。",
+        "zh-CN": "重申一次任务目标，协助祀小姐完成强化枢壤仪的仪式。",
+        "ja": "任務目標は、代理人と共に枢壌儀を強化する儀式を終えること。",
+        "ko": "임무 목표를 다시 말씀드리겠습니다. 저희는 사 님이 중추 식양 장치 강화 의식을 마칠 수 있도록 돕는 게 목적입니다."
+       }
+      },
+      {
+       "key": "radio_e11m1_103_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Of course I remember that. Light the altars and activate the Balepyre Towers...",
+        "zh-TW": "嗯嗯，我記著呢。點燃祭壇，啟動烽燧樁……",
+        "zh-CN": "嗯嗯，我记着呢。点燃祭坛，启动烽燧桩……",
+        "ja": "うんうん、ちゃんと覚えてるよ。祭壇に火つけて、烽火杭を起動……だよね。",
+        "ko": "그래! 제단에 불을 붙이고, 봉수장을 가동하는 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m1_105",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m1_105_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Si, how long do you need?",
+        "zh-TW": "祀，還要多久？",
+        "zh-CN": "祀，还要多久？",
+        "ja": "スー、あとどれくらい？",
+        "ko": "사 님, 얼마나 더 걸리는 거죠?"
+       }
+      },
+      {
+       "key": "radio_e11m1_105_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Almost. Just a little longer.",
+        "zh-TW": "快了，再堅持一下。",
+        "zh-CN": "快了，再坚持一下。",
+        "ja": "あと一息じゃ！",
+        "ko": "거의 다 됐어. 조금만 더 버텨."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e11m1_1",
+  "dlg_e11m1_2",
+  "dlg_e11m1_3",
+  "dlg_e11m1_4",
+  "dlg_e11m1_5",
+  "dlg_e11m1_6",
+  "dlg_e11m1_7",
+  "dlg_e11m1_8",
+  "dlg_e11m1_9",
+  "dlg_e11m1_10",
+  "dlg_e11m1_13",
+  "dlg_e11m1_23"
+ ],
+ "notPlayed": [
+  "dlg_e11m1_8_1",
+  "dlg_e11m1_12",
+  "dlg_e11m1_13_1",
+  "dlg_e11m1_20",
+  "dlg_e11m1_25",
+  "dlg_e11m1_26",
+  "dlg_e11m1_27",
+  "dlg_e11m1_28",
+  "dlg_e11m1_29",
+  "dlg_e11m1_30"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e11m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e11m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

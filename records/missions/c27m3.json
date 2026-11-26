@@ -1,0 +1,958 @@
+{
+ "id": "c27m3",
+ "name": {
+  "en": "Ripples Spread Throughout the Flow",
+  "zh-TW": "逐波向水中",
+  "zh-CN": "逐波向水中",
+  "ja": "渦中へと",
+  "ko": "물결을 따라 물속으로"
+ },
+ "description": null,
+ "parts": [
+  "c27m3"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 7,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "The Long Feud",
+   "zh-TW": "鬩牆",
+   "zh-CN": "阋墙",
+   "ja": "永き因縁",
+   "ko": "내부 분열"
+  }
+ },
+ "prev": {
+  "id": "c27m2",
+  "name": {
+   "en": "Another Wave Comes Crashing In",
+   "zh-TW": "又是一波起",
+   "zh-CN": "又是一波起",
+   "ja": "再びの一波",
+   "ko": "또 한 차례의 파도"
+  }
+ },
+ "next": {
+  "id": "c27m4",
+  "name": {
+   "en": "Purity Reveals the Stubborn Stone",
+   "zh-TW": "水清頑石現",
+   "zh-CN": "水清顽石现",
+   "ja": "水澄めば、石見え",
+   "ko": "맑아진 물 아래 잠든 암석"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "c27m3_q#2",
+    "c27m3_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Meet up with Tangtang",
+     "zh-TW": "與湯湯會合",
+     "zh-CN": "与汤汤会合",
+     "ja": "タンタンと合流する",
+     "ko": "탕탕과 합류하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m3_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Scan the place to look for clues",
+     "zh-TW": "利用掃描功能尋找線索",
+     "zh-CN": "利用扫描功能寻找线索",
+     "ja": "スキャンして手がかりを探す",
+     "ko": "스캔을 사용해 단서를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m3_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Rescue Tangtang",
+     "zh-TW": "解救湯湯",
+     "zh-CN": "解救汤汤",
+     "ja": "タンタンを助ける",
+     "ko": "탕탕을 구출하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m3_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Check Tangtang's wounds",
+     "zh-TW": "查看湯湯的傷勢",
+     "zh-CN": "查看汤汤的伤势",
+     "ja": "タンタンのケガの状況を確かめる",
+     "ko": "탕탕의 부상 상태를 살펴보기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_c27m3_8",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_c27m3_8_001",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "The loser's trying to dance in circles.",
+          "zh-TW": "好啊，跟我兜圈子。",
+          "zh-CN": "好家伙，跟我兜圈子。",
+          "ja": "俺様を散々振り回しやがって……",
+          "ko": "그래, 날 엉뚱한 데로 빙빙 돌게 만들겠다 이거지?"
+         }
+        },
+        {
+         "key": "radio_c27m3_8_002",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Even kid-me knew better tricks than this.",
+          "zh-TW": "我五歲玩捉迷藏的時候就不用這招了。",
+          "zh-CN": "我五岁玩捉迷藏的时候就不用这招了。",
+          "ja": "ガキん頃のかくれんぼでだって、こんなつまんねー手使ってねーぞ……",
+          "ko": "어릴 때 숨바꼭질할 때도 이런 수법은 안 썼다고."
+         }
+        },
+        {
+         "key": "radio_c27m3_8_003",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "He's deliberately messing up the footprints.",
+          "zh-TW": "他故意把腳印踩得很亂。",
+          "zh-CN": "他故意把脚印踩得很乱。",
+          "ja": "わざと足跡を隠しているみたいだ……",
+          "ko": "일부러 발자국을 뒤죽박죽으로 남기고 있어."
+         }
+        },
+        {
+         "key": "radio_c27m3_8_004",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Hmph. He's failing big time! Let's move!",
+          "zh-TW": "哼，他還是回去再練練吧！咱們走——",
+          "zh-CN": "哼，他还是回去再练练吧！咱们走——",
+          "ja": "チッ、ガキのかくれんぼからやり直しだな！　行くぞ――",
+          "ko": "흥, 좀 더 연습하고 와야겠네. 검은 가면, 가자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "c27m3_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Chase down Ruan Yi's loyalists",
+     "zh-TW": "追擊阮一殘黨",
+     "zh-CN": "追击阮一残党",
+     "ja": "ルアン・イーの残党を追いかける",
+     "ko": "원일의 잔당을 추격하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m3_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat Ruan Yi's loyalists",
+     "zh-TW": "擊敗阮一殘黨",
+     "zh-CN": "击败阮一残党",
+     "ja": "ルアン・イーの残党を倒す",
+     "ko": "원일의 잔당을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "c27m3_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Look for clues about the loyalists",
+     "zh-TW": "調查殘黨蹤跡",
+     "zh-CN": "调查残党踪迹",
+     "ja": "残党の痕跡を調べる",
+     "ko": "잔당의 흔적을 조사하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m3_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_c27m3_1_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "It's almost time... Why isn't Tangtang here yet?",
+        "zh-TW": "都快到時間了……湯湯怎麼還沒來？",
+        "zh-CN": "都快到时间了……汤汤怎么还没来？",
+        "ja": "もう時間なのに……タンタンはどうして来ないのかな。",
+        "ko": "약속 시간이 다 됐는데... 탕탕은 왜 아직도 안 오는 거지?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m3_1_1_001",
+         "text": {
+          "en": "(Waiting around isn't going to help.)",
+          "zh-TW": "（再等下去也不是辦法。）",
+          "zh-CN": "（再等下去根本不是办法。）",
+          "ja": "（待っていても仕方ない。）",
+          "ko": "(기다리기만 해서는 안 될 것 같네.)"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_c27m3_1_1_002",
+         "text": {
+          "en": "(Better look for her. Hope nothing bad happened.)",
+          "zh-TW": "（去找找看她，不會發生什麼了吧？）",
+          "zh-CN": "（去找她看看，别是发生什么了？）",
+          "ja": "（探しに行こう。何かあったのかもしれない。）",
+          "ko": "(직접 찾아가 봐야겠어, 무슨 일이 생긴 건 아니겠지?)"
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m3_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_c27m3_5_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Trying to take me down?! Not in this lifetime, losers! Not even in eight friggin lifetimes!",
+        "zh-TW": "靠你們幾個就想殺你姑奶奶？呸，再活八輩子也做不到！",
+        "zh-CN": "靠你们几个就想杀你姑奶奶？呸，再活八辈子也做不到！",
+        "ja": "たったそんだけで、俺様を倒そーってのか？　チッ、何回生まれ変わったって無理に決まってんだろ！",
+        "ko": "지금 너희가 더 많다고 이몸을 어떻게 해보겠단 거야? 흥, 백 번 죽었다 깨어나도 그렇겐 안 돼!"
+       }
+      },
+      {
+       "key": "dlg_c27m3_5_002",
+       "speaker": {
+        "en": "Dirt Rinser",
+        "zh-TW": "洗濁",
+        "zh-CN": "洗浊",
+        "ja": "洗濁",
+        "ko": "선탁"
+       },
+       "text": {
+        "en": "Quit struggling already, little dame. This is the day you pay for Big Bro's death!",
+        "zh-TW": "別掙扎了，二姑娘，今天就是你給阮哥償命的日子！",
+        "zh-CN": "别挣扎了，二姑娘，今天就是你给阮哥偿命的日子！",
+        "ja": "観念しろ、お嬢……今日はお前がルアンの兄貴のために、命をもって償う日なんだよ……",
+        "ko": "발버둥 쳐도 소용없어, 꼬마 아씨. 오늘이 바로 원일 형님의 원수를 갚을 날이 될 테니까!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m3_10",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m3_10_1_001",
+         "text": {
+          "en": "What's next, Chief?",
+          "zh-TW": "大當家，我們下一步該怎麼辦？",
+          "zh-CN": "大当家，我们下一步该怎么办？",
+          "ja": "大親分、次はどうすれば？",
+          "ko": "대당가, 이제 어떻게 할 생각이야?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m3_10_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Patience, little one!",
+        "zh-TW": "著什麼急？",
+        "zh-CN": "着什么急？",
+        "ja": "そう急ぐんじゃねーよ。",
+        "ko": "뭐가 그렇게 급해?"
+       }
+      },
+      {
+       "key": "dlg_c27m3_10_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "If you want eggs, spook a fowlbeast and follow it back to its roost.",
+        "zh-TW": "要想掏到羽獸巢裡的蛋，你就得跟著受驚的羽獸走，牠自然能把咱們引到巢裡。",
+        "zh-CN": "要想掏到羽兽巢里的蛋，你就得跟着受惊的羽兽走，它自然能把咱们引到巢里。",
+        "ja": "羽獣の卵を狙うなら、驚かせてビビったヤツについてくんだ。そうすりゃ、巣まで一直線だろ。",
+        "ko": "파울비스트 알을 얻으려면, 겁먹은 파울비스트를 따라가야 하는 법이야. 그럼, 우릴 둥지까지 데려가 줄 테니까."
+       }
+      },
+      {
+       "key": "dlg_c27m3_10_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Uncle Shang's gang often acts in groups. He's definitely trying to find his people and get back home.",
+        "zh-TW": "商叔的人通常都是結伴行動的，他現在肯定正在找人接應自己回去。",
+        "zh-CN": "商叔的人一般都是结伴行动的，他现在肯定正找人接应自己回去。",
+        "ja": "叔父貴の手下は基本何人かで動いてっから……クソ野郎は誰かと合流しよーとするはずだぜ。",
+        "ko": "상 씨 삼촌 쪽 사람은 짝을 지어서 움직이는 편이야, 지금쯤 분명 자기랑 접선할 사람을 기다리고 있겠지."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m3_10_2_001",
+         "text": {
+          "en": "Impressive. You actually got plenty of tricks.",
+          "zh-TW": "嗯，你想得還真多。",
+          "zh-CN": "嗯，你小心思还挺多的。",
+          "ja": "いろいろ考えているんだね。",
+          "ko": "그래? 생각보다 되게 치밀한데?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_c27m3_10_2_002",
+         "text": {
+          "en": "Never expected you to have so many tricks.",
+          "zh-TW": "你花樣也不少喔。",
+          "zh-CN": "你这花花肠子也不少。",
+          "ja": "なかなかの策士だね。",
+          "ko": "오... 생각보다 되게 체계적인데?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m3_10_005",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Heheh. But those losers think I grew up pampered and spoiled by my brother.",
+        "zh-TW": "嘿，他們一個個都說我是被我哥保護著長大的。",
+        "zh-CN": "嘿，他们一个个都说我是被我哥保护着长大的。",
+        "ja": "チッ……みんな、俺様は兄貴に守られて育ったって言う。",
+        "ko": "헤헤, 다들 내가 오빠의 보호만 받고 자란 줄 아는데 말이야..."
+       }
+      },
+      {
+       "key": "dlg_c27m3_10_006",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "They're friggin wrong. I'm his best apprentice and next-in-line. Now, why won't anyone mention that?",
+        "zh-TW": "但誰也不說，姑奶奶也是他親自培養的繼承人。",
+        "zh-CN": "可谁也不说，姑奶奶也是他亲自培养的继承人。",
+        "ja": "でも、兄貴に鍛えられて育った後継者だとは言わねー……",
+        "ko": "사실 이몸은 오빠가 직접 키운 후계자거든! 이걸 다들 까먹고 있더라고?"
+       }
+      },
+      {
+       "key": "dlg_c27m3_10_007",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Ugh... Enough about this. Let's find where that little tweety-fowl ran off to.",
+        "zh-TW": "算了……不提他了，咱們去看看這小羽獸飛到哪了。",
+        "zh-CN": "算了……不提他了，咱们去看看这小羽兽扑棱到哪儿了。",
+        "ja": "やめだやめだ、兄貴の話なんてよ……おい、あのクソみてーな羽獣がどこに飛んでったか……捜しに行くぞ。",
+        "ko": "어쨌든, 오빠 얘긴 그만하고! 파울비스트가 어디로 날아갔는지나 찾아보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_c27m3_11",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_c27m3_11_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "See! Your Chief got it all figured out!",
+        "zh-TW": "看，被姑奶奶說中了！",
+        "zh-CN": "瞧，叫姑奶奶说中了！",
+        "ja": "どーだ！　俺様の言った通りだろ！",
+        "ko": "봐, 내 말 맞지!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m3_11_1_001",
+         "text": {
+          "en": "A cunning strategist you are, Chief!",
+          "zh-TW": "大當家真是神機妙算！",
+          "zh-CN": "大当家真是神机妙算！",
+          "ja": "大親分、さすが！",
+          "ko": "대당가의 전략이 딱 들어맞았네!"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_c27m3_11_1_002",
+         "text": {
+          "en": "Let's try to hear what they're discussing.",
+          "zh-TW": "先聽聽他們要說什麼。",
+          "zh-CN": "先听听他们要说什么。",
+          "ja": "とりあえず、あの人たちの話を聞いてみよう。",
+          "ko": "일단 무슨 얘기를 하는지 들어보자."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m3_11_002",
+       "speaker": {
+        "en": "Suspicious-Looking Stockade Resident{c27-Suspicious-Looking Stockade Resident}",
+        "zh-TW": "神色有異的寨民{c27-神色有異的寨民}",
+        "zh-CN": "神色有异的寨民{c27-神色有异的寨民}",
+        "ja": "様子がおかしい砦の住民{c27-様子がおかしい砦の住人}",
+        "ko": "수상한 표정의 청파채 주민{c27 - 수상한 표정의 청파채 주민}"
+       },
+       "text": {
+        "en": "Took you long enough, slow poke... Geez! What happened to your hand?!",
+        "zh-TW": "怎麼這麼慢……啊？你的手怎麼了？",
+        "zh-CN": "咋这么慢……啊？你这手咋了？",
+        "ja": "随分遅えな……ん？　その手、どうしたんだ？",
+        "ko": "왜 이렇게 늦어... 응? 너 손이 왜 그래?"
+       }
+      },
+      {
+       "key": "dlg_c27m3_11_003",
+       "speaker": {
+        "en": "Dirt Rinser",
+        "zh-TW": "洗濁",
+        "zh-CN": "洗浊",
+        "ja": "洗濁",
+        "ko": "선탁"
+       },
+       "text": {
+        "en": "It's nothing. Just ran into that little whiny snot...",
+        "zh-TW": "沒事，碰上了那丫頭……",
+        "zh-CN": "没事，碰上了那丫头片子……",
+        "ja": "大したことねえ……あの小娘に出くわして……",
+        "ko": "별거 아니야, 오다가 그 녀석을 만나서..."
+       }
+      },
+      {
+       "key": "dlg_c27m3_11_004",
+       "speaker": {
+        "en": "Suspicious-Looking Stockade Resident{c27-Suspicious-Looking Stockade Resident}",
+        "zh-TW": "神色有異的寨民{c27-神色有異的寨民}",
+        "zh-CN": "神色有异的寨民{c27-神色有异的寨民}",
+        "ja": "様子がおかしい砦の住民{c27-様子がおかしい砦の住人}",
+        "ko": "수상한 표정의 청파채 주민{c27 - 수상한 표정의 청파채 주민}"
+       },
+       "text": {
+        "en": "Why the hell mess with her? We were told to leave her alone. Uncle Shang will flog you raw.",
+        "zh-TW": "商叔都叫咱們先別管她了，你還去，到時候他抽你。",
+        "zh-CN": "商叔都叫咱们先别管她了，你还去，回头他抽你。",
+        "ja": "シャンじいには放っておけって言われただろ？……殴られても知らねえからな。",
+        "ko": "상 씨 삼촌이 걘 건들지 말라고 했잖아. 또 크게 혼나려고 그래!"
+       }
+      },
+      {
+       "key": "dlg_c27m3_11_005",
+       "speaker": {
+        "en": "Suspicious-Looking Stockade Resident{c27-Suspicious-Looking Stockade Resident}",
+        "zh-TW": "神色有異的寨民{c27-神色有異的寨民}",
+        "zh-CN": "神色有异的寨民{c27-神色有异的寨民}",
+        "ja": "様子がおかしい砦の住民{c27-様子がおかしい砦の住人}",
+        "ko": "수상한 표정의 청파채 주민{c27 - 수상한 표정의 청파채 주민}"
+       },
+       "text": {
+        "en": "And we got a fair bit of punting after this. I don't know if your messed-up hand is up for the job.",
+        "zh-TW": "等一下還得划筏子，你這手傷了，回去就麻煩了。",
+        "zh-CN": "一会儿还得划筏子，你这手伤了，回去可麻烦了。",
+        "ja": "あとでいかだを漕がなきゃなんねえのに、手をケガしてどうすんだよ。",
+        "ko": "이따가 노도 저어야 하는데, 손까지 다쳤으니 돌아갈 때 고생 좀 하겠네."
+       }
+      },
+      {
+       "key": "dlg_c27m3_11_006",
+       "speaker": {
+        "en": "Dirt Rinser",
+        "zh-TW": "洗濁",
+        "zh-CN": "洗浊",
+        "ja": "洗濁",
+        "ko": "선탁"
+       },
+       "text": {
+        "en": "Cut the crap. I can punt just as well with one arm.",
+        "zh-TW": "我單手也能划，別廢話。",
+        "zh-CN": "我单手也能划，别废话。",
+        "ja": "片手でもいかだくらい漕げる……黙れ。",
+        "ko": "한손으로도 충분해, 쓸데없는 소리 하지 마."
+       }
+      },
+      {
+       "key": "dlg_c27m3_11_007",
+       "speaker": {
+        "en": "Suspicious-Looking Stockade Resident{c27-Suspicious-Looking Stockade Resident}",
+        "zh-TW": "神色有異的寨民{c27-神色有異的寨民}",
+        "zh-CN": "神色有异的寨民{c27-神色有异的寨民}",
+        "ja": "様子がおかしい砦の住民{c27-様子がおかしい砦の住人}",
+        "ko": "수상한 표정의 청파채 주민{c27 - 수상한 표정의 청파채 주민}"
+       },
+       "text": {
+        "en": "One-arm punting? Gimme a break. River fog is thick as porridge today. The Ancestral Spring will swallow you whole if you aren't careful.",
+        "zh-TW": "就逞強吧你，今天河面上起了大霧，小心祖泉把你收了！",
+        "zh-CN": "就逞能吧你，今天河面上起了大雾，小心祖泉把你收了！",
+        "ja": "強がりやがって……今日の川は霧が濃い。せいぜい、祖泉で溺れねえようにな！",
+        "ko": "허세는... 오늘은 강에 안개가 자욱하니까, 선조의 샘이 노하지 않게 조심해!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_c27m3_11_2_001",
+         "text": {
+          "en": "River...?",
+          "zh-TW": "河……？",
+          "zh-CN": "河……？",
+          "ja": "川……？",
+          "ko": "강?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_c27m3_11_008",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "The fog... And the raft... OH! I know where the place is! Ugh. That's why Big Bro...",
+        "zh-TW": "大霧……筏子……我知道在哪裡了！我哥這傢伙……",
+        "zh-CN": "大雾……筏子……我知道在哪里了！我哥这家伙……",
+        "ja": "濃い霧……いかだ……なるほど、だから……チッ、クソ兄貴め……",
+        "ko": "안개... 노 젓기... 아, 어딘지 알았다! 오빠 진짜...!"
+       }
+      },
+      {
+       "key": "dlg_c27m3_11_011",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Follow me!",
+        "zh-TW": "跟我走！",
+        "zh-CN": "跟我走！",
+        "ja": "ついて来い！",
+        "ko": "어딘지 알겠어, 따라와!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m3_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m3_2_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "You're all gonna pay for this —",
+        "zh-TW": "姑奶奶饒不了你們——",
+        "zh-CN": "姑奶奶饶不了你们——",
+        "ja": "俺様は、てめーらを絶対許さねー――",
+        "ko": "내가 가만두지 않겠어!"
+       }
+      },
+      {
+       "key": "radio_c27m3_2_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Tangtang!",
+        "zh-TW": "湯湯！",
+        "zh-CN": "汤汤！",
+        "ja": "……タンタン！",
+        "ko": "탕탕!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m3_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m3_3_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Tangtang, you alright?",
+        "zh-TW": "湯湯，沒事吧？",
+        "zh-CN": "汤汤，没事吧？",
+        "ja": "タンタン、大丈夫？",
+        "ko": "탕탕, 괜찮아?"
+       }
+      },
+      {
+       "key": "radio_c27m3_3_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Darkmask! I knew you'd come and help! Thanks a lot!",
+        "zh-TW": "黑面煞！就知道你腦袋靈光，會來幫我！",
+        "zh-CN": "黑面煞！就知道你脑子灵光，会来帮我！",
+        "ja": "黒夜叉！　さすが、やるじゃねーか！　来てくれると思ったぜ。",
+        "ko": "검은 가면! 똑똑한 네가 날 도와주러 올 줄 알았어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m3_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m3_5_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hsssss! Something doesn't look right...",
+        "zh-TW": "嘶，不太對勁……",
+        "zh-CN": "嘶，不太对劲儿……",
+        "ja": "ああ？　なんか変だぞ……",
+        "ko": "흠, 뭔가 이상해..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m3_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m3_6_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Footprints! Follow them!",
+        "zh-TW": "順著腳印往前！",
+        "zh-CN": "顺着脚印往前！",
+        "ja": "足跡だ！　追いかけるぞ！",
+        "ko": "발자국을 따라가자!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m3_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m3_7_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Dirt Rinser must be over there!",
+        "zh-TW": "洗濁就在前面！",
+        "zh-CN": "洗浊就在前面！",
+        "ja": "洗濁は近くにいるはずだ！",
+        "ko": "어, 저건... 선탁!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_c27m3_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_c27m3_9_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "So many footprints, and in such a mess. Looks like a fight... Tangtang has been ambushed!",
+        "zh-TW": "腳印很凌亂，像發生過打鬥……她這是被埋伏了！",
+        "zh-CN": "脚印很凌乱，像发生过打斗……她这是遇上埋伏了！",
+        "ja": "この足跡は……戦闘があったみたいだ。もしかしたら、敵の待ち伏せに遭ったのかもしれない……",
+        "ko": "꼭 싸움이라도 한 것처럼 발자국이 이리저리 엉켜있어... 설마 탕탕이 매복에 당하기라도 한 건가?"
+       }
+      },
+      {
+       "key": "radio_c27m3_9_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "I must find her quickly!",
+        "zh-TW": "要快點找到她！",
+        "zh-CN": "得赶紧找到她！",
+        "ja": "早くタンタンを捜さないと。",
+        "ko": "빨리 탕탕을 찾아야겠어!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_c27m3_6"
+ ],
+ "notPlayed": [
+  "dlg_c27m3_4"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/c27m3.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/c27m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

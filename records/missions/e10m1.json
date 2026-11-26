@@ -1,0 +1,1294 @@
+{
+ "id": "e10m1",
+ "name": {
+  "en": "A Breach Starts with a Crack",
+  "zh-TW": "牆崩因隙",
+  "zh-CN": "墙崩因隙",
+  "ja": "小さな亀裂",
+  "ko": "균열, 붕괴의 시작"
+ },
+ "description": {
+  "en": "The crisis that befell Wuling has ended, but Zhuang Fangyi seems to need help with something. Ask her about it.",
+  "zh-TW": "武陵城危機過後，莊方宜似乎有事相求，詢問她發生了什麼。",
+  "zh-CN": "武陵城危机过后，庄方宜似乎有事相求，询问她发生了什么。",
+  "ja": "武陵城の危機は過ぎたが、ゾアン・ファンイには何か頼みごとがあるようだ。詳しく聞いてみよう。",
+  "ko": "무릉성의 위기가 지나간 뒤, 장방이가 무언가 부탁할 일이 있는 듯하다. 무슨 일이 있었는지 물어본다."
+ },
+ "parts": [
+  "e10m1"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 10,
+  "num": {
+   "en": "Process VI",
+   "zh-TW": "進度VI",
+   "zh-CN": "进程VI",
+   "ja": "プロセスⅥ",
+   "ko": "프로세스 VI"
+  },
+  "name": {
+   "en": "Ponderous Load",
+   "zh-TW": "千鈞",
+   "zh-CN": "千钧",
+   "ja": "千鈞",
+   "ko": "천근의 무게"
+  }
+ },
+ "prev": {
+  "id": "e9m4",
+  "name": {
+   "en": "Where Friendship Was Made",
+   "zh-TW": "當時攜手處",
+   "zh-CN": "当时携手处",
+   "ja": "結んだ手",
+   "ko": "인연이 시작된 장소"
+  }
+ },
+ "next": {
+  "id": "e10m2",
+  "name": {
+   "en": "Patience Makes Greatness",
+   "zh-TW": "大器晚成",
+   "zh-CN": "大器晚成",
+   "ja": "大器晩成",
+   "ko": "대기만성"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e10m1_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Contact Zhuang Fangyi",
+     "zh-TW": "聯絡莊方宜",
+     "zh-CN": "联系庄方宜",
+     "ja": "ゾアン・ファンイに連絡する",
+     "ko": "장방이에게 연락하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e10m1_11",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e10m1_11_001",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "It's been a few days... I wonder if Tianshi Zhuang needs help with something.",
+          "zh-TW": "過了這幾天……不知道莊天師那裡還需要幫忙嗎？",
+          "zh-CN": "过了这些天……不知道庄天师那里还需要帮忙吗？",
+          "ja": "随分経ったけど、ゾアン天師のほうは大丈夫かな。",
+          "ko": "며칠이 지났는데... 장 천사님 쪽에 도움이 필요할지 모르겠네."
+         }
+        },
+        {
+         "key": "radio_e10m1_11_002",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "I should ask her.",
+          "zh-TW": "問問她吧。",
+          "zh-CN": "问问她吧。",
+          "ja": "聞いてみよう。",
+          "ko": "한번 물어보자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e10m1_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Marker Stone Flats",
+     "zh-TW": "前往界石坪",
+     "zh-CN": "前往界石坪",
+     "ja": "界石広場へ向かう",
+     "ko": "경계석 평원으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m1_q#5",
+    "e10m1_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Main Pillar Office",
+     "zh-TW": "前往總樁辦公室",
+     "zh-CN": "前往总桩办公室",
+     "ja": "総杭執務室に向かう",
+     "ko": "주 기둥 사무실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m1_q#6",
+    "e10m1_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Assess the status of the underground rift",
+     "zh-TW": "瞭解地下裂隙的詳細情況",
+     "zh-CN": "了解地下裂隙的详细情况",
+     "ja": "地下の裂け目の詳細を確認する",
+     "ko": "지하 균열의 자세한 상황을 파악하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e10m1_2",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "branch": [
+          [],
+          [
+           {
+            "option": [
+             {
+              "key": "option_dlg_e10m1_2_1_001",
+              "text": {
+               "en": "I bet you trained all those joggers in Wuling.",
+               "zh-TW": "武陵這麼多跑者，一定都是因為你。",
+               "zh-CN": "武陵这么多跑者，肯定都是你带的。",
+               "ja": "武陵にランナーが多いのは、君に憧れている人が多いのかも……",
+               "ko": "무릉의 러너들은 모두 당신이 키운 건가요..."
+              },
+              "lines": []
+             },
+             {
+              "key": "option_dlg_e10m1_2_1_002",
+              "text": {
+               "en": "I bet you're the fastest runner in Wuling.",
+               "zh-TW": "武陵這麼多跑者，大概沒人跑得過你。",
+               "zh-CN": "武陵这么多跑者，估计没谁跑得过你。",
+               "ja": "武陵にはたくさんランナーがいるけど、君より速い人なんていないんじゃ……",
+               "ko": "무릉의 러너들 중에서도 당신을 따라잡을 사람은 없겠는데요."
+              },
+              "lines": []
+             }
+            ]
+           },
+           {
+            "key": "dlg_e10m1_2_001",
+            "speaker": {
+             "en": "Zhuang Fangyi",
+             "zh-TW": "莊方宜",
+             "zh-CN": "庄方宜",
+             "ja": "ゾアン・ファンイ",
+             "ko": "장방이"
+            },
+            "text": {
+             "en": "Definitely not. But my schedules are packed. A leisurely walk is a luxury I can't afford.",
+             "zh-TW": "沒有的事。不過，我平常事情接二連三的，確實沒有慢慢走的工夫。",
+             "zh-CN": "没有的事。不过，我平时事情连着事情，确实没有慢慢走的工夫。",
+             "ja": "ご冗談を。ただ、様々な事情によりゆっくりと歩く暇がないのも、事実です。",
+             "ko": "그런 건 아니에요. 하지만, 확실히 평소에 일이 많다 보니 천천히 걸을 여유가 없긴 하죠."
+            }
+           },
+           {
+            "key": "dlg_e10m1_2_003",
+            "speaker": {
+             "en": "Zhuang Fangyi",
+             "zh-TW": "莊方宜",
+             "zh-CN": "庄方宜",
+             "ja": "ゾアン・ファンイ",
+             "ko": "장방이"
+            },
+            "text": {
+             "en": "It's second nature to me. The matter is urgent so I just dragged you along without thinking.",
+             "zh-TW": "習慣成自然，一著急就拉著你跑起來了。",
+             "zh-CN": "习惯成自然，一着急就拉着你跑起来了。",
+             "ja": "癖が染み付いてしまったのでしょうね。つい足早になり、貴方を引っ張ってしまい……",
+             "ko": "그게 습관이 되어서 그런지, 또 저도 모르게 관리자님을 붙잡고 뛰어버렸네요."
+            }
+           },
+           {
+            "key": "dlg_e10m1_2_004",
+            "speaker": {
+             "en": "Zhuang Fangyi",
+             "zh-TW": "莊方宜",
+             "zh-CN": "庄方宜",
+             "ja": "ゾアン・ファンイ",
+             "ko": "장방이"
+            },
+            "text": {
+             "en": "Though I blocked Nefarith's hit, the aftershocks have compromised the Xiranite Dam. A new rift has appeared.",
+             "zh-TW": "雖然我擋下了聶菲斯的一擊，但餘波導致息壤堰受損，出現了新的裂隙。",
+             "zh-CN": "虽然我挡下了聂菲斯的一击，但余波导致息壤堰受损，出现了新的裂隙。",
+             "ja": "ネファリスの一撃を防いだ余波により、息壌堰は傷つき、新たな裂け目が生まれました。",
+             "ko": "네파리스의 공격을 막긴 했지만, 그 여파가 식양언에 손상을 주는 것까지 막진 못했어요. 이것 때문에 새로운 균열이 생기게 된 거죠."
+            }
+           }
+          ]
+         ]
+        },
+        {
+         "key": "dlg_e10m1_2_006",
+         "speaker": {
+          "en": "Operating System Robot Voice {Hongshan AIC System}",
+          "zh-TW": "系統語音{宏山工業系統}",
+          "zh-CN": "系统语音{宏山工业系统}",
+          "ja": "システム音声{宏山工業システム}",
+          "ko": "시스템 음성 {홍산 공업 시스템}"
+         },
+         "text": {
+          "en": "Identity verified. Highest authority level confirmed. Access granted.",
+          "zh-TW": "認證通過，最高權限，通道開啟。",
+          "zh-CN": "认证通过，最高权限，通道开启。",
+          "ja": "――認証完了。最高権限を確認しました。解錠します。",
+          "ko": "인증 통과, 최고 권한, 통로를 개방합니다."
+         }
+        },
+        {
+         "key": "dlg_e10m1_2_008",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Layouts of the underground area are quite complex. Stay close when we get there.",
+          "zh-TW": "現在地下空間情況複雜，等一下進入後，要跟好我。",
+          "zh-CN": "现在地下空间情况复杂，一会儿进入后，可要跟好我。",
+          "ja": "現状、地下は非常に複雑な状況です。私から、離れてはなりません。",
+          "ko": "지하 공간은 복잡하니까, 잘 따라오셔야 해요."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e10m1_2_2_001",
+           "text": {
+            "en": "Alright.",
+            "zh-TW": "好。",
+            "zh-CN": "好。",
+            "ja": "わかった。",
+            "ko": "알겠어요."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e10m1_2_2_002",
+           "text": {
+            "en": "Can you wait a little? I need to do something else.",
+            "zh-TW": "我再做點準備，可以等等嗎？",
+            "zh-CN": "我再做些准备，可以等等吗？",
+            "ja": "もう少し準備がしたい。",
+            "ko": "조금 더 준비를 하는 게 좋겠어요. 기다려 줄 수 있나요?"
+           },
+           "lines": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e10m1_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Main Pillar Office",
+     "zh-TW": "前往總樁辦公室",
+     "zh-CN": "前往总桩办公室",
+     "ja": "総杭執務室に向かう",
+     "ko": "주 기둥 사무실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m1_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Observe Zhuang Fangyi's work desk",
+     "zh-TW": "觀察莊方宜的辦公桌",
+     "zh-CN": "观察庄方宜的办公桌",
+     "ja": "ゾアン・ファンイの机をじっくり見る",
+     "ko": "장방이의 책상을 관찰하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m1_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Ask how Zhuang has been doing lately",
+     "zh-TW": "詢問莊方宜的近況",
+     "zh-CN": "询问庄方宜的近况",
+     "ja": "ゾアン・ファンイに最近のことを聞く",
+     "ko": "장방이의 근황을 물어보기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m1_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Get the Xiranite Nexus from the Institute",
+     "zh-TW": "前往材料研究所取得樞壤儀",
+     "zh-CN": "前往材料研究所拿取枢壤仪",
+     "ja": "材料研究所に向かって枢壌儀を取り出す",
+     "ko": "재료 연구소로 이동해 중추 식양 장치 회수하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m1_q#10",
+    "e10m1_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Open the Xiranite Forge",
+     "zh-TW": "打開息壤爐",
+     "zh-CN": "打开息壤炉",
+     "ja": "息壌炉を開ける",
+     "ko": "식양로를 열기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e10m1_3",
+     "kind": "dialog",
+     "cutscenes": 1,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m1_3_1_001",
+         "text": {
+          "en": "The situation is far more complicated than I thought.",
+          "zh-TW": "情況比我想像得要複雜。",
+          "zh-CN": "情况比我想象得复杂。",
+          "ja": "思ったより複雑な状況になっている……",
+          "ko": "상황이 생각보다 복잡하네요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e10m1_3_1_002",
+         "text": {
+          "en": "The problem is trickier than I thought.",
+          "zh-TW": "問題比我預計的還棘手。",
+          "zh-CN": "问题比我预计的棘手。",
+          "ja": "予想していたよりも大変そうだ……",
+          "ko": "문제가 생각보다 까다롭네요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e10m1_3_004",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Thankfully we have enough Xiranite here to keep the Tianshi Pillar running at full power, which stops the rift from getting bigger.",
+        "zh-TW": "至少現在息壤充足，能夠讓天師樁滿功率運轉，遏制裂隙進一步擴張。",
+        "zh-CN": "至少现在息壤充足，能够支持天师桩满功率运转，遏制裂隙进一步扩张。",
+        "ja": "今は息壌も十分、天師杭も全て稼働可能――裂け目の更なる拡張は抑えられるはずです。",
+        "ko": "그나마 지금은 식양이 충분해서 천사장이 최대 출력을 낼 수 있어요. 그렇게 균열을 억제하고 있는 거죠."
+       }
+      },
+      {
+       "key": "dlg_e10m1_3_005",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "But ... as long as the rift remains, Wuling will not be safe.",
+        "zh-TW": "但……只要裂隙仍在這裡，武陵就不算安全。",
+        "zh-CN": "但……只要裂隙仍在这里，武陵就不算安全。",
+        "ja": "なれど……裂け目が在る限り、武陵は安全とは言い難いでしょう。",
+        "ko": "하지만... 균열이 계속 여기 있는 한, 무릉은 절대 안전해질 수가 없어요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m1_3_2_001",
+         "text": {
+          "en": "You brought me here because you have a solution?",
+          "zh-TW": "你帶我來，應該是有應對的辦法？",
+          "zh-CN": "你带我来，应该是有应对的办法？",
+          "ja": "私を連れて来たってことは、何か方法があるんだよね。",
+          "ko": "절 여기로 데려왔다는 건, 분명 어떤 방법이 있다는 뜻이겠죠?"
+         },
+         "male": {
+          "ja": "僕を連れて来たってことは、何か方法があるんだよね。"
+         },
+         "lines": [
+          {
+           "key": "dlg_e10m1_3_006",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "We once developed a device capable of sealing the rift. It's called the Xiranite Nexus.",
+            "zh-TW": "我們曾經研發過一種用於閉合裂隙的裝置——樞壤儀。",
+            "zh-CN": "我们曾经研发过一种用于闭合裂隙的装置——枢壤仪。",
+            "ja": "裂け目を閉じるための装置――枢壌儀。",
+            "ko": "옛날에 저희는 균열을 닫기 위한 장치인 중추 식양 장치를 개발했어요."
+           }
+          },
+          {
+           "key": "dlg_e10m1_3_007",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "But things got in the way and development has been stalled. The device is still incomplete. We need your help.",
+            "zh-TW": "但其後種種原因，研發停滯，導致它有許多地方不完善，需要你的幫助。",
+            "zh-CN": "但其后种种原因，研发停滞，导致它有许多地方不完善，需要你的帮助。",
+            "ja": "開発途中で中断を余儀なくされ、課題は残されたまま。貴方に、ご協力いただきたいのです。",
+            "ko": "하지만 여러 가지 이유로 연구가 중단됐고, 장치는 미완성 상태로 남았죠... 그래서, 관리자님의 도움이 필요해요."
+           }
+          }
+         ]
+        },
+        {
+         "key": "option_dlg_e10m1_3_2_002",
+         "text": {
+          "en": "What help do you need?",
+          "zh-TW": "你需要我做什麼？",
+          "zh-CN": "你需要我做什么？",
+          "ja": "何をすればいい？",
+          "ko": "제가 뭘 하면 되죠?"
+         },
+         "lines": [
+          {
+           "key": "dlg_e10m1_3_008",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "To counter the rift, we have decided to restart R&D for our rift sealing device, the Xiranite Nexus.",
+            "zh-TW": "為了應對裂隙，我們決定重啟當年中止研究的裂隙閉合裝置——樞壤儀。",
+            "zh-CN": "为了应对裂隙，我们决定重启当年中止研究的裂隙闭合装置——枢壤仪。",
+            "ja": "裂け目を閉じるための装置――つまり枢壌儀の研究を再開したいと考えております。",
+            "ko": "저희는 균열에 대응하기 위해 중단했던 중추 식양 장치 프로젝트를 다시 시작하기로 했어요."
+           }
+          },
+          {
+           "key": "dlg_e10m1_3_009",
+           "speaker": {
+            "en": "Zhuang Fangyi",
+            "zh-TW": "莊方宜",
+            "zh-CN": "庄方宜",
+            "ja": "ゾアン・ファンイ",
+            "ko": "장방이"
+           },
+           "text": {
+            "en": "However, the project was interrupted. What we have right now is an incomplete prototype. That's where you come in.",
+            "zh-TW": "因為研發過程中斷，目前只有一個不完善的原型機，還需要你的幫忙。",
+            "zh-CN": "因为研发过程中断，目前只有一个不完善的原型机，还需要你的帮忙。",
+            "ja": "研究は途中で中断を余儀なくされ、今は不完全な試作品があるのみ。ご協力を賜りたいのです。",
+            "ko": "하지만 한번 연구가 중단됐었기 때문에 지금 가지고 있는 건 불완전한 프로토타입 하나뿐이에요. 그래서 이 부분을 도와주셨으면 해요."
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m1_3_3_001",
+         "text": {
+          "en": "The Xiranite Nexus? Sounds rather familiar.",
+          "zh-TW": "樞壤儀……好像有印象。",
+          "zh-CN": "枢壤仪……好像有印象。",
+          "ja": "枢壌儀……聞いたことがある気がする。",
+          "ko": "중추 식양 장치... 어디선가 들어본 것 같아요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e10m1_3_014",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "It's not surprising. After the project was stalled, the Nexus became a key component of the Xiranite Forge.",
+        "zh-TW": "也不奇怪，畢竟當年計劃停滯後，樞壤儀被改造成了息壤爐的核心部件。",
+        "zh-CN": "也不奇怪，毕竟当年项目停滞后，枢壤仪被改造成了息壤炉的核心部件。",
+        "ja": "無理はございません。中断された後、枢壌儀は息壌炉の核となるべく、改造が施されました。",
+        "ko": "들어보셨을 수도 있어요. 프로젝트가 중단되고, 중추 식양 장치가 식양로의 핵심 부품으로 개조됐거든요."
+       }
+      },
+      {
+       "key": "dlg_e10m1_3_013",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "We only decided to retrieve the Nexus because you are with us. We now stand a chance to complete the project quickly.",
+        "zh-TW": "如今我們決定取出樞壤儀，正是因為有你在，我們或許能在短時間內完善它。",
+        "zh-CN": "如今我们决定取出枢壤仪，正是因为有你在，我们或许能在短时间内完善它。",
+        "ja": "枢壌儀を取り出す決断をしたのは、貴方がいたからです。今ならば、短期間で完成させることも可能でしょう。",
+        "ko": "지금 중추 식양 장치를 다시 개발하기로 한 건, 관리자님이 함께 해주신다면 단기간에 완성할 수 있을 거라는 믿음 때문이에요."
+       }
+      },
+      {
+       "key": "dlg_e10m1_3_010",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I dragged you to the Underground Array to let you observe the rift up close, and assist you with your work.",
+        "zh-TW": "帶你來地下陣列，也是想帶你近距離觀測裂隙，好為後續的工作提供支援。",
+        "zh-CN": "拉你来地下阵列，也是想带你近距离观测裂隙，好为后续的工作提供支持。",
+        "ja": "地下陣をお見せしたのも、裂け目を間近でご覧いただいたならば、今後の研究に役立つと思ったのですよ。",
+        "ko": "관리자님을 지하 배열로 초대한 것도, 직접 균열을 보시고 이후의 연구에 참고가 되셨으면 해서고요."
+       }
+      },
+      {
+       "key": "dlg_e10m1_3_011",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Æther energy levels are now very low. We must retrieve the data before it climbs back up.",
+        "zh-TW": "超域能量現在處於最低值，我們得在它回升前盡快拿到數據。",
+        "zh-CN": "超域能量现在处于谷值，我们得在它回升前赶紧拿到数据。",
+        "ja": "現状、超域エネルギーの数値は谷にあります。再び上昇する前に、急ぎデータを集めねばなりません。",
+        "ko": "지금이 초자연 에너지가 가장 약한 시기기 때문에 원래대로 에너지를 회복하기 전에 데이터를 확보해야 해요."
+       }
+      },
+      {
+       "key": "dlg_e10m1_3_012",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The observation point is up ahead. Follow me and watch your step.",
+        "zh-TW": "觀測點就在前面，跟我走時，小心腳下。",
+        "zh-CN": "观测点就在前面，跟我走时，脚下小心。",
+        "ja": "観測点は、この先です。足元にはくれぐれも、お気をつけて。",
+        "ko": "관측 지점은 바로 앞에 있어요. 조심해서 따라오세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e10m1_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m1_8_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Careful! Aggeloi!",
+        "zh-TW": "小心天使！",
+        "zh-CN": "小心天使！",
+        "ja": "アンゲロスです！",
+        "ko": "조심하세요, 아겔로스예요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e10m1_6Female",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m1_6_003",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Boss, I put the files on your desk like you said.",
+        "zh-TW": "老大，照你說的，文件我放在桌子上了。",
+        "zh-CN": "头儿，照你说的，文件我放在桌子上了。",
+        "ja": "ボス。指示通り、書類は机の上に置いた。",
+        "ko": "리더, 말했던 대로 파일은 책상 위에 뒀어."
+       }
+      },
+      {
+       "key": "dlg_e10m1_6_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, would you mind waiting for a bit? There are a few files that need my attention.",
+        "zh-TW": "管理員，你介意等我一下嗎？有幾份文件，我得看看。",
+        "zh-CN": "管理员，你介意等我一会儿吗？有几份文件，我得看看。",
+        "ja": "管理人、お待ちいただけますか。目を通していただきたい資料がございます。",
+        "ko": "관리자님, 잠시 기다려 주실 수 있나요? 확인해야 할 파일이 있어서요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m1_6_1_001",
+         "text": {
+          "en": "Don't worry. I can wait.",
+          "zh-TW": "沒關係，我等你。",
+          "zh-CN": "没关系，我等你。",
+          "ja": "わかった。待っているよ。",
+          "ko": "괜찮아요, 기다릴게요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e10m1_6_1_002",
+         "text": {
+          "en": "Sure. I can just sit around for a while.",
+          "zh-TW": "沒問題，我可以先坐一下。",
+          "zh-CN": "没问题，我可以先坐一会儿。",
+          "ja": "うん。ちょうど休憩を取りたいと思っていたんだ。",
+          "ko": "괜찮아요, 잠깐 앉아 있을게요."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dlg_e10m1_6",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m1_6_003",
+       "speaker": {
+        "en": "Mi Fu",
+        "zh-TW": "弭弗",
+        "zh-CN": "弭弗",
+        "ja": "ミ・フ",
+        "ko": "미브"
+       },
+       "text": {
+        "en": "Boss, I put the files on your desk like you said.",
+        "zh-TW": "老大，照你說的，文件我放在桌子上了。",
+        "zh-CN": "头儿，照你说的，文件我放在桌子上了。",
+        "ja": "ボス。指示通り、書類は机の上に置いた。",
+        "ko": "리더, 말했던 대로 파일은 책상 위에 뒀어."
+       }
+      },
+      {
+       "key": "dlg_e10m1_6_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, would you mind waiting for a bit? There are a few files that need my attention.",
+        "zh-TW": "管理員，你介意等我一下嗎？有幾份文件，我得看看。",
+        "zh-CN": "管理员，你介意等我一会儿吗？有几份文件，我得看看。",
+        "ja": "管理人、お待ちいただけますか。目を通していただきたい資料がございます。",
+        "ko": "관리자님, 잠시 기다려 주실 수 있나요? 확인해야 할 파일이 있어서요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m1_6_1_001",
+         "text": {
+          "en": "Don't worry. I can wait.",
+          "zh-TW": "沒關係，我等你。",
+          "zh-CN": "没关系，我等你。",
+          "ja": "わかった。待っているよ。",
+          "ko": "괜찮아요, 기다릴게요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e10m1_6_1_002",
+         "text": {
+          "en": "Sure. I can just sit around for a while.",
+          "zh-TW": "沒問題，我可以先坐一下。",
+          "zh-CN": "没问题，我可以先坐一会儿。",
+          "ja": "うん。ちょうど休憩を取りたいと思っていたんだ。",
+          "ko": "괜찮아요, 잠깐 앉아 있을게요."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e10m1_11",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m1_11_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Tianshi Ge, what's going on? I thought the Xiranite Forge would be open by now.",
+        "zh-TW": "葛天師，怎麼回事？我以為息壤爐已經打開了。",
+        "zh-CN": "葛天师，怎么回事？我以为息壤炉已经打开了。",
+        "ja": "どうしたのですか。息壌炉は、開いているものと思っていましたが。",
+        "ko": "갈 천사님, 무슨 일이죠? 식양로를 여는 작업은 당연히 끝났을 거라고 생각했는데..."
+       }
+      },
+      {
+       "key": "dlg_e10m1_11_003",
+       "speaker": {
+        "en": "Chang Yun",
+        "zh-TW": "常澐",
+        "zh-CN": "常沄",
+        "ja": "チャン・ユン",
+        "ko": "상운"
+       },
+       "text": {
+        "en": "The forge's pressure valve is malfunctioning and can't vent at all. We can't take out the Xiranite Nexus.",
+        "zh-TW": "息壤爐的壓力閥出了點問題，無法洩壓，導致樞壤儀怎麼都沒辦法取出來。",
+        "zh-CN": "息壤炉的压力阀出了些问题，无法泄压，导致枢壤仪怎么也没办法取出来。",
+        "ja": "息壌炉の安全弁に不具合があって、圧力が抜けないの。だから、枢壌儀が取り出せなくって……",
+        "ko": "식양로의 압력 밸브에 문제가 생겨서 압력을 줄일 수가 없어요. 그래서 중추 식양 장치를 꺼내지 못하고 있고요."
+       }
+      },
+      {
+       "key": "dlg_e10m1_11_004",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Let me see... Yes. There's a problem with the pressure valve control script... Overwriting it will be difficult.",
+        "zh-TW": "讓我看看……確實，是控制壓力閥的指令出了問題……覆寫難度很大啊。",
+        "zh-CN": "让我看看……确实，是控制压力阀的指令出了问题……覆写难度很大啊。",
+        "ja": "見せてください……確かに、安全弁を制御する信号に問題が……書き換えは難しい……",
+        "ko": "제가 한번 볼게요... 음, 압력 밸브의 제어 명령에 문제가 생긴 것 같네요. 지금 상황에서 명령을 강제로 덮어쓰는 건 위험이 너무 커요."
+       }
+      },
+      {
+       "key": "dlg_e10m1_11_007",
+       "speaker": {
+        "en": "Chang Yun",
+        "zh-TW": "常澐",
+        "zh-CN": "常沄",
+        "ja": "チャン・ユン",
+        "ko": "상운"
+       },
+       "text": {
+        "en": "Can't we just get the engineers to take this apart?",
+        "zh-TW": "直接叫工程科的來拆不行嗎？",
+        "zh-CN": "直接叫工程专业的来拆不行吗？",
+        "ja": "工学専門の人を呼んで、バラしてみるのは？",
+        "ko": "공학 전문 천사를 불러서 전체를 해체해 버리면요?"
+       }
+      },
+      {
+       "key": "dlg_e10m1_11_009",
+       "speaker": {
+        "en": "Chang Yun",
+        "zh-TW": "常澐",
+        "zh-CN": "常沄",
+        "ja": "チャン・ユン",
+        "ko": "상운"
+       },
+       "text": {
+        "en": "The forge is obsolete anyway. We can't let it delay our subsequent tests.",
+        "zh-TW": "反正都是要淘汰的型號，總不能為了它耽誤後面的實驗。",
+        "zh-CN": "反正都是要淘汰的型号，总不能为了它耽误后面的实验。",
+        "ja": "どうせ使わなくなるし、実験が遅れるのも困るから。",
+        "ko": "어차피 폐기할 구형 모델인데, 이것 때문에 다음 실험을 늦출 수는 없잖아요."
+       }
+      },
+      {
+       "key": "dlg_e10m1_11_010",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "*Sigh*. It'd be such a waste to take it apart. It might be old, but it's still useful in research and it still works.",
+        "zh-TW": "唉，拆了也太可惜了，即便是舊型號，也有很大的研究價值和再利用價值。",
+        "zh-CN": "唉，拆了也太可惜了，即便是旧型号，也有很大的研究价值和再利用价值。",
+        "ja": "はあ……解体なんてもったいないよ。旧型でも、まだまだ研究や、再利用する価値だってあるはずだ。",
+        "ko": "흐음, 그래도 아깝단 말이지. 구형이라도 연구 재료로서의 가치나 재활용 가능성이 없는 건 아니니까."
+       }
+      },
+      {
+       "key": "dlg_e10m1_11_011",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "This little old engine kept us company for quite a few years... But our need is urgent. Just get a team to dismantle it.",
+        "zh-TW": "更何況，這麼多年風風雨雨，都是它陪著我們過來的……算了，眼前的事重要，請人來拆吧。",
+        "zh-CN": "更何况，这么多年风风雨雨，都是它陪着我们过来的……算了，眼前事要紧，请人来拆吧。",
+        "ja": "それに、長い付き合いだ……でもまあ、仕方ないな。これが最優先業務なんだ。担当を呼んでこよう。",
+        "ko": "수년간 우리랑 함께한 장비이기도 하고... 흐음, 그래도 일이 중요하니 어쩔 수 없나... 빨리 사람을 불러서 해체해 버리자고."
+       }
+      },
+      {
+       "key": "dlg_e10m1_11_014",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "No rush. Perhaps ... I can try adjusting the command script.",
+        "zh-TW": "先別著急，或許……我可以嘗試調整指令。",
+        "zh-CN": "先别着急，或许……我可以尝试调整指令。",
+        "ja": "お待ちを。私が、信号を調整してみましょう。",
+        "ko": "잠시만요, 어쩌면... 제가 명령을 조정할 수 있을지도 몰라요."
+       }
+      },
+      {
+       "key": "dlg_e10m1_11_017",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, can you lend me a hand?",
+        "zh-TW": "管理員，可以幫我個忙嗎？",
+        "zh-CN": "管理员，可以帮我个忙吗？",
+        "ja": "管理人、手をお貸しいただけますか。",
+        "ko": "관리자님, 부탁 하나만 드려도 될까요?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m1_11_1_001",
+         "text": {
+          "en": "Sure thing. Leave it to me.",
+          "zh-TW": "沒問題，交給我就好。",
+          "zh-CN": "不是问题，交给我就行。",
+          "ja": "わかった。任せて。",
+          "ko": "그정도는 충분히 할 수 있죠."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e10m1_11_1_002",
+         "text": {
+          "en": "Of course. I'm actually good at that.",
+          "zh-TW": "剛好，我還蠻擅長這個的。",
+          "zh-CN": "正好，我还挺擅长这个的。",
+          "ja": "ちょうど、こういうのは得意なんだ。",
+          "ko": "잘 됐네요, 그런 건 좀 자신이 있거든요."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m1_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m1_2_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "A Viceroy of Wuling must constantly monitor the status of the underground array.",
+        "zh-TW": "身為武陵區管代，得時刻關注地下陣列的情況。",
+        "zh-CN": "身为武陵区管代，得时刻关注地下阵列的情况。",
+        "ja": "武陵の代理として、地下陣の状況は常に把握せねばなりません。",
+        "ko": "전 무릉 구역의 책임자로서, 지하의 배열 상황을 항상 주시해야 할 의무가 있어요."
+       }
+      },
+      {
+       "key": "radio_e10m1_2_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "This is why the office has an elevator that goes straight down.",
+        "zh-TW": "所以辦公室內就有一部直達地下的電梯。",
+        "zh-CN": "所以办公室内就有一部直达地下的电梯。",
+        "ja": "故に、執務室から地下直通のエレベーターがあるのです。",
+        "ko": "그래서 제 사무실 안에는 지하로 바로 내려가는 엘리베이터가 있죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m1_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m1_4_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Wuling City is located on a rift hot spot. To suppress rift formation, we need more than the surface level Tianshi Pillar Array.",
+        "zh-TW": "武陵城選址在裂隙密集區域，想要抑制裂隙出現，僅是地面上的天師樁陣列並不夠。",
+        "zh-CN": "武陵城选址在裂隙密集区域，想要抑制裂隙出现，仅是地面上的天师桩阵列并不够。",
+        "ja": "武陵城は裂け目が密集する場所に築かれました。地上の天師杭陣のみでは、不十分。",
+        "ko": "무릉성은 균열의 밀집 구역에 세워져서 지상의 천사장 배열만으로는 균열의 발생을 완전히 억제할 수 없어요."
+       }
+      },
+      {
+       "key": "radio_e10m1_4_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The surface level and underground arrays work together to keep the rift and Blight Tide at bay.",
+        "zh-TW": "地表和地下的陣列相互作用，才能遏制住裂隙與侵蝕潮。",
+        "zh-CN": "地表和地下的阵列相互作用，才能遏制住裂隙与侵蚀潮。",
+        "ja": "地下陣との相互作用によって、漸く裂け目と侵蝕潮を抑えているのです。",
+        "ko": "그러려면 지상과 지하의 배열이 서로 작용해야 하죠."
+       }
+      },
+      {
+       "key": "radio_e10m1_4_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The underground array is buried deep under Wuling. Hardly anyone knows about it ... but this is for the best.",
+        "zh-TW": "地下陣列深埋武陵城下，人們知之甚少，但這個地方……越少人知道越好。",
+        "zh-CN": "地下阵列深埋武陵城下，人们知之甚少，但这个地方……越少人知道越好。",
+        "ja": "地下陣のことを知る人は少なく――いえ、知る人が少ないに越したことはございません。",
+        "ko": "이 지하 배열의 위치를 아는 사람은 거의 없어요. 사실 모르는 편이 더 낫기도 하고요."
+       }
+      },
+      {
+       "key": "radio_e10m1_4_004",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "*Sigh*... If we had kept the Xiranite Dam intact, the rift would have never reached here.",
+        "zh-TW": "唉……要不是息壤堰受損，裂隙絕不該蔓延到這裡。",
+        "zh-CN": "唉……要不是息壤堰受损，裂隙绝不该蔓延到这里。",
+        "ja": "……息壌堰が無事ならば、裂け目が広がることもなかったはず。",
+        "ko": "하... 식양언이 손상되지만 않았다면, 균열이 여기까지 발생하진 않았을 텐데..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m1_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m1_5_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "After the battle ended, the original structure was completely destroyed.",
+        "zh-TW": "大戰結束後，原本的建築構造損毀了。",
+        "zh-CN": "大战结束后，原本的建筑构造损毁了。",
+        "ja": "大本の建築構造が破壊されてしまったのです。",
+        "ko": "대전의 여파로, 기존의 건물 구조는 거의 다 파괴됐어요."
+       }
+      },
+      {
+       "key": "radio_e10m1_5_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Nevertheless, we used Xiranite to create a temporary path...",
+        "zh-TW": "不過，我們利用息壤搭建了臨時的道路……",
+        "zh-CN": "不过，我们利用息壤搭建了临时的道路……",
+        "ja": "幸い、息壌を利用し仮の通路を作ることが出来ました。",
+        "ko": "그래서 식양을 이용해 임시 도로를 만들었죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m1_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m1_7_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin, we should hurry.",
+        "zh-TW": "管理員，我們得快點。",
+        "zh-CN": "管理员，我们得快点。",
+        "ja": "管理人、急ぎましょう。",
+        "ko": "관리자님, 조금 서두르는 게 좋겠어요."
+       }
+      },
+      {
+       "key": "radio_e10m1_7_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The Tianshi of the lab should have retrieved the Xiranite Nexus...",
+        "zh-TW": "實驗室的天師們應該將樞壤儀取出來了……",
+        "zh-CN": "实验室的天师们应该将枢壤仪取出来了……",
+        "ja": "実験センターの天師が、枢壌儀を取り出しているはず。",
+        "ko": "아마 실험실의 천사들이 중추 식양 장치를 미리 꺼내놨을 거예요."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e10m1_1",
+  "dlg_e10m1_5",
+  "dlg_e10m1_10",
+  "dlg_e10m1_12"
+ ],
+ "notPlayed": [
+  "dlg_e10m1_7",
+  "dlg_e10m1_8",
+  "dlg_e10m1_9",
+  "dlg_e10m1_13",
+  "dlg_e10m1_15"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e10m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e10m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

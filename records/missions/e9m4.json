@@ -1,0 +1,438 @@
+{
+ "id": "e9m4",
+ "name": {
+  "en": "Where Friendship Was Made",
+  "zh-TW": "當時攜手處",
+  "zh-CN": "当时携手处",
+  "ja": "結んだ手",
+  "ko": "인연이 시작된 장소"
+ },
+ "description": {
+  "en": "The threat to Wuling has been neutralized. Join Zhuang Fangyi and survey the post-battle situation in the city.",
+  "zh-TW": "武陵城面臨的威脅已經被化解，與莊方宜一起去看看戰後的武陵城。",
+  "zh-CN": "武陵城面临的威胁已经被化解，与庄方宜一同去看看战后的武陵城。",
+  "ja": "武陵城が直面していた脅威は去った。ゾアン・ファンイと共に戦いの後の武陵城を見て回ろう。",
+  "ko": "무릉성을 위협하던 것들은 모두 해소되었다. 장방이와 함께 전후의 무릉성을 직접 둘러보러 간다."
+ },
+ "parts": [
+  "e9m4"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 9,
+  "num": {
+   "en": "Process Ⅴ",
+   "zh-TW": "進度V",
+   "zh-CN": "进程Ⅴ",
+   "ja": "プロセスⅤ",
+   "ko": "프로세스 V"
+  },
+  "name": {
+   "en": "Wrothful Tide",
+   "zh-TW": "怒潮",
+   "zh-CN": "怒潮",
+   "ja": "怒潮",
+   "ko": "노도"
+  }
+ },
+ "prev": {
+  "id": "e9m2",
+  "name": {
+   "en": "Tremors of the Crashing Tide",
+   "zh-TW": "陣外潮起聲猶震",
+   "zh-CN": "阵外潮起声犹震",
+   "ja": "陣外震わす潮",
+   "ko": "배열을 울리는 조류의 폭풍"
+  }
+ },
+ "next": {
+  "id": "e10m1",
+  "name": {
+   "en": "A Breach Starts with a Crack",
+   "zh-TW": "牆崩因隙",
+   "zh-CN": "墙崩因隙",
+   "ja": "小さな亀裂",
+   "ko": "균열, 붕괴의 시작"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e9m4_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Zhuang Fangyi",
+     "zh-TW": "與莊方宜交談",
+     "zh-CN": "与庄方宜交谈",
+     "ja": "ゾアン・ファンイと話す",
+     "ko": "장방이와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e9m4_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Meet up with Mi Fu",
+     "zh-TW": "與弭弗會合",
+     "zh-CN": "与弭弗会合",
+     "ja": "ミ・フと合流する",
+     "ko": "미브와 합류하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e9m4_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Lifeng",
+     "zh-TW": "與黎風交談",
+     "zh-CN": "与黎风交谈",
+     "ja": "リーフォンと話す",
+     "ko": "여풍과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e9m4_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Mi Fu",
+     "zh-TW": "與弭弗交談",
+     "zh-CN": "与弭弗交谈",
+     "ja": "ミ・フと話す",
+     "ko": "미브와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e9m4_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Fangxing Avenue",
+     "zh-TW": "前往方興衢",
+     "zh-CN": "前往方兴衢",
+     "ja": "方興街に向かう",
+     "ko": "방흥거리로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e9m4_6",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e9m4_6_001",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Fangxing Avenue is close to the main gate... I hope those Aggeloi didn't do too much damage there.",
+          "zh-TW": "方興衢離正門最近，但願不要被流竄的天使破壞得太嚴重……",
+          "zh-CN": "方兴衢离正门最近，但愿不要被流窜的天使破坏得太严重……",
+          "ja": "方興街は正門から一番近い場所です。アンゲロスに破壊されていないと良いのですが……",
+          "ko": "방흥거리는 정문에서 가장 가까운 곳이에요. 아겔로스들한테 큰 피해를 보진 않았으면 좋겠는데..."
+         }
+        },
+        {
+         "key": "radio_e9m4_6_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Hehe, look, that Chubby Lung is still standing!",
+          "zh-TW": "嘿，至少龍泡泡撐下來了！",
+          "zh-CN": "嘿，至少龙泡泡挺过来了！",
+          "ja": "へへっ……龍泡泡、大丈夫だったみたい！",
+          "ko": "최소한 드래곤 버블은 무사하네요!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e9m4_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Da Pan",
+     "zh-TW": "與大潘交談",
+     "zh-CN": "与大潘交谈",
+     "ja": "ダパンと話す",
+     "ko": "판과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e9m4_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Marker Stone Flats",
+     "zh-TW": "前往界石坪",
+     "zh-CN": "前往界石坪",
+     "ja": "界石広場へ向かう",
+     "ko": "경계석 평원으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e9m4_q#14",
+    "e9m4_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Summit",
+     "zh-TW": "跟隨峰",
+     "zh-CN": "跟随峰",
+     "ja": "ミネについていく",
+     "ko": "봉을 따라가기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e9m4_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e9m4_2_006",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Whew...",
+        "zh-TW": "呼……",
+        "zh-CN": "呼……",
+        "ja": "ふう……",
+        "ko": "휴..."
+       }
+      },
+      {
+       "key": "radio_e9m4_2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hehe, the sky is cleared!",
+        "zh-TW": "天晴啦！",
+        "zh-CN": "天晴啦！",
+        "ja": "空、晴れたよ！",
+        "ko": "하늘이 맑아졌어!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e9m4_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e9m4_4_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Now ... let's go see Mi Fu.",
+        "zh-TW": "接下來……我們去見見弭弗吧。",
+        "zh-CN": "接下来……我们去见见弭弗吧。",
+        "ja": "次は――ミフに会いに行きましょう。",
+        "ko": "이제... 미브를 만나러 가죠."
+       }
+      },
+      {
+       "key": "radio_e9m4_4_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The watchguards are directing the citizens. She should be in that area.",
+        "zh-TW": "巡衛在引導市民們，弭弗應該也在那附近。",
+        "zh-CN": "巡卫在引导市民们，弭弗应该也在那附近。",
+        "ja": "巡衛員が市民を誘導しています。ミフもあの近くにいるはずです。",
+        "ko": "순찰대원이 바쁘게 움직이는 걸로 봐선 미브도 이 근처에 있을 거예요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e9m4_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e9m4_3_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "If only I had done more...",
+        "zh-TW": "如果我能做到更多就好了……",
+        "zh-CN": "如果我能做到更多就好了……",
+        "ja": "私が、もっと出来ていたならば……",
+        "ko": "제가 조금만 더 잘했더라면..."
+       }
+      },
+      {
+       "key": "radio_e9m4_3_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Don't think like that, Tianshi Zhuang.",
+        "zh-TW": "別這麼想，莊天師。",
+        "zh-CN": "别这么想，庄天师。",
+        "ja": "全然だよ、ゾアン天師！",
+        "ko": "그렇게 생각하지 마세요, 장 천사님."
+       }
+      },
+      {
+       "key": "radio_e9m4_3_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The damage in Wuling was kept to a minimum. We should be glad about that.",
+        "zh-TW": "武陵的受災情況已經控制在了最小範圍，我們應該高興一點。",
+        "zh-CN": "武陵的受灾情况已经控制在了最小范围，我们应该高兴一些。",
+        "ja": "それに、武陵の被害は、最小限に留められたと思いますよ。",
+        "ko": "무릉의 피해를 최소화했잖아요. 조금은 기뻐해도 좋지 않을까요?"
+       }
+      },
+      {
+       "key": "radio_e9m4_3_007",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Thank you... I just hope everyone is safe.",
+        "zh-TW": "……謝謝，但願大家都平安無事。",
+        "zh-CN": "……谢谢，但愿大家都平安无事。",
+        "ja": "……感謝いたします。皆、無事だと良いのですが。",
+        "ko": "...고마워요, 다친 사람이 많지 않길 바랄 뿐이에요."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e9m4_1",
+  "dlg_e9m4_10",
+  "dlg_e9m4_11",
+  "dlg_e9m4_12",
+  "dlg_e9m4_18",
+  "dlg_e9m4_19",
+  "dlg_e9m4_20"
+ ],
+ "notPlayed": [
+  "dlg_e9m4_2",
+  "dlg_e9m4_7",
+  "dlg_e9m4_14"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e9m4.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e9m4"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

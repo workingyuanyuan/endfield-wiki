@@ -1,0 +1,869 @@
+{
+ "id": "e2m2",
+ "name": {
+  "en": "Cross the Science Park",
+  "zh-TW": "穿越研究園",
+  "zh-CN": "穿越研究园",
+  "ja": "研究パークを越えて",
+  "ko": "연구 구역을 지나서"
+ },
+ "description": {
+  "en": "To reach the Power Plateau, you must follow the road and make your way through the Originium Science Park.",
+  "zh-TW": "為了前往供能高地，管理員一行人需要沿著公路穿過源石研究園。",
+  "zh-CN": "为了前往供能高地，管理员一行需要沿着公路穿过源石研究园。",
+  "ja": "源石研究パークを通り抜けて、エネルギー高地に向かおう。",
+  "ko": "에너지 공급 고지로 가기 위해, 관리자 일행은 도로를 따라 오리지늄 연구 구역을 통과해야 한다."
+ },
+ "parts": [
+  "e2m2"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e2m1",
+  "name": {
+   "en": "The Mission Continues",
+   "zh-TW": "再度啟程",
+   "zh-CN": "再度启程",
+   "ja": "任務継続",
+   "ko": "다시 출발"
+  }
+ },
+ "next": {
+  "id": "e2m3",
+  "name": {
+   "en": "Park Way Party",
+   "zh-TW": "推開園門",
+   "zh-CN": "推开园门",
+   "ja": "ゲート開門",
+   "ko": "연구 구역 진입"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m2_q#14",
+    "e2m2_q#1",
+    "e2m2_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Originium Science Park",
+     "zh-TW": "前往源石研究園",
+     "zh-CN": "前往源石研究园",
+     "ja": "源石研究パークに向かう",
+     "ko": "오리지늄 연구 구역으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m2_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Proceed along the road",
+     "zh-TW": "沿著公路前進",
+     "zh-CN": "沿着公路前进",
+     "ja": "道に沿って進む",
+     "ko": "도로를 따라 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m2_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Check on Tata",
+     "zh-TW": "查看塔塔",
+     "zh-CN": "查看塔塔",
+     "ja": "タタを調べる",
+     "ko": "타타를 살펴보기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m2_q#11",
+    "e2m2_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Proceed along the road",
+     "zh-TW": "沿著公路前進",
+     "zh-CN": "沿着公路前进",
+     "ja": "道に沿って進む",
+     "ko": "도로를 따라 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m2_3",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m2_3_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Andre says we could still make it...",
+          "zh-TW": "安德烈說我們還有時間……",
+          "zh-CN": "安德烈说我们还有时间……",
+          "ja": "アンドレイさん、まだ時間あるって言うけど……",
+          "ko": "안드레 씨 말로는 아직 시간이 좀 남아있다고 했지만..."
+         }
+        },
+        {
+         "key": "radio_e2m2_3_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "But every time I look up, I feel that the swirling mess in the sky is telling us to hurry up and get it done.",
+          "zh-TW": "但每次抬頭看天，我都覺得這個旋渦在催促我們，得加快腳步了。",
+          "zh-CN": "但每次抬头看天，我都觉得这个旋涡在催促我们，得加快脚步了。",
+          "ja": "空見ると、渦がどんどん迫ってきてるみたいでさ……急がなきゃって思っちゃうよ。",
+          "ko": "하늘을 볼 때마다 저 소용돌이가 계속 우리를 재촉하는 것 같이 느껴져. 좀 더 속도를 내야겠어."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m2_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Check the features of Tata",
+     "zh-TW": "檢查塔塔的功能",
+     "zh-CN": "检查塔塔的功能",
+     "ja": "タタの機能をチェックする",
+     "ko": "타타의 기능을 살펴보기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m2_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Attack and destroy the Blight Core",
+     "zh-TW": "攻擊並破壞侵蝕核心",
+     "zh-CN": "攻击并破坏侵蚀核心",
+     "ja": "侵蝕コアを攻撃して破壊する",
+     "ko": "침식 코어를 파괴하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m2_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Progress along the road",
+     "zh-TW": "沿著公路繼續前進",
+     "zh-CN": "沿着公路继续前进",
+     "ja": "道に沿って先へ進む",
+     "ko": "길을 따라 계속 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m2_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Observe the situation from the edge of the cliff",
+     "zh-TW": "前往崖邊觀察情況",
+     "zh-CN": "前往崖边观察情况",
+     "ja": "崖から状況を確認する",
+     "ko": "절벽으로 이동하여 상황을 관찰하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m2_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Originium Science Park",
+     "zh-TW": "前往源石研究園",
+     "zh-CN": "前往源石研究园",
+     "ja": "源石研究パークに向かう",
+     "ko": "오리지늄 연구 구역으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m2_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Proceed along the road",
+     "zh-TW": "沿著公路前進",
+     "zh-CN": "沿着公路前进",
+     "ja": "道に沿って進む",
+     "ko": "도로를 따라 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m2_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m2_4_001",
+       "speaker": {
+        "en": "Young Female Crew Mate {Aleeza Collins}",
+        "zh-TW": "年輕的女性工人{艾萊札·柯林斯}",
+        "zh-CN": "年轻的女性工人{艾莱扎·柯林斯}",
+        "ja": "若い女性の工業団員{アリーザ・コリンズ}",
+        "ko": "젊은 여성 작업자 {알리자 콜린스}"
+       },
+       "text": {
+        "en": "Phew... I thought I was done for. Thank you so much! And you are?",
+        "zh-TW": "好險……差點就沒命了，謝謝！你們是？",
+        "zh-CN": "好险……差点就没命了，谢谢！你们是？",
+        "ja": "危なかった……もう少しで死ぬところだったよ。ありがとう！　それで、あなたたちは……？",
+        "ko": "하마터면... 진짜 죽을 뻔했어요, 정말 감사합니다! 근데 여러분은...?"
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We're the Endfield Crisis Team.",
+        "zh-TW": "我們是終末地危機處理小組。",
+        "zh-CN": "我们是终末地危机处理小组。",
+        "ja": "私たちは、エンドフィールドの危機対策班よ。",
+        "ko": "저희는 엔드필드 위기 대책팀이에요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_003",
+       "speaker": {
+        "en": "Young Female Crew Mate {Aleeza Collins}",
+        "zh-TW": "年輕的女性工人{艾萊札·柯林斯}",
+        "zh-CN": "年轻的女性工人{艾莱扎·柯林斯}",
+        "ja": "若い女性の工業団員{アリーザ・コリンズ}",
+        "ko": "젊은 여성 작업자 {알리자 콜린스}"
+       },
+       "text": {
+        "en": "Endfield? Ohhh... I guess you people got your sitch at the Hub Base under control.",
+        "zh-TW": "終末地？哈……看來樞紐區基地的情況已經穩定了。",
+        "zh-CN": "终末地？哈……看来枢纽区基地的情况已经稳定了。",
+        "ja": "エンドフィールド？……ってことは、中枢基地のほうはもう落ち着いたんだね。",
+        "ko": "엔드필드요? 아... 그럼 거점 지역 기지의 상황도 어느 정도 안정됐겠네요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Are you alright? Need any help?",
+        "zh-TW": "你還好嗎？需要什麼幫助嗎？",
+        "zh-CN": "你还好吗？需要什么帮助吗？",
+        "ja": "あのさ、大丈夫？　なんか手伝うこととか……",
+        "ko": "괜찮으세요? 어디 다치진 않으셨나요?"
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_005",
+       "speaker": {
+        "en": "Young Female Crew Mate {Aleeza Collins}",
+        "zh-TW": "年輕的女性工人{艾萊札·柯林斯}",
+        "zh-CN": "年轻的女性工人{艾莱扎·柯林斯}",
+        "ja": "若い女性の工業団員{アリーザ・コリンズ}",
+        "ko": "젊은 여성 작업자 {알리자 콜린스}"
+       },
+       "text": {
+        "en": "Thank you but I'm totally alright. In fact, I'm planning to take our wounded to the sentry post.",
+        "zh-TW": "不用，我沒有大礙。我正打算把傷患們帶去哨站。",
+        "zh-CN": "不用，我没有大碍。我正打算把伤员们带去哨站。",
+        "ja": "ううん、平気だよ。今は、負傷者を警備所まで運ぶところだったんだ。",
+        "ko": "전 괜찮아요, 아직 큰 문제는 없어요. 부상자들을 초소로 이송해야 했는데 정말 잘 됐네요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_006",
+       "speaker": {
+        "en": "Young Female Crew Mate {Aleeza Collins}",
+        "zh-TW": "年輕的女性工人{艾萊札·柯林斯}",
+        "zh-CN": "年轻的女性工人{艾莱扎·柯林斯}",
+        "ja": "若い女性の工業団員{アリーザ・コリンズ}",
+        "ko": "젊은 여성 작업자 {알리자 콜린스}"
+       },
+       "text": {
+        "en": "By the way, I'm Aleeza Collins. UWST Security Bureau. Pleased to meet you!",
+        "zh-TW": "對了，我叫艾萊札·柯林斯，隸屬聯盟工團安全局。很高興見到你們！",
+        "zh-CN": "对了，我叫艾莱扎·柯林斯，隶属联盟工团安全局。很高兴见到你们！",
+        "ja": "あ、私はアリーザ・コリンズ。工業団連盟の保安局所属。よろしく！",
+        "ko": "참, 전 알리자 콜린스라고 해요. 연맹 공단 안전국 소속이고요. 만나 뵙게 돼서 반가워요!"
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_007",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Collins? We just met someone from the Security Bureau called Fabian Collins.",
+        "zh-TW": "柯林斯？剛才我們遇到了一位安全局的人，叫法比安·柯林斯。",
+        "zh-CN": "柯林斯？刚才我们遇到了一位安全局的人，叫法比安·柯林斯。",
+        "ja": "コリンズ？　さっき会った保安局の人、確か「ファビアン・コリンズ」って名前だったような……",
+        "ko": "콜린스요? 조금 전에 어떤 안전국 직원분을 만났거든요. 그분 이름이 파비안 콜린스... 였던 거 같은데."
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_008",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "Ah? Fabian the Stinkface? That's my brother. He always calls me his \"colleague\" for some reason.",
+        "zh-TW": "啊，還擺著一副臭臉對吧？那是我哥，但他總是叫我「同事」。",
+        "zh-CN": "啊，还顶着一副臭脸对吧？那是我哥，但他总是管我叫“同事”。",
+        "ja": "あー、しかめっ面のね。それ、私の兄貴だよ！　なぜか、私のこと「仲間」って言うんだけどね。",
+        "ko": "아, 아직도 얼굴을 찡그리고 있던가요? 파비안은 제 오빠예요, 근데 오빠는 절 '동료'라고 부르거든요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_009",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Then that's definitely him!",
+        "zh-TW": "那看來沒錯了！",
+        "zh-CN": "那看来没错了！",
+        "ja": "あ、やっぱり。大当たり！",
+        "ko": "그러면 틀림없네요!"
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_010",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "I'm guessing you're taking this road to reach the Æther Test Site.",
+        "zh-TW": "你們走這條路，是想要去超域實驗場吧？",
+        "zh-CN": "你们走这条路，是想要去超域试验场吧？",
+        "ja": "ここに来たってことは、超域実験場に行くってことだよね？",
+        "ko": "이쪽으로 오셨다는 건, 초자연 실험장으로 가시려는 거죠?"
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_011",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "That's right. We actually wanted to keep going down the road, but...",
+        "zh-TW": "沒錯，我們原本打算沿著公路走……",
+        "zh-CN": "没错，我们原本打算沿着公路走……",
+        "ja": "うん。この道から行こうとしてたんだけど……",
+        "ko": "맞아요, 원래는 도로를 따라 이동하려고 했는데..."
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_012",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "But it seems you'll need to find another way.",
+        "zh-TW": "……看來你們得找一條新路了。",
+        "zh-CN": "……看来你们得找一条新路了。",
+        "ja": "……残念だけど、新しいルートを探さないといけないね。",
+        "ko": "...새로운 길이 필요하실 것 같네요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_4_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's get closer to the cliff edge and take a look.",
+        "zh-TW": "先去崖邊看一下情況吧。",
+        "zh-CN": "先去崖边看一下情况吧。",
+        "ja": "とりあえず崖のほうに行って、様子を見てみましょう。",
+        "ko": "일단 절벽 쪽으로 가서 상황을 확인해 보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m2_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m2_5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Look, Endministrator. The destruction caused by the Blight is ... truly a terrifying sight.",
+        "zh-TW": "看，管理員。這破壞場景就像剛才我說的一樣……只讓人覺得怵目驚心。",
+        "zh-CN": "看，管理员。这破坏场景就像刚才我说的一样……让人只觉得触目惊心。",
+        "ja": "管理人、見てください。この破壊し尽くされた光景は……目を覆いたくなるよう……",
+        "ko": "이렇게까지 파괴됐을 줄이야..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m2_5_1_001",
+         "text": {
+          "en": "Should we contact the Hub Base?",
+          "zh-TW": "需要聯絡樞紐區基地嗎？",
+          "zh-CN": "需要联系枢纽区基地吗？",
+          "ja": "中枢基地に連絡してみよう。",
+          "ko": "거점 지역 기지에 연락할까?"
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m2_6d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m2_6d5_001",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "I heard that you're looking for a way through the Originium Science Park.",
+        "zh-TW": "我剛才聽到你們說要穿過源石實驗園區？",
+        "zh-CN": "我刚才听到你们说要穿过源石实验园区？",
+        "ja": "さっき、源石実験エリアを通りたいって話してたよね？",
+        "ko": "아까 잠깐 들었는데, 여러분, 오리지늄 실험 구역을 통과하실 건가요?"
+       }
+      },
+      {
+       "key": "dlg_e2m2_6d5_002",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "I can lend this to you. It will help.",
+        "zh-TW": "這個，可以借給你們。",
+        "zh-CN": "这个，可以借给你们。",
+        "ja": "これ、貸すよ。",
+        "ko": "그렇다면, 이걸 빌려드릴게요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_6d5_003",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "This is an access card. I'm sure you know how to use it. Just watch out for the Landbreakers when you open the gate.",
+        "zh-TW": "這是權限卡，你知道怎麼用吧？大門打開的時候，小心裂地者。",
+        "zh-CN": "这是权限卡，你知道怎么用吧？大门打开的时候，小心裂地者。",
+        "ja": "アクセスカード。使い方は分かるよね？　ゲートを開けたら、ランドブレーカーがいるかもしれないから……気を付けてね。",
+        "ko": "이건 액세스 카드예요, 어떻게 쓰는지는 알고 계시죠? 안에 랜드브레이커가 있을지도 모르니까, 꼭 조심하세요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_6d5_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We will. Thank you.",
+        "zh-TW": "當然，謝謝。",
+        "zh-CN": "当然，谢谢。",
+        "ja": "助かるわ。ありがとう。",
+        "ko": "네, 고마워요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_6d5_005",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "Oh, one more thing. Some of our injured crew said Yvonne ... that scientist in the Research Center, managed to hold off the breaker scum. Most wouldn't have made it out in time otherwise.",
+        "zh-TW": "還有件事，傷患們說是伊馮……就是研究所的那位研究員，多虧伊馮拖住了裂地者，不然很多人連撤離的時間都沒有。",
+        "zh-CN": "还有件事，伤员们说是伊冯……就是研究所的那位研究员，多亏伊冯拖住了裂地者，不然很多人连撤离的时间都没有。",
+        "ja": "あと、もう1つ。負傷者から聞いたんだけど……イヴォンヌが敵を引き付けてくれたから、みんな避難できたんだって。",
+        "ko": "그리고 말씀드릴 게 한 가지 더 있어요. 부상자들이 그러는데, 그 연구원분... 그러니까 이본 씨가 랜드브레이커를 붙잡아뒀다고 하더라고요. 덕분에 많은 사람이 대피할 수 있었고요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_6d5_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Got it. Please help evac the injured. We'll take care of the rest.",
+        "zh-TW": "嗯，剩下的事交給我們，你先護送傷患。",
+        "zh-CN": "嗯，剩下的事交给我们，你先护送伤员。",
+        "ja": "そうだったのね……あとのことは私たちに任せて、負傷者の搬送を優先して。",
+        "ko": "그렇군요... 나머지는 저희한테 맡겨주세요, 부상자들의 호송은 부탁드릴게요."
+       }
+      },
+      {
+       "key": "dlg_e2m2_6d5_007",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "Will do. And pass my thanks to Yvonne. They can be ... a little strange. But in tough times like these, Yvonne really stepped up and became everyone's hero.",
+        "zh-TW": "嗯，也替我們對伊馮說句謝謝。雖然那個人平常有點……特立獨行，但這次無疑成了我們的英雄。",
+        "zh-CN": "嗯，也替我们对伊冯说句谢谢。虽然那个人平时有点……特立独行，但这次无疑成了我们的英雄。",
+        "ja": "イヴォンヌにもありがとうって伝えておいて。あの人、普段はちょっと変だけど……でも、今日は間違いなく、私たちにとっての「ヒーロー」だったんだから。",
+        "ko": "네, 이본 씨한테 꼭 고맙다고 전해주세요. 그분이 평소엔 좀... 별나긴 한데, 이번만큼은 확실히 저희의 영웅이 돼주셨으니까요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m2_2d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m2_2d5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "So what's its full name again? Trans-Aizzer ... Tranquil ... Automatic ... robocart? I remember it being T-A-T-A or something.",
+        "zh-TW": "原型……初號……還是TA-TA什麼的！這名字太難講了啦。",
+        "zh-CN": "原型……初号……还是TA-TA什么的！这名字太拗口了。",
+        "ja": "試作……うーん……もうさ、TA-TAでよくない？　全然覚えられないよ。",
+        "ko": "프로토... TA-TA... 아! 이름이 너무 어려워!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e2m2_2d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m2_2d7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I'll just call it Tata. What a cute and simple name!",
+        "zh-TW": "乾脆直接叫塔塔好了，多可愛，還省事。",
+        "zh-CN": "干脆直接叫塔塔好了，多可爱，还省事。",
+        "ja": "てかさ、タタってどう？　かわいいし、なんか呼びやすいし。",
+        "ko": "그냥 타타라고 하는 건 어때? 귀엽고 기억하기도 쉽게 말이야."
+       }
+      },
+      {
+       "key": "radio_e2m2_2d7_002",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Happy emote*",
+        "zh-TW": "（開心的表情）",
+        "zh-CN": "（开心的表情）",
+        "ja": "（嬉しそうな顔）",
+        "ko": "(신나는 표정)"
+       }
+      },
+      {
+       "key": "radio_e2m2_2d7_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "And I think it really likes the name! Tata is now official!",
+        "zh-TW": "看樣子它還蠻喜歡，那就這樣定了！",
+        "zh-CN": "看样子它还挺喜欢，那就这么定了！",
+        "ja": "ほら、気に入ったって！　決まり、決まり！",
+        "ko": "얘도 좋아하는 것 같으니까, 그렇게 정한 거다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m2_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m2_6_001",
+       "speaker": {
+        "en": "Escaping Crew Mate",
+        "zh-TW": "逃跑的工人",
+        "zh-CN": "逃跑的工人",
+        "ja": "逃げている作業員",
+        "ko": "도망치는 작업자"
+       },
+       "text": {
+        "en": "Someone's here! SAVE US!",
+        "zh-TW": "有人來了！請幫幫忙！",
+        "zh-CN": "有人来了！请帮帮忙！",
+        "ja": "だ……だれか来た……助けてください！！",
+        "ko": "누가 온다! 도와주세요!"
+       }
+      },
+      {
+       "key": "radio_e2m2_6_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Quick! Get over here!",
+        "zh-TW": "快，到這邊來！",
+        "zh-CN": "快，到这边来！",
+        "ja": "早く、こっち！",
+        "ko": "빨리 이쪽으로 오세요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m2_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m2_8_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "What...? The Blight's ... gone! Finally, some help has arrived!",
+        "zh-TW": "侵蝕消失了？太好了……終於有人來了！",
+        "zh-CN": "侵蚀消失了？太好了……终于有人来了！",
+        "ja": "侵蝕……消えたの？　よかった……やっと、助けが来てくれた。",
+        "ko": "침식이 사라졌어? 살았다... 드디어 누군가 구하러 온 거야!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e2m2_1",
+  "dlg_e2m2_2",
+  "dlg_e2m2_3",
+  "dlg_e2m2_3d5"
+ ],
+ "notPlayed": [
+  "dlg_e2m2_1d5",
+  "dlg_e2m2_4d5",
+  "dlg_e2m2_7"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e2m2.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e2m2"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

@@ -1,0 +1,1821 @@
+{
+ "id": "e1m6",
+ "name": {
+  "en": "Building an Outpost",
+  "zh-TW": "建立據點",
+  "zh-CN": "建立据点",
+  "ja": "拠点建設",
+  "ko": "거점 건설"
+ },
+ "description": {
+  "en": "The refugees in the shelter need a better place to live. Follow Soth to the open field and clear out the Landbreaker camp.",
+  "zh-TW": "避難所的難民們需要一處條件更好的居所。跟隨索斯前往空地，清理裂地者的營地。",
+  "zh-CN": "避难所的难民们需要一处条件更好的居所。跟随索斯前往空地，清理裂地者的营地。",
+  "ja": "避難所の流浪者たちは、より安全な定住先を必要としている。ソスの案内で空き地に向かい、そこにあるランドブレーカーの拠点を一掃しよう。",
+  "ko": "대피소의 유랑자들은 더 나은 조건의 생활 환경이 필요하다. 소스를 따라 화물 집하장으로 이동하여 그곳에 있는 랜드브레이커를 처리해야 한다."
+ },
+ "parts": [
+  "e1m6"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 1,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "The Broken Lands",
+   "zh-TW": "碎裂大地",
+   "zh-CN": "碎裂大地",
+   "ja": "砕かれし大地",
+   "ko": "파괴된 대지"
+  }
+ },
+ "prev": {
+  "id": "e1m5",
+  "name": {
+   "en": "Secure Sanctuary",
+   "zh-TW": "庇護之所",
+   "zh-CN": "庇护之所",
+   "ja": "守る場所",
+   "ko": "보호의 장소"
+  }
+ },
+ "next": {
+  "id": "e1m7",
+  "name": {
+   "en": "Through the Haze",
+   "zh-TW": "踏破霧火",
+   "zh-CN": "踏破雾火",
+   "ja": "霧火踏破",
+   "ko": "안갯불 돌파"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e1m6_q#0d5"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the marked location",
+     "zh-TW": "前往指定地點",
+     "zh-CN": "前往指定地点",
+     "ja": "指定の場所に向かう",
+     "ko": "지정된 장소로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Soth",
+     "zh-TW": "與索斯交談",
+     "zh-CN": "与索斯交谈",
+     "ja": "ソスと話す",
+     "ko": "소스와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m6_1",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m6_1_001",
+         "speaker": {
+          "en": "Soth",
+          "zh-TW": "索斯",
+          "zh-CN": "索斯",
+          "ja": "ソス",
+          "ko": "소스"
+         },
+         "text": {
+          "en": "That's them! Be careful! These monstrous scab eaters brought all their blighted cousins with 'em.",
+          "zh-TW": "就是他們，又多又兇殘，你們千萬要小心。",
+          "zh-CN": "就是他们，又多又凶残，你们千万要小心。",
+          "ja": "あいつらだ……数も多いし、残忍な奴らだ……十分、注意しないと……",
+          "ko": "바로 저들이네. 인원수도 많고 잔인한 놈들이지. 부디 조심하게."
+         }
+        },
+        {
+         "key": "dlg_e1m6_1_002",
+         "speaker": {
+          "en": "Wulfgard",
+          "zh-TW": "狼衛",
+          "zh-CN": "狼卫",
+          "ja": "ウルフガード",
+          "ko": "울프가드"
+         },
+         "text": {
+          "en": "A sizable breaker band. Bigger than a typical raiding party. They're building more of the smaller denstacks.",
+          "zh-TW": "有一定數量和規模，而且正在建造小型巢雕。",
+          "zh-CN": "有一定数量和规模，而且正在建造小型巢雕。",
+          "ja": "まあまあいるな。規模的にも……あと、小型の巣彫もある。",
+          "ko": "꽤 수가 많군. 지옥의 용광로를 만들고 있는 것 같아."
+         }
+        },
+        {
+         "key": "dlg_e1m6_1_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Can we risk a direct engagement?",
+          "zh-TW": "戰鬥風險如何？",
+          "zh-CN": "战斗风险如何？",
+          "ja": "何か、戦闘で気をつけることはある？",
+          "ko": "싸우면 승산이 있을까?"
+         }
+        },
+        {
+         "key": "dlg_e1m6_1_004",
+         "speaker": {
+          "en": "Wulfgard",
+          "zh-TW": "狼衛",
+          "zh-CN": "狼卫",
+          "ja": "ウルフガード",
+          "ko": "울프가드"
+         },
+         "text": {
+          "en": "If we strike quickly enough, we'll be done before they realize what hit them.",
+          "zh-TW": "只要動作夠快，就不會有問題。",
+          "zh-CN": "只要动作够快，就不会有问题。",
+          "ja": "さっさとやれば、問題ない。",
+          "ko": "신속하게 움직인다면 큰 문제는 없을 거야."
+         }
+        },
+        {
+         "key": "dlg_e1m6_1_005",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Alright! Let's make that happen!",
+          "zh-TW": "那就速戰速決！",
+          "zh-CN": "那就速战速决！",
+          "ja": "ほーん……いいね？　さっさとやっちゃおうよ！",
+          "ko": "그럼, 후딱 해치워버리자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m6_q#2",
+    "e1m6_q#2d7"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers",
+     "zh-TW": "擊敗裂地者",
+     "zh-CN": "击败裂地者",
+     "ja": "ランドブレーカーを倒す",
+     "ko": "랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#2d1",
+    "e1m6_q#2d3",
+    "e1m6_q#2d5",
+    "e1m6_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Place the Sub-PAC and build an outpost",
+     "zh-TW": "部署次級核心，建造據點",
+     "zh-CN": "部署次级核心，建造据点",
+     "ja": "サブ協約核心を設置して拠点を作る",
+     "ko": "서브 코어를 배치하고, 거점을 건설하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#5",
+    "e1m6_q#5d1"
+   ],
+   "objectives": [
+    {
+     "en": "Check the specified output port of the Sub-PAC.",
+     "zh-TW": "查看次級核心的指定取貨口",
+     "zh-CN": "查看次级核心的指定取货口",
+     "ja": "サブ協約核心の取出口を確認する",
+     "ko": "서브 코어의 지정된 출력 포트를 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#5d2"
+   ],
+   "objectives": [
+    {
+     "en": "Connect a belt from the output port to the Refining Unit input port",
+     "zh-TW": "用傳送帶連接指定取貨口和精煉爐輸入口",
+     "zh-CN": "用传送带连接指定取货口和精炼炉输入口",
+     "ja": "指定された取出口と精錬炉の輸送口をベルトコンベアで接続する",
+     "ko": "컨베이어 벨트로 지정된 출력 포트와 정련로 입력 포트를 연결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#5d3"
+   ],
+   "objectives": [
+    {
+     "en": "Connect the Refining Unit output and the Sub-PAC input",
+     "zh-TW": "連接精煉爐輸出口和次級核心輸入口",
+     "zh-CN": "连接精炼炉输出口和次级核心输入口",
+     "ja": "精錬炉の取出口とサブ協約核心の輸送口を接続する",
+     "ko": "정련로 출력 포트와 서브 코어의 입력 포트를 연결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#5d4"
+   ],
+   "objectives": [
+    {
+     "en": "Check the Refining Unit control panel",
+     "zh-TW": "查看精煉爐控制面板",
+     "zh-CN": "查看精炼炉操作面板",
+     "ja": "精錬炉の詳細を確認する",
+     "ko": "정련로의 조작 패널을 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#5d5"
+   ],
+   "objectives": [
+    {
+     "en": "Collect the Origocrusts",
+     "zh-TW": "獲得晶體外殼",
+     "zh-CN": "获取晶体外壳",
+     "ja": "結晶外殻を入手する",
+     "ko": "오리고 크러스트를 획득하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#5d6"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Core AIC Area of the Sub-PAC",
+     "zh-TW": "前往次級核心所在的集成核心區域",
+     "zh-CN": "前往次级核心所在的集成核心区域",
+     "ja": "サブ協約核心がある集成工業エリアへ向かう",
+     "ko": "서브 코어가 있는 통합 핵심 구역으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Use the Facility List to construct Gun Towers and place them in the Backpack",
+     "zh-TW": "在設備列表中製造銃械塔並放入背包",
+     "zh-CN": "在设备列表中制造铳械塔并放入背包",
+     "ja": "設備一覧で銃器塔を製造して道具箱に入れる",
+     "ko": "설비 목록에서 총기 타워를 건설하고 가방에 보관하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#6d1",
+    "e1m6_q#6d3"
+   ],
+   "objectives": [
+    {
+     "en": "Deploy Gun Towers at the marked location",
+     "zh-TW": "在指定區域擺放銃械塔",
+     "zh-CN": "在指定区域放置铳械塔",
+     "ja": "銃器塔を指定の位置に設置する",
+     "ko": "지정 구역에 총기 타워를 배치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m6_3",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m6_3_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "We need to find a good, advantageous site for deploying the Gun Tower.",
+          "zh-TW": "擺放銃械塔需要選一個優勢地形。",
+          "zh-CN": "放置铳械塔需要选一个优势地形。",
+          "ja": "銃器塔は、地形を見て有利な場所に設置しましょう。",
+          "ko": "총기 타워는 유리한 지형에 배치해야 해."
+         }
+        },
+        {
+         "key": "radio_e1m6_3_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "This place looks pretty neat.",
+          "zh-TW": "這裡就蠻不錯嘛。",
+          "zh-CN": "这里就挺不错嘛。",
+          "ja": "ここ、いいんじゃない？",
+          "ko": "여기 괜찮네."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m6_q#6d5"
+   ],
+   "objectives": [
+    {
+     "en": "Place an Electric Pylon to power the Gun Towers",
+     "zh-TW": "擺放供電樁，為銃械塔供電",
+     "zh-CN": "放置供电桩，为铳械塔供电",
+     "ja": "送電スタンドを設置し銃器塔に電力を供給する",
+     "ko": "전력 공급기를 배치하여 총기 타워에 전력을 공급하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#6d7"
+   ],
+   "objectives": [
+    {
+     "en": "Transmit power from the Sub-PAC to the Electric Pylon by the Gun Towers",
+     "zh-TW": "從次級核心運輸電力至銃械塔旁的供電樁",
+     "zh-CN": "从次级核心运输电力至铳械塔旁的供电桩",
+     "ja": "サブ協約核心から銃器塔付近の送電スタンドまで電力を供給する",
+     "ko": "전력을 서브 코어에서 총기 타워 옆에 있는 전력 공급기로 운송하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m6_4",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m6_4_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Nicely done! We're gonna give those Landbreakers a world of hurt!",
+          "zh-TW": "漂亮！有了這些，是不是就可以爆打那些裂地者了？",
+          "zh-CN": "漂亮！有了这些，是不是就可以暴打那些裂地者了？",
+          "ja": "いいね！　これでランドブレーカーも簡単に……お掃除できちゃうね？",
+          "ko": "완전 멋있어! 이것만 있으면 앞으로 랜드브레이커를 다 혼내 줄 수 있는 거 아니야?"
+         }
+        },
+        {
+         "key": "radio_e1m6_4_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "That's right. But we also need to teach Soth's people how to use them.",
+          "zh-TW": "沒錯，接下來就是讓居民們熟悉它們。",
+          "zh-CN": "没错，接下来就是让居民们熟悉它们。",
+          "ja": "そうね。皆にもしっかり使い方を教えて、馴染むようにしないと。",
+          "ko": "맞아, 남은 건 주민들이 사용법을 숙지하는 것뿐이야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m6_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Soth",
+     "zh-TW": "與索斯交談",
+     "zh-CN": "与索斯交谈",
+     "ja": "ソスと話す",
+     "ko": "소스와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m6_6",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m6_6_001",
+         "speaker": {
+          "en": "Soth",
+          "zh-TW": "索斯",
+          "zh-CN": "索斯",
+          "ja": "ソス",
+          "ko": "소스"
+         },
+         "text": {
+          "en": "These are ... Gun Towers? And they can rotate?",
+          "zh-TW": "這是什麼……銃械塔？還會轉？",
+          "zh-CN": "这是什么……铳械塔？还会转？",
+          "ja": "これはいったい……銃器塔だって？　回転する……？",
+          "ko": "이게 뭐지... 총기 타워? 회전까지 한다고?"
+         }
+        },
+        {
+         "key": "dlg_e1m6_6_002",
+         "speaker": {
+          "en": "Karja",
+          "zh-TW": "卡賈",
+          "zh-CN": "卡贾",
+          "ja": "カーチャ",
+          "ko": "카자"
+         },
+         "text": {
+          "en": "Can these turrets really stop the LBs?",
+          "zh-TW": "靠這就能擋住裂地者嗎？",
+          "zh-CN": "靠这就能挡住裂地者吗？",
+          "ja": "これで、ランドブレーカーを止められるのか？",
+          "ko": "정말 이걸로 랜드브레이커를 막을 수 있나요?"
+         }
+        },
+        {
+         "key": "dlg_e1m6_6_003",
+         "speaker": {
+          "en": "Wulfgard",
+          "zh-TW": "狼衛",
+          "zh-CN": "狼卫",
+          "ja": "ウルフガード",
+          "ko": "울프가드"
+         },
+         "text": {
+          "en": "There's movement on the hills. They're coming.",
+          "zh-TW": "山那邊有些動靜。他們來了。",
+          "zh-CN": "山那边有些动静。他们来了。",
+          "ja": "山のほうから音がする。来るぞ。",
+          "ko": "산 쪽에 뭔가 움직임이 있어, 녀석들이 온 것 같아."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m6_q#8",
+    "e1m6_q#9",
+    "e1m6_q#9d5"
+   ],
+   "objectives": [
+    {
+     "en": "Use the Gun Towers to defeat the attacking Landbreakers",
+     "zh-TW": "利用銃械塔擊敗來襲的裂地者",
+     "zh-CN": "利用铳械塔击败来袭的裂地者",
+     "ja": "ランドブレーカーを銃器塔で倒す",
+     "ko": "총기 타워를 이용하여 랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#9d7"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Soth",
+     "zh-TW": "與索斯交談",
+     "zh-CN": "与索斯交谈",
+     "ja": "ソスと話す",
+     "ko": "소스와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m6_7d5",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m6_7d5_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Request successfully received. The types of supplies we can allocate right now are still rather limited, but more would become available as we progress.",
+          "zh-TW": "已經成功收到請求了。現在能調度的物資種類還有限，將來我們會擴充供應範圍的。",
+          "zh-CN": "已经成功收到请求了。现在能调度的物资种类还有限，将来我们会扩充供应范围的。",
+          "ja": "申請、受け取りました。今はまだ用意できる物資も少ないですが、今後種類を増やしていく予定です。",
+          "ko": "요청은 정상적으로 확인됐어요. 지금 당장 조달할 수 있는 물자는 그리 많지 않지만, 앞으로 공급 범위를 조금씩 늘려나갈 거예요."
+         }
+        },
+        {
+         "key": "dlg_e1m6_7d5_002",
+         "speaker": {
+          "en": "Soth",
+          "zh-TW": "索斯",
+          "zh-CN": "索斯",
+          "ja": "ソス",
+          "ko": "소스"
+         },
+         "text": {
+          "en": "So by supporting your work, this place can become a proper shelter... Thank you so much. Feels like a huge rock being lifted off my chest.",
+          "zh-TW": "只要這樣配合你們的工作，就能把這裡擴建成庇護所……多謝，我心裡總算踏實點了。",
+          "zh-CN": "只要这样配合你们的工作，就能把这里扩建成庇护所……多谢，我心里总算踏实些了。",
+          "ja": "こうして協力を続ければ、ここを立派な避難所にしていけそうだ……感謝する。ようやく、少し安心できた……",
+          "ko": "자네들의 업무에 이렇게 협조하기만 하면, 여기를 확장해서 대피소로 사용할 수 있다는 말이군... 고맙네, 이제야 좀 마음이 놓여."
+         }
+        },
+        {
+         "key": "dlg_e1m6_7d5_003",
+         "speaker": {
+          "en": "Wulfgard",
+          "zh-TW": "狼衛",
+          "zh-CN": "狼卫",
+          "ja": "ウルフガード",
+          "ko": "울프가드"
+         },
+         "text": {
+          "en": "But we still have potential threats lurking around. You seem familiar with this area. Know any secret trail to get inside the Landbreaker camp?",
+          "zh-TW": "但危險依舊存在。你對這一帶應該很熟悉，有沒有通向裂地者聚集地的小道？",
+          "zh-CN": "但危险依旧存在。你对这一带应该很熟悉，有没有通向裂地者聚集地的小道？",
+          "ja": "油断するにはまだ早い。この辺に詳しいなら……ランドブレーカーがいる場所に繋がる裏道とか、知らないのか？",
+          "ko": "하지만 아직 위험이 모두 없어진 건 아니야. 이 주변에 대해서 잘 알고 있을 텐데, 랜드브레이커의 거주지랑 이어지는 길 같은 건 알고 있나?"
+         }
+        },
+        {
+         "key": "dlg_e1m6_7d5_004",
+         "speaker": {
+          "en": "Soth",
+          "zh-TW": "索斯",
+          "zh-CN": "索斯",
+          "ja": "ソス",
+          "ko": "소스"
+         },
+         "text": {
+          "en": "What? You're going to the breakers' lair?",
+          "zh-TW": "什麼？你們要去他們老窩？",
+          "zh-CN": "什么？你们要去他们老窝？",
+          "ja": "まさか……あいつらの溜まり場に行くつもりか？",
+          "ko": "뭐? 그놈들의 본거지에 쳐들어가려는 건가?"
+         }
+        },
+        {
+         "key": "dlg_e1m6_7d5_005",
+         "speaker": {
+          "en": "Wulfgard",
+          "zh-TW": "狼衛",
+          "zh-CN": "狼卫",
+          "ja": "ウルフガード",
+          "ko": "울프가드"
+         },
+         "text": {
+          "en": "We're on a mission.",
+          "zh-TW": "我們有自己的任務。",
+          "zh-CN": "我们有自己的任务。",
+          "ja": "俺たちには俺たちの任務があるからな。",
+          "ko": "우리한테도 해야 할 일이 있거든."
+         }
+        },
+        {
+         "key": "dlg_e1m6_7d5_006",
+         "speaker": {
+          "en": "Soth",
+          "zh-TW": "索斯",
+          "zh-CN": "索斯",
+          "ja": "ソス",
+          "ko": "소스"
+         },
+         "text": {
+          "en": "...I see. There's an underground ventilation shaft. We used it once to escape the raiders. It might get you there.",
+          "zh-TW": "……我知道了。有個地下的通風管道或許能通到你們要去的地方。我們就是從那裡逃過來的。",
+          "zh-CN": "……我知道了。有个地下的通风管道或许能通到你们要去的地方。我们就是从那里逃过来的。",
+          "ja": "……わかった。地下に換気トンネルがあるが、そこから行けるかもしれない。わしらはそこから逃げてきたからな……",
+          "ko": "...알겠네. 지하로 가면 통풍구가 하나 있을 걸세. 거길 통하면 자네들이 가려는 곳으로 갈 수 있을지도 모르겠군. 우리도 그곳을 통해 탈출했으니까 말이야."
+         }
+        },
+        {
+         "key": "dlg_e1m6_7d5_007",
+         "speaker": {
+          "en": "Soth",
+          "zh-TW": "索斯",
+          "zh-CN": "索斯",
+          "ja": "ソス",
+          "ko": "소스"
+         },
+         "text": {
+          "en": "Daniel, run along and remove the barricade in the tunnel. Now we got some serious professionals on our side, them pipefaces better start praying for their lives.",
+          "zh-TW": "丹尼爾，你們幾個去把洞裡的障礙物移開吧。有這幾位在，該擔心的是裂地者。",
+          "zh-CN": "丹尼尔，你们几个去把洞里的障碍物移开吧。有这几位在，该担心的是裂地者。",
+          "ja": "ダニエル、お前たちはトンネルの障害物を片付けてくれ。心配するな。これだけの戦力だ……むしろランドブレーカーの方が心配するべきだろう。",
+          "ko": "다니엘, 그리고 너희들 모두 가서 저 장애물을 치우도록 해. 이 친구들이 있다면 이젠 우리가 아닌 랜드브레이커를 걱정해야겠군."
+         }
+        },
+        {
+         "key": "dlg_e1m6_7d5_008",
+         "speaker": {
+          "en": "Daniel",
+          "zh-TW": "丹尼爾",
+          "zh-CN": "丹尼尔",
+          "ja": "ダニエル",
+          "ko": "다니엘"
+         },
+         "text": {
+          "en": "Alrighty, sir. Those blighted scum terrorized us for long enough. Time for us to give 'em a nasty surprise!",
+          "zh-TW": "好，提心吊膽這麼久，也該讓他們嚐嚐「驚喜」了！",
+          "zh-CN": "好嘞，提心吊胆这么久，也该让他们尝尝“惊喜”了！",
+          "ja": "了解。耐えるばっかりだったが……ついに、お返ししてやる番が来たな！",
+          "ko": "알겠어요. 그동안 마음 졸이며 지낸 시간이 얼만데, 이젠 우리가 놈들한테 '깜짝선물'을 줄 때도 됐죠!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m6_q#10",
+    "e1m6_q#10d5"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Daniel to the underground ventilation shaft",
+     "zh-TW": "跟隨丹尼爾前往地下通風管道",
+     "zh-CN": "跟随丹尼尔前往地下通风管道",
+     "ja": "ダニエルの案内で地下の換気トンネルに向かう",
+     "ko": "다니엘을 따라 지하 통풍구로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Protocol Space",
+     "zh-TW": "進入協議空間",
+     "zh-CN": "进入协议空间",
+     "ja": "協約空間に入る",
+     "ko": "프로토콜 공간에 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Dive into the Protocol Space once",
+     "zh-TW": "完成一次協議空間探查",
+     "zh-CN": "完成一次协议空间探查",
+     "ja": "協約空間の探索を1回成功させる",
+     "ko": "프로토콜 공간을 1회 탐색하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m6_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Protocol Space",
+     "zh-TW": "進入協議空間",
+     "zh-CN": "进入协议空间",
+     "ja": "協約空間に入る",
+     "ko": "프로토콜 공간에 진입하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m6_6",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m6_6_001",
+         "speaker": {
+          "en": "Fiona the Comms Officer",
+          "zh-TW": "聯絡員菲奧娜",
+          "zh-CN": "联络员菲奥娜",
+          "ja": "連絡員フィオナ",
+          "ko": "연락원 피오나"
+         },
+         "text": {
+          "en": "Endmin? Where did you all go just now? I lost all your signals out of the blue.",
+          "zh-TW": "管理員？你們剛才去了哪裡？我突然偵測不到你們的訊號了。",
+          "zh-CN": "管理员？你们刚才去了哪里？我突然检测不到你们的信号了。",
+          "ja": "管理人？　さっき、どこに行ってたの？　突然信号が途切れちゃって……",
+          "ko": "관리자님? 방금 어디 갔다 오셨어요? 갑자기 여러분의 신호가 제 쪽에서 사라졌거든요."
+         }
+        },
+        {
+         "key": "radio_e1m6_6_002",
+         "speaker": {
+          "en": "Fiona the Comms Officer",
+          "zh-TW": "聯絡員菲奧娜",
+          "zh-CN": "联络员菲奥娜",
+          "ja": "連絡員フィオナ",
+          "ko": "연락원 피오나"
+         },
+         "text": {
+          "en": "You were in the Protocol Space? Hmm. This might be related to your awakening, Endmin... I've detected similar reactions across the region. Investigate them if you can.",
+          "zh-TW": "協議空間又出現了？嗯，可能和管理員的甦醒有關……我還偵測到不少類似的反應，記得調查一下！",
+          "zh-CN": "协议空间又出现了？唔，可能和管理员的苏醒有关……我还侦测到不少类似的反应，记得调查一下！",
+          "ja": "また協約空間があったの？　うーん、もしかして管理人が目覚めたことと関係してるのかも……他にも似たような反応が確認されてるから、見つけたら調べてもらえると助かるな！",
+          "ko": "혹시 프로토콜 공간이 또 나타난 건가요? 만약 그렇다면 관리자님이 깨어나신 거랑 연관이 있을 지도 몰라요... 제 쪽에서 계속 비슷한 반응이 감지되고 있으니까, 다음에 또 발견하면 꼭 조사해 주세요!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m6_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m6_2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Done and dusted!",
+        "zh-TW": "都清理乾淨了！",
+        "zh-CN": "都清理干净了！",
+        "ja": "よーっし！　大掃除、終わりっと。",
+        "ko": "전부 다 처리했어요!"
+       }
+      },
+      {
+       "key": "dlg_e1m6_2_002",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "You ... you're incredible!",
+        "zh-TW": "你們……這麼厲害！",
+        "zh-CN": "你们……这么厉害！",
+        "ja": "なんと……本当に、驚いた……",
+        "ko": "자네들... 정말 대단하구먼!"
+       }
+      },
+      {
+       "key": "dlg_e1m6_2_003",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "See! I told you, Mr. Soth! Them breakers got nothing on these heroes!",
+        "zh-TW": "我跟你說過，他們能把裂地者都打跑！",
+        "zh-CN": "我跟你说过，他们能把裂地者都打跑！",
+        "ja": "だから、言っただろ。ランドブレーカーを全部倒してくれるんだって！",
+        "ko": "제가 말했잖아요. 이분들이 랜드브레이커를 전부 처리할 수 있다고요."
+       }
+      },
+      {
+       "key": "dlg_e1m6_2_004",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "*Sigh* Those breakers really messed up this place... I gotta see if there's anything we can still salvage and use.",
+        "zh-TW": "唉，一團糟……先看看這裡有哪些東西還能用吧。",
+        "zh-CN": "唉，一团糟……先看看这里有哪些东西还能用吧。",
+        "ja": "はあ……それにしても、ひどい有り様だ。まだ使えるものがないか、見てみるか。",
+        "ko": "하아, 근데 저 녀석들 때문에 엉망이 돼버렸군... 우선 여기 남은 물건 중에 쓸 만한 게 있는지부터 찾아보자고."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m6_2_1_001",
+         "text": {
+          "en": "We can help as well.",
+          "zh-TW": "我們應該也能幫上忙。",
+          "zh-CN": "我们应该也能帮上忙。",
+          "ja": "自分たちに、できることがあると思う。",
+          "ko": "저희가 도와드릴 수 있을 거예요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m6_2_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Yes. We can use the AIC Factory and its technologies to build an outpost for you.",
+        "zh-TW": "嗯，正好可以用集成工業系統的相關技術，為你們建造一個據點。",
+        "zh-CN": "嗯，正好可以用集成工业系统的相关技术，为你们建造一个据点。",
+        "ja": "集成工業システムの関連技術を使えば、「拠点」を作ることができます。",
+        "ko": "맞아요. 통합 공업 시스템의 관련 기술로 여러분께 '거점'을 만들어 드릴 거예요."
+       }
+      },
+      {
+       "key": "dlg_e1m6_2_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Endfield-designed outpost is a support node linked to the Protocol network. Since we have a Protocol Automation-Core, we can commence field deployment at once.",
+        "zh-TW": "據點是終末地設計的，依靠協議網路連結的支援節點。有協議核心在，我們馬上就能實地運用。",
+        "zh-CN": "据点是终末地设计的，依靠协议网络联系的支援节点。有协议核心在，我们马上就能进行实地运用。",
+        "ja": "「拠点」はエンドフィールドによって設計され、協約ネットワークを通じて支援を行うものです。協約核心があればすぐに稼働が可能です。",
+        "ko": "거점은 엔드필드에서 설계한 시설이에요. 프로토콜 네트워크랑 연결된 지원 노드죠. 프로토콜 코어만 있으면 바로 현장에 투입할 수 있고요."
+       }
+      },
+      {
+       "key": "dlg_e1m6_2_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This location seems decent. Let's deploy a Sub-PAC here.",
+        "zh-TW": "這個位置不錯，就在這裡投放次級核心吧。",
+        "zh-CN": "这个位置不错，就在这里投放次级核心吧。",
+        "ja": "ここがいいわ。サブ協約核心を設置しましょう。",
+        "ko": "저기가 괜찮을 것 같네요. 저기에다가 서브 코어를 투하하죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e1m6_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m6_3_006",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "What type of Arts is this? I just blinked, and it appeared out of nowhere!",
+        "zh-TW": "這、這是什麼法術？我只是眨了眨眼啊？",
+        "zh-CN": "这、这是什么法术？我只是眨了眨眼啊？",
+        "ja": "こ、これ、アーツか？　目をつむってる間に、こんな……！",
+        "ko": "이, 이건 무슨 아츠죠? 정말 눈 깜짝할 사이에..."
+       }
+      },
+      {
+       "key": "dlg_e1m6_3_007",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "This thing is huge! Is this the outpost you're talking about?",
+        "zh-TW": "這個大傢伙，它是你們說的「據點」嗎？",
+        "zh-CN": "这个大家伙，它是你们说的“据点”吗？",
+        "ja": "この大きいものが、さっき話していた「拠点」なのか？",
+        "ko": "이게 바로 자네들이 말하는 '거점'이라는 건가?"
+       }
+      },
+      {
+       "key": "dlg_e1m6_3_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This is a Sub-PAC. We can build another AIC Factory around it, and support the growth of the actual outpost.",
+        "zh-TW": "是次級核心，協議核心的子設備。我們能在它的範圍內部署集成工業設備。",
+        "zh-CN": "是次级核心，协议核心的子设备。我们能在它的范围内部署集成工业设备。",
+        "ja": "これは、サブ協約核心。協約核心の子機のようなもので、この範囲内にさまざまな設備を設置できます。",
+        "ko": "이건 서브 코어예요. 프로토콜 코어의 서브 버전이죠. 코어 주위에 통합 공업 설비를 배치할 수 있어요."
+       }
+      },
+      {
+       "key": "dlg_e1m6_3_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I've applied for an additional Refining Unit since we'll need plenty of processed ore to set up our outpost.",
+        "zh-TW": "至於精煉爐……後續建設需要將大量礦石精煉成材料，所以我就一併申請了。",
+        "zh-CN": "至于精炼炉……后续建设需要将大量矿石精炼成材料，所以我就一并申请了。",
+        "ja": "それから、精錬炉についても……今後は鉱物をたくさん使うから、一緒に申請しておきました。",
+        "ko": "정련로는... 앞으로 건설을 시작하면 광석을 많이 정련해야 할 것 같아서 같이 신청했고요."
+       }
+      },
+      {
+       "key": "dlg_e1m6_3_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Incredible, Perlica. Always three steps ahead!",
+        "zh-TW": "不愧是佩麗卡！考慮得真周到！",
+        "zh-CN": "不愧是佩丽卡！考虑得真周到！",
+        "ja": "ほー……やるじゃん！　さすがペリカ。準備いいね！",
+        "ko": "역시 펠리카야! 이렇게 세심할 수가!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m6_3_1_001",
+         "text": {
+          "en": "The awesome Supervisor of Endfield Industries.",
+          "zh-TW": "不愧是終末地的監督。",
+          "zh-CN": "不愧是终末地的监督。",
+          "ja": "さすがエンドフィールドの監察官だ。",
+          "ko": "역시 엔드필드의 감독관이야."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m6_3_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Just ... doing my job...",
+        "zh-TW": "……這是我應該做的。",
+        "zh-CN": "……这是我应该做的。",
+        "ja": "……やるべきことを、やったまでです。",
+        "ko": "...그냥 해야 할 일을 했을 뿐이야."
+       }
+      },
+      {
+       "key": "dlg_e1m6_3_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Alright... This is just our very first step. We've got more to do.",
+        "zh-TW": "嗯……第一步完成了，接下來還有很多工作要做。",
+        "zh-CN": "嗯……第一步完成了，接下来还有很多工作要做。",
+        "ja": "でも……これは最初の一歩にすぎません。まだまだ、やるべきことがあります。",
+        "ko": "이제 막 첫발을 내디딘 거지. 아직 해야 할 일은 더 많이 남았어."
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e1m6_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m6_5_001",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "I made my recon run. The Bonekrushers are building more denstacks to spread their haze. They won't give up their objectives that easily.",
+        "zh-TW": "我剛剛進行了偵察，看來在這裡建造巢雕，擴散煙霧，是碾骨氏族的目標。他們不會善罷甘休的。",
+        "zh-CN": "我刚刚进行了侦察，看来在这里建造巢雕，扩散烟雾，是碾骨氏族的目标。他们不会善罢甘休的。",
+        "ja": "とりあえず、偵察してきた。ボーンクラッシャーの目的は、ここで巣彫を作って煙で満たすこと。少なくとも、このまま引き下がったりはしなそうだな。",
+        "ko": "방금 정찰해 본 결과로는 여기에 지옥의 용광로를 짓고 연기를 퍼뜨리는 게 본 크러셔 집단의 목표인 것 같아, 쉽게 물러서진 않을 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m6_5_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "There's a trail behind the hill over there. The raiders would probably attack again from that direction.",
+        "zh-TW": "那邊的山後有一條通道，他們應該會從那條路不斷侵入。",
+        "zh-CN": "那边的山后有一条通道，他们应该会从那条路不断侵入。",
+        "ja": "あと、山の後ろに通路があった。そこから侵入してきてる。",
+        "ko": "저 산 너머로 가면 통로가 하나 있어, 아마도 그 길을 통해 침입할 생각이겠지."
+       }
+      },
+      {
+       "key": "dlg_e1m6_5_003",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "W-what if those Landbreakers come back.....",
+        "zh-TW": "那……裂地者要是再來……",
+        "zh-CN": "那……裂地者要是再来……",
+        "ja": "それなら……ランドブレーカーがまた来るのでは……",
+        "ko": "그럼... 랜드브레이커가 다시 온다면..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m6_5_1_001",
+         "text": {
+          "en": "We'll give them what they want. Another battle!",
+          "zh-TW": "就再給他們一點顏色瞧瞧！",
+          "zh-CN": "就再给他们一点颜色瞧瞧！",
+          "ja": "一発、お見舞いしてやろう。",
+          "ko": "본때를 한 번 더 보여줘야겠네!"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m6_5_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Our next step is to construct some combat facilities. They will give us automatic fire support. In the future, these combat facilities can be used to fortify our entire frontier.",
+        "zh-TW": "下一步就是建造作戰設備，提供一些自動化的火力支援——以後，這樣的作戰設備可以出現在整個開拓區的前線上。",
+        "zh-CN": "下一步就是建造作战设备，提供一些自动化的火力支援——以后，这样的作战设备可以出现在整个开拓区的前线上。",
+        "ja": "戦闘設備を設置しましょう。自動で攻撃を支援してくれるものですが……今後、こういったものを開拓エリアの最前線に置くのは、いい案かもしれませんね。",
+        "ko": "자동으로 화력을 지원할 수 있도록 작전 설비를 건설해 두자. 언젠가 이런 작전 설비를 모든 개척 지역의 전선에서 볼 수 있는 날이 올 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m6_5_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's start with the most basic combat facilities. Hmm... I believe we'll need some Origocrusts to start constructing.",
+        "zh-TW": "我們先從最基礎的作戰設備開始。嗯……得先準備一些晶體外殼。",
+        "zh-CN": "我们先从最基础的作战设备开始。唔……得先准备一些晶体外壳。",
+        "ja": "まずは基本的な設備から作るとして……結晶外殻が必要です。",
+        "ko": "가장 기본적인 작전 설비부터 시작하자. 음... 일단 오리고 크러스트가 좀 필요하겠어."
+       }
+      },
+      {
+       "key": "dlg_e1m6_5_006",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "We need Originium Ore to make Origocrusts. I don't think we have enough ore.",
+        "zh-TW": "提醒一句，生產晶體外殼需要源礦，而現在缺乏足夠的庫存。",
+        "zh-CN": "提醒一句，生产晶体外壳需要源矿，而现在缺乏足够的库存。",
+        "ja": "結晶外殻を作るには源石鉱物がいる。でも、備蓄があるとは思えないな。",
+        "ko": "한마디 하자면... 오리고 크러스트의 생산에는 오리지늄 광물이 필요해, 그리고 지금은 재고가 많지 않은 상황이고."
+       }
+      },
+      {
+       "key": "dlg_e1m6_5_007",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "What? That means we won't be getting any combat facilities! Or should I teach them some swordmancy...?",
+        "zh-TW": "那怎麼辦？難道要我現教他們幾招劍術？",
+        "zh-CN": "那怎么办？难道要我现教他们几招剑术？",
+        "ja": "そうだなあ……今すぐ剣術、教えるとか？",
+        "ko": "그럼 어떻게 하지? 내가 일단 검술이라도 몇 개 가르쳐드려야 하나?"
+       }
+      },
+      {
+       "key": "dlg_e1m6_5_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Don't worry, Chen. Endfield logistics technology got that covered.",
+        "zh-TW": "終末地工業的物流技術可以解決這個問題。",
+        "zh-CN": "终末地工业的物流技术可以解决这个问题。",
+        "ja": "それも、エンドフィールドの物流技術で解決できる。",
+        "ko": "엔드필드 공업의 물류 기술로 그 문제를 해결할 수 있어."
+       }
+      },
+      {
+       "key": "dlg_e1m6_5_009",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Fellow Endfielders at the Hub Base have stashed some of our Originium Ore stockpile into the Depot. Our Sub-PAC can remotely access this Depot to acquire the ore.",
+        "zh-TW": "樞紐區基地的夥伴們已經將一些源礦存入倉庫中，我們可以透過次級核心遠端取出這些源礦。",
+        "zh-CN": "枢纽区基地的伙伴们已经将一些源矿存入仓库中，我们可以通过次级核心远程取出这些源矿。",
+        "ja": "中枢基地にお願いして、源石鉱物を倉庫に入れておいてもらったの。サブ協約核心を使えば、源石鉱物を遠隔で取り出すことができるから。",
+        "ko": "거점 지역 기지의 직원들이 이미 일부 오리지늄 광물을 창고에 저장해 뒀지. 서브 코어를 통해 먼 거리에서도 오리지늄 광물을 받을 수 있어."
+       }
+      },
+      {
+       "key": "dlg_e1m6_5_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's go and take a look at the output port of our Sub-PAC.",
+        "zh-TW": "去次級核心底座的取貨口看看吧。",
+        "zh-CN": "去次级核心底座的取货口看看吧。",
+        "ja": "サブ協約核心の下、取出口を見に行きましょう。",
+        "ko": "서브 코어 밑에 있는 출력 포트에 가보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m6_7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m6_7_001",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "I ... I can't believe this. We ... we actually defeated the LBs...",
+        "zh-TW": "什麼？他們……也有這一天？",
+        "zh-CN": "什么？他们……也有这么一天？",
+        "ja": "そんな、まさか……やつらを……あんな目に遭わせられるとは……！",
+        "ko": "아니? 저놈들이... 이런 날이 다 있다니!"
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_002",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "HAH! We won! Those scum sucking scab eaters will never hurt us again!",
+        "zh-TW": "哈哈！我們贏了！那些混蛋再也不能欺負我們了！",
+        "zh-CN": "哈哈！我们赢了！那些混蛋再也不能欺负我们了！",
+        "ja": "や、やった！！　へへっ……あんな奴ら、大したことねえぜ！　これ以上、俺たちの縄張りに入ってくんな！",
+        "ko": "하하! 이겼어요! 놈들은 더 이상 우리를 괴롭힐 수 없을 거예요!"
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_003",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "With the proper tools, even the prey can turn the tables against the predator.",
+        "zh-TW": "只要掌握了可靠的手段，獵物也能在掠食者面前翻身。",
+        "zh-CN": "只要掌握了可靠的手段，猎物也能在掠食者面前翻身。",
+        "ja": "獲物側だろうと、形勢は逆転できる。確実な手段さえあればな。",
+        "ko": "확실한 방법만 있다면, 먹고 먹히는 먹이 사슬을 뒤집을 수도 있는 거니까."
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Performance of our combat facilities has reached our expectations. Endmin, we'll eventually turn this place into a proper outpost.",
+        "zh-TW": "作戰設備的表現達到預期。管理員，我們會把這裡逐步建設成真正的據點。",
+        "zh-CN": "作战设备的表现达到预期。管理员，我们会把这里逐步建设成真正的据点。",
+        "ja": "期待通りの動きをしてくれましたね。管理人、ここを発展させて、本格的な拠点を作っていきましょう。",
+        "ko": "작전 설비의 성능이 기대 이상이네. 관리자, 이제 우린 여길 조금씩 제대로 된 거점으로 만들어 갈 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Providing a steady supply of resources will grant this place basic subsistence. If we assign an Endfielder to offer on-site support, the AIC Factory can operate more effectively and handle more tasks.",
+        "zh-TW": "只要確保物資供應，這裡就能獲得基本的生活維持能力。如果有人協助實地維護，我們的集成工業系統還能發揮更多作用。",
+        "zh-CN": "只要确保物资供应，这里就能获得基本的生活维持能力。如果有人协助实地维护，我们的集成工业系统还能发挥更多作用。",
+        "ja": "物資を安定的に供給できるようになれば、生活の基盤は整えられます。それに、協力してくれる人がいれば、さらに集成工業システムの力を発揮できるようになるはず……",
+        "ko": "물자 공급만 제대로 된다면 기본적인 생활 능력은 갖출 수 있게 되겠지. 만약 현장에서 관리해 줄 사람까지 있다면 우리의 통합 공업 시스템은 더 큰 효과를 낼 수 있을 거고."
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_006",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "The outpost ... and resources... Dear Endfielders, can you let us stay here for a while? We really need the shelter.",
+        "zh-TW": "據點，物資……各位，我們能先把這裡當暫居處借用一陣子嗎？",
+        "zh-CN": "据点，物资……各位，我们能先把这里当暂居处借用一阵子吗？",
+        "ja": "拠点、物資……どうか、ここをしばらくわしらに使わせて貰えないだろうか。",
+        "ko": "거점, 물자... 정말 이곳을 우리의 임시 거주지로 사용해도 되는 건가?"
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_015",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "Given the number of breakers nearby, people will feel a lot safer living as a community. Other straggling refugees in the Valley Pass can also find their way to this outpost.",
+        "zh-TW": "附近的裂地者不少，聚在一起能安全些。如果谷地通道還有其他失散的難民，至少能在據點把人先安頓下來。",
+        "zh-CN": "附近的裂地者不少，聚在一起能安全些。如果谷地通道还有其他失散的难民，至少能在据点把人先安顿下来。",
+        "ja": "周りにはまだランドブレーカーがいる。こうして集まっていたほうが安全なんだ。それに、谷地通路に取り残されている人がいれば、ここを避難所として開放するよ。",
+        "ko": "아직 주변에는 랜드브레이커가 존재하네, 그러니 같이 뭉쳐 있는 게 훨씬 더 안전하겠지. 만약 아직 거처를 정하지 못한 다른 유랑자가 있다면, 최소한 이 거점에서 그 사람들을 지킬 수 있을 테고 말이야."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m6_7_6_001",
+         "text": {
+          "en": "Of course you can.",
+          "zh-TW": "當然可以。",
+          "zh-CN": "当然可以。",
+          "ja": "うん、もちろん。",
+          "ko": "당연히 되죠."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m6_7_6_002",
+         "text": {
+          "en": "I believe this is Perlica's plan all along.",
+          "zh-TW": "我想，這就是佩麗卡的計劃。",
+          "zh-CN": "我想，这就是佩丽卡的计划。",
+          "ja": "そうか……これがペリカの考えだったんだね。",
+          "ko": "그게 바로 펠리카의 계획이예요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m6_7_016",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Indeed. This is what we aimed for when we designed the outpost. Although the place isn't exactly the frontiers, our outposts should also serve as a reliable shelter when necessary.",
+        "zh-TW": "這本身就是設計據點的目標所在。雖然這裡不是開拓區，它也理應在需要時成為可靠的庇護所。",
+        "zh-CN": "这本身就是设计据点的目标所在。虽然这里不是开拓区，它也理应在需要时成为可靠的庇护所。",
+        "ja": "ええ。そのための「拠点」ですから。開拓エリアではなくても、いざとなれば避難所として使える場所を作る……",
+        "ko": "그걸 위해서 이 거점을 설계한 거예요. 여기가 개척 지역은 아니지만, 필요할 때 믿고 의지할 수 있는 대피소가 있으면 좋으니까요."
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Mr. Soth, can I ask you to be our local liaison? We need someone to help us monitor the outpost's conditions.",
+        "zh-TW": "索斯先生，你能作為聯絡人幫我們留意據點的狀態嗎？",
+        "zh-CN": "索斯先生，你能作为联络人帮我们留意据点的状态吗？",
+        "ja": "ソスさん、拠点の維持のため、連絡役をお願いできますか？",
+        "ko": "소스 씨, 앞으로 저희의 연락인이 되어 거점의 상태를 계속 알려주실 수 있을까요?"
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_017",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We can use the Sub-PAC to offer you support. Just give us a list of what you need on a regular basis. Endfield will take care of the rest.",
+        "zh-TW": "我們可以利用次級核心提供支援。只要你定期列好清單，剩下的事情，終末地工業會幫忙解決。",
+        "zh-CN": "我们可以利用次级核心提供支持。只要你定期列好清单，剩下的事情，终末地工业会帮忙解决。",
+        "ja": "何かあればサブ協約核心を通じてサポートもできますし、必要なものを申請してもらえれば、エンドフィールドから提供することができます。",
+        "ko": "서브 코어를 통하면 계속해서 지원해 드릴 수 있거든요. 정기적으로 필요한 물품 목록을 준비해 주시면, 나머지 일은 엔드필드 공업에서 해결할 수 있고요."
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_014",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "Gotcha ... it feels like filling out a catalog order form in the cities. I got this.",
+        "zh-TW": "聽起來就像過去在城市裡處理訂單一樣……我大概知道了。",
+        "zh-CN": "听起来就像过去在城市里处理订单一样……我大概清楚了。",
+        "ja": "……昔、街で注文を捌いていた頃のことを思い出すな……ああ、内容はわかったよ。",
+        "ko": "예전에 도시에서 주문을 처리하는 일을 했었는데, 듣자 하니 그거랑 비슷한 것 같군... 대충 알겠네."
+       }
+      },
+      {
+       "key": "dlg_e1m6_7_018",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Why don't we give it a try right now?",
+        "zh-TW": "要不然我們現在就試試？",
+        "zh-CN": "要不我们现在就试试？",
+        "ja": "今、ちょっとやってみる？",
+        "ko": "그럼, 바로 한번 해 볼까요?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m6_8",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m6_8_1_001",
+         "text": {
+          "en": "...What is this?",
+          "zh-TW": "……這是什麼？",
+          "zh-CN": "……这是什么？",
+          "ja": "……これ、何？",
+          "ko": "...이게 뭐야?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m6_8_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "A Protocol Space? Did it just appear?",
+        "zh-TW": "協議空間？剛剛出現的嗎？",
+        "zh-CN": "协议空间？刚刚出现的吗？",
+        "ja": "これは……協約空間？　今出来たものでしょうか……",
+        "ko": "프로토콜 공간? 방금 나타난 거 말이야?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m6_8_2_001",
+         "text": {
+          "en": "You know what this is?",
+          "zh-TW": "你知道它的情況嗎？",
+          "zh-CN": "你知道它的情况吗？",
+          "ja": "知っているの？",
+          "ko": "뭔지 알아?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m6_8_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Not really. We just occasionally come across such phenomena.",
+        "zh-TW": "瞭解不多。我們偶爾會發現類似的現象。",
+        "zh-CN": "了解不多。我们偶尔会发现类似的现象。",
+        "ja": "詳しいことはわからないのですが、たまに発生するものだと……",
+        "ko": "나도 자세히는 몰라. 가끔 비슷한 현상을 보긴 했지만..."
+       }
+      },
+      {
+       "key": "dlg_e1m6_8_002",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "Hi, Endmin! I wonder if you can help me out with something.",
+        "zh-TW": "嗨，管理員！有點事要拜託你們。",
+        "zh-CN": "嗨，管理员！有点事要拜托你们。",
+        "ja": "そうだ、管理人！　お願いしたいことがあるんだけど……",
+        "ko": "관리자님! 부탁드릴 일이 있어요."
+       }
+      },
+      {
+       "key": "dlg_e1m6_8_003",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "Strange Originium reactions have started to appear in various locations in Valley IV. There's one pretty close to your current location. Can you take a look at it?",
+        "zh-TW": "四號谷地各處出現了一些奇怪的源石反應，你們現在的位置附近就有一個，能幫個忙嗎？",
+        "zh-CN": "四号谷地各处出现了一些奇怪的源石反应，你们现在的位置附近就有一个，能帮个忙吗？",
+        "ja": "四号谷地でいくつか源石反応が確認されてるんだ。今いるところの近くにもあるみたいだから、ちょっと調べてきてもらえないかな？",
+        "ko": "4번 협곡 곳곳에서 이상한 오리지늄 반응이 나타났어요. 여러분이 지금 계신 위치에도 하나 있는데, 도와주시겠어요?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m6_8_3_001",
+         "text": {
+          "en": "It feels pretty familiar to me...",
+          "zh-TW": "它讓我感覺很熟悉……",
+          "zh-CN": "它让我感觉很熟悉……",
+          "ja": "なんだか、見覚えがある気がする……",
+          "ko": "굉장히 친숙한 느낌이야..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m6_8_3_002",
+         "text": {
+          "en": "I'm diving in for a look.",
+          "zh-TW": "我要進去看看。",
+          "zh-CN": "我要进去看看。",
+          "ja": "中に入ってみるよ。",
+          "ko": "들어가 볼게."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m6_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m6_5_001",
+       "speaker": {
+        "en": "Landbreaker Scout {e1m6-Landbreaker Scout}",
+        "zh-TW": "裂地者斥候{e1m6-裂地者斥候}",
+        "zh-CN": "裂地者斥候{e1m6-裂地者斥候}",
+        "ja": "斥候のランドブレーカー{e1m6-斥候のランドブレーカー}",
+        "ko": "랜드브레이커 정찰병 {e1m6 - 랜드브레이커 정찰병}"
+       },
+       "text": {
+        "en": "REVENGE! Take back what is ours! ALL OF IT!",
+        "zh-TW": "報仇！奪回來！全都搶回來！",
+        "zh-CN": "报仇！夺回来！全都抢回来！",
+        "ja": "仇討ちだ！　取り返せ！　全部奪い返せ！",
+        "ko": "복수다! 되찾아라! 전부 다 빼앗아 와!"
+       }
+      },
+      {
+       "key": "radio_e1m6_5_002",
+       "speaker": {
+        "en": "Landbreaker Scout {e1m6-Landbreaker Scout}",
+        "zh-TW": "裂地者斥候{e1m6-裂地者斥候}",
+        "zh-CN": "裂地者斥候{e1m6-裂地者斥候}",
+        "ja": "斥候のランドブレーカー{e1m6-斥候のランドブレーカー}",
+        "ko": "랜드브레이커 정찰병 {e1m6 - 랜드브레이커 정찰병}"
+       },
+       "text": {
+        "en": "*Mumble*. No prisoners!",
+        "zh-TW": "……一個都別放過！",
+        "zh-CN": "*咕哝*一个都别放过！",
+        "ja": "グゥ……1匹も……逃すな！",
+        "ko": "쿨럭... 한 놈도 놓치지 마!"
+       }
+      },
+      {
+       "key": "radio_e1m6_5_003",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "Talos save us! They're coming again!",
+        "zh-TW": "糟、糟了，那些傢伙又來了！",
+        "zh-CN": "糟、糟了，那些家伙又来了！",
+        "ja": "き……きた……！　やばい、あいつらが……",
+        "ko": "큰, 큰일 났어요. 놈들이 또 왔어요!"
+       }
+      },
+      {
+       "key": "radio_e1m6_5_004",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Keep it together. Let our combat facilities handle them.",
+        "zh-TW": "別慌，交給作戰設備。",
+        "zh-CN": "别慌，交给作战设备。",
+        "ja": "落ち着け。戦闘設備に任せろ。",
+        "ko": "당황하지 말고, 작전 설비를 믿어봐."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e1m6_hub1"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e1m6.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e1m6"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

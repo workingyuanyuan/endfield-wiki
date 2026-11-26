@@ -1,0 +1,888 @@
+{
+ "id": "e2m8",
+ "name": {
+  "en": "Cradle of the Ages",
+  "zh-TW": "世代搖籃",
+  "zh-CN": "世代摇篮",
+  "ja": "時代揺籠",
+  "ko": "세대의 요람"
+ },
+ "description": {
+  "en": "All Ankhors have been destroyed, and the barrier before the Cradle of the Ages has vanished. Go deeper into the Cradle of the Ages and eliminate the hidden threats.",
+  "zh-TW": "所有的錨點已被摧毀，世代搖籃前的屏障也隨即消失。深入世代搖籃，消除其中潛藏的威脅。",
+  "zh-CN": "所有的锚点已被摧毁，世代摇篮前的屏障也随即消失。深入世代摇篮，消除其中潜藏的威胁。",
+  "ja": "すべてのアンカーを破壊し、時代揺籠の前にあったバリアも消えた。中に進み、潜む脅威を排除しよう。",
+  "ko": "모든 앵커가 파괴되면서, 세대의 요람 앞을 가로막고 있던 보호벽도 함께 사라졌다. 이제 세대의 요람 깊숙이 들어가, 그 안에 숨겨진 위협을 제거해야 한다."
+ },
+ "parts": [
+  "e2m8"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e2m7",
+  "name": {
+   "en": "Lodespring Crossing",
+   "zh-TW": "踏足礦脈",
+   "zh-CN": "踏足矿脉",
+   "ja": "鉱脈踏込",
+   "ko": "광맥 진입"
+  }
+ },
+ "next": {
+  "id": "e2m8d5",
+  "name": {
+   "en": "Eve of Battle",
+   "zh-TW": "臨戰休整",
+   "zh-CN": "临战休整",
+   "ja": "臨戦前夜",
+   "ko": "전투 전 정비"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m8_q#1",
+    "e2m8_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Cradle of the Ages",
+     "zh-TW": "前往世代搖籃",
+     "zh-CN": "前往世代摇篮",
+     "ja": "時代揺籠に向かう",
+     "ko": "세대의 요람으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m8_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Triaggelos",
+     "zh-TW": "擊敗三位一體",
+     "zh-CN": "击败三位一体",
+     "ja": "トリアンゲロスを倒す",
+     "ko": "트리아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m8_q#4",
+    "e2m8_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the shaft leading to the Power Plateau",
+     "zh-TW": "前往通向供能高地的索道",
+     "zh-CN": "前往通向供能高地的索道",
+     "ja": "エネルギー高地へと続くロープを目指す",
+     "ko": "에너지 공급 고지로 통하는 집라인으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m8_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m8_1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I think it's better to park Tata here before we figure out what's going on inside.",
+        "zh-TW": "在我們查明內部情況前，塔塔先留在這裡吧。",
+        "zh-CN": "在我们查明内部情况前，塔塔先留在这里吧。",
+        "ja": "中の状況がわかるまで、タタはここにいて。",
+        "ko": "내부 상황을 제대로 파악하기 전까지, 타타는 여기에 남겨두는 게 좋겠어."
+       }
+      },
+      {
+       "key": "dlg_e2m8_1_002",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Sweet emote*",
+        "zh-TW": "（乖巧的表情）",
+        "zh-CN": "（乖巧的表情）",
+        "ja": "（いい子にしている顔）",
+        "ko": "(얌전한 표정)"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m8_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m8_4_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Look. A sapling just sprouted from the ground!",
+        "zh-TW": "看，地裡鑽出了樹苗！",
+        "zh-CN": "看，地里钻出了树苗！",
+        "ja": "見て！　ここ……苗木が生えてきてる……！",
+        "ko": "봐봐, 땅에서 오리지늄 나무가 자라났어!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m8_4_1_001",
+         "text": {
+          "en": "It's not like the other branches. This one looks alive...",
+          "zh-TW": "和殘枝不一樣，它看起來是「活著」的……",
+          "zh-CN": "和残枝不一样，它看起来是“活着”的……",
+          "ja": "枯れてしまった枝と違って、これは「生きている」みたいだね……",
+          "ko": "마른 가지랑은 다르게, '살아있는' 것만 같아..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m8_4_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Indeed. Just like the sapling nurtured by Granny Jenner in the camp.",
+        "zh-TW": "嗯，就和營地裡，詹娜照顧的樹苗一樣有生機呢。",
+        "zh-CN": "嗯，就和营地里，詹娜照顾的树苗一样有生机呢。",
+        "ja": "そうね……ジェンナーさんがお世話をしていた苗木と同じように、生き生きしている。",
+        "ko": "맞아, 제너 씨가 생활 구역에서 키우고 있는 작은 나무처럼 생기가 있어."
+       }
+      },
+      {
+       "key": "dlg_e2m8_4_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It sprouted from the heart of this Great Oak's stump. I believe the tree has answered your call, Endministrator.",
+        "zh-TW": "它是在大樹殘骸正中央破土而出的。管理員，我想，這是大樹對你的回應。",
+        "zh-CN": "它是在大树残骸正中央破土而出的。管理员，我想，这是大树对你的回应。",
+        "ja": "樹があったところの真ん中から土を破って生えてきている……管理人、これはきっと、樹があなたに応えているのです。",
+        "ko": "오리지늄 나무의 잔해 속 한가운데를 뚫고 자라났어. 이건 나무가 관리자에게 주는 응답인 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e2m8_4_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Does that mean the Great Oak lives again? This is like the best thing ever! It's gonna make everyone in Camp so happy!",
+        "zh-TW": "就像是大樹重生了，這一定是個好兆頭！營地的大家都會很高興的。",
+        "zh-CN": "就像是大树重生了，这肯定是个好兆头！营地的大家都会很高兴的。",
+        "ja": "樹が生まれ変わったみたいで、縁起いいじゃん！　居住地のみんなも喜ぶよ。",
+        "ko": "마치 오리지늄 나무가 다시 태어난 거 같아. 이건 좋은 징조야! 생활 구역 사람들도 분명 모두 기뻐할 거야."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m8_4_2_001",
+         "text": {
+          "en": "Let's pray that the sapling grows to be a strong tree.",
+          "zh-TW": "希望它也能重新長大。",
+          "zh-CN": "希望它也能重新长大。",
+          "ja": "もう一度、大きく成長するといいね。",
+          "ko": "다시 무럭무럭 자랐으면 좋겠다!"
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m8_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m8_5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We've finally reached the end of it!",
+        "zh-TW": "總算到頭了！",
+        "zh-CN": "总算到头了！",
+        "ja": "よしよし、やっと出れるね！",
+        "ko": "드디어 도착했네!"
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wow! Just look at this place...",
+        "zh-TW": "哇！這裡的景色……",
+        "zh-CN": "哇！这里的景色……",
+        "ja": "わあ……！　この景色……",
+        "ko": "와! 여기 풍경 진짜..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m8_5_1_001",
+         "text": {
+          "en": "Very beautiful indeed...",
+          "zh-TW": "的確很美……",
+          "zh-CN": "确实很美……",
+          "ja": "綺麗だ……",
+          "ko": "정말 아름다워..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m8_5_1_002",
+         "text": {
+          "en": "Was I ... responsible for this as well?",
+          "zh-TW": "它們，也和當初的我有關？",
+          "zh-CN": "它们，也和当初的我有关？",
+          "ja": "これも昔の自分と関係があるのかな……",
+          "ko": "이것들, 혹시 과거의 나랑 연관이 있는 거야?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m8_5_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "According to the earlier records, these formations were probably created during that explosion.",
+        "zh-TW": "根據先前傳回的報告，這恐怕都是那場爆炸的殘留。",
+        "zh-CN": "根据先前传回的报告，这恐怕都是那场爆炸的残留。",
+        "ja": "報告によると、これは工業団の爆破によってできたものだそうです。",
+        "ko": "전에 전달받은 보고서에 따르면, 이건 아마 그때 그 폭발의 잔해인 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It was the only option they had. It left a wound that never healed, even to this day.",
+        "zh-TW": "一次無奈的選擇，為這塊土地留下了至今未癒的傷口。",
+        "zh-CN": "一次无奈的选择，为这块土地留下了至今未愈的伤口。",
+        "ja": "やむを得ない選択によって、癒えぬ傷が残された……",
+        "ko": "어쩔 수 없는 선택이긴 했지만, 이 땅에 지금까지도 아물지 않은 상처를 남기게 된 거지."
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Simply unimaginable... To think that such resplendent beauty lies beneath the scar.",
+        "zh-TW": "誰也沒想到，疤痕之下，還有著這樣炫目的景色。",
+        "zh-CN": "谁也没想到，疤痕之下，还有着这般炫目的景色。",
+        "ja": "けれどその傷の陰には、これほどまでに美しい景色があった……誰も、思ってもみなかったでしょうね。",
+        "ko": "아무도 몰랐을 거야. 그 상처 아래, 이렇게 눈부신 경치가 존재한다는 걸 말이야."
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I guess fate brought everything together!",
+        "zh-TW": "這就叫「機緣巧合」吧。",
+        "zh-CN": "这就叫“机缘巧合”吧。",
+        "ja": "つまり……何事にも「巡り合わせ」があるってことだね？",
+        "ko": "이런 걸 보고 '우연의 일치'라고 하지!"
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "After all these years, this place has returned to what it looked like before the Originium Oak. No one could have foreseen this.",
+        "zh-TW": "時節輪轉，這裡又回到了不曾擁有那棵源石大樹的樣子。這是誰也沒有設想過的。",
+        "zh-CN": "时节轮转，这里又回到了不曾拥有那棵源石大树的样子。这是谁也没有设想过的。",
+        "ja": "季節が巡り、再び源石樹がなかった頃の姿に戻る――そんな未来を、想像した人もいなかったでしょう。",
+        "ko": "시간은 돌고 돌아 이 땅을 다시 그 오리지늄 나무가 없던 시절로 데려왔어. 이런 건 그 누구도 상상조차 못했겠지."
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, your past self left a choice here.",
+        "zh-TW": "管理員，過去的你在這裡留下了一個選擇。",
+        "zh-CN": "管理员，过去的你在这里留下了一个选择。",
+        "ja": "管理人。かつてあなたは、ここに1つの選択肢を残していきました。",
+        "ko": "관리자, 과거에 넌 여기서 하나의 선택을 남겼어."
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That past self probably did not realize that, after all these years, the same choice would create a path for us on this day...",
+        "zh-TW": "但那時的你應該也不曾想到，多年之後，那個選擇會為如今的我們開闢道路……",
+        "zh-CN": "但那时的你应该也不曾想到，多年之后，那个选择会为如今的我们开辟道路……",
+        "ja": "でも……その選択肢が、ずっと後で私たちの道を切り拓くことになるなんて、思いもしなかったですよね。",
+        "ko": "하지만 그때의 너도 몰랐을 거야. 많은 시간이 흐른 지금, 그 선택이 지금의 우리한테 길을 열어줄 거라고는..."
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_009",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "So yes, fate has indeed brought everything together.",
+        "zh-TW": "這的確是一種「機緣巧合」。",
+        "zh-CN": "这确实是一种“机缘巧合”。",
+        "ja": "……まさに、これも「巡り合わせ」です。",
+        "ko": "이것도 확실히 '우연의 일치'라고 할 수 있지."
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "But ... there were times when I felt that everything was just...",
+        "zh-TW": "不過……有時我又覺得，或許一切都是……",
+        "zh-CN": "不过……有时我又觉得，或许一切都是……",
+        "ja": "それでも、ときどき……もしかして、すべてが……",
+        "ko": "근데... 나는 가끔 이 모든 것들이 혹시..."
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Well, nothing much, I guess.",
+        "zh-TW": "不，沒什麼。",
+        "zh-CN": "不，没什么。",
+        "ja": "いえ、なんでもありません。",
+        "ko": "아무것도 아니야."
+       }
+      },
+      {
+       "key": "dlg_e2m8_5_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's get moving, Endmin.",
+        "zh-TW": "管理員，我們走吧。",
+        "zh-CN": "管理员，我们走吧。",
+        "ja": "行きましょう、管理人。",
+        "ko": "관리자, 가자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m8_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m8_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Cradle of the Ages... Do we really have an awakened Aggelos in that place?",
+        "zh-TW": "世代搖籃……裡面真的有甦醒的天使嗎？",
+        "zh-CN": "世代摇篮……里面真的有苏醒的天使吗？",
+        "ja": "ほんとにさ……時代揺籠の中に、目覚めたアンゲロスってやつ、いるのかな。",
+        "ko": "세대의 요람 안에... 정말 깨어난 아겔로스가 있을까?"
+       }
+      },
+      {
+       "key": "radio_e2m8_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We've seen many signs and they're not exactly good news. Nefarith won't deploy those Ankhors here if she doesn't have a good reason.",
+        "zh-TW": "之前的一切都預示著不好的結果，聶菲斯不可能平白無故投下這些錨點的。",
+        "zh-CN": "此前的一切都预示着不好的结果，聂菲斯不可能平白无故投下这些锚点的。",
+        "ja": "これまでのすべてが、不吉の予兆に感じて……ネファリスが理由もなく、アンカーを落とすとも思えない。",
+        "ko": "지금까지의 모든 일은 안 좋은 결과를 암시하고 있었어. 네파리스가 아무 이유도 없이 이 앵커들을 떨어뜨렸을 리도 없고."
+       }
+      },
+      {
+       "key": "radio_e2m8_1_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Nevertheless, I have faith in our Endmin. We'll definitely overcome this challenge.",
+        "zh-TW": "不過，相信管理員吧，我們一定能渡過難關。",
+        "zh-CN": "不过，相信管理员吧，我们一定能渡过难关。",
+        "ja": "でも、管理人を信じます。必ず、乗り越えられると。",
+        "ko": "하지만... 관리자를 믿자. 우린 반드시 이 위기를 넘길 수 있을 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m8_1d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m8_1d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I didn't expect this. The stump of the Great Oak turned out to be a huge hollowed area.",
+        "zh-TW": "大樹留下的殘骸完全是空心的，和想像的不太一樣。",
+        "zh-CN": "大树留下的残骸完全是空心的，和想象的不太一样。",
+        "ja": "樹が残した残骸が空洞になっているなんて……想定していなかった。",
+        "ko": "오리지늄 나무가 남긴 잔해 속은 완전히 텅 비어 있어, 상상했던 거랑 좀 많이 다른 걸."
+       }
+      },
+      {
+       "key": "radio_e2m8_1d5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "These Originium formations seem incredibly ordered. There's a sense of bizarre beauty to them...",
+        "zh-TW": "這些源石簇很有規則，有一種異樣的美感……",
+        "zh-CN": "这些源石簇很规则，有一种异样的美感……",
+        "ja": "この源石クラスターは規則的に並んでいて、少し怖くなるような美しさがある……",
+        "ko": "이곳의 오리지늄 덩이들은 아주 규칙적이어서, 묘하게 아름다움이 느껴져..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m8_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m8_2_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Thank goodness you impaled and immobilized it, Endministrator...",
+        "zh-TW": "管理員，多虧了你封死牠的行動……",
+        "zh-CN": "管理员，多亏了你封死它的行动……",
+        "ja": "管理人、あなたがトリアンゲロスの動きを封じてくれたおかげです……",
+        "ko": "관리자가 아겔로스를 움직일 수 없게 만들어서 다행이야..."
+       }
+      },
+      {
+       "key": "radio_e2m8_2_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "All of these Originium formations and the Great Oak itself are responding to the Endmin's command.",
+        "zh-TW": "這裡的源石和這棵大樹本身，都在回應管理員。",
+        "zh-CN": "这里的源石和这棵大树本身，都在回应管理员。",
+        "ja": "ここにある源石、そして源石樹そのものが、管理人に応えているのね。",
+        "ko": "여기에 있는 오리지늄과 나무가 모두 관리자에게 반응하고 있어."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e2m8_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m8_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "That thing we fought... It's probably the Aggelos that Jenner and her people kept talking about, right?",
+        "zh-TW": "剛才的敵人，就是詹娜他們提到的天使吧？",
+        "zh-CN": "刚才的敌人，就是詹娜他们提到的天使吧？",
+        "ja": "さっきのってさ、ジェンナーさんが言ってたアンゲロスでいいのかな。",
+        "ko": "방금 적 말이야, 제너 씨가 말했던 아겔로스겠지?"
+       }
+      },
+      {
+       "key": "radio_e2m8_3_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Yes... And we're fortunate it wasn't at its peak state.",
+        "zh-TW": "嗯……好在它還是不完整的狀態。",
+        "zh-CN": "嗯……好在它还是不完整的状态。",
+        "ja": "そうね……ただ、まだ完全な状態ではないように見えた。",
+        "ko": "응... 완전한 상태가 아니어서 정말 다행이야."
+       }
+      },
+      {
+       "key": "radio_e2m8_3_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "If it had fully awakened, that battle might have turned out differently...",
+        "zh-TW": "倘若牠完全甦醒，這一戰的結果就不好說了……",
+        "zh-CN": "倘若它完全苏醒，这一战的结果就不好说了……",
+        "ja": "もし完全に目覚めていたとしたら、どうなっていたか……",
+        "ko": "완전히 깨어난 상태였다면 어떻게 됐을지 장담할 수 없었겠지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m8_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m8_4_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These Originium formations look really natural.",
+        "zh-TW": "這些源石看上去都像是天然形成的。",
+        "zh-CN": "这些源石看上去都像是天然形成的。",
+        "ja": "ここの源石、全部自然にできたやつっぽいよね。",
+        "ko": "여기에 있는 오리지늄, 다 자연적으로 형성된 것 같아."
+       }
+      },
+      {
+       "key": "radio_e2m8_4_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Someone must have excavated this tunnel, but it has been neglected for years. Nearby Originium naturally grew into the empty space.",
+        "zh-TW": "應該是有過一條人工開鑿的通道，然後在無人看管期間，附近的源石長成了這個樣子。",
+        "zh-CN": "应该是有过一条人工开凿的通道，然后在无人看管期间，附近的源石长成了这个样子。",
+        "ja": "以前は人工的に作られた通路があったみたいだけれど……放置されている間に源石が成長して、こうなったのかもしれない。",
+        "ko": "아마 이곳에 터널을 뚫어놓고 오랜 시간 아무도 관리하지 않아서 주변의 오리지늄이 이렇게 형성된 걸 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m8_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m8_5_001",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "Endmin, our intel office has something new for you.",
+        "zh-TW": "管理員，情報辦公室有新的消息。",
+        "zh-CN": "管理员，情报办公室有新的信息。",
+        "ja": "管理人、新しい情報が入ったよ。",
+        "ko": "관리자님, 정보실에 새로운 소식이 들어왔어요."
+       }
+      },
+      {
+       "key": "radio_e2m8_5_002",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "The Æther Rift is getting less stable. Perhaps awakening the giant Aggelos was part of Nefarith's plan to delay us.",
+        "zh-TW": "超域裂隙變得越發不穩定了，說不定喚醒巨型天使也是聶菲斯拖延時間的伎倆。",
+        "zh-CN": "超域裂隙变得愈发不稳定了，说不定唤醒巨型天使也是聂菲斯拖延时间的伎俩。",
+        "ja": "裂け目がかなり不安定になっているみたい。もしかしたら、巨大アンゲロスを目覚めさせたのも、時間稼ぎだったのかも……",
+        "ko": "초자연 균열이 점점 더 불안정해지고 있어요. 거대 아겔로스를 깨운 것도, 어쩌면 네파리스가 시간을 끌기 위해 벌인 수작일지도 몰라요."
+       }
+      },
+      {
+       "key": "radio_e2m8_5_003",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "She's aiming for the Æther Test Site. It's probably another trap she's preparing for you, Endmin.",
+        "zh-TW": "她的目標是超域實驗場，但又像是針對管理員你設下的局。",
+        "zh-CN": "她的目标是超域试验场，但又像是针对管理员你设下的局。",
+        "ja": "ネファリスの狙いは間違いなく超域実験場なんだけど……でも、管理人を罠にはめようとしているようにも見えるんだ。",
+        "ko": "네파리스의 목표는 초자연 실험장이에요, 근데 관리자님을 노리고 짜놓은 함정 같기도 해요."
+       }
+      },
+      {
+       "key": "radio_e2m8_5_004",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "Just be careful out there, team!",
+        "zh-TW": "各位，請務必小心。",
+        "zh-CN": "各位，请务必小心。",
+        "ja": "とにかく、みんな気をつけてね。",
+        "ko": "여러분, 부디 몸 조심하세요."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e2m8.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e2m8"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

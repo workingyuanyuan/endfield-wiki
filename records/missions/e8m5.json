@@ -1,0 +1,536 @@
+{
+ "id": "e8m5",
+ "name": {
+  "en": "Free Will",
+  "zh-TW": "自由意志",
+  "zh-CN": "自由意志",
+  "ja": "固き意志",
+  "ko": "자유의지"
+ },
+ "description": {
+  "en": "Protect the Feranmut Heart against the entities summoned by Ardashir.",
+  "zh-TW": "在阿達希爾所召喚的敵人手中，保護巨獸心臟。",
+  "zh-CN": "在阿达希尔所召唤的敌人手中，保护巨兽心脏。",
+  "ja": "アルダシルが召喚した敵から、巨獣の心臓を守ろう。",
+  "ko": "아다시르가 소환한 적의 손에서 베헤모스의 심장을 지킨다."
+ },
+ "parts": [
+  "e8m5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 8,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Tales of Old",
+   "zh-TW": "舊話",
+   "zh-CN": "旧话",
+   "ja": "昔話",
+   "ko": "과거의 이야기"
+  }
+ },
+ "prev": {
+  "id": "e8m4",
+  "name": {
+   "en": "Awaiting Thine Coming",
+   "zh-TW": "靜候光臨",
+   "zh-CN": "静候光临",
+   "ja": "訪れを待つ",
+   "ko": "고요한 기다림"
+  }
+ },
+ "next": {
+  "id": "e9m1",
+  "name": {
+   "en": "Thus Rise the Wave and Wind",
+   "zh-TW": "浪白風初起",
+   "zh-CN": "浪白风初起",
+   "ja": "白波立ちて、風起こる",
+   "ko": "불어오는 바람, 몰아치는 파도"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e8m5_q#1",
+    "e8m5_q#1d5"
+   ],
+   "objectives": [
+    {
+     "en": "Defend the Feranmut Heart",
+     "zh-TW": "守護巨獸心臟",
+     "zh-CN": "守护巨兽心脏",
+     "ja": "巨獣の心臓を守る",
+     "ko": "베헤모스의 심장을 지키기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Xi Mo",
+     "zh-TW": "與奚墨交談",
+     "zh-CN": "与奚墨交谈",
+     "ja": "シ・モウと話す",
+     "ko": "해묵과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the area mentioned by Xi Mo",
+     "zh-TW": "前往奚墨提到的區域",
+     "zh-CN": "前往奚墨提到的区域",
+     "ja": "シ・モウが話していた区域に向かう",
+     "ko": "해묵이 언급했던 실험 구역으로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m5_11",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m5_11_001",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "(This must be the place Tianshi Xi Mo mentioned...)",
+          "zh-TW": "（這裡就是奚天師提到的區域吧……）",
+          "zh-CN": "（这里就是奚天师提到的区域吧……）",
+          "ja": "（シモウ天師が言っていた場所はここか……）",
+          "ko": "(여기가 바로 해묵 천사님이 말씀하신 구역이겠지...)"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m5_q#4",
+    "e8m5_q#5",
+    "e8m5_q#6",
+    "e8m5_q#6d5"
+   ],
+   "objectives": [
+    {
+     "en": "Deploy the Sub-PAC",
+     "zh-TW": "部署次級核心",
+     "zh-CN": "部署次级核心",
+     "ja": "サブ協約核心を設置する",
+     "ko": "서브 코어를 배치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m5_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Xi Mo",
+     "zh-TW": "與奚墨交談",
+     "zh-CN": "与奚墨交谈",
+     "ja": "シ・モウと話す",
+     "ko": "해묵과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m5_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Find Chen at the Security Section",
+     "zh-TW": "前往保衛科，找到陳千語",
+     "zh-CN": "前往保卫科，找到陈千语",
+     "ja": "警備課へ行き、チェン・センユーを見つける",
+     "ko": "방위과로 이동하여 진천우를 찾기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m5_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m5_1_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Focus on the enemies' positions.",
+        "zh-TW": "注意敵人方位。",
+        "zh-CN": "注意敌人方位。",
+        "ja": "敵の位置に注意しろ。",
+        "ko": "적의 위치를 잘 보세요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m5_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m5_2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Don't let them near the Feranmut's Heart!",
+        "zh-TW": "不能讓牠們靠近巨獸心臟！",
+        "zh-CN": "不能让它们靠近巨兽心脏！",
+        "ja": "巨獣の心臓には、近づかせない！",
+        "ko": "놈들이 베헤모스의 심장에 접근하게 둬선 안 돼!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m5_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m5_3_001",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "You are strong, but the Marker Stone's fate has been decided.",
+        "zh-TW": "你很堅強，但首墩的結局已經注定。",
+        "zh-CN": "你很坚强，但首墩的结局已经注定。",
+        "ja": "君は強い……でも、首礎の結末はもう決まっているんだよ。",
+        "ko": "넌 강해, 하지만... 수돈의 운명은 이미 정해졌어."
+       }
+      },
+      {
+       "key": "radio_e8m5_3_002",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "I have no other choice, Endmin.",
+        "zh-TW": "我別無選擇，管理員。",
+        "zh-CN": "我别无选择，管理员。",
+        "ja": "僕に、選択の権利なんかないんだ……管理人。",
+        "ko": "나한테는 다른 선택의 여지가 없어, 관리자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m5_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m5_5_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "More incoming. Stay in formation.",
+        "zh-TW": "還有更多，維持陣型。",
+        "zh-CN": "还有更多，维持阵型。",
+        "ja": "まだ来る。陣形を保て。",
+        "ko": "끝난 게 아닙니다. 진형을 유지하세요."
+       }
+      },
+      {
+       "key": "radio_e8m5_5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "As always, I got your six!",
+        "zh-TW": "老規矩，我掩護你！",
+        "zh-CN": "老规矩，我掩护你！",
+        "ja": "うん！　いつも通り、援護する！",
+        "ko": "예전처럼 하자, 내가 엄호할게!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m5_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m5_6_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "End the fight quickly. Ardashir is the source of this chaos.",
+        "zh-TW": "速戰速決，阿達希爾才是混亂的根源。",
+        "zh-CN": "速战速决，阿达希尔才是混乱的根源。",
+        "ja": "早く倒さないと……アルダシルが、元凶だ。",
+        "ko": "아다시르가 혼란의 근원이야, 빨리 끝내자."
+       }
+      },
+      {
+       "key": "radio_e8m5_6_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "My power is yours.",
+        "zh-TW": "我協助你。",
+        "zh-CN": "我协助你。",
+        "ja": "援護に入る。",
+        "ko": "제가 엄호하겠습니다."
+       }
+      },
+      {
+       "key": "radio_e8m5_6_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "There's no escape for him.",
+        "zh-TW": "他跑不掉了。",
+        "zh-CN": "他跑不掉了。",
+        "ja": "お前は、逃げられない。",
+        "ko": "도망갈 순 없을 겁니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e8m5_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m5_7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Defenses of the Feranmut's Heart are weakening! Don't let them get closer!",
+        "zh-TW": "巨獸心臟的防禦被削弱了！別讓牠們繼續靠近！",
+        "zh-CN": "巨兽心脏的防御被削弱了！别让它们继续靠近！",
+        "ja": "巨獣の心臓、防御が弱まってる……これ以上、近づけさせない！",
+        "ko": "베헤모스의 심장의 방어가 약해졌어! 더 접근하게 둬선 안 돼!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e8m5_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m5_8_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We gotta get them away from the Heart!",
+        "zh-TW": "要把牠們從巨獸心臟旁邊趕走！",
+        "zh-CN": "得把它们从巨兽心脏旁边赶走！",
+        "ja": "引き離すよ！",
+        "ko": "베헤모스의 심장에서 떨어뜨려야 해!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e8m5_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m5_9_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Fight harder. Do not let them disable the Feranmut's Heart.",
+        "zh-TW": "全力以赴，巨獸心臟不能被攻破。",
+        "zh-CN": "全力以赴，巨兽心脏不能被攻破。",
+        "ja": "全力を出せ。巨獣の心臓を壊されるわけにはいかない。",
+        "ko": "조금 더! 베헤모스의 심장이 무너지게 둬선 안 됩니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m5_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m5_10_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ardashir is still at the top. Let's take him down this time!",
+        "zh-TW": "阿達希爾還在頂層，這次就徹底解決他！",
+        "zh-CN": "阿达希尔还在顶层，这次就彻底解决他！",
+        "ja": "アルダシル、一番上にいる……決着、つけるよ！",
+        "ko": "아다시르는 아직 꼭대기에 있어, 이번에야말로 끝을 내자!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e8m5_1",
+  "dlg_e8m5_2",
+  "dlg_e8m5_3",
+  "dlg_e8m5_4",
+  "dlg_e8m5_5"
+ ],
+ "notPlayed": [
+  "dlg_e8m5_6"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e8m5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e8m5"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

@@ -1,0 +1,1331 @@
+{
+ "id": "e12m3",
+ "name": {
+  "en": "Witness the Game Unfold",
+  "zh-TW": "見縱橫",
+  "zh-CN": "见纵横",
+  "ja": "縦横を読む",
+  "ko": "천하의 형세를 굽어보리라"
+ },
+ "description": {
+  "en": "The first site of damage has been repaired. Continue along the mountain path toward the peak.",
+  "zh-TW": "第一處破損已經修復完成。繼續沿山路登高，前往山頂。",
+  "zh-CN": "第一处破损已经修复完成。继续沿山路登高，前往山顶。",
+  "ja": "1つ目の破損の修復が完了した。このまま山道を登り、山頂を目指そう。",
+  "ko": "첫 번째 훼손을 복구했다. 계속 산길을 따라 올라가 산 정상으로 향한다."
+ },
+ "parts": [
+  "e12m3",
+  "e12m3d1"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 12,
+  "num": {
+   "en": "Process VIII",
+   "zh-TW": "進度VIII",
+   "zh-CN": "进程VIII",
+   "ja": "プロセスⅧ",
+   "ko": "프로세스 VIII"
+  },
+  "name": {
+   "en": "Sanctuary from the Rift",
+   "zh-TW": "離淵",
+   "zh-CN": "离渊",
+   "ja": "離淵",
+   "ko": "심연을 떠나며"
+  }
+ },
+ "prev": {
+  "id": "e12m2",
+  "name": {
+   "en": "Learn of Rise and Fall",
+   "zh-TW": "知興衰",
+   "zh-CN": "知兴衰",
+   "ja": "盛衰を知る",
+   "ko": "흥망성쇠를 헤아리리라"
+  }
+ },
+ "next": {
+  "id": "e12m4",
+  "name": {
+   "en": "See Through the Self",
+   "zh-TW": "洞我執",
+   "zh-CN": "洞我执",
+   "ja": "我執を観る",
+   "ko": "집착의 본질을 깨달으리라"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e12m3_q#0d5",
+    "e12m3_q#1d5",
+    "e12m3_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Continue your ascent to the higher place",
+     "zh-TW": "繼續向高處進發",
+     "zh-CN": "继续向高处进发",
+     "ja": "高所に向かって進み続ける",
+     "ko": "계속 높은 곳으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m3_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Use the brush to pass through the broken trail",
+     "zh-TW": "使用畫筆，通過道路斷處",
+     "zh-CN": "使用画笔，通过道路断处",
+     "ja": "絵筆を使って途切れた道を渡る",
+     "ko": "붓을 사용해서 끊어진 길을 통과하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m3_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Continue your ascent to the higher place",
+     "zh-TW": "繼續向高處進發",
+     "zh-CN": "继续向高处进发",
+     "ja": "高所に向かって進み続ける",
+     "ko": "계속 높은 곳으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m3_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Sit down and play chess",
+     "zh-TW": "入座下棋",
+     "zh-CN": "入座下棋",
+     "ja": "座って象棋を始める",
+     "ko": "자리에 앉아 장기를 두기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m3d1_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Si to solve the endgame",
+     "zh-TW": "與祀交談，開始破局",
+     "zh-CN": "与祀交谈，开始破局",
+     "ja": "スーと話して残局の攻略を始める",
+     "ko": "사와 대화하고 묘수풀이를 시작하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m3d1_q#2",
+    "e12m3d1_q#3",
+    "e12m3d1_q#4",
+    "e12m3d1_q#5",
+    "e12m3d1_q#6",
+    "e12m3d1_q#7",
+    "e12m3d1_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Decide how to move the piece",
+     "zh-TW": "決定走棋處",
+     "zh-CN": "决定走棋处",
+     "ja": "指し手を決める",
+     "ko": "수를 결정하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m3d1_q#9",
+    "e12m3d1_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way to win",
+     "zh-TW": "尋找勝機",
+     "zh-CN": "寻找胜机",
+     "ja": "勝機を探す",
+     "ko": "승기를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m3d1_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the final battlefield",
+     "zh-TW": "前往最終的戰場",
+     "zh-CN": "前往最终的战场",
+     "ja": "最後の戦場に向かう",
+     "ko": "최후의 전장으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m3_q#5",
+    "e12m3_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Repair the damaged site of the painted world",
+     "zh-TW": "修復畫境破損",
+     "zh-CN": "修复画境破损",
+     "ja": "絵巻の破損を修復する",
+     "ko": "그림 세계의 훼손을 복구하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e12m3_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e12m3_1_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "The path is out again. Is this another damage site?",
+        "zh-TW": "……路又斷了。這是新的破損嗎？",
+        "zh-CN": "……路又断了。这是新的破损吗？",
+        "ja": "……道が途切れているね。また破れてしまったのかな。",
+        "ko": "길이 또 끊겼어요. 이것도 그림이 훼손된 건가요?"
+       }
+      },
+      {
+       "key": "dlg_e12m3_1_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "You're forgetting what I said. It's a huge mountain. If I only painted a hiking trail, it'd be boring and uninspiring.",
+        "zh-TW": "你是不是忘了我說過的話？偌大一座山，要是只能老老實實往上走，無趣死了。",
+        "zh-CN": "你是不是忘了我说过的话？偌大一座山，要是只能老老实实往上走，无趣死了。",
+        "ja": "わらわの話を忘れてはおるまい？　これほどの山、ただ馬鹿正直に登るだけでは、つまらんからのう。",
+        "ko": "내가 했던 말 벌써 잊었어? 이렇게 거대한 산을 걸어서 오를 수밖에 없다면 지루해서 재미없다고."
+       }
+      },
+      {
+       "key": "dlg_e12m3_1_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "So should I look for secret paths or special mechanisms nearby?",
+        "zh-TW": "那我應該找找附近有沒有通道或者機關？",
+        "zh-CN": "那我应该找找附近有没有通道或者机关？",
+        "ja": "じゃあ、この辺りに道や仕掛けがないか、探してみるよ。",
+        "ko": "그러니까, 통로나 장치가 있는지 찾아보라는 거죠?"
+       }
+      },
+      {
+       "key": "dlg_e12m3_1_004",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Save yourself the trouble. There's a brush of the finest arts in your hands. No obstacles should ever frustrate you.",
+        "zh-TW": "哪用得著那麼麻煩。你手裡握著生花妙筆，什麼樣的障礙過不去？",
+        "zh-CN": "哪用得着那么麻烦。你手里攥着生花妙笔，什么样的障碍过不去？",
+        "ja": "そんな面倒なことをせんでも、お主の手には妙筆があるではないか。越えられぬ壁などあるまい？",
+        "ko": "뭘 그렇게 번거롭게 해. 붓 줬잖아? 그걸로 못 넘는 장애물이 있을 것 같아?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e12m3_15",
+     "kind": "dialog",
+     "cutscenes": 1,
+     "lines": [
+      {
+       "key": "dlg_e12m3_15_012",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "A single error results in total defeat.",
+        "zh-TW": "一著不慎，滿盤皆輸啊。",
+        "zh-CN": "一着不慎，满盘皆输啊。",
+        "ja": "一手の油断で、すべてを失う。",
+        "ko": "잘못된 한 수는 판 전체를 망가뜨리는 법이지."
+       }
+      },
+      {
+       "key": "dlg_e12m3_15_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "key": "dlg_e12m3_15_011",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "You were zoning out. I'll let you take that back and try again.",
+        "zh-TW": "分心了吧，給你一次悔棋的機會，再來一次。",
+        "zh-CN": "走神了吧，给你一次悔棋的机会，再来过。",
+        "ja": "気が散っておったのか？　待ったアリだ、もう一度機会をやる。",
+        "ko": "잠깐 딴생각했지? 한 번 무를 기회를 줄게. 다시 해 봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_2_001",
+       "speaker": {
+        "en": "Excited Voice{e12m3-Excited Old Man}",
+        "zh-TW": "興奮的聲音{e12m3-興奮的老人}",
+        "zh-CN": "兴奋的声音{e12m3-兴奋的老人}",
+        "ja": "興奮した声{e12m3-興奮している老人}",
+        "ko": "들뜬 목소리{e12m3 - 들뜬 노인}"
+       },
+       "text": {
+        "en": "WRONG AGAIN! Moving the cannon will still get you a checkmate!",
+        "zh-TW": "錯了錯了！動炮沒用，這樣還是會被將死的！",
+        "zh-CN": "错了错了！动炮没用，这样还是会被将死的！",
+        "ja": "違う違う！　炮を動かしても無駄だよ。それじゃ詰んじゃうってば！",
+        "ko": "틀렸어, 틀렸다고! 포를 움직여도 장군이라고!"
+       }
+      },
+      {
+       "key": "radio_e12m3_2_002",
+       "speaker": {
+        "en": "Agitated Voice{e12m3-Agitated Old Man}",
+        "zh-TW": "激動的聲音{e12m3-激動的老人}",
+        "zh-CN": "激动的声音{e12m3-激动的老人}",
+        "ja": "高ぶる声{e12m3-高ぶる老人}",
+        "ko": "흥분한 목소리{e12m3 - 흥분한 노인}"
+       },
+       "text": {
+        "en": "Oh yeah? Show me how it's done, genius!",
+        "zh-TW": "那你來，你來嘛！",
+        "zh-CN": "那你来，你来嘛！",
+        "ja": "じゃあ兄ちゃんがやってよ！",
+        "ko": "그럼 형이 해 봐, 형이!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_12_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "The path ahead is out.",
+        "zh-TW": "前面的路好像走不通。",
+        "zh-CN": "前面的路好像走不通。",
+        "ja": "この先は行き止まりみたいだね。",
+        "ko": "앞으로 가는 길은 막힌 것 같아요."
+       }
+      },
+      {
+       "key": "radio_e12m3_12_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "The traveler defines the trail. If this one is out, then just find another.",
+        "zh-TW": "路都是人走出來的。一條不通，再找一條不就行了？",
+        "zh-CN": "路都是人走出来的。一条不通，再找一条不就行了？",
+        "ja": "歩めば、そこに道はできる――他を探せばよかろう。",
+        "ko": "길은 다 사람이 만들어 가는 거야. 한쪽이 막히면 다른 길을 찾으면 되잖아?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_13_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Nicely done. You weren't stuck for long.",
+        "zh-TW": "還不錯，沒把你難住。",
+        "zh-CN": "还不错，没把你难住。",
+        "ja": "ほう、お主には物足りんかったか。",
+        "ko": "나쁘지 않네. 이 정도는 해결할 수 있어야지."
+       }
+      },
+      {
+       "key": "radio_e12m3_13_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "There'll be more places like this. I look forward to your creativity.",
+        "zh-TW": "後面還有更多這樣的地方，可要好好表現。",
+        "zh-CN": "后面还有更多这样的地方，可要好好表现。",
+        "ja": "この先も、存分に腕を見せるのじゃ。",
+        "ko": "이따가 또 만나면, 너한테 맡긴다?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_14_001",
+       "speaker": {
+        "en": "Fallen Cannon of the Board{e12m3-Cannon of the Board 3}",
+        "zh-TW": "已死的炮{e12m3-炮03}",
+        "zh-CN": "已死的炮{e12m3-炮03}",
+        "ja": "すでに死んだ炮{e12m3-炮03}",
+        "ko": "전사한 포{e12m3 - 포3}"
+       },
+       "text": {
+        "en": "We pushed our lines to the river, but they ambushed our army. Only a few breached the encirclement...",
+        "zh-TW": "戰線推至河界，大軍便中了埋伏，只有極少數人死戰突圍……",
+        "zh-CN": "战线推至河界，大军便中了埋伏，只有极少数人死战突围……",
+        "ja": "戦線を河まで進めたところで、大軍は伏兵に遭い……死力を振り絞って包囲を破った者は、僅か……",
+        "ko": "전선이 강 경계까지 밀리면서 매복에 당해버렸고... 포위를 뚫은 병사들은 극소수라네..."
+       }
+      },
+      {
+       "key": "radio_e12m3_14_003",
+       "speaker": {
+        "en": "Fallen Cannon of the Board{e12m3-Cannon of the Board 3}",
+        "zh-TW": "已死的炮{e12m3-炮03}",
+        "zh-CN": "已死的炮{e12m3-炮03}",
+        "ja": "すでに死んだ炮{e12m3-炮03}",
+        "ko": "전사한 포{e12m3 - 포3}"
+       },
+       "text": {
+        "en": "We gave everything we got...",
+        "zh-TW": "我們盡力了……",
+        "zh-CN": "我们尽力了……",
+        "ja": "我々は、力を尽くしました……",
+        "ko": "하지만 우린 분명 최선을 다했다..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_15_001",
+       "speaker": {
+        "en": "Fallen Chariot of the Board{e12m3-Chariot of the Board 3}",
+        "zh-TW": "已死的車{e12m3-車03}",
+        "zh-CN": "已死的车{e12m3-车03}",
+        "ja": "すでに死んだ車{e12m3-車03}",
+        "ko": "전사한 차{e12m3 - 차3}"
+       },
+       "text": {
+        "en": "Barely a third made it out, but nobody thought about retreat.",
+        "zh-TW": "……活下來的將士十不足三，但沒有一個人選擇往回撤。",
+        "zh-CN": "……活下来的将士十不足三，但没有一个人选择往回撤。",
+        "ja": "……生き残った者は3割に満たず。しかし、退く道を選んだ者はなし。",
+        "ko": "...살아남은 장수는 열 중 셋도 안 됐지만, 그 누구도 물러서려 하지 않았습니다."
+       }
+      },
+      {
+       "key": "radio_e12m3_15_003",
+       "speaker": {
+        "en": "Fallen Chariot of the Board{e12m3-Chariot of the Board 3}",
+        "zh-TW": "已死的車{e12m3-車03}",
+        "zh-CN": "已死的车{e12m3-车03}",
+        "ja": "すでに死んだ車{e12m3-車03}",
+        "ko": "전사한 차{e12m3 - 차3}"
+       },
+       "text": {
+        "en": "We shall fight till the last one falls, and seize victory for you!",
+        "zh-TW": "哪怕只剩一人，我們也要為您奪取勝利！",
+        "zh-CN": "哪怕只剩一人，我们也要为您夺取胜利！",
+        "ja": "たとえ最後の1人となろうとも、必ずや勝利を掴み取って見せよう！",
+        "ko": "한 사람만 남더라도, 우린 반드시 승리를 쟁취할 겁니다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_19",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_19_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Watch out!",
+        "zh-TW": "……小心！",
+        "zh-CN": "……小心！",
+        "ja": "……危ない！",
+        "ko": "조심하세요...!"
+       }
+      },
+      {
+       "key": "radio_e12m3_19_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "I will. Watch yourself too.",
+        "zh-TW": "你自己當心。",
+        "zh-CN": "你自己当心。",
+        "ja": "お主こそ。",
+        "ko": "너나 조심해."
+       }
+      },
+      {
+       "key": "radio_e12m3_19_003",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Hmph. Pathetic things. They've gone feral and forgotten their master.",
+        "zh-TW": "哼，這些傢伙，散漫得連自己主人都不認得了。",
+        "zh-CN": "哼，这些家伙，散漫得连自己主人都不认得了。",
+        "ja": "しかし……己の主すら忘れるとは、たるんでおるのう。",
+        "ko": "흥, 아주 군기가 빠져서 제 주인도 못 알아보네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_20_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Feeling tired?",
+        "zh-TW": "累了嗎？",
+        "zh-CN": "累了吗？",
+        "ja": "疲れたか？",
+        "ko": "힘들어?"
+       }
+      },
+      {
+       "key": "radio_e12m3_20_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "You know, since you handled the troublemakers for me, I'll give you a discount after the treatment makes you better.",
+        "zh-TW": "你替我收拾了這些搗蛋鬼，傷好之後，我就少收你一點診費好了。",
+        "zh-CN": "你替我收拾了这些捣蛋鬼，伤好之后，我就少收你一点诊费好了。",
+        "ja": "悪戯者どもを片付けてくれたからのう……治療代をちょいとまけてやろう。",
+        "ko": "네가 나 대신 이 말썽꾸러기들을 손봐줬으니까, 다 나으면 진료비는 특별히 좀 깎아줄게."
+       }
+      },
+      {
+       "key": "radio_e12m3_20_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Deal.",
+        "zh-TW": "……成交。",
+        "zh-CN": "……成交。",
+        "ja": "……交渉成立だね。",
+        "ko": "...그러죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_22",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_22_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Did those Ink Spirits accidentally fall into the water?",
+        "zh-TW": "那幾隻墨魎是不小心落水了嗎？",
+        "zh-CN": "那几只墨魉是不小心落水了吗？",
+        "ja": "あの墨魎は、水に落ちちゃったのかな。",
+        "ko": "저 묵량들은 물에 빠진 건가요?"
+       }
+      },
+      {
+       "key": "radio_e12m3_22_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "A sunny day and clean water. Perfect for a relaxing dip. They know how to chill better than you do.",
+        "zh-TW": "日照水暖，正好解乏消愁，牠們可比你懂得放鬆。",
+        "zh-CN": "日照水暖，正好解乏消愁，它们可比你懂得放松。",
+        "ja": "あそこは温かいからのう。お主よりよっぽどくつろぎ上手じゃ。",
+        "ko": "햇살도 좋고, 물도 따뜻하니, 피로를 풀기 딱 좋지. 너도 좀 배워."
+       }
+      },
+      {
+       "key": "radio_e12m3_22_003",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Careful. If you slip and fall, I'll have to pull you out by the dams of Wuling City.",
+        "zh-TW": "當心些，要是從這裡被沖下去，我就得去武陵城邊撈你了。",
+        "zh-CN": "当心些，要是从这里被冲下去，我就得去武陵城边捞你了。",
+        "ja": "気を付けよ。流されでもしたら、武陵城まで拾いに行かねばならんでのう。",
+        "ko": "조심해. 여기서 휩쓸려 내려가면 무릉성 끄트머리까지 가서 널 건져 와야 하거든."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_32",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_32_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Red is reduced to a lone Marshal. Defeat seems inevitable.",
+        "zh-TW": "紅方只剩下孤零零一個主帥，這是必輸的一局。",
+        "zh-CN": "红方只剩下孤零零一个主帅，这是必输的一局。",
+        "ja": "赤方は孤立した帥が1人……負け確定じゃ。",
+        "ko": "홍군에는 궁 하나 남았네. 필패의 판이군."
+       }
+      },
+      {
+       "key": "radio_e12m3_32_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Study the board. It's the Endmin's endgame. If anyone can solve it, it's you.",
+        "zh-TW": "在棋盤上好好研究一下呢？你的局，或許也只有你能破。",
+        "zh-CN": "在棋盘上好好研究下呢？你的局，或许也只有你能破。",
+        "ja": "お主にしか破れぬのかもしれぬ。盤上で考えるのもよかろう。",
+        "ko": "장기판을 잘 들여다봐. 이건... 어쩌면 너만 풀 수 있는 문제일지도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_35",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_35_001",
+       "speaker": {
+        "en": "Chariot of the Board{e12m3-Chariot of the Board 2}",
+        "zh-TW": "車{e12m3-車02}",
+        "zh-CN": "车{e12m3-车02}",
+        "ja": "車{e12m3-車02}",
+        "ko": "차{e12m3 - 차2}"
+       },
+       "text": {
+        "en": "We're outnumbered. The only way to win is to go straight for their Marshal.",
+        "zh-TW": "敵軍數量多過我們，正面逼迫敵方主將才有一線勝機。",
+        "zh-CN": "敌军数量多过我们，正面逼迫敌方主将才有一线胜机。",
+        "ja": "敵の数はこちらより多い。正面から敵の将に迫れば、わずかに勝ち目があろう。",
+        "ko": "적의 수가 많습니다. 바로 적장을 압박해야 합니다."
+       }
+      },
+      {
+       "key": "radio_e12m3_35_002",
+       "speaker": {
+        "en": "Chariot of the Board{e12m3-Chariot of the Board 2}",
+        "zh-TW": "車{e12m3-車02}",
+        "zh-CN": "车{e12m3-车02}",
+        "ja": "車{e12m3-車02}",
+        "ko": "차{e12m3 - 차2}"
+       },
+       "text": {
+        "en": "I await your command.",
+        "zh-TW": "請您下令吧。",
+        "zh-CN": "请您下令吧。",
+        "ja": "ご命令を。",
+        "ko": "명령만 내려 주십시오!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_36",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_36_001",
+       "speaker": {
+        "en": "Chariot of the Board{e12m3-Chariot of the Board 2}",
+        "zh-TW": "車{e12m3-車02}",
+        "zh-CN": "车{e12m3-车02}",
+        "ja": "車{e12m3-車02}",
+        "ko": "차{e12m3 - 차2}"
+       },
+       "text": {
+        "en": "Now's our chance. Give me your orders.",
+        "zh-TW": "獲勝的時機就在此刻，下令吧。",
+        "zh-CN": "获胜的时机就在此刻，下令吧。",
+        "ja": "今こそ好機。ご命令を。",
+        "ko": "마지막 기회입니다. 명령을 내려 주십시오."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_37",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_37_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "These lines ... They're my old calligraphy practice.",
+        "zh-TW": "這些詩詞啊……是以前練字留下的。",
+        "zh-CN": "这些诗词啊……是以前练字留下的。",
+        "ja": "この詩は……字の練習をしておったのじゃ。",
+        "ko": "이 시구들은... 그냥 예전에 연습한다고 끄적였던 것들이야."
+       }
+      },
+      {
+       "key": "radio_e12m3_37_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Look all you like. They're just memories. Far from perfect, but I'm too lazy to clean them up.",
+        "zh-TW": "看吧看吧，都是紀念，水準不夠也懶得擦掉了。",
+        "zh-CN": "看吧看吧，都是纪念，水平不够也懒得擦掉了。",
+        "ja": "出来は今ひとつじゃが、思い出として残しておる。",
+        "ko": "봐도 돼, 잘 못 쓴 것도 기념이지. 하나하나 지우기도 귀찮아."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_38",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_38_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "First it's \"Job Rusher\" and the help at the inn, and then it's Li. So how do you know these people?",
+        "zh-TW": "先是「手不停」他們，再是李，說起來你是怎麼認識這些人的？",
+        "zh-CN": "先是“手不停”他们，再是李，说起来你是怎么认识这些人的？",
+        "ja": "「コマメ」たちや村長も……どうやって知り合ったの？",
+        "ko": "그... 객잔 분들이랑 이 촌장님까지... 다들 어떻게 알게 되신 건가요?"
+       }
+      },
+      {
+       "key": "radio_e12m3_38_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Huh. You run into people and get to know them. What? You think I just stay in my painting all day long, and only come out to beat people for Hongshan?",
+        "zh-TW": "呃，遇到就認識了。你是不是以為我除了幫宏科院打架，就是悶在畫裡啊？",
+        "zh-CN": "呃，遇到就认识了呗。你是不是以为我除了帮宏科院打架，就是闷在画里啊？",
+        "ja": "ふう……出会って、知り合っただけじゃ。宏科院の用事以外、ずっと引きこもっていると思ったか？",
+        "ko": "우연히 만났다고나 할까. 설마, 내가 그림 속에 틀어박혀서 홍산 과학원이 싸울 때만 나오는 줄 알았어?"
+       }
+      },
+      {
+       "key": "radio_e12m3_38_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "key": "radio_e12m3_38_004",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "I'd visit La Fantoma a couple times a year to relax. Sometimes I'd go to Seš'qa and grab some goodies for Yuanyuan Manor...",
+        "zh-TW": "我一年會到菈梵朵瑪散心兩次，有時候也會去塞什卡淘換點好東西放在緣緣莊……",
+        "zh-CN": "我一年会到菈梵朵玛散心两次，有时候也会去塞什卡淘换点好东西放在缘缘庄……",
+        "ja": "ラヴァンドマやセシュカに気晴らしやら掘り出し物探しやらで行くこともある。",
+        "ko": "일 년에 두 번 정도는 라반도르마로 가서 쉬거나, 세쉬카에서 물건들을 골라 '인연 마을'에 두곤 해."
+       }
+      },
+      {
+       "key": "radio_e12m3_38_005",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "I've lived well over a century! I've traveled to every corner of Talos-II, no matter how crazy the place —",
+        "zh-TW": "我可是活了一百多年！塔衛二上能去的、不能去的地方，我——",
+        "zh-CN": "我可是活了一百多年！塔卫二上能去的、不能去的地方，我——",
+        "ja": "わらわは100年以上生きておるのだぞ？　タロⅡの隅々まで――",
+        "ko": "난 백 년도 넘게 살았다고! 탈로스 II에서 갈 수 있는 곳이든 갈 수 없는 곳이든..."
+       }
+      },
+      {
+       "key": "radio_e12m3_38_006",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "You were the one! You brought me to all those places!",
+        "zh-TW": "好多地方，不還是你帶我去的嘛！",
+        "zh-CN": "好多地方，不还是你带我去的嘛！",
+        "ja": "お主が連れて行ってくれたであろう！",
+        "ko": "아니, 그리고 애초에 네가 데려갔던 곳도 많잖아!"
+       }
+      },
+      {
+       "key": "radio_e12m3_38_007",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "I brought you...?",
+        "zh-TW": "我帶你……",
+        "zh-CN": "我带你……",
+        "ja": "私が……",
+        "ko": "제가 데려갔던 건가요..."
+       },
+       "male": {
+        "ja": "僕が……"
+       }
+      },
+      {
+       "key": "radio_e12m3_38_008",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Hmph. I'll make you remember.",
+        "zh-TW": "哼，我會讓你慢慢想起來的。",
+        "zh-CN": "哼，我会让你慢慢想起来的。",
+        "ja": "ふんっ、そのうち思い出させてやるからのう。",
+        "ko": "흥, 내가 점점 기억나게 해 줄게."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_39",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_39_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "The Ink Spirits and Waregeists of the mountain look pretty laid back...",
+        "zh-TW": "山裡的墨魎和器倀都很自在……",
+        "zh-CN": "山里的墨魉和器伥都很自在……",
+        "ja": "山にいる墨魎や器鬼は、自由だね……",
+        "ko": "산속의 묵량과 치창 모두 편안해 보이네요..."
+       }
+      },
+      {
+       "key": "radio_e12m3_39_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Are you being sentimental?",
+        "zh-TW": "這是一句感慨？",
+        "zh-CN": "这是一句感慨？",
+        "ja": "それは感想か？",
+        "ko": "방금 감탄한 거야?"
+       }
+      },
+      {
+       "key": "radio_e12m3_39_003",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "If one of them decides to leave the painting and start their own living, I wouldn't be surprised...",
+        "zh-TW": "牠們中要是有誰哪天突然離開畫境，去找自己的生活，都沒什麼好驚訝的……",
+        "zh-CN": "它们中要是有谁哪天突然离开画境，去找自己的生活，都没什么好惊讶的……",
+        "ja": "誰かが絵巻を出て、自分の人生を探しに行こうと、驚きはせん。",
+        "ko": "걔네 중 누군가가 어느 날 갑자기 그림 세계를 떠나 자신만의 삶을 찾아 나선다 해도, 놀라울 건 없다고."
+       }
+      },
+      {
+       "key": "radio_e12m3_39_004",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Actually, I look forward to it.",
+        "zh-TW": "說起來我還蠻期待的。",
+        "zh-CN": "说起来我还蛮期待的。",
+        "ja": "それもそれで、楽しみかもしれぬのう。",
+        "ko": "말하고 보니, 오히려 좀 기대되는걸."
+       }
+      },
+      {
+       "key": "radio_e12m3_39_005",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "*Sigh* It's always people like you who are never truly free, never at ease.",
+        "zh-TW": "唉，不自在的，從來都只有你這樣的人啊。",
+        "zh-CN": "唉，不自在的，从来都只有你这样的人啊。",
+        "ja": "……不自由なのは、お主のような人間だけじゃ。",
+        "ko": "하, 이런 편안함을 못 누리는 건 항상 너 같은 사람이지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m3_40",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m3_40_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Hmm...",
+        "zh-TW": "嗯……",
+        "zh-CN": "唔……",
+        "ja": "うむ……",
+        "ko": "하..."
+       }
+      },
+      {
+       "key": "radio_e12m3_40_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "What is it?",
+        "zh-TW": "怎麼了？",
+        "zh-CN": "怎么了？",
+        "ja": "どうしたの？",
+        "ko": "왜 그러세요?"
+       }
+      },
+      {
+       "key": "radio_e12m3_40_003",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Just thinking. Maybe we're rushing you too hard for this...",
+        "zh-TW": "只是在想，我們是不是趕路趕得太急了……",
+        "zh-CN": "只是在想，我们是不是赶路赶得太急了……",
+        "ja": "少し、急ぎすぎたかと思ってのう……",
+        "ko": "아무것도 아니야, 그냥 우리가 너무 서두르는 건 아닐까 하는 생각이 들어서."
+       }
+      },
+      {
+       "key": "radio_e12m3_40_004",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "If ... if you feel unwell, we can head back and ... do this another day...",
+        "zh-TW": "你……要是不舒服，我們可以先回去……改日再來……",
+        "zh-CN": "你……要是不舒服，我们可以先回去……改日再来……",
+        "ja": "お主……無理をせずに一度戻って、日を改めてもよいのじゃぞ……",
+        "ko": "혹시 많이 불편하면... 돌아가서 쉬었다가 다시 와도 돼."
+       }
+      },
+      {
+       "key": "radio_e12m3_40_005",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "It's okay. I feel quite alright.",
+        "zh-TW": "沒事，我覺得還行。",
+        "zh-CN": "没事，我觉得还行。",
+        "ja": "大丈夫、平気だよ。",
+        "ko": "아니에요, 괜찮은 것 같아요."
+       }
+      },
+      {
+       "key": "radio_e12m3_40_006",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "Fine...",
+        "zh-TW": "好吧……",
+        "zh-CN": "好吧……",
+        "ja": "なら、よいが……",
+        "ko": "그래..."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e12m3_3",
+  "dlg_e12m3_5",
+  "dlg_e12m3_7",
+  "dlg_e12m3_8",
+  "dlg_e12m3_14",
+  "dlg_e12m3_23",
+  "dlg_e12m3_24",
+  "dlg_e12m3_25",
+  "dlg_e12m3_31",
+  "dlg_e12m3_35",
+  "dlg_e12m3_36"
+ ],
+ "notPlayed": [
+  "dlg_e12m3_10",
+  "dlg_e12m3_11",
+  "dlg_e12m3_12",
+  "dlg_e12m3_15_round2_A"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e12m3.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e12m3d1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e12m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}
