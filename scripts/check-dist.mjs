@@ -28,6 +28,7 @@
 // 13. Operator pages and the gear page show every line of the game's descriptions unchanged.
 // 14. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
+// 15. Mission pages show every objective and line of records/missions/ unchanged.
 // Being found: title, description, canonical, hreflang and sitemap (scripts/check-found.mjs).
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -46,7 +47,7 @@ import { checkProse } from './prose-review.mjs';
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
-const SECTIONS = ['versions', 'operators', 'systems', 'aic'];
+const SECTIONS = ['versions', 'operators', 'missions', 'systems', 'aic'];
 const failures = [];
 const fail = (page, message) => failures.push(`${page}: ${message}`);
 
@@ -413,6 +414,38 @@ for (const { id } of pages.filter((p) => /^(?:[a-z-]+\/)?story\/(?!index$)[^/]+$
 		walk(c.lines);
 	}
 	for (const t of texts) {
+		for (const line of t.split('\n').map(normalize).filter(Boolean)) {
+			if (!text.includes(line)) fail(id, `game text not shown as given: ${line.slice(0, 60)}`);
+		}
+	}
+}
+
+// 15. Mission pages show the game's text as the game gives it: the description, every objective,
+//     and every speaker, line and option of the dialogues and radio in records/missions/
+//     appear unchanged in the page's text.
+const missionTexts = (rec, lang) => {
+	const out = [rec.name[lang], rec.description[lang]];
+	const walk = (items) =>
+		items.forEach((it) => {
+			if (it.option) it.option.forEach((o) => (out.push(o.text[lang], o.male?.[lang]), walk(o.lines)));
+			else if (it.branch) it.branch.forEach(walk);
+			else out.push(it.speaker[lang], it.text[lang], it.male?.[lang]);
+		});
+	for (const s of rec.steps) {
+		out.push(...s.objectives.map((o) => o[lang]));
+		for (const g of s.dialogues) g.items.forEach((d) => walk(d.lines));
+	}
+	for (const g of rec.other) g.items.forEach((d) => walk(d.lines));
+	return out.filter(Boolean);
+};
+for (const { id } of pages.filter((p) => /^missions\/(?!index$)[^/]+$/.test(bareId(p.id)))) {
+	await closeWindows();
+	const mid = bareId(id).slice('missions/'.length);
+	const rec = JSON.parse(readFileSync(new URL(`../records/missions/${mid}.json`, import.meta.url), 'utf8'));
+	const lang = localeOf(id).lang;
+	const doc = jsdom(read(htmlPath(id).slice(1) + 'index.html')).window.document;
+	const text = normalize(doc.querySelector('main').textContent);
+	for (const t of missionTexts(rec, lang)) {
 		for (const line of t.split('\n').map(normalize).filter(Boolean)) {
 			if (!text.includes(line)) fail(id, `game text not shown as given: ${line.slice(0, 60)}`);
 		}

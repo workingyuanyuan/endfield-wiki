@@ -1,0 +1,2726 @@
+{
+ "id": "e1m9",
+ "name": {
+  "en": "Paving the Way",
+  "zh-TW": "開拓前路",
+  "zh-CN": "开拓前路",
+  "ja": "前路開拓",
+  "ko": "앞길 개척"
+ },
+ "description": {
+  "en": "The bridge connecting the Valley Pass to the Power Plateau has been destroyed. You must search for another way.",
+  "zh-TW": "由於連接谷地通道與供能高地的大橋被破壞，管理員一行人需要另尋他路。",
+  "zh-CN": "由于连接谷地通道与供能高地的大桥被破坏，管理员一行需要另寻他路。",
+  "ja": "谷地通路とエネルギー高地を繋いでいた橋が破壊されてしまった。別の道を探さなくては。",
+  "ko": "협곡길과 에너지 공급 고지를 잇는 다리가 파괴됐다. 관리자 일행은 다른 경로를 찾아야 한다."
+ },
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 2,
+  "num": {
+   "en": "Process Ⅱ",
+   "zh-TW": "進度II",
+   "zh-CN": "进程Ⅱ",
+   "ja": "プロセスⅡ",
+   "ko": "프로세스 II"
+  },
+  "name": {
+   "en": "The Turbid Heavens",
+   "zh-TW": "濁色天幕",
+   "zh-CN": "浊色天幕",
+   "ja": "鈍色の天幕",
+   "ko": "오염된 하늘의 장막"
+  }
+ },
+ "prev": {
+  "id": "e1m8",
+  "name": {
+   "en": "Fort Showdown",
+   "zh-TW": "要塞決戰",
+   "zh-CN": "要塞决战",
+   "ja": "要塞決戦",
+   "ko": "요새 결전"
+  }
+ },
+ "next": {
+  "id": "e1m10",
+  "name": {
+   "en": "Maintenance Progress",
+   "zh-TW": "修繕進展",
+   "zh-CN": "修缮进展",
+   "ja": "修繕の進捗",
+   "ko": "수리 진행 상황"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e1m9_q#1",
+    "e1m9_q#Deco_updateFleet",
+    "e1m9_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the Control Tower and come up with a plan",
+     "zh-TW": "返回中控塔，商討計劃",
+     "zh-CN": "返回中控塔，商讨计划",
+     "ja": "中央制御タワーに戻り、この先の計画について話し合う",
+     "ko": "통제탑으로 돌아가서 계획을 세우기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m9_q#18",
+    "e1m9_q#13",
+    "e1m9_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Meet with Andre at the Core AIC Area",
+     "zh-TW": "前往集成核心區域與安德烈會合",
+     "zh-CN": "前往集成核心区域与安德烈会合",
+     "ja": "集成工業エリアに向かいアンドレイと合流する",
+     "ko": "통합 핵심 구역으로 이동하여 안드레와 합류하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m9_q#20",
+    "e1m9_q#26"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Protocol Datalogger",
+     "zh-TW": "前往協議採錄樁",
+     "zh-CN": "前往协议采录桩",
+     "ja": "協約測定装置に向かう",
+     "ko": "프로토콜 데이터 수집기로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m9_q#30",
+    "e1m9_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Interact with the Protocol Datalogger to collect AIC Index points",
+     "zh-TW": "使用協議採錄樁，獲得工業點數",
+     "zh-CN": "对接协议采录桩，获取工业点数",
+     "ja": "協約測定装置から工業ポイントを獲得する",
+     "ko": "프로토콜 데이터 수집기와 상호작용을 하여 공업 포인트를 획득하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m9_1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m9_1_001",
+         "speaker": {
+          "en": "Pocus",
+          "zh-TW": "波可絲",
+          "zh-CN": "波可丝",
+          "ja": "ポーカス",
+          "ko": "포커스"
+         },
+         "text": {
+          "en": "Alright, Endmin! Let's start with our Electric Mining Rig tech upgrade!",
+          "zh-TW": "好啦，管理員，我們先升級電驅礦機科技。",
+          "zh-CN": "好啦，管理员，我们先升级电驱矿机科技。",
+          "ja": "では管理人。まずは電動採鉱機の技術を解放しましょう。",
+          "ko": "좋아요, 관리자님. 먼저 전동 채굴기의 과학기술 레벨을 업그레이드하세요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m9_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Open the AIC Factory Plan and research: Mining II",
+     "zh-TW": "查看工業發展規劃，研究中級礦物採掘",
+     "zh-CN": "查看工业发展规划，研究中级矿物采掘",
+     "ja": "工業発展計画を開いて中級鉱物採掘を研究する",
+     "ko": "공업 발전 계획을 확인하고 중급 광물 채굴을 연구하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m9_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Place Electric Mining Rigs on the Amethyst mining spot and power them up",
+     "zh-TW": "在紫晶礦礦點擺放電驅礦機並通電",
+     "zh-CN": "在紫晶矿矿点放置电驱矿机并通电",
+     "ja": "紫晶鉱物スポットに電動採鉱機を設置して電力を供給する",
+     "ko": "자수정 광석 광산 지점에 전동 채굴기를 배치하고 전력을 공급하기"
+    },
+    {
+     "en": "Place Electric Mining Rigs on the Originium Ore mining spot and power them up",
+     "zh-TW": "在源礦礦點擺放電驅礦機並通電",
+     "zh-CN": "在源矿矿点放置电驱矿机并通电",
+     "ja": "源石鉱物スポットに電動採鉱機を設置して電力を供給する",
+     "ko": "오리지늄 광물 광산 지점에 전동 채굴기를 배치하고 전력을 공급하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m9_1d1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m9_1d1_001",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Endmin, we need to prepare some Originium Ores and Amethyst Crystals.",
+          "zh-TW": "管理員，我們需要準備好所需的源礦和紫晶礦。",
+          "zh-CN": "管理员，我们需要准备好所需的源矿和紫晶矿。",
+          "ja": "管理人、源石鉱物と紫晶鉱物を必要分、用意してくれ。",
+          "ko": "관리자, 오리지늄 광물과 자수정 광석을 준비해야 해."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m9_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Place the Amethyst Ore moved to the Depot in the Backpack",
+     "zh-TW": "將無線傳輸至倉庫的紫晶礦放入背包",
+     "zh-CN": "将无线传输至仓库的紫晶矿放入背包",
+     "ja": "倉庫に無線転送した紫晶鉱物を道具箱に入れる",
+     "ko": "창고로 무선 전송한 자수정 광석을 가방에 보관하기"
+    },
+    {
+     "en": "Place the Originium Ore moved to the Depot in the Backpack",
+     "zh-TW": "將無線傳輸至倉庫的源礦放入背包",
+     "zh-CN": "将无线传输至仓库的源矿放入背包",
+     "ja": "倉庫に無線転送した源石鉱物を道具箱に入れる",
+     "ko": "창고로 무선 전송한 오리지늄 광물을 가방에 보관하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m9_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Give Andre the Originium Ore and Amethyst Ore",
+     "zh-TW": "向安德烈提交源礦和紫晶礦",
+     "zh-CN": "向安德烈提交源矿和紫晶矿",
+     "ja": "アンドレイに源石鉱物と紫晶鉱物を渡す",
+     "ko": "안드레에게 오리지늄 광물과 자수정 광석을 제출하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m9_4",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "branch": [
+          [
+           {
+            "key": "dlg_e1m9_4_001",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Endmin, do we have the required Originium Ore and Amethyst Ore?",
+             "zh-TW": "管理員，準備好源礦和紫晶礦了嗎？",
+             "zh-CN": "管理员，准备好源矿和紫晶矿了吗？",
+             "ja": "管理人、源石鉱物と紫晶鉱物は用意できたか？",
+             "ko": "관리자, 오리지늄 광물과 자수정 광석은 준비됐어?"
+            }
+           },
+           {
+            "option": [
+             {
+              "key": "option_dlg_e1m9_4_1_001",
+              "text": {
+               "en": "Take these mineral ores.",
+               "zh-TW": "提交礦石",
+               "zh-CN": "提交矿石",
+               "ja": "鉱物を渡す",
+               "ko": "광석 제출하기."
+              },
+              "lines": [
+               {
+                "branch": [
+                 [
+                  {
+                   "key": "dlg_e1m9_4_002",
+                   "speaker": {
+                    "en": "Andre",
+                    "zh-TW": "安德烈",
+                    "zh-CN": "安德烈",
+                    "ja": "アンドレイ",
+                    "ko": "안드레"
+                   },
+                   "text": {
+                    "en": "Nicely done. Our energy problem is now history.",
+                    "zh-TW": "幹得漂亮，這樣能源問題就解決了。",
+                    "zh-CN": "干得漂亮，这样能源问题就解决了。",
+                    "ja": "よくできたな。これでエネルギーの問題は解決だ。",
+                    "ko": "아주 훌륭해, 이제 에너지 문제는 해결됐어."
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_4_003",
+                   "speaker": {
+                    "en": "Andre",
+                    "zh-TW": "安德烈",
+                    "zh-CN": "安德烈",
+                    "ja": "アンドレイ",
+                    "ko": "안드레"
+                   },
+                   "text": {
+                    "en": "The landslide-clearing team has been assembled. Once the preparations are complete, the team can begin their work.",
+                    "zh-TW": "清理大隊已經集合完畢，等整備完成之後就可以開始動工了。",
+                    "zh-CN": "清障大队已经集合完毕，等整备完成之后就可以开始动工了。",
+                    "ja": "撤去作業のチームはもう集まってるよ。準備が出来たら、すぐ作業に入れるぞ。",
+                    "ko": "장애물 제거팀이 모두 모였군, 준비만 끝나면 바로 작업을 시작할 수 있어."
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_4_004",
+                   "speaker": {
+                    "en": "Perlica",
+                    "zh-TW": "佩麗卡",
+                    "zh-CN": "佩丽卡",
+                    "ja": "ペリカ",
+                    "ko": "펠리카"
+                   },
+                   "text": {
+                    "en": "Good job. Is there anything else we're short on?",
+                    "zh-TW": "辛苦了，我們還剩哪些物資有缺口？",
+                    "zh-CN": "辛苦了，我们还剩哪些物资有缺口？",
+                    "ja": "お疲れさまです。まだ不足している物資はありますか？",
+                    "ko": "수고하셨어요, 지금 부족한 물자는 뭐가 있죠?"
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_4_005",
+                   "speaker": {
+                    "en": "Andre",
+                    "zh-TW": "安德烈",
+                    "zh-CN": "安德烈",
+                    "ja": "アンドレイ",
+                    "ko": "안드레"
+                   },
+                   "text": {
+                    "en": "A lot. Gear, tools, overhaul kits ... but we should be able to take care of them. Vannikov is responsible for directing the work on the site. You can talk to him to learn more about the situation.",
+                    "zh-TW": "裝備、工具、大修套件……很多，但都能搞定。萬尼科夫負責現場的指揮調度，您可以向他瞭解情況。",
+                    "zh-CN": "装备、工具、大修套件……很多，但都能搞定。万尼科夫负责现场的指挥调度，您可以向他了解情况。",
+                    "ja": "装備、工具に修理キット……たくさんあるが、なんとかこっちで揃えられそうだ。現場のことは、指揮を担当しているヴァンニコフに聞いてみてくれ。",
+                    "ko": "장비, 도구, 정비 세트... 꽤 많긴 한데, 사실 이런 건 다 우리가 해결할 수 있는 것들이야. 반니코프가 현장의 지휘랑 조달을 맡고 있으니까, 가서 한번 물어봐."
+                   }
+                  }
+                 ],
+                 [
+                  {
+                   "key": "dlg_e1m9_4_006",
+                   "speaker": {
+                    "en": "Andre",
+                    "zh-TW": "安德烈",
+                    "zh-CN": "安德烈",
+                    "ja": "アンドレイ",
+                    "ko": "안드레"
+                   },
+                   "text": {
+                    "en": "Don't worry. We still have time.",
+                    "zh-TW": "不著急，我們還有時間。",
+                    "zh-CN": "不着急，我们还有时间。",
+                    "ja": "急がなくていい。まだ時間はあるから。",
+                    "ko": "서두를 필요 없어, 아직 시간이 있으니까."
+                   }
+                  }
+                 ]
+                ]
+               }
+              ]
+             },
+             {
+              "key": "option_dlg_e1m9_4_1_002",
+              "text": {
+               "en": "I need to take care of something else.",
+               "zh-TW": "還有別的事。",
+               "zh-CN": "还有别的事。",
+               "ja": "他に少しやることがある。",
+               "ko": "잠깐만요, 아직 처리할 일이 남아 있어요."
+              },
+              "lines": [
+               {
+                "key": "dlg_e1m9_4_006",
+                "speaker": {
+                 "en": "Andre",
+                 "zh-TW": "安德烈",
+                 "zh-CN": "安德烈",
+                 "ja": "アンドレイ",
+                 "ko": "안드레"
+                },
+                "text": {
+                 "en": "Don't worry. We still have time.",
+                 "zh-TW": "不著急，我們還有時間。",
+                 "zh-CN": "不着急，我们还有时间。",
+                 "ja": "急がなくていい。まだ時間はあるから。",
+                 "ko": "서두를 필요 없어, 아직 시간이 있으니까."
+                }
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "key": "dlg_e1m9_4_002",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Nicely done. Our energy problem is now history.",
+             "zh-TW": "幹得漂亮，這樣能源問題就解決了。",
+             "zh-CN": "干得漂亮，这样能源问题就解决了。",
+             "ja": "よくできたな。これでエネルギーの問題は解決だ。",
+             "ko": "아주 훌륭해, 이제 에너지 문제는 해결됐어."
+            }
+           },
+           {
+            "key": "dlg_e1m9_4_003",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "The landslide-clearing team has been assembled. Once the preparations are complete, the team can begin their work.",
+             "zh-TW": "清理大隊已經集合完畢，等整備完成之後就可以開始動工了。",
+             "zh-CN": "清障大队已经集合完毕，等整备完成之后就可以开始动工了。",
+             "ja": "撤去作業のチームはもう集まってるよ。準備が出来たら、すぐ作業に入れるぞ。",
+             "ko": "장애물 제거팀이 모두 모였군, 준비만 끝나면 바로 작업을 시작할 수 있어."
+            }
+           },
+           {
+            "key": "dlg_e1m9_4_004",
+            "speaker": {
+             "en": "Perlica",
+             "zh-TW": "佩麗卡",
+             "zh-CN": "佩丽卡",
+             "ja": "ペリカ",
+             "ko": "펠리카"
+            },
+            "text": {
+             "en": "Good job. Is there anything else we're short on?",
+             "zh-TW": "辛苦了，我們還剩哪些物資有缺口？",
+             "zh-CN": "辛苦了，我们还剩哪些物资有缺口？",
+             "ja": "お疲れさまです。まだ不足している物資はありますか？",
+             "ko": "수고하셨어요, 지금 부족한 물자는 뭐가 있죠?"
+            }
+           },
+           {
+            "key": "dlg_e1m9_4_005",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "A lot. Gear, tools, overhaul kits ... but we should be able to take care of them. Vannikov is responsible for directing the work on the site. You can talk to him to learn more about the situation.",
+             "zh-TW": "裝備、工具、大修套件……很多，但都能搞定。萬尼科夫負責現場的指揮調度，您可以向他瞭解情況。",
+             "zh-CN": "装备、工具、大修套件……很多，但都能搞定。万尼科夫负责现场的指挥调度，您可以向他了解情况。",
+             "ja": "装備、工具に修理キット……たくさんあるが、なんとかこっちで揃えられそうだ。現場のことは、指揮を担当しているヴァンニコフに聞いてみてくれ。",
+             "ko": "장비, 도구, 정비 세트... 꽤 많긴 한데, 사실 이런 건 다 우리가 해결할 수 있는 것들이야. 반니코프가 현장의 지휘랑 조달을 맡고 있으니까, 가서 한번 물어봐."
+            }
+           }
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m9_q#5",
+    "e1m9_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the UWST crew mate Vannikov",
+     "zh-TW": "和工團的萬尼科夫聊一聊",
+     "zh-CN": "和工团的万尼科夫聊一聊",
+     "ja": "工業団のヴァンニコフと話す",
+     "ko": "공단의 반니코프와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m9_5",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m9_5_001",
+         "speaker": {
+          "en": "Vannikov",
+          "zh-TW": "萬尼科夫",
+          "zh-CN": "万尼科夫",
+          "ja": "ヴァンニコフ",
+          "ko": "반니코프"
+         },
+         "text": {
+          "en": "So you really are the Endministrator! Thank you so much for helping our crew mates out there. Everyone's ready to get some work done but we ... got a small problem...",
+          "zh-TW": "原來您真的就是管理員啊！多謝你們幫了我們這麼多工友，大家都等著開工了，不過現在有點麻煩……",
+          "zh-CN": "原来您真的就是管理员啊！多谢你们帮了我们这么多工友，大伙都等着开工了，不过现在有点犯愁……",
+          "ja": "あんた、ほんとにエンドフィールドの管理人だったんだな。俺も仲間も、おかげさまでずいぶん助けられたよ。仕事もまもなく始められそうなんだが、少し悩んでいることがあって……",
+          "ko": "정말 그 관리자님이셨군요! 도와주셔서 감사합니다. 다들 지금 작업 시작을 기다리고 있는데, 하나 작은 문제가 있습니다..."
+         }
+        },
+        {
+         "key": "dlg_e1m9_5_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "There's no need for such formalities here. Given the urgency of our situation, just go ahead and tell us what you need.",
+          "zh-TW": "不必拘謹，現在事態緊急，有什麼困難儘管告訴我們。",
+          "zh-CN": "不必拘谨，现在事态紧急，有什么困难尽管告诉我们。",
+          "ja": "今の状況で、遠慮する必要はないわ。困っていることがあれば、何でも相談して。",
+          "ko": "너무 격식을 차리실 필요는 없어요. 지금은 긴급한 상황이니까요. 저희의 도움이 필요한 일이 있으시면 편하게 말씀해 주세요."
+         }
+        },
+        {
+         "key": "dlg_e1m9_5_003",
+         "speaker": {
+          "en": "Vannikov",
+          "zh-TW": "萬尼科夫",
+          "zh-CN": "万尼科夫",
+          "ja": "ヴァンニコフ",
+          "ko": "반니코프"
+         },
+         "text": {
+          "en": "Mr. Andre insists that we equip Æther counters during work. The issue is, these devices have quite a heavy load, and we haven't had time to modify our standard coveralls.",
+          "zh-TW": "安德烈先生堅持要讓我們帶上超域能量探測裝置。但它產生的負荷很大，普通的工服很難快速完成改裝。",
+          "zh-CN": "安德烈先生坚持要让我们带上超域能量探测装置。但它产生的负荷很大，普通的工服很难快速完成改装。",
+          "ja": "アンドレイさんが、どうしても超域エネルギー探査装置を持って行けと言うんだが……色んな面で負荷が大きいからな。普通の作業服を改造しようにも、対応が難しいんだ。",
+          "ko": "안드레 씨가 초자연 에너지 탐측 장치를 꼭 챙기라고 하셨습니다, 근데 이 장치가 발생시키는 부하가 상당해서요. 일반 작업복으로는 급하게 개조할 수가 없습니다."
+         }
+        },
+        {
+         "key": "dlg_e1m9_5_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "I understand Mr. Andre's concerns. Mr. Vannikov, if modifying your standard crew coveralls is a problem, we can produce new protective suits for your crew.",
+          "zh-TW": "我能理解安德烈先生在擔心什麼。萬尼科夫先生，如果改裝實在是困難，我們可以重新生產一批防護服。",
+          "zh-CN": "我能理解安德烈先生在担心什么。万尼科夫先生，如果改装实在困难，我们可以重新生产一批防护服。",
+          "ja": "アンドレイさんは、あなたたちが心配なのね。ヴァンニコフさん、改造が難しいようなら、防護服を新たに作りましょう。",
+          "ko": "안드레 씨가 뭘 걱정하시는지 알겠네요. 반니코프 씨, 만약 개조하기 어려운 상황이라면 저희가 새로운 방호복을 생산해 드릴 수 있어요."
+         }
+        },
+        {
+         "key": "dlg_e1m9_5_005",
+         "speaker": {
+          "en": "Vannikov",
+          "zh-TW": "萬尼科夫",
+          "zh-CN": "万尼科夫",
+          "ja": "ヴァンニコフ",
+          "ko": "반니코프"
+         },
+         "text": {
+          "en": "What...? But I don't think we can just build a garment factory right now...",
+          "zh-TW": "這……我們總不能現在開始建一整個廠區出來。",
+          "zh-CN": "这……咱们总不能现在开始建一整个厂区出来。",
+          "ja": "えっ……今から工場ごと建てようっていうのか？",
+          "ko": "아, 그건 좀... 지금 여기다가 새로운 공장을 세울 수도 없는 일인 걸요."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e1m9_5_1_001",
+           "text": {
+            "en": "Leave that to us.",
+            "zh-TW": "交給我們吧。",
+            "zh-CN": "交给我们吧。",
+            "ja": "任せて。",
+            "ko": "저희한테 맡겨주세요."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e1m9_5_1_002",
+           "text": {
+            "en": "That's what the AIC Factory is for.",
+            "zh-TW": "這就是集成工業系統存在的原因。",
+            "zh-CN": "这就是集成工业系统存在的原因。",
+            "ja": "集成工業システムの本領発揮だ。",
+            "ko": "이게 바로 통합 공업 시스템이 존재하는 이유죠."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e1m9_5_006",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Endfield has a comprehensive plan for precision manufacturing, centered around our Protocol Automation-Core. We can get started on it right away.",
+          "zh-TW": "終末地有一整套配合協議核心進行精細生產的方案，我們馬上開始準備吧。",
+          "zh-CN": "终末地有一整套配合协议核心进行精细生产的方案，我们马上开始准备吧。",
+          "ja": "エンドフィールドには、協約核心を使った生産体制が整えられているから……すぐに準備するわ。",
+          "ko": "엔드필드에는 프로토콜 코어랑 연동한 정밀 생산 체계가 마련되어 있어요, 바로 시작해 보죠."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m9_q#9",
+    "e1m9_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Open the AIC Factory Plan and research: Gearing Tech",
+     "zh-TW": "查看工業發展規劃，研究裝備工藝",
+     "zh-CN": "查看工业发展规划，研究装备工艺",
+     "ja": "工業発展計画を開いて装備加工を研究する",
+     "ko": "공업 발전 계획을 확인하고 합성 기술을 연구하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m9_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Complete the simulation: Gearing Unit",
+     "zh-TW": "完成模擬空間-裝備原件機",
+     "zh-CN": "完成模拟空间-装备原件机",
+     "ja": "模擬空間 - 装備部品加工機を完了する",
+     "ko": "장비 부품 합성기의 시뮬레이션 공간을 완성하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m9_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Core AIC Area",
+     "zh-TW": "前往集成核心區域",
+     "zh-CN": "前往集成核心区域",
+     "ja": "集成工業エリアに向かう",
+     "ko": "통합 핵심 구역으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m9_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Place the Gearing Unit in the Core AIC Area",
+     "zh-TW": "在集成核心區域擺放裝備原件機",
+     "zh-CN": "在集成核心区域放置装备原件机",
+     "ja": "集成工業エリアに装備部品加工機を設置する",
+     "ko": "통합 핵심 구역에서 장비 부품 합성기를 배치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m9_3d1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m9_3d1_001",
+         "speaker": {
+          "en": "Fiona the Comms Officer",
+          "zh-TW": "聯絡員菲奧娜",
+          "zh-CN": "联络员菲奥娜",
+          "ja": "連絡員フィオナ",
+          "ko": "연락원 피오나"
+         },
+         "text": {
+          "en": "We'll need some Amethyst Components. They're essential for gear manufacturing.",
+          "zh-TW": "我們還需要準備一些紫晶裝備原件，這是製作裝備的必要材料。",
+          "zh-CN": "咱们还得准备一些紫晶装备原件，这是制作装备的必要材料。",
+          "ja": "紫晶装備部品も用意しないとね。それも装備の制作に必要な素材だから。",
+          "ko": "몇 가지 자수정 장비 부품도 준비해야 해요, 장비 제작에 꼭 필요한 재료거든요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m9_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Use the Gearing Unit to produce Amethyst Components",
+     "zh-TW": "使用裝備原件機生產紫晶裝備原件",
+     "zh-CN": "使用装备原件机生产紫晶装备原件",
+     "ja": "装備部品加工機で紫晶装備部品を製造する",
+     "ko": "장비 부품 합성기로 자수정 장비 부품을 생산하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m9_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Make the gear: Miner Overalls",
+     "zh-TW": "製造礦場防護服",
+     "zh-CN": "制造矿场防护服",
+     "ja": "鉱山防護服を製造する",
+     "ko": "광산 방호복을 제작하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m9_5d1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m9_5d1_001",
+         "speaker": {
+          "en": "Fiona the Comms Officer",
+          "zh-TW": "聯絡員菲奧娜",
+          "zh-CN": "联络员菲奥娜",
+          "ja": "連絡員フィオナ",
+          "ko": "연락원 피오나"
+         },
+         "text": {
+          "en": "It's done. Endmin, we can now hand them out to the crew.",
+          "zh-TW": "搞定了，管理員，可以交給工人了。",
+          "zh-CN": "搞定了，管理员，可以交给工人了。",
+          "ja": "できたよ、管理人！　作業員に渡してね。",
+          "ko": "다 됐어요, 관리자님. 이제 작업자분들에게 전달할 수 있어요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m9_q#12",
+    "e1m9_q#23"
+   ],
+   "objectives": [
+    {
+     "en": "Give Vannikov the Miner Overalls",
+     "zh-TW": "向萬尼科夫提交礦場防護服",
+     "zh-CN": "向万尼科夫提交矿场防护服",
+     "ja": "ヴァンニコフに製造した鉱山防護服を渡す",
+     "ko": "반니코프에게 광산 방호복을 제출하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m9_6",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "branch": [
+          [
+           {
+            "key": "dlg_e1m9_6_001",
+            "speaker": {
+             "en": "Vannikov",
+             "zh-TW": "萬尼科夫",
+             "zh-CN": "万尼科夫",
+             "ja": "ヴァンニコフ",
+             "ko": "반니코프"
+            },
+            "text": {
+             "en": "Hey friends, how's it going? We're almost ready — just wrapping things up.",
+             "zh-TW": "怎麼樣了？我們可以開工了嗎？",
+             "zh-CN": "怎么样了？我们可以开工了吗？",
+             "ja": "どんな具合だ？　もう作業は始められそうか？",
+             "ko": "어떻게 됐나요? 작업을 시작할 수 있을까요?"
+            }
+           },
+           {
+            "option": [
+             {
+              "key": "option_dlg_e1m9_6_1_001",
+              "text": {
+               "en": "Here they are. Hope they fit.",
+               "zh-TW": "提交裝備",
+               "zh-CN": "提交装备",
+               "ja": "装備を渡す",
+               "ko": "장비 제출하기."
+              },
+              "lines": [
+               {
+                "branch": [
+                 [
+                  {
+                   "key": "dlg_e1m9_6_002",
+                   "speaker": {
+                    "en": "Vannikov",
+                    "zh-TW": "萬尼科夫",
+                    "zh-CN": "万尼科夫",
+                    "ja": "ヴァンニコフ",
+                    "ko": "반니코프"
+                   },
+                   "text": {
+                    "en": "Oh! They look wonderful! We can definitely use them! Thank you so much, Endfielders.",
+                    "zh-TW": "太好了！這些裝備都能用得到！非常感謝。",
+                    "zh-CN": "太好了！这些装备都能用得上！非常感谢。",
+                    "ja": "おお、助かったよ！　これで装備は大丈夫だ。ありがとな。",
+                    "ko": "좋아요! 모두 쓸 만한 장비네요! 정말 감사합니다."
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_6_003",
+                   "speaker": {
+                    "en": "Viktor",
+                    "zh-TW": "維克托",
+                    "zh-CN": "维克托",
+                    "ja": "ヴィクター",
+                    "ko": "빅터"
+                   },
+                   "text": {
+                    "en": "Brand new gear out of thin air... Incredible. You made all these with your AIC system?",
+                    "zh-TW": "這些都是現做的？這就是集成工業系統？有點厲害啊。",
+                    "zh-CN": "这些都是现造的？这就是集成工业系统？有点厉害啊。",
+                    "ja": "これを今作ったってのか？　これが集成工業システムの実力ってわけか。やるじゃねえか！",
+                    "ko": "이 모든 게 새로 만들어진 건가요? 이게 바로 통합 공업 시스템이군요? 정말 대단하네요!"
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_6_004",
+                   "speaker": {
+                    "en": "Dahlia",
+                    "zh-TW": "達莉亞",
+                    "zh-CN": "达莉亚",
+                    "ja": "ダリア",
+                    "ko": "달리아"
+                   },
+                   "text": {
+                    "en": "I heard so many stories about you Endfielders but the real deal is just ... impressive! If things were always this effortless, life would be a breeze!",
+                    "zh-TW": "以前聽說過很多終末地工業的故事，百聞不如一見，要是以後都這麼方便，那就省事多了。",
+                    "zh-CN": "以前听说过很多终末地工业的故事，百闻不如一见，要是以后都这么方便，那可省事了。",
+                    "ja": "エンドフィールドの話はたくさん聞いていたけど……百聞は一見に如かず。こんなに便利だなんてね。随分手間も省けるわ。",
+                    "ko": "엔드필드 공업에 관해 얘기 많이 들었어요. 이렇게 직접 보니 그 얘기가 다 사실이었군요. 이렇게 편리해진다면 앞으로 정말 도움이 될 거예요!"
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_6_005",
+                   "speaker": {
+                    "en": "Viktor",
+                    "zh-TW": "維克托",
+                    "zh-CN": "维克托",
+                    "ja": "ヴィクター",
+                    "ko": "빅터"
+                   },
+                   "text": {
+                    "en": "Alright! I'm ready for the job!",
+                    "zh-TW": "準備開工！",
+                    "zh-CN": "准备开工！",
+                    "ja": "よし、作業開始だ！",
+                    "ko": "작업 준비!"
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_6_006",
+                   "speaker": {
+                    "en": "Andre",
+                    "zh-TW": "安德烈",
+                    "zh-CN": "安德烈",
+                    "ja": "アンドレイ",
+                    "ko": "안드레"
+                   },
+                   "text": {
+                    "en": "Everyone seems pretty pumped, Endmin!",
+                    "zh-TW": "大家信心滿滿啊，管理員！",
+                    "zh-CN": "大家信心满满啊，管理员！",
+                    "ja": "管理人、皆やる気いっぱいだな！",
+                    "ko": "모두들 자신감이 넘치네, 관리자!"
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_6_007",
+                   "speaker": {
+                    "en": "Andre",
+                    "zh-TW": "安德烈",
+                    "zh-CN": "安德烈",
+                    "ja": "アンドレイ",
+                    "ko": "안드레"
+                   },
+                   "text": {
+                    "en": "Now that the crew is ready, our next step is to repair and modify a suitable vehicle.",
+                    "zh-TW": "人員的準備完成了，下一步就是對車輛進行修復和改裝。",
+                    "zh-CN": "人员的准备完成了，下一步就是对车辆进行修复和改装。",
+                    "ja": "よし、人員はバッチリだ。次は、車両の修理と改造だな。",
+                    "ko": "다들 준비가 된 것 같구먼! 이제 남은 건 차량의 수리랑 개조야."
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_6_008",
+                   "speaker": {
+                    "en": "Andre",
+                    "zh-TW": "安德烈",
+                    "zh-CN": "安德烈",
+                    "ja": "アンドレイ",
+                    "ko": "안드레"
+                   },
+                   "text": {
+                    "en": "The field crew can take care of the disassembly and replacement of parts. I gotta work on a suite of customized components. They will give the vehicle some essential upgrades.",
+                    "zh-TW": "部件拆解和更換就交給現場的工人吧，我得訂製一批零件，幫車輛做些必要升級。",
+                    "zh-CN": "部件拆解和更换就交给现场的工人吧，我得定制一批零件，给车辆做些必要升级。",
+                    "ja": "部品の取り外しと交換は現場の作業員に任せて……おれは、車両アップグレード用の部品を用意するよ。",
+                    "ko": "부품의 분해랑 교체는 현장의 작업자한테 맡길게, 난 차량 업그레이드에 사용할 맞춤형 부품을 만들어놔야 하거든."
+                   }
+                  },
+                  {
+                   "key": "dlg_e1m9_6_009",
+                   "speaker": {
+                    "en": "Pocus",
+                    "zh-TW": "波可絲",
+                    "zh-CN": "波可丝",
+                    "ja": "ポーカス",
+                    "ko": "포커스"
+                   },
+                   "text": {
+                    "en": "Endmin, research the Parts Fitting tech on our AIC Factory Plan. After that, we'll be all set.",
+                    "zh-TW": "管理員，研究工業發展規劃中的「零件製造」，獲得配件機，我們就萬事俱備啦。",
+                    "zh-CN": "管理员，研究工业发展规划中的“零件制造”，获得配件机，我们就万事俱备啦。",
+                    "ja": "管理人、工業発展計画から「部品製造」を研究すれば、組立機を手に入れられますよ。それで、準備は完了です！",
+                    "ko": "관리자님, 공업 발전 계획에서 '부품 제작'을 연구하신 다음에 부품 가공기를 배치하면 모든 준비가 끝난 거예요."
+                   }
+                  }
+                 ],
+                 [
+                  {
+                   "key": "dlg_e1m9_6_010",
+                   "speaker": {
+                    "en": "Vannikov",
+                    "zh-TW": "萬尼科夫",
+                    "zh-CN": "万尼科夫",
+                    "ja": "ヴァンニコフ",
+                    "ko": "반니코프"
+                   },
+                   "text": {
+                    "en": "Okay, then. We'll be waiting for your good news.",
+                    "zh-TW": "好，那我們再等等！",
+                    "zh-CN": "行，那我们再等等！",
+                    "ja": "わかった、少し待つよ。",
+                    "ko": "알겠어요. 기다리고 있을게요!"
+                   }
+                  }
+                 ]
+                ]
+               }
+              ]
+             },
+             {
+              "key": "option_dlg_e1m9_6_1_002",
+              "text": {
+               "en": "I need to take care of something else.",
+               "zh-TW": "還有別的事。",
+               "zh-CN": "还有别的事。",
+               "ja": "他に少しやることがある。",
+               "ko": "잠깐만요, 아직 처리할 일이 남아 있어요."
+              },
+              "lines": [
+               {
+                "key": "dlg_e1m9_6_010",
+                "speaker": {
+                 "en": "Vannikov",
+                 "zh-TW": "萬尼科夫",
+                 "zh-CN": "万尼科夫",
+                 "ja": "ヴァンニコフ",
+                 "ko": "반니코프"
+                },
+                "text": {
+                 "en": "Okay, then. We'll be waiting for your good news.",
+                 "zh-TW": "好，那我們再等等！",
+                 "zh-CN": "行，那我们再等等！",
+                 "ja": "わかった、少し待つよ。",
+                 "ko": "알겠어요. 기다리고 있을게요!"
+                }
+               }
+              ]
+             }
+            ]
+           }
+          ],
+          [
+           {
+            "key": "dlg_e1m9_6_002",
+            "speaker": {
+             "en": "Vannikov",
+             "zh-TW": "萬尼科夫",
+             "zh-CN": "万尼科夫",
+             "ja": "ヴァンニコフ",
+             "ko": "반니코프"
+            },
+            "text": {
+             "en": "Oh! They look wonderful! We can definitely use them! Thank you so much, Endfielders.",
+             "zh-TW": "太好了！這些裝備都能用得到！非常感謝。",
+             "zh-CN": "太好了！这些装备都能用得上！非常感谢。",
+             "ja": "おお、助かったよ！　これで装備は大丈夫だ。ありがとな。",
+             "ko": "좋아요! 모두 쓸 만한 장비네요! 정말 감사합니다."
+            }
+           },
+           {
+            "key": "dlg_e1m9_6_003",
+            "speaker": {
+             "en": "Viktor",
+             "zh-TW": "維克托",
+             "zh-CN": "维克托",
+             "ja": "ヴィクター",
+             "ko": "빅터"
+            },
+            "text": {
+             "en": "Brand new gear out of thin air... Incredible. You made all these with your AIC system?",
+             "zh-TW": "這些都是現做的？這就是集成工業系統？有點厲害啊。",
+             "zh-CN": "这些都是现造的？这就是集成工业系统？有点厉害啊。",
+             "ja": "これを今作ったってのか？　これが集成工業システムの実力ってわけか。やるじゃねえか！",
+             "ko": "이 모든 게 새로 만들어진 건가요? 이게 바로 통합 공업 시스템이군요? 정말 대단하네요!"
+            }
+           },
+           {
+            "key": "dlg_e1m9_6_004",
+            "speaker": {
+             "en": "Dahlia",
+             "zh-TW": "達莉亞",
+             "zh-CN": "达莉亚",
+             "ja": "ダリア",
+             "ko": "달리아"
+            },
+            "text": {
+             "en": "I heard so many stories about you Endfielders but the real deal is just ... impressive! If things were always this effortless, life would be a breeze!",
+             "zh-TW": "以前聽說過很多終末地工業的故事，百聞不如一見，要是以後都這麼方便，那就省事多了。",
+             "zh-CN": "以前听说过很多终末地工业的故事，百闻不如一见，要是以后都这么方便，那可省事了。",
+             "ja": "エンドフィールドの話はたくさん聞いていたけど……百聞は一見に如かず。こんなに便利だなんてね。随分手間も省けるわ。",
+             "ko": "엔드필드 공업에 관해 얘기 많이 들었어요. 이렇게 직접 보니 그 얘기가 다 사실이었군요. 이렇게 편리해진다면 앞으로 정말 도움이 될 거예요!"
+            }
+           },
+           {
+            "key": "dlg_e1m9_6_005",
+            "speaker": {
+             "en": "Viktor",
+             "zh-TW": "維克托",
+             "zh-CN": "维克托",
+             "ja": "ヴィクター",
+             "ko": "빅터"
+            },
+            "text": {
+             "en": "Alright! I'm ready for the job!",
+             "zh-TW": "準備開工！",
+             "zh-CN": "准备开工！",
+             "ja": "よし、作業開始だ！",
+             "ko": "작업 준비!"
+            }
+           },
+           {
+            "key": "dlg_e1m9_6_006",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Everyone seems pretty pumped, Endmin!",
+             "zh-TW": "大家信心滿滿啊，管理員！",
+             "zh-CN": "大家信心满满啊，管理员！",
+             "ja": "管理人、皆やる気いっぱいだな！",
+             "ko": "모두들 자신감이 넘치네, 관리자!"
+            }
+           },
+           {
+            "key": "dlg_e1m9_6_007",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Now that the crew is ready, our next step is to repair and modify a suitable vehicle.",
+             "zh-TW": "人員的準備完成了，下一步就是對車輛進行修復和改裝。",
+             "zh-CN": "人员的准备完成了，下一步就是对车辆进行修复和改装。",
+             "ja": "よし、人員はバッチリだ。次は、車両の修理と改造だな。",
+             "ko": "다들 준비가 된 것 같구먼! 이제 남은 건 차량의 수리랑 개조야."
+            }
+           },
+           {
+            "key": "dlg_e1m9_6_008",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "The field crew can take care of the disassembly and replacement of parts. I gotta work on a suite of customized components. They will give the vehicle some essential upgrades.",
+             "zh-TW": "部件拆解和更換就交給現場的工人吧，我得訂製一批零件，幫車輛做些必要升級。",
+             "zh-CN": "部件拆解和更换就交给现场的工人吧，我得定制一批零件，给车辆做些必要升级。",
+             "ja": "部品の取り外しと交換は現場の作業員に任せて……おれは、車両アップグレード用の部品を用意するよ。",
+             "ko": "부품의 분해랑 교체는 현장의 작업자한테 맡길게, 난 차량 업그레이드에 사용할 맞춤형 부품을 만들어놔야 하거든."
+            }
+           },
+           {
+            "key": "dlg_e1m9_6_009",
+            "speaker": {
+             "en": "Pocus",
+             "zh-TW": "波可絲",
+             "zh-CN": "波可丝",
+             "ja": "ポーカス",
+             "ko": "포커스"
+            },
+            "text": {
+             "en": "Endmin, research the Parts Fitting tech on our AIC Factory Plan. After that, we'll be all set.",
+             "zh-TW": "管理員，研究工業發展規劃中的「零件製造」，獲得配件機，我們就萬事俱備啦。",
+             "zh-CN": "管理员，研究工业发展规划中的“零件制造”，获得配件机，我们就万事俱备啦。",
+             "ja": "管理人、工業発展計画から「部品製造」を研究すれば、組立機を手に入れられますよ。それで、準備は完了です！",
+             "ko": "관리자님, 공업 발전 계획에서 '부품 제작'을 연구하신 다음에 부품 가공기를 배치하면 모든 준비가 끝난 거예요."
+            }
+           }
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m9_q#25"
+   ],
+   "objectives": [
+    {
+     "en": "Open the AIC Factory Plan and research: Parts Fitting",
+     "zh-TW": "查看工業發展規劃，研究零件製造",
+     "zh-CN": "查看工业发展规划，研究零件制造",
+     "ja": "工業発展計画を開いて部品製造を研究する",
+     "ko": "공업 발전 계획을 확인하고 부품 제작을 연구하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m9_6d1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m9_6d1_001",
+         "speaker": {
+          "en": "Fiona the Comms Officer",
+          "zh-TW": "聯絡員菲奧娜",
+          "zh-CN": "联络员菲奥娜",
+          "ja": "連絡員フィオナ",
+          "ko": "연락원 피오나"
+         },
+         "text": {
+          "en": "The core component of the drill requires Amethyst Parts. Let's make some with the Fitting Unit.",
+          "zh-TW": "鑽探器的核心部分需要紫晶零件，用配件機製造一些吧。",
+          "zh-CN": "钻探器的核心部分需要紫晶零件，用配件机制造一些吧。",
+          "ja": "ドリルマシンのコア部分には紫晶部品が必要だよ。組立機で少し作っておこう。",
+          "ko": "드릴의 핵심 부분에는 자수정 부품이 사용돼요. 부품 가공기로 몇 개 만들어 볼까요?"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m9_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Use the Fitting Unit to produce Amethyst Parts and put them in the Backpack",
+     "zh-TW": "使用配件機生產紫晶零件並放入背包",
+     "zh-CN": "使用配件机生产紫晶零件并放入背包",
+     "ja": "組立機で紫晶部品を製造して道具箱に入れる",
+     "ko": "부품 가공기를 사용하여 자수정 부품을 생산하고 가방에 보관하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m9_7d1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m9_7d1_001",
+         "speaker": {
+          "en": "Fiona the Comms Officer",
+          "zh-TW": "聯絡員菲奧娜",
+          "zh-CN": "联络员菲奥娜",
+          "ja": "連絡員フィオナ",
+          "ko": "연락원 피오나"
+         },
+         "text": {
+          "en": "Give the Amethyst Parts to Andre, and we'll just wait for them to finish the work.",
+          "zh-TW": "把紫晶零件交給安德烈他們，我們等著完工就好啦。",
+          "zh-CN": "把紫晶零件交给安德烈他们，咱们等着完工就行。",
+          "ja": "紫晶部品をアンドレイさんたちに渡したら、あとは製造が終わるのを待つだけでいいんだよ。",
+          "ko": "안드레 씨에게 자수정 부품을 전달하고 드릴이 완성될 때까지 기다리기만 하면 돼요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m9_q#21",
+    "e1m9_q#28",
+    "e1m9_q#29",
+    "e1m9_q#Deco_startDigWork"
+   ],
+   "objectives": [
+    {
+     "en": "Give Andre the completed parts",
+     "zh-TW": "向安德烈提交生產的零件",
+     "zh-CN": "向安德烈提交生产的零件",
+     "ja": "アンドレイに製造した部品を渡す",
+     "ko": "안드레에게 생산된 부품을 제출하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e1m9_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m9_1_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Endmin, Supervisor Perlica! What happened at the Valley Fort? We just heard something...",
+        "zh-TW": "管理員，佩麗卡監督，谷地要塞的情況怎麼樣？剛才的動靜是……",
+        "zh-CN": "管理员，佩丽卡监督，谷地要塞的情况怎么样？刚才的动静是……",
+        "ja": "管理人、ペリカ監察官。谷地要塞の状況はどうだ？　さっきの音は……",
+        "ko": "관리자, 펠리카 감독관, 협곡 요새의 상황은 어때? 아까 그 소리는..."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The chief of the Bonekrushers was at the Valley Fort. She blew up the bridge before she left. We were right behind her, but it was too late.",
+        "zh-TW": "碾骨氏族的首領就在谷地要塞。她臨走前破壞了大橋，我們晚到一步。",
+        "zh-CN": "碾骨氏族的首领就在谷地要塞。她临走前破坏了大桥，我们晚到一步。",
+        "ja": "ボーンクラッシャーのリーダーがいました。逃げるときに橋を壊されてしまって……",
+        "ko": "본 크러셔 집단의 리더가 협곡 요새에 있어요, 저희가 도착하기 전에 다리를 파괴해 버렸고요."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1_003",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "That road is our shortest way to support the Power Plateau. Air support would be difficult as our flying vehicles would be affected by the Ankhors... These people have made their goals quite clear.",
+        "zh-TW": "那條路是我們支援供能高地的最短路線。現在空中運具受錨點干擾，難以提供支援……這些人的意圖很明顯。",
+        "zh-CN": "那条路是我们支援供能高地的最短路线。现在空中载具受锚点干扰，难以提供支援……这些人的意图很明显。",
+        "ja": "そこは、エネルギー高地への支援に使う最短ルートです。アンカーの影響で空路は使えませんから……ランドブレーカーの狙いは明白です。",
+        "ko": "그쪽 길은 저희가 에너지 공급 고지에 지원을 보낼 때 사용하는 가장 빠른 길이에요. 지금은 공중 운송 장비도 앵커의 교란 때문에 투입이 어려운 상황이고요... 분명히 의도한 부분이겠죠."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m9_1_1_001",
+         "text": {
+          "en": "Fortunately, Wulfgard is after them as we speak.",
+          "zh-TW": "還好狼衛追上去了。",
+          "zh-CN": "还好狼卫追上去了。",
+          "ja": "ウルフガードが追いかけてくれている。",
+          "ko": "울프가드가 쫓아가서 다행이네요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m9_1_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I hope he can stay safe and keep us updated on the landbreakers' movements... Director Qin, is there any other way to reach the Power Plateau?",
+        "zh-TW": "希望狼衛能及時回報裂地者的動向……秦工程師，我們還有其他道路能夠通往供能高地嗎？",
+        "zh-CN": "希望狼卫能及时回报裂地者的动向……秦工程师，我们还有其他道路能够通往供能高地吗？",
+        "ja": "足取りがつかめると良いですが……シン主任、エネルギー高地へのルートは他にもある？",
+        "ko": "울프가드가 랜드브레이커의 움직임을 빨리 파악해서 알려주길 바라야지... 진 선생님, 에너지 공급 고지로 갈 수 있는 다른 길은 없나요?"
+       }
+      },
+      {
+       "key": "dlg_e1m9_1_007",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "We can reach the Power Plateau by going through the Originium Science Park... But that is the longer route, and...",
+        "zh-TW": "我們還可以穿越源石研究園前往供能高地，但那條路更花時間，而且……",
+        "zh-CN": "我们还可以穿越源石研究园前往供能高地，但那条路更花时间，而且……",
+        "ja": "源石研究パークを通る道もありますが、かなり時間がかかります。それに……",
+        "ko": "오리지늄 연구 구역을 통하면 에너지 공급 고지로 갈 수 있어요. 하지만, 이 길은 시간이 많이 걸리거든요."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1_008",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "The Ankhorfall triggered a huge landslide. Cleaning it up will be difficult. Andre, report — what's the situation in the field?",
+        "zh-TW": "錨點墜落時引起了大片區域的坍方，清理工作難度很大。安德烈，現場的情況怎麼樣？",
+        "zh-CN": "锚点坠落时引起了大片区域的塌方，清障工作难度很大。安德烈，现场的情况怎么样？",
+        "ja": "アンカーが落下してから各地で崩落が起き、撤去作業は難航しそうでして――アンドレイ、現場の状況は？",
+        "ko": "게다가 앵커가 추락하면서 주변 지반이 많이 무너져 내렸어요. 잔해들을 치워야 하는데, 그 작업 난도가 상당히 높고요. 안드레, 현장 상황은 어때?"
+       }
+      },
+      {
+       "key": "dlg_e1m9_1_009",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "It's bad. The road is completely blocked by a significant buildup of rocks and rubble. Our surveyors just sent us the details. Take a look!",
+        "zh-TW": "路全被山石擋住了，還真的有點棘手。我讓勘測員把詳細情況發出來，你們先看看！",
+        "zh-CN": "路全被山石挡住了，还真有点棘手。我让勘测员把详细情况发出来，你们先看看！",
+        "ja": "道は岩に塞がれてて、ちょっと面倒なことになってたよ。調査員に詳細を送ってもらったから、見てみてくれ。",
+        "ko": "길 전체가 바위로 막혀 있어서 꽤 까다로운 상황이야... 내가 측량사한테 자세한 내용을 보내라고 해놨으니까, 먼저 확인해 봐도 좋아!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e1m9_1d7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m9_1d7_001",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Supervisor Perlica, we are currently occupied with the Hub Base recovery. Organizing the landslide-clearing team may take a while.",
+        "zh-TW": "佩麗卡監督，基地的恢復工作還很繁重，恐怕組織清理大隊要多花一些時間。",
+        "zh-CN": "佩丽卡监督，基地的恢复工作还很繁重，恐怕组织清障大队要多花一些时间。",
+        "ja": "ペリカ監察官、基地の復旧作業が終わりそうになく……撤去作業チームを作るには、もう少しお時間をいただきそうです。",
+        "ko": "펠리카 감독관님, 기지의 복구 작업이 아직 많이 밀려 있어서 제거팀을 꾸리는 건 조금 더 시간이 필요할 것 같아요."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Traces at the scene match the patterns. But how did Nefarith...?",
+        "zh-TW": "——現場的跡象符合特徵，但聶菲斯為什麼……",
+        "zh-CN": "——现场的迹象符合特征，但聂菲斯为什么……",
+        "ja": "――現場の状況的にも、特徴と合致していた……でも、ネファリスはなぜ……",
+        "ko": "현장의 흔적이 특징이랑 일치하고 있어... 근데 그렇다면 네파리스는 왜..."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_003",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Uh, Supervisor Perlica?",
+        "zh-TW": "佩麗卡監督？",
+        "zh-CN": "佩丽卡监督？",
+        "ja": "ペリカ監察官……？",
+        "ko": "펠리카 감독관님?"
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Oh ... apologies. I was a little distracted. Please, make haste with the preparations. The true objectives of our opponents must be identified quickly.",
+        "zh-TW": "……啊，不好意思，我分心了。請務必儘快準備，我們得快點查清他們的目的。",
+        "zh-CN": "……啊，不好意思，我分神了。请务必尽快准备，我们得快点查清他们的目的。",
+        "ja": "……えっと、ごめんなさい。少し考え事をしていて……まずは、急いで準備を進めましょう。早くランドブレーカーの目的を突き止めなければ。",
+        "ko": "...아, 죄송해요. 잠깐 딴생각을 좀 했어요. 최대한 빨리 준비를 부탁드릴게요. 늦기 전에 그자들의 목적을 알아내야 해요."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_005",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "I understand. These Landbreakers are far beyond ordinary bandits.",
+        "zh-TW": "我明白。這些裂地者不同尋常。",
+        "zh-CN": "我明白。这些裂地者不同寻常。",
+        "ja": "そうですね。今回のランドブレーカーの動きは不審な点が多いですから……",
+        "ko": "알겠어요. 이 랜드브레이커들, 뭔가 예사롭지 않아요."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Director Qin, have we ever detected any individual in Valley IV who is ... capable of manipulating the Æther directly?",
+        "zh-TW": "秦工程師，四號谷地過去有觀測到任何……能夠直接操縱超域現象的人類嗎？",
+        "zh-CN": "秦工程师，四号谷地过去有观测到任何……能够直接操纵超域现象的人类吗？",
+        "ja": "シン主任。これまでに四号谷地で超域現象を――直接操れる人間がいるという話を聞いたことがある？",
+        "ko": "진 선생님, 과거 4번 협곡에서 사람이 초자연 현상을 직접적으로 조작하는... 그런 게 관측된 적이 있나요?"
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_007",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "What?",
+        "zh-TW": "什麼？",
+        "zh-CN": "什么？",
+        "ja": "え？",
+        "ko": "네?"
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_008",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "No, such abilities are not possible. The Æther is simply too dangerous. Our attempts to study the Æther are severely hampered by its lethality. No human individual can make direct contact with the Æther safely...",
+        "zh-TW": "不，當然不可能。由於超域的危險性，相關研究一直受到嚴重阻礙，人類根本不可能直接安然無恙地接觸超域……",
+        "zh-CN": "不，当然不可能。由于超域的危险性，相关研究一直受到严重阻碍，人类根本不可能直接安然无恙地接触超域……",
+        "ja": "それは……ありえません。超域は非常に危険性が高いですから、研究でさえ思うように進んでいません。超域に触れて無傷でいられる人間など……それは、不可能です。",
+        "ko": "아뇨, 없어요. 그런 건 있을 수 없는 일이니까요. 초자연은 그 위험성 때문에 관련 연구조차 진행이 더딘 상황이에요. 초자연에 직접적으로 노출된 인간이 멀쩡하게 살아있을 수는 없어요..."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_009",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "After all, the Æther is the \"side opposing the origins of life\"... right?",
+        "zh-TW": "畢竟，超域是「生命誕生的反面」……不是嗎？",
+        "zh-CN": "毕竟，超域是“生命诞生的反面”……不是吗？",
+        "ja": "そもそも、超域とは「生命の誕生とは対極にある」もの……ご存知とは思いますが。",
+        "ko": "결국, 초자연이란 '생명의 탄생과는 정반대의 위치에 있는 것'이니까요... 그렇죠?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m9_1d7_1_001",
+         "text": {
+          "en": "The \"side opposing the origins of life\"...",
+          "zh-TW": "「生命誕生的反面」……",
+          "zh-CN": "“生命诞生的反面”……",
+          "ja": "「生命の誕生と対極にあるもの」……",
+          "ko": "'생명의 탄생과는 정반대의 위치에 있는 것'..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m9_1d7_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Yes, but we're all familiar with the textbook footnote on this quote. The Terrans did not have a full understanding of the secrets held by this planet.",
+        "zh-TW": "我們都知道課本上對這句話的備註。泰拉人還沒有完全解明這顆星球上的所有奧秘。",
+        "zh-CN": "我们都知道课本上对这句话的批注。泰拉人还没有完全解明这颗星球上的所有奥秘。",
+        "ja": "教科書にも載っている、皆が知っている言葉です……けれど、テラの人間はこの星のすべてを理解していたわけではありません。",
+        "ko": "우리 모두 교과서에 실린 이 문장의 해설에 대해 잘 알고 있죠. '테라인들은 아직 이 행성의 모든 비밀을 완전히 밝혀내지 못했다'라는 말을요."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_011",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "...That's true. In any case, there are plenty of matters on our hands that we must deal with.",
+        "zh-TW": "……好吧。總之，我們還有很多眼前的事要關注。",
+        "zh-CN": "……好吧。总之，我们还有很多眼前的事要关注。",
+        "ja": "……ええ。しかし、今はまず、目の前の問題に集中するべきでしょう。",
+        "ko": "...맞아요. 어쨌든, 지금 저희가 해야 할 일들이 많아요."
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Okay, is there anything we can do to help?",
+        "zh-TW": "有什麼我們能幫得上忙的嗎？",
+        "zh-CN": "有什么我们能帮上忙的吗？",
+        "ja": "私たちにできることはある？",
+        "ko": "혹시 저희가 도울만한 일이 있을까요?"
+       }
+      },
+      {
+       "key": "dlg_e1m9_1d7_013",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Yeah... Please help Andre at the Core AIC Area. We'll be preparing our supplies at that place.",
+        "zh-TW": "請到集成核心區域幫助安德烈吧，我們直接在那裡準備物資。",
+        "zh-CN": "请到集成核心区域帮助安德烈吧，我们直接在那里准备物资。",
+        "ja": "集成工業エリアでアンドレイの手伝いをお願いできますか。私も物資の準備をしに、そちらに向かいます。",
+        "ko": "통합 핵심 구역으로 가서 안드레를 도와주세요, 거기서 바로 물자를 준비하죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m9_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m9_2_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "According to our grand development strategy, this AIC sector is still in its infancy.",
+        "zh-TW": "按照規劃藍圖，這個集成工業系統區域目前還處於早期建設階段。",
+        "zh-CN": "按照规划蓝图，这个集成工业系统片区目前还处于早期建设阶段。",
+        "ja": "計画の構想を見ると、今の集成工業システムはまだ全然、初期段階なんだ。",
+        "ko": "계획 도면을 보면 이 통합 공업 시스템 구역은 현재 초기 건설 단계야."
+       }
+      },
+      {
+       "key": "dlg_e1m9_2_002",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Usually, production lines can't be built overnight. But technological advancements we made in Valley IV can now speed things up. Well, things can be faster at this place, at least. The other sites might not have our more conducive environment.",
+        "zh-TW": "正常來說，搭建工業生產線不是一朝一夕的事。我們在四號谷地做了許多技術積累，所以可以很快發展起來。不過，由於環境不同，其他地方可能沒有這樣的速度。",
+        "zh-CN": "正常来说，搭建工业流水线不是一朝一夕的事。我们在四号谷地做了许多技术积累，所以可以很快发展起来。不过，由于环境不同，其他地方可能没有这样的速度。",
+        "ja": "本来、工業の生産ラインを作り上げることは一朝一夕でできるもんじゃあない。だけど、おれたちは四号谷地で技術を積み重ねてきた。だから、このスピードで開発を進められているが……他の場所で、環境も違えばそう簡単にはいかないだろうな。",
+        "ko": "보통 공업 생산 라인을 구축하는 것은 하루아침에 끝낼 수 있는 일이 아니야. 우리가 4번 협곡에서 많은 기술 축적을 이뤘기 때문에 빠르게 발전할 수 있었던 거지. 하지만 환경 때문에 다른 지역에서는 이런 속도를 기대하기 어려울 수도 있어."
+       }
+      },
+      {
+       "key": "dlg_e1m9_2_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We'll also need plenty of electricity and power to manufacture large machinery and equipment...",
+        "zh-TW": "除此之外，想要生產大型設備還需要準備不少能源……",
+        "zh-CN": "除此之外，想要生产大型设备还需要准备不少能源……",
+        "ja": "それに、大型の設備を作るためには、多くのエネルギーが必要になる……",
+        "ko": "게다가 대형 설비를 생산하려면 상당한 에너지가 필요하니까요..."
+       }
+      },
+      {
+       "key": "dlg_e1m9_2_004",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "The landslide-clearing crew will be assigned a multi-purpose drill. This big boy will need plenty of Originium Ore as fuel.",
+        "zh-TW": "清理車隊會配備多功能鑽探器，那些大傢伙需要消耗大量源礦燃料。",
+        "zh-CN": "清障车队会配置多功能钻探器，那些大家伙需要消耗大量源矿燃料。",
+        "ja": "撤去作業には多機能ドリルマシンを搭載した車両を使うんだが、動かすためには大量の源石鉱物が必要なんだ。",
+        "ko": "장애물 제거용 차량에는 다용도 드릴을 장착할 거야, 근데 이 녀석들이 오리지늄 광물을 무지하게 먹거든."
+       }
+      },
+      {
+       "key": "dlg_e1m9_2_005",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "We must boost our mineral mining efficiency. To do that, we should first research the right tech upgrades in our AIC Factory Plan.",
+        "zh-TW": "我們必須提高採集礦物的效率。要先在工業發展規劃中升級相關的工業技術。",
+        "zh-CN": "我们必须提高采集矿物的效率。要先在工业发展规划中升级相关的工业技术。",
+        "ja": "まずは、鉱物を採掘する効率を上げる必要があるな。そのためには、工業発展計画で関連する工業技術のレベルを上げないと……",
+        "ko": "반드시 광물 채집 효율을 높여야 해. 먼저 공업 발전 계획에서 관련된 공업 기술을 업그레이드해 보자고."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m9_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m9_3_001",
+       "speaker": {
+        "en": "Pocus",
+        "zh-TW": "波可絲",
+        "zh-CN": "波可丝",
+        "ja": "ポーカス",
+        "ko": "포커스"
+       },
+       "text": {
+        "en": "Greetings, Endministrator!",
+        "zh-TW": "你好，管理員！",
+        "zh-CN": "你好，管理员！",
+        "ja": "管理人、お疲れ様です！",
+        "ko": "안녕하세요, 관리자님!"
+       }
+      },
+      {
+       "key": "dlg_e1m9_3_005",
+       "speaker": {
+        "en": "Pocus",
+        "zh-TW": "波可絲",
+        "zh-CN": "波可丝",
+        "ja": "ポーカス",
+        "ko": "포커스"
+       },
+       "text": {
+        "en": "Let me introduce myself. I am technician Pocus from the Endfield Engineering Division. I'm also a technical ops for the AIC!",
+        "zh-TW": "容我自我介紹一下，我是工程中心外派技術人員波可絲，也是集成工業系統的維運人員！",
+        "zh-CN": "容我自我介绍一下，我是工程中心外派技术员波可丝，也是集成工业系统的运维人员！",
+        "ja": "自己紹介します。私はエンジニア部から派遣された技術員、ポーカスです。集成工業システムの運用担当でもあります。",
+        "ko": "제 소개를 하면요, 저는 공학 센터에서 파견된 기술원 포커스라고 하고, 통합 공업 시스템의 운영 담당자예요!"
+       }
+      },
+      {
+       "key": "dlg_e1m9_3_007",
+       "speaker": {
+        "en": "Pocus",
+        "zh-TW": "波可絲",
+        "zh-CN": "波可丝",
+        "ja": "ポーカス",
+        "ko": "포커스"
+       },
+       "text": {
+        "en": "As you can see, I've deployed plenty of Protocol Dataloggers in this area. Once enough data has been gathered, they'll behave like this — it's a special signal to retrieve the data.",
+        "zh-TW": "如你所見，我在附近部署了很多協議採錄樁。就緒之後，它們會像現在這樣提醒大家進行回收。",
+        "zh-CN": "如你所见，我在附近部署了很多协议采录桩。就绪之后，它们会像现在这样提醒大家进行回收。",
+        "ja": "ご覧の通り、この付近に協約測定装置をたくさん設置しておきました。準備が整うと、今のように回収のタイミングを教えてくれます。",
+        "ko": "보고 계신 것처럼 제가 이 주변에 프로토콜 데이터 수집기를 미리 배치해 뒀어요. 데이터가 어느 정도 저장되면 지금처럼 회수 알림이 발송될 거예요."
+       }
+      },
+      {
+       "key": "dlg_e1m9_3_008",
+       "speaker": {
+        "en": "Pocus",
+        "zh-TW": "波可絲",
+        "zh-CN": "波可丝",
+        "ja": "ポーカス",
+        "ko": "포커스"
+       },
+       "text": {
+        "en": "This particular datalogger is ready for interaction and retrieval. Go ahead and try it out. In more complex environments, a single datalogger might generate multiple AIC Index points at once.",
+        "zh-TW": "這台已經可以進行回收了，請試試看吧。在一些更複雜的環境裡，它還可能一口氣生成好幾個工業點數呢。",
+        "zh-CN": "这台已经可以对接回收了，请试试看吧。在一些更复杂的环境里，它还可能一口气生成好几个工业点数呢。",
+        "ja": "これはもう回収できるみたいですね。試してみてください。もし、周辺の環境が厳しい場合は、一気に複数の工業ポイントが貰えるときもあるんですよ。",
+        "ko": "이제 여기서 회수하실 수 있어요. 한번 직접 해보시겠어요? 좀 더 복잡한 환경에서는 한 번에 꽤 많은 공업 포인트를 획득할 수도 있어요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m9_7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "branch": [
+        [
+         {
+          "key": "dlg_e1m9_7_001",
+          "speaker": {
+           "en": "Andre",
+           "zh-TW": "安德烈",
+           "zh-CN": "安德烈",
+           "ja": "アンドレイ",
+           "ko": "안드레"
+          },
+          "text": {
+           "en": "Endmin, how are we doing with the upgrade parts?",
+           "zh-TW": "管理員，我們的升級零件怎麼樣啦？",
+           "zh-CN": "管理员，咱们的升级零件怎么样啦？",
+           "ja": "管理人、改造用の部品はできたか？",
+           "ko": "관리자, 우리 업그레이드용 부품은 준비됐어?"
+          }
+         },
+         {
+          "option": [
+           {
+            "key": "option_dlg_e1m9_7_1_001",
+            "text": {
+             "en": "Here they are.",
+             "zh-TW": "提交零件",
+             "zh-CN": "提交零件",
+             "ja": "部品を渡す",
+             "ko": "부품 제출하기."
+            },
+            "lines": [
+             {
+              "branch": [
+               [
+                {
+                 "key": "dlg_e1m9_7_002",
+                 "speaker": {
+                  "en": "Andre",
+                  "zh-TW": "安德烈",
+                  "zh-CN": "安德烈",
+                  "ja": "アンドレイ",
+                  "ko": "안드레"
+                 },
+                 "text": {
+                  "en": "This is it! Wonderful!",
+                  "zh-TW": "就是它！太好了！",
+                  "zh-CN": "就是它！太好啦！",
+                  "ja": "これでいい！　よかった！",
+                  "ko": "바로 이거야! 정말 잘 됐어!"
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_003",
+                 "speaker": {
+                  "en": "Vannikov",
+                  "zh-TW": "萬尼科夫",
+                  "zh-CN": "万尼科夫",
+                  "ja": "ヴァンニコフ",
+                  "ko": "반니코프"
+                 },
+                 "text": {
+                  "en": "Reverse gear. Check. Stabilizing outriggers. Check. Initiating signal testing... All good!",
+                  "zh-TW": "倒車，固定限位器，準備訊號測試……好！",
+                  "zh-CN": "倒车，固定限位器，准备信号测试……好！",
+                  "ja": "バックオーライ、ストッパー確認、信号テスト用意……よし！",
+                  "ko": "후진하고, 고정 장치 연결해서... 신호 테스트까지... 좋습니다!"
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_004",
+                 "speaker": {
+                  "en": "Vannikov",
+                  "zh-TW": "萬尼科夫",
+                  "zh-CN": "万尼科夫",
+                  "ja": "ヴァンニコフ",
+                  "ko": "반니코프"
+                 },
+                 "text": {
+                  "en": "Construction vehicle upgrades are complete. All the moving parts are in place — This efficiency is miraculous! It's like a dream!",
+                  "zh-TW": "工程車輛升級完畢，能動的全在這了——效率高得簡直像做夢！",
+                  "zh-CN": "工程车辆升级完毕，能动的全在这儿了——效率高得简直像做梦！",
+                  "ja": "工事用車両の改造は完璧だな。動かせるやつは全部ここに揃ってる……こんなに早くできるなんて、夢みたいだ！",
+                  "ko": "공학 차량 업그레이드 모두 완료됐습니다. 할 수 있는 건 다 했어요. 효율이 정말 좋아졌을 겁니다!"
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_005",
+                 "speaker": {
+                  "en": "Andre",
+                  "zh-TW": "安德烈",
+                  "zh-CN": "安德烈",
+                  "ja": "アンドレイ",
+                  "ko": "안드레"
+                 },
+                 "text": {
+                  "en": "A dream that's coming true! The AIC Factory is working far better than I expected. We gotta expand our mass production plans...",
+                  "zh-TW": "不遠了，不遠了。集成工業系統的運作狀況比想像中還好，我們應該把量產計劃再擴大一些……",
+                  "zh-CN": "不远了，不远了。集成工业系统的运作状况比想象中还好，我们应该把量产计划再扩大一些……",
+                  "ja": "あと、もうちょっと……集成工業システムの稼働は想像してたよりずっと順調だ！　量産の計画、もっと広げても大丈夫かも……",
+                  "ko": "좋아, 이제 진짜 얼마 안 남았구먼. 통합 공업 시스템의 작동 상태가 예상보다 훨씬 좋아. 이 정도라면 양산 계획을 좀 더 확대해도 되지 않으려나..."
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_006",
+                 "speaker": {
+                  "en": "Qin Jiangchi",
+                  "zh-TW": "秦茳尺",
+                  "zh-CN": "秦茳尺",
+                  "ja": "シン・ジャンチー",
+                  "ko": "진강척"
+                 },
+                 "text": {
+                  "en": "And make sure you give me the new budget as soon as you have it.",
+                  "zh-TW": "你最好也在第一時間把更新後的預算方案提交給我。",
+                  "zh-CN": "你最好也在第一时间把更新后的预算方案提交给我。",
+                  "ja": "予算案を更新するなら、早めに提出するように。",
+                  "ko": "확대할 거면 수정 예산안은 최대한 빨리 나한테 제출하는 거 잊지 말라고."
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_007",
+                 "speaker": {
+                  "en": "Perlica",
+                  "zh-TW": "佩麗卡",
+                  "zh-CN": "佩丽卡",
+                  "ja": "ペリカ",
+                  "ko": "펠리카"
+                 },
+                 "text": {
+                  "en": "Endfield has constructed many large industrial machines, but this is our first time using the AIC to build one on the fly.",
+                  "zh-TW": "終末地製造過許多大型工業設備，但透過集成工業系統來「速成」，這還是第一次。",
+                  "zh-CN": "终末地制造过许多大型工业设备，但通过集成工业系统来“速成”，这还是头一回。",
+                  "ja": "エンドフィールドで大型の工業設備を製造したことは何度もあるけれど、集成工業システムを使って「スピードアップ」するのはこれが初めてね。",
+                  "ko": "엔드필드에서 다양한 대형 공업 설비를 많이 제작해 봤지만, 통합 공업 시스템을 통해 '속성'으로 만든 건 이번이 처음이네."
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_008",
+                 "speaker": {
+                  "en": "Perlica",
+                  "zh-TW": "佩麗卡",
+                  "zh-CN": "佩丽卡",
+                  "ja": "ペリカ",
+                  "ko": "펠리카"
+                 },
+                 "text": {
+                  "en": "This is a first step towards our grand vision... Endmin, just imagine how many lives we can improve with our construction capacity!",
+                  "zh-TW": "這是一個向著遠大願景前進的起點……管理員，想像一下，我們的建設將會改變多少人的生活！",
+                  "zh-CN": "这是一个向着远大愿景前进的起点……管理员，想象一下，我们的建设将会改变多少人的生活！",
+                  "ja": "これが、この先の大きな目標に向けた出発点になるはずです。管理人……考えてみてください。私たちの建設が、どれだけ多くの人の暮らしを変えていくかを。",
+                  "ko": "이건 미래를 향해 내딛는 첫걸음이 될 거야... 관리자, 상상해 봐. 우리가 만들어낸 것들이 얼마나 많은 사람들의 삶을 바꿔놓을 수 있을지 말이야!"
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_009",
+                 "speaker": {
+                  "en": "Qin Jiangchi",
+                  "zh-TW": "秦茳尺",
+                  "zh-CN": "秦茳尺",
+                  "ja": "シン・ジャンチー",
+                  "ko": "진강척"
+                 },
+                 "text": {
+                  "en": "Prep work seems to be going well. We finally have some good news for a change.",
+                  "zh-TW": "看來準備工作相當順利，總算能聽見點好消息了。",
+                  "zh-CN": "看来准备工作相当顺利，总算能听见点好消息了。",
+                  "ja": "順調に進んでいるようですね。良い知らせを聞くことができて、何よりです。",
+                  "ko": "준비 작업이 꽤 순조롭게 진행되고 있는 것 같네요. 간만에 들은 좋은 소식이에요."
+                 }
+                },
+                {
+                 "option": [
+                  {
+                   "key": "option_dlg_e1m9_7_2_001",
+                   "text": {
+                    "en": "That means you got some bad news for us.",
+                    "zh-TW": "那就是有壞消息囉？",
+                    "zh-CN": "那就是有坏消息咯？",
+                    "ja": "つまり、悪い知らせもあるってこと？",
+                    "ko": "그럼... 나쁜 소식도 있다는 뜻인가요?"
+                   },
+                   "lines": []
+                  },
+                  {
+                   "key": "option_dlg_e1m9_7_2_002",
+                   "text": {
+                    "en": "Did something bad happen?",
+                    "zh-TW": "有什麼不順利的部分嗎？",
+                    "zh-CN": "有什么不顺利的部分吗？",
+                    "ja": "うまくいっていないことがある？",
+                    "ko": "혹시 잘 안 풀리고 있는 문제가 있나요?"
+                   },
+                   "lines": []
+                  }
+                 ]
+                },
+                {
+                 "key": "dlg_e1m9_7_010",
+                 "speaker": {
+                  "en": "Qin Jiangchi",
+                  "zh-TW": "秦茳尺",
+                  "zh-CN": "秦茳尺",
+                  "ja": "シン・ジャンチー",
+                  "ko": "진강척"
+                 },
+                 "text": {
+                  "en": "The Quarry suffered significant damage. We received multiple distress calls from the crews there.",
+                  "zh-TW": "採石場的受損情況比較嚴重，我們接收到了不少工人的求救訊號。",
+                  "zh-CN": "采石场的受损情况比较严重，我们接收到了不少工人的求救信号。",
+                  "ja": "採石場が甚大な被害を受けているようで……複数の作業員から救難信号が届いています。",
+                  "ko": "채석장의 피해가 심각해요. 도움 요청 신호를 보낸 작업자들이 생각보다 많은 상태고요."
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_011",
+                 "speaker": {
+                  "en": "Qin Jiangchi",
+                  "zh-TW": "秦茳尺",
+                  "zh-CN": "秦茳尺",
+                  "ja": "シン・ジャンチー",
+                  "ko": "진강척"
+                 },
+                 "text": {
+                  "en": "We've dispatched a rescue team but it was hastily prepared. They might not be able to cover all scenarios. I hope you can check the area if you have the time to spare, Endmin.",
+                  "zh-TW": "我們已經派遣了救援隊，不過當時出發得倉促，總會有顧慮不全的地方。如果您還有餘力的話，可以過去看看。",
+                  "zh-CN": "我们已经派遣了救援队，不过当时出发得仓促，总会有顾虑不全的地方。如果您还有余力的话，可以过去看看。",
+                  "ja": "救助隊は派遣しましたが、なにせ急ぎだったもので……手が回らない部分もあるでしょう。もしお時間があれば、様子を見に行っていただけると助かります。",
+                  "ko": "이미 구조대를 파견했지만, 출발이 급했던 만큼 준비가 잘 안 된 부분이 있을 거예요. 가능하시다면 현장으로 가서 한번 확인해 주시겠어요?"
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_012",
+                 "speaker": {
+                  "en": "Perlica",
+                  "zh-TW": "佩麗卡",
+                  "zh-CN": "佩丽卡",
+                  "ja": "ペリカ",
+                  "ko": "펠리카"
+                 },
+                 "text": {
+                  "en": "Um... Our preparations seem complete, but...",
+                  "zh-TW": "這樣的準備應該足夠了，但……",
+                  "zh-CN": "这样的准备应该足够了，但……",
+                  "ja": "これだけ準備しておけば、十分でしょう。でも……",
+                  "ko": "이 정도로 준비했으니 분명 괜찮을 거야, 하지만..."
+                 }
+                },
+                {
+                 "option": [
+                  {
+                   "key": "option_dlg_e1m9_7_3_001",
+                   "text": {
+                    "en": "What is it?",
+                    "zh-TW": "怎麼了？",
+                    "zh-CN": "怎么了？",
+                    "ja": "どうしたの？",
+                    "ko": "왜 그래?"
+                   },
+                   "lines": []
+                  }
+                 ]
+                },
+                {
+                 "key": "dlg_e1m9_7_013",
+                 "speaker": {
+                  "en": "Perlica",
+                  "zh-TW": "佩麗卡",
+                  "zh-CN": "佩丽卡",
+                  "ja": "ペリカ",
+                  "ko": "펠리카"
+                 },
+                 "text": {
+                  "en": "No, sorry. It was nothing.",
+                  "zh-TW": "不，抱歉，沒什麼。",
+                  "zh-CN": "不，抱歉，没什么。",
+                  "ja": "いえ、なんでもありません……",
+                  "ko": "아니야. 미안, 아무것도 아니야."
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_014",
+                 "speaker": {
+                  "en": "Andre",
+                  "zh-TW": "安德烈",
+                  "zh-CN": "安德烈",
+                  "ja": "アンドレイ",
+                  "ko": "안드레"
+                 },
+                 "text": {
+                  "en": "In any case, we should make sure all preparation work is carried out accordingly. Pocus and I are ready to help if you have questions about the AIC Factory.",
+                  "zh-TW": "總之，先把能做的工作都做好吧。遇到任何需要集成工業系統的地方，我和波可絲隨時都能幫忙。",
+                  "zh-CN": "总之，先把能做的工作都做好吧。遇到任何需要集成工业系统的地方，我和波可丝随时都能帮忙。",
+                  "ja": "とにかく今はまず、やれることをきっちりやっていこうじゃあないか。集成工業システムが必要なら、おれとポーカスがいつでも手を貸すよ。",
+                  "ko": "어쨌든, 지금 당장 우리가 할 수 있는 일부터 하자고. 통합 공업 시스템이 필요한 상황이 생길 때는 나랑 포커스가 언제든지 도와줄 테니까 말이야."
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_015",
+                 "speaker": {
+                  "en": "Pocus",
+                  "zh-TW": "波可絲",
+                  "zh-CN": "波可丝",
+                  "ja": "ポーカス",
+                  "ko": "포커스"
+                 },
+                 "text": {
+                  "en": "If you want to add more features to our AIC, you can use this Expansion Core. It will provide a more advanced factory development plan.",
+                  "zh-TW": "如果你們希望擴展集成工業系統的功能，也可以用上這個拓展核心，它能夠實現更複雜的工業發展規劃。",
+                  "zh-CN": "如果你们希望扩展集成工业系统的功能，也可以用上这个拓展核心，它能够实现更复杂的工业发展规划。",
+                  "ja": "工場の機能を拡張したいのなら、この「拡張核心」を使ってみると良いと思います。より複雑な工場計画を実現できるようになりますよ。",
+                  "ko": "만약 통합 공업 시스템을 확장하고 싶으시면, 이 확장 코어로 더 복잡한 공업 발전 계획을 세울 수 있어요."
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_016",
+                 "speaker": {
+                  "en": "Perlica",
+                  "zh-TW": "佩麗卡",
+                  "zh-CN": "佩丽卡",
+                  "ja": "ペリカ",
+                  "ko": "펠리카"
+                 },
+                 "text": {
+                  "en": "There are many things we can do — expand our AIC Factory, help crew mates in the other areas, and much more.",
+                  "zh-TW": "建設集成工業系統，幫助其他地方的工人，我們能做的事情還有很多。",
+                  "zh-CN": "建设集成工业系统，帮助其他地方的工人，我们能做的事情还有很多。",
+                  "ja": "集成工業システムを使って、各地の作業員の支援を行うこともできます。私たちに出来ることは、まだまだたくさんあります。",
+                  "ko": "통합 공업 시스템을 건설하고 다른 곳의 작업자를 도와주자, 우리가 할 수 있는 일은 아직 많으니까."
+                 }
+                },
+                {
+                 "key": "dlg_e1m9_7_017",
+                 "speaker": {
+                  "en": "Perlica",
+                  "zh-TW": "佩麗卡",
+                  "zh-CN": "佩丽卡",
+                  "ja": "ペリカ",
+                  "ko": "펠리카"
+                 },
+                 "text": {
+                  "en": "The decision is yours, Endministrator.",
+                  "zh-TW": "管理員，由你來做決定吧。",
+                  "zh-CN": "管理员，由你来做决定吧。",
+                  "ja": "判断は管理人に任せます。",
+                  "ko": "관리자, 결정은 너한테 맡길게."
+                 }
+                }
+               ],
+               [
+                {
+                 "key": "dlg_e1m9_7_018",
+                 "speaker": {
+                  "en": "Andre",
+                  "zh-TW": "安德烈",
+                  "zh-CN": "安德烈",
+                  "ja": "アンドレイ",
+                  "ko": "안드레"
+                 },
+                 "text": {
+                  "en": "No rush. Go ahead and do your thing.",
+                  "zh-TW": "不急，您先忙別的。",
+                  "zh-CN": "不急，您先忙别的。",
+                  "ja": "急がなくてもいいよ！　先に他のことをやっても大丈夫。",
+                  "ko": "천천히 해, 걱정하지 말고 우선 볼일 봐."
+                 }
+                }
+               ]
+              ]
+             }
+            ]
+           },
+           {
+            "key": "option_dlg_e1m9_7_1_002",
+            "text": {
+             "en": "I need to take care of something else.",
+             "zh-TW": "還有別的事。",
+             "zh-CN": "还有别的事。",
+             "ja": "他に少しやることがある。",
+             "ko": "잠깐만요, 아직 처리할 일이 남아 있어요."
+            },
+            "lines": [
+             {
+              "key": "dlg_e1m9_7_018",
+              "speaker": {
+               "en": "Andre",
+               "zh-TW": "安德烈",
+               "zh-CN": "安德烈",
+               "ja": "アンドレイ",
+               "ko": "안드레"
+              },
+              "text": {
+               "en": "No rush. Go ahead and do your thing.",
+               "zh-TW": "不急，您先忙別的。",
+               "zh-CN": "不急，您先忙别的。",
+               "ja": "急がなくてもいいよ！　先に他のことをやっても大丈夫。",
+               "ko": "천천히 해, 걱정하지 말고 우선 볼일 봐."
+              }
+             }
+            ]
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "key": "dlg_e1m9_7_003",
+          "speaker": {
+           "en": "Vannikov",
+           "zh-TW": "萬尼科夫",
+           "zh-CN": "万尼科夫",
+           "ja": "ヴァンニコフ",
+           "ko": "반니코프"
+          },
+          "text": {
+           "en": "Reverse gear. Check. Stabilizing outriggers. Check. Initiating signal testing... All good!",
+           "zh-TW": "倒車，固定限位器，準備訊號測試……好！",
+           "zh-CN": "倒车，固定限位器，准备信号测试……好！",
+           "ja": "バックオーライ、ストッパー確認、信号テスト用意……よし！",
+           "ko": "후진하고, 고정 장치 연결해서... 신호 테스트까지... 좋습니다!"
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_004",
+          "speaker": {
+           "en": "Vannikov",
+           "zh-TW": "萬尼科夫",
+           "zh-CN": "万尼科夫",
+           "ja": "ヴァンニコフ",
+           "ko": "반니코프"
+          },
+          "text": {
+           "en": "Construction vehicle upgrades are complete. All the moving parts are in place — This efficiency is miraculous! It's like a dream!",
+           "zh-TW": "工程車輛升級完畢，能動的全在這了——效率高得簡直像做夢！",
+           "zh-CN": "工程车辆升级完毕，能动的全在这儿了——效率高得简直像做梦！",
+           "ja": "工事用車両の改造は完璧だな。動かせるやつは全部ここに揃ってる……こんなに早くできるなんて、夢みたいだ！",
+           "ko": "공학 차량 업그레이드 모두 완료됐습니다. 할 수 있는 건 다 했어요. 효율이 정말 좋아졌을 겁니다!"
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_005",
+          "speaker": {
+           "en": "Andre",
+           "zh-TW": "安德烈",
+           "zh-CN": "安德烈",
+           "ja": "アンドレイ",
+           "ko": "안드레"
+          },
+          "text": {
+           "en": "A dream that's coming true! The AIC Factory is working far better than I expected. We gotta expand our mass production plans...",
+           "zh-TW": "不遠了，不遠了。集成工業系統的運作狀況比想像中還好，我們應該把量產計劃再擴大一些……",
+           "zh-CN": "不远了，不远了。集成工业系统的运作状况比想象中还好，我们应该把量产计划再扩大一些……",
+           "ja": "あと、もうちょっと……集成工業システムの稼働は想像してたよりずっと順調だ！　量産の計画、もっと広げても大丈夫かも……",
+           "ko": "좋아, 이제 진짜 얼마 안 남았구먼. 통합 공업 시스템의 작동 상태가 예상보다 훨씬 좋아. 이 정도라면 양산 계획을 좀 더 확대해도 되지 않으려나..."
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_006",
+          "speaker": {
+           "en": "Qin Jiangchi",
+           "zh-TW": "秦茳尺",
+           "zh-CN": "秦茳尺",
+           "ja": "シン・ジャンチー",
+           "ko": "진강척"
+          },
+          "text": {
+           "en": "And make sure you give me the new budget as soon as you have it.",
+           "zh-TW": "你最好也在第一時間把更新後的預算方案提交給我。",
+           "zh-CN": "你最好也在第一时间把更新后的预算方案提交给我。",
+           "ja": "予算案を更新するなら、早めに提出するように。",
+           "ko": "확대할 거면 수정 예산안은 최대한 빨리 나한테 제출하는 거 잊지 말라고."
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_007",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "Endfield has constructed many large industrial machines, but this is our first time using the AIC to build one on the fly.",
+           "zh-TW": "終末地製造過許多大型工業設備，但透過集成工業系統來「速成」，這還是第一次。",
+           "zh-CN": "终末地制造过许多大型工业设备，但通过集成工业系统来“速成”，这还是头一回。",
+           "ja": "エンドフィールドで大型の工業設備を製造したことは何度もあるけれど、集成工業システムを使って「スピードアップ」するのはこれが初めてね。",
+           "ko": "엔드필드에서 다양한 대형 공업 설비를 많이 제작해 봤지만, 통합 공업 시스템을 통해 '속성'으로 만든 건 이번이 처음이네."
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_008",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "This is a first step towards our grand vision... Endmin, just imagine how many lives we can improve with our construction capacity!",
+           "zh-TW": "這是一個向著遠大願景前進的起點……管理員，想像一下，我們的建設將會改變多少人的生活！",
+           "zh-CN": "这是一个向着远大愿景前进的起点……管理员，想象一下，我们的建设将会改变多少人的生活！",
+           "ja": "これが、この先の大きな目標に向けた出発点になるはずです。管理人……考えてみてください。私たちの建設が、どれだけ多くの人の暮らしを変えていくかを。",
+           "ko": "이건 미래를 향해 내딛는 첫걸음이 될 거야... 관리자, 상상해 봐. 우리가 만들어낸 것들이 얼마나 많은 사람들의 삶을 바꿔놓을 수 있을지 말이야!"
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_009",
+          "speaker": {
+           "en": "Qin Jiangchi",
+           "zh-TW": "秦茳尺",
+           "zh-CN": "秦茳尺",
+           "ja": "シン・ジャンチー",
+           "ko": "진강척"
+          },
+          "text": {
+           "en": "Prep work seems to be going well. We finally have some good news for a change.",
+           "zh-TW": "看來準備工作相當順利，總算能聽見點好消息了。",
+           "zh-CN": "看来准备工作相当顺利，总算能听见点好消息了。",
+           "ja": "順調に進んでいるようですね。良い知らせを聞くことができて、何よりです。",
+           "ko": "준비 작업이 꽤 순조롭게 진행되고 있는 것 같네요. 간만에 들은 좋은 소식이에요."
+          }
+         },
+         {
+          "option": [
+           {
+            "key": "option_dlg_e1m9_7_2_001",
+            "text": {
+             "en": "That means you got some bad news for us.",
+             "zh-TW": "那就是有壞消息囉？",
+             "zh-CN": "那就是有坏消息咯？",
+             "ja": "つまり、悪い知らせもあるってこと？",
+             "ko": "그럼... 나쁜 소식도 있다는 뜻인가요?"
+            },
+            "lines": []
+           },
+           {
+            "key": "option_dlg_e1m9_7_2_002",
+            "text": {
+             "en": "Did something bad happen?",
+             "zh-TW": "有什麼不順利的部分嗎？",
+             "zh-CN": "有什么不顺利的部分吗？",
+             "ja": "うまくいっていないことがある？",
+             "ko": "혹시 잘 안 풀리고 있는 문제가 있나요?"
+            },
+            "lines": []
+           }
+          ]
+         },
+         {
+          "key": "dlg_e1m9_7_010",
+          "speaker": {
+           "en": "Qin Jiangchi",
+           "zh-TW": "秦茳尺",
+           "zh-CN": "秦茳尺",
+           "ja": "シン・ジャンチー",
+           "ko": "진강척"
+          },
+          "text": {
+           "en": "The Quarry suffered significant damage. We received multiple distress calls from the crews there.",
+           "zh-TW": "採石場的受損情況比較嚴重，我們接收到了不少工人的求救訊號。",
+           "zh-CN": "采石场的受损情况比较严重，我们接收到了不少工人的求救信号。",
+           "ja": "採石場が甚大な被害を受けているようで……複数の作業員から救難信号が届いています。",
+           "ko": "채석장의 피해가 심각해요. 도움 요청 신호를 보낸 작업자들이 생각보다 많은 상태고요."
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_011",
+          "speaker": {
+           "en": "Qin Jiangchi",
+           "zh-TW": "秦茳尺",
+           "zh-CN": "秦茳尺",
+           "ja": "シン・ジャンチー",
+           "ko": "진강척"
+          },
+          "text": {
+           "en": "We've dispatched a rescue team but it was hastily prepared. They might not be able to cover all scenarios. I hope you can check the area if you have the time to spare, Endmin.",
+           "zh-TW": "我們已經派遣了救援隊，不過當時出發得倉促，總會有顧慮不全的地方。如果您還有餘力的話，可以過去看看。",
+           "zh-CN": "我们已经派遣了救援队，不过当时出发得仓促，总会有顾虑不全的地方。如果您还有余力的话，可以过去看看。",
+           "ja": "救助隊は派遣しましたが、なにせ急ぎだったもので……手が回らない部分もあるでしょう。もしお時間があれば、様子を見に行っていただけると助かります。",
+           "ko": "이미 구조대를 파견했지만, 출발이 급했던 만큼 준비가 잘 안 된 부분이 있을 거예요. 가능하시다면 현장으로 가서 한번 확인해 주시겠어요?"
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_012",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "Um... Our preparations seem complete, but...",
+           "zh-TW": "這樣的準備應該足夠了，但……",
+           "zh-CN": "这样的准备应该足够了，但……",
+           "ja": "これだけ準備しておけば、十分でしょう。でも……",
+           "ko": "이 정도로 준비했으니 분명 괜찮을 거야, 하지만..."
+          }
+         },
+         {
+          "option": [
+           {
+            "key": "option_dlg_e1m9_7_3_001",
+            "text": {
+             "en": "What is it?",
+             "zh-TW": "怎麼了？",
+             "zh-CN": "怎么了？",
+             "ja": "どうしたの？",
+             "ko": "왜 그래?"
+            },
+            "lines": []
+           }
+          ]
+         },
+         {
+          "key": "dlg_e1m9_7_013",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "No, sorry. It was nothing.",
+           "zh-TW": "不，抱歉，沒什麼。",
+           "zh-CN": "不，抱歉，没什么。",
+           "ja": "いえ、なんでもありません……",
+           "ko": "아니야. 미안, 아무것도 아니야."
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_014",
+          "speaker": {
+           "en": "Andre",
+           "zh-TW": "安德烈",
+           "zh-CN": "安德烈",
+           "ja": "アンドレイ",
+           "ko": "안드레"
+          },
+          "text": {
+           "en": "In any case, we should make sure all preparation work is carried out accordingly. Pocus and I are ready to help if you have questions about the AIC Factory.",
+           "zh-TW": "總之，先把能做的工作都做好吧。遇到任何需要集成工業系統的地方，我和波可絲隨時都能幫忙。",
+           "zh-CN": "总之，先把能做的工作都做好吧。遇到任何需要集成工业系统的地方，我和波可丝随时都能帮忙。",
+           "ja": "とにかく今はまず、やれることをきっちりやっていこうじゃあないか。集成工業システムが必要なら、おれとポーカスがいつでも手を貸すよ。",
+           "ko": "어쨌든, 지금 당장 우리가 할 수 있는 일부터 하자고. 통합 공업 시스템이 필요한 상황이 생길 때는 나랑 포커스가 언제든지 도와줄 테니까 말이야."
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_015",
+          "speaker": {
+           "en": "Pocus",
+           "zh-TW": "波可絲",
+           "zh-CN": "波可丝",
+           "ja": "ポーカス",
+           "ko": "포커스"
+          },
+          "text": {
+           "en": "If you want to add more features to our AIC, you can use this Expansion Core. It will provide a more advanced factory development plan.",
+           "zh-TW": "如果你們希望擴展集成工業系統的功能，也可以用上這個拓展核心，它能夠實現更複雜的工業發展規劃。",
+           "zh-CN": "如果你们希望扩展集成工业系统的功能，也可以用上这个拓展核心，它能够实现更复杂的工业发展规划。",
+           "ja": "工場の機能を拡張したいのなら、この「拡張核心」を使ってみると良いと思います。より複雑な工場計画を実現できるようになりますよ。",
+           "ko": "만약 통합 공업 시스템을 확장하고 싶으시면, 이 확장 코어로 더 복잡한 공업 발전 계획을 세울 수 있어요."
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_016",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "There are many things we can do — expand our AIC Factory, help crew mates in the other areas, and much more.",
+           "zh-TW": "建設集成工業系統，幫助其他地方的工人，我們能做的事情還有很多。",
+           "zh-CN": "建设集成工业系统，帮助其他地方的工人，我们能做的事情还有很多。",
+           "ja": "集成工業システムを使って、各地の作業員の支援を行うこともできます。私たちに出来ることは、まだまだたくさんあります。",
+           "ko": "통합 공업 시스템을 건설하고 다른 곳의 작업자를 도와주자, 우리가 할 수 있는 일은 아직 많으니까."
+          }
+         },
+         {
+          "key": "dlg_e1m9_7_017",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "The decision is yours, Endministrator.",
+           "zh-TW": "管理員，由你來做決定吧。",
+           "zh-CN": "管理员，由你来做决定吧。",
+           "ja": "判断は管理人に任せます。",
+           "ko": "관리자, 결정은 너한테 맡길게."
+          }
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m9_0d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m9_0d7_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "That little buddy over there is the Protocol Datalogger. It helps with technical verification.",
+        "zh-TW": "這個寶貝叫協議採錄樁，是我們部署的技術驗證工具。",
+        "zh-CN": "这个宝贝叫协议采录桩，是我们部署的技术验证工具。",
+        "ja": "この子は「協約測定装置」。技術検証用のツールだ。",
+        "ko": "이건 프로토콜 데이터 수집기야, 우리가 배치한 기술 검증 도구지."
+       }
+      },
+      {
+       "key": "radio_e1m9_0d7_002",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "It collects ambient data, and provides our AIC Factory with solutions tailored to local conditions.",
+        "zh-TW": "它能夠收集周邊環境數據，為集成工業系統提供符合本地條件的組合方案。",
+        "zh-CN": "它能够收集周边环境数据，为集成工业系统提供符合本地条件的组合方案。",
+        "ja": "周辺の環境データを集めて、それを元に条件に合った組み合わせを集成工業システムに提案してくれる優れモノなんだ。",
+        "ko": "주변 환경의 데이터를 수집해서 통합 공업 시스템에 해당 지역에 적합한 계획을 제공해 줄 수 있어."
+       }
+      },
+      {
+       "key": "radio_e1m9_0d7_003",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Relevant data can then be quantified and processed into our AIC Index. Give it a shot, Endmin.",
+        "zh-TW": "相關數據會被量化處理成便於管理的工業點數。來試試看吧，管理員。",
+        "zh-CN": "相关数据会被量化处理成便于管理的工业点数。来试试看吧，管理员。",
+        "ja": "集めたデータは、管理しやすいように工業ポイントに変換されるぞ。よし、早速試してみようじゃないか、管理人！",
+        "ko": "관련 데이터는 계량화되어 관리하기 쉬운 공업 포인트로 전환되지. 관리자, 한번 직접 해봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m9_2d1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m9_2d1_001",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "Hey guys, time to head to the PAC and make some gear! I'll show you the ropes.",
+        "zh-TW": "走吧，去協議核心，準備開始裝備製造！",
+        "zh-CN": "走吧，去协议核心，准备开始装备制造！",
+        "ja": "よし、協約核心のところに行こう。装備の製造準備を進めないと。",
+        "ko": "프로토콜 코어로 가서 장비를 제작해 보죠!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/TableCfg",
+  "mission": "https://github.com/rmxlinux/EndfieldData/blob/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/MissionRuntimeAsset/e1m9.json",
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/d847759f71d4549aba4727b3b0ac1a1ad0e37742/Json/LevelScriptData",
+  "trees": "https://github.com/555me/beyondGameData/tree/b25bfb5978b401ef002624d1d1188894e0fd7586/dialog/json/mission/e1m9",
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

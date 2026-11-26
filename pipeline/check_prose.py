@@ -78,6 +78,10 @@ def check(path):
     # Story pages show the game's own text (quotes, table rows, chat lines, file titles and
     # unlock conditions); only the sentences around it are ours.
     game_text = re.compile(r'^\s*(>|\||- |\*|### )') if re.match(r'story/(?!index)', rel) else None
+    # Mission pages show the game's own text too: the description (a quote), the numbered
+    # objectives, the step headings and the dialogue lines.
+    if re.match(r'missions/(?!index)', rel):
+        game_text = re.compile(r'^\s*(>|\||- |\*|#{3,4} |\d+\. )')
     # Operator pages and the gear page show the game's descriptions and the official
     # introduction as given: block quotes, and table cells holding one of those texts.
     quotes = page_texts(rel)

@@ -3,9 +3,10 @@
 // - derived: locales a script writes from another (Simplified Chinese from Traditional);
 //   their prose is the source locale's, converted, and is read there.
 // - skip(path, lang): text the page shows as the game gives it (pipeline/gametext.py,
-//   records/story/): descriptions, names and story lines are the game's, not the site's prose.
+//   records/story/, records/missions/): descriptions, names, objectives and story lines are the
+//   game's, not the site's prose.
 
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 
 const json = (rel) => JSON.parse(readFileSync(new URL(`../${rel}`, import.meta.url), 'utf8'));
 const lines = (texts, lang) => texts.flatMap((t) => (t?.[lang] || '').split('\n')).filter(Boolean);
@@ -36,6 +37,36 @@ export default {
 				texts.push(c.topic);
 				walk(c.lines);
 			}
+			return lines(texts, lang);
+		}
+		// The game's names of a chapter and a process, as the pages write them: number and name.
+		const placeOf = (rec) => {
+			const out = {};
+			for (const l of Object.keys(rec.name)) {
+				out[`c${l}`] = `${rec.chapter.num[l]} ${rec.chapter.name[l]}`;
+				out[`p${l}`] = `${rec.process.num[l]} ${rec.process.name[l]}`;
+			}
+			return [{ [lang]: out[`c${lang}`] }, { [lang]: out[`p${lang}`] }];
+		};
+		if (bare === 'missions/') {
+			const recs = readdirSync(new URL('../records/missions/', import.meta.url)).filter((f) => f.endsWith('.json')).map((f) => json(`records/missions/${f}`));
+			return lines(recs.flatMap((r) => [r.name, ...placeOf(r)]), lang);
+		}
+		const mission = /^missions\/([a-z0-9]+)\/$/.exec(bare);
+		if (mission && existsSync(new URL(`../records/missions/${mission[1]}.json`, import.meta.url))) {
+			const rec = json(`records/missions/${mission[1]}.json`);
+			const texts = [rec.name, rec.description, rec.chapter.name, rec.process.name, ...placeOf(rec), rec.prev?.name, rec.next?.name].filter(Boolean);
+			const walk = (items) =>
+				items.forEach((it) => {
+					if (it.option) it.option.forEach((o) => (texts.push(o.text, o.male || {}), walk(o.lines)));
+					else if (it.branch) it.branch.forEach(walk);
+					else texts.push(it.speaker, it.text, it.male || {});
+				});
+			for (const st of rec.steps) {
+				texts.push(...st.objectives);
+				for (const g of st.dialogues) g.items.forEach((d) => walk(d.lines));
+			}
+			for (const g of rec.other) g.items.forEach((d) => walk(d.lines));
 			return lines(texts, lang);
 		}
 		return [];
