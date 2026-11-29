@@ -7,7 +7,7 @@ import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 
 /** Page slugs in a folder of the English pages, without its index, in file-name order. */
 const slugsIn = (dir) =>
@@ -17,6 +17,8 @@ const slugsIn = (dir) =>
 		.sort();
 const operatorSlugs = slugsIn('operators');
 const storySlugs = new Set(slugsIn('story'));
+// The operator guide pages of the community section, in the operator list's order (pipeline/build_community.py writes it).
+const guideSlugs = JSON.parse(readFileSync(new URL('./src/community-guides.json', import.meta.url), 'utf-8'));
 
 export default defineConfig({
 	site: ORIGIN,
@@ -72,6 +74,11 @@ export default defineConfig({
 					label: 'AIC',
 					translations: { 'zh-TW': '集成工業', 'zh-CN': '集成工业', ja: '集成工業', ko: '통합 공업' },
 					items: [{ slug: 'aic' }, { slug: 'aic/power' }, { slug: 'aic/production' }, { slug: 'aic/recipes' }, { slug: 'aic/regional-development' }, { slug: 'aic/arrays' }],
+				},
+				{
+					label: 'Community guides',
+					translations: { 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
+					items: [{ slug: 'community' }, ...guideSlugs.map((s) => ({ slug: `community/${s}` }))],
 				},
 			],
 			customCss: ['@fontsource-variable/lexend', './src/styles/endfield.css'],

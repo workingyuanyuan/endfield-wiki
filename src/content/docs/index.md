@@ -39,6 +39,7 @@ sources:
 | [Systems](/systems/) | Headhunting rates and pity, Arsenal and Essences, servers and time, platforms, combat mechanics and the damage formula, operator progression, weapons and their recommended operators, gear sets, enemy resistances, the Dijiang base, names in three scripts |
 | [AIC](/aic/) | Power, production and logistics, recipes, Regional Development, arrays and Exclusion Zone Rebuilding |
 | [Versions](/versions/) | Every version: number, title, update date, new operators and content, banners |
+| [Community guides](/community/) | Bilibili creators' advice by operator: potentials, weapons and gear, teams and rotations |
 
 ## Versions
 

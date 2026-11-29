@@ -21,9 +21,10 @@
 //  9. The 404 page links each language's home page and page list.
 // 10. robots.txt names the sitemap and carries a Content-Signal line.
 // 11. The header links the first page of each sidebar section (versions, operators,
-//     systems, AIC); the page notes link the Markdown twin, llms.txt and index.json; no text in <main>
+//     systems, AIC, community guides); the page notes link the Markdown twin, llms.txt and index.json; no text in <main>
 //     is about the site or the page; the body does not open with a paragraph after the
-//     answer line; every footnote links a listed source (scripts/check-page-text.mjs).
+//     answer line; every footnote links a listed source; under community/ every judgment names
+//     its source (scripts/check-page-text.mjs).
 // 12. Story pages show every line of records/story/ unchanged.
 // 13. Operator pages and the gear page show every line of the game's descriptions unchanged.
 // 14. Prose ledger: every unit of the site's own prose has been read against
@@ -40,13 +41,13 @@ import { SITE, LOCALES, LLMS_NOTES, localeOf, bareId, idInLocale, htmlPath, mdPa
 import { bundlePath } from '../src/lib/llms.mjs';
 import { readPages, readPending } from '../src/lib/content-index.mjs';
 import { checkFound } from './check-found.mjs';
-import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes } from './check-page-text.mjs';
+import { checkHeaderAndOutputs, checkSelfReference, checkOpening, checkFootnotes, checkCommunity } from './check-page-text.mjs';
 import { checkProse } from './prose-review.mjs';
 
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
-const SECTIONS = ['versions', 'operators', 'systems', 'aic'];
+const SECTIONS = ['versions', 'operators', 'systems', 'aic', 'community'];
 const failures = [];
 const fail = (page, message) => failures.push(`${page}: ${message}`);
 
@@ -330,6 +331,8 @@ for (const { id, data } of pages) {
 	checkSelfReference(doc, id, fail);
 	checkOpening(doc, id, fail);
 	checkFootnotes(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
+	// The community section (../COMMUNITY.md): every judgment links its source or names one its h2 section linked.
+	if (/^community(\/|$)/.test(bareId(id))) checkCommunity(doc, id, fail, (data.sources || []).map((s) => s.url.replace(/\/$/, '')));
 
 	// 5. No decoration leak into extracted text.
 	const visible = normalize(doc.body.textContent);

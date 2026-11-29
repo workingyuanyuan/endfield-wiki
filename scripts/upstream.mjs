@@ -237,7 +237,13 @@ async function main() {
 			const line = `${n.cid}: ${n.title} (${n.date}, ${n.tab}) https://endfield.gryphline.com/en-us/news/${n.cid}`;
 			const kind = PREVIEW_TITLE.test(n.title) ? null : KINDS.find(([, pattern]) => pattern.test(n.title))?.[0];
 			if (kind) differences.push(`${kind}: ${line}`);
-			else if (n.tab === 'notices' && !NOTE_TITLE.test(n.title)) differences.push(`new notice to classify: ${line}`);
+			// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
+			if (kind === 'new update notes') {
+				const versions = [...new Set(JSON.parse(readFileSync(join(ROOT, 'records/community/sources.json'), 'utf8')).sources.map((s) => s.version))].sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+				differences.push(`community section may be old: ${n.cid}: its guides are for ${versions.join(', ')}; look for guides of the new version (community/)`);
+			}
+			if (kind) continue;
+			if (n.tab === 'notices' && !NOTE_TITLE.test(n.title)) differences.push(`new notice to classify: ${line}`);
 			else notes.push(`note: new notice: ${line}`);
 		}
 		for (const cid of citedBy.keys()) {

@@ -22,6 +22,13 @@ warfarin.wiki: its `robots.txt` carries `ai-train=no, use=reference` and it stat
 | `prydwen.gg/arknights-endfield/characters/<slug>` | Guide text readable | Not used yet |
 | `wiki.biligame.com/zmd/` | Readable, Simplified Chinese | Not used yet |
 | Fandom | 403 | Not readable |
+| `www.bilibili.com/video/<BV>` (`robots.txt` read 2026-11-29) | `robots.txt` disallows no video page for any crawler and has no `Content-Signal`; no licence. `pnpm scout` reads a video's description, tags, pinned comment with its pictures and the creator's replies through the web API | Guides of named players for the community section (`community/`); leads for the fact pages |
+| `www.youtube.com/watch?v=<id>` (`robots.txt` read 2026-11-29) | `robots.txt` disallows `/api/`, `/timedtext_video` and `/youtubei/` for every crawler and has no `Content-Signal`; no licence. A bounded list of named videos (the creator's 10 uploads of the Bilibili guides) was read with yt-dlp (description, subtitle track, short clips for frames) and through the Gemini API; no copy is kept | The copy of a guide whose subtitles and frames the claims were read from |
+
+## The community section (2026-11-29)
+
+- Sources: the operator guides of 让你爱上学习 on Bilibili (15 videos, `records/community/sources.json`), one per operator; the outro of the Mi Fu guide names 帝江攻略组, and the Gilberta guide's description names 帝江攻略组 as producer with 让你爱上学习 as writer and voice. Where the creator uploaded the same video to YouTube (10 of 15), the claims were read from that copy: the subtitles burned into the frames and the text on screen; its subtitle track, of speech-recognition quality, only places the speech in time. A figure that only the speech gives is kept, with its second. Names read from frames that do not resolve, and set effects printed under the wrong set, are readings to check, not names to fix.
+- Version: the version title among the Bilibili tags (公测 for 1.0); where the tags name none, the version that `records/versions.json` gives as live on the publication date (Zhuang Fangyi, Camille, Liino, Kay). Server: recorded as the mainland China server (`cn`) because the creator publishes on Bilibili under the mainland creator programme (tag 明日方舟终末地创作者应援计划 on 9 of the 15) and the game's text on screen is the Simplified edition; no title, description or tag names the server.
 
 ## Findings that pages rely on
 
