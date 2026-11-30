@@ -1,5 +1,5 @@
 {
- "_about": "One record per guide video of the community section (社群攻略): creator (the Bilibili channel), platform, title and address as published on Bilibili, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy whose subtitles and frames were read; its title without the hashtags), reading date, the game version the creator played, the server (`cn`: the mainland China server), and the operator the guide is about. Version: the version title among the video's Bilibili tags (公测 for 1.0); where the tags name none, the version that records/versions.json gives as live on the publication date. No transcript, frame or picture is kept.",
+ "_about": "One record per guide of the community section (社群攻略): a Bilibili video, or one operator's card in an NGA forum post (the card's own date is `published`). Fields: creator (the Bilibili channel or NGA account), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy whose subtitles and frames were read; its title without the hashtags), reading date, the game version the creator played, the server (`cn`: the mainland China server), and the operator the guide is about. Version: the version title among the video's Bilibili tags (公测 for 1.0); where the tags name none, and for forum cards, the version that records/versions.json gives as live on the publication date. No transcript, frame or picture is kept.",
  "sources": [
   {
    "id": "aishangxuexi-laevatain",
@@ -243,6 +243,276 @@
    "version": "1.7",
    "server": "cn",
    "subject": "kay"
+  },
+  {
+   "id": "bluemushoom-fluorite",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-10-16",
+   "read": "2026-11-30",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "fluorite",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-avywenna",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-07-16",
+   "read": "2026-11-30",
+   "version": "1.4",
+   "server": "cn",
+   "subject": "avywenna",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-perlica",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-09-02",
+   "read": "2026-11-30",
+   "version": "1.5",
+   "server": "cn",
+   "subject": "perlica",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-arclight",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-08-09",
+   "read": "2026-11-30",
+   "version": "1.4",
+   "server": "cn",
+   "subject": "arclight",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-antal",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-11-05",
+   "read": "2026-11-30",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "antal",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-last-rite",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-10-15",
+   "read": "2026-11-30",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "last-rite",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-xaihi",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-07-16",
+   "read": "2026-11-30",
+   "version": "1.4",
+   "server": "cn",
+   "subject": "xaihi",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-snowshine",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-07-16",
+   "read": "2026-11-30",
+   "version": "1.4",
+   "server": "cn",
+   "subject": "snowshine",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-alesh",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-03-14",
+   "read": "2026-11-30",
+   "version": "1.1",
+   "server": "cn",
+   "subject": "alesh",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-estella",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-03-14",
+   "read": "2026-11-30",
+   "version": "1.1",
+   "server": "cn",
+   "subject": "estella",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-ember",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-07-16",
+   "read": "2026-11-30",
+   "version": "1.4",
+   "server": "cn",
+   "subject": "ember",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-wulfgard",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-06-26",
+   "read": "2026-11-30",
+   "version": "1.3",
+   "server": "cn",
+   "subject": "wulfgard",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-akekuri",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-07-16",
+   "read": "2026-11-30",
+   "version": "1.4",
+   "server": "cn",
+   "subject": "akekuri",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-endministrator",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-06-05",
+   "read": "2026-11-30",
+   "version": "1.3",
+   "server": "cn",
+   "subject": "endministrator",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-pogranichnik",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-11-05",
+   "read": "2026-11-30",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "pogranichnik",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-lifeng",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-06-05",
+   "read": "2026-11-30",
+   "version": "1.3",
+   "server": "cn",
+   "subject": "lifeng",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-chen-qianyu",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-11-05",
+   "read": "2026-11-30",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "chen-qianyu",
+   "with": [
+    "流曳"
+   ]
+  },
+  {
+   "id": "bluemushoom-da-pan",
+   "creator": "bluemushoom",
+   "platform": "NGA",
+   "title": "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队",
+   "url": "https://bbs.nga.cn/read.php?tid=46216467",
+   "published": "2026-07-16",
+   "read": "2026-11-30",
+   "version": "1.4",
+   "server": "cn",
+   "subject": "da-pan",
+   "with": [
+    "流曳"
+   ]
   }
  ]
 }

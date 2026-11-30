@@ -1,5 +1,5 @@
 {
- "_about": "One record per piece of advice in a guide of records/community/sources.json: `source`, and `at` (the second of the video it rests on: the creator's speech or the text on screen) or `reply` (the id of the creator's comment under the video); `part` (2 or more) where `at` counts within that part of a multi-part video. Sentences are the site's own, one per claim, in en, zh-tw, ja and ko (zh-cn: scripts/to-zh-cn.py on the pages), saying no more than the creator said; a reason that states a mechanic is the creator's reason. Names inside a sentence are placeholders resolved by pipeline/build_community.py: {op:X}, {weapon:X}, {gear:X} (X the creator's Simplified Chinese name of a record), {skill:<operator>:basic|battle|combo|ultimate}, {talent:<operator>:1|2}, {potential:<operator>:1-5}. Kinds: `pull` (whether and what to pull: `text`); `gain` (`item`: {potential: n}, {weapon: X} or {gear: X}; `value` the creator's figure or verdict with its kind and baseline as given; `cond` the creator's conditions, optional); `team` (`key` the creator's name for it, `label` that name in each language, `members` one list per slot, any one of those listed, the creator's own pick first; `note`); `rotation` (`team` its key; `steps` in order: `who` (null where the guide does not show who), `do` actions joined by > (普攻, 重击, 战技, 一段战技/二段战技/三段战技 for the moves of a battle skill that changes when cast, 连携技, 终结技), `note`; `variant`, `note`); `reason` and `tip` (`text`, `topic`: build for level and skills, gear for weapons and gear, teams, team:<key>, play); `build` (one operator's loadout as the guide shows it under a team: `team`, `operator`, `weapons` and `gear` sets, each a list of alternatives, `note`). Gear is named by set: single pieces are not in the records.",
+ "_about": "One record per piece of advice in a guide of records/community/sources.json: `source`, and `at` (the second of the video it rests on: the creator's speech or the text on screen), `floor` (of a forum post: the floor it rests on, 0 for the opening post, whose card for the operator it is) or `reply` (the id of the creator's comment under the video, or of the creator's reply in the forum thread); `part` (2 or more) where `at` counts within that part of a multi-part video. Sentences are the site's own, one per claim, in en, zh-tw, ja and ko (zh-cn: scripts/to-zh-cn.py on the pages), saying no more than the creator said; a reason that states a mechanic is the creator's reason. Names inside a sentence are placeholders resolved by pipeline/build_community.py: {op:X}, {weapon:X}, {gear:X}, {piece:X} (a single gear piece of records/gear-pieces.json) (X the creator's Simplified Chinese name of a record), {skill:<operator>:basic|battle|combo|ultimate}, {talent:<operator>:1|2}, {potential:<operator>:1-5}. Kinds: `pull` (whether and what to pull: `text`); `gain` (`item`: {potential: n}, {weapon: X} or {gear: X}; `value` the creator's figure or verdict with its kind and baseline as given; `cond` the creator's conditions, optional); `team` (`key` the creator's name for it, `label` that name in each language, `members` one list per slot, any one of those listed, the creator's own pick first; `note`); `rotation` (`team` its key; `steps` in order: `who` (null where the guide does not show who), `do` actions joined by > (普攻, 重击, 战技, 一段战技/二段战技/三段战技 for the moves of a battle skill that changes when cast, 连携技, 终结技), `note`; `variant`, `note`); `reason` and `tip` (`text`, `topic`: build for level and skills, gear for weapons and gear, teams, team:<key>, play); `build` (one operator's loadout as the guide shows it under a team: `team`, `operator`, `weapons` and `gear` sets, each a list of alternatives, `note`). Gear is named by set, or by piece where the guide names pieces.",
  "claims": [
   {
    "source": "aishangxuexi-laevatain",
@@ -21888,6 +21888,6206 @@
     "en": "With potentials, {op:诀} plays in Array Arcana: INT; at 0+1, Array Arcana: WILL is still more comfortable.",
     "ja": "{op:诀}に潜在があれば陣訣・知を使う。0+1ならやはり陣訣・意のほうが快適である。",
     "ko": "{op:诀}에게 잠재가 있으면 진결 · 지혜를 쓰고, 0+1이라면 진결 · 의지가 더 편하다."
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{op:萤石}是附著輔助，短處是連攜技冷卻要 40 秒。",
+    "en": "{op:萤石} is an Infliction support whose drawback is a 40-second combo skill cooldown.",
+    "ja": "{op:萤石}は付着サポートで、短所は連携技のクールタイムが40秒もあることだ。",
+    "ko": "{op:萤石}는 부착 서포터이며, 단점은 연계 스킬 쿨타임이 40초나 된다는 것이다."
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "tip",
+   "topic": "build",
+   "floor": 0,
+   "text": {
+    "zh-tw": "技能等級：{skill:萤石:basic} 1 級、{skill:萤石:battle} 1 級、{skill:萤石:combo} 1 級、{skill:萤石:ultimate} 1 級；天賦全部點滿。",
+    "en": "Skill levels: {skill:萤石:basic} 1, {skill:萤石:battle} 1, {skill:萤石:combo} 1, {skill:萤石:ultimate} 1; talents maxed.",
+    "ja": "スキルは{skill:萤石:basic}をレベル1、{skill:萤石:battle}をレベル1、{skill:萤石:combo}をレベル1、{skill:萤石:ultimate}をレベル1にし、素質はすべて最大にする。",
+    "ko": "스킬은 {skill:萤石:basic} 1레벨, {skill:萤石:battle} 1레벨, {skill:萤石:combo} 1레벨, {skill:萤石:ultimate} 1레벨로 하고, 재능은 모두 최대로 찍는다."
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "武器推薦順序：{weapon:O.B.J.迅极}、{weapon:楔子}、{weapon:作品：众生}。",
+    "en": "Weapons in order of recommendation: {weapon:O.B.J.迅极}, {weapon:楔子}, {weapon:作品：众生}.",
+    "ja": "武器の推奨順は{weapon:O.B.J.迅极}、{weapon:楔子}、{weapon:作品：众生}である。",
+    "ko": "무기는 {weapon:O.B.J.迅极}, {weapon:楔子}, {weapon:作品：众生} 순으로 추천한다."
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:O.B.J.迅极}的基質優先選終結技蓄能效率提升。",
+    "en": "For {weapon:O.B.J.迅极}, Essence with ULT Efficiency comes first.",
+    "ja": "{weapon:O.B.J.迅极}の基質は必殺技効率UPを優先する。",
+    "ko": "{weapon:O.B.J.迅极}의 기질은 궁극기 충전 효율 증가 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:楔子}的基質優先選主能力提升。",
+    "en": "For {weapon:楔子}, Essence with Main Attribute comes first.",
+    "ja": "{weapon:楔子}の基質はメイン能力UPを優先する。",
+    "ko": "{weapon:楔子}의 기질은 주요 능력치 증가 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:作品：众生}的基質優先選附術。",
+    "en": "For {weapon:作品：众生}, Essence with Infliction comes first.",
+    "ja": "{weapon:作品：众生}の基質は付術を優先する。",
+    "ko": "{weapon:作品：众生}의 기질은 고통 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "首選方案是{piece:纾难护甲}、{piece:涉渊护手}與兩件{piece:涉渊白刃}；精鍛先鍛{piece:涉渊白刃}的終結技蓄能效率，再鍛護甲與護手的終結技蓄能效率，最後是智識與敏捷。",
+    "en": "First choice: {piece:纾难护甲}, {piece:涉渊护手} and two {piece:涉渊白刃}; artifice the Ultimate Gain Efficiency of the {piece:涉渊白刃} first, then that of the armor and gloves, and Intellect and Agility last.",
+    "ja": "第一候補は{piece:纾难护甲}、{piece:涉渊护手}、{piece:涉渊白刃}2つで、精密加工は{piece:涉渊白刃}の必殺チャージの回復効率、次に防具と腕の必殺チャージの回復効率、最後に知性と敏捷の順である。",
+    "ko": "1순위 구성은 {piece:纾难护甲}, {piece:涉渊护手}, {piece:涉渊白刃} 2개이며, 정밀 단조는 {piece:涉渊白刃}의 궁극기 충전 효율, 다음으로 방어구와 보호 장갑의 궁극기 충전 효율, 마지막으로 지능과 민첩 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "1.5 與 1.6 版的新裝備中，{op:萤石}的{piece:纾难印章}換成{piece:涉渊白刃}。",
+    "en": "With the new gear of versions 1.5 and 1.6, {op:萤石}'s {piece:纾难印章} is replaced by {piece:涉渊白刃}.",
+    "ja": "1.5・1.6版の新装備で、{op:萤石}の{piece:纾难印章}は{piece:涉渊白刃}に替える。",
+    "ko": "1.5·1.6 버전의 신규 장비로 {op:萤石}의 {piece:纾难印章}은 {piece:涉渊白刃}로 바꾼다."
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "team",
+   "floor": 0,
+   "key": "别礼冰队",
+   "label": {
+    "zh-tw": "{op:别礼}冰隊",
+    "en": "{op:别礼} Cryo team",
+    "ja": "{op:别礼}寒冷チーム",
+    "ko": "{op:别礼} 냉기 파티"
+   },
+   "members": [
+    [
+     "别礼"
+    ],
+    [
+     "赛希"
+    ],
+    [
+     "萤石"
+    ],
+    [
+     "佩丽卡"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:别礼}主 C，{op:赛希}、{op:佩丽卡}增傷輔助，{op:萤石}附著輔助",
+    "en": "{op:别礼} main DPS, {op:赛希} and {op:佩丽卡} damage-boost supports, {op:萤石} Infliction support",
+    "ja": "{op:别礼}がメインアタッカー、{op:赛希}・{op:佩丽卡}がダメージ強化サポート、{op:萤石}が付着サポート",
+    "ko": "{op:别礼} 메인 딜러, {op:赛希}·{op:佩丽卡} 피해 증가 서포터, {op:萤石} 부착 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "别礼冰队",
+   "steps": [
+    {
+     "who": "别礼",
+     "do": "战技",
+     "note": {
+      "zh-tw": "與{op:赛希}的戰技一起起手",
+      "en": "opener, together with {op:赛希}'s battle skill",
+      "ja": "{op:赛希}の戦技と同時に起点にする",
+      "ko": "{op:赛希}의 배틀 스킬과 함께 시작"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "战技"
+    },
+    {
+     "who": "别礼",
+     "do": "重击*2"
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "第二次重擊打完時全部放完",
+      "en": "use them all as the second Final Strike lands",
+      "ja": "2回目の重攻撃を終えたところで出し切る",
+      "ko": "두 번째 강력한 일격이 끝날 때 모두 쓴다"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "4 層寒冷附著的連攜技，用來充能",
+      "en": "on four Cryo Infliction stacks, for Ultimate charge",
+      "ja": "寒冷付着4段階での連携技で、必殺チャージを稼ぐ",
+      "ko": "냉기 부착 4스택 연계 스킬로 궁극기를 충전"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "重击*2",
+     "note": {
+      "zh-tw": "第二輪",
+      "en": "second round",
+      "ja": "2周目",
+      "ko": "두 번째 바퀴"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "全部放完",
+      "en": "use them all",
+      "ja": "出し切る",
+      "ko": "모두 쓴다"
+     }
+    },
+    {
+     "who": null,
+     "do": "终结技",
+     "note": {
+      "zh-tw": "同時，{op:别礼}以外全員",
+      "en": "at the same time, everyone except {op:别礼}",
+      "ja": "同時に{op:别礼}以外の全員",
+      "ko": "동시에 {op:别礼}를 제외한 전원"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "等她的連攜技放完",
+      "en": "after her combo skill ends",
+      "ja": "自身の連携技が終わってから",
+      "ko": "자신의 연계 스킬이 끝난 뒤"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:赛希}的戰技隔一套重擊才重新施放，{op:别礼}自己的戰技則在每套重擊後都重新施放",
+    "en": "{op:赛希}'s battle skill is recast after every other Final Strike string, {op:别礼}'s own after each one",
+    "ja": "{op:赛希}の戦技は重攻撃1セットおきに、{op:别礼}自身の戦技は重攻撃のたびにかけ直す",
+    "ko": "{op:赛希}의 배틀 스킬은 강력한 일격 한 세트 걸러, {op:别礼} 자신의 배틀 스킬은 매 세트 뒤에 다시 쓴다"
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "team",
+   "floor": 0,
+   "key": "意诀-伊冯冰队",
+   "label": {
+    "zh-tw": "意訣-{op:伊冯}冰隊",
+    "en": "{op:诀} (Array Arcana: WILL) and {op:伊冯} Cryo team",
+    "ja": "{op:诀}（陣訣・意）・{op:伊冯}寒冷チーム",
+    "ko": "{op:诀}(진결 · 의지)·{op:伊冯} 냉기 파티"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "萤石"
+    ],
+    [
+     "赛希"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:伊冯}主 C，{op:诀}（陣訣·意）、{op:萤石}附著輔助，{op:赛希}增傷輔助",
+    "en": "{op:伊冯} main DPS, {op:诀} (Array Arcana: WILL) and {op:萤石} Infliction supports, {op:赛希} damage-boost support",
+    "ja": "{op:伊冯}がメインアタッカー、{op:诀}（陣訣・意）・{op:萤石}が付着サポート、{op:赛希}がダメージ強化サポート",
+    "ko": "{op:伊冯} 메인 딜러, {op:诀}(진결 · 의지)·{op:萤石} 부착 서포터, {op:赛希} 피해 증가 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-fluorite",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "意诀-伊冯冰队",
+   "steps": [
+    {
+     "who": "诀",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "起点",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "萤石",
+     "do": "连携技>终结技",
+     "note": {
+      "zh-tw": "瞬間疊到 4 層自然附著",
+      "en": "four Nature Infliction stacks at once",
+      "ja": "一瞬で自然付着4段階",
+      "ko": "순식간에 자연 부착 4스택"
+     }
+    },
+    {
+     "who": "伊冯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "吃掉 4 層",
+      "en": "consumes the four stacks",
+      "ja": "4段階を消費",
+      "ko": "4스택을 소모"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技>连携技>终结技",
+     "note": {
+      "zh-tw": "第二輪連攜技冷卻好後；3 層自然附著",
+      "en": "once the combo skills are ready again; three Nature Infliction stacks",
+      "ja": "2周目の連携技のクールタイム明け。自然付着3段階",
+      "ko": "두 번째 연계 스킬 쿨타임이 끝난 뒤. 자연 부착 3스택"
+     }
+    },
+    {
+     "who": "伊冯",
+     "note": {
+      "zh-tw": "吃掉 3 層",
+      "en": "consumes the three stacks",
+      "ja": "3段階を消費",
+      "ko": "3스택을 소모"
+     }
+    },
+    {
+     "who": null,
+     "do": "普攻",
+     "note": {
+      "zh-tw": "打到{op:诀}的第二段終結技可用",
+      "en": "until {op:诀}'s second-stage ultimate is ready",
+      "ja": "{op:诀}の2段目の必殺技が出せるまで",
+      "ko": "{op:诀}의 2단 궁극기를 쓸 수 있을 때까지"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "终结技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "第二段",
+      "en": "second stage",
+      "ja": "2段目",
+      "ko": "2단"
+     }
+    },
+    {
+     "who": "伊冯",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "輸出",
+      "en": "for damage",
+      "ja": "火力を出す",
+      "ko": "딜을 넣는다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "電隊的主要輸出就是{op:艾维文娜}；她會累積雷槍，瞬間傷害很高。",
+    "en": "Electric teams are built around {op:艾维文娜}; she stores up Thunderlances and her burst damage is high.",
+    "ja": "電磁チームの主軸は{op:艾维文娜}で、雷槍を蓄積し、瞬間火力が高い。",
+    "ko": "전기 파티의 중심은 {op:艾维文娜}로, 썬더랜스를 모으며 순간 피해가 높다."
+   }
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "tip",
+   "topic": "build",
+   "floor": 0,
+   "text": {
+    "zh-tw": "技能等級：{skill:艾维文娜:basic} 9 級、{skill:艾维文娜:battle} 12 級、{skill:艾维文娜:combo} 12 級、{skill:艾维文娜:ultimate} 12 級；天賦全部點滿。",
+    "en": "Skill levels: {skill:艾维文娜:basic} 9, {skill:艾维文娜:battle} 12, {skill:艾维文娜:combo} 12, {skill:艾维文娜:ultimate} 12; talents maxed.",
+    "ja": "スキルは{skill:艾维文娜:basic}をレベル9、{skill:艾维文娜:battle}をレベル12、{skill:艾维文娜:combo}をレベル12、{skill:艾维文娜:ultimate}をレベル12にし、素質はすべて最大にする。",
+    "ko": "스킬은 {skill:艾维文娜:basic} 9레벨, {skill:艾维文娜:battle} 12레벨, {skill:艾维文娜:combo} 12레벨, {skill:艾维文娜:ultimate} 12레벨로 하고, 재능은 모두 최대로 찍는다."
+   }
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "武器推薦順序：{weapon:J.E.T.}、{weapon:向心之引}。",
+    "en": "Weapons in order of recommendation: {weapon:J.E.T.} and {weapon:向心之引}.",
+    "ja": "武器の推奨順は{weapon:J.E.T.}、{weapon:向心之引}である。",
+    "ko": "무기는 {weapon:J.E.T.}, {weapon:向心之引} 순으로 추천한다."
+   }
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:J.E.T.}的基質優先選攻擊提升。",
+    "en": "For {weapon:J.E.T.}, Essence with ATK comes first.",
+    "ja": "{weapon:J.E.T.}の基質は攻撃力UPを優先する。",
+    "ko": "{weapon:J.E.T.}의 기질은 공격력 증가 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:向心之引}的基質優先選意志提升。",
+    "en": "For {weapon:向心之引}, Essence with Will comes first.",
+    "ja": "{weapon:向心之引}の基質は意志UPを優先する。",
+    "ko": "{weapon:向心之引}의 기질은 의지 증가 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "首選方案是{piece:碾骨披巾·壹型}、{piece:涉渊手套}與兩件{piece:碾骨小雕像}；精鍛先鍛{piece:碾骨披巾·壹型}與{piece:涉渊手套}的意志，再鍛{piece:碾骨小雕像}的戰技傷害加成，最後是其餘的敏捷、終結技蓄能效率、戰技傷害加成與意志。",
+    "en": "First choice: {piece:碾骨披巾·壹型}, {piece:涉渊手套} and two {piece:碾骨小雕像}; artifice the Will of {piece:碾骨披巾·壹型} and {piece:涉渊手套} first, then the Battle Skill DMG Bonus of the {piece:碾骨小雕像}, and the remaining Agility, Ultimate Gain Efficiency, Battle Skill DMG Bonus and Will last.",
+    "ja": "第一候補は{piece:碾骨披巾·壹型}、{piece:涉渊手套}、{piece:碾骨小雕像}2つで、精密加工は{piece:碾骨披巾·壹型}と{piece:涉渊手套}の意志、次に{piece:碾骨小雕像}の戦技ダメージUP、最後に残りの敏捷、必殺チャージの回復効率、戦技ダメージUP、意志の順である。",
+    "ko": "1순위 구성은 {piece:碾骨披巾·壹型}, {piece:涉渊手套}, {piece:碾骨小雕像} 2개이며, 정밀 단조는 {piece:碾骨披巾·壹型} 및 {piece:涉渊手套}의 의지, 다음으로 {piece:碾骨小雕像}의 배틀 스킬 피해 보너스, 마지막으로 나머지 민첩, 궁극기 충전 효율, 배틀 스킬 피해 보너스, 의지 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "team",
+   "floor": 0,
+   "key": "艾维电队",
+   "label": {
+    "zh-tw": "{op:艾维文娜}電隊",
+    "en": "{op:艾维文娜} Electric team",
+    "ja": "{op:艾维文娜}電磁チーム",
+    "ko": "{op:艾维文娜} 전기 파티"
+   },
+   "members": [
+    [
+     "艾维文娜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "安塔尔"
+    ],
+    [
+     "弧光"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:艾维文娜}主 C，{op:佩丽卡}、{op:安塔尔}增傷輔助，{op:弧光}技力輔助",
+    "en": "{op:艾维文娜} main DPS, {op:佩丽卡} and {op:安塔尔} damage-boost supports, {op:弧光} SP support",
+    "ja": "{op:艾维文娜}がメインアタッカー、{op:佩丽卡}・{op:安塔尔}がダメージ強化サポート、{op:弧光}がSP回復サポート",
+    "ko": "{op:艾维文娜} 메인 딜러, {op:佩丽卡}·{op:安塔尔} 피해 증가 서포터, {op:弧光} 스킬 게이지 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "艾维电队",
+   "steps": [
+    {
+     "who": "安塔尔",
+     "do": "战技",
+     "note": {
+      "zh-tw": "與{op:佩丽卡}的戰技一起起手",
+      "en": "opener, together with {op:佩丽卡}'s battle skill",
+      "ja": "{op:佩丽卡}の戦技と同時に起点にする",
+      "ko": "{op:佩丽卡}의 배틀 스킬과 함께 시작"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "战技"
+    },
+    {
+     "who": "艾维文娜",
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控；觸發三人的連攜技",
+      "en": "controlled; triggers three combo skills",
+      "ja": "操作キャラ。3人の連携技を発動させる",
+      "ko": "직접 조작. 세 명의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "三人全部放掉，觸發{op:弧光}的連攜技",
+      "en": "use all three, which triggers {op:弧光}'s combo skill",
+      "ja": "3人分をすべて使い、{op:弧光}の連携技を発動させる",
+      "ko": "세 명 모두 사용해 {op:弧光}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "弧光",
+     "do": "连携技"
+    },
+    {
+     "who": "艾维文娜",
+     "do": "普攻>重击",
+     "note": {
+      "zh-tw": "第一套",
+      "en": "first string",
+      "ja": "1セット目",
+      "ko": "첫 세트"
+     }
+    },
+    {
+     "who": "弧光",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "可選",
+      "en": "optional",
+      "ja": "任意",
+      "ko": "선택"
+     }
+    },
+    {
+     "who": "艾维文娜",
+     "do": "普攻>连携技",
+     "note": {
+      "zh-tw": "普攻到觸發自己的連攜技，放出第二輪雷槍",
+      "en": "basic attack until her own combo skill triggers, for the second round of Thunderlances",
+      "ja": "自身の連携技が発動するまで通常攻撃し、2回目の雷槍を放つ",
+      "ko": "자신의 연계 스킬이 발동할 때까지 일반 공격하고, 두 번째 썬더랜스를 날린다"
+     }
+    },
+    {
+     "who": "艾维文娜",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "打出{op:佩丽卡}的連攜技",
+      "en": "to bring out {op:佩丽卡}'s combo skill",
+      "ja": "{op:佩丽卡}の連携技を引き出す",
+      "ko": "{op:佩丽卡}의 연계 스킬을 끌어낸다"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "施加導電",
+      "en": "applies Electrification",
+      "ja": "感電を付与",
+      "ko": "감전 부여"
+     }
+    },
+    {
+     "who": "安塔尔",
+     "do": "终结技"
+    },
+    {
+     "who": null,
+     "do": "终结技",
+     "note": {
+      "zh-tw": "其餘所有人",
+      "en": "everyone else",
+      "ja": "残り全員",
+      "ko": "나머지 전원"
+     }
+    },
+    {
+     "who": "艾维文娜",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "終結技動畫期間就緒，馬上打出第三次",
+      "en": "ready during the ultimate animations, the third one right away",
+      "ja": "必殺技の演出の間に溜まり、すぐ3回目を出せる",
+      "ko": "궁극기 연출 동안 준비되어 바로 세 번째를 쓴다"
+     }
+    },
+    {
+     "who": "艾维文娜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "調整位置後收槍",
+      "en": "reposition, then recall the lances",
+      "ja": "位置を調整してから槍を回収する",
+      "ko": "위치를 잡은 뒤 창을 회수한다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "team",
+   "floor": 0,
+   "key": "庄姐电队",
+   "label": {
+    "zh-tw": "{op:庄方宜}電隊",
+    "en": "{op:庄方宜} Electric team",
+    "ja": "{op:庄方宜}電磁チーム",
+    "ko": "{op:庄方宜} 전기 파티"
+   },
+   "members": [
+    [
+     "庄方宜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "弧光"
+    ],
+    [
+     "艾维文娜"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:庄方宜}主 C，{op:佩丽卡}增傷輔助，{op:弧光}技力輔助，{op:艾维文娜}副 C",
+    "en": "{op:庄方宜} main DPS, {op:佩丽卡} damage-boost support, {op:弧光} SP support, {op:艾维文娜} sub-DPS",
+    "ja": "{op:庄方宜}がメインアタッカー、{op:佩丽卡}がダメージ強化サポート、{op:弧光}がSP回復サポート、{op:艾维文娜}がサブアタッカー",
+    "ko": "{op:庄方宜} 메인 딜러, {op:佩丽卡} 피해 증가 서포터, {op:弧光} 스킬 게이지 서포터, {op:艾维文娜} 서브 딜러"
+   }
+  },
+  {
+   "source": "bluemushoom-avywenna",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "庄姐电队",
+   "steps": [
+    {
+     "who": "佩丽卡",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "起点",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "重击>连携技>战技"
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "其餘的全部放完",
+      "en": "use the rest",
+      "ja": "残りを出し切る",
+      "ko": "나머지를 모두 쓴다"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "施加導電",
+      "en": "applies Electrification",
+      "ja": "感電を付与",
+      "ko": "감전 부여"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技"
+    },
+    {
+     "who": null,
+     "do": "终结技",
+     "note": {
+      "zh-tw": "兩個終結技一起施放，打出導電；其中一個是{op:弧光}的",
+      "en": "two ultimates at once, one of them {op:弧光}'s, setting off Electrification",
+      "ja": "必殺技2つを同時に使って感電を起こす。うち1つは{op:弧光}のもの",
+      "ko": "궁극기 두 개를 함께 써서 감전을 일으킨다. 그중 하나는 {op:弧光}의 것"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第三次",
+      "en": "the third",
+      "ja": "3回目",
+      "ko": "세 번째"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "變身",
+      "en": "transforms",
+      "ja": "変身する",
+      "ko": "변신"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技>重击>连携技",
+     "note": {
+      "zh-tw": "循環到輸出打滿",
+      "en": "loop for full damage",
+      "ja": "これを繰り返して火力を出し切る",
+      "ko": "이 순환으로 딜을 끝까지 넣는다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "為了讓導電完全發揮，{op:佩丽卡}的連攜技排在{op:庄方宜}每次戰技結束之後；{op:弧光}的連攜技冷卻好就用",
+    "en": "To get the most from Electrification, {op:佩丽卡}'s combo skill is timed after each of {op:庄方宜}'s battle skills ends; {op:弧光}'s is used as soon as it is off cooldown",
+    "ja": "感電を生かしきるため、{op:佩丽卡}の連携技は{op:庄方宜}の戦技が終わるたびその後に回し、{op:弧光}の連携技はクールタイムが明けしだい使う",
+    "ko": "감전을 온전히 살리기 위해 {op:佩丽卡}의 연계 스킬은 {op:庄方宜}의 배틀 스킬이 끝날 때마다 그 뒤에 쓰고, {op:弧光}의 연계 스킬은 쿨타임이 끝나는 즉시 쓴다"
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{op:佩丽卡}是{op:庄方宜}的輔助，能以低成本提供導電。",
+    "en": "{op:佩丽卡} is a support for {op:庄方宜} and provides Electrification at low cost.",
+    "ja": "{op:佩丽卡}は{op:庄方宜}のサポートで、低コストで感電を供給できる。",
+    "ko": "{op:佩丽卡}는 {op:庄方宜}의 서포터로, 낮은 비용으로 감전을 제공한다."
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "pull",
+   "reply": 858563716,
+   "text": {
+    "zh-tw": "潛能 1（{potential:佩丽卡:1}）讓導電維持更久，對{op:佩丽卡}幫助很大；在冰隊裡潛能 4（{potential:佩丽卡:4}）則並非必需，因為她的連攜技本身就會造成導電，讓敵人承受更多法術傷害。",
+    "en": "Potential 1 ({potential:佩丽卡:1}) makes Electrification last longer and helps {op:佩丽卡} a lot; in a Cryo team, Potential 4 ({potential:佩丽卡:4}) is not required, since her combo skill causes Electrification on its own and enemies then take more Arts DMG.",
+    "ja": "潜在1（{potential:佩丽卡:1}）は感電を長持ちさせ、{op:佩丽卡}に大いに役立つ。寒冷チームでは潜在4（{potential:佩丽卡:4}）は必須ではない：彼女の連携技だけで感電が起き、敵はより多くのアーツダメージを受けるからである。",
+    "ko": "잠재 능력 1({potential:佩丽卡:1})은 감전을 더 오래 유지해 {op:佩丽卡}에게 큰 도움이 된다. 냉기 파티에서 잠재 능력 4({potential:佩丽卡:4})는 필수가 아닌데, 그녀의 연계 스킬만으로 감전이 일어나 적이 아츠 피해를 더 받기 때문이다."
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{skill:佩丽卡:ultimate}升到 9 級，{skill:佩丽卡:basic}、{skill:佩丽卡:battle}、{skill:佩丽卡:combo}留在 1 級，天賦預設點滿；輔助不必練滿。",
+    "en": "{skill:佩丽卡:ultimate} to level 9, {skill:佩丽卡:basic}, {skill:佩丽卡:battle} and {skill:佩丽卡:combo} left at level 1, talents all taken by default; a support need not be maxed.",
+    "ja": "{skill:佩丽卡:ultimate}はレベル9、{skill:佩丽卡:basic}・{skill:佩丽卡:battle}・{skill:佩丽卡:combo}はレベル1のままで、素質は初期設定どおりすべて取る。サポートなので最大まで育成する必要はない。",
+    "ko": "{skill:佩丽卡:ultimate} 9레벨, {skill:佩丽卡:basic}·{skill:佩丽卡:battle}·{skill:佩丽卡:combo} 1레벨로 두고, 재능은 기본대로 모두 찍는다. 서포터라 최대로 육성할 필요는 없다."
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為專武{weapon:遗忘}、非電磁隊用的{weapon:悼亡诗}、電磁隊輔助用的{weapon:迷失荒野}。",
+    "en": "Weapons in order: the signature weapon {weapon:遗忘}, {weapon:悼亡诗} for teams that are not Electric, and {weapon:迷失荒野} for a support role in Electric teams.",
+    "ja": "武器は専用武器{weapon:遗忘}、電磁チーム以外向けの{weapon:悼亡诗}、電磁チームのサポート向けの{weapon:迷失荒野}の順である。",
+    "ko": "무기는 전용 무기 {weapon:遗忘}, 전기 파티가 아닐 때의 {weapon:悼亡诗}, 전기 파티 서포터용 {weapon:迷失荒野} 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:遗忘}的基質以夜幕優先。",
+    "en": "{weapon:遗忘}: Twilight comes first on the Essence.",
+    "ja": "{weapon:遗忘}の基質は夜幕を優先する。",
+    "ko": "{weapon:遗忘}의 기질은 어둠을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:悼亡诗}的基質以夜幕優先。",
+    "en": "{weapon:悼亡诗}: Twilight comes first on the Essence.",
+    "ja": "{weapon:悼亡诗}の基質は夜幕を優先する。",
+    "ko": "{weapon:悼亡诗}의 기질은 어둠을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:迷失荒野}的基質以附術優先。",
+    "en": "{weapon:迷失荒野}: Infliction comes first on the Essence.",
+    "ja": "{weapon:迷失荒野}の基質は付術を優先する。",
+    "ko": "{weapon:迷失荒野}의 기질은 고통을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "通用方案：{piece:脉冲式干扰服}、{piece:动火用手套}與兩個{piece:脉冲式校准器}；精鍛先鍛兩個配件的源石技藝強度，再鍛護甲與手套的源石技藝強度，最後是智識、意志、力量。",
+    "en": "General build: {piece:脉冲式干扰服}, {piece:动火用手套} and two {piece:脉冲式校准器}; Artificing goes to Arts Intensity on the two kits first, then Arts Intensity on the armor and gloves, then Intellect, Will and Strength.",
+    "ja": "汎用構成：{piece:脉冲式干扰服}、{piece:动火用手套}、{piece:脉冲式校准器}2つ。加工強化はアクセサリー2つのアーツ強度、胴と腕のアーツ強度、最後に知性・意志・筋力の順である。",
+    "ko": "범용 구성: {piece:脉冲式干扰服}, {piece:动火用手套}, {piece:脉冲式校准器} 두 개. 정밀 단조는 부품 두 개의 오리지늄 아츠 강도, 방어구와 장갑의 오리지늄 아츠 강도, 마지막으로 지능·의지·힘 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:庄方宜}隊方案：{piece:清波轻甲}、{piece:清波护手}與兩個{piece:清波水罐}；精鍛先鍛兩個配件的源石技藝強度，再鍛護甲的源石技藝強度，最後是智識、意志、終結技蓄能效率。",
+    "en": "Build for the {op:庄方宜} team: {piece:清波轻甲}, {piece:清波护手} and two {piece:清波水罐}; Artificing goes to Arts Intensity on the two kits first, then Arts Intensity on the armor, then Intellect, Will and Ultimate Gain Efficiency.",
+    "ja": "{op:庄方宜}チーム向け構成：{piece:清波轻甲}、{piece:清波护手}、{piece:清波水罐}2つ。加工強化はアクセサリー2つのアーツ強度、胴のアーツ強度、最後に知性・意志・必殺チャージの回復効率の順である。",
+    "ko": "{op:庄方宜} 파티용 구성: {piece:清波轻甲}, {piece:清波护手}, {piece:清波水罐} 두 개. 정밀 단조는 부품 두 개의 오리지늄 아츠 강도, 방어구의 오리지늄 아츠 강도, 마지막으로 지능·의지·궁극기 충전 효율 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "team",
+   "floor": 0,
+   "key": "庄姐电队",
+   "label": {
+    "zh-tw": "{op:庄方宜}電磁隊",
+    "en": "{op:庄方宜} Electric team",
+    "ja": "{op:庄方宜}電磁チーム",
+    "ko": "{op:庄方宜} 전기 파티"
+   },
+   "members": [
+    [
+     "庄方宜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "弧光"
+    ],
+    [
+     "阿列什"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:庄方宜}主 C，{op:佩丽卡}增傷輔助，{op:弧光}與{op:阿列什}技力輔助",
+    "en": "{op:庄方宜} main damage dealer, {op:佩丽卡} damage-buff support, {op:弧光} and {op:阿列什} SP supports",
+    "ja": "{op:庄方宜}がメインアタッカー、{op:佩丽卡}がダメージUPサポート、{op:弧光}と{op:阿列什}がSPサポート",
+    "ko": "{op:庄方宜} 메인 딜러, {op:佩丽卡} 피해 증가 서포터, {op:弧光}·{op:阿列什} 스킬 게이지 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "庄姐电队",
+   "steps": [
+    {
+     "who": "佩丽卡",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "重击"
+    },
+    {
+     "who": null,
+     "do": "连携技"
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技"
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "其餘連攜技全部放完",
+      "en": "the remaining combo skills, all of them",
+      "ja": "残りの連携技をすべて使う",
+      "ko": "나머지 연계 스킬을 모두 사용"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "施加導電；要等上一次{op:庄方宜}的戰技放完後再放",
+      "en": "applies Electrification; wait until {op:庄方宜}'s previous battle skill has finished",
+      "ja": "感電を付与する。直前の{op:庄方宜}の戦技が終わってから使う",
+      "ko": "감전을 부여한다. 직전 {op:庄方宜}의 배틀 스킬이 끝난 뒤에 쓴다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技"
+    },
+    {
+     "who": "阿列什",
+     "do": "终结技"
+    },
+    {
+     "who": "弧光",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "與{op:阿列什}的終結技一起打出導電",
+      "en": "together with {op:阿列什}'s ultimate, sets off Electrification",
+      "ja": "{op:阿列什}の必殺技と合わせて感電を起こす",
+      "ko": "{op:阿列什}의 궁극기와 함께 감전을 일으킨다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第三次戰技",
+      "en": "her third battle skill",
+      "ja": "3回目の戦技",
+      "ko": "세 번째 배틀 스킬"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "變身",
+      "en": "transforms",
+      "ja": "変身する",
+      "ko": "변신한다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技>重击>连携技",
+     "note": {
+      "zh-tw": "反覆循環，打滿輸出",
+      "en": "repeated as a loop for full damage",
+      "ja": "このループを繰り返して火力を出し切る",
+      "ko": "이 루프를 반복해 딜을 최대로 낸다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:弧光}與{op:阿列什}的連攜技一有就放；{op:佩丽卡}的連攜技留到合適時機，以充分利用導電",
+    "en": "{op:弧光} and {op:阿列什} use their combo skills whenever ready; {op:佩丽卡}'s combo skill is timed to make full use of Electrification",
+    "ja": "{op:弧光}と{op:阿列什}の連携技は使えるたびに使う。{op:佩丽卡}の連携技は感電を最大限に活かすタイミングで使う",
+    "ko": "{op:弧光}와 {op:阿列什}의 연계 스킬은 준비되는 대로 쓰고, {op:佩丽卡}의 연계 스킬은 감전을 최대한 활용할 시점에 쓴다"
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "team",
+   "floor": 0,
+   "key": "别礼冰队",
+   "label": {
+    "zh-tw": "{op:别礼}冰隊",
+    "en": "{op:别礼} Cryo team",
+    "ja": "{op:别礼}寒冷チーム",
+    "ko": "{op:别礼} 냉기 파티"
+   },
+   "members": [
+    [
+     "别礼"
+    ],
+    [
+     "赛希"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "佩丽卡"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:别礼}主 C，{op:赛希}、{op:汤汤}、{op:佩丽卡}增傷輔助",
+    "en": "{op:别礼} main damage dealer, {op:赛希}, {op:汤汤} and {op:佩丽卡} damage-buff supports",
+    "ja": "{op:别礼}がメインアタッカー、{op:赛希}・{op:汤汤}・{op:佩丽卡}がダメージUPサポート",
+    "ko": "{op:别礼} 메인 딜러, {op:赛希}·{op:汤汤}·{op:佩丽卡} 피해 증가 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "别礼冰队",
+   "steps": [
+    {
+     "who": "别礼",
+     "do": "战技"
+    },
+    {
+     "who": "赛希",
+     "do": "战技",
+     "note": {
+      "zh-tw": "施加增益",
+      "en": "buffs",
+      "ja": "バフを付与する",
+      "ko": "버프를 건다"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "普攻"
+    },
+    {
+     "who": "汤汤",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "與{op:别礼}的普攻同時",
+      "en": "at the same time as {op:别礼}'s basic attacks",
+      "ja": "{op:别礼}の通常攻撃と同時に",
+      "ko": "{op:别礼}의 일반 공격과 동시에"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "重击*2",
+     "note": {
+      "zh-tw": "連打兩套",
+      "en": "two strings in a row",
+      "ja": "2セット続けて",
+      "ko": "두 세트 연속"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "全部放完",
+      "en": "all of them",
+      "ja": "すべて使う",
+      "ko": "모두 사용"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "重击*2",
+     "note": {
+      "zh-tw": "第二輪",
+      "en": "second round",
+      "ja": "2周目",
+      "ko": "두 번째 바퀴"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "在{op:别礼}打完第二套重擊時",
+      "en": "as {op:别礼} finishes her second string",
+      "ja": "{op:别礼}が2セット目の重攻撃を終えたとき",
+      "ko": "{op:别礼}가 두 번째 세트를 마칠 때"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "终结技"
+    },
+    {
+     "who": "别礼",
+     "note": {
+      "zh-tw": "立刻下落攻擊",
+      "en": "plunging attack at once",
+      "ja": "すぐに落下攻撃",
+      "ko": "즉시 낙하 공격"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "全部放完",
+      "en": "all of them",
+      "ja": "すべて使う",
+      "ko": "모두 사용"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "在她的連攜技放完之後",
+      "en": "after her combo skill",
+      "ja": "自身の連携技の後",
+      "ko": "자신의 연계 스킬 뒤"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "兩個戰技的節奏不同：{op:别礼}的在她每打完一輪重擊連段後重放，{op:赛希}的隔兩輪才重放一次",
+    "en": "the two battle skills keep different beats: {op:别礼} recasts hers after each Final Strike string, while {op:赛希}'s is recast only once per two strings",
+    "ja": "2つの戦技は周期が異なる：{op:别礼}のものは重攻撃の連段を1回終えるたびに、{op:赛希}のものは連段2回に1度だけ使い直す",
+    "ko": "두 배틀 스킬의 주기는 다르다. {op:别礼}의 것은 강력한 일격 연속 공격을 한 번 끝낼 때마다, {op:赛希}의 것은 두 번에 한 번만 다시 쓴다"
+   }
+  },
+  {
+   "source": "bluemushoom-perlica",
+   "kind": "reason",
+   "reply": 858563716,
+   "topic": "team:别礼冰队",
+   "text": {
+    "zh-tw": "寒冷附著的層數在{op:佩丽卡}放完連攜技後依然保留：這個技能直接造成導電，而不是讓寒冷與電磁附著起反應。",
+    "en": "Cryo Infliction stacks survive {op:佩丽卡}'s combo skill: the skill causes Electrification directly instead of setting off a reaction between Cryo and Electric Infliction.",
+    "ja": "寒冷付着の段階は{op:佩丽卡}の連携技の後も残る：この技は寒冷付着と電磁付着の反応ではなく、直接感電を起こすからである。",
+    "ko": "냉기 부착 스택은 {op:佩丽卡}의 연계 스킬 뒤에도 남는다. 이 스킬은 냉기와 전기 부착의 반응이 아니라 감전을 직접 일으키기 때문이다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{op:弧光}是電磁隊的技力輔助，連攜技施放頻繁，也能補傷害。",
+    "en": "{op:弧光} is an SP support for Electric teams who uses combo skills often and adds damage.",
+    "ja": "{op:弧光}は電磁チームのSPサポートで、連携技を高頻度で使え、火力も補える。",
+    "ko": "{op:弧光}는 전기 파티의 스킬 게이지 서포터로, 연계 스킬을 자주 쓰고 피해도 보탠다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{skill:弧光:combo}升到 12 級、{skill:弧光:ultimate}升到 10 級，{skill:弧光:basic}與{skill:弧光:battle}留在 1 級，天賦預設點滿；輔助不必練滿。",
+    "en": "{skill:弧光:combo} to level 12, {skill:弧光:ultimate} to level 10, {skill:弧光:basic} and {skill:弧光:battle} left at level 1, talents all taken by default; a support need not be maxed.",
+    "ja": "{skill:弧光:combo}はレベル12、{skill:弧光:ultimate}はレベル10、{skill:弧光:basic}と{skill:弧光:battle}はレベル1のままで、素質は初期設定どおりすべて取る。サポートなので最大まで育成する必要はない。",
+    "ko": "{skill:弧光:combo} 12레벨, {skill:弧光:ultimate} 10레벨, {skill:弧光:basic}·{skill:弧光:battle} 1레벨로 두고, 재능은 기본대로 모두 찍는다. 서포터라 최대로 육성할 필요는 없다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為專武{weapon:白夜新星}、標註「實際最佳」的{weapon:热熔切割器}，以及{weapon:O.B.J.轻芒}。",
+    "en": "Weapons in order: the signature weapon {weapon:白夜新星}, {weapon:热熔切割器}, tagged as the actual best, and {weapon:O.B.J.轻芒}.",
+    "ja": "武器は専用武器{weapon:白夜新星}、「実際の最適」と記された{weapon:热熔切割器}、{weapon:O.B.J.轻芒}の順である。",
+    "ko": "무기는 전용 무기 {weapon:白夜新星}, \"실제 최선\"이라고 표시한 {weapon:热熔切割器}, {weapon:O.B.J.轻芒} 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "tip",
+   "reply": 865125118,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:白夜新星}排在最前面，原因是開發者把它設計成{op:弧光}的專武。",
+    "en": "{weapon:白夜新星} heads the list because the developers designed it as {op:弧光}'s signature weapon.",
+    "ja": "{weapon:白夜新星}が先頭に来るのは、開発者がそれを{op:弧光}の専用武器として設計したからである。",
+    "ko": "{weapon:白夜新星}이 맨 앞에 오는 것은 개발진이 그것을 {op:弧光}의 전용 무기로 설계했기 때문이다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:白夜新星}的基質以附術優先。",
+    "en": "{weapon:白夜新星}: Infliction comes first on the Essence.",
+    "ja": "{weapon:白夜新星}の基質は付術を優先する。",
+    "ko": "{weapon:白夜新星}의 기질은 고통을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:热熔切割器}的基質以流轉優先。",
+    "en": "{weapon:热熔切割器}: Flow comes first on the Essence.",
+    "ja": "{weapon:热熔切割器}の基質は流回を優先する。",
+    "ko": "{weapon:热熔切割器}의 기질은 흐름을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:O.B.J.轻芒}的基質以流轉優先。",
+    "en": "{weapon:O.B.J.轻芒}: Flow comes first on the Essence.",
+    "ja": "{weapon:O.B.J.轻芒}の基質は流回を優先する。",
+    "ko": "{weapon:O.B.J.轻芒}의 기질은 흐름을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:庄方宜}隊方案：{piece:拓荒护服}、{piece:拓荒纤维手套·壹型}、{piece:拓荒增量供氧栓}與{piece:纾难印章}；精鍛先鍛印章的終結技蓄能效率，再鍛護甲與手套的終結技蓄能效率，最後是智識、敏捷、副能力。",
+    "en": "Build for the {op:庄方宜} team: {piece:拓荒护服}, {piece:拓荒纤维手套·壹型}, {piece:拓荒增量供氧栓} and {piece:纾难印章}; Artificing goes to Ultimate Gain Efficiency on the seal first, then Ultimate Gain Efficiency on the armor and gloves, then Intellect, Agility and Secondary Attribute.",
+    "ja": "{op:庄方宜}チーム向け構成：{piece:拓荒护服}、{piece:拓荒纤维手套·壹型}、{piece:拓荒增量供氧栓}、{piece:纾难印章}。加工強化は印章の必殺チャージの回復効率、胴と腕の必殺チャージの回復効率、最後に知性・敏捷・サブ能力の順である。",
+    "ko": "{op:庄方宜} 파티용 구성: {piece:拓荒护服}, {piece:拓荒纤维手套·壹型}, {piece:拓荒增量供氧栓}, {piece:纾难印章}. 정밀 단조는 도장의 궁극기 충전 효율, 방어구와 장갑의 궁극기 충전 효율, 마지막으로 지능·민첩·보조 능력치 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "通用方案：{piece:拓荒护服}、{piece:拓荒纤维手套·壹型}、{piece:拓荒增量供氧栓·壹型}與{piece:拓荒增量供氧栓}；精鍛先鍛兩個配件的副能力，再鍛護甲的終結技蓄能效率與手套的智識，最後是其餘的智識、敏捷、終結技蓄能效率。",
+    "en": "General build: {piece:拓荒护服}, {piece:拓荒纤维手套·壹型}, {piece:拓荒增量供氧栓·壹型} and {piece:拓荒增量供氧栓}; Artificing goes to Secondary Attribute on the two kits first, then Ultimate Gain Efficiency on the armor and Intellect on the gloves, then the remaining Intellect, Agility and Ultimate Gain Efficiency.",
+    "ja": "汎用構成：{piece:拓荒护服}、{piece:拓荒纤维手套·壹型}、{piece:拓荒增量供氧栓·壹型}、{piece:拓荒增量供氧栓}。加工強化はアクセサリー2つのサブ能力、胴の必殺チャージの回復効率と腕の知性、最後に残りの知性・敏捷・必殺チャージの回復効率の順である。",
+    "ko": "범용 구성: {piece:拓荒护服}, {piece:拓荒纤维手套·壹型}, {piece:拓荒增量供氧栓·壹型}, {piece:拓荒增量供氧栓}. 정밀 단조는 부품 두 개의 보조 능력치, 방어구의 궁극기 충전 효율과 장갑의 지능, 마지막으로 나머지 지능·민첩·궁극기 충전 효율 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "team",
+   "floor": 0,
+   "key": "庄姐电队",
+   "label": {
+    "zh-tw": "{op:庄方宜}電磁隊",
+    "en": "{op:庄方宜} Electric team",
+    "ja": "{op:庄方宜}電磁チーム",
+    "ko": "{op:庄方宜} 전기 파티"
+   },
+   "members": [
+    [
+     "庄方宜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "弧光"
+    ],
+    [
+     "梨诺"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:庄方宜}主 C，{op:佩丽卡}與{op:梨诺}增傷輔助，{op:弧光}技力輔助",
+    "en": "{op:庄方宜} main damage dealer, {op:佩丽卡} and {op:梨诺} damage-buff supports, {op:弧光} SP support",
+    "ja": "{op:庄方宜}がメインアタッカー、{op:佩丽卡}と{op:梨诺}がダメージUPサポート、{op:弧光}がSPサポート",
+    "ko": "{op:庄方宜} 메인 딜러, {op:佩丽卡}·{op:梨诺} 피해 증가 서포터, {op:弧光} 스킬 게이지 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "庄姐电队",
+   "steps": [
+    {
+     "who": "梨诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "直接施放",
+      "en": "cast right away",
+      "ja": "すぐに使う",
+      "ko": "바로 사용"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "战技",
+     "note": {
+      "zh-tw": "冷啟動，施加電磁附著",
+      "en": "cold start, applies Electric Infliction",
+      "ja": "コールドスタートで電磁付着を付与する",
+      "ko": "콜드 스타트로 전기 부착을 건다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "重击"
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技"
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技"
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "其餘連攜技全部放完",
+      "en": "the remaining combo skills, all of them",
+      "ja": "残りの連携技をすべて使う",
+      "ko": "나머지 연계 스킬을 모두 사용"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "施加導電",
+      "en": "applies Electrification",
+      "ja": "感電を付与する",
+      "ko": "감전을 부여한다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技"
+    },
+    {
+     "who": "庄方宜",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "以普攻填補連攜技冷卻的空檔，冷卻結束後從頭再跑一輪",
+      "en": "fills the gap while the combo skills cool down; once they are back, the whole sequence runs again",
+      "ja": "連携技のクールタイム中は通常攻撃でつなぎ、明けたら最初からもう一巡する",
+      "ko": "연계 스킬 쿨타임 동안 일반 공격으로 메우고, 쿨타임이 끝나면 처음부터 한 바퀴 더 돈다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "能量滿時，變身",
+      "en": "at full energy; transforms",
+      "ja": "チャージが満タンになったら使い、変身する",
+      "ko": "에너지가 가득 차면 사용하고 변신한다"
+     }
+    },
+    {
+     "who": "梨诺",
+     "do": "终结技"
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技>重击>连携技",
+     "note": {
+      "zh-tw": "反覆循環，打滿輸出",
+      "en": "repeated as a loop for full damage",
+      "ja": "このループを繰り返して火力を出し切る",
+      "ko": "이 루프를 반복해 딜을 최대로 낸다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "team",
+   "floor": 0,
+   "key": "艾维电队",
+   "label": {
+    "zh-tw": "{op:艾维文娜}電磁隊",
+    "en": "{op:艾维文娜} Electric team",
+    "ja": "{op:艾维文娜}電磁チーム",
+    "ko": "{op:艾维文娜} 전기 파티"
+   },
+   "members": [
+    [
+     "艾维文娜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "安塔尔"
+    ],
+    [
+     "弧光"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:艾维文娜}主 C，{op:佩丽卡}與{op:安塔尔}增傷輔助，{op:弧光}技力輔助",
+    "en": "{op:艾维文娜} main damage dealer, {op:佩丽卡} and {op:安塔尔} damage-buff supports, {op:弧光} SP support",
+    "ja": "{op:艾维文娜}がメインアタッカー、{op:佩丽卡}と{op:安塔尔}がダメージUPサポート、{op:弧光}がSPサポート",
+    "ko": "{op:艾维文娜} 메인 딜러, {op:佩丽卡}·{op:安塔尔} 피해 증가 서포터, {op:弧光} 스킬 게이지 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-arclight",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "艾维电队",
+   "steps": [
+    {
+     "who": "安塔尔",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "战技"
+    },
+    {
+     "who": "艾维文娜",
+     "do": "重击",
+     "note": {
+      "zh-tw": "由她主控；觸發三人的連攜技",
+      "en": "controlled by the player; triggers three combo skills",
+      "ja": "操作キャラ。3人の連携技を発動させる",
+      "ko": "조작 캐릭터. 세 명의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "全部放完",
+      "en": "all of them",
+      "ja": "すべて使う",
+      "ko": "모두 사용"
+     }
+    },
+    {
+     "who": "弧光",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "由此觸發",
+      "en": "triggered by them",
+      "ja": "これにより発動する",
+      "ko": "이것으로 발동한다"
+     }
+    },
+    {
+     "who": "艾维文娜",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "持續普攻",
+      "en": "keeps attacking",
+      "ja": "通常攻撃を続ける",
+      "ko": "일반 공격을 계속한다"
+     }
+    },
+    {
+     "who": "弧光",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "第一套重擊之後，可選",
+      "en": "after the first string, optional",
+      "ja": "1セット目の重攻撃の後、任意",
+      "ko": "첫 번째 세트 뒤, 선택"
+     }
+    },
+    {
+     "who": "艾维文娜",
+     "do": "普攻>连携技",
+     "note": {
+      "zh-tw": "普攻到觸發自己的連攜技，放出第二輪",
+      "en": "attacks until her own combo skill triggers, for the second round",
+      "ja": "自身の連携技が発動するまで攻撃し、2巡目を放つ",
+      "ko": "자신의 연계 스킬이 발동할 때까지 공격해 두 번째 바퀴를 낸다"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "以普攻觸發，施加導電",
+      "en": "triggered by basic attacks, applies Electrification",
+      "ja": "通常攻撃で発動させ、感電を付与する",
+      "ko": "일반 공격으로 발동시켜 감전을 부여한다"
+     }
+    },
+    {
+     "who": "安塔尔",
+     "do": "终结技"
+    },
+    {
+     "who": null,
+     "do": "终结技",
+     "note": {
+      "zh-tw": "其餘所有人",
+      "en": "everyone else",
+      "ja": "残り全員",
+      "ko": "나머지 전원"
+     }
+    },
+    {
+     "who": "艾维文娜",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "第三次，終結技動畫期間就已就緒",
+      "en": "her third, ready thanks to the ultimate animations",
+      "ja": "3回目。必殺技の演出の間に使えるようになる",
+      "ko": "세 번째. 궁극기 연출 동안 준비된다"
+     }
+    },
+    {
+     "who": "艾维文娜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "調整位置後收尾",
+      "en": "after repositioning, to finish",
+      "ja": "位置を調整して締める",
+      "ko": "위치를 조정해 마무리"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "火隊和電隊都用得上{op:安塔尔}的增幅；他入手門檻低，實用性高。",
+    "en": "Both Heat and Electric teams use {op:安塔尔} for Amp; he is easy to obtain and very practical.",
+    "ja": "灼熱チームでも電磁チームでも{op:安塔尔}の増幅が生きる。入手しやすく、実用性が高い。",
+    "ko": "열기 파티와 전기 파티 모두 {op:安塔尔}의 증폭을 활용하며, 입수하기 쉽고 실용성이 높다."
+   }
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "tip",
+   "topic": "build",
+   "floor": 0,
+   "text": {
+    "zh-tw": "技能等級：{skill:安塔尔:basic} 1 級、{skill:安塔尔:battle} 12 級、{skill:安塔尔:combo} 1 級、{skill:安塔尔:ultimate} 12 級；天賦全部點滿；輔助不必練滿。",
+    "en": "Skill levels: {skill:安塔尔:basic} 1, {skill:安塔尔:battle} 12, {skill:安塔尔:combo} 1, {skill:安塔尔:ultimate} 12; talents maxed; a support need not be maxed.",
+    "ja": "スキルは{skill:安塔尔:basic}をレベル1、{skill:安塔尔:battle}をレベル12、{skill:安塔尔:combo}をレベル1、{skill:安塔尔:ultimate}をレベル12にし、素質はすべて最大にする。サポートなので最大まで育成する必要はない。",
+    "ko": "스킬은 {skill:安塔尔:basic} 1레벨, {skill:安塔尔:battle} 12레벨, {skill:安塔尔:combo} 1레벨, {skill:安塔尔:ultimate} 12레벨로 하고, 재능은 모두 최대로 찍는다. 서포터라 최대로 육성할 필요는 없다."
+   }
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "武器推薦順序：{weapon:爆破单元}、{weapon:悼亡诗}、{weapon:O.B.J.术识}。",
+    "en": "Weapons in order of recommendation: {weapon:爆破单元}, {weapon:悼亡诗}, {weapon:O.B.J.术识}.",
+    "ja": "武器の推奨順は{weapon:爆破单元}、{weapon:悼亡诗}、{weapon:O.B.J.术识}である。",
+    "ko": "무기는 {weapon:爆破单元}, {weapon:悼亡诗}, {weapon:O.B.J.术识} 순으로 추천한다."
+   }
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:爆破单元}的基質優先選迸發。",
+    "en": "For {weapon:爆破单元}, Essence with Detonate comes first.",
+    "ja": "{weapon:爆破单元}の基質は噴発を優先する。",
+    "ko": "{weapon:爆破单元}의 기질은 방출 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:悼亡诗}的基質優先選夜幕。",
+    "en": "For {weapon:悼亡诗}, Essence with Twilight comes first.",
+    "ja": "{weapon:悼亡诗}の基質は夜幕を優先する。",
+    "ko": "{weapon:悼亡诗}의 기질은 어둠 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:O.B.J.术识}的基質優先選追襲。",
+    "en": "For {weapon:O.B.J.术识}, Essence with Pursuit comes first.",
+    "ja": "{weapon:O.B.J.术识}の基質は追襲を優先する。",
+    "ko": "{weapon:O.B.J.术识}의 기질은 추격 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "首選方案是{piece:纾难护甲}、{piece:长息护手}與兩件{piece:长息蓄电核}；精鍛先鍛{piece:长息蓄电核}的終結技蓄能效率，再鍛護甲與護手的終結技蓄能效率，最後是智識與力量。",
+    "en": "First choice: {piece:纾难护甲}, {piece:长息护手} and two {piece:长息蓄电核}; artifice the Ultimate Gain Efficiency of the {piece:长息蓄电核} first, then that of the armor and gloves, and Intellect and Strength last.",
+    "ja": "第一候補は{piece:纾难护甲}、{piece:长息护手}、{piece:长息蓄电核}2つで、精密加工は{piece:长息蓄电核}の必殺チャージの回復効率、次に防具と腕の必殺チャージの回復効率、最後に知性と筋力の順である。",
+    "ko": "1순위 구성은 {piece:纾难护甲}, {piece:长息护手}, {piece:长息蓄电核} 2개이며, 정밀 단조는 {piece:长息蓄电核}의 궁극기 충전 효율, 다음으로 방어구와 보호 장갑의 궁극기 충전 효율, 마지막으로 지능과 힘 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "team",
+   "floor": 0,
+   "key": "莱万汀火队",
+   "label": {
+    "zh-tw": "{op:莱万汀}火隊",
+    "en": "{op:莱万汀} Heat team",
+    "ja": "{op:莱万汀}灼熱チーム",
+    "ko": "{op:莱万汀} 열기 파티"
+   },
+   "members": [
+    [
+     "莱万汀"
+    ],
+    [
+     "狼卫"
+    ],
+    [
+     "安塔尔"
+    ],
+    [
+     "艾尔黛拉"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:莱万汀}主 C，{op:狼卫}附著輔助，{op:安塔尔}增傷輔助，{op:艾尔黛拉}生存輔助",
+    "en": "{op:莱万汀} main DPS, {op:狼卫} Infliction support, {op:安塔尔} damage-boost support, {op:艾尔黛拉} survival support",
+    "ja": "{op:莱万汀}がメインアタッカー、{op:狼卫}が付着サポート、{op:安塔尔}がダメージ強化サポート、{op:艾尔黛拉}が生存サポート",
+    "ko": "{op:莱万汀} 메인 딜러, {op:狼卫} 부착 서포터, {op:安塔尔} 피해 증가 서포터, {op:艾尔黛拉} 생존 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "莱万汀火队",
+   "steps": [
+    {
+     "who": "安塔尔",
+     "do": "战技",
+     "note": {
+      "zh-tw": "施加聚焦",
+      "en": "applies Focus",
+      "ja": "フォーカスを付与",
+      "ko": "포커싱을 건다"
+     }
+    },
+    {
+     "who": "狼卫",
+     "do": "战技",
+     "note": {
+      "zh-tw": "灼熱附著",
+      "en": "Heat Infliction",
+      "ja": "灼熱付着",
+      "ko": "열기 부착"
+     }
+    },
+    {
+     "who": "安塔尔",
+     "do": "连携技"
+    },
+    {
+     "who": "狼卫",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "與{op:安塔尔}的連攜技一起，再次施加附著",
+      "en": "together with {op:安塔尔}'s, applying Infliction again",
+      "ja": "{op:安塔尔}の連携技とともに再び付着させる",
+      "ko": "{op:安塔尔}의 연계 스킬과 함께 다시 부착시킨다"
+     }
+    },
+    {
+     "who": "莱万汀",
+     "do": "重击",
+     "note": {
+      "zh-tw": "吸收附著，獲得熔火",
+      "en": "absorbs the Infliction for Melting Flame",
+      "ja": "付着を吸収して劫火を得る",
+      "ko": "부착을 흡수해 녹아내린 불꽃을 얻는다"
+     }
+    },
+    {
+     "who": "艾尔黛拉",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "同時觸發",
+      "en": "triggered at the same time",
+      "ja": "同時に発動",
+      "ko": "동시에 발동"
+     }
+    },
+    {
+     "who": "艾尔黛拉",
+     "do": "战技",
+     "note": {
+      "zh-tw": "可選，腐蝕觸發後施放；施加法術脆弱",
+      "en": "optional, after the Corrosion triggers; applies Arts Susceptibility",
+      "ja": "任意。腐食の発動後に使い、アーツ脆弱を付与",
+      "ko": "선택. 부식 발동 후 사용해 아츠 취약 부여"
+     }
+    },
+    {
+     "who": "莱万汀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技，輸出並充能",
+      "en": "enhanced battle skill, for damage and Ultimate charge",
+      "ja": "強化戦技で火力を出しつつチャージする",
+      "ko": "강화 배틀 스킬로 딜과 충전"
+     }
+    },
+    {
+     "who": "莱万汀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "充滿後，在場上輸出",
+      "en": "once charged, deals damage on the field",
+      "ja": "溜まったら場に出て火力を出す",
+      "ko": "충전되면 필드에서 딜"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "team",
+   "floor": 0,
+   "key": "明河电队",
+   "label": {
+    "zh-tw": "{op:明河}電隊",
+    "en": "{op:明河} Electric team",
+    "ja": "{op:明河}電磁チーム",
+    "ko": "{op:明河} 전기 파티"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "安塔尔"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:明河}主 C，{op:诀}（陣訣·意）附著輔助，{op:安塔尔}、{op:洁尔佩塔}增傷輔助",
+    "en": "{op:明河} main DPS, {op:诀} (Array Arcana: WILL) Infliction support, {op:安塔尔} and {op:洁尔佩塔} damage-boost supports",
+    "ja": "{op:明河}がメインアタッカー、{op:诀}（陣訣・意）が付着サポート、{op:安塔尔}・{op:洁尔佩塔}がダメージ強化サポート",
+    "ko": "{op:明河} 메인 딜러, {op:诀}(진결 · 의지) 부착 서포터, {op:安塔尔}·{op:洁尔佩塔} 피해 증가 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-antal",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "明河电队",
+   "steps": [
+    {
+     "who": "安塔尔",
+     "do": "战技",
+     "note": {
+      "zh-tw": "施加聚焦",
+      "en": "applies Focus",
+      "ja": "フォーカスを付与",
+      "ko": "포커싱을 건다"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "战技>连携技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "安塔尔",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "與{op:诀}的連攜技合計 3 層電磁附著",
+      "en": "with {op:诀}'s, three Electric Infliction stacks",
+      "ja": "{op:诀}の連携技と合わせて電磁付着3段階",
+      "ko": "{op:诀}의 연계 스킬과 합쳐 전기 부착 3스택"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技吃掉附著",
+      "en": "enhanced battle skill consumes them",
+      "ja": "強化戦技で消費する",
+      "ko": "강화 배틀 스킬로 소모"
+     }
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "有就放",
+      "en": "whenever ready",
+      "ja": "使えれば使う",
+      "ko": "준비되면 사용"
+     }
+    },
+    {
+     "who": null,
+     "do": "普攻",
+     "note": {
+      "zh-tw": "等隊友的連攜技冷卻",
+      "en": "while teammates' combo skills cool down",
+      "ja": "味方の連携技のクールタイムを待つ",
+      "ko": "팀원의 연계 스킬 쿨타임을 기다린다"
+     }
+    },
+    {
+     "who": "安塔尔",
+     "do": "终结技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技"
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "再補 1 層自然附著",
+      "en": "one more Nature Infliction stack",
+      "ja": "自然付着をもう1段階",
+      "ko": "자연 부착 1스택 추가"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "一次打出所有爆發",
+      "en": "sets off every Burst at once",
+      "ja": "すべての爆発を一気に起こす",
+      "ko": "모든 폭발을 한 번에 일으킨다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "pull",
+   "text": {
+    "zh-tw": "{op:别礼}單體輸出強，爆發傷害高。",
+    "en": "{op:别礼} is strong against single targets, with high burst damage.",
+    "ja": "{op:别礼}は単体に強く、瞬間火力が高い。",
+    "ko": "{op:别礼}는 단일 대상에 강하고 폭발 딜이 높다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能等級：{skill:别礼:basic} 9、{skill:别礼:battle} 9、{skill:别礼:combo} 12、{skill:别礼:ultimate} 12；天賦全部點滿。",
+    "en": "Skill levels: {skill:别礼:basic} 9, {skill:别礼:battle} 9, {skill:别礼:combo} 12, {skill:别礼:ultimate} 12; all talents unlocked.",
+    "ja": "スキルレベルは{skill:别礼:basic}9、{skill:别礼:battle}9、{skill:别礼:combo}12、{skill:别礼:ultimate}12にし、素質はすべて解放する。",
+    "ko": "스킬 레벨은 {skill:别礼:basic} 9, {skill:别礼:battle} 9, {skill:别礼:combo} 12, {skill:别礼:ultimate} 12로 하고 재능은 모두 찍는다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為{weapon:赫拉芬格}（專武）、{weapon:破碎君王}、{weapon:探骊}。",
+    "en": "Weapons in order: {weapon:赫拉芬格} (signature weapon), {weapon:破碎君王}, {weapon:探骊}.",
+    "ja": "武器は{weapon:赫拉芬格}（専用武器）、{weapon:破碎君王}、{weapon:探骊}の順である。",
+    "ko": "무기는 {weapon:赫拉芬格}(전용 무기), {weapon:破碎君王}, {weapon:探骊} 순이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:赫拉芬格}的基質以攻擊提升詞條優先。",
+    "en": "{weapon:赫拉芬格}: Essence stat ATK first.",
+    "ja": "{weapon:赫拉芬格}の基質は攻撃力UPを優先する。",
+    "ko": "{weapon:赫拉芬格}의 기질은 공격력 증가 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:破碎君王}的基質以粉碎詞條優先。",
+    "en": "{weapon:破碎君王}: Essence stat Crusher first.",
+    "ja": "{weapon:破碎君王}の基質は破砕を優先する。",
+    "ko": "{weapon:破碎君王}의 기질은 분쇄 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:探骊}的基質以迸發詞條優先。",
+    "en": "{weapon:探骊}: Essence stat Detonate first.",
+    "ja": "{weapon:探骊}の基質は噴発を優先する。",
+    "ko": "{weapon:探骊}의 기질은 방출 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:50式应龙轻甲}、{piece:潮涌手甲}與兩個{piece:悬河供氧栓}；精鍛順序：護甲與護手的力量 → 兩個配件的寒冷與電磁傷害 → 其餘詞條。",
+    "en": "Preferred set: {piece:50式应龙轻甲}, {piece:潮涌手甲} and {piece:悬河供氧栓} ×2; artificing order: Strength on the armor and gloves → Cryo and Electric DMG on both kits → the other stats.",
+    "ja": "第一候補は{piece:50式应龙轻甲}、{piece:潮涌手甲}、{piece:悬河供氧栓}2つ。精密加工の順番は胴と腕の筋力 → アクセサリー2つの寒冷・電磁ダメージ → 残りのステータスである。",
+    "ko": "1순위 세트는 {piece:50式应龙轻甲}, {piece:潮涌手甲}, {piece:悬河供氧栓} 두 개다. 정밀 단조 순서는 방어구와 보호 장갑의 힘 → 부품 두 개의 냉기·전기 피해 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "備選方案：{piece:点剑轻装甲}、{piece:潮涌手甲}與兩個{piece:悬河供氧栓}；精鍛順序：護甲與護手的力量 → 兩個配件的寒冷與電磁傷害 → 其餘詞條。",
+    "en": "Alternative set: {piece:点剑轻装甲}, {piece:潮涌手甲} and {piece:悬河供氧栓} ×2; artificing order: Strength on the armor and gloves → Cryo and Electric DMG on both kits → the other stats.",
+    "ja": "代替案は{piece:点剑轻装甲}、{piece:潮涌手甲}、{piece:悬河供氧栓}2つ。精密加工の順番は胴と腕の筋力 → アクセサリー2つの寒冷・電磁ダメージ → 残りのステータスである。",
+    "ko": "대안 세트는 {piece:点剑轻装甲}, {piece:潮涌手甲}, {piece:悬河供氧栓} 두 개다. 정밀 단조 순서는 방어구와 보호 장갑의 힘 → 부품 두 개의 냉기·전기 피해 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "team",
+   "key": "别礼冰队-汤汤",
+   "label": {
+    "zh-tw": "{op:别礼}冰隊－{op:汤汤}",
+    "en": "{op:别礼} Cryo team – {op:汤汤}",
+    "ja": "{op:别礼}寒冷チーム－{op:汤汤}",
+    "ko": "{op:别礼} 냉기 파티 - {op:汤汤}"
+   },
+   "members": [
+    [
+     "别礼"
+    ],
+    [
+     "赛希"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "佩丽卡"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:别礼}主C，{op:赛希}、{op:汤汤}、{op:佩丽卡}增傷輔助",
+    "en": "{op:别礼} main DPS; {op:赛希}, {op:汤汤} and {op:佩丽卡} damage-boost supports",
+    "ja": "{op:别礼}がメインアタッカー、{op:赛希}、{op:汤汤}、{op:佩丽卡}が火力バフ役",
+    "ko": "{op:别礼} 메인 딜러, {op:赛希}, {op:汤汤}, {op:佩丽卡} 피해 증가 서포터"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "rotation",
+   "team": "别礼冰队-汤汤",
+   "variant": {
+    "zh-tw": "第一輪",
+    "en": "round one",
+    "ja": "1周目",
+    "ko": "첫 바퀴"
+   },
+   "steps": [
+    {
+     "who": "别礼",
+     "do": "战技",
+     "note": {
+      "zh-tw": "掛上增益",
+      "en": "applies the buff",
+      "ja": "バフを付ける",
+      "ko": "버프를 건다"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "战技",
+     "note": {
+      "zh-tw": "掛上增益",
+      "en": "applies the buff",
+      "ja": "バフを付ける",
+      "ko": "버프를 건다"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "普攻"
+    },
+    {
+     "who": "汤汤",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "與{op:别礼}的普攻同時",
+      "en": "while {op:别礼} attacks",
+      "ja": "{op:别礼}の通常攻撃と同時に",
+      "ko": "{op:别礼}의 일반 공격과 동시에"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "重击*2",
+     "note": {
+      "zh-tw": "連打兩套",
+      "en": "two chains back to back",
+      "ja": "2セット続けて",
+      "ko": "두 세트 연속"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "其餘連攜技全部放完",
+      "en": "all remaining combo skills",
+      "ja": "残りの連携技をすべて使う",
+      "ko": "남은 연계 스킬을 모두 사용"
+     }
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "rotation",
+   "team": "别礼冰队-汤汤",
+   "variant": {
+    "zh-tw": "第二輪",
+    "en": "round two",
+    "ja": "2周目",
+    "ko": "두 번째 바퀴"
+   },
+   "steps": [
+    {
+     "who": "别礼",
+     "do": "重击*2",
+     "note": {
+      "zh-tw": "打完第二套重擊時",
+      "en": "as the second chain ends",
+      "ja": "2セット目の重攻撃を終えたとき",
+      "ko": "두 번째 세트를 마칠 때"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "终结技"
+    },
+    {
+     "who": "赛希",
+     "do": "终结技"
+    },
+    {
+     "who": "别礼",
+     "note": {
+      "zh-tw": "立即下墜攻擊",
+      "en": "dive attack at once",
+      "ja": "すぐに落下攻撃",
+      "ko": "바로 낙하 공격"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "其餘連攜技全部放完",
+      "en": "all remaining combo skills",
+      "ja": "残りの連携技をすべて使う",
+      "ko": "남은 연계 스킬을 모두 사용"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "{op:别礼}的連攜技放完後",
+      "en": "after {op:别礼}'s combo skill",
+      "ja": "{op:别礼}の連携技を使い終えた後",
+      "ko": "{op:别礼}의 연계 스킬을 다 쓴 뒤"
+     }
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "floor": 0,
+   "kind": "tip",
+   "topic": "team:别礼冰队-汤汤",
+   "text": {
+    "zh-tw": "整個循環都照同一節奏：{op:别礼}自己的戰技一套重擊補一次，{op:赛希}的戰技兩套重擊補一次。",
+    "en": "Throughout the rotation, {op:别礼}'s own battle skill is recast once per Final Strike chain and {op:赛希}'s once every two chains.",
+    "ja": "回し全体を通して、{op:别礼}自身の戦技は重攻撃1セットにつき1回、{op:赛希}の戦技は2セットにつき1回かけ直す。",
+    "ko": "순서 전체에 걸쳐 {op:别礼} 자신의 배틀 스킬은 강력한 일격 한 세트마다 한 번, {op:赛希}의 배틀 스킬은 두 세트마다 한 번 다시 건다."
+   }
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "team",
+   "key": "别礼冰队-祀",
+   "label": {
+    "zh-tw": "{op:别礼}冰隊－{op:祀}",
+    "en": "{op:别礼} Cryo team – {op:祀}",
+    "ja": "{op:别礼}寒冷チーム－{op:祀}",
+    "ko": "{op:别礼} 냉기 파티 - {op:祀}"
+   },
+   "members": [
+    [
+     "诀"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "别礼"
+    ],
+    [
+     "赛希"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:诀}以陣訣·意擔任附著輔助，{op:祀}與{op:赛希}增傷輔助，{op:别礼}主C",
+    "en": "{op:诀} in Array Arcana: WILL as Infliction support, {op:祀} and {op:赛希} damage-boost supports, {op:别礼} main DPS",
+    "ja": "{op:诀}は陣訣・意で付着役、{op:祀}と{op:赛希}が火力バフ役、{op:别礼}がメインアタッカー",
+    "ko": "{op:诀}은 진결 · 의지로 부착 서포터, {op:祀}와 {op:赛希} 피해 증가 서포터, {op:别礼} 메인 딜러"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "rotation",
+   "team": "别礼冰队-祀",
+   "variant": {
+    "zh-tw": "起手",
+    "en": "opening",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "别礼",
+     "do": "战技",
+     "note": {
+      "zh-tw": "掛上",
+      "en": "applied first",
+      "ja": "先に付けておく",
+      "ko": "먼저 걸어 둔다"
+     }
+    },
+    {
+     "who": "祀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "拉出墨魂",
+      "en": "draws out the Inksoul",
+      "ja": "墨魂を引き出す",
+      "ko": "묵혼을 끌어낸다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技>终结技",
+     "note": {
+      "zh-tw": "打出 4 層寒冷附著",
+      "en": "four Cryo Infliction stacks",
+      "ja": "寒冷付着4段階",
+      "ko": "냉기 부착 4스택"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "重击",
+     "note": {
+      "zh-tw": "觸發{op:别礼}的戰技",
+      "en": "sets off {op:别礼}'s battle skill",
+      "ja": "{op:别礼}の戦技を発動させる",
+      "ko": "{op:别礼}의 배틀 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "连携技"
+    },
+    {
+     "who": "祀",
+     "do": "连携技"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-last-rite",
+   "kind": "rotation",
+   "team": "别礼冰队-祀",
+   "variant": {
+    "zh-tw": "爆發輪",
+    "en": "burst round",
+    "ja": "バースト周",
+    "ko": "폭딜 바퀴"
+   },
+   "steps": [
+    {
+     "who": "别礼",
+     "do": "战技",
+     "note": {
+      "zh-tw": "同起手",
+      "en": "as in the opening",
+      "ja": "開幕と同じ",
+      "ko": "시작과 같다"
+     }
+    },
+    {
+     "who": "祀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "同起手，拉出墨魂",
+      "en": "as in the opening, draws out the Inksoul",
+      "ja": "開幕と同じく墨魂を引き出す",
+      "ko": "시작과 같이 묵혼을 끌어낸다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "赛希",
+     "do": "终结技"
+    },
+    {
+     "who": "祀",
+     "do": "终结技"
+    },
+    {
+     "who": "别礼",
+     "do": "重击",
+     "note": {
+      "zh-tw": "觸發{op:别礼}的戰技",
+      "en": "sets off {op:别礼}'s battle skill",
+      "ja": "{op:别礼}の戦技を発動させる",
+      "ko": "{op:别礼}의 배틀 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "再放一次",
+      "en": "once more",
+      "ja": "もう一度",
+      "ko": "한 번 더"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "连携技>终结技"
+    },
+    {
+     "who": "祀",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "完成爆發",
+      "en": "completes the burst",
+      "ja": "バーストを締める",
+      "ko": "폭딜을 마무리한다"
+     }
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{op:赛希}給隊友的增幅非常大，在輔助當中數值格外突出。",
+    "en": "{op:赛希} gives teammates a very large Amp, and her numbers stand out among supports.",
+    "ja": "{op:赛希}は味方にとても大きな増幅を与え、サポートの中でも数値が際立っている。",
+    "ko": "{op:赛希}는 아군에게 매우 큰 증폭을 주며, 서포터 가운데서도 수치가 두드러진다."
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{skill:赛希:battle}與{skill:赛希:ultimate}升到 12 級，{skill:赛希:basic}與{skill:赛希:combo}留在 1 級，天賦預設點滿；輔助不必練滿。",
+    "en": "{skill:赛希:battle} and {skill:赛希:ultimate} to level 12, {skill:赛希:basic} and {skill:赛希:combo} left at level 1, talents all taken by default; a support need not be maxed.",
+    "ja": "{skill:赛希:battle}と{skill:赛希:ultimate}はレベル12、{skill:赛希:basic}と{skill:赛希:combo}はレベル1のままで、素質は初期設定どおりすべて取る。サポートなので最大まで育成する必要はない。",
+    "ko": "{skill:赛希:battle}·{skill:赛希:ultimate} 12레벨, {skill:赛希:basic}·{skill:赛希:combo} 1레벨로 두고, 재능은 기본대로 모두 찍는다. 서포터라 최대로 육성할 필요는 없다."
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為專武{weapon:骑士精神}、{weapon:爆破单元}、{weapon:布道自由}。",
+    "en": "Weapons in order: the signature weapon {weapon:骑士精神}, {weapon:爆破单元}, {weapon:布道自由}.",
+    "ja": "武器は専用武器{weapon:骑士精神}、{weapon:爆破单元}、{weapon:布道自由}の順である。",
+    "ko": "무기는 전용 무기 {weapon:骑士精神}, {weapon:爆破单元}, {weapon:布道自由} 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:骑士精神}的基質以醫療優先。",
+    "en": "{weapon:骑士精神}: Medicant comes first on the Essence.",
+    "ja": "{weapon:骑士精神}の基質は治癒を優先する。",
+    "ko": "{weapon:骑士精神}의 기질은 의료를 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:爆破单元}的基質以迸發優先。",
+    "en": "{weapon:爆破单元}: Detonate comes first on the Essence.",
+    "ja": "{weapon:爆破单元}の基質は噴発を優先する。",
+    "ko": "{weapon:爆破单元}의 기질은 방출을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:布道自由}的基質以醫療優先。",
+    "en": "{weapon:布道自由}: Medicant comes first on the Essence.",
+    "ja": "{weapon:布道自由}の基質は治癒を優先する。",
+    "ko": "{weapon:布道自由}의 기질은 의료를 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:纾难护甲}、{piece:长息护手·壹型}與兩個{piece:长息辅助臂}；精鍛先鍛兩個配件的終結技蓄能效率，再鍛護甲與手套的智識和終結技蓄能效率，最後是意志與配件的智識。",
+    "en": "First choice: {piece:纾难护甲}, {piece:长息护手·壹型} and two {piece:长息辅助臂}; Artificing goes to Ultimate Gain Efficiency on the two kits first, then Intellect and Ultimate Gain Efficiency on the armor and gloves, then Will and the kits' Intellect.",
+    "ja": "第一候補：{piece:纾难护甲}、{piece:长息护手·壹型}、{piece:长息辅助臂}2つ。加工強化はアクセサリー2つの必殺チャージの回復効率、胴と腕の知性と必殺チャージの回復効率、最後に意志とアクセサリーの知性の順である。",
+    "ko": "1순위 구성: {piece:纾难护甲}, {piece:长息护手·壹型}, {piece:长息辅助臂} 두 개. 정밀 단조는 부품 두 개의 궁극기 충전 효율, 방어구와 장갑의 지능과 궁극기 충전 효율, 마지막으로 의지와 부품의 지능 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "備選方案：{piece:长息轻护甲·壹型}、{piece:潮涌手甲}與兩個{piece:长息加固板}；精鍛先鍛護甲與手套的智識和兩個配件的副能力，再鍛護甲的副能力，最後是意志與終結技蓄能效率。",
+    "en": "Alternative: {piece:长息轻护甲·壹型}, {piece:潮涌手甲} and two {piece:长息加固板}; Artificing goes to Intellect on the armor and gloves and Secondary Attribute on the two kits first, then Secondary Attribute on the armor, then Will and Ultimate Gain Efficiency.",
+    "ja": "代替案：{piece:长息轻护甲·壹型}、{piece:潮涌手甲}、{piece:长息加固板}2つ。加工強化は胴と腕の知性とアクセサリー2つのサブ能力、胴のサブ能力、最後に意志と必殺チャージの回復効率の順である。",
+    "ko": "대안 구성: {piece:长息轻护甲·壹型}, {piece:潮涌手甲}, {piece:长息加固板} 두 개. 정밀 단조는 방어구와 장갑의 지능과 부품 두 개의 보조 능력치, 방어구의 보조 능력치, 마지막으로 의지와 궁극기 충전 효율 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "team",
+   "floor": 0,
+   "key": "意诀-别礼冰队",
+   "label": {
+    "zh-tw": "{op:别礼}冰隊（陣訣·意的{op:诀}）",
+    "en": "{op:别礼} Cryo team ({op:诀} in Array Arcana: WILL)",
+    "ja": "{op:别礼}寒冷チーム（陣訣・意の{op:诀}）",
+    "ko": "{op:别礼} 냉기 파티(진결 · 의지 {op:诀})"
+   },
+   "members": [
+    [
+     "别礼"
+    ],
+    [
+     "赛希"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "诀"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:别礼}主 C，{op:赛希}與{op:汤汤}增傷輔助，{op:诀}以陣訣·意擔任附著輔助",
+    "en": "{op:别礼} main damage dealer, {op:赛希} and {op:汤汤} damage-buff supports, {op:诀} in Array Arcana: WILL as Infliction support",
+    "ja": "{op:别礼}がメインアタッカー、{op:赛希}と{op:汤汤}がダメージUPサポート、陣訣・意の{op:诀}が付着サポート",
+    "ko": "{op:别礼} 메인 딜러, {op:赛希}·{op:汤汤} 피해 증가 서포터, 진결 · 의지의 {op:诀} 부착 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "意诀-别礼冰队",
+   "steps": [
+    {
+     "who": "别礼",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "保持普攻兩下、閃避、普攻兩下、重擊、閃避的節奏",
+      "en": "keeps a rhythm of two attacks, dodge, two attacks, Final Strike, dodge",
+      "ja": "通常攻撃2回・回避・通常攻撃2回・重攻撃・回避のリズムを保つ",
+      "ko": "일반 공격 2회·회피·일반 공격 2회·강력한 일격·회피 리듬을 유지"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "战技",
+     "note": {
+      "zh-tw": "施加寒冷附著",
+      "en": "applies Cryo Infliction",
+      "ja": "寒冷付着を付与する",
+      "ko": "냉기 부착을 건다"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "别礼",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "第二套普攻後觸發{op:赛希}的連攜技",
+      "en": "after her second string, triggers {op:赛希}'s combo skill",
+      "ja": "2セット目の通常攻撃の後、{op:赛希}の連携技を発動させる",
+      "ko": "두 번째 세트 뒤 {op:赛希}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "连携技"
+    },
+    {
+     "who": "别礼",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "4 層寒冷附著",
+      "en": "with four Cryo Infliction stacks",
+      "ja": "寒冷付着4段階で",
+      "ko": "냉기 부착 4스택으로"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "等第二輪連攜技冷卻時直接施放",
+      "en": "cast right away while waiting for the second round of combo skills",
+      "ja": "2巡目の連携技のクールタイム中にそのまま使う",
+      "ko": "두 번째 연계 스킬 쿨타임을 기다리는 동안 바로 사용"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "加下落攻擊施加寒冷附著",
+      "en": "plus a plunging attack for Cryo Infliction",
+      "ja": "落下攻撃と合わせて寒冷付着を付与する",
+      "ko": "낙하 공격과 함께 냉기 부착을 건다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "终结技"
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "全部放完",
+      "en": "all of them",
+      "ja": "すべて使う",
+      "ko": "모두 사용"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "连携技>终结技",
+     "note": {
+      "zh-tw": "完成爆發",
+      "en": "completes the burst",
+      "ja": "バーストを完成させる",
+      "ko": "폭딜을 마무리한다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "若條件許可，{op:别礼}與{op:赛希}的戰技可在開戰前先放好，不花任何代價；{op:诀}的戰技整場略過，以免它帶來的自然附著打亂隊伍",
+    "en": "when conditions allow, {op:别礼}'s and {op:赛希}'s battle skills can be set up before the fight at no cost; {op:诀}'s battle skill is skipped throughout so that its Nature Infliction does not upset the team",
+    "ja": "条件が許せば、{op:别礼}と{op:赛希}の戦技は戦闘開始前にコストなしで済ませておける。{op:诀}の戦技は通して使わず、その自然付着でチームが乱れるのを避ける",
+    "ko": "조건이 허락하면 {op:别礼}와 {op:赛希}의 배틀 스킬은 전투 시작 전에 비용 없이 미리 써 둘 수 있다. {op:诀}의 배틀 스킬은 내내 건너뛰어, 그 자연 부착이 파티를 흐트러뜨리지 않게 한다"
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "team",
+   "floor": 0,
+   "key": "意诀-伊冯冰队",
+   "label": {
+    "zh-tw": "{op:伊冯}冰隊（陣訣·意的{op:诀}）",
+    "en": "{op:伊冯} Cryo team ({op:诀} in Array Arcana: WILL)",
+    "ja": "{op:伊冯}寒冷チーム（陣訣・意の{op:诀}）",
+    "ko": "{op:伊冯} 냉기 파티(진결 · 의지 {op:诀})"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "萤石"
+    ],
+    [
+     "赛希"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:伊冯}主 C，{op:诀}（陣訣·意）與{op:萤石}附著輔助，{op:赛希}增傷輔助",
+    "en": "{op:伊冯} main damage dealer, {op:诀} (Array Arcana: WILL) and {op:萤石} Infliction supports, {op:赛希} damage-buff support",
+    "ja": "{op:伊冯}がメインアタッカー、{op:诀}（陣訣・意）と{op:萤石}が付着サポート、{op:赛希}がダメージUPサポート",
+    "ko": "{op:伊冯} 메인 딜러, {op:诀}(진결 · 의지)·{op:萤石} 부착 서포터, {op:赛希} 피해 증가 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-xaihi",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "意诀-伊冯冰队",
+   "steps": [
+    {
+     "who": "诀",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "萤石",
+     "do": "连携技>终结技",
+     "note": {
+      "zh-tw": "瞬間疊到 4 層自然附著",
+      "en": "four Nature Infliction stacks at once",
+      "ja": "一瞬で自然付着が4段階になる",
+      "ko": "순식간에 자연 부착 4스택"
+     }
+    },
+    {
+     "who": "伊冯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "消耗這些層數",
+      "en": "consumes the stacks",
+      "ja": "その段階を消費する",
+      "ko": "그 스택을 소모한다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技>连携技>终结技",
+     "note": {
+      "zh-tw": "等第二輪連攜技冷卻好；3 層自然附著",
+      "en": "once the second round of combo skills is ready; three Nature Infliction stacks",
+      "ja": "2巡目の連携技のクールタイムが明けたら。自然付着3段階",
+      "ko": "두 번째 연계 스킬 쿨타임이 끝나면. 자연 부착 3스택"
+     }
+    },
+    {
+     "who": "伊冯",
+     "note": {
+      "zh-tw": "消耗這 3 層",
+      "en": "consumes the three stacks",
+      "ja": "その3段階を消費する",
+      "ko": "그 3스택을 소모한다"
+     }
+    },
+    {
+     "who": "伊冯",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "打到{op:诀}的第二段終結技可以施放",
+      "en": "until {op:诀}'s second-stage ultimate is ready",
+      "ja": "{op:诀}の2段目の必殺技が使えるまで",
+      "ko": "{op:诀}의 2단 궁극기를 쓸 수 있을 때까지"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "终结技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "第二段",
+      "en": "second stage",
+      "ja": "2段目",
+      "ko": "2단"
+     }
+    },
+    {
+     "who": "伊冯",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "進行輸出",
+      "en": "deals the damage",
+      "ja": "火力を出す",
+      "ko": "딜을 넣는다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-snowshine",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "遇到撐不住的關卡時，{op:昼雪}是可以派上場的後備人選，平時練到 60 級擺著就值得。",
+    "en": "{op:昼雪} is a reserve pick for fights where staying alive is the problem, and raising her to level 60 to keep on the bench is worth it.",
+    "ja": "生き残るのが難しい戦闘では{op:昼雪}が控えの選択肢になり、レベル60まで育てて置いておく価値がある。",
+    "ko": "버티기 어려운 전투에서 {op:昼雪}은 꺼내 쓸 수 있는 예비 인원이며, 60레벨까지 키워 대기시켜 둘 가치가 있다."
+   }
+  },
+  {
+   "source": "bluemushoom-snowshine",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{skill:昼雪:ultimate}升到 10 級、{skill:昼雪:combo}升到 9 級，{skill:昼雪:basic}與{skill:昼雪:battle}留在 1 級，天賦預設點滿；輔助不必練滿。",
+    "en": "{skill:昼雪:ultimate} to level 10, {skill:昼雪:combo} to level 9, {skill:昼雪:basic} and {skill:昼雪:battle} left at level 1, talents all taken by default; a support need not be maxed.",
+    "ja": "{skill:昼雪:ultimate}はレベル10、{skill:昼雪:combo}はレベル9、{skill:昼雪:basic}と{skill:昼雪:battle}はレベル1のままで、素質は初期設定どおりすべて取る。サポートなので最大まで育成する必要はない。",
+    "ko": "{skill:昼雪:ultimate} 10레벨, {skill:昼雪:combo} 9레벨, {skill:昼雪:basic}·{skill:昼雪:battle} 1레벨로 두고, 재능은 기본대로 모두 찍는다. 서포터라 최대로 육성할 필요는 없다."
+   }
+  },
+  {
+   "source": "bluemushoom-snowshine",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為{weapon:昔日精品}、{weapon:终点之声}。",
+    "en": "Weapons in order: {weapon:昔日精品}, {weapon:终点之声}.",
+    "ja": "武器は{weapon:昔日精品}、{weapon:终点之声}の順である。",
+    "ko": "무기는 {weapon:昔日精品}, {weapon:终点之声} 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-snowshine",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:昔日精品}的基質以效益優先。",
+    "en": "{weapon:昔日精品}: Efficacy comes first on the Essence.",
+    "ja": "{weapon:昔日精品}の基質は効率を優先する。",
+    "ko": "{weapon:昔日精品}의 기질은 효율을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-snowshine",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:终点之声}的基質以醫療優先。",
+    "en": "{weapon:终点之声}: Medicant comes first on the Essence.",
+    "ja": "{weapon:终点之声}の基質は治癒を優先する。",
+    "ko": "{weapon:终点之声}의 기질은 의료를 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-snowshine",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:涉渊轻甲}、{piece:生物辅助手甲}與兩個{piece:生物辅助护盾针}；精鍛先鍛兩個配件的治療效率，再鍛護甲與手套的治療效率，最後是意志與力量。",
+    "en": "First choice: {piece:涉渊轻甲}, {piece:生物辅助手甲} and two {piece:生物辅助护盾针}; Artificing goes to Treatment Efficiency on the two kits first, then Treatment Efficiency on the armor and gloves, then Will and Strength.",
+    "ja": "第一候補：{piece:涉渊轻甲}、{piece:生物辅助手甲}、{piece:生物辅助护盾针}2つ。加工強化はアクセサリー2つの回復効率、胴と腕の回復効率、最後に意志と筋力の順である。",
+    "ko": "1순위 구성: {piece:涉渊轻甲}, {piece:生物辅助手甲}, {piece:生物辅助护盾针} 두 개. 정밀 단조는 부품 두 개의 치유 효율, 방어구와 장갑의 치유 효율, 마지막으로 의지와 힘 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-snowshine",
+   "kind": "team",
+   "floor": 0,
+   "key": "别礼冰队",
+   "label": {
+    "zh-tw": "{op:别礼}冰隊",
+    "en": "{op:别礼} Cryo team",
+    "ja": "{op:别礼}寒冷チーム",
+    "ko": "{op:别礼} 냉기 파티"
+   },
+   "members": [
+    [
+     "别礼"
+    ],
+    [
+     "赛希"
+    ],
+    [
+     "艾尔黛拉"
+    ],
+    [
+     "昼雪"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:别礼}主 C，{op:赛希}增傷輔助，{op:艾尔黛拉}與{op:昼雪}生存輔助",
+    "en": "{op:别礼} main damage dealer, {op:赛希} damage-buff support, {op:艾尔黛拉} and {op:昼雪} survival supports",
+    "ja": "{op:别礼}がメインアタッカー、{op:赛希}がダメージUPサポート、{op:艾尔黛拉}と{op:昼雪}が生存サポート",
+    "ko": "{op:别礼} 메인 딜러, {op:赛希} 피해 증가 서포터, {op:艾尔黛拉}·{op:昼雪} 생존 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-snowshine",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "别礼冰队",
+   "steps": [
+    {
+     "who": "别礼",
+     "do": "战技"
+    },
+    {
+     "who": "赛希",
+     "do": "战技",
+     "note": {
+      "zh-tw": "施加增益",
+      "en": "buffs",
+      "ja": "バフを付与する",
+      "ko": "버프를 건다"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "重击",
+     "note": {
+      "zh-tw": "施加 1 層寒冷附著",
+      "en": "applies one Cryo Infliction stack",
+      "ja": "寒冷付着を1段階付与する",
+      "ko": "냉기 부착 1스택을 건다"
+     }
+    },
+    {
+     "who": "艾尔黛拉",
+     "do": "连携技"
+    },
+    {
+     "who": "别礼",
+     "do": "重击",
+     "note": {
+      "zh-tw": "第二套",
+      "en": "second string",
+      "ja": "2セット目",
+      "ko": "두 번째 세트"
+     }
+    },
+    {
+     "who": "艾尔黛拉",
+     "do": "战技",
+     "note": {
+      "zh-tw": "施加脆弱",
+      "en": "applies Susceptibility",
+      "ja": "脆弱を付与する",
+      "ko": "취약을 건다"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "连携技"
+    },
+    {
+     "who": "别礼",
+     "do": "重击",
+     "note": {
+      "zh-tw": "視情況打第三套",
+      "en": "a third string if the situation calls for it",
+      "ja": "状況に応じて3セット目",
+      "ko": "상황에 따라 세 번째 세트"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "準備爆發時",
+      "en": "when ready to burst",
+      "ja": "バーストの準備ができたら",
+      "ko": "폭딜 준비가 되면"
+     }
+    },
+    {
+     "who": "别礼",
+     "do": "连携技>终结技"
+    }
+   ],
+   "note": {
+    "zh-tw": "兩個戰技的節奏不同：{op:别礼}的在她每打完一輪重擊連段後重放，{op:赛希}的隔兩輪才重放一次",
+    "en": "the two battle skills keep different beats: {op:别礼} recasts hers after each Final Strike string, while {op:赛希}'s is recast only once per two strings",
+    "ja": "2つの戦技は周期が異なる：{op:别礼}のものは重攻撃の連段を1回終えるたびに、{op:赛希}のものは連段2回に1度だけ使い直す",
+    "ko": "두 배틀 스킬의 주기는 다르다. {op:别礼}의 것은 강력한 일격 연속 공격을 한 번 끝낼 때마다, {op:赛希}의 것은 두 번에 한 번만 다시 쓴다"
+   }
+  },
+  {
+   "source": "bluemushoom-snowshine",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "team:别礼冰队",
+   "text": {
+    "zh-tw": "{op:昼雪}的戰技沒有固定時機，看戰況再放；她用盾擋下敵人的攻擊，同樣會讓寒冷附著上身。",
+    "en": "{op:昼雪}'s battle skill has no fixed slot and goes out when the fight calls for it; when her shield stops an enemy attack, Cryo Infliction lands as well.",
+    "ja": "{op:昼雪}の戦技に決まったタイミングはなく、戦況を見て使う。盾で敵の攻撃を止めたときにも寒冷付着が乗る。",
+    "ko": "{op:昼雪}의 배틀 스킬은 정해진 타이밍 없이 전황을 보고 쓴다. 방패로 적의 공격을 막아 낼 때도 냉기 부착이 걸린다."
+   }
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{op:阿列什}是冰隊與碎冰隊的技力輔助。",
+    "en": "{op:阿列什} is an SP support for Cryo and Shatter teams.",
+    "ja": "{op:阿列什}は寒冷チームと粉砕チームのSP回復サポートである。",
+    "ko": "{op:阿列什}는 냉기 파티와 쇄빙 파티의 스킬 게이지 서포터다."
+   }
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "tip",
+   "topic": "build",
+   "floor": 0,
+   "text": {
+    "zh-tw": "技能等級：{skill:阿列什:basic} 1 級、{skill:阿列什:battle} 10 級、{skill:阿列什:combo} 12 級、{skill:阿列什:ultimate} 10 級；天賦全部點滿；輔助不必練滿。",
+    "en": "Skill levels: {skill:阿列什:basic} 1, {skill:阿列什:battle} 10, {skill:阿列什:combo} 12, {skill:阿列什:ultimate} 10; talents maxed; a support need not be maxed.",
+    "ja": "スキルは{skill:阿列什:basic}をレベル1、{skill:阿列什:battle}をレベル10、{skill:阿列什:combo}をレベル12、{skill:阿列什:ultimate}をレベル10にし、素質はすべて最大にする。サポートなので最大まで育成する必要はない。",
+    "ko": "스킬은 {skill:阿列什:basic} 1레벨, {skill:阿列什:battle} 10레벨, {skill:阿列什:combo} 12레벨, {skill:阿列什:ultimate} 10레벨로 하고, 재능은 모두 최대로 찍는다. 서포터라 최대로 육성할 필요는 없다."
+   }
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "武器推薦順序：{weapon:热熔切割器}、{weapon:逐鳞3.0}。",
+    "en": "Weapons in order of recommendation: {weapon:热熔切割器} and {weapon:逐鳞3.0}.",
+    "ja": "武器の推奨順は{weapon:热熔切割器}、{weapon:逐鳞3.0}である。",
+    "ko": "무기는 {weapon:热熔切割器}, {weapon:逐鳞3.0} 순으로 추천한다."
+   }
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:热熔切割器}的基質優先選流轉。",
+    "en": "For {weapon:热熔切割器}, Essence with Flow comes first.",
+    "ja": "{weapon:热熔切割器}の基質は流回を優先する。",
+    "ko": "{weapon:热熔切割器}의 기질은 흐름 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:逐鳞3.0}的基質優先選力量提升。",
+    "en": "For {weapon:逐鳞3.0}, Essence with Strength comes first.",
+    "ja": "{weapon:逐鳞3.0}の基質は筋力UPを優先する。",
+    "ko": "{weapon:逐鳞3.0}의 기질은 힘 증가 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "首選方案是{piece:拓荒护服}、{piece:长息护手}與兩件{piece:拓荒增量供氧栓}；精鍛先鍛{piece:拓荒增量供氧栓}的副能力加成，再鍛護服與護手的智識與終結技蓄能效率，最後是其餘的敏捷、力量與智識。",
+    "en": "First choice: {piece:拓荒护服}, {piece:长息护手} and two {piece:拓荒增量供氧栓}; artifice the Secondary Attribute of the {piece:拓荒增量供氧栓} first, then the Intellect and Ultimate Gain Efficiency of the suit and gloves, and the remaining Agility, Strength and Intellect last.",
+    "ja": "第一候補は{piece:拓荒护服}、{piece:长息护手}、{piece:拓荒增量供氧栓}2つで、精密加工は{piece:拓荒增量供氧栓}のサブ能力付加、次に防護服と腕の知性と必殺チャージの回復効率、最後に残りの敏捷、筋力、知性の順である。",
+    "ko": "1순위 구성은 {piece:拓荒护服}, {piece:长息护手}, {piece:拓荒增量供氧栓} 2개이며, 정밀 단조는 {piece:拓荒增量供氧栓}의 보조 능력치 보너스, 다음으로 방호복과 보호 장갑의 지능과 궁극기 충전 효율, 마지막으로 나머지 민첩, 힘, 지능 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "team",
+   "floor": 0,
+   "key": "伊冯冰队",
+   "label": {
+    "zh-tw": "{op:伊冯}冰隊",
+    "en": "{op:伊冯} Cryo team",
+    "ja": "{op:伊冯}寒冷チーム",
+    "ko": "{op:伊冯} 냉기 파티"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "赛希"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "阿列什"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:伊冯}主 C，{op:赛希}、{op:洁尔佩塔}增傷輔助，{op:阿列什}技力輔助",
+    "en": "{op:伊冯} main DPS, {op:赛希} and {op:洁尔佩塔} damage-boost supports, {op:阿列什} SP support",
+    "ja": "{op:伊冯}がメインアタッカー、{op:赛希}・{op:洁尔佩塔}がダメージ強化サポート、{op:阿列什}がSP回復サポート",
+    "ko": "{op:伊冯} 메인 딜러, {op:赛希}·{op:洁尔佩塔} 피해 증가 서포터, {op:阿列什} 스킬 게이지 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "伊冯冰队",
+   "steps": [
+    {
+     "who": "赛希",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "起点",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "伊冯",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "主控，按住普攻",
+      "en": "controlled, basic attack held",
+      "ja": "操作キャラで通常攻撃を長押しする",
+      "ko": "직접 조작하며 일반 공격을 누르고 있는다"
+     }
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "战技",
+     "note": {
+      "zh-tw": "施加自然附著",
+      "en": "applies Nature Infliction",
+      "ja": "自然付着を付与",
+      "ko": "자연 부착을 건다"
+     }
+    },
+    {
+     "who": "伊冯",
+     "do": "战技>重击",
+     "note": {
+      "zh-tw": "吃掉附著後立即重擊",
+      "en": "consumes the Infliction, then the Final Strike at once",
+      "ja": "付着を消費してすぐ重攻撃",
+      "ko": "부착을 소모하고 바로 강력한 일격"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "誰有就放誰",
+      "en": "whoever has one ready",
+      "ja": "使える人から使う",
+      "ko": "준비된 사람부터 쓴다"
+     }
+    },
+    {
+     "who": "阿列什",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "趁空檔",
+      "en": "in the gap",
+      "ja": "合間に",
+      "ko": "빈틈에"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "战技"
+    },
+    {
+     "who": "伊冯",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "打兩套，觸發連攜技施加寒冷附著",
+      "en": "two strings, bringing out combo skills that apply Cryo Infliction",
+      "ja": "2セット打ち、連携技で寒冷付着を付ける",
+      "ko": "두 세트를 쳐서 연계 스킬로 냉기 부착을 건다"
+     }
+    },
+    {
+     "who": "伊冯",
+     "do": "战技>重击",
+     "note": {
+      "zh-tw": "寒冷附著 3 或 4 層時吸收，終結技充滿",
+      "en": "at three or four Cryo Infliction stacks, absorbing them fills her ultimate",
+      "ja": "寒冷付着3〜4段階で吸収し、必殺技が溜まる",
+      "ko": "냉기 부착 3~4스택에서 흡수하면 궁극기가 찬다"
+     }
+    },
+    {
+     "who": "赛希",
+     "do": "终结技"
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "誰有就放誰",
+      "en": "whoever has one ready",
+      "ja": "使える人から使う",
+      "ko": "준비된 사람부터 쓴다"
+     }
+    },
+    {
+     "who": "伊冯",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "按住普攻不放",
+      "en": "basic attack held down",
+      "ja": "通常攻撃を押し続ける",
+      "ko": "일반 공격을 계속 누른다"
+     }
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "{op:伊冯}轉身後，完成爆發",
+      "en": "after {op:伊冯} turns around, completing the burst",
+      "ja": "{op:伊冯}が振り向いた後に使い、瞬間火力を出し切る",
+      "ko": "{op:伊冯}이 돌아선 뒤 사용해 폭딜을 마무리"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "team",
+   "floor": 0,
+   "key": "物理碎冰队",
+   "label": {
+    "zh-tw": "物理碎冰隊",
+    "en": "Physical Shatter team",
+    "ja": "物理粉砕チーム",
+    "ko": "물리 쇄빙 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "埃特拉"
+    ],
+    [
+     "阿列什"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:管理员}主 C，{op:陈千语}副 C，{op:埃特拉}附著輔助，{op:阿列什}技力輔助",
+    "en": "{op:管理员} main DPS, {op:陈千语} sub-DPS, {op:埃特拉} Infliction support, {op:阿列什} SP support",
+    "ja": "{op:管理员}がメインアタッカー、{op:陈千语}がサブアタッカー、{op:埃特拉}が付着サポート、{op:阿列什}がSP回復サポート",
+    "ko": "{op:管理员} 메인 딜러, {op:陈千语} 서브 딜러, {op:埃特拉} 부착 서포터, {op:阿列什} 스킬 게이지 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-alesh",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "物理碎冰队",
+   "steps": [
+    {
+     "who": "埃特拉",
+     "do": "战技",
+     "note": {
+      "zh-tw": "與{op:阿列什}的戰技一起起手，凍結敵人",
+      "en": "opener, together with {op:阿列什}'s battle skill, to Solidify the enemy",
+      "ja": "{op:阿列什}の戦技と同時に起点にし、敵を凍結させる",
+      "ko": "{op:阿列什}의 배틀 스킬과 함께 시작해 적을 동결시킨다"
+     }
+    },
+    {
+     "who": "阿列什",
+     "do": "战技"
+    },
+    {
+     "who": "埃特拉",
+     "do": "连携技"
+    },
+    {
+     "who": "阿列什",
+     "do": "连携技"
+    },
+    {
+     "who": "埃特拉",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "兩人的連攜技都觸發後",
+      "en": "once both combo skills have triggered",
+      "ja": "2人の連携技が発動したら",
+      "ko": "두 사람의 연계 스킬이 발동하면"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "補破防",
+      "en": "adds Vulnerability",
+      "ja": "クラッシュを補う",
+      "ko": "방어 불능을 보충"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "note": {
+      "zh-tw": "施加源石結晶",
+      "en": "Originium Crystals applied",
+      "ja": "源石結晶を付与",
+      "ko": "오리지늄 결정을 부여"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "輸出",
+      "en": "for damage",
+      "ja": "火力を出す",
+      "ko": "딜을 넣는다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "猛擊",
+      "en": "Crush",
+      "ja": "猛撃",
+      "ko": "강타"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "另一種起手：凍結交給{op:阿列什}，在他終結技可用時先放終結技再放戰技，後面照常進行",
+    "en": "Alternative opener: when {op:阿列什}'s ultimate is available, he handles the Solidification with his ultimate followed by his battle skill, and the rotation then proceeds as usual",
+    "ja": "別の起点：{op:阿列什}の必殺技が使えるときは、彼が必殺技に続けて戦技を使って凍結を担い、後は通常どおり進める",
+    "ko": "다른 시작 방법: {op:阿列什}의 궁극기를 쓸 수 있으면 그가 궁극기에 이어 배틀 스킬로 동결을 맡고, 이후는 평소대로 진행한다"
+   }
+  },
+  {
+   "source": "bluemushoom-estella",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{op:埃特拉}屬於物理碎冰隊，養成花費少而效果好，對投入不多的玩家很友善。",
+    "en": "{op:埃特拉} belongs in Physical Shatter teams; she costs little to build, works well, and suits players who invest little.",
+    "ja": "{op:埃特拉}は物理粉砕チーム向けで、育成コストが低いわりに効果が高く、投資の少ないプレイヤーにやさしい。",
+    "ko": "{op:埃特拉}는 물리 쇄빙 파티용으로, 육성 비용이 적은데도 효과가 좋아 투자가 적은 플레이어에게 알맞다."
+   }
+  },
+  {
+   "source": "bluemushoom-estella",
+   "kind": "tip",
+   "topic": "build",
+   "floor": 0,
+   "text": {
+    "zh-tw": "技能等級：{skill:埃特拉:basic} 1 級、{skill:埃特拉:battle} 9 級、{skill:埃特拉:combo} 10 級、{skill:埃特拉:ultimate} 9 級；天賦全部點滿；輔助不必練滿。",
+    "en": "Skill levels: {skill:埃特拉:basic} 1, {skill:埃特拉:battle} 9, {skill:埃特拉:combo} 10, {skill:埃特拉:ultimate} 9; talents maxed; a support need not be maxed.",
+    "ja": "スキルは{skill:埃特拉:basic}をレベル1、{skill:埃特拉:battle}をレベル9、{skill:埃特拉:combo}をレベル10、{skill:埃特拉:ultimate}をレベル9にし、素質はすべて最大にする。サポートなので最大まで育成する必要はない。",
+    "ko": "스킬은 {skill:埃特拉:basic} 1레벨, {skill:埃特拉:battle} 9레벨, {skill:埃特拉:combo} 10레벨, {skill:埃特拉:ultimate} 9레벨로 하고, 재능은 모두 최대로 찍는다. 서포터라 최대로 육성할 필요는 없다."
+   }
+  },
+  {
+   "source": "bluemushoom-estella",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "武器推薦順序：{weapon:J.E.T.}、{weapon:O.B.J.尖峰}。",
+    "en": "Weapons in order of recommendation: {weapon:J.E.T.} and {weapon:O.B.J.尖峰}.",
+    "ja": "武器の推奨順は{weapon:J.E.T.}、{weapon:O.B.J.尖峰}である。",
+    "ko": "무기는 {weapon:J.E.T.}, {weapon:O.B.J.尖峰} 순으로 추천한다."
+   }
+  },
+  {
+   "source": "bluemushoom-estella",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:J.E.T.}的基質優先選攻擊提升。",
+    "en": "For {weapon:J.E.T.}, Essence with ATK comes first.",
+    "ja": "{weapon:J.E.T.}の基質は攻撃力UPを優先する。",
+    "ko": "{weapon:J.E.T.}의 기질은 공격력 증가 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-estella",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:O.B.J.尖峰}的基質優先選附術。",
+    "en": "For {weapon:O.B.J.尖峰}, Essence with Infliction comes first.",
+    "ja": "{weapon:O.B.J.尖峰}の基質は付術を優先する。",
+    "ko": "{weapon:O.B.J.尖峰}의 기질은 고통 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-estella",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "首選方案是{piece:碾骨披巾}、{piece:长息护手·壹型}與兩件{piece:长息辅助臂}；精鍛先鍛{piece:长息辅助臂}的終結技蓄能效率，再鍛{piece:碾骨披巾}的意志與{piece:长息护手·壹型}的終結技蓄能效率，最後是其餘的力量、連攜技傷害加成、智識與意志。",
+    "en": "First choice: {piece:碾骨披巾}, {piece:长息护手·壹型} and two {piece:长息辅助臂}; artifice the Ultimate Gain Efficiency of the {piece:长息辅助臂} first, then the Will of {piece:碾骨披巾} and the Ultimate Gain Efficiency of {piece:长息护手·壹型}, and the remaining Strength, Combo Skill DMG Bonus, Intellect and Will last.",
+    "ja": "第一候補は{piece:碾骨披巾}、{piece:长息护手·壹型}、{piece:长息辅助臂}2つで、精密加工は{piece:长息辅助臂}の必殺チャージの回復効率、次に{piece:碾骨披巾}の意志と{piece:长息护手·壹型}の必殺チャージの回復効率、最後に残りの筋力、連携技ダメージUP、知性、意志の順である。",
+    "ko": "1순위 구성은 {piece:碾骨披巾}, {piece:长息护手·壹型}, {piece:长息辅助臂} 2개이며, 정밀 단조는 {piece:长息辅助臂}의 궁극기 충전 효율, 다음으로 {piece:碾骨披巾}의 의지와 {piece:长息护手·壹型}의 궁극기 충전 효율, 마지막으로 나머지 힘, 연계 스킬 피해 보너스, 지능, 의지 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-estella",
+   "kind": "team",
+   "floor": 0,
+   "key": "物理碎冰队",
+   "label": {
+    "zh-tw": "物理碎冰隊",
+    "en": "Physical Shatter team",
+    "ja": "物理粉砕チーム",
+    "ko": "물리 쇄빙 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "埃特拉"
+    ],
+    [
+     "阿列什"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:管理员}主 C，{op:陈千语}副 C，{op:埃特拉}附著輔助，{op:阿列什}技力輔助",
+    "en": "{op:管理员} main DPS, {op:陈千语} sub-DPS, {op:埃特拉} Infliction support, {op:阿列什} SP support",
+    "ja": "{op:管理员}がメインアタッカー、{op:陈千语}がサブアタッカー、{op:埃特拉}が付着サポート、{op:阿列什}がSP回復サポート",
+    "ko": "{op:管理员} 메인 딜러, {op:陈千语} 서브 딜러, {op:埃特拉} 부착 서포터, {op:阿列什} 스킬 게이지 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-estella",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "物理碎冰队",
+   "steps": [
+    {
+     "who": "埃特拉",
+     "do": "战技",
+     "note": {
+      "zh-tw": "與{op:阿列什}的戰技一起起手，凍結敵人",
+      "en": "opener, together with {op:阿列什}'s battle skill, to Solidify the enemy",
+      "ja": "{op:阿列什}の戦技と同時に起点にし、敵を凍結させる",
+      "ko": "{op:阿列什}의 배틀 스킬과 함께 시작해 적을 동결시킨다"
+     }
+    },
+    {
+     "who": "阿列什",
+     "do": "战技"
+    },
+    {
+     "who": "埃特拉",
+     "do": "连携技"
+    },
+    {
+     "who": "阿列什",
+     "do": "连携技"
+    },
+    {
+     "who": "埃特拉",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "兩人的連攜技都觸發後",
+      "en": "once both combo skills have triggered",
+      "ja": "2人の連携技が発動したら",
+      "ko": "두 사람의 연계 스킬이 발동하면"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "補破防",
+      "en": "adds Vulnerability",
+      "ja": "クラッシュを補う",
+      "ko": "방어 불능을 보충"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "note": {
+      "zh-tw": "施加源石結晶",
+      "en": "Originium Crystals applied",
+      "ja": "源石結晶を付与",
+      "ko": "오리지늄 결정을 부여"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "輸出",
+      "en": "for damage",
+      "ja": "火力を出す",
+      "ko": "딜을 넣는다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "猛擊",
+      "en": "Crush",
+      "ja": "猛撃",
+      "ko": "강타"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "另一種起手：凍結交給{op:阿列什}，在他終結技可用時先放終結技再放戰技，後面照常進行",
+    "en": "Alternative opener: when {op:阿列什}'s ultimate is available, he handles the Solidification with his ultimate followed by his battle skill, and the rotation then proceeds as usual",
+    "ja": "別の起点：{op:阿列什}の必殺技が使えるときは、彼が必殺技に続けて戦技を使って凍結を担い、後は通常どおり進める",
+    "ko": "다른 시작 방법: {op:阿列什}의 궁극기를 쓸 수 있으면 그가 궁극기에 이어 배틀 스킬로 동결을 맡고, 이후는 평소대로 진행한다"
+   }
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "pull",
+   "text": {
+    "zh-tw": "{op:余烬}擅長保住隊伍的命，是應付生存壓力時的有力人選。",
+    "en": "{op:余烬} keeps the team alive and is a strong choice when survival is the problem.",
+    "ja": "{op:余烬}はチームを生かしておくのが得意で、生存が課題になる場面で頼れる選択肢である。",
+    "ko": "{op:余烬}는 팀을 살려 두는 데 능해, 생존이 문제가 될 때 든든한 선택지다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能等級：{skill:余烬:basic} 6、{skill:余烬:battle} 6、{skill:余烬:combo} 12、{skill:余烬:ultimate} 10；天賦全部點滿。",
+    "en": "Skill levels: {skill:余烬:basic} 6, {skill:余烬:battle} 6, {skill:余烬:combo} 12, {skill:余烬:ultimate} 10; all talents unlocked.",
+    "ja": "スキルレベルは{skill:余烬:basic}6、{skill:余烬:battle}6、{skill:余烬:combo}12、{skill:余烬:ultimate}10にし、素質はすべて解放する。",
+    "ko": "스킬 레벨은 {skill:余烬:basic} 6, {skill:余烬:battle} 6, {skill:余烬:combo} 12, {skill:余烬:ultimate} 10로 하고 재능은 모두 찍는다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:余烬}作為輔助，不必練到滿配。",
+    "en": "As a support, {op:余烬} need not be built to the maximum.",
+    "ja": "{op:余烬}はサポートなので、最大まで育成する必要はない。",
+    "ko": "{op:余烬}는 서포터이므로 최대치까지 육성할 필요는 없다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為{weapon:大雷斑}（專武）、標為失衡流的{weapon:破碎君王}、{weapon:终点之声}。",
+    "en": "Weapons in order: {weapon:大雷斑} (signature weapon), {weapon:破碎君王} (marked for the Stagger build), {weapon:终点之声}.",
+    "ja": "武器は{weapon:大雷斑}（専用武器）、ブレイク型と記された{weapon:破碎君王}、{weapon:终点之声}の順である。",
+    "ko": "무기는 {weapon:大雷斑}(전용 무기), 불균형형으로 표시된 {weapon:破碎君王}, {weapon:终点之声} 순이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:大雷斑}的基質以醫療詞條優先。",
+    "en": "{weapon:大雷斑}: Essence stat Medicant first.",
+    "ja": "{weapon:大雷斑}の基質は治癒を優先する。",
+    "ko": "{weapon:大雷斑}의 기질은 의료 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:破碎君王}的基質以粉碎詞條優先。",
+    "en": "{weapon:破碎君王}: Essence stat Crusher first.",
+    "ja": "{weapon:破碎君王}の基質は破砕を優先する。",
+    "ko": "{weapon:破碎君王}의 기질은 분쇄 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:终点之声}的基質以生命提升詞條優先。",
+    "en": "{weapon:终点之声}: Essence stat HP first.",
+    "ja": "{weapon:终点之声}の基質はHPアップを優先する。",
+    "ko": "{weapon:终点之声}의 기질은 생명력 증가 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:生物辅助重甲}、{piece:生物辅助臂甲}與兩個{piece:生物辅助接驳器·贰型}；精鍛順序：兩個配件的生命值 → 護甲與護手的力量 → 其餘詞條。",
+    "en": "Preferred set: {piece:生物辅助重甲}, {piece:生物辅助臂甲} and {piece:生物辅助接驳器·贰型} ×2; artificing order: HP on both kits → Strength on the armor and gloves → the other stats.",
+    "ja": "第一候補は{piece:生物辅助重甲}、{piece:生物辅助臂甲}、{piece:生物辅助接驳器·贰型}2つ。精密加工の順番はアクセサリー2つのHP → 胴と腕の筋力 → 残りのステータスである。",
+    "ko": "1순위 세트는 {piece:生物辅助重甲}, {piece:生物辅助臂甲}, {piece:生物辅助接驳器·贰型} 두 개다. 정밀 단조 순서는 부품 두 개의 생명력 → 방어구와 보호 장갑의 힘 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:破碎君王}失衡流：{piece:涉渊重甲}、{piece:点剑战术手甲·壹型}與兩個{piece:点剑定位信标}；精鍛順序：護手的力量與兩個配件的源石技藝強度 → 護甲與護手的源石技藝強度 → 其餘詞條。",
+    "en": "{weapon:破碎君王} Stagger build: {piece:涉渊重甲}, {piece:点剑战术手甲·壹型} and {piece:点剑定位信标} ×2; artificing order: Strength on the gloves and Arts Intensity on both kits → Arts Intensity on the armor and gloves → the other stats.",
+    "ja": "{weapon:破碎君王}のブレイク型は{piece:涉渊重甲}、{piece:点剑战术手甲·壹型}、{piece:点剑定位信标}2つ。精密加工の順番は腕の筋力とアクセサリー2つのアーツ強度 → 胴と腕のアーツ強度 → 残りのステータスである。",
+    "ko": "{weapon:破碎君王} 불균형 세트는 {piece:涉渊重甲}, {piece:点剑战术手甲·壹型}, {piece:点剑定位信标} 두 개다. 정밀 단조 순서는 보호 장갑의 힘, 부품 두 개의 오리지늄 아츠 강도 → 방어구와 보호 장갑의 오리지늄 아츠 강도 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "team",
+   "key": "余烬物理队",
+   "label": {
+    "zh-tw": "{op:余烬}物理隊",
+    "en": "{op:余烬} Physical team",
+    "ja": "{op:余烬}物理チーム",
+    "ko": "{op:余烬} 물리 파티"
+   },
+   "members": [
+    [
+     "余烬"
+    ],
+    [
+     "弭弗"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:余烬}護盾輔助，{op:弭弗}主C，{op:骏卫}技力輔助，{op:陈千语}副C",
+    "en": "{op:余烬} shield support, {op:弭弗} main DPS, {op:骏卫} SP support, {op:陈千语} sub-DPS",
+    "ja": "{op:余烬}がシールド役、{op:弭弗}がメインアタッカー、{op:骏卫}がSP支援、{op:陈千语}がサブアタッカー",
+    "ko": "{op:余烬} 보호 서포터, {op:弭弗} 메인 딜러, {op:骏卫} 스킬 게이지 서포터, {op:陈千语} 서브 딜러"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "rotation",
+   "team": "余烬物理队",
+   "steps": [
+    {
+     "who": "骏卫",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "有就直接放",
+      "en": "cast whenever ready",
+      "ja": "使えるならすぐ使う",
+      "ko": "있으면 바로 사용"
+     }
+    },
+    {
+     "who": "弭弗",
+     "do": "一段战技>二段战技",
+     "note": {
+      "zh-tw": "聚怪並疊 1 層破防",
+      "en": "pulls enemies together and adds one Vulnerability stack",
+      "ja": "敵を集めてクラッシュ1段階",
+      "ko": "적을 모으고 방어 불능 1스택"
+     }
+    },
+    {
+     "who": "余烬",
+     "note": {
+      "zh-tw": "主控幹員挨打後出手",
+      "en": "after the controlled operator is hit",
+      "ja": "操作中のオペレーターが攻撃を受けた後",
+      "ko": "메인 컨트롤 오퍼레이터가 공격받은 뒤"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "與{op:余烬}合計打到 3 層破防",
+      "en": "with {op:余烬}, up to three stacks",
+      "ja": "{op:余烬}と合わせてクラッシュ3段階に",
+      "ko": "{op:余烬}와 합쳐 방어 불능 3스택"
+     }
+    },
+    {
+     "who": "弭弗",
+     "do": "连携技>二段战技>三段战技"
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    },
+    {
+     "who": "弭弗",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "{op:陈千语}的連攜技冷卻好後",
+      "en": "once {op:陈千语}'s combo skill is ready",
+      "ja": "{op:陈千语}の連携技が戻った後",
+      "ko": "{op:陈千语}의 연계 스킬이 돌아온 뒤"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "打到 3 層破防",
+      "en": "up to three stacks",
+      "ja": "クラッシュ3段階に",
+      "ko": "방어 불능 3스택까지"
+     }
+    },
+    {
+     "who": "弭弗",
+     "do": "连携技>二段战技>三段战技",
+     "note": {
+      "zh-tw": "第二套",
+      "en": "the second set",
+      "ja": "2セット目",
+      "ko": "두 번째 세트"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "由玩家操作{op:弭弗}；{op:陈千语}的終結技留到敵人進入失衡再放，{op:余烬}的終結技則看戰況決定時機",
+    "en": "the player controls {op:弭弗}; hold {op:陈千语}'s ultimate until the enemy is Staggered, and time {op:余烬}'s by how the fight goes",
+    "ja": "操作するのは{op:弭弗}。{op:陈千语}の必殺技は敵がブレイク状態になるまで取っておき、{op:余烬}の必殺技は戦況を見て時機を決める",
+    "ko": "조작하는 오퍼레이터는 {op:弭弗}다. {op:陈千语}의 궁극기는 적이 불균형 상태가 될 때까지 아껴 두고, {op:余烬}의 궁극기는 전황을 보고 시점을 정한다"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-ember",
+   "kind": "tip",
+   "topic": "teams",
+   "text": {
+    "zh-tw": "不論哪支隊伍，遇到特殊情況都能把{op:余烬}換上來應對。",
+    "en": "Whatever the team, {op:余烬} can be swapped in to handle special situations.",
+    "ja": "どの編成でも、特殊な状況への備えとして{op:余烬}を入れ替えで加えられる。",
+    "ko": "어떤 파티든 특수한 상황에 대응하려고 {op:余烬}를 바꿔 넣을 수 있다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{op:狼卫}能以低成本施加灼熱附著，並穩定打出範圍燃燒。",
+    "en": "{op:狼卫} applies Heat Infliction at low cost and reliably sets off Combustion over an area.",
+    "ja": "{op:狼卫}は低コストで灼熱付着を付与し、範囲燃焼を安定して起こせる。",
+    "ko": "{op:狼卫}는 낮은 비용으로 열기 부착을 걸고, 범위 연소를 안정적으로 일으킨다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{skill:狼卫:basic}、{skill:狼卫:battle}、{skill:狼卫:combo}、{skill:狼卫:ultimate}都留在 1 級，天賦預設點滿。",
+    "en": "{skill:狼卫:basic}, {skill:狼卫:battle}, {skill:狼卫:combo} and {skill:狼卫:ultimate} all left at level 1, talents all taken by default.",
+    "ja": "{skill:狼卫:basic}・{skill:狼卫:battle}・{skill:狼卫:combo}・{skill:狼卫:ultimate}はすべてレベル1のままで、素質は初期設定どおりすべて取る。",
+    "ko": "{skill:狼卫:basic}·{skill:狼卫:battle}·{skill:狼卫:combo}·{skill:狼卫:ultimate} 모두 1레벨로 두고, 재능은 기본대로 모두 찍는다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為專武{weapon:同类相食}、{weapon:O.B.J.迅极}、{weapon:楔子}。",
+    "en": "Weapons in order: the signature weapon {weapon:同类相食}, {weapon:O.B.J.迅极}, {weapon:楔子}.",
+    "ja": "武器は専用武器{weapon:同类相食}、{weapon:O.B.J.迅极}、{weapon:楔子}の順である。",
+    "ko": "무기는 전용 무기 {weapon:同类相食}, {weapon:O.B.J.迅极}, {weapon:楔子} 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:同类相食}的基質以附術優先。",
+    "en": "{weapon:同类相食}: Infliction comes first on the Essence.",
+    "ja": "{weapon:同类相食}の基質は付術を優先する。",
+    "ko": "{weapon:同类相食}의 기질은 고통을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:O.B.J.迅极}的基質以終結技蓄能效率提升優先。",
+    "en": "{weapon:O.B.J.迅极}: ULT Efficiency comes first on the Essence.",
+    "ja": "{weapon:O.B.J.迅极}の基質は必殺技効率UPを優先する。",
+    "ko": "{weapon:O.B.J.迅极}의 기질은 궁극기 충전 효율 증가를 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:楔子}的基質以主能力提升優先。",
+    "en": "{weapon:楔子}: Main Attribute comes first on the Essence.",
+    "ja": "{weapon:楔子}の基質はメイン能力UPを優先する。",
+    "ko": "{weapon:楔子}의 기질은 주요 능력치 증가를 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:落潮轻甲}、{piece:长息护手}與兩個{piece:纾难印章}；精鍛先鍛兩個印章的終結技蓄能效率，再鍛護甲與手套的終結技蓄能效率，最後是智識與力量。",
+    "en": "First choice: {piece:落潮轻甲}, {piece:长息护手} and two {piece:纾难印章}; Artificing goes to Ultimate Gain Efficiency on the two seals first, then Ultimate Gain Efficiency on the armor and gloves, then Intellect and Strength.",
+    "ja": "第一候補：{piece:落潮轻甲}、{piece:长息护手}、{piece:纾难印章}2つ。加工強化は印章2つの必殺チャージの回復効率、胴と腕の必殺チャージの回復効率、最後に知性と筋力の順である。",
+    "ko": "1순위 구성: {piece:落潮轻甲}, {piece:长息护手}, {piece:纾难印章} 두 개. 정밀 단조는 도장 두 개의 궁극기 충전 효율, 방어구와 장갑의 궁극기 충전 효율, 마지막으로 지능과 힘 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "reply": 861150681,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:狼卫}留著{piece:落潮轻甲}即可，換成{piece:纾难护甲}並不划算：多出的智識他用不上，終結技蓄能效率的增加也很有限。",
+    "en": "{op:狼卫} can keep {piece:落潮轻甲}; switching to {piece:纾难护甲} does not pay: he has no use for the extra Intellect, and it adds little Ultimate Gain Efficiency.",
+    "ja": "{op:狼卫}は{piece:落潮轻甲}のままでよく、{piece:纾难护甲}に替えても割に合わない：増える知性は彼には使い道がなく、必殺チャージの回復効率の上乗せもわずかである。",
+    "ko": "{op:狼卫}는 {piece:落潮轻甲}를 그대로 써도 된다. {piece:纾难护甲}로 바꾸는 것은 손해다: 늘어나는 지능은 그에게 쓸모가 없고, 궁극기 충전 효율 증가도 미미하다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "team",
+   "floor": 0,
+   "key": "莱万汀火队",
+   "label": {
+    "zh-tw": "{op:莱万汀}火隊",
+    "en": "{op:莱万汀} Heat team",
+    "ja": "{op:莱万汀}灼熱チーム",
+    "ko": "{op:莱万汀} 열기 파티"
+   },
+   "members": [
+    [
+     "莱万汀"
+    ],
+    [
+     "狼卫"
+    ],
+    [
+     "卡缪"
+    ],
+    [
+     "艾尔黛拉"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:莱万汀}主 C，{op:狼卫}附著輔助，{op:卡缪}技力輔助，{op:艾尔黛拉}生存輔助",
+    "en": "{op:莱万汀} main damage dealer, {op:狼卫} Infliction support, {op:卡缪} SP support, {op:艾尔黛拉} survival support",
+    "ja": "{op:莱万汀}がメインアタッカー、{op:狼卫}が付着サポート、{op:卡缪}がSPサポート、{op:艾尔黛拉}が生存サポート",
+    "ko": "{op:莱万汀} 메인 딜러, {op:狼卫} 부착 서포터, {op:卡缪} 스킬 게이지 서포터, {op:艾尔黛拉} 생존 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "莱万汀火队",
+   "steps": [
+    {
+     "who": "卡缪",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手，施加灼熱附著",
+      "en": "opener, applies Heat Infliction",
+      "ja": "開幕に灼熱付着を付与する",
+      "ko": "시작하며 열기 부착을 건다"
+     }
+    },
+    {
+     "who": "狼卫",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "由此觸發",
+      "en": "triggered by it",
+      "ja": "これにより発動する",
+      "ko": "이것으로 발동한다"
+     }
+    },
+    {
+     "who": "莱万汀",
+     "do": "重击",
+     "note": {
+      "zh-tw": "把附著轉為熔火；{op:艾尔黛拉}的連攜技也在這一下被觸發",
+      "en": "turns the Infliction into Melting Flame; the same hit sets off {op:艾尔黛拉}'s combo skill",
+      "ja": "付着を劫火に変える。同じ一撃で{op:艾尔黛拉}の連携技も発動する",
+      "ko": "부착을 녹아내린 불꽃으로 바꾼다. 같은 일격으로 {op:艾尔黛拉}의 연계 스킬도 발동한다"
+     }
+    },
+    {
+     "who": "艾尔黛拉",
+     "do": "连携技"
+    },
+    {
+     "who": "艾尔黛拉",
+     "do": "战技",
+     "note": {
+      "zh-tw": "可選；腐蝕出現後，用它附上法術脆弱",
+      "en": "optional; once Corrosion is up, it adds Arts Susceptibility",
+      "ja": "任意。腐食が起きたら、これでアーツ脆弱を乗せる",
+      "ko": "선택. 부식이 생긴 뒤 이것으로 아츠 취약을 얹는다"
+     }
+    },
+    {
+     "who": "卡缪",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "可選，在這個時間點",
+      "en": "optional, at this point",
+      "ja": "任意、このタイミングで",
+      "ko": "선택, 이 시점에"
+     }
+    },
+    {
+     "who": "莱万汀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技：消耗連擊打出傷害，同時累積終結技能量",
+      "en": "the enhanced battle skill: spends the Link on damage while building ultimate energy",
+      "ja": "強化戦技：リンクを消費してダメージを出しつつ、必殺チャージをためる",
+      "ko": "강화 배틀 스킬: 연타를 소모해 피해를 내면서 궁극기 에너지를 모은다"
+     }
+    },
+    {
+     "who": "莱万汀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "能量充滿後",
+      "en": "once fully charged",
+      "ja": "チャージが満タンになったら",
+      "ko": "에너지가 가득 차면"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "team:莱万汀火队",
+   "text": {
+    "zh-tw": "{op:莱万汀}放終結技的期間，強化戰技也能用上連擊，來源是{op:卡缪}的終結技與追獵。",
+    "en": "While {op:莱万汀}'s ultimate is active, her enhanced battle skill can still get a Link, supplied by {op:卡缪}'s ultimate and Hunter Pursuit.",
+    "ja": "{op:莱万汀}の必殺技中も強化戦技はリンクを使える。その供給源は{op:卡缪}の必殺技と追及である。",
+    "ko": "{op:莱万汀}의 궁극기 동안에도 강화 배틀 스킬이 연타를 쓸 수 있으며, 그 연타는 {op:卡缪}의 궁극기와 추적에서 나온다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "team:莱万汀火队",
+   "text": {
+    "zh-tw": "{op:狼卫}潛能全滿時，終結技會讓連攜技重新就緒，他能上附著的次數因此變多。",
+    "en": "With every potential, {op:狼卫}'s ultimate makes his combo skill ready again, so he gets to apply Infliction more times.",
+    "ja": "潜在がすべてそろった{op:狼卫}は、必殺技で連携技が再び使えるようになり、付着を付ける回数が増える。",
+    "ko": "잠재 능력이 모두 갖춰진 {op:狼卫}는 궁극기로 연계 스킬이 다시 준비되므로, 부착을 거는 횟수가 늘어난다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "team",
+   "floor": 0,
+   "key": "洛茜混伤队",
+   "label": {
+    "zh-tw": "{op:洛茜}混傷隊",
+    "en": "{op:洛茜} mixed-damage team",
+    "ja": "{op:洛茜}混合チーム",
+    "ko": "{op:洛茜} 혼합 파티"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "弭弗"
+    ],
+    [
+     "狼卫"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:洛茜}主 C，{op:弭弗}副 C，{op:狼卫}附著輔助，{op:洁尔佩塔}增傷輔助",
+    "en": "{op:洛茜} main damage dealer, {op:弭弗} sub damage dealer, {op:狼卫} Infliction support, {op:洁尔佩塔} damage-buff support",
+    "ja": "{op:洛茜}がメインアタッカー、{op:弭弗}がサブアタッカー、{op:狼卫}が付着サポート、{op:洁尔佩塔}がダメージUPサポート",
+    "ko": "{op:洛茜} 메인 딜러, {op:弭弗} 서브 딜러, {op:狼卫} 부착 서포터, {op:洁尔佩塔} 피해 증가 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "洛茜混伤队",
+   "steps": [
+    {
+     "who": "洁尔佩塔",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手，施加自然附著",
+      "en": "opener, applies Nature Infliction",
+      "ja": "開幕に自然付着を付与する",
+      "ko": "시작하며 자연 부착을 건다"
+     }
+    },
+    {
+     "who": "狼卫",
+     "do": "连携技>终结技>连携技",
+     "note": {
+      "zh-tw": "時機偏緊、值得練習：終結技得搶在第一發連攜技打中之前",
+      "en": "tight timing worth practising: the ultimate has to go out ahead of the first combo skill's hit",
+      "ja": "タイミングが厳しく練習が要る：必殺技は1発目の連携技が当たるより先に出す",
+      "ko": "타이밍이 빡빡해 연습할 만하다: 궁극기를 첫 연계 스킬이 맞기 전에 먼저 내야 한다"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技"
+    },
+    {
+     "who": "洛茜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第 4 層破防",
+      "en": "fourth Vulnerability stack",
+      "ja": "クラッシュ4段階目",
+      "ko": "방어 불능 4스택"
+     }
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技"
+    },
+    {
+     "who": "洛茜",
+     "do": "终结技"
+    },
+    {
+     "who": "弭弗",
+     "do": "连携技>二段战技>三段战技"
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "team:洛茜混伤队",
+   "text": {
+    "zh-tw": "這支隊伍的{op:狼卫}必須是 5 潛。",
+    "en": "{op:狼卫} must be at Potential 5 for this team.",
+    "ja": "この編成の{op:狼卫}は潜在5が必須である。",
+    "ko": "이 파티의 {op:狼卫}는 잠재 능력 5가 필수다."
+   }
+  },
+  {
+   "source": "bluemushoom-wulfgard",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "team:洛茜混伤队",
+   "text": {
+    "zh-tw": "{op:洛茜}的終結技還沒好時，等破防疊滿 4 層，{op:弭弗}就以連攜技直接銜接戰技；她自己的終結技何時用都行。",
+    "en": "If {op:洛茜}'s ultimate is not up, {op:弭弗} links her combo skill straight into her battle skill once Vulnerability reaches four stacks; her own ultimate fits wherever it suits.",
+    "ja": "{op:洛茜}の必殺技が溜まっていない場合、クラッシュが4段階に達したら{op:弭弗}は連携技からすぐ戦技へつなぐ。彼女自身の必殺技はいつ使ってもよい。",
+    "ko": "{op:洛茜}의 궁극기가 준비되지 않았다면, 방어 불능이 4스택에 이르는 대로 {op:弭弗}가 연계 스킬에서 곧장 배틀 스킬로 잇는다. 그녀 자신의 궁극기는 아무 때나 써도 된다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{op:秋栗}能為多種隊伍回技力，養成投入少的玩家也容易用上。",
+    "en": "{op:秋栗} restores SP for many kinds of team, and players who invest little can make good use of her.",
+    "ja": "{op:秋栗}は多くの編成でSPを回復でき、育成にあまり投資しないプレイヤーでも使いやすい。",
+    "ko": "{op:秋栗}는 여러 파티에서 스킬 게이지를 회복해 주며, 투자가 적은 플레이어도 쓰기 쉽다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "tip",
+   "topic": "build",
+   "floor": 0,
+   "text": {
+    "zh-tw": "技能等級：{skill:秋栗:basic} 1 級、{skill:秋栗:battle} 1 級、{skill:秋栗:combo} 1 級、{skill:秋栗:ultimate} 12 級；天賦全部點滿；輔助不必練滿。",
+    "en": "Skill levels: {skill:秋栗:basic} 1, {skill:秋栗:battle} 1, {skill:秋栗:combo} 1, {skill:秋栗:ultimate} 12; talents maxed; a support need not be maxed.",
+    "ja": "スキルは{skill:秋栗:basic}をレベル1、{skill:秋栗:battle}をレベル1、{skill:秋栗:combo}をレベル1、{skill:秋栗:ultimate}をレベル12にし、素質はすべて最大にする。サポートなので最大まで育成する必要はない。",
+    "ko": "스킬은 {skill:秋栗:basic} 1레벨, {skill:秋栗:battle} 1레벨, {skill:秋栗:combo} 1레벨, {skill:秋栗:ultimate} 12레벨로 하고, 재능은 모두 최대로 찍는다. 서포터라 최대로 육성할 필요는 없다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "武器推薦順序：{weapon:热熔切割器}、{weapon:O.B.J.轻芒}、{weapon:坚城铸造者}。",
+    "en": "Weapons in order of recommendation: {weapon:热熔切割器}, {weapon:O.B.J.轻芒}, {weapon:坚城铸造者}.",
+    "ja": "武器の推奨順は{weapon:热熔切割器}、{weapon:O.B.J.轻芒}、{weapon:坚城铸造者}である。",
+    "ko": "무기는 {weapon:热熔切割器}, {weapon:O.B.J.轻芒}, {weapon:坚城铸造者} 순으로 추천한다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:热熔切割器}的基質優先選流轉。",
+    "en": "For {weapon:热熔切割器}, Essence with Flow comes first.",
+    "ja": "{weapon:热熔切割器}の基質は流回を優先する。",
+    "ko": "{weapon:热熔切割器}의 기질은 흐름 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:O.B.J.轻芒}的基質優先選流轉。",
+    "en": "For {weapon:O.B.J.轻芒}, Essence with Flow comes first.",
+    "ja": "{weapon:O.B.J.轻芒}の基質は流回を優先する。",
+    "ko": "{weapon:O.B.J.轻芒}의 기질은 흐름 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{weapon:坚城铸造者}的基質優先選終結技蓄能效率提升。",
+    "en": "For {weapon:坚城铸造者}, Essence with ULT Efficiency comes first.",
+    "ja": "{weapon:坚城铸造者}の基質は必殺技効率UPを優先する。",
+    "ko": "{weapon:坚城铸造者}의 기질은 궁극기 충전 효율 증가 옵션을 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "首選方案是{piece:纾难护甲}、{piece:涉渊护手}與兩件{piece:纾难印章}；精鍛先鍛{piece:纾难印章}的終結技蓄能效率，再鍛護甲與護手的智識與終結技蓄能效率，最後是{piece:纾难印章}的智識。",
+    "en": "First choice: {piece:纾难护甲}, {piece:涉渊护手} and two {piece:纾难印章}; artifice the Ultimate Gain Efficiency of the {piece:纾难印章} first, then the Intellect and Ultimate Gain Efficiency of the armor and gloves, and the Intellect of the {piece:纾难印章} last.",
+    "ja": "第一候補は{piece:纾难护甲}、{piece:涉渊护手}、{piece:纾难印章}2つで、精密加工は{piece:纾难印章}の必殺チャージの回復効率、次に防具と腕の知性と必殺チャージの回復効率、最後に{piece:纾难印章}の知性の順である。",
+    "ko": "1순위 구성은 {piece:纾难护甲}, {piece:涉渊护手}, {piece:纾难印章} 2개이며, 정밀 단조는 {piece:纾难印章}의 궁극기 충전 효율, 다음으로 방어구와 보호 장갑의 지능과 궁극기 충전 효율, 마지막으로 {piece:纾难印章}의 지능 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "tip",
+   "topic": "gear",
+   "floor": 0,
+   "text": {
+    "zh-tw": "備選方案是{piece:拓荒护服}、{piece:涉渊护手}與兩件{piece:拓荒增量供氧栓}；精鍛先鍛{piece:拓荒增量供氧栓}的副能力加成，再鍛護服與護手的智識與終結技蓄能效率，最後是其餘的敏捷與智識。",
+    "en": "Alternative: {piece:拓荒护服}, {piece:涉渊护手} and two {piece:拓荒增量供氧栓}; artifice the Secondary Attribute of the {piece:拓荒增量供氧栓} first, then the Intellect and Ultimate Gain Efficiency of the suit and gloves, and the remaining Agility and Intellect last.",
+    "ja": "代替案は{piece:拓荒护服}、{piece:涉渊护手}、{piece:拓荒增量供氧栓}2つで、精密加工は{piece:拓荒增量供氧栓}のサブ能力付加、次に防護服と腕の知性と必殺チャージの回復効率、最後に残りの敏捷と知性の順である。",
+    "ko": "대안 구성은 {piece:拓荒护服}, {piece:涉渊护手}, {piece:拓荒增量供氧栓} 2개이며, 정밀 단조는 {piece:拓荒增量供氧栓}의 보조 능력치 보너스, 다음으로 방호복과 보호 장갑의 지능과 궁극기 충전 효율, 마지막으로 나머지 민첩과 지능 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "reason",
+   "topic": "gear",
+   "reply": 870928640,
+   "text": {
+    "zh-tw": "{op:秋栗}裝備上的智識並非重點，這些裝備是為了終結技蓄能效率才選的。",
+    "en": "The Intellect on {op:秋栗}'s gear is beside the point; the pieces are chosen for their Ultimate Gain Efficiency.",
+    "ja": "{op:秋栗}の装備に付く知性は重要ではなく、必殺チャージの回復効率のために選んだ装備である。",
+    "ko": "{op:秋栗} 장비의 지능은 중요하지 않으며, 그 장비들은 궁극기 충전 효율 때문에 고른 것이다."
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "team",
+   "floor": 0,
+   "key": "莱万汀火队",
+   "label": {
+    "zh-tw": "{op:莱万汀}火隊",
+    "en": "{op:莱万汀} Heat team",
+    "ja": "{op:莱万汀}灼熱チーム",
+    "ko": "{op:莱万汀} 열기 파티"
+   },
+   "members": [
+    [
+     "莱万汀"
+    ],
+    [
+     "狼卫"
+    ],
+    [
+     "秋栗"
+    ],
+    [
+     "艾尔黛拉"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:莱万汀}主 C，{op:狼卫}附著輔助，{op:秋栗}技力輔助，{op:艾尔黛拉}生存輔助",
+    "en": "{op:莱万汀} main DPS, {op:狼卫} Infliction support, {op:秋栗} SP support, {op:艾尔黛拉} survival support",
+    "ja": "{op:莱万汀}がメインアタッカー、{op:狼卫}が付着サポート、{op:秋栗}がSP回復サポート、{op:艾尔黛拉}が生存サポート",
+    "ko": "{op:莱万汀} 메인 딜러, {op:狼卫} 부착 서포터, {op:秋栗} 스킬 게이지 서포터, {op:艾尔黛拉} 생존 서포터"
+   }
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "莱万汀火队",
+   "steps": [
+    {
+     "who": "秋栗",
+     "do": "战技",
+     "note": {
+      "zh-tw": "觸發{op:狼卫}的連攜技",
+      "en": "triggers {op:狼卫}'s combo skill",
+      "ja": "{op:狼卫}の連携技を発動させる",
+      "ko": "{op:狼卫}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "狼卫",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "群體施加灼熱附著",
+      "en": "Heat Infliction on the group",
+      "ja": "範囲に灼熱付着",
+      "ko": "광역 열기 부착"
+     }
+    },
+    {
+     "who": "莱万汀",
+     "do": "重击",
+     "note": {
+      "zh-tw": "吸收附著，獲得熔火",
+      "en": "absorbs the Infliction for Melting Flame",
+      "ja": "付着を吸収して劫火を得る",
+      "ko": "부착을 흡수해 녹아내린 불꽃을 얻는다"
+     }
+    },
+    {
+     "who": "艾尔黛拉",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "同時觸發",
+      "en": "triggered at the same time",
+      "ja": "同時に発動",
+      "ko": "동시에 발동"
+     }
+    },
+    {
+     "who": "艾尔黛拉",
+     "do": "战技",
+     "note": {
+      "zh-tw": "可選，腐蝕觸發後施放；施加法術脆弱",
+      "en": "optional, after the Corrosion triggers; applies Arts Susceptibility",
+      "ja": "任意。腐食の発動後に使い、アーツ脆弱を付与",
+      "ko": "선택. 부식 발동 후 사용해 아츠 취약 부여"
+     }
+    },
+    {
+     "who": "莱万汀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技，輸出並充能",
+      "en": "enhanced battle skill, for damage and Ultimate charge",
+      "ja": "強化戦技で火力を出しつつチャージする",
+      "ko": "강화 배틀 스킬로 딜과 충전"
+     }
+    },
+    {
+     "who": "莱万汀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "充滿後，在場上輸出",
+      "en": "once charged, deals damage on the field",
+      "ja": "溜まったら場に出て火力を出す",
+      "ko": "충전되면 필드에서 딜"
+     }
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-akekuri",
+   "kind": "tip",
+   "topic": "teams",
+   "floor": 0,
+   "text": {
+    "zh-tw": "手上幹員少的時候，物理隊或冰隊也可以放進{op:秋栗}，專門回技力。",
+    "en": "A player with few operators can also put {op:秋栗} in a Physical or Cryo team just to restore SP.",
+    "ja": "所持オペレーターが少ないプレイヤーは、物理チームや寒冷チームにも{op:秋栗}をSP回復専門で入れられる。",
+    "ko": "오퍼레이터가 적은 플레이어는 물리 파티나 냉기 파티에도 {op:秋栗}를 스킬 게이지 회복 전담으로 넣을 수 있다."
+   }
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "pull",
+   "text": {
+    "zh-tw": "{op:管理员}是物理隊的核心輸出位，既能增益全隊，也能自己打出傷害。",
+    "en": "{op:管理员} is the physical team's main damage slot, buffing the whole team while dealing damage.",
+    "ja": "{op:管理员}は物理チームの中心アタッカーで、チーム全体を強化しつつ自らも火力を出せる。",
+    "ko": "{op:管理员}는 물리 파티의 핵심 딜러로, 팀 전체를 강화하면서 직접 딜도 넣는다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能等級：{skill:管理员:basic} 6、{skill:管理员:battle} 9、{skill:管理员:combo} 12、{skill:管理员:ultimate} 12；天賦全部點滿。",
+    "en": "Skill levels: {skill:管理员:basic} 6, {skill:管理员:battle} 9, {skill:管理员:combo} 12, {skill:管理员:ultimate} 12; all talents unlocked.",
+    "ja": "スキルレベルは{skill:管理员:basic}6、{skill:管理员:battle}9、{skill:管理员:combo}12、{skill:管理员:ultimate}12にし、素質はすべて解放する。",
+    "ko": "스킬 레벨은 {skill:管理员:basic} 6, {skill:管理员:battle} 9, {skill:管理员:combo} 12, {skill:管理员:ultimate} 12로 하고 재능은 모두 찍는다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為{weapon:宏愿}（專武）、{weapon:钢铁余音}。",
+    "en": "Weapons in order: {weapon:宏愿} (signature weapon), {weapon:钢铁余音}.",
+    "ja": "武器は{weapon:宏愿}（専用武器）、{weapon:钢铁余音}の順である。",
+    "ko": "무기는 {weapon:宏愿}(전용 무기), {weapon:钢铁余音} 순이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:宏愿}的基質以攻擊提升詞條優先。",
+    "en": "{weapon:宏愿}: Essence stat ATK first.",
+    "ja": "{weapon:宏愿}の基質は攻撃力UPを優先する。",
+    "ko": "{weapon:宏愿}의 기질은 공격력 증가 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:钢铁余音}的基質以敏捷提升詞條優先。",
+    "en": "{weapon:钢铁余音}: Essence stat Agility first.",
+    "ja": "{weapon:钢铁余音}の基質は敏捷UPを優先する。",
+    "ko": "{weapon:钢铁余音}의 기질은 민첩 증가 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:旧锋装甲·壹型}、{piece:旧锋手甲·壹型}與兩個{piece:旧锋刺刃·壹型}；精鍛順序：護甲與護手的敏捷 → 護手的源石技藝強度與兩個配件的物理傷害 → 其餘詞條。",
+    "en": "Preferred set: {piece:旧锋装甲·壹型}, {piece:旧锋手甲·壹型} and {piece:旧锋刺刃·壹型} ×2; artificing order: Agility on the armor and gloves → Arts Intensity on the gloves and Physical DMG on both kits → the other stats.",
+    "ja": "第一候補は{piece:旧锋装甲·壹型}、{piece:旧锋手甲·壹型}、{piece:旧锋刺刃·壹型}2つ。精密加工の順番は胴と腕の敏捷 → 腕のアーツ強度とアクセサリー2つの物理ダメージ → 残りのステータスである。",
+    "ko": "1순위 세트는 {piece:旧锋装甲·壹型}, {piece:旧锋手甲·壹型}, {piece:旧锋刺刃·壹型} 두 개다. 정밀 단조 순서는 방어구와 보호 장갑의 민첩 → 보호 장갑의 오리지늄 아츠 강도, 부품 두 개의 물리 피해 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "另一套同樣標為首選的方案：{piece:点剑重装甲}、{piece:轻超域护手}與兩個{piece:点剑火石}；精鍛順序：護甲與護手的敏捷 → 護手的源石技藝強度與兩個配件的物理傷害 → 其餘詞條。",
+    "en": "Another set, also marked preferred: {piece:点剑重装甲}, {piece:轻超域护手} and {piece:点剑火石} ×2; artificing order: Agility on the armor and gloves → Arts Intensity on the gloves and Physical DMG on both kits → the other stats.",
+    "ja": "同じく第一候補とされたもう一つの組み合わせは{piece:点剑重装甲}、{piece:轻超域护手}、{piece:点剑火石}2つ。精密加工の順番は胴と腕の敏捷 → 腕のアーツ強度とアクセサリー2つの物理ダメージ → 残りのステータスである。",
+    "ko": "마찬가지로 1순위로 표시된 다른 세트는 {piece:点剑重装甲}, {piece:轻超域护手}, {piece:点剑火石} 두 개다. 정밀 단조 순서는 방어구와 보호 장갑의 민첩 → 보호 장갑의 오리지늄 아츠 강도, 부품 두 개의 물리 피해 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "team",
+   "key": "高配物理队",
+   "label": {
+    "zh-tw": "高配物理隊",
+    "en": "High-end Physical team",
+    "ja": "高育成物理チーム",
+    "ko": "고스펙 물리 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "黎风"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:管理员}主C，{op:骏卫}技力輔助，{op:黎风}與{op:陈千语}副C",
+    "en": "{op:管理员} main DPS, {op:骏卫} SP support, {op:黎风} and {op:陈千语} sub-DPS",
+    "ja": "{op:管理员}がメインアタッカー、{op:骏卫}がSP支援、{op:黎风}と{op:陈千语}がサブアタッカー",
+    "ko": "{op:管理员} 메인 딜러, {op:骏卫} 스킬 게이지 서포터, {op:黎风}과 {op:陈千语} 서브 딜러"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "rotation",
+   "team": "高配物理队",
+   "variant": {
+    "zh-tw": "{op:黎风}沒有終結技時",
+    "en": "without {op:黎风}'s ultimate",
+    "ja": "{op:黎风}の必殺技がないとき",
+    "ko": "{op:黎风}의 궁극기가 없을 때"
+   },
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控幹員（{op:管理员}或{op:陈千语}）的第一套",
+      "en": "the controlled operator ({op:管理员} or {op:陈千语}), first chain",
+      "ja": "操作中のオペレーター（{op:管理员}か{op:陈千语}）の1セット目",
+      "ko": "메인 컨트롤 오퍼레이터({op:管理员} 또는 {op:陈千语})의 첫 세트"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "連續施放三人的連攜技",
+      "en": "three combo skills in a row",
+      "ja": "3人の連携技を続けて使う",
+      "ko": "세 명의 연계 스킬을 연달아 사용"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "消耗兩層破防即可",
+      "en": "consuming two Vulnerability stacks is enough",
+      "ja": "クラッシュ2段階の消費で足りる",
+      "ko": "방어 불능 2스택 소모로 충분"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "或{op:陈千语}，兩人擇一",
+      "en": "or {op:陈千语}, one of the two",
+      "ja": "または{op:陈千语}、どちらか1人",
+      "ko": "또는 {op:陈千语}, 둘 중 한 명"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "rotation",
+   "team": "高配物理队",
+   "variant": {
+    "zh-tw": "{op:黎风}有終結技時",
+    "en": "with {op:黎风}'s ultimate ready",
+    "ja": "{op:黎风}の必殺技があるとき",
+    "ko": "{op:黎风}의 궁극기가 있을 때"
+   },
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控幹員的第一套",
+      "en": "the controlled operator, first chain",
+      "ja": "操作中のオペレーターの1セット目",
+      "ko": "메인 컨트롤 오퍼레이터의 첫 세트"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "連續施放三人的連攜技",
+      "en": "three combo skills in a row",
+      "ja": "3人の連携技を続けて使う",
+      "ko": "세 명의 연계 스킬을 연달아 사용"
+     }
+    },
+    {
+     "who": "黎风",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "{op:黎风}終結技的第二段落下後",
+      "en": "after the second hit of {op:黎风}'s ultimate lands",
+      "ja": "{op:黎风}の必殺技の2段目が落ちた後",
+      "ko": "{op:黎风} 궁극기의 2단이 떨어진 뒤"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "或{op:陈千语}，兩人擇一",
+      "en": "or {op:陈千语}, one of the two",
+      "ja": "または{op:陈千语}、どちらか1人",
+      "ko": "또는 {op:陈千语}, 둘 중 한 명"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "team",
+   "key": "物理碎冰队",
+   "label": {
+    "zh-tw": "物理碎冰隊",
+    "en": "Physical Shatter team",
+    "ja": "物理砕氷チーム",
+    "ko": "물리 쇄빙 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "埃特拉"
+    ],
+    [
+     "阿列什"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:管理员}主C，{op:陈千语}副C，{op:埃特拉}附著輔助，{op:阿列什}技力輔助",
+    "en": "{op:管理员} main DPS, {op:陈千语} sub-DPS, {op:埃特拉} Infliction support, {op:阿列什} SP support",
+    "ja": "{op:管理员}がメインアタッカー、{op:陈千语}がサブアタッカー、{op:埃特拉}が付着役、{op:阿列什}がSP支援",
+    "ko": "{op:管理员} 메인 딜러, {op:陈千语} 서브 딜러, {op:埃特拉} 부착 서포터, {op:阿列什} 스킬 게이지 서포터"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "rotation",
+   "team": "物理碎冰队",
+   "steps": [
+    {
+     "who": "埃特拉",
+     "do": "战技"
+    },
+    {
+     "who": "阿列什",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手凍結",
+      "en": "opening Solidification",
+      "ja": "開幕で凍結",
+      "ko": "시작부터 동결"
+     }
+    },
+    {
+     "who": "埃特拉",
+     "do": "连携技"
+    },
+    {
+     "who": "阿列什",
+     "do": "连携技"
+    },
+    {
+     "who": "埃特拉",
+     "do": "终结技"
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "補破防",
+      "en": "adds Vulnerability",
+      "ja": "クラッシュを補う",
+      "ko": "방어 불능을 보충"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "施加源石結晶",
+      "en": "applies Originium Crystals",
+      "ja": "源石結晶を付ける",
+      "ko": "오리지늄 결정을 건다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "猛擊",
+      "en": "Crush",
+      "ja": "猛撃",
+      "ko": "강타"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "要是{op:阿列什}的終結技已經充滿，開場的凍結就由他的終結技與戰技一起打出，後面照原樣進行",
+    "en": "if {op:阿列什}'s ultimate is charged, his ultimate and battle skill together open with Solidification, and the rest runs as usual",
+    "ja": "{op:阿列什}の必殺技がたまっていれば、開幕の凍結は彼の必殺技と戦技で行い、以降は通常どおり進める",
+    "ko": "{op:阿列什}의 궁극기가 차 있으면 시작 동결을 그의 궁극기와 배틀 스킬로 걸고, 이후는 평소대로 진행한다"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "gain",
+   "reply": 858590478,
+   "item": {
+    "potential": 2
+   },
+   "value": {
+    "zh-tw": "源石結晶碎裂後，隊友獲得 15 秒的攻擊力 +15%；價值勝過只維持 4 秒、又被稀釋的結晶增傷",
+    "en": "once Originium Crystals shatter, teammates get ATK +15% for 15 s, worth more than the Crystals' own damage bonus, which is diluted and lasts only 4 s",
+    "ja": "源石結晶が砕けると味方は攻撃力+15%を15秒間得る。薄まったうえ4秒しか持たない結晶の与ダメージ上昇より価値がある",
+    "ko": "오리지늄 결정이 깨지면 팀원이 15초 동안 공격력 +15%를 얻는다. 희석되고 4초밖에 유지되지 않는 결정의 피해 증가보다 가치가 크다"
+   }
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "tip",
+   "topic": "team:高配物理队",
+   "reply": 858590478,
+   "text": {
+    "zh-tw": "在{op:黎风}能放終結技的循環裡，連擊必須留給{op:黎风}，因此{op:黎风}的終結技排在最前面，順帶消耗掉源石結晶。",
+    "en": "When {op:黎风}'s ultimate is available, Link has to go to {op:黎风}, so that ultimate is cast first and uses up the Originium Crystals along the way.",
+    "ja": "{op:黎风}の必殺技を使える回しではリンクを{op:黎风}に残す必要があるため、その必殺技を最初に使い、ついでに源石結晶も消費する。",
+    "ko": "{op:黎风}의 궁극기를 쓸 수 있는 순서에서는 연타를 {op:黎风}에게 남겨야 하므로 그 궁극기를 맨 앞에 쓰고, 그 김에 오리지늄 결정도 소모한다."
+   }
+  },
+  {
+   "source": "bluemushoom-endministrator",
+   "kind": "tip",
+   "topic": "team:高配物理队",
+   "reply": 858590478,
+   "text": {
+    "zh-tw": "{op:黎风}無法放終結技時，循環有兩種處理：提前放{op:管理员}的終結技消耗源石結晶，換取最高傷害；或改用戰技消耗結晶，觸發潛能 1 的技力返還。",
+    "en": "Without {op:黎风}'s ultimate there are two options: cast {op:管理员}'s ultimate early to spend the Originium Crystals for the most damage, or spend them with the battle skill to trigger Potential 1's SP return.",
+    "ja": "{op:黎风}の必殺技が使えない回しでは選択肢が2つある：{op:管理员}の必殺技を早めに撃って源石結晶を消費し火力を最大にするか、戦技で結晶を消費して潜在1のSP返還を発動させる。",
+    "ko": "{op:黎风}의 궁극기를 쓸 수 없는 순서에서는 두 가지 방법이 있다. {op:管理员}의 궁극기를 일찍 써서 오리지늄 결정을 소모해 딜을 최대로 하거나, 배틀 스킬로 결정을 소모해 잠재 능력 1의 스킬 게이지 반환을 발동시킨다."
+   }
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "pull",
+   "text": {
+    "zh-tw": "{op:骏卫}負責回技力，但一個人就能打出相當於整支隊伍的傷害。",
+    "en": "{op:骏卫} is an SP support, yet on his own he deals the damage of an entire team.",
+    "ja": "{op:骏卫}はSP支援役だが、1人でチーム丸ごと分の火力を出す。",
+    "ko": "{op:骏卫}는 스킬 게이지 서포터지만 혼자서 파티 하나 몫의 딜을 낸다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能等級：{skill:骏卫:basic} 1、{skill:骏卫:battle} 10、{skill:骏卫:combo} 9、{skill:骏卫:ultimate} 10；天賦全部點滿。",
+    "en": "Skill levels: {skill:骏卫:basic} 1, {skill:骏卫:battle} 10, {skill:骏卫:combo} 9, {skill:骏卫:ultimate} 10; all talents unlocked.",
+    "ja": "スキルレベルは{skill:骏卫:basic}1、{skill:骏卫:battle}10、{skill:骏卫:combo}9、{skill:骏卫:ultimate}10にし、素質はすべて解放する。",
+    "ko": "스킬 레벨은 {skill:骏卫:basic} 1, {skill:骏卫:battle} 10, {skill:骏卫:combo} 9, {skill:骏卫:ultimate} 10로 하고 재능은 모두 찍는다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:骏卫}作為輔助，不必練到滿配。",
+    "en": "As a support, {op:骏卫} need not be built to the maximum.",
+    "ja": "{op:骏卫}はサポートなので、最大まで育成する必要はない。",
+    "ko": "{op:骏卫}는 서포터이므로 최대치까지 육성할 필요는 없다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為專武{weapon:不知归}、標為實際最佳的{weapon:热熔切割器}、{weapon:坚城铸造者}。",
+    "en": "Weapons in order: the signature weapon {weapon:不知归}, {weapon:热熔切割器} (marked as the actual best), {weapon:坚城铸造者}.",
+    "ja": "武器は専用武器{weapon:不知归}、実際の最適と記された{weapon:热熔切割器}、{weapon:坚城铸造者}の順である。",
+    "ko": "무기는 전용 무기 {weapon:不知归}, 실제 최적으로 표시된 {weapon:热熔切割器}, {weapon:坚城铸造者} 순이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:不知归}的基質以流轉詞條優先。",
+    "en": "{weapon:不知归}: Essence stat Flow first.",
+    "ja": "{weapon:不知归}の基質は流回を優先する。",
+    "ko": "{weapon:不知归}의 기질은 흐름 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:热熔切割器}的基質以流轉詞條優先。",
+    "en": "{weapon:热熔切割器}: Essence stat Flow first.",
+    "ja": "{weapon:热熔切割器}の基質は流回を優先する。",
+    "ko": "{weapon:热熔切割器}의 기질은 흐름 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:坚城铸造者}的基質以終結技蓄能效率提升詞條優先。",
+    "en": "{weapon:坚城铸造者}: Essence stat ULT Efficiency first.",
+    "ja": "{weapon:坚城铸造者}の基質は必殺技効率UPを優先する。",
+    "ko": "{weapon:坚城铸造者}의 기질은 궁극기 충전 효율 증가 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:碾骨披巾·壹型}、{piece:长息护手·壹型}與兩個{piece:长息辅助臂}；精鍛順序：兩個配件的終結技蓄能效率 → 護甲與護手的終結技蓄能效率 → 其餘詞條。",
+    "en": "Preferred set: {piece:碾骨披巾·壹型}, {piece:长息护手·壹型} and {piece:长息辅助臂} ×2; artificing order: Ultimate Gain Efficiency on both kits → Ultimate Gain Efficiency on the armor and gloves → the other stats.",
+    "ja": "第一候補は{piece:碾骨披巾·壹型}、{piece:长息护手·壹型}、{piece:长息辅助臂}2つ。精密加工の順番はアクセサリー2つの必殺チャージの回復効率 → 胴と腕の必殺チャージの回復効率 → 残りのステータスである。",
+    "ko": "1순위 세트는 {piece:碾骨披巾·壹型}, {piece:长息护手·壹型}, {piece:长息辅助臂} 두 개다. 정밀 단조 순서는 부품 두 개의 궁극기 충전 효율 → 방어구와 보호 장갑의 궁극기 충전 효율 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "備選方案：{piece:点剑轻装甲}、{piece:长息护手·壹型}與兩個{piece:点剑定位信标}；精鍛順序：兩個配件的源石技藝強度 → 護甲與護手的終結技蓄能效率 → 其餘詞條。",
+    "en": "Alternative set: {piece:点剑轻装甲}, {piece:长息护手·壹型} and {piece:点剑定位信标} ×2; artificing order: Arts Intensity on both kits → Ultimate Gain Efficiency on the armor and gloves → the other stats.",
+    "ja": "代替案は{piece:点剑轻装甲}、{piece:长息护手·壹型}、{piece:点剑定位信标}2つ。精密加工の順番はアクセサリー2つのアーツ強度 → 胴と腕の必殺チャージの回復効率 → 残りのステータスである。",
+    "ko": "대안 세트는 {piece:点剑轻装甲}, {piece:长息护手·壹型}, {piece:点剑定位信标} 두 개다. 정밀 단조 순서는 부품 두 개의 오리지늄 아츠 강도 → 방어구와 보호 장갑의 궁극기 충전 효율 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "team",
+   "key": "管陈骏黎队",
+   "label": {
+    "zh-tw": "{op:管理员}、{op:陈千语}、{op:骏卫}、{op:黎风}隊",
+    "en": "{op:管理员}–{op:陈千语}–{op:骏卫}–{op:黎风} team",
+    "ja": "{op:管理员}・{op:陈千语}・{op:骏卫}・{op:黎风}チーム",
+    "ko": "{op:管理员}·{op:陈千语}·{op:骏卫}·{op:黎风} 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "黎风"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:管理员}主C，{op:骏卫}技力輔助，{op:黎风}與{op:陈千语}副C",
+    "en": "{op:管理员} main DPS, {op:骏卫} SP support, {op:黎风} and {op:陈千语} sub-DPS",
+    "ja": "{op:管理员}がメインアタッカー、{op:骏卫}がSP支援、{op:黎风}と{op:陈千语}がサブアタッカー",
+    "ko": "{op:管理员} 메인 딜러, {op:骏卫} 스킬 게이지 서포터, {op:黎风}과 {op:陈千语} 서브 딜러"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "rotation",
+   "team": "管陈骏黎队",
+   "variant": {
+    "zh-tw": "{op:黎风}沒有終結技時",
+    "en": "without {op:黎风}'s ultimate",
+    "ja": "{op:黎风}の必殺技がないとき",
+    "ko": "{op:黎风}의 궁극기가 없을 때"
+   },
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控幹員（{op:管理员}或{op:陈千语}）的第一套",
+      "en": "the controlled operator ({op:管理员} or {op:陈千语}), first chain",
+      "ja": "操作中のオペレーター（{op:管理员}か{op:陈千语}）の1セット目",
+      "ko": "메인 컨트롤 오퍼레이터({op:管理员} 또는 {op:陈千语})의 첫 세트"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "連續施放三人的連攜技",
+      "en": "three combo skills in a row",
+      "ja": "3人の連携技を続けて使う",
+      "ko": "세 명의 연계 스킬을 연달아 사용"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "消耗兩層破防即可",
+      "en": "consuming two Vulnerability stacks is enough",
+      "ja": "クラッシュ2段階の消費で足りる",
+      "ko": "방어 불능 2스택 소모로 충분"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "或{op:陈千语}，兩人擇一",
+      "en": "or {op:陈千语}, one of the two",
+      "ja": "または{op:陈千语}、どちらか1人",
+      "ko": "또는 {op:陈千语}, 둘 중 한 명"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "rotation",
+   "team": "管陈骏黎队",
+   "variant": {
+    "zh-tw": "{op:黎风}有終結技時",
+    "en": "with {op:黎风}'s ultimate ready",
+    "ja": "{op:黎风}の必殺技があるとき",
+    "ko": "{op:黎风}의 궁극기가 있을 때"
+   },
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控幹員的第一套",
+      "en": "the controlled operator, first chain",
+      "ja": "操作中のオペレーターの1セット目",
+      "ko": "메인 컨트롤 오퍼레이터의 첫 세트"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "連續施放三人的連攜技",
+      "en": "three combo skills in a row",
+      "ja": "3人の連携技を続けて使う",
+      "ko": "세 명의 연계 스킬을 연달아 사용"
+     }
+    },
+    {
+     "who": "黎风",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "{op:黎风}終結技的第二段落下後",
+      "en": "after the second hit of {op:黎风}'s ultimate lands",
+      "ja": "{op:黎风}の必殺技の2段目が落ちた後",
+      "ko": "{op:黎风} 궁극기의 2단이 떨어진 뒤"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "或{op:陈千语}，兩人擇一",
+      "en": "or {op:陈千语}, one of the two",
+      "ja": "または{op:陈千语}、どちらか1人",
+      "ko": "또는 {op:陈千语}, 둘 중 한 명"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "team",
+   "key": "明河物理队",
+   "label": {
+    "zh-tw": "{op:明河}物理隊",
+    "en": "{op:明河} Physical team",
+    "ja": "{op:明河}物理チーム",
+    "ko": "{op:明河} 물리 파티"
+   },
+   "members": [
+    [
+     "弭弗"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "明河"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:弭弗}主C，{op:骏卫}技力輔助，{op:明河}與{op:陈千语}副C",
+    "en": "{op:弭弗} main DPS, {op:骏卫} SP support, {op:明河} and {op:陈千语} sub-DPS",
+    "ja": "{op:弭弗}がメインアタッカー、{op:骏卫}がSP支援、{op:明河}と{op:陈千语}がサブアタッカー",
+    "ko": "{op:弭弗} 메인 딜러, {op:骏卫} 스킬 게이지 서포터, {op:明河}와 {op:陈千语} 서브 딜러"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "rotation",
+   "team": "明河物理队",
+   "variant": {
+    "zh-tw": "第一輪",
+    "en": "round one",
+    "ja": "1周目",
+    "ko": "첫 바퀴"
+   },
+   "steps": [
+    {
+     "who": "骏卫",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "有就直接放",
+      "en": "cast whenever ready",
+      "ja": "使えるならすぐ使う",
+      "ko": "있으면 바로 사용"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技；此時 3 層破防",
+      "en": "enhanced battle skill; three Vulnerability stacks now",
+      "ja": "強化戦技。ここでクラッシュ3段階",
+      "ko": "강화 배틀 스킬. 이때 방어 불능 3스택"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "战技",
+     "note": {
+      "zh-tw": "可考慮用來碎甲",
+      "en": "worth considering for Breach",
+      "ja": "破砕に使うのも手",
+      "ko": "갑옷 파괴용으로 고려할 만함"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "此時可以放",
+      "en": "can be cast here",
+      "ja": "ここで使ってよい",
+      "ko": "이때 사용 가능"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:陈千语}作為主控幹員站場",
+    "en": "{op:陈千语} stays on the field as the controlled operator",
+    "ja": "{op:陈千语}が操作中のオペレーターとして場に立つ",
+    "ko": "{op:陈千语}가 메인 컨트롤 오퍼레이터로 필드에 선다"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "rotation",
+   "team": "明河物理队",
+   "variant": {
+    "zh-tw": "第二輪",
+    "en": "round two",
+    "ja": "2周目",
+    "ko": "두 번째 바퀴"
+   },
+   "steps": [
+    {
+     "who": null,
+     "note": {
+      "zh-tw": "隊友連攜技冷卻好後，前段流程不變，打到 3 層破防",
+      "en": "once the teammates' combo skills are ready, the same opening up to three Vulnerability stacks",
+      "ja": "味方の連携技が戻ったら、前半は同じ流れでクラッシュ3段階まで",
+      "ko": "팀원의 연계 스킬이 돌아오면 앞부분은 그대로 방어 불능 3스택까지"
+     }
+    },
+    {
+     "who": "弭弗",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "補上第 4 層破防",
+      "en": "adds the fourth stack",
+      "ja": "クラッシュ4段階目を補う",
+      "ko": "방어 불능 4스택째를 채운다"
+     }
+    },
+    {
+     "who": "弭弗",
+     "note": {
+      "zh-tw": "接兩段戰技輸出",
+      "en": "two battle skill moves for damage",
+      "ja": "戦技2段で火力を出す",
+      "ko": "배틀 스킬 2단으로 딜"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "對付群敵時也可以用{op:明河}的終結技打猛擊",
+    "en": "against groups, {op:明河}'s ultimate can deliver the Crush instead",
+    "ja": "敵が群れているときは{op:明河}の必殺技で猛撃してもよい",
+    "ko": "적이 무리일 때는 {op:明河}의 궁극기로 강타해도 된다"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "reason",
+   "topic": "gear",
+   "reply": 861198714,
+   "text": {
+    "zh-tw": "選{gear:长息}的目的單純：把終結技蓄能效率堆高，讓終結技更常出手。",
+    "en": "{gear:长息} is chosen for one reason: stacking Ultimate Gain Efficiency so the ultimate comes up more often.",
+    "ja": "{gear:长息}を選ぶ理由は単純で、必殺チャージの回復効率を高めて必殺技をより頻繁に撃つためである。",
+    "ko": "{gear:长息}을 고르는 이유는 단순하다. 궁극기 충전 효율을 높여 궁극기를 더 자주 쓰기 위해서다."
+   }
+  },
+  {
+   "source": "bluemushoom-pogranichnik",
+   "kind": "reason",
+   "topic": "gear",
+   "reply": 861782025,
+   "text": {
+    "zh-tw": "{gear:长息}的套裝效果用不用得上無所謂，要的只是終結技蓄能效率；那個效果算在增傷乘區，實際帶來的提升很小。",
+    "en": "Whether {gear:长息}'s set effect ever triggers does not matter, only its Ultimate Gain Efficiency counts; the effect sits in the damage-bonus multiplier and adds very little in practice.",
+    "ja": "{gear:长息}のセット効果が発動するかどうかは問題ではなく、必要なのは必殺チャージの回復効率だけである。その効果は与ダメージ上昇の枠に入るため、実際の伸びはごくわずかである。",
+    "ko": "{gear:长息}의 세트 효과가 발동하는지는 상관없고 필요한 것은 궁극기 충전 효율뿐이다. 그 효과는 피해 증가 구간에 들어가 실제 상승 폭이 아주 작다."
+   }
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "pull",
+   "text": {
+    "zh-tw": "{op:黎风}在物理隊擔任第二輸出，自己有傷害、也能替隊友加成，疊破防靠終結技最有效率。",
+    "en": "In the physical team {op:黎风} is the second damage dealer, with damage of his own plus buffs for teammates, and his ultimate is an efficient source of Vulnerability.",
+    "ja": "{op:黎风}は物理チームの2番手アタッカーで、自身の火力に加えて味方も強化でき、必殺技はクラッシュの効率的な供給源である。",
+    "ko": "{op:黎风}은 물리 파티의 두 번째 딜러로, 자체 딜에 더해 팀원도 강화하며 궁극기는 방어 불능을 효율적으로 공급한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能等級：{skill:黎风:basic} 1、{skill:黎风:battle} 12、{skill:黎风:combo} 9、{skill:黎风:ultimate} 12；天賦全部點滿。",
+    "en": "Skill levels: {skill:黎风:basic} 1, {skill:黎风:battle} 12, {skill:黎风:combo} 9, {skill:黎风:ultimate} 12; all talents unlocked.",
+    "ja": "スキルレベルは{skill:黎风:basic}1、{skill:黎风:battle}12、{skill:黎风:combo}9、{skill:黎风:ultimate}12にし、素質はすべて解放する。",
+    "ko": "스킬 레벨은 {skill:黎风:basic} 1, {skill:黎风:battle} 12, {skill:黎风:combo} 9, {skill:黎风:ultimate} 12로 하고 재능은 모두 찍는다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:黎风}不必練到滿配。",
+    "en": "{op:黎风} need not be built to the maximum.",
+    "ja": "{op:黎风}は最大まで育成する必要はない。",
+    "ko": "{op:黎风}은 최대치까지 육성할 필요는 없다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為{weapon:负山}（專武）、{weapon:骁勇}、{weapon:嵌合正义}。",
+    "en": "Weapons in order: {weapon:负山} (signature weapon), {weapon:骁勇}, {weapon:嵌合正义}.",
+    "ja": "武器は{weapon:负山}（専用武器）、{weapon:骁勇}、{weapon:嵌合正义}の順である。",
+    "ko": "무기는 {weapon:负山}(전용 무기), {weapon:骁勇}, {weapon:嵌合正义} 순이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:负山}的基質以效益詞條優先。",
+    "en": "{weapon:负山}: Essence stat Efficacy first.",
+    "ja": "{weapon:负山}の基質は効率を優先する。",
+    "ko": "{weapon:负山}의 기질은 효율 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:骁勇}的基質以巧技詞條優先。",
+    "en": "{weapon:骁勇}: Essence stat Combative first.",
+    "ja": "{weapon:骁勇}の基質は巧技を優先する。",
+    "ko": "{weapon:骁勇}의 기질은 기예 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:嵌合正义}的基質以終結技蓄能效率提升詞條優先。",
+    "en": "{weapon:嵌合正义}: Essence stat ULT Efficiency first.",
+    "ja": "{weapon:嵌合正义}の基質は必殺技効率UPを優先する。",
+    "ko": "{weapon:嵌合正义}의 기질은 궁극기 충전 효율 증가 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:50式应龙重甲·壹型}、{piece:点剑战术手甲}與兩個{piece:点剑火石}；精鍛順序：護甲與護手的敏捷 → 兩個配件的物理傷害 → 其餘詞條。",
+    "en": "Preferred set: {piece:50式应龙重甲·壹型}, {piece:点剑战术手甲} and {piece:点剑火石} ×2; artificing order: Agility on the armor and gloves → Physical DMG on both kits → the other stats.",
+    "ja": "第一候補は{piece:50式应龙重甲·壹型}、{piece:点剑战术手甲}、{piece:点剑火石}2つ。精密加工の順番は胴と腕の敏捷 → アクセサリー2つの物理ダメージ → 残りのステータスである。",
+    "ko": "1순위 세트는 {piece:50式应龙重甲·壹型}, {piece:点剑战术手甲}, {piece:点剑火石} 두 개다. 정밀 단조 순서는 방어구와 보호 장갑의 민첩 → 부품 두 개의 물리 피해 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "team",
+   "key": "高配物理队",
+   "label": {
+    "zh-tw": "高配物理隊",
+    "en": "High-end Physical team",
+    "ja": "高育成物理チーム",
+    "ko": "고스펙 물리 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "黎风"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:管理员}主C，{op:骏卫}技力輔助，{op:黎风}與{op:陈千语}副C",
+    "en": "{op:管理员} main DPS, {op:骏卫} SP support, {op:黎风} and {op:陈千语} sub-DPS",
+    "ja": "{op:管理员}がメインアタッカー、{op:骏卫}がSP支援、{op:黎风}と{op:陈千语}がサブアタッカー",
+    "ko": "{op:管理员} 메인 딜러, {op:骏卫} 스킬 게이지 서포터, {op:黎风}과 {op:陈千语} 서브 딜러"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "rotation",
+   "team": "高配物理队",
+   "variant": {
+    "zh-tw": "{op:黎风}沒有終結技時",
+    "en": "without {op:黎风}'s ultimate",
+    "ja": "{op:黎风}の必殺技がないとき",
+    "ko": "{op:黎风}의 궁극기가 없을 때"
+   },
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控幹員（{op:管理员}或{op:陈千语}）的第一套",
+      "en": "the controlled operator ({op:管理员} or {op:陈千语}), first chain",
+      "ja": "操作中のオペレーター（{op:管理员}か{op:陈千语}）の1セット目",
+      "ko": "메인 컨트롤 오퍼레이터({op:管理员} 또는 {op:陈千语})의 첫 세트"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "連續施放三人的連攜技",
+      "en": "three combo skills in a row",
+      "ja": "3人の連携技を続けて使う",
+      "ko": "세 명의 연계 스킬을 연달아 사용"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "消耗兩層破防即可",
+      "en": "consuming two Vulnerability stacks is enough",
+      "ja": "クラッシュ2段階の消費で足りる",
+      "ko": "방어 불능 2스택 소모로 충분"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "或{op:陈千语}，兩人擇一",
+      "en": "or {op:陈千语}, one of the two",
+      "ja": "または{op:陈千语}、どちらか1人",
+      "ko": "또는 {op:陈千语}, 둘 중 한 명"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "rotation",
+   "team": "高配物理队",
+   "variant": {
+    "zh-tw": "{op:黎风}有終結技時",
+    "en": "with {op:黎风}'s ultimate ready",
+    "ja": "{op:黎风}の必殺技があるとき",
+    "ko": "{op:黎风}의 궁극기가 있을 때"
+   },
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控幹員的第一套",
+      "en": "the controlled operator, first chain",
+      "ja": "操作中のオペレーターの1セット目",
+      "ko": "메인 컨트롤 오퍼레이터의 첫 세트"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "連續施放三人的連攜技",
+      "en": "three combo skills in a row",
+      "ja": "3人の連携技を続けて使う",
+      "ko": "세 명의 연계 스킬을 연달아 사용"
+     }
+    },
+    {
+     "who": "黎风",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "{op:黎风}終結技的第二段落下後",
+      "en": "after the second hit of {op:黎风}'s ultimate lands",
+      "ja": "{op:黎风}の必殺技の2段目が落ちた後",
+      "ko": "{op:黎风} 궁극기의 2단이 떨어진 뒤"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "或{op:陈千语}，兩人擇一",
+      "en": "or {op:陈千语}, one of the two",
+      "ja": "または{op:陈千语}、どちらか1人",
+      "ko": "또는 {op:陈千语}, 둘 중 한 명"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "team",
+   "key": "大潘物理队",
+   "label": {
+    "zh-tw": "{op:大潘}物理隊",
+    "en": "{op:大潘} Physical team",
+    "ja": "{op:大潘}物理チーム",
+    "ko": "{op:大潘} 물리 파티"
+   },
+   "members": [
+    [
+     "大潘"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "黎风"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:大潘}主C，{op:骏卫}技力輔助，{op:黎风}與{op:陈千语}副C",
+    "en": "{op:大潘} main DPS, {op:骏卫} SP support, {op:黎风} and {op:陈千语} sub-DPS",
+    "ja": "{op:大潘}がメインアタッカー、{op:骏卫}がSP支援、{op:黎风}と{op:陈千语}がサブアタッカー",
+    "ko": "{op:大潘} 메인 딜러, {op:骏卫} 스킬 게이지 서포터, {op:黎风}과 {op:陈千语} 서브 딜러"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-lifeng",
+   "kind": "rotation",
+   "team": "大潘物理队",
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控幹員，第一套",
+      "en": "as the controlled operator, first chain",
+      "ja": "操作中のオペレーターとして1セット目",
+      "ko": "메인 컨트롤 오퍼레이터로 첫 세트"
+     }
+    },
+    {
+     "who": "黎风",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "note": {
+      "zh-tw": "三種方式快速打到 4 層破防：潛能 5 的{op:大潘}戰技、{op:大潘}的終結技或{op:黎风}的終結技",
+      "en": "three quick ways to four Vulnerability stacks: {op:大潘}'s battle skill at Potential 5, {op:大潘}'s ultimate, or {op:黎风}'s ultimate",
+      "ja": "クラッシュ4段階に素早く届く方法は3つ：潜在5の{op:大潘}の戦技、{op:大潘}の必殺技、{op:黎风}の必殺技",
+      "ko": "방어 불능 4스택을 빨리 채우는 방법은 세 가지: 잠재 능력 5 {op:大潘}의 배틀 스킬, {op:大潘}의 궁극기, {op:黎风}의 궁극기"
+     }
+    },
+    {
+     "who": "大潘",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "4 層破防後輸出",
+      "en": "damage once at four stacks",
+      "ja": "クラッシュ4段階になったら火力を出す",
+      "ko": "방어 불능 4스택 뒤 딜"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:骏卫}和{op:陈千语}的終結技什麼時候放都不會打亂循環；{op:陈千语}那一發也可以先保留，等敵人失衡時拿來爆發",
+    "en": "{op:骏卫}'s and {op:陈千语}'s ultimates can go anywhere without upsetting the rotation; {op:陈千语}'s can also be held back for burst once the enemy is Staggered",
+    "ja": "{op:骏卫}と{op:陈千语}の必殺技はいつ撃っても回しが崩れない。{op:陈千语}の分は、敵がブレイク状態になるまで残しておき、バーストに使ってもよい",
+    "ko": "{op:骏卫}와 {op:陈千语}의 궁극기는 언제 써도 순서가 흐트러지지 않는다. {op:陈千语}의 궁극기는 적이 불균형 상태가 될 때까지 남겨 두었다가 폭딜에 써도 된다"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "pull",
+   "text": {
+    "zh-tw": "{op:陈千语}的普攻操作手感出眾，在物理隊中份量很重。",
+    "en": "{op:陈千语}'s basic attack handles superbly, and she carries real weight in the physical team.",
+    "ja": "{op:陈千语}は通常攻撃の操作感が際立っており、物理チームでの存在感が大きい。",
+    "ko": "{op:陈千语}는 일반 공격 조작감이 돋보이며, 물리 파티에서 비중이 크다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能等級：{skill:陈千语:basic} 9、{skill:陈千语:battle} 9、{skill:陈千语:combo} 9、{skill:陈千语:ultimate} 12；天賦全部點滿。",
+    "en": "Skill levels: {skill:陈千语:basic} 9, {skill:陈千语:battle} 9, {skill:陈千语:combo} 9, {skill:陈千语:ultimate} 12; all talents unlocked.",
+    "ja": "スキルレベルは{skill:陈千语:basic}9、{skill:陈千语:battle}9、{skill:陈千语:combo}9、{skill:陈千语:ultimate}12にし、素質はすべて解放する。",
+    "ko": "스킬 레벨은 {skill:陈千语:basic} 9, {skill:陈千语:battle} 9, {skill:陈千语:combo} 9, {skill:陈千语:ultimate} 12로 하고 재능은 모두 찍는다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為{weapon:扶摇}（專武）、{weapon:光荣记忆}、{weapon:钢铁余音}。",
+    "en": "Weapons in order: {weapon:扶摇} (signature weapon), {weapon:光荣记忆}, {weapon:钢铁余音}.",
+    "ja": "武器は{weapon:扶摇}（専用武器）、{weapon:光荣记忆}、{weapon:钢铁余音}の順である。",
+    "ko": "무기는 {weapon:扶摇}(전용 무기), {weapon:光荣记忆}, {weapon:钢铁余音} 순이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:扶摇}的基質以主能力提升詞條優先。",
+    "en": "{weapon:扶摇}: Essence stat Main Attribute first.",
+    "ja": "{weapon:扶摇}の基質はメイン能力UPを優先する。",
+    "ko": "{weapon:扶摇}의 기질은 주요 능력치 증가 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:光荣记忆}的基質以敏捷提升詞條優先。",
+    "en": "{weapon:光荣记忆}: Essence stat Agility first.",
+    "ja": "{weapon:光荣记忆}の基質は敏捷UPを優先する。",
+    "ko": "{weapon:光荣记忆}의 기질은 민첩 증가 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:钢铁余音}的基質以敏捷提升詞條優先。",
+    "en": "{weapon:钢铁余音}: Essence stat Agility first.",
+    "ja": "{weapon:钢铁余音}の基質は敏捷UPを優先する。",
+    "ko": "{weapon:钢铁余音}의 기질은 민첩 증가 옵션을 우선한다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:50式应龙重甲·壹型}、{piece:点剑战术手甲}與兩個{piece:点剑短刃}；精鍛順序：護甲與護手的敏捷 → 護手與兩個配件的終結技傷害 → 其餘詞條。",
+    "en": "Preferred set: {piece:50式应龙重甲·壹型}, {piece:点剑战术手甲} and {piece:点剑短刃} ×2; artificing order: Agility on the armor and gloves → Ultimate DMG on gloves and both kits → the other stats.",
+    "ja": "第一候補は{piece:50式应龙重甲·壹型}、{piece:点剑战术手甲}、{piece:点剑短刃}2つ。精密加工の順番は胴と腕の敏捷 → 腕とアクセサリー2つの必殺技ダメージ → 残りのステータスである。",
+    "ko": "1순위 세트는 {piece:50式应龙重甲·壹型}, {piece:点剑战术手甲}, {piece:点剑短刃} 두 개다. 정밀 단조 순서는 방어구와 보호 장갑의 민첩 → 보호 장갑과 부품 두 개의 궁극기 피해 → 나머지 옵션이다."
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "team",
+   "key": "管陈骏黎队",
+   "label": {
+    "zh-tw": "{op:管理员}、{op:陈千语}、{op:骏卫}、{op:黎风}隊",
+    "en": "{op:管理员}–{op:陈千语}–{op:骏卫}–{op:黎风} team",
+    "ja": "{op:管理员}・{op:陈千语}・{op:骏卫}・{op:黎风}チーム",
+    "ko": "{op:管理员}·{op:陈千语}·{op:骏卫}·{op:黎风} 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "黎风"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:管理员}主C，{op:骏卫}技力輔助，{op:黎风}與{op:陈千语}副C",
+    "en": "{op:管理员} main DPS, {op:骏卫} SP support, {op:黎风} and {op:陈千语} sub-DPS",
+    "ja": "{op:管理员}がメインアタッカー、{op:骏卫}がSP支援、{op:黎风}と{op:陈千语}がサブアタッカー",
+    "ko": "{op:管理员} 메인 딜러, {op:骏卫} 스킬 게이지 서포터, {op:黎风}과 {op:陈千语} 서브 딜러"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "rotation",
+   "team": "管陈骏黎队",
+   "variant": {
+    "zh-tw": "{op:黎风}沒有終結技時",
+    "en": "without {op:黎风}'s ultimate",
+    "ja": "{op:黎风}の必殺技がないとき",
+    "ko": "{op:黎风}의 궁극기가 없을 때"
+   },
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控幹員（{op:管理员}或{op:陈千语}）的第一套",
+      "en": "the controlled operator ({op:管理员} or {op:陈千语}), first chain",
+      "ja": "操作中のオペレーター（{op:管理员}か{op:陈千语}）の1セット目",
+      "ko": "메인 컨트롤 오퍼레이터({op:管理员} 또는 {op:陈千语})의 첫 세트"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "連續施放三人的連攜技",
+      "en": "three combo skills in a row",
+      "ja": "3人の連携技を続けて使う",
+      "ko": "세 명의 연계 스킬을 연달아 사용"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "消耗兩層破防即可",
+      "en": "consuming two Vulnerability stacks is enough",
+      "ja": "クラッシュ2段階の消費で足りる",
+      "ko": "방어 불능 2스택 소모로 충분"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "或{op:陈千语}，兩人擇一",
+      "en": "or {op:陈千语}, one of the two",
+      "ja": "または{op:陈千语}、どちらか1人",
+      "ko": "또는 {op:陈千语}, 둘 중 한 명"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "rotation",
+   "team": "管陈骏黎队",
+   "variant": {
+    "zh-tw": "{op:黎风}有終結技時",
+    "en": "with {op:黎风}'s ultimate ready",
+    "ja": "{op:黎风}の必殺技があるとき",
+    "ko": "{op:黎风}의 궁극기가 있을 때"
+   },
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控幹員的第一套",
+      "en": "the controlled operator, first chain",
+      "ja": "操作中のオペレーターの1セット目",
+      "ko": "메인 컨트롤 오퍼레이터의 첫 세트"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "連續施放三人的連攜技",
+      "en": "three combo skills in a row",
+      "ja": "3人の連携技を続けて使う",
+      "ko": "세 명의 연계 스킬을 연달아 사용"
+     }
+    },
+    {
+     "who": "黎风",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "{op:黎风}終結技的第二段落下後",
+      "en": "after the second hit of {op:黎风}'s ultimate lands",
+      "ja": "{op:黎风}の必殺技の2段目が落ちた後",
+      "ko": "{op:黎风} 궁극기의 2단이 떨어진 뒤"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "或{op:陈千语}，兩人擇一",
+      "en": "or {op:陈千语}, one of the two",
+      "ja": "または{op:陈千语}、どちらか1人",
+      "ko": "또는 {op:陈千语}, 둘 중 한 명"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ],
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "team",
+   "key": "明河物理队",
+   "label": {
+    "zh-tw": "{op:明河}物理隊",
+    "en": "{op:明河} Physical team",
+    "ja": "{op:明河}物理チーム",
+    "ko": "{op:明河} 물리 파티"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "弭弗"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:弭弗}主C，{op:骏卫}技力輔助，{op:明河}與{op:陈千语}副C",
+    "en": "{op:弭弗} main DPS, {op:骏卫} SP support, {op:明河} and {op:陈千语} sub-DPS",
+    "ja": "{op:弭弗}がメインアタッカー、{op:骏卫}がSP支援、{op:明河}と{op:陈千语}がサブアタッカー",
+    "ko": "{op:弭弗} 메인 딜러, {op:骏卫} 스킬 게이지 서포터, {op:明河}와 {op:陈千语} 서브 딜러"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "rotation",
+   "team": "明河物理队",
+   "variant": {
+    "zh-tw": "第一輪",
+    "en": "round one",
+    "ja": "1周目",
+    "ko": "첫 바퀴"
+   },
+   "steps": [
+    {
+     "who": "骏卫",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "有就直接放",
+      "en": "cast whenever ready",
+      "ja": "使えるならすぐ使う",
+      "ko": "있으면 바로 사용"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技；此時 3 層破防",
+      "en": "enhanced battle skill; three Vulnerability stacks now",
+      "ja": "強化戦技。ここでクラッシュ3段階",
+      "ko": "강화 배틀 스킬. 이때 방어 불능 3스택"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "战技",
+     "note": {
+      "zh-tw": "可考慮用來碎甲",
+      "en": "worth considering for Breach",
+      "ja": "破砕に使うのも手",
+      "ko": "갑옷 파괴용으로 고려할 만함"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "此時可以放",
+      "en": "can be cast here",
+      "ja": "ここで使ってよい",
+      "ko": "이때 사용 가능"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:陈千语}作為主控幹員站場",
+    "en": "{op:陈千语} stays on the field as the controlled operator",
+    "ja": "{op:陈千语}が操作中のオペレーターとして場に立つ",
+    "ko": "{op:陈千语}가 메인 컨트롤 오퍼레이터로 필드에 선다"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-chen-qianyu",
+   "kind": "rotation",
+   "team": "明河物理队",
+   "variant": {
+    "zh-tw": "第二輪",
+    "en": "round two",
+    "ja": "2周目",
+    "ko": "두 번째 바퀴"
+   },
+   "steps": [
+    {
+     "who": null,
+     "note": {
+      "zh-tw": "隊友連攜技冷卻好後，前段流程不變，打到 3 層破防",
+      "en": "once the teammates' combo skills are ready, the same opening up to three Vulnerability stacks",
+      "ja": "味方の連携技が戻ったら、前半は同じ流れでクラッシュ3段階まで",
+      "ko": "팀원의 연계 스킬이 돌아오면 앞부분은 그대로 방어 불능 3스택까지"
+     }
+    },
+    {
+     "who": "弭弗",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "補上第 4 層破防",
+      "en": "adds the fourth stack",
+      "ja": "クラッシュ4段階目を補う",
+      "ko": "방어 불능 4스택째를 채운다"
+     }
+    },
+    {
+     "who": "弭弗",
+     "note": {
+      "zh-tw": "接兩段戰技輸出",
+      "en": "two battle skill moves for damage",
+      "ja": "戦技2段で火力を出す",
+      "ko": "배틀 스킬 2단으로 딜"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "對付群敵時也可以用{op:明河}的終結技打猛擊",
+    "en": "against groups, {op:明河}'s ultimate can deliver the Crush instead",
+    "ja": "敵が群れているときは{op:明河}の必殺技で猛撃してもよい",
+    "ko": "적이 무리일 때는 {op:明河}의 궁극기로 강타해도 된다"
+   },
+   "floor": 0
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "pull",
+   "floor": 0,
+   "text": {
+    "zh-tw": "{op:大潘}是物理隊的主 C，與{op:管理员}各有所長。",
+    "en": "{op:大潘} is the main damage dealer of physical teams, with strengths of his own next to {op:管理员}.",
+    "ja": "{op:大潘}は物理チームのメインアタッカーで、{op:管理员}とはそれぞれに長所がある。",
+    "ko": "{op:大潘}은 물리 파티의 메인 딜러로, {op:管理员}와 각자 장점이 있다."
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{skill:大潘:combo}升到 12 級，{skill:大潘:battle}與{skill:大潘:ultimate}升到 9 級，{skill:大潘:basic}留在 1 級，天賦預設點滿。",
+    "en": "{skill:大潘:combo} to level 12, {skill:大潘:battle} and {skill:大潘:ultimate} to level 9, {skill:大潘:basic} left at level 1, talents all taken by default.",
+    "ja": "{skill:大潘:combo}はレベル12、{skill:大潘:battle}と{skill:大潘:ultimate}はレベル9、{skill:大潘:basic}はレベル1のままで、素質は初期設定どおりすべて取る。",
+    "ko": "{skill:大潘:combo} 12레벨, {skill:大潘:battle}·{skill:大潘:ultimate} 9레벨, {skill:大潘:basic} 1레벨로 두고, 재능은 기본대로 모두 찍는다."
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器依序為{weapon:典范}、{weapon:破碎君王}、{weapon:古渠}。",
+    "en": "Weapons in order: {weapon:典范}, {weapon:破碎君王}, {weapon:古渠}.",
+    "ja": "武器は{weapon:典范}、{weapon:破碎君王}、{weapon:古渠}の順である。",
+    "ko": "무기는 {weapon:典范}, {weapon:破碎君王}, {weapon:古渠} 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:典范}的基質以攻擊提升優先。",
+    "en": "{weapon:典范}: ATK comes first on the Essence.",
+    "ja": "{weapon:典范}の基質は攻撃力UPを優先する。",
+    "ko": "{weapon:典范}의 기질은 공격력 증가를 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:破碎君王}的基質以粉碎優先。",
+    "en": "{weapon:破碎君王}: Crusher comes first on the Essence.",
+    "ja": "{weapon:破碎君王}の基質は破砕を優先する。",
+    "ko": "{weapon:破碎君王}의 기질은 분쇄를 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:古渠}的基質以力量提升優先。",
+    "en": "{weapon:古渠}: Strength comes first on the Essence.",
+    "ja": "{weapon:古渠}の基質は筋力UPを優先する。",
+    "ko": "{weapon:古渠}의 기질은 힘 증가를 우선한다."
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "首選方案：{piece:旧锋装甲}、{piece:旧锋手甲}、{piece:旧锋刺刃}與{piece:点剑定位信标}；精鍛先鍛護甲與手套的力量、{piece:旧锋刺刃}的物理傷害、信標的源石技藝強度，再鍛手套的源石技藝強度，最後是其餘的力量、意志與護甲的物理傷害。",
+    "en": "First choice: {piece:旧锋装甲}, {piece:旧锋手甲}, {piece:旧锋刺刃} and {piece:点剑定位信标}; Artificing goes to Strength on the armor and gloves, Physical DMG on {piece:旧锋刺刃} and Arts Intensity on the beacon first, then Arts Intensity on the gloves, then the remaining Strength, Will and the armor's Physical DMG.",
+    "ja": "第一候補：{piece:旧锋装甲}、{piece:旧锋手甲}、{piece:旧锋刺刃}、{piece:点剑定位信标}。加工強化は胴と腕の筋力、{piece:旧锋刺刃}の物理ダメージ、ビーコンのアーツ強度、次に腕のアーツ強度、最後に残りの筋力・意志と胴の物理ダメージの順である。",
+    "ko": "1순위 구성: {piece:旧锋装甲}, {piece:旧锋手甲}, {piece:旧锋刺刃}, {piece:点剑定位信标}. 정밀 단조는 방어구와 장갑의 힘, {piece:旧锋刺刃}의 물리 피해, 신호기의 오리지늄 아츠 강도, 다음으로 장갑의 오리지늄 아츠 강도, 마지막으로 나머지 힘·의지와 방어구의 물리 피해 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "備選方案：{piece:涉渊重甲}、{piece:点剑战术手甲·壹型}與兩個{piece:点剑定位信标}；精鍛先鍛護甲與手套的力量和兩個信標的源石技藝強度，再鍛手套的源石技藝強度，最後是其餘的力量、意志與護甲的源石技藝強度。",
+    "en": "Alternative: {piece:涉渊重甲}, {piece:点剑战术手甲·壹型} and two {piece:点剑定位信标}; Artificing goes to Strength on the armor and gloves and Arts Intensity on the two beacons first, then Arts Intensity on the gloves, then the remaining Strength, Will and the armor's Arts Intensity.",
+    "ja": "代替案：{piece:涉渊重甲}、{piece:点剑战术手甲·壹型}、{piece:点剑定位信标}2つ。加工強化は胴と腕の筋力とビーコン2つのアーツ強度、次に腕のアーツ強度、最後に残りの筋力・意志と胴のアーツ強度の順である。",
+    "ko": "대안 구성: {piece:涉渊重甲}, {piece:点剑战术手甲·壹型}, {piece:点剑定位信标} 두 개. 정밀 단조는 방어구와 장갑의 힘과 신호기 두 개의 오리지늄 아츠 강도, 다음으로 장갑의 오리지늄 아츠 강도, 마지막으로 나머지 힘·의지와 방어구의 오리지늄 아츠 강도 순이다."
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "team",
+   "floor": 0,
+   "key": "大潘物理队",
+   "label": {
+    "zh-tw": "{op:大潘}物理隊",
+    "en": "{op:大潘} Physical team",
+    "ja": "{op:大潘}物理チーム",
+    "ko": "{op:大潘} 물리 파티"
+   },
+   "members": [
+    [
+     "大潘"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "黎风"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:大潘}主 C，{op:骏卫}技力輔助，{op:黎风}與{op:陈千语}副 C",
+    "en": "{op:大潘} main damage dealer, {op:骏卫} SP support, {op:黎风} and {op:陈千语} sub damage dealers",
+    "ja": "{op:大潘}がメインアタッカー、{op:骏卫}がSPサポート、{op:黎风}と{op:陈千语}がサブアタッカー",
+    "ko": "{op:大潘} 메인 딜러, {op:骏卫} 스킬 게이지 서포터, {op:黎风}·{op:陈千语} 서브 딜러"
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "大潘物理队",
+   "steps": [
+    {
+     "who": "黎风",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "opener",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "重击",
+     "note": {
+      "zh-tw": "由她主控，第一套",
+      "en": "controlled by the player, first string",
+      "ja": "操作キャラで1セット目",
+      "ko": "조작 캐릭터로 첫 번째 세트"
+     }
+    },
+    {
+     "who": "黎风",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "note": {
+      "zh-tw": "接著用下列任一項把破防迅速補滿 4 層：{op:大潘}的戰技（需 5 潛）、{op:大潘}的終結技或{op:黎风}的終結技",
+      "en": "then any one of these fills Vulnerability to four stacks fast: {op:大潘}'s battle skill (needs Potential 5), {op:大潘}'s ultimate, or {op:黎风}'s ultimate",
+      "ja": "続いて次のどれか1つでクラッシュを一気に4段階まで埋める：{op:大潘}の戦技（潜在5が必要）、{op:大潘}の必殺技、{op:黎风}の必殺技",
+      "ko": "이어서 다음 중 하나로 방어 불능을 빠르게 4스택까지 채운다: {op:大潘}의 배틀 스킬(잠재 능력 5 필요), {op:大潘}의 궁극기, {op:黎风}의 궁극기"
+     }
+    },
+    {
+     "who": "大潘",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "4 層破防後",
+      "en": "after four Vulnerability stacks",
+      "ja": "クラッシュ4段階の後",
+      "ko": "방어 불능 4스택 뒤"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "tip",
+   "floor": 0,
+   "topic": "team:大潘物理队",
+   "text": {
+    "zh-tw": "{op:骏卫}和{op:陈千语}何時放終結技都不會打亂技能軸；{op:陈千语}那一發可以先保留，等敵人失衡時再拿來爆發。",
+    "en": "Whenever {op:骏卫} and {op:陈千语} cast their ultimates, the rotation holds; {op:陈千语}'s can be saved first for a burst once the enemy is Staggered.",
+    "ja": "{op:骏卫}と{op:陈千语}がいつ必殺技を撃ってもスキル回しは崩れない。{op:陈千语}の一発は先に取っておき、敵がブレイクしたらバーストに使える。",
+    "ko": "{op:骏卫}와 {op:陈千语}가 언제 궁극기를 써도 스킬 순서는 흐트러지지 않는다. {op:陈千语}의 한 방은 먼저 아껴 두었다가 적이 불균형 상태가 되면 폭딜에 쓸 수 있다."
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "team",
+   "floor": 0,
+   "key": "洛茜混伤队",
+   "label": {
+    "zh-tw": "{op:洛茜}混傷隊",
+    "en": "{op:洛茜} mixed-damage team",
+    "ja": "{op:洛茜}混合チーム",
+    "ko": "{op:洛茜} 혼합 파티"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "狼卫"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "大潘"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:洛茜}主 C，{op:狼卫}燃燒輔助，{op:洁尔佩塔}增傷輔助，{op:大潘}副 C",
+    "en": "{op:洛茜} main damage dealer, {op:狼卫} Combustion support, {op:洁尔佩塔} damage-buff support, {op:大潘} sub damage dealer",
+    "ja": "{op:洛茜}がメインアタッカー、{op:狼卫}が燃焼サポート、{op:洁尔佩塔}がダメージUPサポート、{op:大潘}がサブアタッカー",
+    "ko": "{op:洛茜} 메인 딜러, {op:狼卫} 연소 서포터, {op:洁尔佩塔} 피해 증가 서포터, {op:大潘} 서브 딜러"
+   }
+  },
+  {
+   "source": "bluemushoom-da-pan",
+   "kind": "rotation",
+   "floor": 0,
+   "team": "洛茜混伤队",
+   "steps": [
+    {
+     "who": "洁尔佩塔",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手，聚怪並施加自然附著",
+      "en": "opener, pulls enemies together and applies Nature Infliction",
+      "ja": "開幕に敵を集め、自然付着を付与する",
+      "ko": "시작하며 적을 모으고 자연 부착을 건다"
+     }
+    },
+    {
+     "who": "狼卫",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "直接打出燃燒",
+      "en": "sets off Combustion directly",
+      "ja": "そのまま燃焼を起こす",
+      "ko": "바로 연소를 일으킨다"
+     }
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "连携技"
+    },
+    {
+     "who": "洛茜",
+     "do": "战技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "战技",
+     "note": {
+      "zh-tw": "施加自然附著，觸發{op:洛茜}的連攜技",
+      "en": "applies Nature Infliction, triggering {op:洛茜}'s combo skill",
+      "ja": "自然付着を付与し、{op:洛茜}の連携技を発動させる",
+      "ko": "자연 부착을 걸어 {op:洛茜}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "準確打出第二段，達到 4 層破防",
+      "en": "lands its second sequence precisely, for four Vulnerability stacks",
+      "ja": "2段目を正確に当て、クラッシュ4段階にする",
+      "ko": "2단을 정확히 맞혀 방어 불능 4스택"
+     }
+    },
+    {
+     "who": "大潘",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "猛擊",
+      "en": "Crush",
+      "ja": "猛撃",
+      "ko": "강타"
+     }
+    },
+    {
+     "who": "大潘",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "2 層破防",
+      "en": "two Vulnerability stacks",
+      "ja": "クラッシュ2段階",
+      "ko": "방어 불능 2스택"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第 3 層",
+      "en": "third stack",
+      "ja": "3段階目",
+      "ko": "3스택"
+     }
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技"
+    },
+    {
+     "who": "洛茜",
+     "do": "终结技"
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技"
+    },
+    {
+     "who": "大潘",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "再次猛擊",
+      "en": "another Crush",
+      "ja": "再び猛撃",
+      "ko": "다시 강타"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "技力存到 300 再啟動",
+    "en": "start with 300 SP stored",
+    "ja": "SPが300たまってから始める",
+    "ko": "스킬 게이지 300을 모은 뒤 시작한다"
    }
   }
  ]

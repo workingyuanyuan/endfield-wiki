@@ -1,5 +1,6 @@
 """Read the game's recommended weapons and base skills from the client tables
-and write records/recommend.json and records/base-skills.json.
+and write records/recommend.json and records/base-skills.json (and weapon-essence, recipes,
+enemies, gear-pieces).
 
 Usage: python3 -I pipeline/ed_extract.py
 Reads cache/third/ed/<commit>/ (tables of github.com/rmxlinux/EndfieldData at
@@ -207,7 +208,14 @@ def main():
     enemies['terms'] = {k: term(en) for k, en in (('physical', 'Physical Resistance'), ('heat', 'Heat Resistance'), ('electric', 'Electric Resistance'),
                                                    ('cryo', 'Cryo Resistance'), ('nature', 'Nature Resistance'), ('map01', 'Valley IV'), ('map02', 'Wuling'))}
 
-    for name, data in (('recommend.json', recommend), ('base-skills.json', base), ('weapon-essence.json', essence), ('recipes.json', recipes), ('enemies.json', enemies)):
+    # Gear pieces (ItemTable item_equip_*), with the set each belongs to (EquipSuitTable), for the
+    # community claims that name single pieces; the gear page itself lists sets only.
+    suit_of = {i: k for k, v in table('EquipSuitTable').items() for i in v['equipList']}
+    pieces = {'source': SOURCE, 'pieces': sorted(({'id': k, 'set': suit_of.get(k), 'rarity': v['rarity'], 'name': names(v['name'])}
+                                                  for k, v in items_t.items() if k.startswith('item_equip_') and text(v['name'], 'en')),
+                                                 key=lambda r: r['id'])}
+
+    for name, data in (('recommend.json', recommend), ('base-skills.json', base), ('weapon-essence.json', essence), ('recipes.json', recipes), ('enemies.json', enemies), ('gear-pieces.json', pieces)):
         with open(os.path.join(ROOT, 'records', name), 'w', encoding='utf8') as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
             f.write('\n')

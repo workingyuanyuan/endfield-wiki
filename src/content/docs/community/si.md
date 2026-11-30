@@ -5,7 +5,7 @@ aliases:
   - "祀攻略"
   - "スー攻略"
   - "사 공략"
-appliesTo: "Version 1.6, CN server; 1 guide video by 让你爱上学习 (Bilibili, published 2026-10-15; read 2026-11-29)"
+appliesTo: "Version 1.6, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-10-15; read 2026-11-29)"
 lastVerified: 2026-11-29
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:

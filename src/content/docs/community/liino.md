@@ -6,7 +6,7 @@ aliases:
   - "リーノ攻略"
   - "리노 공략"
   - "梨诺攻略"
-appliesTo: "Version 1.4, CN server; 1 guide video by 让你爱上学习 (Bilibili, published 2026-08-09; read 2026-11-29)"
+appliesTo: "Version 1.4, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-08-09; read 2026-11-29)"
 lastVerified: 2026-11-29
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:

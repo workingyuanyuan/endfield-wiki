@@ -6,7 +6,7 @@ aliases:
   - "レーヴァテイン攻略"
   - "레바테인 공략"
   - "莱万汀攻略"
-appliesTo: "Version 1.0, CN server; 1 guide video by 让你爱上学习 (Bilibili, published 2026-01-23; read 2026-11-29)"
+appliesTo: "Version 1.0, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-01-23; read 2026-11-29)"
 lastVerified: 2026-11-29
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:

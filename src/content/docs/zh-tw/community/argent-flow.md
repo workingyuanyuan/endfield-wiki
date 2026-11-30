@@ -5,7 +5,7 @@ aliases:
   - "Argent Flow guide"
   - "ミンホ攻略"
   - "명하 공략"
-appliesTo: "1.6 版，國服；讓你愛上學習的 1 部攻略影片（Bilibili，2026-11-05 發布，2026-11-29 讀取）"
+appliesTo: "1.6 版，國服；讓你愛上學習的 1 份攻略（Bilibili，2026-11-05 發布，2026-11-29 讀取）"
 lastVerified: 2026-11-29
 caveat: "每項數字都是創作者在該列條件下、於其所玩版本與伺服器的估算。"
 sources:

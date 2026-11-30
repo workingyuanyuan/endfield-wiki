@@ -7,19 +7,21 @@ operator a guide is about, and the index, in en, zh-tw, ja and ko.
 Run it before scripts/to-zh-cn.py, which writes the zh-cn pages from the zh-tw ones as for every
 other page (names through names-voc.json and VOC). The claims carry no zh-cn text.
 
-records/community/sources.json holds one record per guide video: creator, platform, title, address
-(Bilibili; `mirror` is the creator's own upload of the same video elsewhere, the copy that was read),
-publication and reading dates, the game version and server the creator played, the operator it is
-about. records/community/claims.json holds one record per piece of advice, with the second of the
-video it rests on (`at`) or the id of the creator's comment (`reply`); a page links each source
-once per section, the seconds stay in the records. Kinds and fields: `_about` of claims.json.
+records/community/sources.json holds one record per guide (a Bilibili video, or one operator's card
+of an NGA post): creator, platform, title, address (`mirror` is the creator's own upload of the same
+video elsewhere, the copy that was read), publication and reading dates, the game version and server
+the creator played, the operator it is about. records/community/claims.json holds one record per
+piece of advice, with the second of the video it rests on (`at`), the floor of the forum post
+(`floor`, 0 for the opening post) or the id of the creator's comment or reply (`reply`); a page links
+each source once per section, the anchors stay in the records. Kinds and fields: `_about` of
+claims.json.
 
 Every name inside a claim is the creator's Simplified Chinese name of a thing the site's records
 hold and resolves here, or the build stops: operators against records/operators/ (titles of the
 operator pages in each language), weapons against records/weapons.json, gear sets against
-records/gear-sets.json (a trailing 套 is dropped), skills, talents and potentials against the
-operator's record; Japanese and Korean names come from records/names-jako.json. Single gear pieces
-are not in the records: claims name gear sets only.
+records/gear-sets.json (a trailing 套 is dropped), single gear pieces against
+records/gear-pieces.json, skills, talents and potentials against the operator's record; Japanese and
+Korean names come from records/names-jako.json and the pieces' own records.
 
 The site never merges or ranks: every claim is shown under its creator's name, and pages and rows
 follow the order of the operator list (operators/index.md). Each operator shows only the guides of
@@ -45,6 +47,7 @@ CJK = ('zh-tw', 'ja')  # written without spaces around joiners and brackets
 GUIDE_KINDS = ('pull', 'gain', 'rotation', 'reason', 'tip')
 KINDS = GUIDE_KINDS + ('team', 'build')
 TOPICS = ('build', 'gear', 'teams', 'play')  # and 'team:<key>'; pull claims have none
+VIDEO = ('Bilibili',)  # platforms whose claims carry `at`; the others (NGA) carry `floor`
 
 # ---------------------------------------------------------------- vocabulary
 
@@ -64,13 +67,13 @@ MOVE = {'en': '{slot} move {n}', 'zh-tw': '{slot}第 {n} 段', 'ja': '{slot}{n}�
 T = {
     'en': dict(
         section='Community guides', operators='Operators', sources='Sources',
-        creator='Creator', video='Video', published='Published', server='Server', version='Version', subject='Operator',
+        creator='Creator', video='Guide', published='Published', server='Server', version='Version', subject='Operator',
         cn='CN server', sep=', ', or_=' or ', paren='{a} ({b})',
-        idx_desc='Arknights: Endfield player guides: advice on {n} operator{s} from {v} Bilibili guide video{vs}.',
+        idx_desc='Arknights: Endfield player guides: advice on {n} operator{s} from {v} guide{vs} on {platforms}.',
         idx_caveat='Every recommendation is a named creator\'s, for the game version and server the creator played, not game data.',
-        applies='{versions}, {server}; {n} guide video{s} by {creators} (Bilibili, published {dates}; read {read})',
+        applies='{versions}, {server}; {n} guide{s} by {creators} ({platforms}, published {dates}; read {read})',
         src_title='{title} ({platform}, {creator}, {date})',
-        title='{name} guide', desc='Bilibili guide creators\' advice on {name}: potentials, weapons and gear, teams and rotations.',
+        title='{name} guide', desc='{platforms} guide creators\' advice on {name}: {topics}.',
         caveat='Every figure is the creator\'s own estimate under the conditions in its row, for the game version and server the creator played.',
         pull='Pulls and potentials', build='Level and skills', gear='Weapons and gear', teams='Teams and rotations', play='Playing tips',
         advice='Advice ({who})', item='Item', gain='Gain ({who})', cond='Conditions', potential='Potential {n}',
@@ -78,13 +81,13 @@ T = {
         step='{who}: {acts}', then=' → ', steps='; ', end='. '),
     'zh-tw': dict(
         section='社群攻略', operators='幹員', sources='來源',
-        creator='創作者', video='影片', published='發布日期', server='伺服器', version='遊戲版本', subject='幹員',
+        creator='創作者', video='攻略', published='發布日期', server='伺服器', version='遊戲版本', subject='幹員',
         cn='國服', sep='、', or_='或', paren='{a}（{b}）',
-        idx_desc='《明日方舟：終末地》玩家攻略：{v} 部 Bilibili 攻略影片對 {n} 名幹員的建議。',
+        idx_desc='《明日方舟：終末地》玩家攻略：{platforms} 上 {v} 份攻略對 {n} 名幹員的建議。',
         idx_caveat='每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。',
-        applies='{versions}，{server}；{creators}的 {n} 部攻略影片（Bilibili，{dates} 發布，{read} 讀取）',
+        applies='{versions}，{server}；{creators}的 {n} 份攻略（{platforms}，{dates} 發布，{read} 讀取）',
         src_title='{title}（{platform}，{creator}，{date}）',
-        title='{name}攻略', desc='Bilibili 攻略創作者對{name}的建議：潛能、武器與裝備、配隊與出招順序。',
+        title='{name}攻略', desc='{platforms} 攻略創作者對{name}的建議：{topics}。',
         caveat='每項數字都是創作者在該列條件下、於其所玩版本與伺服器的估算。',
         pull='抽取與潛能', build='等級與技能', gear='武器與裝備', teams='配隊與出招順序', play='操作技巧',
         advice='建議（{who}）', item='項目', gain='收益（{who}）', cond='條件', potential='潛能 {n}',
@@ -92,13 +95,13 @@ T = {
         step='{who}：{acts}', then=' → ', steps='；', end='。'),
     'ja': dict(
         section='コミュニティ攻略', operators='オペレーター', sources='出典',
-        creator='投稿者', video='動画（中国語）', published='投稿日', server='サーバー', version='ゲームバージョン', subject='オペレーター',
+        creator='投稿者', video='攻略（中国語）', published='投稿日', server='サーバー', version='ゲームバージョン', subject='オペレーター',
         cn='中国サーバー', sep='、', or_='または', paren='{a}（{b}）',
-        idx_desc='『アークナイツ：エンドフィールド』のプレイヤー攻略：Bilibili の攻略動画 {v} 本による {n} 人のオペレーターへの助言。',
+        idx_desc='『アークナイツ：エンドフィールド』のプレイヤー攻略：{platforms}の攻略 {v} 件による {n} 人のオペレーターへの助言。',
         idx_caveat='どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。',
-        applies='{versions}、{server}；{creators}の攻略動画 {n} 本（Bilibili、{dates} 投稿、{read} 確認）',
+        applies='{versions}、{server}；{creators}の攻略 {n} 件（{platforms}、{dates} 投稿、{read} 確認）',
         src_title='{title}（{platform}、{creator}、{date}）',
-        title='{name}攻略', desc='Bilibili の攻略投稿者による{name}への助言：潜在、武器と装備、編成とスキル回し。',
+        title='{name}攻略', desc='{platforms}の攻略投稿者による{name}への助言：{topics}。',
         caveat='どの数値も、投稿者がその行の条件で、プレイしたバージョンとサーバーについて見積もった値である。',
         pull='入手と潜在', build='レベルとスキル', gear='武器と装備', teams='編成とスキル回し', play='操作のコツ',
         advice='推奨（{who}）', item='項目', gain='効果（{who}）', cond='条件', potential='潜在{n}',
@@ -106,18 +109,24 @@ T = {
         step='{who}：{acts}', then=' → ', steps='；', end='。'),
     'ko': dict(
         section='커뮤니티 공략', operators='오퍼레이터', sources='출처',
-        creator='제작자', video='영상(중국어)', published='게시일', server='서버', version='게임 버전', subject='오퍼레이터',
+        creator='제작자', video='공략(중국어)', published='게시일', server='서버', version='게임 버전', subject='오퍼레이터',
         cn='중국 서버', sep=', ', or_=' 또는 ', paren='{a}({b})',
-        idx_desc='명일방주: 엔드필드 플레이어 공략: Bilibili 공략 영상 {v}편이 오퍼레이터 {n}명에게 준 조언.',
+        idx_desc='명일방주: 엔드필드 플레이어 공략: {platforms} 공략 {v}건이 오퍼레이터 {n}명에게 준 조언.',
         idx_caveat='모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다.',
-        applies='{versions}, {server}; {creators}의 공략 영상 {n}편(Bilibili, {dates} 게시, {read} 확인)',
+        applies='{versions}, {server}; {creators}의 공략 {n}건({platforms}, {dates} 게시, {read} 확인)',
         src_title='{title} ({platform}, {creator}, {date})',
-        title='{name} 공략', desc='Bilibili 공략 제작자의 {name} 조언: 잠재 능력, 무기와 장비, 파티와 스킬 순서.',
+        title='{name} 공략', desc='{platforms} 공략 제작자의 {name} 조언: {topics}.',
         caveat='모든 수치는 제작자가 해당 행의 조건에서, 자신이 플레이한 버전과 서버를 기준으로 추정한 값이다.',
         pull='획득과 잠재 능력', build='레벨과 스킬', gear='무기와 장비', teams='파티와 스킬 순서', play='조작 팁',
         advice='추천({who})', item='항목', gain='효과({who})', cond='조건', potential='잠재 능력 {n}',
         members='멤버', rotation='스킬 순서', reason='이유', tip='팁', operator='오퍼레이터', weapon='무기({who})', gearset='장비 세트', note='비고',
         step='{who}: {acts}', then=' → ', steps='; ', end='. '),
+}
+# Words of a guide page's description, for the sections the page has.
+DESC_TOPIC = {
+    'potentials': {'en': 'potentials', 'zh-tw': '潛能', 'ja': '潜在', 'ko': '잠재 능력'},
+    'gear': {'en': 'weapons and gear', 'zh-tw': '武器與裝備', 'ja': '武器と装備', 'ko': '무기와 장비'},
+    'teams': {'en': 'teams and rotations', 'zh-tw': '配隊與出招順序', 'ja': '編成とスキル回し', 'ko': '파티와 스킬 순서'},
 }
 VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'ja': 'バージョン {v}', 'ko': '{v} 버전'}
 DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{a}', '{a}〜{b}'), 'ko': ('{a}', '{a}~{b}')}
@@ -125,6 +134,7 @@ DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{
 INDEX_ALIASES = ['社群攻略', 'Endfield guides', '終末地攻略', '终末地攻略']
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '让你爱上学习': {'zh-tw': '讓你愛上學習'},
+    '帝江攻略组': {'zh-tw': '帝江攻略組'},
 }
 
 
@@ -176,6 +186,7 @@ class Names:
             self.op_by[norm(k)] = v
         self.weapons = self._table(bp.load('weapons.json'))
         self.gear = self._table(bp.load('gear-sets.json'))
+        self.pieces = self._table(bp.load('gear-pieces.json')['pieces'])
 
     @staticmethod
     def _table(rows):
@@ -204,6 +215,12 @@ class Names:
             die(f'unknown gear set {name!r}')
         return n
 
+    def piece(self, name):
+        n = self.pieces.get(norm(name))
+        if not n:
+            die(f'unknown gear piece {name!r}')
+        return n
+
     def part(self, slug, kind, key):
         """A skill (kind 'skill', key basic|battle|combo|ultimate), talent (1, 2) or potential (1-5) of an operator."""
         op = bp.OPS[slug]
@@ -229,10 +246,14 @@ def validate(claims, sources, names, fill, acts):
     for c in claims:
         if c.get('source') not in sources:
             die(f"unknown source {c.get('source')!r}")
-        if ('at' in c) == ('reply' in c):
-            die(f'a claim needs one of at, reply: {json.dumps(c, ensure_ascii=False)[:120]}')
+        if sum(k in c for k in ('at', 'floor', 'reply')) != 1:
+            die(f'a claim needs one of at, floor, reply: {json.dumps(c, ensure_ascii=False)[:120]}')
         if 'at' in c and not isinstance(c['at'], int):
             die(f"at is a whole number of seconds: {c['at']!r}")
+        if 'floor' in c and not (isinstance(c['floor'], int) and c['floor'] >= 0):
+            die(f"floor is the number of the forum post's floor (0 for the opening post): {c['floor']!r}")
+        if ('at' in c and sources[c['source']]['platform'] not in VIDEO) or ('floor' in c and sources[c['source']]['platform'] in VIDEO):
+            die(f"at is for a video source, floor for a forum post: {json.dumps(c, ensure_ascii=False)[:120]}")
         if 'part' in c and not (isinstance(c['part'], int) and c['part'] >= 2 and 'at' in c):
             die(f"part is the number (2 or more) of the video part that `at` counts in: {c['part']!r}")
         kind = c.get('kind')
@@ -318,7 +339,8 @@ def main():
 
     def fill(text, lang):
         """{op:X}, {weapon:X}, {gear:X}, {skill:<operator>:<slot>}, {talent:<operator>:<n>} and
-        {potential:<operator>:<n>} in a claim's sentence -> that name in the page's language."""
+        {potential:<operator>:<n>} and {piece:X} (a single gear piece) in a claim's sentence -> that
+        name in the page's language."""
         def one(m):
             kind, arg = m.group(1), m.group(2)
             if kind == 'op':
@@ -327,11 +349,13 @@ def main():
                 return names.weapon(arg)[lang]
             if kind == 'gear':
                 return names.gearset(arg)[lang]
+            if kind == 'piece':
+                return names.piece(arg)[lang]
             who, _, key = arg.rpartition(':')
             if not who:
                 die(f'{{{kind}:…}} needs <operator>:<key>: {arg!r}')
             return names.part(names.op(who), kind, key)[lang]
-        out = re.sub(r'\{(op|weapon|gear|skill|talent|potential):([^}]+)\}', one, text)
+        out = re.sub(r'\{(op|weapon|gear|piece|skill|talent|potential):([^}]+)\}', one, text)
         if re.search(r'[{}]', out):
             die(f'a brace left in {text!r}')
         return out
@@ -379,6 +403,10 @@ def main():
         def paren(a, b):
             return t['paren'].format(a=a, b=b)
 
+        def platforms(srcs):
+            ps = sorted({x['platform'] for x in srcs}, key=lambda x: (x not in VIDEO, x))
+            return ' and '.join(ps) if lang == 'en' and len(ps) == 2 else t['sep'].join(ps)
+
         def applies(srcs):
             vs = sorted({s['version'] for s in srcs}, key=lambda v: tuple(map(int, v.split('.'))))
             dates = sorted(s['published'] for s in srcs)
@@ -386,8 +414,8 @@ def main():
             return t['applies'].format(
                 versions=t['sep'].join(VERSION_WORD[lang].format(v=v) for v in vs),
                 server=t['sep'].join(t[x] for x in sorted({s['server'] for s in srcs})),
-                n=len(srcs), s='' if len(srcs) == 1 else 's',
-                creators=t['sep'].join(dict.fromkeys(who(s) for s in srcs)),
+                n=len(srcs), s='' if len(srcs) == 1 else 's', platforms=platforms(srcs),
+                creators=t['sep'].join(dict.fromkeys(creator(x, lang) for s in srcs for x in [s['creator']] + s.get('with', []))),
                 dates=(one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1])),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
 
@@ -452,7 +480,8 @@ def main():
                     # `part`: the claim rests on that part of a multi-part video (second `at` within it),
                     # so it sorts after the first part.
                     # A claim from a comment (`reply`) comes after those from the video.
-                    return (1 if 'reply' in c else 0, c.get('part', 1), c.get('at', 0))
+                    # A claim from a forum post sorts by its floor.
+                    return (1 if 'reply' in c else 0, c.get('part', 1), c.get('at', c.get('floor', 0)))
 
                 # Pulls and potentials
                 pulls = sorted([c for c in mine if c['kind'] == 'pull'], key=at)
@@ -512,7 +541,12 @@ def main():
                     body += [f"## {t['play']}", '', table(['', head()], [[label(c), text(c)] for c in play])]
             name = names.ops[subj][lang]
             titles = [T[x]['title'].format(name=names.ops[subj][x]) for x in LANGS] + [T['zh-tw']['title'].format(name=names.ops[subj]['zh-cn'])]
-            fm = front(t['title'].format(name=name), t['desc'].format(name=name), applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
+            topics = [k for k, hit in (
+                ('potentials', any(c['kind'] == 'gain' and 'potential' in c['item'] for c in cs)),
+                ('gear', any((c['kind'] == 'gain' and 'potential' not in c['item']) or c.get('topic') == 'gear' or c['kind'] == 'build' for c in cs)),
+                ('teams', any(c['kind'] in ('team', 'rotation') or c.get('topic') == 'teams' for c in cs))) if hit]
+            desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC[k][lang] for k in topics))
+            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
             write(f'{subj}.md', fm, '\n'.join(body))
             for s in srcs:
                 shown_srcs[s['id']] = s
@@ -530,7 +564,7 @@ def main():
         body = [f"## {t['operators']}", '', *[f"- [{t['title'].format(name=names.ops[x][lang])}](/{p}community/{x}/)" for x in subjects], '',
                 f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], rows)]
         n = len(subjects)
-        desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's')
+        desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs))
         titles = [T[x]['section'] for x in LANGS] + INDEX_ALIASES
         fm = front(t['section'], desc, applies(srcs), t['idx_caveat'], srcs, list(dict.fromkeys(titles)))
         write('index.md', fm, '\n'.join(body))

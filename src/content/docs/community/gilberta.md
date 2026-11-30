@@ -6,7 +6,7 @@ aliases:
   - "ギルベルタ攻略"
   - "질베르타 공략"
   - "洁尔佩塔攻略"
-appliesTo: "Version 1.0, CN server; 1 guide video by 让你爱上学习, 帝江攻略组 (Bilibili, published 2026-02-06; read 2026-11-29)"
+appliesTo: "Version 1.0, CN server; 1 guide by 让你爱上学习, 帝江攻略组 (Bilibili, published 2026-02-06; read 2026-11-29)"
 lastVerified: 2026-11-29
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
