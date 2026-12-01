@@ -6,10 +6,12 @@ aliases:
   - "ゾアン・ファンイ攻略"
   - "장방이 공략"
   - "庄方宜攻略"
-appliesTo: "Version 1.2, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-04-17; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.2, CN server; 2 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-04-17 to 2026-04-20; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】庄方宜最全攻略 T0剑仙！最佳配队 细节养成作业：纯色轮椅电队、冷启动双先锋队、进阶队 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-04-20)"
+    url: https://www.bilibili.com/video/BV1L6oNBSEZv/
   - title: "庄方宜：九剑诛仙，五雷轰顶！装备配队玩法一个视频全部搞定！【干员全面指南】 (Bilibili, 让你爱上学习, 2026-04-17)"
     url: https://www.bilibili.com/video/BV1E1dqBkEZR/
   - title: "庄方宜：九剑诛仙，五雷轰顶！装备配队玩法一个视频全部搞定！【干员全面指南】 (YouTube, 让你爱上学习, 2026-05-12)"
@@ -17,6 +19,20 @@ sources:
 ---
 
 ## Pulls and potentials
+
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1L6oNBSEZv/)) |
+| --- |
+| Zhuang Fangyi is the core main DPS of Electric teams, built around her ultimate: the transformation enhances her whole kit, for T0-level damage on single targets and groups alike. |
+| She carries the damage alone: once transformed her skills loop by themselves, untied to teammates and with no waiting for the team to line up, so daily play is easy to pick up; the flip side is that working teammates into a long rotation for her ceiling makes her the most brain-taxing character. |
+| The team has to feed her Electric Infliction and Electrification, which is exactly Perlica's strength; add an SP-restoring Vanguard and a damage-boosting supporter and the lineup is complete. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Four Symbols of Harmony) | the gain chart shows loop 14.23%, burst 10.47%; one of the two potentials where most of the gain lies; more battle skill damage, and the first battle skill after entering combat creates one extra blade, so a cold start is a step faster with one battle skill fewer than at potential 0 | "loop" is total damage per SP bar (DPSP) from a cold start over two bursts and one charging loop; "burst" counts only total damage during a warm-start burst |
+| Potential 2 (Acuity of Fine Details) | the gain chart shows loop 5.02%, burst 4.83%; a pure stat gain | the same two measures as for potential 1 |
+| Potential 3 (Sense and Response) | the gain chart shows loop 9.89%, with burst marked as a faster loop; a faster SP loop and longer-lasting Sunderblades, coping better with all kinds of bosses | the battle skill returns 10 SP after consuming Electrification, and Sunderblades last 10 s longer; one charging loop is about 6 battle skills during the ultimate plus 4 in the charging rotation, and the 10 SP return speeds it up markedly |
+| Potential 4 (Absolute Composure) | the gain chart shows loop 2.98%, with burst marked as a faster loop; together with potential 1 it makes cold starts easier, and in the charging loop one combo on 2 Infliction stacks plus 3 battle skills fill her ultimate | — |
+| Potential 5 (Storm of Transformation) | the gain chart shows loop 12.9%, burst 15%; one of the two potentials where most of the gain lies; ignoring 15 Electric Resistance while transformed usually equals an independent 15% damage bonus | the same two measures as for potential 1 |
 
 | Advice ([让你爱上学习](https://www.bilibili.com/video/BV1E1dqBkEZR/)) |
 | --- |
@@ -36,6 +52,10 @@ sources:
 
 ## Level and skills
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1L6oNBSEZv/) |
+| --- | --- |
+| Tip | Raise Mantra of Sundering first, then Breath of Transformation, both to Mastery 3 if you can: the first's level drives her overall damage, the second's shortens its cooldown for a smoother flow; next Smiting Tempest, mastered to level 1 once resources allow; Jolting Arts last, not really worth investing in. |
+
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1E1dqBkEZR/) |
 | --- | --- |
 | Reason | Mantra of Sundering dominates her damage: over one ultimate on a cold-start rotation, it deals more than 70% of the total. |
@@ -47,6 +67,21 @@ sources:
 | Tip | Jolting Arts matters little; if you control her, level 9 is enough. |
 
 ## Weapons and gear
+
+| Item | Gain ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1L6oNBSEZv/)) | Conditions |
+| --- | --- | --- |
+| Lone Barge | potential 0: 100%; max potential: 120.32% | against Lone Barge at potential 0 as 100%; from the arsenal; calculated for the pure Electric team (Zhuang Fangyi, Perlica, Arclight, Antal) |
+| Flickers in the Mist | potential 0: 79.38%; max potential: 84.60%; its trigger is easier than Lone Barge's, and though its Electric DMG is much lower, its all-Electric DMG bonus narrows the gap | against Lone Barge at potential 0 as 100%; redeemable from the pass weapon box; calculated for the pure Electric team |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Tip | Lone Barge ranks first, a very direct gain: base Electric DMG, much more battle skill damage each time a battle skill consumes Electrification, and more again after her ultimate. |
+| Reason | Only these two weapons are recommended, because hardly any other weapon combines her Will main attribute with a damage stat. |
+| Tip | For damage, the gear that suits her best is the Xiranflow 3-piece set plus LYNX Slab; refine the plate's main attribute percentage first, then the baton's battle skill damage, Will on armor and gloves, and the gloves' Cryo and Electric DMG bonus. |
+| Tip | At potential 0 this set struggles to reach her ultimate in time, worse in cold-start content; then swap LYNX Slab for Eternal Xiranite Auxiliary Arm to ease the charge. Refine the baton's battle skill damage and Will on armor and gloves first, then the gloves' Cryo and Electric DMG bonus; for more margin, also the arm's Ultimate Gain Efficiency. |
+| Reason | Choose by need, but LYNX Slab gives her a very large gain, and a faster loop alone is often worth less than higher total damage. |
+| Tip | The recommended Frontiers pieces are new ones that must first be unlocked through a template box. |
+| Tip | Even with operator and weapon at max potential, two main-attribute plates in place of the set effect do not really work. |
 
 | Item | Gain ([让你爱上学习](https://www.bilibili.com/video/BV1E1dqBkEZR/)) | Conditions |
 | --- | --- | --- |
@@ -69,6 +104,60 @@ sources:
 | Reason | The second kit of her final gear is a LYNX one rather than Xiranflow: its +20% main attribute adds a lot of ATK, and ATK gains are rare. |
 
 ## Teams and rotations
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1L6oNBSEZv/) |
+| --- | --- |
+| Reason | The formula is Zhuang Fangyi + Perlica + a Vanguard + a supporter: Perlica's battle skill applies Electric Infliction and her combo gives Electrification, a close fit; Zhuang Fangyi casts her battle skill so often that the Vanguard should be one who restores SP. |
+| Reason | Choose the Vanguard between Arclight and Alesh. Arclight is more hands-on, but Zhuang Fangyi's battle skill usually eats the Electrification first, so Arclight's passive damage bonus rarely triggers and her ceiling is a bit lower. Alesh restores SP just as well and a caught goldfish triggers his potential 3 ATK bonus; but his ultimate leaves Cryo Infliction that another Infliction has to replace, so he usually comes with Gilberta. |
+| Reason | Support candidates are Antal, Gilberta, Ardelia and Avywenna; the last two need extra SP to work, so they do worse. |
+| Reason | The advanced team takes Gilberta, rated the strongest supporter; Antal is not outstanding here: his battle skill Susceptibility is low, his ultimate lasts only 12 s with limited uptime, and Zhuang Fangyi's talent dilutes his Amp. |
+| Tip | A newer player can go straight to the Zhuang Fangyi Electric team; a physical team needs more resources. |
+| Tip | For a survival slot next to Zhuang Fangyi, Perlica and Arclight: Ember for survival alone, or Ardelia or Antal to add some damage as well. |
+| Tip | If you worry about your execution and want a survival slot, Ardelia in the fourth slot works, though SP gets tighter. |
+| Tip | Teaming her with Avywenna is possible but not really recommended: little gain, and it costs SP. |
+
+### pure Electric easy-mode team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Zhuang Fangyi](/operators/zhuang-fangyi/) + [Perlica](/operators/perlica/) + [Arclight](/operators/arclight/) + [Antal](/operators/antal/) |
+| Note | the most recommended and the easiest to play, overwhelming in content that starts with her ultimate ready; Antal's battle skill Focuses an enemy, putting Electric Susceptibility on it for the whole team; when the enemy gets Electric Infliction his combo adds another stack, raising the Electrification level Zhuang Fangyi's combo converts |
+| Rotation | warm start (ultimate ready at the start): Zhuang Fangyi: Final Strike (Zhuang Fangyi controlled, landing Final Strikes and pressing combo skills as they light up); Antal: Battle skill (applies Focus); Arclight: Ultimate (applies Electric Infliction; its second part turns it into level 2 Electrification); Zhuang Fangyi: Battle skill; Perlica: Combo skill; Zhuang Fangyi: Ultimate; Arclight: Combo skill; Zhuang Fangyi: Battle skill → Final Strike → Combo skill (her combo skill applies Electrification); Antal: Ultimate; Zhuang Fangyi: Battle skill → Final Strike → Combo skill (keep this loop through her ultimate; cast Arclight's combo whenever it is ready). if the enemy survives her ultimate, keep landing Final Strikes and combos, and use her battle skill on Electrification once Arclight's combo is back, building blades and energy together; Perlica's ultimate depends on investment: high, add it for damage; low, keep it for red circles |
+| Rotation | cold start (no ultimate at the start): Zhuang Fangyi: Final Strike (Zhuang Fangyi controlled, landing Final Strikes and pressing combo skills when ready); Zhuang Fangyi: Battle skill (once Arclight's combo cooldown is back); Antal: Battle skill; Perlica: Battle skill; Zhuang Fangyi: Final Strike; Zhuang Fangyi: Battle skill (after Arclight's combo is back again); Zhuang Fangyi: Final Strike (wait for Perlica's combo cooldown, then repeat the first round); Antal: Battle skill (after her battle skill has eaten Electrification, switch to the warm-start burst); Arclight: Ultimate; Zhuang Fangyi: Battle skill (fills her ultimate and completes the start-up); Zhuang Fangyi: Ultimate; Antal: Ultimate; Zhuang Fangyi: Battle skill → Final Strike → Combo skill (loop) |
+| Tip | In Antal's daily charge loadout, the gloves become Eternal Xiranite Gloves. |
+| Tip | Perlica's Instant Protocol: Chain can go to Mastery 3; when she carries Oblivion to deal damage, Protocol ε: 70.41K can go to Mastery 3 too. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Zhuang Fangyi | Lone Barge or Flickers in the Mist | Xiranflow | high damage: Xiranflow Light Armor, Xiranflow Gloves, Xiranflow Baton, LYNX Slab, refining the plate's main attribute first, then the baton's battle skill damage, Will on armor and gloves, and the gloves' element damage; for Ultimate charge: swap the plate for Eternal Xiranite Auxiliary Arm, refining the baton's battle skill damage and Will on armor and gloves first, then the gloves' element damage and the arm's Ultimate Gain Efficiency; skills Mantra of Sundering (Mastery 3) > Breath of Transformation (Mastery 3) > Smiting Tempest > Jolting Arts |
+| Perlica | Wild Wanderer or Oblivion | Qingbo or Catastrophe | to deal damage with Oblivion, one ultimate per two combo rounds: Qingbo Light Armor, Qingbo Gloves, Qingbo Cask, Redeemer Seal, refining charge on the seal and gloves and Intellect on armor and gloves first, then Arts Intensity on kit and armor; to ease first-round SP: Catastrophe Heavy Armor T1, Catastrophe Gloves, Catastrophe Gauze Cartridge T1, Redeemer Seal, refining charge; Instant Protocol: Chain can go to Mastery 3 for a shorter cooldown |
+| Arclight | Thermite Cutter or OBJ Edge of Lightness | Frontiers | for a shorter combo cooldown and the smoothest loop: Frontiers Protection Suit, Frontiers Fiber Gloves T1, Frontiers Extra O2 Tube T1, Redeemer Seal, refining charge first, then the secondary attribute; Peal of Thunder to Mastery 1, which already maxes its energy return |
+| Antal | Detonation Unit or OBJ Arts Identifier | Eternal Xiranite or Catastrophe | daily charge: Tide Fall Light Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Power Core, refining charge; for bosses: Catastrophe Heavy Armor T1, Catastrophe Gloves, Catastrophe Gauze Cartridge T1, Redeemer Seal, refining charge; max Specified Research Subject and Overclocked Moment, and EMP Test Site to Mastery 3 for a shorter cooldown as you see fit; the daily loadout's gloves were later corrected to Eternal Xiranite Gloves |
+
+### cold-start double Vanguard team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Zhuang Fangyi](/operators/zhuang-fangyi/) + [Perlica](/operators/perlica/) + [Arclight](/operators/arclight/) + [Alesh](/operators/alesh/) |
+| Note | for content that starts without her ultimate: Zhuang Fangyi's charging phase is long, with combo cooldowns to wait on and tight SP. Without a supporter damage is a bit lower, but the two Vanguards' combos restore SP, so the loop runs much more smoothly and forgives more |
+| Rotation | charging (Zhuang Fangyi controlled): Zhuang Fangyi: Basic attack → Final Strike; Perlica: Combo skill; Arclight: Combo skill; Zhuang Fangyi: Battle skill; Arclight: Combo skill; Alesh: Combo skill; Perlica: Battle skill (applies Electric Infliction); Zhuang Fangyi: Final Strike → Combo skill; Arclight: Combo skill; Zhuang Fangyi: Battle skill (after waiting for Alesh's and Arclight's combo cooldowns); Combo skill (every combo skill, then repeat once Perlica's combo is back). if her ultimate is just short and SP is plentiful, two plain battle skills fill it; the burst matches the pure Electric team, with Alesh's ultimate just before Arclight's, the two always cast together |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Alesh | Thermite Cutter or Fortmaker | Frontiers | for a shorter combo cooldown and the smoothest loop: Frontiers Protection Suit, Eternal Xiranite Gloves, two Frontiers Extra O2 Tube T1, refining charge first, then the secondary attribute; the older double-secondary-attribute Frontiers Extra O2 Tube fully refined also gives 600 Intellect, so use it if you have it maxed; Auger Angling at level 6, Mastery 3 if you can |
+
+### advanced Electric team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Zhuang Fangyi](/operators/zhuang-fangyi/) + [Perlica](/operators/perlica/) + [Arclight](/operators/arclight/) + [Gilberta](/operators/gilberta/) |
+| Note | a higher ceiling but hard to play, only for skilled players; the issue is that Zhuang Fangyi's battle skill consumes Electrification before dealing damage and so normally misses its vulnerability, and reordering the transformed loop from battle skill, Final Strike, combo to battle skill, combo, Final Strike fixes it |
+| Rotation | warm start (Zhuang Fangyi controlled): Zhuang Fangyi: Basic attack → Final Strike; Perlica: Combo skill; Gilberta: Combo skill; Arclight: Combo skill; Zhuang Fangyi: Ultimate; Perlica: Ultimate; Zhuang Fangyi: Battle skill (the free battle skill after her ultimate); Zhuang Fangyi: Basic attack (triggers her combo skill, held for now); Zhuang Fangyi: Battle skill → Combo skill → Final Strike (the battle skill eats the Electrification before the combo; repeat this loop once); Arclight: Ultimate (at the 2nd sequence of the basic attack string in the second loop); Zhuang Fangyi: Final Strike; Gilberta: Ultimate (right after the Final Strike); Zhuang Fangyi: Battle skill; Combo skill (every lit combo skill); Zhuang Fangyi: Basic attack (then keep repeating the battle skill, combo, Final Strike loop). the transformation usually fits 5 loops, 5.5 with a tight rhythm. The resistance cut from Gilberta's ultimate Corrosion lasts until Zhuang Fangyi's transformation ends. Over the whole loop, Electrification's vulnerability is almost fully used. Gilberta's Susceptibility covers only one battle skill, but the level 2 Corrosion from free Infliction raises damage markedly |
+| Tip | To rescue the loop when it slips into battle skill, basic attack, combo: when Zhuang Fangyi's Final Strike triggers both her and Perlica's combos, press Zhuang Fangyi's combo → Zhuang Fangyi's battle skill → Perlica's combo → Zhuang Fangyi's Final Strike to get back to battle skill, combo, basic attack. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials | Eternal Xiranite or Swordmancer | maxed charge for a faster loop: Eternal Xiranite Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm, refining the kits' Ultimate Gain Efficiency first, then the gloves'; for Stagger and Corrosion: Eternal Xiranite Armor, Swordmancer TAC Gauntlets T1, two Swordmancer NAV Beacon, refining the kits' Arts Intensity first, then the gloves'; Delivery Guaranteed and Stanza of Memorials are about equal; Arcane Staff: Gravity Field to Mastery 1 |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1E1dqBkEZR/) |
 | --- | --- |
@@ -130,6 +219,13 @@ sources:
 | Gilberta | Delivery Guaranteed or Stanza of Memorials | Eternal Xiranite | Bonekrusha armor |
 
 ## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1L6oNBSEZv/) |
+| --- | --- |
+| Tip | The plan is to charge her ultimate quickly with the battle skill and combo skill, then burst in the enhanced state, and Sunderblades are the key: the controlled operator's Final Strike or Finisher on an enemy with Electric Infliction triggers her combo, which turns it into Electrification; her battle skill consumes Electrification to create blades, and more blades on the field mean more damage and faster charge; with 2 Electric Infliction stacks, the combo gives level 2 Electrification at once, so the battle skill creates the per-cast maximum of 3. |
+| Tip | Apply Electrification before casting her battle skill: with fewer than 3 blades on the field it can force out 1 blade without it, but that wastes SP. |
+| Reason | While transformed she loops on her own: the enhanced battle skill consumes Electrification and also applies Electric Infliction, and the enhanced combo hits an area with a faster cooldown while still turning Infliction into Electrification; with Final Strikes in between, battle skill and combo keep cycling. |
+| Tip | Her teams run in two phases: while charging, control Zhuang Fangyi, keep landing Final Strikes, cast combo skills whenever available and her battle skill whenever the enemy has Electrification; once her ultimate is full, the burst phase starts: build blades with the supporter's battle skill and the Vanguard's ultimate, cast her ultimate, then loop battle skill, Final Strike, combo skill, casting the others' ultimates as they come up. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1E1dqBkEZR/) |
 | --- | --- |

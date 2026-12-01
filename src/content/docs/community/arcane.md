@@ -6,15 +6,32 @@ aliases:
   - "オクギ攻略"
   - "결 공략"
   - "诀攻略"
-appliesTo: "Version 1.4, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-07-16; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.4, CN server; 2 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-07-16 to 2026-07-19; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】诀 双形态最佳配队＋细节养成攻略 智诀主C队/伊冯诀冰队/别礼诀冰队 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-07-19)"
+    url: https://www.bilibili.com/video/BV1F5Kz6ZE4C/
   - title: "诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-07-16)"
     url: https://www.bilibili.com/video/BV1LfN669Ewt/
 ---
 
 ## Pulls and potentials
+
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1F5Kz6ZE4C/)) |
+| --- |
+| Arcane is a Nature Caster whose key trait is switching forms through her build: with Intellect above Will she takes the Array Arcana: INT damage form (INT form), dealing steady damage through frequent battle and combo skills; with Will above Intellect she takes the Array Arcana: WILL support form (WILL form), with grouping, Arts Susceptibility and more. |
+| Measured in the Yvonne Cryo team, Arcane's potential gains are mainly in Potentials 4 and 5. |
+| Among Electric, Cryo and Heat teams, Arcane fits a Cryo team fairly well. |
+| Players who mean to keep investing in Cryo teams can consider pulling Arcane. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Watcher of the Sea) | team +2.26%, Arcane herself +6.41%; a higher combo skill multiplier, plus stronger SP refunds and Arts Susceptibility | measured in the Yvonne Cryo team; team gains assume a "0+1" Yvonne, and with a better-built Yvonne the team gain falls to as little as about 65% of the figure |
+| Potential 2 (Heart of Ice Cold Ferrium) | team +1.91%, herself +3.62%; plain stats: the attributes raise ATK slightly and Arts Intensity strengthens the resistance cut | measured in the Yvonne Cryo team; team gains assume a "0+1" Yvonne, and with a better-built Yvonne the team gain falls to as little as about 65% of the figure |
+| Potential 3 (Wielder of Stone) | stronger Corrosion: a higher resistance-cut cap and longer duration, which works well in INT-form solo-carry teams that keep Corrosion up; in usual teams it raises only the cap, not how fast the cut grows, so reaching the cap takes longer (15 s) and the gain is low | measured in the Yvonne Cryo team; team gains assume a "0+1" Yvonne, and with a better-built Yvonne the team gain falls to as little as about 65% of the figure |
+| Potential 4 (Mind of Refined Steel) | team +10.63%, herself +25.99%; it only lowers the Ultimate Energy cost, but Arcane needs a lot of charge, so freeing up her gear makes the damage gain very clear | measured in the Yvonne Cryo team; team gains assume a "0+1" Yvonne, and with a better-built Yvonne the team gain falls to as little as about 65% of the figure |
+| Potential 5 (Homeward Glance) | team about +7.21%; the INT form gets more ultimate damage and Arts Amp, the WILL form has the ultimate's second stage cut the combo skill cooldown | measured in the Yvonne Cryo team; team gains assume a "0+1" Yvonne, and with a better-built Yvonne the team gain falls to as little as about 65% of the figure |
 
 | Advice ([让你爱上学习](https://www.bilibili.com/video/BV1LfN669Ewt/)) |
 | --- |
@@ -38,6 +55,10 @@ sources:
 
 ## Level and skills
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1F5Kz6ZE4C/) |
+| --- | --- |
+| Tip | Damage or support form, raise Yinglung Stance IV and Gloompurge first, then Jadecrushing Grid, and Artillery Interdiction last; take the combo skill and ultimate to Mastery 3 first, which lifts the whole team's damage noticeably, and for an INT-form main damage dealer with resources to spare, consider Mastery 3 on the battle skill and basic attack too. |
+
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1LfN669Ewt/) |
 | --- | --- |
 | Tip | Raise her to Promotion IV, level 90; the two forms level skills somewhat differently, but the priorities are the same overall. |
@@ -47,6 +68,23 @@ sources:
 | Tip | All told: Yinglung Stance IV at Mastery 3, the other skills at level 9 for now. |
 
 ## Weapons and gear
+
+| Item | Gain ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1F5Kz6ZE4C/)) | Conditions |
+| --- | --- | --- |
+| Type 42: Solemn Phalanx | max potential: 136.65% | the INT form's damage in the Yvonne Cryo team, against Type 42: Solemn Phalanx at potential 0 as 100% |
+| Junction Point | potential 0: 66.73%; max potential: 78.19% | the INT form's damage in the Yvonne Cryo team, against Type 42: Solemn Phalanx at potential 0 as 100% |
+| Junction Point | potential 0: 91.77%; max potential: 96.67% | whole-team result counting Junction Point's support, against Type 42: Solemn Phalanx at potential 0 as 100% |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Tip | Her signature weapon Type 42: Solemn Phalanx comes first: with high Intellect it gives Arts DMG and ATK, with high Will it makes enemies take more Arts DMG; the best fit for Arcane. |
+| Tip | Next is Junction Point from the pass weapon crate: it gives ATK and Nature DMG, but both its damage and support fall well short of Type 42: Solemn Phalanx. |
+| Tip | Gear figures come from all three teams: for the Yvonne Cryo style that stacks damage on Arcane and gives up charge, take three Hot Work pieces (Hot Work Exo-Rig, Hot Work Hands PPE, Hot Work Insulation Slab) plus LYNX Slab; refining priority goes to the kits' main attribute and all-skill damage and to the Nature DMG and Intellect on armor and gloves. |
+| Tip | For the advanced style with Arcane at Potential 4 or higher, take three Hot Work pieces plus Rift Trekker Gloves: refine the gloves' charge first, then the kits' all-skill damage, the armor's Nature DMG and the Intellect on armor and gloves. |
+| Tip | At Potential 3 or lower, Arcane takes Redeemer Armor, Rift Trekker Gloves, Hot Work Insulation Slab and LYNX Slab: refine the charge on armor and gloves first, then the kits' all-skill damage and main attribute, then the Intellect on armor and gloves. |
+| Tip | The INT-form main damage team takes three Hot Work pieces plus LYNX Slab for maximum damage: this play keeps Corrosion up easily, so the Hot Work set effect has very high uptime and a large bonus. |
+| Tip | In the Last Rite Cryo team, Arcane wears Eternal Xiranite Light Armor, Eternal Xiranite Hands and two Eternal Xiranite Bracing Slab: she must stay in the WILL form with charge efficiency at 75.3% or more; with the signature or another weapon carrying a charge stat the gear needs only 28.9%, and without one swap Eternal Xiranite Bracing Slab for Eternal Xiranite Auxiliary Arm. |
+| Tip | For this set, refining priority goes to the charge efficiency stats, the secondary attribute on all three kit stats and the Will on armor and gloves, keeping Will above Intellect. |
 
 | Item | Gain ([让你爱上学习](https://www.bilibili.com/video/BV1LfN669Ewt/)) | Conditions |
 | --- | --- | --- |
@@ -71,6 +109,81 @@ sources:
 | Tip | A Qingbo sub-DPS Arcane with another weapon can be tried, but the creator finds it worse than the two damage-form builds. |
 
 ## Teams and rotations
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1F5Kz6ZE4C/) |
+| --- | --- |
+| Reason | The INT form pairs with Xaihi, Tangtang and Perlica: Tangtang applies Infliction fast to trigger Arcane's combo skill, while Xaihi and Perlica provide buffs and healing; it also fits with Yvonne, Xaihi and Gilberta, bursting with Yvonne's and Arcane's ultimates. |
+| Reason | The WILL form goes with Last Rite, Tangtang and Xaihi: Arcane produces plenty of Infliction, which Last Rite's combo skill consumes for a burst. |
+| Reason | Arcane finds a place in every team type, but the fit varies; the three with the best fit and strength are the INT-form Yvonne Cryo team, the WILL-form Last Rite Cryo team and the INT-form main damage team. |
+| Tip | The support-form Arcane with Laevatain, Camille and Wulfgard also works as a team. |
+
+### INT-form Arcane main damage team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Arcane](/operators/arcane/) + [Xaihi](/operators/xaihi/) + [Tangtang](/operators/tangtang/) or [Last Rite](/operators/last-rite/) or [Snowshine](/operators/snowshine/) + [Perlica](/operators/perlica/) or [Gilberta](/operators/gilberta/) |
+| Note | the simplest to play; a long damage loop, but strong total damage and burst; Tangtang applies Cryo Infliction and can be swapped for Last Rite or Snowshine; Perlica can give way to Gilberta, but the controls get far harder and a potential-0 Gilberta deals not much more than a max-potential Perlica, so the swap is not really advised |
+| Rotation | charging loop: Tangtang: Battle skill (one Cryo Infliction stack); Tangtang: Combo skill; Xaihi: Battle skill; Perlica: Combo skill (always together with Xaihi's combo skill); Xaihi: Combo skill (the second Cryo Infliction stack); Arcane: Combo skill; Arcane: Battle skill (level-2 Corrosion). control Arcane and keep using Final Strikes, triggering Tangtang's combo skill as often as possible; three passes fill Arcane's ultimate |
+| Rotation | ultimate burst: Arcane: Combo skill (after the combo skill of the third loop); Xaihi: Ultimate; Perlica: Ultimate; Arcane: Ultimate (all three at once); Arcane: Battle skill (Corrosion, and the burst begins); Combo skill (any combo skill that is ready); Arcane: Final Strike (against a Staggered enemy use Finishers to trigger the ultimate's follow-ups; otherwise two rounds of Final Strikes); Tangtang: Battle skill → Ultimate (bursts inside Xaihi's Amp and triggers Arcane's combo skill once more); Arcane: Battle skill (if SP allows); Arcane: Ultimate (the second stage to finish) |
+| Tip | Without Tangtang, Last Rite can take her place, wearing the set recommended in the Last Rite Cryo team. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Arcane | Type 42: Solemn Phalanx or Junction Point | Hot Work | full damage set: Hot Work Exo-Rig, Hot Work Hands PPE, Hot Work Insulation Slab, LYNX Slab; refine first the Intellect on armor and gloves and the three stats on gloves and kits |
+| Xaihi | Chivalric Virtues or Detonation Unit or Freedom to Proselytize or Dreams of the Starry Beach | Eternal Xiranite | more buffs plus some charge efficiency for margin: Redeemer Armor, Eternal Xiranite Gloves T1 and two Eternal Xiranite Bracing Slab |
+| Xaihi | Chivalric Virtues or Detonation Unit or Freedom to Proselytize or Dreams of the Starry Beach | Eternal Xiranite | this team needs no charge efficiency, so stack the secondary attribute for a bigger Amp: Eternal Xiranite Light Armor T1, AIC Fieldwork Wraps and two Eternal Xiranite Bracing Slab |
+| Tangtang | Brigand's Calling or Home Longing or Wedge | Qingbo | shorter combo skill cooldown for a smoother loop: Bonekrusha Heavy Armor T2, Qingbo Gauntlets and two Qingbo Positioning Kit |
+| Tangtang | Brigand's Calling or Home Longing or Wedge | Bonekrusha | more of her own damage: Bonekrusha Heavy Armor T2, Bonekrusha Wristband T1, Bonekrusha Mask T2, LYNX Slab |
+| Perlica | Stanza of Memorials or Oblivion | Qingbo | shorter combo skill cooldown and more Arts Intensity: Qingbo Light Armor, Qingbo Gloves and two Qingbo Cask; her skills need no levels |
+
+### Yvonne Cryo team (INT form)
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Yvonne](/operators/yvonne/) + [Xaihi](/operators/xaihi/) + [Gilberta](/operators/gilberta/) + [Arcane](/operators/arcane/) |
+| Note | Xaihi and Gilberta suit both Yvonne and Arcane; the INT form is the sub damage dealer: the slow from her combo skill makes Yvonne's combo skill hit more reliably and safely, and Corrosion adds to Yvonne's damage; its damage buff is below the WILL form's, but its own high damage makes up for it |
+| Rotation | first style: charging: Arcane: Battle skill (Nature Infliction); Yvonne: Battle skill (consumes it); Yvonne: Final Strike (readies Xaihi's combo skill); Xaihi: Combo skill (applies Cryo Infliction). control Yvonne and keep using Final Strikes, casting combo skills when ready |
+| Rotation | first style: burst: Arcane: Ultimate (right before Yvonne's Final Strike); Yvonne: Final Strike; Xaihi: Combo skill (the second Cryo Infliction stack); Arcane: Combo skill; Xaihi: Ultimate; Yvonne: Battle skill; Yvonne: Combo skill; Gilberta: Combo skill; Yvonne: Ultimate; Gilberta: Ultimate (after Yvonne turns around, cast with a long press); Arcane: Combo skill (triggered by Gilberta's hit); Arcane: Battle skill (extra damage); Arcane: Ultimate (the second stage to finish). in the burst round without Arcane's ultimate, simply drop her ultimate from the sequence |
+| Rotation | second style: burst rotation: Gilberta: Basic attack (hold Xaihi's second combo skill after the Final Strike, switch control to Gilberta and attack up to her 2nd hit); Xaihi: Combo skill → Ultimate; Arcane: Combo skill; Yvonne: Battle skill; Arcane: Ultimate (while Gilberta charges her Final Strike); Gilberta: Final Strike (the first charge toward the ultimate's second stage); Yvonne: Final Strike (switch back to Yvonne: the battle skill triggered her talent, so her next attack is a Final Strike that completes the charge); Gilberta: Combo skill; Yvonne: Combo skill; Yvonne: Ultimate; Gilberta: Ultimate (long press after Yvonne turns around); Arcane: Ultimate (the second stage to finish); Arcane: Combo skill → Battle skill. compared with the first style, all battle skills and Arcane's combo skills move outside the ultimates to secure charge |
+| Tip | The first style stacks all damage on Arcane and gives up charge: the team has two burst rounds, and from a cold start both Yvonne and Arcane cast their ultimates in the first, only Yvonne in the second. |
+| Tip | To run this loop perfectly, Yinglung Stance IV needs Mastery 3; otherwise its cooldown is not ready when Gilberta casts her ultimate, and it cannot trigger. |
+| Tip | On the second cast of Xaihi's battle skill, switch to Arcane first for one basic attack string to take the bonus from Xaihi's battle skill. |
+| Reason | The second, advanced style has Yvonne and Arcane burst with their ultimates together: Arcane's single-round burst is much lower but total damage higher; it is harder, needs adjusted gear and rotation, and only reaches its full form with a high-potential Arcane for charge. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Yvonne | Artzy Tyrannical or Wedge or Navigator | MI Security | Yvonne at potential 0: MI Security Armor T1, MI Security Hands PPE, MI Security Toolkit, LYNX Slab |
+| Yvonne | Artzy Tyrannical or Wedge or Navigator | MI Security | Yvonne at Potential 1 and up: MI Security Overalls, MI Security Hands PPE, MI Security Toolkit, LYNX Slab |
+| Xaihi | Detonation Unit or Chivalric Virtues or Junction Point | Eternal Xiranite | maximum buffs: Eternal Xiranite Light Armor T1, Eternal Xiranite Gloves T1, Eternal Xiranite Power Core, Frontiers Extra O2 Tube T1; level only her battle skill and ultimate |
+| Xaihi | Detonation Unit or Chivalric Virtues or Junction Point | Frontiers | when Gilberta wears Eternal Xiranite, switch to all-Intellect gear for the biggest ultimate buff: Redeemer Armor, Rift Trekker Gloves and two Frontiers Extra O2 Tube T1 |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials | Swordmancer | with Delivery Guaranteed, maximum Stagger efficiency and more Shatter damage: Swordmancer Light Armor, Eternal Xiranite Gloves T1 and two Swordmancer NAV Beacon; only her ultimate needs Mastery 1 |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials | Eternal Xiranite | with Stanza of Memorials, extra charge and Eternal Xiranite for damage: Eternal Xiranite Light Armor, Eternal Xiranite Gloves T1 and two Eternal Xiranite Auxiliary Arm |
+| Arcane | Type 42: Solemn Phalanx or Junction Point | Hot Work | the easy A/B-round INT damage set: Hot Work Exo-Rig, Hot Work Hands PPE, Hot Work Insulation Slab, LYNX Slab |
+| Arcane | Type 42: Solemn Phalanx or Junction Point | Hot Work | the INT set that joins every burst round, Potential 4 and up: Hot Work Exo-Rig, Rift Trekker Gloves and two Hot Work Insulation Slab; refine charge first, then damage or main attribute, Intellect, the rest |
+| Arcane | Type 42: Solemn Phalanx or Junction Point | — | the INT set that joins every burst round, Potential 3 and below: Redeemer Armor, Rift Trekker Gloves, Hot Work Insulation Slab, LYNX Slab |
+
+### Last Rite Cryo team (WILL form)
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) + [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) |
+| Note | a very high skill ceiling: frequent swaps and Final Strikes squeeze Last Rite's three combo skills and one ultimate into about 10 s, fully inside Xaihi's ultimate buff |
+| Rotation | charging: Tangtang: Battle skill; Last Rite: Battle skill; Xaihi: Combo skill; Arcane: Combo skill (4 Cryo Infliction stacks in all); Last Rite: Combo skill (consumes all Cryo Infliction for heavy damage; her talent applies Cryo Susceptibility and charges her ultimate). control Last Rite and keep using Final Strikes |
+| Rotation | burst: Xaihi: Ultimate (so Last Rite gets the Amp); Tangtang: Battle skill (Cryo Infliction and the Susceptibility buff); Arcane: Ultimate (the second Cryo stack); Last Rite: Ultimate; Tangtang: Battle skill → Combo skill → Ultimate; Last Rite: Combo skill (consumes all Cryo Infliction) |
+| Tip | In this team the WILL form raises Yinglung Stance IV to Mastery 3 first, then Gloompurge, with Jadecrushing Grid and Artillery Interdiction level with each other. |
+| Tip | Last Rite charges her ultimate only from her own battle and combo skills; below Potential 4 she needs 3 battle skills plus 2 combo skills on 4 Cryo stacks to fill it; the sequence above has only 2 battle skills, so swap in a charge armor or replace Xaihi's combo skill in the first round with Last Rite's battle skill. |
+| Tip | A cold start needs two combo skills on 4 Cryo stacks; at the start hold Arcane's combo skill and cast it later together with Last Rite's so that Last Rite gets the Susceptibility. |
+| Tip | If the end lines up with a Stagger burst, fire Last Rite's combo skill once on 3 Cryo stacks, rebuild 3 stacks with Tangtang's ultimate and battle skill and Arcane's combo skill and fire again, for three combo skills inside Xaihi's ultimate Amp; the SP gap afterwards is large, so do it only when the boss is sure to die. |
+| Tip | For the WILL form in this team, either Eternal Xiranite Hands or Eternal Xiranite Wraps works for the gloves: the point is stacking Will and Intellect matters little, as long as Intellect stays below Will. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Last Rite | Khravengger | Tide Surge | maximum damage: Type 50 Yinglung Light Armor, Tide Surge Gauntlets and two Hanging River O2 Tube; short on charge, swap the armor for Swordmancer Light Armor |
+| Xaihi | Chivalric Virtues or Detonation Unit or Freedom to Proselytize or Dreams of the Starry Beach | Eternal Xiranite | more buffs plus some charge efficiency: Redeemer Armor, Eternal Xiranite Gloves T1 and two Eternal Xiranite Bracing Slab |
+| Arcane | Type 42: Solemn Phalanx or Junction Point or Stanza of Memorials or Detonation Unit | Eternal Xiranite | with a charge weapon, stack Will for stronger Susceptibility: Eternal Xiranite Light Armor, Eternal Xiranite Hands and two Eternal Xiranite Bracing Slab; refine Will and the secondary attribute first |
+| Arcane | Type 42: Solemn Phalanx or Junction Point or Stanza of Memorials or Detonation Unit | Eternal Xiranite | without a charge weapon, stack charge efficiency: Eternal Xiranite Light Armor, Eternal Xiranite Hands and two Eternal Xiranite Auxiliary Arm; refine Will to stay in the WILL form |
+| Tangtang | Brigand's Calling or Home Longing or Wedge | Qingbo | shorter combo skill cooldown for a smoother loop: Bonekrusha Heavy Armor T2, Qingbo Gauntlets and two Qingbo Positioning Kit |
+| Tangtang | Brigand's Calling or Home Longing or Wedge | Bonekrusha | more of her own damage: Bonekrusha Heavy Armor T2, Bonekrusha Wristband T1, Bonekrusha Mask T2, LYNX Slab |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1LfN669Ewt/) |
 | --- | --- |
@@ -154,6 +267,17 @@ sources:
 | Gilberta | Delivery Guaranteed | Hot Work or Swordmancer | stacks Arts Intensity, or more aggressively Swordmancer: she Shatters very often in this rotation, so the Stagger adds up; Pulser Labs armor |
 
 ## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1F5Kz6ZE4C/) |
+| --- | --- |
+| Tip | The INT form plays like other main damage dealers: charge the ultimate quickly with battle and combo skills, then finish with the burst of the ultimate's second stage. |
+| Reason | The INT form's combo skill needs teammates to apply 2 Arts Infliction stacks (or 1 Nature stack) first; the enemy it hits is Imprisoned and slowed, and takes Nature and Cryo Susceptibility. |
+| Tip | The order for Corrosion: teammates first apply 2 stacks of another Infliction, then Arcane's battle skill adds Nature Infliction, giving level-2 Corrosion with a large resistance cut; that battle skill also ends Imprisonment early, refunding SP and adding higher extra damage. |
+| Tip | Open the ultimate to create its array; Final Strikes and Finishers during it trigger follow-up strikes, and after two of them cast the ultimate's second stage for a big burst. |
+| Tip | The WILL form's battle skill trades damage for very wide grouping; her ultimate reapplies the Arts Infliction an enemy already has, stacking quickly with teammates, but if the enemy has no Infliction when she casts it, nothing is stacked. |
+| Reason | The INT form rewards frequent Corrosion: a new Corrosion before the last one ends does not reset its resistance cut but keeps stacking it to the cap, so the level-1 Corrosion her ultimate forces is no loss. |
+| Tip | To charge the INT form's ultimate faster, delay the Corrosion battle skill after the combo skill: once the combo skill is off cooldown, add one Infliction stack to make 3 and cast the combo skill again for charge. |
+| Tip | The WILL form's combo skill gives 6 s of Susceptibility and each ultimate stage 10 s; in everyday play just line up with the burst window and cast the ultimate when you want to burst; for the ceiling, a precise rotation keeps the combo skill's Susceptibility fully used. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1LfN669Ewt/) |
 | --- | --- |

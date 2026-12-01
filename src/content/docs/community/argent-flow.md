@@ -5,14 +5,18 @@ aliases:
   - "明河攻略"
   - "ミンホ攻略"
   - "명하 공략"
-appliesTo: "Version 1.6, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-11-05; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.6, CN server; 2 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组 (Bilibili, published 2026-11-05; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "明河：物理猛击？殷雷核爆！干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-11-05)"
     url: https://www.bilibili.com/video/BV14Mxd6vE1B/
   - title: "明河：物理猛擊？殷雷核爆！幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-11-06)"
     url: https://www.youtube.com/watch?v=m3jRclC6QcA
+  - title: "【终末地】明河首日攻略 电队大C&物理队大拐 队伍解析+养成推荐 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-05)"
+    url: https://www.bilibili.com/video/BV1HWxZ6AEqd/
+  - title: "【終末地】明河首日攻略 電隊大C&物理隊大拐 隊伍解析+養成推薦 (YouTube, 叫我棉被, 终末协约攻略组, 2026-11-09)"
+    url: https://www.youtube.com/watch?v=-2QWpxQ38ps
 ---
 
 ## Pulls and potentials
@@ -35,6 +39,10 @@ sources:
 | Potential 4 (Starflow Illuminated) | next to useless for Argent Flow as main DPS; may help a little in physical teams, with more free Vulnerability and Infliction stacks | half of Argent Flow's damage comes from his talent, and as main DPS he detonates only at twelve Sunderization stacks, so faster charge means little; this version has basically one gear set and no need for extra charge; with better gear later it may matter more for him; marked stock fourth potential, faster cycling |
 | Potential 5 (Invitation to Celestial Lights) | about 12% more total damage from twelve Sunderization stacks, counting only this talent's Arts Intensity; with the weapon and other potentials, a conservative 15% or so for Argent Flow as main DPS | after battle skill move 2 the team has +60 Arts Intensity in all, and each point adds 0.72% Sunderization damage; marked talent gain, large gain |
 
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1HWxZ6AEqd/)) |
+| --- |
+| Argent Flow has two uses: main DPS of an Electric team, bursting with his ultimate once Sunderization is stacked, or key buffer of a Physical team, stacking Vulnerability on enemies and raising the damage they take for his teammates. |
+
 ## Level and skills
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV14Mxd6vE1B/) |
@@ -46,6 +54,10 @@ sources:
 | Tip | In teams where Argent Flow is the main DPS, take all three skills to Mastery 3: battle skill move 2 and the ultimate are used very often, so raising their multipliers is safe. |
 | Tip | In physical teams where Argent Flow supports, prioritize Mastery on Stars Shifted; the other two skills come later and can skip Mastery. |
 | Tip | If Argent Flow is your controlled operator, consider Mastery on Dust Resplendent too; otherwise the basic attack ranks below the battle skill and ultimate. |
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1HWxZ6AEqd/) |
+| --- | --- |
+| Tip | Skill order: Stars Shifted (Mastery 3) > Heavens Sundered > Darkness Cowed > Dust Resplendent; as a main DPS, take his other skills to Mastery 3 as resources allow. |
 
 ## Weapons and gear
 
@@ -67,6 +79,17 @@ sources:
 | Tip | In a physical team where you want Argent Flow to cast his ultimate again and again to group enemies and add the first Vulnerability stack, use Pulser Labs for both kits and then either swap the armor for a Eternal Xiranite one or the gloves for another charge pair; he becomes an Electrification, Vulnerability and grouping tool, with damage not a concern. |
 | Tip | New players get a level-60 artificed AIC Fieldwork set fitted to the featured operator by finishing the operator trial of each new banner; before level 60, green, blue and purple gear with matching main and secondary attributes is plenty, and you can move to the recommended gear once the main story and base are done. |
 | Tip | With neither Rossi nor Argent Flow holding a signature weapon, Lupine Scarlet is the one used more, and Chen Qianyu can use it too. |
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1HWxZ6AEqd/) |
+| --- | --- |
+| Tip | Essence stats to look for: Will, ATK and Infliction for Lunar Calling; Will, Electric DMG and Detonate for Complexed Industry; Main Attribute, Arts Intensity and Infliction for White Night Nova. |
+| Tip | Lunar Calling is the first pick: it gives him a large ATK bonus and damage bonus, and gives the whole team ATK too. |
+| Tip | Lesser options are the pass weapon Complexed Industry or the permanent weapon White Night Nova. |
+| Reason | White Night Nova buffs less than Lunar Calling: its third stat's Arts Intensity bonus starts only once Electrification is on, too late for that Electrification's DMG Taken. |
+| Tip | For damage, three Pulser Labs pieces plus one LYNX piece: Pulser Labs Light Armor, Pulser Labs Light Gauntlets, Pulser Labs Armor Slab and LYNX Slab. |
+| Reason | Pulser Labs suits a damage-focused Argent Flow best: a big damage bonus and extra Arts Intensity push his burst higher. |
+| Tip | When Argent Flow supports a Physical team, Hot Work piles up Arts Intensity for a higher Electrification DMG Taken: Eternal Xiranite Light Armor, Hot Work Gloves and two Hot Work Power Cartridge. |
+| Tip | These gear picks are an early estimate; finer rotation work and calculation will show whether they are best, so hold off on artificing. |
 
 ## Teams and rotations
 
@@ -154,3 +177,35 @@ sources:
 | Rossi | Lupine Scarlet or Glorious Memory | MI Security | unchanged since Version 1.1 |
 | Mi Fu | Amaranthine Tassel or Phantom Pain or Exemplar or Sundered Prince | Grizzled Edge | exactly as in the physical team |
 | Gilberta | Delivery Guaranteed or Opus: Etch Figure | Swordmancer or Eternal Xiranite | the Arts team's Swordmancer still works; with no Arcane here to provide the Eternal Xiranite effect, Eternal Xiranite stacked with charge is also fine |
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1HWxZ6AEqd/) |
+| --- | --- |
+| Tip | In an Electric team, Electric Infliction cannot be too plentiful: beyond Argent Flow himself, bring Gilberta, Arcane and Liino for more infliction and buffs. |
+| Tip | Argent Flow does not suit Zhuang Fangyi's team well: an Electric team needs him as its own main DPS. |
+
+### Argent Flow main DPS team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) + [Arcane](/operators/arcane/) or [Antal](/operators/antal/) + [Liino](/operators/liino/) or [Antal](/operators/antal/) |
+| Note | Gilberta's short, high Susceptibility buff suits Argent Flow's pattern of saving Sunderization for one burst; Arcane in the Will form or Antal adds infliction stacks to build Sunderization fast; Liino gives a large Electric Amp; Antal replaces Arcane or Liino if you lack one |
+| Rotation | charging loop: Liino: Battle skill (first, at the start); Argent Flow: Battle skill (adds Vulnerability, triggering his combo skill); Argent Flow: Combo skill (applies Electric Infliction); Arcane: Combo skill (Electric Infliction up to 2 stacks); Argent Flow: Battle skill (the enhanced battle skill: level-3 Electrification and 3 Sunderization stacks); Gilberta: Combo skill; Liino: Combo skill. control Argent Flow and keep basic attacking, casting combo skills as soon as they are ready; SP goes mainly to Liino at the start and to Argent Flow's battle skills after; repeat the loop to charge the ultimates |
+| Rotation | ultimate burst: Liino: Ultimate; Gilberta: Ultimate (first Nature Infliction stack); Arcane: Ultimate (second stack); Arcane: Combo skill (third stack); Argent Flow: Ultimate (the big burst). once the ultimates are full |
+| Tip | Keep every other Crush dealer out of this team: Argent Flow's burst needs hoarded Sunderization plus every buff, and Crush outside the burst window only wastes the Sunderization. |
+
+### Physical team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Argent Flow](/operators/argent-flow/) + [Chen Qianyu](/operators/chen-qianyu/) + [Lifeng](/operators/lifeng/) + [Mi Fu](/operators/mi-fu/) or [Endministrator](/operators/endministrator/) |
+| Note | Argent Flow and Lifeng handle the buffs (DMG Taken and Susceptibility); Chen Qianyu doubles as sub-DPS and adds Vulnerability stacks at no cost; the main damage is Mi Fu's or Endministrator's Crush |
+| Rotation | basic play: Lifeng: Battle skill (first, at the start); Argent Flow: Combo skill; Argent Flow: Battle skill (the enhanced battle skill; Vulnerability up to 3 stacks); Mi Fu: Battle skill move 2 → Battle skill move 3; Ultimate (once the ultimates are full, all four in a row). stay on Mi Fu with basic attacks and fire each combo skill as it lights up; SP is pooled on Lifeng, Argent Flow and Mi Fu to turn the loop |
+| Tip | In a Physical team, a teammate's Vulnerability triggers Argent Flow's combo skill; then cast his enhanced battle skill, and the enemy carries 2 Vulnerability stacks and level-2 Electrification. |
+| Reason | Thanks to his talent, Argent Flow's Electrification raises damage taken of every type, so Physical teams benefit as well; the Vulnerability is then left for the Physical main DPS's Crush to consume. |
+
+## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1HWxZ6AEqd/) |
+| --- | --- |
+| Tip | His basic combo runs battle skill, combo skill, then Bolt Rush, each move opening the next, with Bolt Rush finally converting the enemy's Electric Infliction. |
+| Tip | For the biggest ultimate, first stack 4 of another infliction on the enemy: the ultimate then lands level-4 Electrification before its Crush, and with his talent the damage is huge. |

@@ -1,5 +1,6 @@
 """Write the community section (社群攻略, /community/) from records/community/: one guide page per
-operator a guide is about, and the index, in en, zh-tw, ja and ko.
+operator a guide is about, one per topic of TOPIC_PAGES (beginner, aic), and the index, in en,
+zh-tw, ja and ko.
 
   python3 -I pipeline/build_community.py
   python3 -I pipeline/build_community.py --check <claims.json>   # validate one claims file, write nothing
@@ -21,7 +22,8 @@ hold and resolves here, or the build stops: operators against records/operators/
 operator pages in each language), weapons against records/weapons.json, gear sets against
 records/gear-sets.json (a trailing 套 is dropped), single gear pieces against
 records/gear-pieces.json, skills, talents and potentials against the operator's record; Japanese and
-Korean names come from records/names-jako.json and the pieces' own records.
+Korean names come from records/names-jako.json and the pieces' own records. In Korean, a particle
+right after a placeholder (은/는, 이/가, 을/를, 과/와, 으로/로) is set to fit the name it becomes.
 
 The site never merges or ranks: every claim is shown under its creator's name, and pages and rows
 follow the order of the operator list (operators/index.md). Each operator shows only the guides of
@@ -46,7 +48,7 @@ PREFIX = {'en': '', 'zh-tw': 'zh-tw/', 'ja': 'ja/', 'ko': 'ko/'}
 CJK = ('zh-tw', 'ja')  # written without spaces around joiners and brackets
 GUIDE_KINDS = ('pull', 'gain', 'rotation', 'reason', 'tip')
 KINDS = GUIDE_KINDS + ('team', 'build')
-TOPICS = ('build', 'gear', 'teams', 'play')  # and 'team:<key>'; pull claims have none
+TOPICS = ('build', 'gear', 'teams', 'play', 'aic', 'routes')  # and 'team:<key>'; pull claims have none; aic: the AIC's production, power and trade; routes: ziplines and mining routes
 VIDEO = ('Bilibili',)  # platforms whose claims carry `at`; the others (NGA) carry `floor`
 
 # ---------------------------------------------------------------- vocabulary
@@ -70,12 +72,14 @@ T = {
         creator='Creator', video='Guide', published='Published', server='Server', version='Version', subject='Operator',
         cn='CN server', sep=', ', or_=' or ', paren='{a} ({b})',
         idx_desc='Arknights: Endfield player guides: advice on {n} operator{s} from {v} guide{vs} on {platforms}.',
+        idx_desc_t='Arknights: Endfield player guides: advice on {n} operator{s} and {m} topic{ms} from {v} guide{vs} on {platforms}.',
+        topics='Topics', tdesc='{platforms} creators\' advice {about}: {topics}.',
         idx_caveat='Every recommendation is a named creator\'s, for the game version and server the creator played, not game data.',
         applies='{versions}, {server}; {n} guide{s} by {creators} ({platforms}, published {dates}; read {read})',
         src_title='{title} ({platform}, {creator}, {date})',
         title='{name} guide', desc='{platforms} guide creators\' advice on {name}: {topics}.',
         caveat='Every figure is the creator\'s own estimate under the conditions in its row, for the game version and server the creator played.',
-        pull='Pulls and potentials', build='Level and skills', gear='Weapons and gear', teams='Teams and rotations', play='Playing tips',
+        pull='Pulls and potentials', build='Level and skills', gear='Weapons and gear', teams='Teams and rotations', play='Playing tips', aic='Production, power and trade', routes='Ziplines and mining routes', subject_t='Subject',
         advice='Advice ({who})', item='Item', gain='Gain ({who})', cond='Conditions', potential='Potential {n}',
         members='Members', rotation='Rotation', reason='Reason', tip='Tip', operator='Operator', weapon='Weapon ({who})', gearset='Gear set', note='Note',
         step='{who}: {acts}', then=' → ', steps='; ', end='. '),
@@ -84,12 +88,14 @@ T = {
         creator='創作者', video='攻略', published='發布日期', server='伺服器', version='遊戲版本', subject='幹員',
         cn='國服', sep='、', or_='或', paren='{a}（{b}）',
         idx_desc='《明日方舟：終末地》玩家攻略：{platforms} 上 {v} 份攻略對 {n} 名幹員的建議。',
+        idx_desc_t='《明日方舟：終末地》玩家攻略：{platforms} 上 {v} 份攻略對 {n} 名幹員與 {m} 個主題的建議。',
+        topics='主題', tdesc='{platforms} 攻略創作者{about}的建議：{topics}。',
         idx_caveat='每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。',
         applies='{versions}，{server}；{creators}的 {n} 份攻略（{platforms}，{dates} 發布，{read} 讀取）',
         src_title='{title}（{platform}，{creator}，{date}）',
         title='{name}攻略', desc='{platforms} 攻略創作者對{name}的建議：{topics}。',
         caveat='每項數字都是創作者在該列條件下、於其所玩版本與伺服器的估算。',
-        pull='抽取與潛能', build='等級與技能', gear='武器與裝備', teams='配隊與出招順序', play='操作技巧',
+        pull='抽取與潛能', build='等級與技能', gear='武器與裝備', teams='配隊與出招順序', play='操作技巧', aic='生產、電力與交易', routes='滑索與拉礦路線', subject_t='對象',
         advice='建議（{who}）', item='項目', gain='收益（{who}）', cond='條件', potential='潛能 {n}',
         members='成員', rotation='出招順序', reason='理由', tip='技巧', operator='幹員', weapon='武器（{who}）', gearset='裝備套裝', note='備註',
         step='{who}：{acts}', then=' → ', steps='；', end='。'),
@@ -98,12 +104,14 @@ T = {
         creator='投稿者', video='攻略（中国語）', published='投稿日', server='サーバー', version='ゲームバージョン', subject='オペレーター',
         cn='中国サーバー', sep='、', or_='または', paren='{a}（{b}）',
         idx_desc='『アークナイツ：エンドフィールド』のプレイヤー攻略：{platforms}の攻略 {v} 件による {n} 人のオペレーターへの助言。',
+        idx_desc_t='『アークナイツ：エンドフィールド』の攻略：{platforms}の攻略 {v} 件の、オペレーター {n} 人とトピック {m} 件への助言。',
+        topics='トピック', tdesc='{platforms}の攻略投稿者による{about}への助言：{topics}。',
         idx_caveat='どの推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの推奨であり、ゲームデータではない。',
         applies='{versions}、{server}；{creators}の攻略 {n} 件（{platforms}、{dates} 投稿、{read} 確認）',
         src_title='{title}（{platform}、{creator}、{date}）',
         title='{name}攻略', desc='{platforms}の攻略投稿者による{name}への助言：{topics}。',
         caveat='どの数値も、投稿者がその行の条件で、プレイしたバージョンとサーバーについて見積もった値である。',
-        pull='入手と潜在', build='レベルとスキル', gear='武器と装備', teams='編成とスキル回し', play='操作のコツ',
+        pull='入手と潜在', build='レベルとスキル', gear='武器と装備', teams='編成とスキル回し', play='操作のコツ', aic='生産・電力・取引', routes='ジップラインと採掘ルート', subject_t='対象',
         advice='推奨（{who}）', item='項目', gain='効果（{who}）', cond='条件', potential='潜在{n}',
         members='メンバー', rotation='スキル回し', reason='理由', tip='コツ', operator='オペレーター', weapon='武器（{who}）', gearset='装備セット', note='注記',
         step='{who}：{acts}', then=' → ', steps='；', end='。'),
@@ -112,12 +120,14 @@ T = {
         creator='제작자', video='공략(중국어)', published='게시일', server='서버', version='게임 버전', subject='오퍼레이터',
         cn='중국 서버', sep=', ', or_=' 또는 ', paren='{a}({b})',
         idx_desc='명일방주: 엔드필드 플레이어 공략: {platforms} 공략 {v}건이 오퍼레이터 {n}명에게 준 조언.',
+        idx_desc_t='명일방주: 엔드필드 플레이어 공략: {platforms} 공략 {v}건이 오퍼레이터 {n}명과 주제 {m}개에 준 조언.',
+        topics='주제', tdesc='{platforms} 공략 제작자의 {about} 조언: {topics}.',
         idx_caveat='모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다.',
         applies='{versions}, {server}; {creators}의 공략 {n}건({platforms}, {dates} 게시, {read} 확인)',
         src_title='{title} ({platform}, {creator}, {date})',
         title='{name} 공략', desc='{platforms} 공략 제작자의 {name} 조언: {topics}.',
         caveat='모든 수치는 제작자가 해당 행의 조건에서, 자신이 플레이한 버전과 서버를 기준으로 추정한 값이다.',
-        pull='획득과 잠재 능력', build='레벨과 스킬', gear='무기와 장비', teams='파티와 스킬 순서', play='조작 팁',
+        pull='획득과 잠재 능력', build='레벨과 스킬', gear='무기와 장비', teams='파티와 스킬 순서', play='조작 팁', aic='생산, 전력, 거래', routes='집라인과 채굴 경로', subject_t='대상',
         advice='추천({who})', item='항목', gain='효과({who})', cond='조건', potential='잠재 능력 {n}',
         members='멤버', rotation='스킬 순서', reason='이유', tip='팁', operator='오퍼레이터', weapon='무기({who})', gearset='장비 세트', note='비고',
         step='{who}: {acts}', then=' → ', steps='; ', end='. '),
@@ -128,6 +138,25 @@ DESC_TOPIC = {
     'gear': {'en': 'weapons and gear', 'zh-tw': '武器與裝備', 'ja': '武器と装備', 'ko': '무기와 장비'},
     'teams': {'en': 'teams and rotations', 'zh-tw': '配隊與出招順序', 'ja': '編成とスキル回し', 'ko': '파티와 스킬 순서'},
 }
+# Guide pages on a topic other than one operator (a source's `subject`), after the operators' pages:
+# the name that the page title and the index use, the words of its description, its other names.
+TOPIC_PAGES = {
+    'beginner': dict(name={'en': 'Beginner', 'zh-tw': '新手', 'ja': '初心者', 'ko': '초보자', 'zh-cn': '新手'},
+                     about={'en': 'for new players', 'zh-tw': '對新手', 'ja': '初心者', 'ko': '초보자'},
+                     aliases=['新手攻略', '入坑攻略', 'Endfield beginner guide']),
+    'aic': dict(name={'en': 'AIC', 'zh-tw': '集成工業', 'ja': '集成工業', 'ko': '통합 공업', 'zh-cn': '集成工业'},
+                about={'en': 'on the AIC', 'zh-tw': '對集成工業', 'ja': '集成工業', 'ko': '통합 공업'},
+                aliases=['基建攻略', '基建']),
+}
+# Words of a topic page's description, for the parts (h2) the page has.
+PART_WORD = {
+    'pull': {'en': 'pulls', 'zh-tw': '抽取', 'ja': '入手', 'ko': '획득'},
+    'build': {'en': 'progression', 'zh-tw': '養成', 'ja': '育成', 'ko': '육성'},
+    'gear': DESC_TOPIC['gear'], 'teams': DESC_TOPIC['teams'],
+    'play': {'en': 'play', 'zh-tw': '操作', 'ja': '操作', 'ko': '조작'},
+    'aic': {'en': 'production, power and trade', 'zh-tw': '生產、電力與交易', 'ja': '生産・電力・取引', 'ko': '생산, 전력, 거래'},
+    'routes': {'en': 'ziplines and mining routes', 'zh-tw': '滑索與拉礦路線', 'ja': 'ジップラインと採掘ルート', 'ko': '집라인과 채굴 경로'},
+}
 VERSION_WORD = {'en': 'Version {v}', 'zh-tw': '{v} 版', 'ja': 'バージョン {v}', 'ko': '{v} 버전'}
 DATES = {'en': ('{a}', '{a} to {b}'), 'zh-tw': ('{a}', '{a} 至 {b}'), 'ja': ('{a}', '{a}〜{b}'), 'ko': ('{a}', '{a}~{b}')}
 # Title and aliases name the same set of strings in every language: every language's title plus these.
@@ -135,7 +164,12 @@ INDEX_ALIASES = ['社群攻略', 'Endfield guides', '終末地攻略', '终末�
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '让你爱上学习': {'zh-tw': '讓你愛上學習'},
     '帝江攻略组': {'zh-tw': '帝江攻略組'},
+    '终末协约攻略组': {'zh-tw': '終末協約攻略組'},
 }
+
+
+# Korean particles that depend on whether the word before ends in a consonant: (after one, after a vowel).
+KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와')) for p in pair}
 
 
 def creator(name, lang):
@@ -355,6 +389,19 @@ def main():
             if not who:
                 die(f'{{{kind}:…}} needs <operator>:<key>: {arg!r}')
             return names.part(names.op(who), kind, key)[lang]
+        if lang == 'ko':  # a particle right after a name follows the Korean name's last syllable
+            def josa(m):
+                name = one(m)
+                p = m.group(3)
+                last = name.rstrip(')）]」』\'" ')[-1:]
+                if not ('가' <= last <= '힣'):
+                    return name + p
+                jong = (ord(last) - 0xAC00) % 28
+                if p in ('로', '으로'):
+                    return name + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
+                pair = KO_JOSA[p]
+                return name + (pair[0] if jong else pair[1])
+            text = re.sub(r'\{(op|weapon|gear|piece|skill|talent|potential):([^}]+)\}(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
         out = re.sub(r'\{(op|weapon|gear|piece|skill|talent|potential):([^}]+)\}', one, text)
         if re.search(r'[{}]', out):
             die(f'a brace left in {text!r}')
@@ -388,7 +435,14 @@ def main():
         top = max(map(vkey, cs), default=None)
         return [c for c in cs if vkey(c) == top]
 
-    subjects = [s for s in order if any(sources[c['source']]['subject'] == s for c in claims)]
+    for x in sources.values():
+        if x['subject'] not in order and x['subject'] not in TOPIC_PAGES:
+            die(f"{x['id']}: subject {x['subject']!r} is neither an operator nor one of {sorted(TOPIC_PAGES)}")
+    rank = order + list(TOPIC_PAGES)
+    subjects = [s for s in rank if any(sources[c['source']]['subject'] == s for c in claims)]
+
+    def subj_names(subj):
+        return TOPIC_PAGES[subj]['name'] if subj in TOPIC_PAGES else names.ops[subj]
     guide_pages = []
     shown_srcs = {}
     for lang in LANGS:
@@ -399,6 +453,11 @@ def main():
 
         def link_op(slug):
             return f'[{names.ops[slug][lang]}](/{p}operators/{slug}/)'
+
+        def link_subj(slug):
+            if slug in TOPIC_PAGES:
+                return f"[{t['title'].format(name=TOPIC_PAGES[slug]['name'][lang])}](/{p}community/{slug}/)"
+            return link_op(slug)
 
         def paren(a, b):
             return t['paren'].format(a=a, b=b)
@@ -438,114 +497,121 @@ def main():
         for subj in subjects:
             cs = newest([c for c in claims if sources[c['source']]['subject'] == subj])
             srcs = sorted({c['source']: sources[c['source']] for c in cs}.values(), key=lambda s: s['published'], reverse=True)
-            body = []
-            for s in srcs:
-                mine = [c for c in cs if c['source'] == s['id']]
-                teams = [c for c in mine if c['kind'] == 'team']
-                linked = []
 
-                def head():
-                    """The source's name for a table header: a link the first time in a section (h2)."""
-                    if linked:
-                        return who(s)
-                    linked.append(True)
-                    return f"[{who(s)}]({s['url']})"
+            def step(st):
+                done = acts(st['do'], lang) if st.get('do') else ''
+                note = fill(st['note'][lang], lang) if 'note' in st else ''
+                core = paren(done, note) if done and note else done or note
+                return t['step'].format(who=names.ops[names.op(st['who'])][lang], acts=core) if st.get('who') else core
 
-                def step(st):
-                    done = acts(st['do'], lang) if st.get('do') else ''
-                    note = fill(st['note'][lang], lang) if 'note' in st else ''
-                    core = paren(done, note) if done and note else done or note
-                    return t['step'].format(who=names.ops[names.op(st['who'])][lang], acts=core) if st.get('who') else core
+            def text(c):
+                if c['kind'] == 'rotation':
+                    steps = t['steps'].join(step(st) for st in c['steps'])
+                    lead = (fill(c['variant'][lang], lang) + ('：' if lang in CJK else ': ')) if c.get('variant') else ''
+                    tail = (t['end'] + fill(c['note'][lang], lang)) if c.get('note') else ''
+                    return lead + steps + tail
+                return fill(c['text'][lang], lang)
 
-                def text(c):
-                    if c['kind'] == 'rotation':
-                        steps = t['steps'].join(step(st) for st in c['steps'])
-                        lead = (fill(c['variant'][lang], lang) + ('：' if lang in CJK else ': ')) if c.get('variant') else ''
-                        tail = (t['end'] + fill(c['note'][lang], lang)) if c.get('note') else ''
-                        return lead + steps + tail
-                    return fill(c['text'][lang], lang)
+            def label(c):
+                return {'reason': t['reason'], 'tip': t['tip'], 'pull': t['tip'], 'rotation': t['rotation']}[c['kind']]
 
-                def label(c):
-                    return {'reason': t['reason'], 'tip': t['tip'], 'pull': t['tip'], 'rotation': t['rotation']}[c['kind']]
+            def item_label(item):
+                if 'potential' in item:
+                    n = item['potential']
+                    return paren(t['potential'].format(n=n), names.part(subj, 'potential', n)[lang])
+                if 'weapon' in item:
+                    return names.weapon(item['weapon'])[lang]
+                return names.gearset(item['gear'])[lang]
 
-                def item_label(item):
-                    if 'potential' in item:
-                        n = item['potential']
-                        return paren(t['potential'].format(n=n), names.part(subj, 'potential', n)[lang])
-                    if 'weapon' in item:
-                        return names.weapon(item['weapon'])[lang]
-                    return names.gearset(item['gear'])[lang]
+            def at(c):
+                # `part`: the claim rests on that part of a multi-part video (second `at` within it),
+                # so it sorts after the first part.
+                # A claim from a comment (`reply`) comes after those from the video.
+                # A claim from a forum post sorts by its floor.
+                return (1 if 'reply' in c else 0, c.get('part', 1), c.get('at', c.get('floor', 0)))
 
-                def at(c):
-                    # `part`: the claim rests on that part of a multi-part video (second `at` within it),
-                    # so it sorts after the first part.
-                    # A claim from a comment (`reply`) comes after those from the video.
-                    # A claim from a forum post sorts by its floor.
-                    return (1 if 'reply' in c else 0, c.get('part', 1), c.get('at', c.get('floor', 0)))
-
-                # Pulls and potentials
+            # Each part of a page (h2) holds every guide's advice on it, newest guide first; a guide's
+            # first table in a part links it (../COMMUNITY.md: each section links each source once).
+            def part_pull(s, mine, head):
+                out = []
                 pulls = sorted([c for c in mine if c['kind'] == 'pull'], key=at)
                 pgains = sorted([c for c in mine if c['kind'] == 'gain' and 'potential' in c['item']], key=lambda c: c['item']['potential'])
-                if pulls or pgains:
-                    linked.clear()
-                    body += [f"## {t['pull']}", '']
-                    if pulls:
-                        body += [table([t['advice'].format(who=head())], [[text(c)] for c in pulls])]
-                    if pgains:
-                        body += [table([t['item'], t['gain'].format(who=head()), t['cond']],
-                                       [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang) if c.get('cond') else '—'] for c in pgains])]
-                # Level and skills
-                lvl = sorted([c for c in mine if c.get('topic') == 'build'], key=at)
-                if lvl:
-                    linked.clear()
-                    body += [f"## {t['build']}", '', table(['', head()], [[label(c), text(c)] for c in lvl])]
-                # Weapons and gear
-                ggains = sorted([c for c in mine if c['kind'] == 'gain' and not 'potential' in c['item']], key=at)
+                if pulls:
+                    out += [table([t['advice'].format(who=head())], [[text(c)] for c in pulls])]
+                if pgains:
+                    out += [table([t['item'], t['gain'].format(who=head()), t['cond']],
+                                  [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang) if c.get('cond') else '—'] for c in pgains])]
+                return out
+
+            def part_tips(topic):
+                def part(s, mine, head):
+                    rows = sorted([c for c in mine if c.get('topic') == topic], key=at)
+                    return [table(['', head()], [[label(c), text(c)] for c in rows])] if rows else []
+                return part
+
+            def part_gear(s, mine, head):
+                out = []
+                ggains = sorted([c for c in mine if c['kind'] == 'gain' and 'potential' not in c['item']], key=at)
                 gtips = sorted([c for c in mine if c.get('topic') == 'gear'], key=at)
-                if ggains or gtips:
-                    linked.clear()
-                    body += [f"## {t['gear']}", '']
-                    if ggains:
-                        body += [table([t['item'], t['gain'].format(who=head()), t['cond']],
-                                       [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang) if c.get('cond') else '—'] for c in ggains])]
-                    if gtips:
-                        body += [table(['', head()], [[label(c), text(c)] for c in gtips])]
+                if ggains:
+                    out += [table([t['item'], t['gain'].format(who=head()), t['cond']],
+                                  [[item_label(c['item']), fill(c['value'][lang], lang), fill(c['cond'][lang], lang) if c.get('cond') else '—'] for c in ggains])]
+                if gtips:
+                    out += [table(['', head()], [[label(c), text(c)] for c in gtips])]
+                return out
+
+            def part_teams(s, mine, head):
                 # Teams and rotations, in the order of the guide's own team list
-                general = sorted([c for c in mine if c.get('topic') == 'teams'], key=at)
-                if teams or general:
-                    linked.clear()
-                    body += [f"## {t['teams']}", '']
-                    if general:
-                        body += [table(['', head()], [[label(c), text(c)] for c in general])]
-                    for tm in sorted(teams, key=at):
-                        key = tm['key']
-                        rows = [[t['members'], ' + '.join(t['or_'].join(link_op(x) for x in slot) for slot in tm['slugs'])]]
-                        if tm.get('note'):
-                            rows.append([t['note'], fill(tm['note'][lang], lang)])
-                        rest = sorted([c for c in mine if c.get('team') == key and c['kind'] == 'rotation'], key=at)
-                        rest += sorted([c for c in mine if c.get('topic') == 'team:' + key], key=at)
-                        rows += [[label(c), text(c)] for c in rest]
-                        heading = fill(tm['label'][lang], lang) if tm.get('label') else t['sep'].join(names.ops[x[0]][lang] for x in tm['slugs'])
-                        body += [f'### {heading}', '', table(['', head()], rows)]
-                        builds = sorted([c for c in mine if c['kind'] == 'build' and c['team'] == key], key=lambda c: (tm['slugs'].index(next(sl for sl in tm['slugs'] if c['slug'] in sl)) if any(c['slug'] in sl for sl in tm['slugs']) else 99, at(c)))
-                        if builds:
-                            note = any(c.get('note') for c in builds)
-                            brows = [[names.ops[c['slug']][lang], t['or_'].join(names.weapon(w)[lang] for w in c.get('weapons', [])) or '—',
-                                      t['or_'].join(names.gearset(g)[lang] for g in c.get('gear', [])) or '—']
-                                     + ([fill(c['note'][lang], lang) if c.get('note') else ''] if note else []) for c in builds]
-                            body += [table([t['operator'], t['weapon'].format(who=head()), t['gearset']] + ([t['note']] if note else []), brows)]
-                # Playing tips
-                play = sorted([c for c in mine if c.get('topic') == 'play'], key=at)
-                if play:
-                    linked.clear()
-                    body += [f"## {t['play']}", '', table(['', head()], [[label(c), text(c)] for c in play])]
-            name = names.ops[subj][lang]
-            titles = [T[x]['title'].format(name=names.ops[subj][x]) for x in LANGS] + [T['zh-tw']['title'].format(name=names.ops[subj]['zh-cn'])]
+                out = part_tips('teams')(s, mine, head)
+                for tm in sorted([c for c in mine if c['kind'] == 'team'], key=at):
+                    key = tm['key']
+                    rows = [[t['members'], ' + '.join(t['or_'].join(link_op(x) for x in slot) for slot in tm['slugs'])]]
+                    if tm.get('note'):
+                        rows.append([t['note'], fill(tm['note'][lang], lang)])
+                    rest = sorted([c for c in mine if c.get('team') == key and c['kind'] == 'rotation'], key=at)
+                    rest += sorted([c for c in mine if c.get('topic') == 'team:' + key], key=at)
+                    rows += [[label(c), text(c)] for c in rest]
+                    heading = fill(tm['label'][lang], lang) if tm.get('label') else t['sep'].join(names.ops[x[0]][lang] for x in tm['slugs'])
+                    out += [f'### {heading}', '', table(['', head()], rows)]
+                    builds = sorted([c for c in mine if c['kind'] == 'build' and c['team'] == key], key=lambda c: (tm['slugs'].index(next(sl for sl in tm['slugs'] if c['slug'] in sl)) if any(c['slug'] in sl for sl in tm['slugs']) else 99, at(c)))
+                    if builds:
+                        note = any(c.get('note') for c in builds)
+                        brows = [[names.ops[c['slug']][lang], t['or_'].join(names.weapon(w)[lang] for w in c.get('weapons', [])) or '—',
+                                  t['or_'].join(names.gearset(g)[lang] for g in c.get('gear', [])) or '—']
+                                 + ([fill(c['note'][lang], lang) if c.get('note') else ''] if note else []) for c in builds]
+                        out += [table([t['operator'], t['weapon'].format(who=head()), t['gearset']] + ([t['note']] if note else []), brows)]
+                return out
+
+            parts = [('pull', part_pull), ('build', part_tips('build')), ('gear', part_gear), ('teams', part_teams)]
+            parts += [(k, part_tips(k)) for k in TOPICS if k not in ('build', 'gear', 'teams')]
+            body = []
+            for key, part in parts:
+                got = []
+                for s in srcs:
+                    linked = []
+
+                    def head(s=s, linked=linked):
+                        """The source's name for a table header: a link the first time in a part (h2)."""
+                        if linked:
+                            return who(s)
+                        linked.append(True)
+                        return f"[{who(s)}]({s['url']})"
+                    got += part(s, [c for c in cs if c['source'] == s['id']], head)
+                if got:
+                    body += [f"## {t[key]}", ''] + got
+            name = subj_names(subj)[lang]
+            titles = [T[x]['title'].format(name=subj_names(subj)[x]) for x in LANGS] + [T['zh-tw']['title'].format(name=subj_names(subj)['zh-cn'])]
+            if subj in TOPIC_PAGES:
+                titles += TOPIC_PAGES[subj]['aliases']
+                shown = [k for k, _ in parts if any(ln == f"## {t[k]}" for ln in body)]
+                desc = t['tdesc'].format(about=TOPIC_PAGES[subj]['about'][lang], platforms=platforms(srcs),
+                                         topics=t['sep'].join(PART_WORD[k][lang] for k in shown))
             topics = [k for k, hit in (
                 ('potentials', any(c['kind'] == 'gain' and 'potential' in c['item'] for c in cs)),
                 ('gear', any((c['kind'] == 'gain' and 'potential' not in c['item']) or c.get('topic') == 'gear' or c['kind'] == 'build' for c in cs)),
                 ('teams', any(c['kind'] in ('team', 'rotation') or c.get('topic') == 'teams' for c in cs))) if hit]
-            desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC[k][lang] for k in topics))
+            if subj not in TOPIC_PAGES:
+                desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC[k][lang] for k in topics))
             fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
             write(f'{subj}.md', fm, '\n'.join(body))
             for s in srcs:
@@ -554,17 +620,22 @@ def main():
                 guide_pages.append(subj)
 
         # ---- index: the guide pages in the operator list's order, then the sources shown
-        srcs = sorted(shown_srcs.values(), key=lambda s: (order.index(s['subject']), s['published']))
+        srcs = sorted(shown_srcs.values(), key=lambda s: (rank.index(s['subject']), s['published']))
         rows = []
         for s in srcs:
             video = f"[{s['title']}]({s['url']})"
             if s.get('mirror'):
                 video = paren(video, f"[{s['mirror']['platform']}]({s['mirror']['url']})")
-            rows.append([who(s), video, s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']), link_op(s['subject'])])
-        body = [f"## {t['operators']}", '', *[f"- [{t['title'].format(name=names.ops[x][lang])}](/{p}community/{x}/)" for x in subjects], '',
-                f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], rows)]
-        n = len(subjects)
-        desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs))
+            rows.append([who(s), video, s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']), link_subj(s['subject'])])
+        ops = [x for x in subjects if x not in TOPIC_PAGES]
+        tops = [x for x in subjects if x in TOPIC_PAGES]
+        body = [f"## {t['operators']}", '', *[f"- [{t['title'].format(name=names.ops[x][lang])}](/{p}community/{x}/)" for x in ops], '']
+        if tops:
+            body += [f"## {t['topics']}", '', *[f"- [{t['title'].format(name=TOPIC_PAGES[x]['name'][lang])}](/{p}community/{x}/)" for x in tops], '']
+        body += [f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject_t' if tops else 'subject']], rows)]
+        n, m = len(ops), len(tops)
+        desc = t['idx_desc_t' if m else 'idx_desc'].format(n=n, s='' if n == 1 else 's', m=m, ms='' if m == 1 else 's',
+                                                         v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs))
         titles = [T[x]['section'] for x in LANGS] + INDEX_ALIASES
         fm = front(t['section'], desc, applies(srcs), t['idx_caveat'], srcs, list(dict.fromkeys(titles)))
         write('index.md', fm, '\n'.join(body))

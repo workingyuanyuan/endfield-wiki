@@ -1,5 +1,5 @@
 {
- "_about": "One record per guide of the community section (社群攻略): a Bilibili video, or one operator's card in an NGA forum post (the card's own date is `published`). Fields: creator (the Bilibili channel or NGA account), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy whose subtitles and frames were read; its title without the hashtags), reading date, the game version the creator played, the server (`cn`: the mainland China server), and the operator the guide is about. Version: the version title among the video's Bilibili tags (公测 for 1.0); where the tags name none, and for forum cards, the version that records/versions.json gives as live on the publication date. No transcript, frame or picture is kept.",
+ "_about": "One record per guide of the community section (社群攻略): a Bilibili video, or one operator's card in an NGA forum post (the card's own date is `published`). Fields: creator (the Bilibili channel or NGA account), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy whose subtitles and frames were read; its title without the hashtags), reading date, the game version the creator played, the server (`cn`: the mainland China server), and the subject: the operator the guide is about, or a topic page of TOPIC_PAGES in pipeline/build_community.py (beginner, aic). Version: the version title among the video's Bilibili tags (公测 for 1.0); where the tags name none, and for forum cards, the version that records/versions.json gives as live on the publication date. No transcript, frame or picture is kept.",
  "sources": [
   {
    "id": "aishangxuexi-laevatain",
@@ -512,6 +512,291 @@
    "subject": "da-pan",
    "with": [
     "流曳"
+   ]
+  },
+  {
+   "id": "mianbei-beginner",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】0基础入坑攻略！第一期：全面了解终末地 卡池氪金+战斗系统+养成系统",
+   "url": "https://www.bilibili.com/video/BV1WbkjBdEdB/",
+   "published": "2026-01-20",
+   "mirror": {
+    "platform": "YouTube",
+    "title": "【終末地】0基礎入坑攻略！第一期：全面瞭解終末地 卡池氪金+戰鬥系統+養成系統",
+    "url": "https://www.youtube.com/watch?v=0vLYtvmjL5E",
+    "published": "2026-01-25"
+   },
+   "read": "2026-12-01",
+   "version": "1.0",
+   "server": "cn",
+   "subject": "beginner",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-aic-basics",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】0基础入坑攻略！第二期：基建系统+蓝图作业",
+   "url": "https://www.bilibili.com/video/BV1odzLBqEvE/",
+   "published": "2026-01-21",
+   "mirror": {
+    "platform": "YouTube",
+    "title": "【終末地】0基礎入坑攻略！第二期：基建系統+藍圖作業",
+    "url": "https://www.youtube.com/watch?v=uflwb0IkPq4",
+    "published": "2026-01-25"
+   },
+   "read": "2026-12-01",
+   "version": "1.0",
+   "server": "cn",
+   "subject": "aic",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-aic-wuling",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】武陵滑索+拉矿+基建 1期视频全解决！滑索毕业作业+基建蓝图 一条龙全图收菜！",
+   "url": "https://www.bilibili.com/video/BV1eBFkz4EJ5/",
+   "published": "2026-02-06",
+   "read": "2026-12-01",
+   "version": "1.0",
+   "server": "cn",
+   "subject": "aic",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-laevatain",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】莱万汀攻略 开服T0级火队大C！细节养成作业+进阶技巧",
+   "url": "https://www.bilibili.com/video/BV1oKznBjEH4/",
+   "published": "2026-01-22",
+   "mirror": {
+    "platform": "YouTube",
+    "title": "【終末地】萊萬汀攻略 開服T0級火隊大C！細節養成作業+進階技巧",
+    "url": "https://www.youtube.com/watch?v=m8C8Qk3l7-Y",
+    "published": "2026-01-25"
+   },
+   "read": "2026-12-01",
+   "version": "1.0",
+   "server": "cn",
+   "subject": "laevatain",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-gilberta",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】洁尔佩塔攻略 什么队都能进的万用插件？细节配队攻略+养成作业",
+   "url": "https://www.bilibili.com/video/BV1ShFpz8EeE/",
+   "published": "2026-02-07",
+   "read": "2026-12-01",
+   "version": "1.0",
+   "server": "cn",
+   "subject": "gilberta",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-yvonne",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】伊冯攻略 超详细配队解析 细节养成作业+进阶技巧",
+   "url": "https://www.bilibili.com/video/BV1EJfCBvEfk/",
+   "published": "2026-02-24",
+   "read": "2026-12-01",
+   "version": "1.0",
+   "server": "cn",
+   "subject": "yvonne",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-tangtang",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】汤汤攻略 伊冯/别礼冰队详解！细节养成作业+进阶技巧",
+   "url": "https://www.bilibili.com/video/BV1hFwuzwE4B/",
+   "published": "2026-03-15",
+   "read": "2026-12-01",
+   "version": "1.1",
+   "server": "cn",
+   "subject": "tangtang",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-rossi",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】洛茜角评 全新混伤队详解！最佳配队推荐+细节养成作业+进阶技巧",
+   "url": "https://www.bilibili.com/video/BV1bu9jBfEri/",
+   "published": "2026-04-01",
+   "read": "2026-12-01",
+   "version": "1.1",
+   "server": "cn",
+   "subject": "rossi",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-zhuang-fangyi",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】庄方宜最全攻略 T0剑仙！最佳配队 细节养成作业：纯色轮椅电队、冷启动双先锋队、进阶队",
+   "url": "https://www.bilibili.com/video/BV1L6oNBSEZv/",
+   "published": "2026-04-20",
+   "read": "2026-12-01",
+   "version": "1.2",
+   "server": "cn",
+   "subject": "zhuang-fangyi",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-mi-fu",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】弭弗攻略 新时代物理大C 最佳配队推荐+细节养成作业 物理队/物法混伤队/碎冰队",
+   "url": "https://www.bilibili.com/video/BV1UeE46zE99/",
+   "published": "2026-06-07",
+   "read": "2026-12-01",
+   "version": "1.3",
+   "server": "cn",
+   "subject": "mi-fu",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-camille",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】卡缪攻略 T0连击拐 最佳配队推荐+细节养成作业 莱万汀火队/物理混伤队",
+   "url": "https://www.bilibili.com/video/BV161TT6gEnc/",
+   "published": "2026-06-28",
+   "read": "2026-12-01",
+   "version": "1.3",
+   "server": "cn",
+   "subject": "camille",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-arcane",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】诀 双形态最佳配队＋细节养成攻略 智诀主C队/伊冯诀冰队/别礼诀冰队",
+   "url": "https://www.bilibili.com/video/BV1F5Kz6ZE4C/",
+   "published": "2026-07-19",
+   "read": "2026-12-01",
+   "version": "1.4",
+   "server": "cn",
+   "subject": "arcane",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-liino",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】梨诺攻略！超省心辅助 增伤回血返技力 我全都要！庄方宜电队/智诀自然队解析+装备选择",
+   "url": "https://www.bilibili.com/video/BV1kguq6YEZU/",
+   "published": "2026-08-11",
+   "read": "2026-12-01",
+   "version": "1.4",
+   "server": "cn",
+   "subject": "liino",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-si",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】祀首日攻略 冰队火队两开花 队伍解析+养成推荐",
+   "url": "https://www.bilibili.com/video/BV1ZRJk6PEq8/",
+   "published": "2026-10-15",
+   "mirror": {
+    "platform": "YouTube",
+    "title": "【終末地】祀首日攻略 冰隊火隊兩開花 隊伍解析+養成推薦",
+    "url": "https://www.youtube.com/watch?v=tAKsr2XmygM",
+    "published": "2026-10-21"
+   },
+   "read": "2026-12-01",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "si",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-argent-flow",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】明河首日攻略 电队大C&物理队大拐 队伍解析+养成推荐",
+   "url": "https://www.bilibili.com/video/BV1HWxZ6AEqd/",
+   "published": "2026-11-05",
+   "mirror": {
+    "platform": "YouTube",
+    "title": "【終末地】明河首日攻略 電隊大C&物理隊大拐 隊伍解析+養成推薦",
+    "url": "https://www.youtube.com/watch?v=-2QWpxQ38ps",
+    "published": "2026-11-09"
+   },
+   "read": "2026-12-01",
+   "version": "1.6",
+   "server": "cn",
+   "subject": "argent-flow",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-kay-1",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】小刻首日攻略 提弗洛斯队全新搭档 回技增伤治疗三合一 队伍解析+养成推荐",
+   "url": "https://www.bilibili.com/video/BV1GXyBz4Ezv/",
+   "published": "2026-11-25",
+   "read": "2026-12-01",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "kay",
+   "with": [
+    "终末协约攻略组"
+   ]
+  },
+  {
+   "id": "mianbei-kay-2",
+   "creator": "叫我棉被",
+   "platform": "Bilibili",
+   "title": "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解",
+   "url": "https://www.bilibili.com/video/BV1jL1TzLEyt/",
+   "published": "2026-11-28",
+   "read": "2026-12-01",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "kay",
+   "with": [
+    "终末协约攻略组"
    ]
   }
  ]

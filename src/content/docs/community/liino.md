@@ -6,10 +6,12 @@ aliases:
   - "リーノ攻略"
   - "리노 공략"
   - "梨诺攻略"
-appliesTo: "Version 1.4, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-08-09; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.4, CN server; 2 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-08-09 to 2026-08-11; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】梨诺攻略！超省心辅助 增伤回血返技力 我全都要！庄方宜电队/智诀自然队解析+装备选择 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-08-11)"
+    url: https://www.bilibili.com/video/BV1kguq6YEZU/
   - title: "梨诺：挂机流辅助，电诀抢着要！干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-08-09)"
     url: https://www.bilibili.com/video/BV1twuj6EEYf/
   - title: "梨諾：掛機流輔助，電訣搶着要！幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-08-10)"
@@ -17,6 +19,20 @@ sources:
 ---
 
 ## Pulls and potentials
+
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1kguq6YEZU/)) |
+| --- |
+| Liino covers three jobs at once, which makes her a well-rounded support: healing that keeps the team alive, team-wide ATK plus Electric and Nature Amp, and SP returned to Electric or Nature teammates. |
+| Most teams can field Liino as their survival slot thanks to her healing and an ATK buff that suits any element; her best homes are two: Zhuang Fangyi's Electric team, where she both protects and adds damage, and a Nature team of Arcane in the Intellect form with Tangtang and Xaihi. |
+| Measured by total team damage, Liino's potential gains are concentrated at Potential 1 and Potential 5. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Flawless Stage Work) | about 3.13% over potential 0; the ATK buff of Vocalist and Cosmovoice Stance gets another +6% | by total team damage |
+| Potential 2 (Committed Rehearsals) | about 0.52% over Potential 1; a large boost to healing, and the Will slightly raises damage in the burst | by total team damage |
+| Potential 3 (Longing for the Horizon) | about 0.47% over Potential 2; more combo skill damage and healing and a shorter cooldown, giving more room for error | by total team damage |
+| Potential 4 (Meteoric Rhythm) | a lower Ultimate charge requirement; about 0.14% over Potential 3 | in Zhuang Fangyi's Electric team, with Rift Trekker Light Armor in place of Eternal Xiranite Light Armor as armor, slightly raising damage and healing |
+| Potential 5 (Heart-Whipping Q&A) | about 3.71% over Potential 4; a pure stat gain, with the amp during her ultimate up by about 10%, a clear gain to team damage | by total team damage |
 
 | Advice ([让你爱上学习](https://www.bilibili.com/video/BV1twuj6EEYf/)) |
 | --- |
@@ -34,6 +50,12 @@ sources:
 
 ## Level and skills
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1kguq6YEZU/) |
+| --- | --- |
+| Tip | Skill priority: Delightful Harmonics (Mastery 3) > Dawnstar Concerto (Mastery 3) > Dazzling Focus (Mastery 3 last); Starry Heart Throb hardly needs levels; short on resources early, raise them to level 8–9 first. |
+| Reason | Her combo skill is mastered first because Liino depends heavily on its shorter cooldown; mastering her ultimate buys higher Nature and Electric Amp, while the battle skill's mastery adds only some ATK buff, so it comes last. |
+| Tip | In a Nature team Delightful Harmonics can stay below Mastery 3, but an Electric team really needs it mastered. |
+
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1twuj6EEYf/) |
 | --- | --- |
 | Tip | Promotion IV, and level 90 is worth considering for more Will: Liino's support strength depends on her attributes, and she has some need for Masteries. |
@@ -42,6 +64,19 @@ sources:
 | Tip | Starry Heart Throb comes last: she cannot basic-attack in Vocalist Stance, so leaving it at level 1 is fine. |
 
 ## Weapons and gear
+
+| Item | Gain ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1kguq6YEZU/)) | Conditions |
+| --- | --- | --- |
+| Bedazzling Night Debut | potential 0: 100%; max potential: 109.96% | by total team damage, against Bedazzling Night Debut at potential 0 as 100%; from the arsenal |
+| Golden Age | potential 0: 89.01%; max potential: 90.37% | by total team damage, against Bedazzling Night Debut at potential 0 as 100%; from the pass, listed as the lesser option |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Tip | Take Bedazzling Night Debut first; its effect is direct: operators she heals gain ATK. Her battle skill heals in a small circle, so the controlled operator should not keep making big moves, or she falls behind and the buff drops. |
+| Reason | The fallback is the pass weapon Golden Age, which suits Liino's combo skill: when the combo skill hits, it raises her Treatment Efficiency and also heals the controlled operator, so the third stat's team-wide Arts DMG bonus triggers too. |
+| Tip | For her own buff and healing, the first choice (the set recommended for an Electric team) is three LYNX pieces plus Eternal Xiranite Light Armor: Eternal Xiranite Light Armor, LYNX Gauntlets T1 and two LYNX Slab; refine the Main Attribute on LYNX Slab and Ultimate charge efficiency on the armor and gloves first, then Will on Eternal Xiranite Light Armor and LYNX Gauntlets T1, and finally Will on every piece. |
+| Tip | If charge cannot keep up, switch to three Eternal Xiranite pieces plus LYNX Slab: Eternal Xiranite Light Armor, Eternal Xiranite Hands, Eternal Xiranite Auxiliary Arm and LYNX Slab; refine the Main Attribute on LYNX Slab first, then Will on the armor and gloves, and finally Will on every piece. |
+| Tip | In the Zhuang Fangyi, Perlica, Arcane, Liino Electric team, pull Liino's signature weapon first; in a Nature team, Arcane's and Liino's signature weapons matter about equally. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1twuj6EEYf/) |
 | --- | --- |
@@ -59,6 +94,64 @@ sources:
 | Reason | The fast-charge build gives about 15% less Amp than the maximum-Will build, but its charge rotation is simpler, with one combo skill fewer. |
 
 ## Teams and rotations
+
+### Zhuang Fangyi Electric team
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1kguq6YEZU/) |
+| --- | --- |
+| Members | [Zhuang Fangyi](/operators/zhuang-fangyi/) + [Perlica](/operators/perlica/) + [Arcane](/operators/arcane/) or [Arclight](/operators/arclight/) + [Liino](/operators/liino/) |
+| Note | Arcane plays in the Will form; place Zhuang Fangyi ahead of Perlica so that her combo skill fires first; Perlica applies Electric Infliction and Electrification; Liino adds large buffs and smooths Zhuang Fangyi's loop with the SP she returns |
+| Rotation | the idea: a charging phase and a burst phase after the ultimate: Liino: Battle skill (at the start, entering Vocalist Stance); Zhuang Fangyi: Battle skill (whenever the enemy has Electrification, dealing damage while charging her ultimate); Zhuang Fangyi: Ultimate (once the energy is full, the burst begins); Zhuang Fangyi: Battle skill (first the free battle skill the ultimate grants); Liino: Ultimate; Arcane: Combo skill → Ultimate; Zhuang Fangyi: Final Strike → Battle skill → Combo skill (then loop in this order). control Zhuang Fangyi and keep up Final Strikes; in most cases press combo skills as soon as they light up |
+| Rotation | the Arclight lineup: charging and burst: Liino: Battle skill (at the start); Perlica: Combo skill (triggered by a Final Strike, applying Electrification, then Arclight's and Liino's combo skills follow); Zhuang Fangyi: Battle skill (consumes the Electrification); Perlica: Battle skill (applies Electric Infliction); Zhuang Fangyi: Basic attack → Combo skill → Battle skill (basic attacks trigger the combo skills, then the battle skill and Arclight's combo skill); Arclight: Ultimate (before the next round's Final Strike lands); Zhuang Fangyi: Combo skill → Battle skill → Battle skill (the combo skill applies Electrification, a battle skill consumes it, then one more battle skill fills the Ultimate Energy); Zhuang Fangyi: Ultimate → Battle skill → Battle skill (the free battle skill first, then one that consumes Electrification); Liino: Ultimate (together with the second battle skill); Arclight: Combo skill; Zhuang Fangyi: Basic attack → Battle skill → Combo skill (then loop in this order). control Zhuang Fangyi on basic attacks and press Arclight's combo skill whenever it lights up |
+| Rotation | four Zhuang Fangyi battle skills reliably inside Liino's ultimate: Zhuang Fangyi: Ultimate → Battle skill (the free battle skill first); Arcane: Combo skill → Ultimate; Zhuang Fangyi: Basic attack (go on just before the third basic attack lands); Liino: Ultimate; Zhuang Fangyi: Battle skill → Combo skill → Battle skill (after the combo skill, skip the third basic attack and cast the battle skill again); Perlica: Combo skill; Zhuang Fangyi: Final Strike (finish the third basic attack as a Final Strike, then repeat). the charging phase stays the same; only Zhuang Fangyi's burst changes |
+| Tip | The fourth slot is Arcane or Arclight, decided by potentials and content: with Zhuang Fangyi and Arcane both at potential 0, start with Arclight, who makes 6 battle skills in Zhuang Fangyi's ultimate effortless; at higher potentials, or where content calls for Corrosion, Arcane is the better pick. |
+| Reason | The cost of Arcane is the missing Vanguard: Zhuang Fangyi gets one battle skill fewer in her ultimate than in the Arclight team, in exchange for a bigger buff and easier play; at potential 3 Zhuang Fangyi no longer has this problem and reaches 6 without Arclight. |
+| Tip | In the charging phase, while Liino's combo skill is still cooling down, hold Zhuang Fangyi's battle skill rather than spend the Electrification, and basic attack until it is back: the extra Liino combo skill brings more SP returned and more Ultimate charge. |
+| Tip | With no Vanguard such as Arclight in the team, Zhuang Fangyi needs at least 1.5 SP bars in hand before her ultimate, or the battle skills inside it stall; if short, add a few Final Strikes. |
+| Reason | Borrowing Perlica's combo skill saves one round of combo plus basic attacks and speeds things up: Zhuang Fangyi's usual battle skill, combo, basic attack round exists to turn Electric Infliction into Electrification, so that the battle skill gets the extra damage taken and the next battle skill has Electrification ready. |
+| Tip | Arclight's gear can be refined for Ultimate charge efficiency alone. |
+| Reason | Put Zhuang Fangyi ahead of Perlica in the team: when their combo skills overlap, Zhuang Fangyi's upgrades only if it lands on top of Perlica's, and is pushed out the other way round; and as a later combo skill resolves first, casting Zhuang Fangyi's first is what makes it take effect last. |
+| Tip | With Zhuang Fangyi at max potential, Arcane is recommended over Arclight in the fourth slot. |
+| Tip | In an Electric team Arcane's Will need not reach 640. |
+| Tip | On the 24888 charging loop, Zhuang Fangyi takes LYNX Slab for its Main Attribute rather than Eternal Xiranite Auxiliary Arm for charge. |
+| Tip | Zhuang Fangyi, Perlica and Liino with Gilberta is playable, but not especially recommended. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Zhuang Fangyi | Lone Barge or Flickers in the Mist | Xiranflow | for damage: Xiranflow Light Armor, Xiranflow Gloves, Xiranflow Baton and LYNX Slab, forging the Main Attribute on LYNX Slab first, then battle skill DMG, Will and elemental DMG; for a faster start: Eternal Xiranite Auxiliary Arm in place of LYNX Slab, forging battle skill DMG and Will first, then elemental DMG and Ultimate charge efficiency; skills: battle skill (Mastery 3) > combo skill (Mastery 3) > ultimate > basic attack |
+| Perlica | Wild Wanderer or Oblivion | Qingbo or Catastrophe | for a shorter combo skill cooldown: Qingbo Light Armor, Qingbo Gloves and two Qingbo Cask, forging Ultimate charge efficiency and Arts Intensity first, then Intellect; to ease first-round SP, also as a stopgap: Catastrophe Heavy Armor T1, Catastrophe Gloves, Catastrophe Gauze Cartridge T1 and Redeemer Seal, forging Ultimate charge efficiency; skills: combo skill at Mastery 3, and ultimate and basic attack at Mastery 3 too when she carries Oblivion for damage |
+| Arcane | Type 42: Solemn Phalanx or Junction Point or Stanza of Memorials or Detonation Unit | Eternal Xiranite | Will form; in an Electric team she only needs a fair amount of charge: Eternal Xiranite Light Armor, Eternal Xiranite Hands and two Eternal Xiranite Auxiliary Arm; skills: combo skill (Mastery 3) > ultimate > battle skill = basic attack |
+| Arclight | Thermite Cutter or OBJ Edge of Lightness | Frontiers | for a shorter combo skill cooldown and a more comfortable loop: Frontiers Protection Suit, Frontiers Fiber Gloves T1, Frontiers Comm and Redeemer Seal, forging Ultimate charge efficiency first, then Secondary Attribute; skills: combo skill at Mastery 1 |
+| Liino | Bedazzling Night Debut or Golden Age | LYNX or Eternal Xiranite |  |
+
+### Intellect Arcane Nature team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) or [Wulfgard](/operators/wulfgard/) + [Liino](/operators/liino/) + [Xaihi](/operators/xaihi/) or [Camille](/operators/camille/) |
+| Note | Arcane in the Intellect form as the main damage dealer; the second slot puts another element's infliction on the enemy so that Arcane can set off Corrosion; with Tangtang pair Xaihi, with Wulfgard pair Camille |
+| Rotation | the idea: Liino: Battle skill (at the start, to begin singing); Battle skill (the off-element slot puts another element's infliction on the enemy); Arcane: Battle skill (sets off Corrosion and triggers Liino's combo skill, charging her ultimate); Ultimate (everyone together once all ultimates are charged). control Arcane throughout, keep up basic attacks and press combo skills as soon as they light up |
+| Rotation | the burst with Wulfgard and Camille: Liino: Ultimate; Arcane: Ultimate; Camille: Ultimate (its Heat Infliction lands after a delay); Arcane: Battle skill (before Camille's Heat lands, for a bigger burst inside the ultimates' amp); Wulfgard: Ultimate; Wulfgard: Combo skill; Arcane: Combo skill; Camille: Combo skill (the enhanced combo skill); Arcane: Battle skill (triggers Camille's combo skill); Camille: Combo skill; Arcane: Ultimate (the second-stage ultimate with two Link stacks to finish) |
+| Rotation | with Tangtang and Xaihi: Tangtang: Battle skill; Liino: Battle skill; Tangtang: Combo skill; Xaihi: Battle skill; Arcane: Final Strike (the controlled operator keeps up Final Strikes); Xaihi: Combo skill (the 2nd stack of Cryo Infliction); Arcane: Combo skill → Battle skill (sets off Corrosion and triggers Liino's combo skill; loop until the ultimates are charged); Xaihi: Ultimate; Liino: Ultimate; Arcane: Ultimate; Tangtang: Battle skill → Ultimate; Arcane: Ultimate (combo skills whenever ready, then the second-stage ultimate last) |
+| Reason | Liino fits a Nature team with Intellect Arcane as main DPS because her ultimate gives a very high Nature Amp too; but Tangtang gets none of her amp, so at version 1.4 the lineup is incomplete and waits for a better-suited operator. |
+| Tip | In the Wulfgard and Camille lineup, hold Arcane's battle skill until Wulfgard's combo skill is off cooldown; then all four combo skills light up together and can all go out. |
+| Tip | In the same lineup, make sure the enemy carries one Heat Infliction stack as it nears Stagger. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Arcane | Type 42: Solemn Phalanx or Junction Point | Hot Work | Intellect form: Hot Work Exo-Rig, Hot Work Hands PPE, Hot Work Insulation Slab and LYNX Slab; skills: combo skill (Mastery 3) > ultimate (Mastery 3) > battle skill (Mastery 3) > basic attack (Mastery 3) |
+| Tangtang | Brigand's Calling or Home Longing or Wedge | Qingbo or Bonekrusha | for a shorter combo skill cooldown and a smoother loop: Bonekrusha Heavy Armor T2, Qingbo Gauntlets and two Qingbo Positioning Kit, forging DMG bonus first, then Agility and Strength; for more damage of her own: Bonekrusha Heavy Armor T2, Bonekrusha Wristband T1, Bonekrusha Mask T2 and LYNX Slab, forging DMG bonus, Agility and the Main Attribute on LYNX Slab; skills: combo skill (Mastery 3) ≥ battle skill (Mastery 3) > ultimate (Mastery 3 optional) > basic attack |
+| Wulfgard | Clannibal or Rational Farewell or OBJ Velocitous | Qingbo or Catastrophe | for a shorter combo skill cooldown, oiling the team: Qingbo Heavy Armor, Qingbo Gloves, Qingbo Bamboo Cutter and Redeemer Seal; for better SP at the start: Catastrophe Heavy Armor T1, Catastrophe Gloves, Catastrophe Gauze Cartridge T1 and Redeemer Seal; forge Ultimate charge efficiency first on both; as pure support he needs no skill levels |
+| Liino | Bedazzling Night Debut or Golden Age | LYNX or Eternal Xiranite |  |
+| Xaihi | Chivalric Virtues or Detonation Unit or Freedom to Proselytize or Dreams of the Starry Beach | Eternal Xiranite | for a bigger buff while covering some charge efficiency: Redeemer Armor, Eternal Xiranite Gloves T1 and two Eternal Xiranite Bracing Slab, forging Intellect, Secondary Attribute and Ultimate charge efficiency; when no charge efficiency is needed, all Secondary Attribute for a higher amp: Eternal Xiranite Light Armor T1, AIC Fieldwork Wraps and two Eternal Xiranite Bracing Slab, forging Intellect and Secondary Attribute; skills: ultimate (Mastery 3) > battle skill (Mastery 3 optional) > combo skill and basic attack |
+| Camille | Blessing of Lustrous Carmine or Beacon of Duty | Frontiers | to supply charge and raise teammates' damage: Frontiers Protection Suit, Frontiers Fiber Gloves T1, Frontiers Comm and Redeemer Seal, forging charge; skills: combo skill and battle skill (Mastery 3) > ultimate (Mastery 3) |
+
+### Arcane, Liino, Perlica, Wulfgard
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Arcane](/operators/arcane/) + [Liino](/operators/liino/) + [Perlica](/operators/perlica/) or [Xaihi](/operators/xaihi/) or [Akekuri](/operators/akekuri/) + [Wulfgard](/operators/wulfgard/) |
+| Note | without Zhuang Fangyi, with only Arcane and Liino |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1twuj6EEYf/) |
 | --- | --- |
@@ -115,6 +208,14 @@ sources:
 | Liino | Bedazzling Night Debut or Golden Age | Eternal Xiranite | the fast-charge build is preferred |
 
 ## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1kguq6YEZU/) |
+| --- | --- |
+| Tip | Liino is simple to play: spend her battle skill at the very start, save her ultimate for the main damage dealer's burst window, and fire her combo skill whenever it lights up the rest of the time. |
+| Tip | How long her battle skill has left shows in the notes to the left of Liino's HP bar. |
+| Tip | To keep Liino's costly ultimate in step with the loop, trigger her combo skill every time you can: each one brings extra Ultimate Energy, and the SP returns that come with it make the whole team easier to play. |
+| Tip | Before casting Liino's ultimate, check the enemy for Electrification: she forces only a level-1 Electrification, which pushes out whatever was there. |
+| Tip | Her ultimate's remaining time is also shown left of the HP bar: once the joined eighth notes start flashing, it is about to end. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1twuj6EEYf/) |
 | --- | --- |

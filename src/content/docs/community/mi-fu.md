@@ -5,10 +5,12 @@ aliases:
   - "弭弗攻略"
   - "ミ・フ攻略"
   - "미브 공략"
-appliesTo: "Version 1.3, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-06-05; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.3, CN server; 2 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-06-05 to 2026-06-07; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】弭弗攻略 新时代物理大C 最佳配队推荐+细节养成作业 物理队/物法混伤队/碎冰队 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-06-07)"
+    url: https://www.bilibili.com/video/BV1UeE46zE99/
   - title: "弭弗：左拳伤害高，右拳高伤害！干员实战讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-06-05)"
     url: https://www.bilibili.com/video/BV1cT7r6hEiy/
   - title: "弭弗：左拳傷害高，右拳高傷害！幹員實戰講解，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-06-06)"
@@ -16,6 +18,20 @@ sources:
 ---
 
 ## Pulls and potentials
+
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1UeE46zE99/)) |
+| --- |
+| Mi Fu is an all-round main damage dealer for physical teams: the Crush from her battle skill moves 2 and 3 deals the damage, she also brings grouping, a shield and Physical Susceptibility, and her ultimate adds one more Vulnerability stack for a burst. |
+| Mi Fu's potentials add fairly even gains. |
+| A new player can hold the 6-star selector to see how later pulls go; for a physical team, Pogranichnik is worth considering. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Restless Watch) | about +4.2% damage over potential 0; it raises her own and the team's damage, mainly through better uptime and size of Physical Susceptibility | tested in the physical team |
+| Potential 2 (Kinesthesia of Harmony) | about +7.7% over Potential 1; a plain stat gain | tested in the physical team |
+| Potential 3 (Complete Warmup) | 1.96%; mainly survival: a shorter shield cooldown and an ATK buff with the shield, but small and with poor uptime, so little damage gain | tested in the physical team |
+| Potential 4 (Qi Thrice-Refined) | a lower charge need; no gain in most physical team rotations | tested in the physical team |
+| Potential 5 (Pugilist of the Stockade) | about +4.6% over Potential 4; a stat gain raising the multiplier of all three battle skill moves | tested in the physical team |
 
 | Advice ([让你爱上学习](https://www.bilibili.com/video/BV1cT7r6hEiy/)) |
 | --- |
@@ -34,6 +50,10 @@ sources:
 
 ## Level and skills
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1UeE46zE99/) |
+| --- | --- |
+| Tip | Raise Qingbo Triplex first, then Fists of No Regrets, then Fistmancer of Blades and Pile of No Mercy; Mastery 3 on the battle skill is strongly recommended, Mastery 3 on the combo skill (cooldown −1 s) if you have more to spare, and Mastery on the basic attack and ultimate only when resources are plentiful. |
+
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1cT7r6hEiy/) |
 | --- | --- |
 | Tip | Raise her to Promotion IV, level 90. |
@@ -44,6 +64,20 @@ sources:
 | Tip | Fistmancer of Blades at level 9: Mi Fu's basic attack is very good, and she can be the controlled operator in many teams. |
 
 ## Weapons and gear
+
+| Item | Gain ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1UeE46zE99/)) | Conditions |
+| --- | --- | --- |
+| Exemplar | potential 0: 79.73%; max potential: 97.87% | against Amaranthine Tassel at potential 0 as 100%; from the permanent weapon pool |
+| Phantom Pain | potential 0: 76.79%; max potential: 85.61% | against Amaranthine Tassel at potential 0 as 100%; from the pass |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Tip | Her signature weapon Amaranthine Tassel comes first: she gains Arts Intensity after each combo skill and Physical DMG when her battle skill's Crush consumes Vulnerability, so it triggers often with good uptime. |
+| Tip | Next is Exemplar from the permanent weapon pool: less damage overall than the signature weapon, but her battle skill and ultimate hits give Physical DMG, and an ultimate plus battle skill move 2 fills the buff at once. |
+| Tip | Phantom Pain also works, exchanged from the pass weapon crate: her battle skill and combo skill hits give Physical DMG. |
+| Reason | The 443 rotation differs from the 433 one taught earlier by one step: one more Mi Fu ultimate when Chen Qianyu casts her battle skill. |
+| Tip | Worked out on the 443 rotation (a 4-stack Breach, a 4-stack Crush, a 3-stack Crush), the highest-damage gear is Grizzled Edge Armor, Grizzled Edge Gauntlets and Grizzled Edge Push Knife with Swordmancer NAV Beacon; refine first the Arts Intensity of Grizzled Edge Gauntlets and Swordmancer NAV Beacon and the Strength of Grizzled Edge Armor and Grizzled Edge Gauntlets, then the kits' Physical DMG. |
+| Tip | If the rotation leaves her ultimate unfilled without charge stats, use Swordmancer Light Armor, Grizzled Edge Gauntlets and two Grizzled Edge Push Knife: refine first the Arts Intensity of Grizzled Edge Gauntlets and the Strength of Swordmancer Light Armor and Grizzled Edge Gauntlets, the Ultimate Gain Efficiency of Swordmancer Light Armor as needed, then the kits' Physical DMG. |
 
 | Item | Gain ([让你爱上学习](https://www.bilibili.com/video/BV1cT7r6hEiy/)) | Conditions |
 | --- | --- | --- |
@@ -65,6 +99,82 @@ sources:
 | Tip | If you skip her signature weapon, Mi Fu uses Exemplar rather than the max-potential pass weapon. |
 
 ## Teams and rotations
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1UeE46zE99/) |
+| --- | --- |
+| Reason | The recommended team is the traditional physical team with Pogranichnik, Chen Qianyu and Lifeng; alternatively she forms the new physical–Arts mixed team with Rossi, Gilberta and Perlica, and new players also have the physical Shatter team; her core play is close to that of traditional physical main damage dealers. |
+
+### traditional physical team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) or [Da Pan](/operators/da-pan/) + [Pogranichnik](/operators/pogranichnik/) + [Lifeng](/operators/lifeng/) or [Da Pan](/operators/da-pan/) |
+| Note | Pogranichnik is a must, for SP recovery and Breach; Chen Qianyu and Lifeng stack Vulnerability, and either can be replaced by Da Pan, who deals no Crush and just stacks Vulnerability |
+| Rotation | the simple short loop (starting without ultimates): Lifeng: Battle skill; Chen Qianyu: Battle skill; Combo skill (any combo skill that is ready); Mi Fu: Battle skill move 2 → Battle skill move 3. until the ultimates are ready, Mi Fu keeps using basic attacks to build SP; a cold start can also open straight with this loop |
+| Rotation | hot start: a 4-stack Breach and two 3-stack Crushes: Pogranichnik: Ultimate (opened early in the demo; in combat it can wait until after his combo skill); Lifeng: Battle skill (Physical Susceptibility and Vulnerability); Chen Qianyu: Combo skill; Lifeng: Ultimate (straight up to 4 Vulnerability stacks); Pogranichnik: Battle skill (4-stack Breach); Lifeng: Combo skill (gives 1 Link stack); Chen Qianyu: Ultimate (uses the Link for a small burst); teammates stack 3 more Vulnerability; Mi Fu: Combo skill → Battle skill move 2 → Battle skill move 3 (a 3-stack Crush; this and the step before, twice). cast combo skills whenever they are ready; a little less damage than the perfect sequence, but simple and stable |
+| Tip | Fit Mi Fu's ultimate between her combo skill and her two battle skill moves, and move 2 then deals a Crush that consumes 4 Vulnerability stacks. |
+| Tip | For Da Pan's combo skill to stack Vulnerability properly, its target must have no Vulnerability yet. |
+| Tip | Lifeng's battle skill suits the opener: on an enemy with no Vulnerability it also applies Physical Susceptibility, and with Potential 1 it does so on enemies with up to 2 stacks, for a freer play. |
+| Tip | Sharing out Vulnerability: the first 4 stacks go to Pogranichnik for Breach, raising the team's later Physical DMG; after that, every 3 stacks go to Mi Fu for one Crush. |
+| Reason | Mi Fu spends Vulnerability better and more flexibly than earlier Crush operators: the most basic round is one 4-stack Breach plus two 3-stack Crushes; stacking with more battle skills and ultimates, advanced play reaches one 4-stack Breach plus three 4-stack Crushes. |
+| Tip | For a smoother, stronger run: hold both Pogranichnik's Breach and Mi Fu's Crush until Pogranichnik's combo skill is off cooldown, to get one more SP refund from it; Mi Fu's ultimate can also wait until Lifeng's combo skill has given Link. |
+| Tip | From a cold start without Lifeng's ultimate, a 4-stack Breach is out of reach; a lower-stack Breach can bridge the gap. |
+| Tip | Lifeng can wear either Swordmancer Heavy Armor or Swordmancer Heavy Armor T1; there is no need to switch if he already wears the Type I. |
+| Tip | Without Lifeng, Ember also works at some loss of damage; with LYNX as a gear option. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Mi Fu | Amaranthine Tassel or Exemplar or Phantom Pain | Grizzled Edge | maximum damage: Grizzled Edge Armor, Grizzled Edge Gauntlets, Grizzled Edge Push Knife, Swordmancer NAV Beacon |
+| Chen Qianyu | Glorious Memory or Rapid Ascent or Sundering Steel or Lupine Scarlet | Swordmancer | damage and Stagger together: Swordmancer Heavy Armor T1, Redeemer Gloves and two Swordmancer Dagger; Lupine Scarlet needs its buff timed; Glorious Memory is marked "精5" |
+| Chen Qianyu | Glorious Memory or Rapid Ascent or Sundering Steel or Lupine Scarlet | Type 50 Yinglung | more burst: Type 50 Yinglung Heavy Armor T1, Redeemer Gloves and two Type 50 Yinglung Radar T1 |
+| Pogranichnik | Thermite Cutter or Never Rest or Fortmaker | Frontiers | shorter combo skill cooldown plus team buffs: Frontiers Protection Suit, Frontiers Fiber Gloves T1, Frontiers O2 Tube, Hot Work Power Cartridge |
+| Pogranichnik | Thermite Cutter or Never Rest or Fortmaker | Hot Work | stack Arts Intensity for a bigger Breach bonus: Bonekrusha Poncho T1, Hot Work Gloves and two Hot Work Power Cartridge |
+| Lifeng | Mountain Bearer or Valiant | Swordmancer | Swordmancer for extra Stagger: Swordmancer Heavy Armor, Swordmancer TAC Gauntlets, Swordmancer Flint, Redeemer Seal |
+| Lifeng | Beacon of Duty | Eternal Xiranite | a full-charge support: Redeemer Armor, Eternal Xiranite Gloves and two Eternal Xiranite Power Core; with Beacon of Duty, 4 battle skills and 1 combo skill fill the ultimate |
+
+### Rossi mixed-damage team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) |
+| Note | Rossi and Mi Fu are the main damage dealers, Perlica and Gilberta the supports; Mi Fu is the fourth member of the Rossi team and uses Vulnerability for big bursts |
+| Rotation | start-up: Rossi: Final Strike (the controlled operator; enemy at 0 Vulnerability); Gilberta: Combo skill; Perlica: Combo skill; Rossi: Battle skill (once the enemy has 1 stack); Perlica: Battle skill (once the enemy has 2 stacks); Rossi: Combo skill ×2; Mi Fu: Combo skill (enemy at 4 stacks); Mi Fu: Battle skill move 2 → Battle skill move 3. keep Rossi on basic attacks as the controlled operator and press combo skills as they light up |
+| Rotation | ultimate burst: Rossi: Final Strike; Perlica: Ultimate; Perlica: Combo skill; Gilberta: Combo skill; Mi Fu: Combo skill; Mi Fu: Ultimate; Rossi: Battle skill; Perlica: Battle skill; Rossi: Combo skill ×2; Gilberta: Ultimate; Rossi: Ultimate; Mi Fu: Battle skill move 2 → Battle skill move 3 (to finish). this round starts from 0 Vulnerability stacks with Rossi's Final Strike |
+| Reason | Compared with Tangtang, Mi Fu is stronger against single tough targets, more flexible to sequence and more forgiving; for everyday clearing of small enemies, Tangtang has a slight edge. |
+| Tip | The play is that of the earlier Rossi mixed team, with Endministrator's battle skill replaced by Mi Fu's two battle skill moves. |
+| Tip | If the ultimates are ready when the start-up has the enemy at 4 Vulnerability stacks, cast Perlica's and Gilberta's first, then Rossi's, and close with Mi Fu's two battle skill moves. |
+| Tip | Another version swaps Gilberta for Ardelia: Rossi, Mi Fu and Ardelia, plus a Vanguard who applies Infliction. |
+| Tip | In this team Mi Fu casts her ultimate only once, in the ultimate burst phase; her work is mainly battle skills and combo skills. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Rossi | Lupine Scarlet or Glorious Memory or Rapid Ascent or Sundering Steel | MI Security | high ceiling, high expected total damage: MI Security Armor T1, MI Security Gloves T1, MI Security Scope T1, LYNX Slab |
+| Rossi | Lupine Scarlet or Glorious Memory or Rapid Ascent or Sundering Steel | MI Security | stable: MI Security Armor T1, Redeemer Gloves and two MI Security Scope T1 |
+| Mi Fu | Amaranthine Tassel or Exemplar or Phantom Pain | Grizzled Edge | maximum damage: Grizzled Edge Armor, Grizzled Edge Gauntlets, Grizzled Edge Push Knife, Swordmancer NAV Beacon |
+| Perlica | Stanza of Memorials or Wild Wanderer or Monaihe | Qingbo | shorter combo skill cooldown: Qingbo Light Armor, Qingbo Gloves and two Qingbo Cask |
+| Perlica | Stanza of Memorials or Wild Wanderer or Monaihe | Pulser Labs | stack Arts Intensity: Pulser Labs Disruptor Suit, Hot Work Gloves and two Pulser Labs Calibrator |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials or Monaihe | Swordmancer | faster Stagger: Swordmancer Heavy Armor, Hot Work Gloves and two Swordmancer NAV Beacon; take Monaihe when Perlica has Stanza of Memorials |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials or Monaihe | Eternal Xiranite | full charge for a faster loop: Redeemer Armor, Eternal Xiranite Gloves T1 and two Eternal Xiranite Auxiliary Arm |
+
+### physical Shatter team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) + [Alesh](/operators/alesh/) + [Estella](/operators/estella/) |
+| Note | suited to new players; only Mi Fu is 6-star, so the physical style comes at a low cost |
+| Rotation | the basic sequence: Estella: Battle skill (applies Cryo Infliction); Alesh: Battle skill (Solidification); Combo skill (everyone's combo skills as they are ready); Mi Fu: Combo skill → Battle skill move 2 → Battle skill move 3. Mi Fu uses basic attacks the rest of the time |
+| Rotation | hot start: Estella: Ultimate (whenever it is ready); Mi Fu: Combo skill → Battle skill move 2 → Battle skill move 3 (as soon as her combo skill is ready); Ultimate (ultimates as they are ready). repeat once Estella's combo skill is off cooldown |
+| Tip | When Alesh's ultimate is ready mid-fight, use it to apply Cryo; Estella can then save her battle skill and Alesh's battle skill freezes directly. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Mi Fu | Amaranthine Tassel or Exemplar or Phantom Pain | Grizzled Edge | maximum damage: Grizzled Edge Armor, Grizzled Edge Gauntlets, Grizzled Edge Push Knife, Swordmancer NAV Beacon |
+| Chen Qianyu | Glorious Memory or Rapid Ascent or Sundering Steel or Lupine Scarlet | Swordmancer | damage and Stagger together: Swordmancer Heavy Armor T1, Redeemer Gloves and two Swordmancer Dagger; Lupine Scarlet needs its buff timed; Glorious Memory is marked "精5" |
+| Chen Qianyu | Glorious Memory or Rapid Ascent or Sundering Steel or Lupine Scarlet | Type 50 Yinglung | more burst: Type 50 Yinglung Heavy Armor T1, Redeemer Gloves and two Type 50 Yinglung Radar T1 |
+| Alesh | Thermite Cutter or Fortmaker | Frontiers | stack Intellect for a stronger combo skill and buffs: Frontiers Protection Suit, Eternal Xiranite Gloves and two Frontiers Extra O2 Tube T1 |
+| Alesh | Thermite Cutter or Fortmaker | — | faster ultimate cycling and SP recovery: Tide Fall Light Armor, Eternal Xiranite Gloves and two Redeemer Seal |
+| Estella | Beacon of Duty | Eternal Xiranite | team buffs: Bonekrusha Poncho T1, Eternal Xiranite Gloves and two Eternal Xiranite Auxiliary Arm, ideally refined for Ultimate Gain Efficiency; the weapon takes an Essence with Ultimate Gain Efficiency, for a 225% charge threshold so that every damage round has her ultimate |
+| Estella | OBJ Razorhorn or JET or Valiant or Beacon of Duty | Swordmancer | more Stagger, faster: Swordmancer Light Armor, Swordmancer TAC Gauntlets T1 and two Swordmancer NAV Beacon |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1cT7r6hEiy/) |
 | --- | --- |
@@ -120,6 +230,12 @@ sources:
 | Note | this team also works |
 
 ## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1UeE46zE99/) |
+| --- | --- |
+| Tip | The core move: once teammates have stacked 3 Vulnerability, Mi Fu casts her combo skill and then presses the battle skill twice; the combo skill applies Physical Susceptibility and unlocks move 2, move 2 consuming 3 stacks unlocks move 3, and move 3 consumes no Vulnerability. |
+| Tip | Battle skill move 1 is mainly for pulling enemies together and is usually used only when clearing small enemies; against an enemy too large to pull, it moves her to the enemy instead. |
+| Tip | Vigilant Fury gives her a shield after her combo skill, enough for her to stay on the field dealing damage in everyday content; for high-difficulty content, bringing Ember is still advised to save effort. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1cT7r6hEiy/) |
 | --- | --- |

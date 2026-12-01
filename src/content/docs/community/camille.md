@@ -6,10 +6,12 @@ aliases:
   - "カミーユ攻略"
   - "카뮤 공략"
   - "卡缪攻略"
-appliesTo: "Version 1.3, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-06-26; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.3, CN server; 2 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-06-26 to 2026-06-28; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】卡缪攻略 T0连击拐 最佳配队推荐+细节养成作业 莱万汀火队/物理混伤队 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-06-28)"
+    url: https://www.bilibili.com/video/BV161TT6gEnc/
   - title: "卡缪：三相之力，火队必练，干员实战讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-06-26)"
     url: https://www.bilibili.com/video/BV1dD756jESM/
   - title: "卡繆：三相之力，火隊必練，幹員實戰講解，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-06-27)"
@@ -17,6 +19,20 @@ sources:
 ---
 
 ## Pulls and potentials
+
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV161TT6gEnc/)) |
+| --- |
+| Camille is a utility Vanguard for Heat teams built around support buffs: he applies Heat Infliction, restores SP for a smoother loop, applies Weakness and Heat Susceptibility, and his combo skill grants the rare Link buff (a stronger next battle skill or ultimate for the team); a very complete kit. |
+| A new player who started for Camille but lacks the recommended teammates can bridge with Ardelia, Perlica and Ember: average strength, but early progress is not hard, and these operators fit other teams later. |
+| Measured by team total damage, Camille's potential gains sit mainly in Potentials 1 and 5. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Flame-Anointed Lance) | about +3.73% over potential 0; higher and longer Heat Susceptibility and Weakness, a clearly better feel in the Laevatain Heat team | team total damage |
+| Potential 2 (Tracker of Witch Scent) | 0.17%; a plain stat gain, small because Camille's gear leans to support | team total damage |
+| Potential 3 (Thorned Incapacitor) | more SP recovery and own damage, up to 20% more damage for Camille himself | — |
+| Potential 4 (Agašlehem's Sigil) | a lower ultimate charge need; whether to pull for it depends on the charge situation of your rotation | — |
+| Potential 5 (Sanguine Convention) | the damage bonus to teammates rises from 5% to 12.5%; only 7.5% more, but with his own damage the total gain is sizeable, second only to Potential 1; about +3.11% over Potential 4 in the Laevatain Heat team | team total damage |
 
 | Advice ([让你爱上学习](https://www.bilibili.com/video/BV1dD756jESM/)) |
 | --- |
@@ -37,6 +53,10 @@ sources:
 
 ## Level and skills
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV161TT6gEnc/) |
+| --- | --- |
+| Tip | With resources to spare, take Heartstake Thorn and Blazing Exorcism to Mastery 1 first, then the combo skill, battle skill and ultimate to Mastery 3: battle skill Mastery 3 raises Heat Susceptibility and Weakness, ultimate Mastery 3 raises his energy recovery, and combo skill Mastery 3 shortens its cooldown. |
+
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1dD756jESM/) |
 | --- | --- |
 | Tip | Promotion IV, level 80: as a support Vanguard he needs few levels, only enough for Mastery. |
@@ -48,6 +68,18 @@ sources:
 | Tip | Sanguine Absolution can be left alone: Camille is only a Vanguard and is hardly ever the controlled operator; if you do plan to control him, level it as you like. |
 
 ## Weapons and gear
+
+| Item | Gain ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV161TT6gEnc/)) | Conditions |
+| --- | --- | --- |
+| Beacon of Duty | potential 0: 91.98%; max potential: 93.82% | team total damage, against Blessing of Lustrous Carmine at potential 0 as 100% |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Tip | His signature weapon Blessing of Lustrous Carmine comes first: 50.4% Ultimate Gain Efficiency at max potential covers his own charge, team ATK +16.8% after his skills restore SP, and team Heat DMG +16.8% after he applies Heat Infliction: charge and buffs together. |
+| Tip | Next is Beacon of Duty: decent charge efficiency, and when Camille applies Heat Susceptibility it raises the team's Physical and Heat DMG, useful in both the Laevatain Heat team and the Rossi mixed team. |
+| Tip | Charge needs differ by team and potential, so his gear is flexible; the most versatile is Frontiers, giving him charge and the team damage: Frontiers Protection Suit, Frontiers Fiber Gloves T1, Frontiers Comm and Redeemer Seal, refining only charge. |
+| Tip | If the team needs little charge, swap Redeemer Seal for Frontiers Comm, and even Frontiers Protection Suit for Type 50 Yinglung Heavy Armor T2; with enough charge no refining is needed, otherwise refine charge. |
+| Tip | With two Vanguards, give the other one Frontiers and put Camille in Eternal Xiranite to stack charge. |
 
 | Item | Gain ([让你爱上学习](https://www.bilibili.com/video/BV1dD756jESM/)) | Conditions |
 | --- | --- | --- |
@@ -69,6 +101,61 @@ sources:
 | Reason | Type 50 Yinglung is a niche build for players with neither Laevatain nor Rossi who must deal damage with Camille and Wulfgard: its stats fit best, and since Camille's combo multiplier is high and his ultimate gives an enhanced combo skill, all of Type 50 Yinglung's combo DMG bonus applies; with the Fandom Starter Set it is fully enough for everyday content. |
 
 ## Teams and rotations
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV161TT6gEnc/) |
+| --- | --- |
+| Reason | Camille can join the Laevatain Heat team for more damage, or form a new Rossi mixed-damage team with Rossi, Mi Fu and Pogranichnik. |
+
+### Laevatain Heat team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Laevatain](/operators/laevatain/) + [Ardelia](/operators/ardelia/) + [Camille](/operators/camille/) + [Antal](/operators/antal/) or [Wulfgard](/operators/wulfgard/) |
+| Note | Laevatain, Ardelia and Camille are fixed; for damage take Antal, whose battle skill puts a 60 s Focus with Heat Susceptibility on the enemy; for very demanding cold starts, Wulfgard, who applies Heat better |
+| Rotation | the simplified approach: Antal: Battle skill; Camille: Battle skill (until Laevatain's ultimate is ready, it builds Melting Flame); Camille: Combo skill (after Melting Flame reaches 4 stacks); Laevatain: Battle skill (the enhanced battle skill); Laevatain: Ultimate (when ready, then basic attacks with enhanced battle skills between them). Laevatain keeps attacking; everyone except Camille casts combo skills when ready; on a hot start, add Ardelia's battle skill after her combo skill for Arts Susceptibility |
+| Rotation | hot-start burst: Antal: Battle skill (Focus); Camille: Battle skill (Heat Susceptibility and Heat Infliction); Antal: Combo skill (one more Heat Infliction stack); Laevatain: Final Strike (absorbs 2 Heat Infliction stacks, readying Ardelia's and Camille's combo skills); Ardelia: Combo skill (Corrosion); Ardelia: Battle skill (consumes Corrosion for Arts Susceptibility); Laevatain: Ultimate; Laevatain: Combo skill; Antal: Ultimate (time it so it does not take the Link from Camille's combo skill); Camille: Combo skill; Laevatain: Basic attack ×3 (the 3rd hit applies Heat, the Final Strike absorbs it: exactly 4 Melting Flame); Laevatain: Battle skill (enhanced battle skill, using Link's separate 30% damage bonus); Camille: Ultimate (applies Heat and arms the enhanced combo); Camille: Combo skill (once the normal combo is off cooldown); Camille: Combo skill (the enhanced combo (Hunter Pursuit), cast with the battle skill button); Ardelia: Combo skill; Antal: Combo skill (Link is now at 2 stacks); Laevatain: Battle skill (the 4-stack enhanced battle skill for the final burst). fill any time left with Laevatain's basic attacks; after the ultimate, switch to charging, timing Antal's combo cooldown with Camille's battle skill to apply 2 Heat Infliction stacks at once |
+| Rotation | cold-start charging: Antal: Battle skill; Camille: Battle skill; Antal: Combo skill; Laevatain: Final Strike (absorbs Heat Infliction); Ardelia: Combo skill (Corrosion); Camille: Combo skill; Laevatain: Combo skill; Camille: Battle skill (applies Heat once 100 SP is saved); Laevatain: Final Strike (the 4th Melting Flame stack); Camille: Combo skill; Laevatain: Battle skill (the enhanced battle skill, once her combo skill is off cooldown); Laevatain: Combo skill; Camille: Battle skill (Heat once Antal's combo skill is off cooldown); Antal: Combo skill; Laevatain: Combo skill; Ardelia: Combo skill; Laevatain: Battle skill (with Melting Flame full, the enhanced battle skill fills her ultimate); Laevatain: Ultimate (the burst begins). Laevatain keeps attacking throughout |
+| Reason | In most cases Camille applies enough Heat for Laevatain: his battle skill and ultimate each apply only 1 stack, but his SP recovery and mark transfer make up for it, and with his Susceptibility and Link the team's damage rises a lot. |
+| Tip | In the squad screen, put Ardelia before Camille: then Laevatain's Final Strike absorbing Heat Infliction triggers Ardelia's combo skill first for Corrosion, which her battle skill turns into Arts Susceptibility; if Camille's combo skill goes first, Ardelia's battle skill eats the Link. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Laevatain | Forgeborn Scathe or Umbral Torch or White Night Nova or Fortmaker | Hot Work | stronger battle skill bursts: Redeemer Armor, Hot Work Gauntlets and two Hot Work Pyrometer |
+| Laevatain | Forgeborn Scathe or Umbral Torch or White Night Nova or Fortmaker | — | full charge for a faster cold start: Redeemer Armor, Hot Work Gauntlets and two Redeemer Seal |
+| Ardelia | Dreams of the Starry Beach | Catastrophe | pure support that eases SP sharing in the first round: Catastrophe Heavy Armor T1, Catastrophe Gloves, Catastrophe Filter, LYNX Aegis Injector |
+| Camille | Blessing of Lustrous Carmine or Beacon of Duty | Frontiers | charge plus team damage: Frontiers Protection Suit, Frontiers Fiber Gloves T1, Frontiers Comm, Redeemer Seal |
+| Antal | Detonation Unit or OBJ Arts Identifier | Eternal Xiranite | faster charge: Redeemer Armor, Eternal Xiranite Gloves and two Eternal Xiranite Power Core |
+| Antal | Detonation Unit or OBJ Arts Identifier | Frontiers | shorter combo skill cooldown: Frontiers Armor, Frontiers Fiber Gloves T1, Frontiers Analyzer, Redeemer Seal |
+| Wulfgard | Clannibal or Rational Farewell or OBJ Velocitous | Qingbo | oiling the Heat team: Qingbo Heavy Armor, Qingbo Gloves, Qingbo Bamboo Cutter, Redeemer Seal; as a pure support his skills can stay unleveled |
+| Wulfgard | Clannibal or Rational Farewell or OBJ Velocitous | Catastrophe | better SP sharing at the start: Catastrophe Heavy Armor T1, Catastrophe Gloves, Catastrophe Gauze Cartridge T1, Redeemer Seal |
+
+### Rossi mixed-damage team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Camille](/operators/camille/) + [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) + [Pogranichnik](/operators/pogranichnik/) or [Ardelia](/operators/ardelia/) or [Ember](/operators/ember/) |
+| Note | Pogranichnik and Camille make a double-Vanguard pair with nearly endless SP, and Pogranichnik adds buffs from his weapon and ultimate; Ardelia's battle skill gives both Physical and Arts Susceptibility, raising both Rossi and Mi Fu for higher total damage; Ember adds survival and free Vulnerability |
+| Rotation | hot-start damage (second round): Rossi: Battle skill (once her combo skill is off cooldown); Rossi: Combo skill; Mi Fu: Combo skill; Camille: Combo skill; Rossi: Battle skill (uses the Link); Mi Fu: Battle skill (4 Vulnerability stacks, to close); Pogranichnik: Combo skill; Camille: Ultimate; Pogranichnik: Ultimate; Rossi: Battle skill; Rossi: Combo skill (stacks Vulnerability); Rossi: Battle skill; Mi Fu: Combo skill; Camille: Combo skill; Camille: Combo skill (the enhanced combo (Hunter Pursuit), Link to 2 stacks); Rossi: Ultimate (completes the loop). cast combo skills whenever they light up |
+| Rotation | hot-start damage (first round): Pogranichnik: Ultimate; Mi Fu: Ultimate (the first Vulnerability stack); Rossi: Battle skill; Camille: Battle skill (Heat Infliction and the bat mark); Rossi: Combo skill; Camille: Ultimate; Rossi: Combo skill (the second combo stage, chained precisely); Mi Fu: Combo skill; Camille: Combo skill; Camille: Combo skill (the enhanced combo (Hunter Pursuit), for 2 Link stacks); Rossi: Ultimate; Mi Fu: Battle skill (the burst); Pogranichnik: Combo skill |
+| Rotation | cold-start damage: Rossi: Battle skill; Camille: Battle skill; Rossi: Combo skill (as soon as it is ready); Mi Fu: Combo skill; Camille: Combo skill; Rossi: Battle skill (uses the Link); Pogranichnik: Battle skill (a 4-stack Breach, for charge); Pogranichnik: Combo skill; Mi Fu: Battle skill (her combo skill unlocked move 2 but the enemy has no Vulnerability, so spend 50 SP to add one stack); Camille: Battle skill (Heat, just before Camille's combo skill is off cooldown); Rossi: Combo skill; Rossi: Battle skill; Camille: Combo skill; Rossi: Combo skill; Mi Fu: Combo skill; Camille: Combo skill; Rossi: Battle skill; Camille: Ultimate (all ultimates should now be full: everyone casts); Pogranichnik: Ultimate; Camille: Combo skill (the enhanced combo (Hunter Pursuit), cast with the battle skill button); Rossi: Ultimate (uses the Link for the burst). no free Vulnerability and no SP from ultimates; at 4 stacks either use Pogranichnik's Breach for charge (easier to line up ultimates with the Stagger burst; shown here) or keep the stacks for a Crush after Rossi's next combo skill |
+| Tip | The core is triggering Rossi's combo skill: control Rossi and keep using Final Strikes, pressing combo skills as they light up and ultimates when ready; if the enemy has no Vulnerability, cast Rossi's battle skill first, then Camille's to apply Heat, and spend all spare SP on Rossi's battle skill to stack Vulnerability. |
+| Reason | Rossi's combo skill consuming Heat Infliction readies Camille's combo skill; at 3 Vulnerability stacks Mi Fu's combo skill is ready, followed by her battle skill for the burst. |
+| Tip | With Ardelia in the fourth slot, just add her combo skill and battle skill to the sequence. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Camille | Blessing of Lustrous Carmine or Beacon of Duty | Eternal Xiranite | charge: Redeemer Armor, Eternal Xiranite Gloves and two Eternal Xiranite Power Core |
+| Camille | Blessing of Lustrous Carmine or Beacon of Duty | Frontiers | shorter combo skill cooldown: Frontiers Protection Suit, Frontiers Fiber Gloves T1, Frontiers Comm, Redeemer Seal |
+| Camille | Blessing of Lustrous Carmine or Beacon of Duty | Frontiers | charge and team damage: Frontiers Protection Suit, Frontiers Fiber Gloves T1, Frontiers Comm, Redeemer Seal |
+| Rossi | Lupine Scarlet or Glorious Memory | MI Security | high ceiling, high expected total damage: MI Security Armor T1, MI Security Gloves T1, MI Security Scope T1, LYNX Slab |
+| Rossi | Lupine Scarlet or Glorious Memory | MI Security | steady damage: MI Security Armor T1, Redeemer Gloves and two MI Security Scope T1 |
+| Mi Fu | Amaranthine Tassel or Exemplar or Phantom Pain | Grizzled Edge | maximum damage: Grizzled Edge Armor, Grizzled Edge Gauntlets, Grizzled Edge Push Knife, Swordmancer NAV Beacon |
+| Mi Fu | Amaranthine Tassel or Exemplar or Phantom Pain | Grizzled Edge | extra charge: Swordmancer Light Armor, Grizzled Edge Gauntlets and two Grizzled Edge Push Knife |
+| Pogranichnik | Thermite Cutter or Never Rest or Fortmaker | Frontiers | shorter combo skill cooldown and team buffs: Frontiers Protection Suit, Frontiers Fiber Gloves T1, Frontiers O2 Tube, Redeemer Seal |
+| Pogranichnik | Thermite Cutter or Never Rest or Fortmaker | Hot Work | stack Arts Intensity for a bigger Breach bonus: Bonekrusha Poncho T1, Hot Work Gloves and two Hot Work Power Cartridge |
+| Ardelia | Dreams of the Starry Beach | Catastrophe | pure support that eases SP sharing in the first round: Catastrophe Heavy Armor T1, Catastrophe Gloves, Catastrophe Filter, LYNX Aegis Injector |
+| Ember | Sundered Prince or Thunderberge or OBJ Heavy Burden | Swordmancer | still faster Stagger: Swordmancer Light Armor, LYNX Gloves and two Swordmancer Micro Filter |
+| Ember | Sundered Prince or Thunderberge or OBJ Heavy Burden | LYNX | survival in high-pressure fights: LYNX Heavy Armor, LYNX Gloves and two LYNX Connector T1 |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1dD756jESM/) |
 | --- | --- |
@@ -143,6 +230,14 @@ sources:
 | Ardelia | Dreams of the Starry Beach | LYNX | a high floor; Eternal Xiranite gloves |
 
 ## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV161TT6gEnc/) |
+| --- | --- |
+| Tip | The basic play is simple: open with the battle skill, press the combo skill almost whenever it lights up, and save the ultimate for when the main damage dealer is about to burst. |
+| Tip | His battle skill leaves a bat mark (his Firefang Vesperwings) on the locked target, which moves to the nearest enemy of the same wave only when the target dies; recast the battle skill to mark again when a new wave arrives, and against reviving enemies the mark moves only after the final kill. |
+| Reason | He restores plenty of SP and casts his battle skill often, so re-marking needs little attention in the loop. |
+| Tip | The Link from Camille only counts once its icon shows left of the HP bar, so wait a moment before the next skill or the bonus is lost. |
+| Tip | To stack 2 Link: hold the ready combo skill, cast the ultimate first, then the enhanced combo, then the combo skill; this mainly suits supporting ultimate-burst operators such as Rossi. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1dD756jESM/) |
 | --- | --- |

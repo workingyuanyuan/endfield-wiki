@@ -6,15 +6,32 @@ aliases:
   - "イヴォンヌ攻略"
   - "이본 공략"
   - "伊冯攻略"
-appliesTo: "Version 1.0, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-02-22; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.0, CN server; 2 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-02-22 to 2026-02-24; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】伊冯攻略 超详细配队解析 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-02-24)"
+    url: https://www.bilibili.com/video/BV1EJfCBvEfk/
   - title: "了解你的伊冯：复杂核爆！武装&配队&打法全面讲解 (Bilibili, 让你爱上学习, 2026-02-22)"
     url: https://www.bilibili.com/video/BV1ScfFBZE4G/
 ---
 
 ## Pulls and potentials
+
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1EJfCBvEfk/)) |
+| --- |
+| Yvonne is a single-target burst main damage dealer whose damage comes mainly from her ultimate; like Laevatain, she speeds up its charge with her skills and then unleashes it, and it feels great. As a gun user she lands basic attacks and Final Strikes from afar, avoiding the heavy damage of poison and fire floors better than melee operators. |
+| Going by the operators and teams of the launch version, few teammates fit Yvonne perfectly, most have some weak spot, and her teams have plenty of room to improve. |
+| In the launch version's environment Yvonne is not especially strong, but as a ranged single-target operator she plays completely differently from Heat and physical teams; players tired of Heat teams who want to build another team can consider her. |
+| With money to spare and a wish to push Yvonne further, Potential 1 comes first, or go all the way to Potential 5. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Flash Freezer) | a change in kind; marked a 3% gain; combo skill range +20% as tested, which is radius, so the actual area grows a lot, making up a little for her weakness against groups | the combo skill gains range, damage and energy, cutting the Infliction a loop needs from 4 to 3, which matters a lot for the rotation; but two combo skills per loop are held back by the cooldown, so simply shortening the loop does not quite work, and the time is better spent on something more valuable, such as a double-carry team of Yvonne and Last Rite |
+| Potential 2 (Flawless Creation) | marked a 7% gain; supplies the Critical Rate she needs most | Critical Rate matters greatly to her and has few sources, so getting it from a potential is a good deal; with her weapon and gear she is close to full Critical Rate during her ultimate |
+| Potential 3 (Tink-a-Power) | marked a 7% gain; a pure stat gain | — |
+| Potential 4 (Rebellious Mood) | smooths the SP loop, encouraging her to cast her battle skill even more | returns 10 SP when her battle skill's explosion hits only one enemy |
+| Potential 5 (Expert Mechcrafter) | marked a 10% gain; a generous one, close to 10% more total damage | ATK +10% and Critical DMG +30% while her ultimate lasts |
 
 | Advice ([让你爱上学习](https://www.bilibili.com/video/BV1ScfFBZE4G/)) |
 | --- |
@@ -34,6 +51,10 @@ sources:
 
 ## Level and skills
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1EJfCBvEfk/) |
+| --- | --- |
+| Tip | Every one of Yvonne's skills deals damage, so later on raise them all to level 9 when resources allow; for Mastery, Cryoblasting Pistolier comes first, since her basic attack multiplier during the ultimate follows the ultimate's level, then Exuberant Trigger ≈ Brr-Brr-Bomb β, and Flashfreezer υ37 last. |
+
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1ScfFBZE4G/) |
 | --- | --- |
 | Tip | As a rapid-hit Critical DMG dealer, Yvonne depends heavily on investment: Promotion IV, level 90 is a must. |
@@ -47,6 +68,22 @@ sources:
 | Tip | The map materials for her skill Mastery all grow in Wuling City: about 4 days of gathering cover the recommended build, and full Mastery takes 14 days. |
 
 ## Weapons and gear
+
+| Item | Gain ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1EJfCBvEfk/)) | Conditions |
+| --- | --- | --- |
+| Artzy Tyrannical | potential 0: 100%; max potential: 127% | against Artzy Tyrannical at potential 0 as 100%; from the arsenal banner |
+| Wedge | potential 0: 83.6%; max potential: 101%, even overtaking Artzy Tyrannical at potential 0 | against Artzy Tyrannical at potential 0 as 100%; from the arsenal banner, the next pick |
+| Navigator | potential 0: 79.6%; max potential: 87.8%; its strength is that it is easy to get | against Artzy Tyrannical at potential 0 as 100%; a pass weapon |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Tip | Yvonne's skills and talents carry a large Critical DMG bonus, and only the critical set MI Security makes full use of it; with Intellect as her main and Agility as her secondary attribute, MI Security Overalls, MI Security Hands PPE and two MI Security Toolkit fit her exactly. |
+| Reason | The set's Critical Rate comes to 35.7% (20.7% from the pieces, 10% from the set effect, 5% of her own), 41.91% fully reforged; even with 30% more from her ultimate a sizeable gap remains, and the rest has to come from her weapon. |
+| Tip | Later on, once her Critical Rate is high enough, one MI Security Toolkit can be swapped for LYNX Slab to raise the ATK she lacks. |
+| Tip | Artzy Tyrannical is the first-choice weapon: it gives plenty of Critical Rate, and its skill stat adds a large Cryo DMG bonus. |
+| Tip | Other weapons have numbers far too low to consider; spending resources on them is a waste. |
+| Tip | The way to speed up the loop is one battle skill that eats 4 Infliction stacks, plus one combo skill and 3 teammate battle skills, 176 energy in all: swap one piece for Redeemer Seal with 25.7% charge efficiency while keeping the three-piece MI Security, which exactly meets the charge; then each time the enemy has 4 Infliction stacks, her battle skill followed by her combo skill brings her ultimate straight up. |
+| Tip | Reforging order for MI Security: first the kits' Critical Rate and the armor's and gloves' Intellect, then the gloves' DMG bonus and the kits' Intellect. |
 
 | Item | Gain ([让你爱上学习](https://www.bilibili.com/video/BV1ScfFBZE4G/)) | Conditions |
 | --- | --- | --- |
@@ -68,6 +105,84 @@ sources:
 | Tip | Without Potential 1, try a "1+3" detonation: Yvonne's battle skill on one Infliction stack plus a combo skill, then her battle skill on three stacks plus a combo skill; without the charge kit that gives only about 191 energy, with it plenty, even with one combo skill to spare. |
 
 ## Teams and rotations
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1EJfCBvEfk/) |
+| --- | --- |
+| Reason | Gilberta is the teammate who fits Yvonne best, for three reasons: pulling enemies together makes early progress and daily map clearing much easier; the Nature Infliction her battle skill leaves is just what Yvonne eats; and the 5-s Arts Susceptibility of her ultimate lines up with Yvonne's burst. |
+
+### Yvonne everyday team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Yvonne](/operators/yvonne/) + [Xaihi](/operators/xaihi/) + [Gilberta](/operators/gilberta/) + [Alesh](/operators/alesh/) or [Fluorite](/operators/fluorite/) or [Estella](/operators/estella/) or [Last Rite](/operators/last-rite/) or [Snowshine](/operators/snowshine/) |
+| Note | Yvonne is the controlled operator and main damage dealer; Yvonne, Xaihi and Gilberta are all but fixed; for the fourth slot Alesh is the most versatile, then Fluorite and Estella; Last Rite also works for players who want a bigger ultimate burst and care little about the long loop, when both carries are well built and the fight starts with enough energy |
+| Rotation | simple to remember: Xaihi: Battle skill (to open); Gilberta: Battle skill (to open); Yvonne: Basic attack (keep up basic attacks); Yvonne: Battle skill (whenever the battle skill lights up); Yvonne: Ultimate; Xaihi: Ultimate (together with Yvonne's); Gilberta: Ultimate (together with Yvonne's). Yvonne controlled |
+| Rotation | a full loop: Xaihi: Battle skill (to open); Gilberta: Battle skill (pulls enemies in, Nature Infliction); Yvonne: Basic attack → Final Strike; Yvonne: Battle skill → Final Strike (Solidification, triggering the combo skills of Gilberta, Yvonne and Xaihi); Alesh: Ultimate (Cryo Infliction); Combo skill (every combo skill; Gilberta's forced Lift Shatters the enemy and triggers Alesh's combo skill; Stagger builds up); Xaihi: Battle skill (places the crystal; the Cryo Infliction comes from her combo skill after two Final Strikes); Yvonne: Battle skill → Final Strike (Solidification); Yvonne: Basic attack → Final Strike; Xaihi: Combo skill (Cryo Infliction); Yvonne: Battle skill → Final Strike (once there is enough SP, Yvonne's combo skill is ready and the boss is about to be Staggered); Combo skill (every combo skill); Yvonne: Ultimate (full damage); Xaihi: Ultimate; Gilberta: Ultimate (when Yvonne turns around, so Arts Susceptibility covers all the damage after it; 1 Nature Infliction stack stays on the enemy for the next loop). an ideal loop for hard content, in the order of the chart on screen; the narration puts one Final Strike after Xaihi's battle skill and before Yvonne's battle skill and Final Strike; Yvonne controlled |
+| Reason | Xaihi holds her slot with damage support no one else has: her battle skill's crystal heals when the controlled operator lands a Final Strike, up to twice, giving Arts Amp instead at full HP; after two Final Strikes the crystal is gone and her combo skill can trigger, applying Cryo Infliction. |
+| Tip | Needing two rounds of Final Strikes before Xaihi applies Cryo Infliction looks slow, but Yvonne can land a Final Strike the moment her battle skill freezes the enemy, so the Cryo Infliction is not hard to get. |
+| Tip | Throw out Xaihi's battle skill before engaging (the crystal stays 25 s) and enter the fight once SP has refilled to 2 bars, a free extra skill; in stages where the fight starts on entry, one more set of Final Strikes to recover SP keeps the same flow. |
+| Reason | Xaihi's ultimate gives Cryo Amp, a rare separate multiplier; in the launch version only she and Antal give an elemental Amp, and it can usually be read as +40% damage outright; when the controlled operator is at full HP, the heal her battle skill crystal gives on a Final Strike turns into Amp, adding another 15% (Potential 0) or 20% (Potential 1). |
+| Tip | Xaihi is worth raising first: get her to level 60 and gold gear early, with Frontiers Extra O2 Tube kits whose Secondary Attribute bonus is fully reforged for a bigger Amp; level only her battle skill and ultimate, and give those two Mastery first later. |
+| Reason | Gilberta is the first choice for the second slot: Yvonne hits single targets only, with a purely single-target ultimate and a small battle skill area, so Infliction must be stacked precisely, and without pulling, daily play is painful. |
+| Reason | Besides pulling, Gilberta helps Yvonne in three ways: her Nature Infliction feeds Yvonne's battle skill; her ultimate's large Arts Susceptibility lines up with the 5 s of rapid burst in Yvonne's ultimate; and Yvonne's forced Solidification triggers her combo skill, whose Lift causes Shatter and builds Stagger, so Yvonne can unleash her ultimate during the Stagger. |
+| Tip | Gilberta is cheap to build: promotion at level 60, a Eternal Xiranite set and only her ultimate levelled are enough; with spare resources, take her to the level-80 promotion and give her ultimate Mastery 1 to max out the Susceptibility. |
+| Reason | The all-purpose third pick is Alesh: his combo skill restores SP and triggers Thermite Cutter for an ATK bonus to Yvonne; that combo skill is mostly set off by Yvonne's battle skill freezing the enemy and Gilberta's combo skill Shattering it. |
+| Tip | Alesh is best in charge gear, so his ultimate comes round fast and adds Cryo Infliction whenever possible; his battle skill normally stays unused, kept as insurance for a broken rotation that leaves the enemy with Cryo Infliction but no Solidification when Yvonne unleashes her ultimate. |
+| Reason | A typical fill of her ultimate takes 3 highlighted battle skills and 2 combo skills that eat 4 Infliction stacks from teammates in all; the team works by teammates applying Infliction and Yvonne eating it. |
+| Tip | Keep the Nature Infliction for Yvonne: when Xaihi's combo skill or Alesh's ultimate lights up, check for a green Nature Infliction over the enemy's head and cast only if there is none; the other combo skills can go any time. |
+| Tip | The next loop can skip one Gilberta battle skill: the 1 Nature Infliction stack her ultimate leaves goes straight to Yvonne's battle skill, and the SP saved gives the team time while SP and combo skill cooldowns come back. |
+| Reason | New players with few operators can use Fluorite in place of Alesh: her combo skill and ultimate apply lots of Infliction and bring Yvonne's ultimate sooner, but she offers almost no damage support, and a faster ultimate does not always meet the boss standing Staggered; her real strength is daily exploration, where with Gilberta she stacks 4 Infliction in an instant and one Yvonne battle skill wipes out a group. |
+| Reason | Snowshine's strength is survival: a Defender with her own healing whose battle skill shield counter applies Infliction on success, steady under pressure; her weakness is reliability: Yvonne fights from range and the counter's reach is limited, so it often whiffs when both sides trade from afar, and it is hard to trigger while the enemy is frozen. |
+| Reason | With both well built, a double-carry burst of Yvonne and Last Rite is worth trying, with Xaihi's and Gilberta's buffs behind both ultimates at once; but it only suits fights that start with enough energy, such as prepared speed runs or repeated attempts at a boss challenge's top rating, since otherwise the loop is too slow: Yvonne must eat 6 Infliction stacks to unleash her ultimate and Last Rite needs three loops to build one. |
+| Reason | Short of chasing maximum scores, Last Rite and Yvonne together are not really recommended: both deal damage by consuming Cryo Infliction. Give it to Yvonne, and Last Rite's ultimate is hard to charge, her combo skill does little and her talent's Cryo Susceptibility never lands; give it to Last Rite, and Yvonne has almost nothing to do, so either one alone beats the two together. |
+| Tip | Accepting less total damage, Last Rite can serve as an Infliction supplier: one Cryo Infliction stack for 70 SP. One more trick: her combo skill needs 3 Cryo Infliction stacks to trigger, but once the icon has appeared it can be cast even if the Infliction is gone; so eat the Cryo Infliction with Yvonne's battle skill first, then cast Last Rite's combo skill, which loses the bonus for consuming Infliction but briefly locks the boss down and adds Stagger. |
+| Tip | Casting Last Rite's battle skill before the fight also works: for a while afterwards, the controlled operator's next Final Strike calls her phantom for a follow-up that applies Cryo Infliction. |
+| Tip | Teammates' reforging order: for Gilberta's Eternal Xiranite, the kits' Ultimate Gain Efficiency first, then the gloves'; with Catastrophe, only the gloves' Ultimate Gain Efficiency, to reforge level 2; for Xaihi with Frontiers Extra O2 Tube, the kits' Secondary Attribute first, then the kits' or gloves' Intellect and the gloves' Ultimate Gain Efficiency; with Eternal Xiranite, the armor's or gloves' Intellect first, then the kits' or gloves' Ultimate Gain Efficiency. |
+| Tip | For Last Rite, reforge the kits' Cryo and Electric DMG bonus and the armor's and gloves' Strength first, then the gloves' Cryo and Electric DMG bonus and the kits' Strength; Alesh, Fluorite, Estella, Snowshine and Ardelia need no reforging for now. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Yvonne | Artzy Tyrannical or Navigator or Wedge | MI Security | MI Security Overalls, MI Security Hands PPE, two MI Security Toolkit; skills Cryoblasting Pistolier > Exuberant Trigger ≈ Brr-Brr-Bomb β > Flashfreezer υ37; Navigator and Wedge side by side |
+| Xaihi | Detonation Unit or Chivalric Virtues or Monaihe | Eternal Xiranite | loose pieces: Tide Fall Light Armor, Eternal Xiranite Gloves T1, two Frontiers Extra O2 Tube, for a stronger ultimate and a bigger buff each time; or Eternal Xiranite (Tide Fall Light Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Power Core) for a faster ultimate and full buff uptime; raise only her battle skill and ultimate |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials or Opus: Etch Figure | Eternal Xiranite or Catastrophe | Eternal Xiranite (Eternal Xiranite Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm) for pure support and a faster ultimate; Catastrophe (Catastrophe Heavy Armor T1, Eternal Xiranite Gloves T1, two Catastrophe Filter) to ease SP at the start of the first round; Arcane Staff: Gravity Field at Mastery 1; Delivery Guaranteed and Stanza of Memorials are about equal |
+| Alesh | Thermite Cutter or Fortmaker | Frontiers | Frontiers (Frontiers Armor T3, Eternal Xiranite Gloves, two Frontiers Extra O2 Tube) piles on Intellect for a stronger combo skill and a buff; or loose pieces Tide Fall Light Armor, Eternal Xiranite Gloves and two Redeemer Seal for a faster ultimate and SP recovery; Auger Angling to level 6 |
+| Fluorite | Navigator or Wedge or OBJ Velocitous | Frontiers | loose pieces Tide Fall Light Armor, Eternal Xiranite Gloves T1 and two Redeemer Seal, mainly support, casting her ultimate often to apply Infliction; or Frontiers (Frontiers Armor T3, Eternal Xiranite Gloves T1, two Frontiers Extra O2 Tube) for a shorter combo skill cooldown and a steady combo every loop; no skill levels for now |
+| Estella | OBJ Razorhorn or JET | Eternal Xiranite or Swordmancer | Eternal Xiranite (Tide Fall Light Armor, Eternal Xiranite Gloves, two Eternal Xiranite Power Core) gives the team some buff and 2 ultimates per loop; Swordmancer (Swordmancer Heavy Armor, Swordmancer TAC Gauntlets, two Swordmancer Flint) deals more Stagger, faster; no skill levels for now; the two weapons are about equal |
+| Last Rite | Khravengger or Sundered Prince or Seeker of Dark Lung | Tide Surge | Frontiers Armor, Tide Surge Gauntlets, two Hanging River O2 Tube; skills Esoteric Legacy of Seš'qa > Vigil Services ≈ Winter's Devourer > Dance of Rime |
+| Snowshine | Former Finery or Thunderberge or Finishing Call | LYNX or Eternal Xiranite | LYNX (LYNX Cuirass, LYNX Gloves, two LYNX Aegis Injector) for survival and the most healing; Eternal Xiranite (Bonekrusha Poncho T1, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm) for a faster ultimate in a freeze-focused play and a little team buff; combo skill first |
+
+### team without Gilberta
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Yvonne](/operators/yvonne/) + [Xaihi](/operators/xaihi/) + [Alesh](/operators/alesh/) + [Estella](/operators/estella/) |
+| Note | not really recommended; against everyday groups it relies on the Shatter pair of Estella and Alesh: gather the enemies by moving around first, then use the small burst and heavy Stagger of Estella's Shatter to reach Finishers fast; against a single enemy that runs around, wait for it to be Staggered before dealing damage; loadouts as in the everyday team |
+| Rotation | against a single target: Xaihi: Battle skill; Estella: Battle skill (Cryo Infliction); Yvonne: Final Strike; Yvonne: Battle skill → Final Strike (Solidification); Estella: Combo skill (never press it first: wait until Yvonne has landed her Final Strike and the icon lights up, then cast it for Shatter); Combo skill (the combo skills of Yvonne, Xaihi and Alesh); Xaihi: Battle skill; Alesh: Ultimate (stacks Cryo Infliction); Yvonne: Final Strike; Yvonne: Battle skill → Final Strike (builds Ultimate Energy); Estella: Battle skill (once SP and combo skill cooldowns are back, with Yvonne's battle skill it Staggers the enemy); Yvonne: Battle skill; Xaihi: Ultimate; Yvonne: Basic attack → Final Strike (a Finisher, then a Final Strike); Combo skill (the combo skills of Estella, Yvonne and Alesh); Yvonne: Ultimate (to finish). Yvonne controlled |
+| Reason | What Estella brings: against groups her combo skill and ultimate are high-multiplier area Shatter for faster clears; against bosses her battle skill can go any time, the easiest way to interrupt red-circle attacks, where other operators' skills have a delay, no damage, or trigger and timing limits, which is a headache against restless enemies. |
+
+### boss team without Gilberta
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Yvonne](/operators/yvonne/) + [Xaihi](/operators/xaihi/) + [Alesh](/operators/alesh/) + [Ardelia](/operators/ardelia/) |
+| Note | for hard content; Estella swapped for Ardelia, the others and their loadouts as in the everyday team |
+| Reason | With Ardelia the total damage is still higher: her strong buff is key to Yvonne's burst, and her battle skill consuming Corrosion triggers Alesh's combo skill for energy, just about holding the team's loop together; the cost is weaker Infliction stacking and a slower ultimate for Yvonne. |
+| Tip | This team is weak at Stagger too: a boss with a long Stagger bar often takes a long time to line up, and Yvonne's ultimate may be ready while the boss is not Staggered, so learn the boss's moves before unleashing it; once Yvonne is well built and deals enough without Ardelia's buff, switching back to Estella plays better. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Ardelia | Dreams of the Starry Beach or Monaihe or Stanza of Memorials | Eternal Xiranite or LYNX | Eternal Xiranite (Tide Fall Light Armor, Eternal Xiranite Gloves, two Eternal Xiranite Power Core) for pure support and a faster ultimate; LYNX (LYNX Cuirass, Eternal Xiranite Gloves, two LYNX Aegis Injector) to stay alive under pressure; Dolly Rush to level 9, Mastery first; Monaihe and Stanza of Memorials are about equal |
+
+### quick-ultimate team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Yvonne](/operators/yvonne/) + [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) + [Fluorite](/operators/fluorite/) or [Alesh](/operators/alesh/) |
+| Note | Last Rite supplies cheap Infliction; the fourth slot goes to someone who applies Infliction for free, most simply Fluorite, or Alesh on a well-built team; Gilberta cannot fit this loop |
+| Reason | Each of Last Rite's battle skills returns 30 SP, which speeds up the loop; but returned SP does not count toward Ultimate Energy, so each of her battle skills gives Yvonne only 4.55. With one Xaihi battle skill and two Last Rite battle skills per loop, the total is 172.1, leaving a 27.8% charge efficiency gap, which Redeemer Seal fills with 28.3% after one reforge. |
+| Reason | The easiest fourth member is Fluorite in Frontiers: its set effect shortens the combo skill cooldown, so one combo skill every loop reliably applies Infliction for free, and an occasional ultimate adds margin; the downside is that she gives no buff at all. |
+| Reason | On a well-built team the fourth slot can go to Alesh: his combo skill triggers only when Yvonne's ultimate consumes Solidification, so an ultimate every loop needs 212% charge efficiency and the 5-star charge weapon Fortmaker is a must; the SP his ultimate and combo skill restore can tighten the loop further, but with less room for error, and one slip easily breaks the rotation. |
+| Tip | In practice the loop runs in 30 s, with Yvonne in her ultimate a third of the time. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1ScfFBZE4G/) |
 | --- | --- |
@@ -135,6 +250,22 @@ sources:
 | Reason | This four-stack fast-charge rotation's strength is speed, suited to modes that start from zero; but it lacks buffs and charges too fast, so it is hard to line up with a boss's Stagger bar, and in version 1.0 it is only an idea; with new operators to strengthen it later, it has promise. |
 
 ## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1EJfCBvEfk/) |
+| --- | --- |
+| Tip | Daily stages and hard content ask very different things of Yvonne: in daily stages she hardly needs her ultimate, as teammates apply Infliction loosely and she just throws out her battle and combo skills, with a free start and no set rotation; in hard content she is a long-loop main damage dealer, and teammates must apply Infliction fast while also supplying DMG buffs and SP, and usually manage only one of these. |
+| Tip | Yvonne earns her Ultimate Energy mainly through her battle skill: teammates apply the Infliction (Cryo or Nature), her battle skill eats it in one go, the more stacks the more energy, and after a few rounds her ultimate is ready. |
+| Tip | That rotation is the ideal for hard content; in practice, adapt: groups are often Staggered halfway, so finish them with Finishers; bosses' mechanics often break the loop, so survival comes first. The point is to understand the idea; pressing whatever lights up costs a little damage but is still a workable way to play. |
+| Tip | When energy is not tight, a time-saving trick: cast Xaihi's battle skill before Yvonne's ultimate ends, since its last hit counts as a Final Strike and the next loop needs one Final Strike fewer; whether to do it depends on the SP at hand. |
+| Tip | While her ultimate fires, Yvonne cannot walk but can dodge, and dodging does not cancel the ultimate, only slightly upsets her rhythm; with her limited range, the enemy's Stagger window is the best time for her ultimate. |
+| Tip | Yvonne's ultimate is best unleashed right after her combo skill: 3 s after it triggers, the combo skill forcibly freezes the enemy for 8 s, which the ultimate can consume for extra damage. |
+| Tip | A boss that moves out of range wastes her sustained-fire ultimate, which carries most of her damage; so wait for the boss to be Staggered and land her strongest burst in the Staggered, damage-taking window, with no misses and higher damage. |
+| Tip | When going for the top ratings of the three bosses' challenges, boss stages can be entered with a full ultimate, so charge it first. |
+| Tip | Going for Rhodagn's top rating, the timer starts on entry, so do not linger at the door: Alesh's ultimate first, Yvonne's Final Strikes until Xaihi's combo skill lights up, cast it, then Yvonne's battle skill, Final Strike and combo skill, and her ultimate ends phase 1; in phase 2 charge along the usual loop, and once the boss is close to Stagger with full energy, her ultimate finishes it in one Stagger. |
+| Tip | Going for Triaggelos's top rating, the point is to keep phase 2 from summoning a second wave of small enemies: each phase has little HP, and after a quick Stagger Finishers are almost enough, so swapping Alesh for Estella in Swordmancer to pile on Stagger is most efficient; watch the team's combo skill cooldowns, and when they are ready, trigger them all with Yvonne's battle skill and Final Strike, bursting it down the moment it is Staggered; phase 3 moves fast and attacks hard, so dodge and cast skills in the gaps when it stops. |
+| Tip | Going for Marble Aggelomoirai's top rating, of the 4 tentacles in phase 1, finish one with Yvonne's ultimate and the other three with Xaihi's combo skill for Cryo and Yvonne's battle skill; on the core, Gilberta's ultimate applies Nature Infliction, Yvonne's battle skill freezes it and her ultimate finishes it. Well-built teams can kill it in one Stagger; otherwise it takes two, so keep Alesh's ultimate and, the moment it teleports to take off, throw in ultimates to reach a Stagger threshold and cut off its airborne full-screen attack. |
+| Reason | The energy maths at Potential 0: her battle skill gives 6.5, applying Solidification 10 and each Cryo Infliction stack consumed 30; her combo skill with its Solidification gives 20, and her ultimate needs 220; so a steady loop takes 3 battle skills that eat 4 Infliction stacks in all, plus 2 combo skills and the energy from teammates' battle skills. |
+| Tip | Eating 4 Infliction stacks: as 1 + 3 with 2 combo skills and 4 teammate battle skills supplying the Infliction, 219 in all, just short; as 1 + 2 + 1 with 2 combo skills and 3 teammate battle skills (Yvonne casts one more battle skill, and teammates must supply at least 1 free stack), 229, which works in theory, and 222.5 even with one fewer teammate battle skill; with 5 stacks the loop runs itself. But both need two combo skills, and her combo skill's base cooldown is 20 s, so a loop takes at least 40 s, too long. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1ScfFBZE4G/) |
 | --- | --- |

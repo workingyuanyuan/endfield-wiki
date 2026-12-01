@@ -6,12 +6,14 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "Version 1.1, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-04-03; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.1, CN server; 2 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组 (Bilibili, published 2026-04-01 to 2026-04-03; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "了解你的洛茜：未来已至？武装&配队&打法全面讲解 (Bilibili, 让你爱上学习, 2026-04-03)"
     url: https://www.bilibili.com/video/BV1eC9TByEUz/
+  - title: "【终末地】洛茜角评 全新混伤队详解！最佳配队推荐+细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-04-01)"
+    url: https://www.bilibili.com/video/BV1bu9jBfEri/
 ---
 
 ## Pulls and potentials
@@ -28,6 +30,19 @@ sources:
 | Potential 4 (Innocent Wish) | marked faster charge and smoother play; can be skipped, since Rossi lacks no Ultimate charge | — |
 | Potential 5 (Legendary Destination) | marked ultimate gain, a key potential; nearly all of her potential strength is in this one | Critical DMG is precious |
 
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1bu9jBfEri/)) |
+| --- |
+| Rossi is a sub-DPS who deals both Physical and Arts damage and opens up a new mixed-damage team: she produces the Vulnerability physical teams need, her ultimate deals solid Arts damage, and she adds Physical and Heat vulnerability. |
+| First choice: pair her with Gilberta, plus Endministrator and Perlica, as a mixed Physical/Arts team. Other homes: a physical team, purely stacking Vulnerability; a Heat team, though total damage rises little and the loop gets harder; or a double-DPS Arts team with Tangtang. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Origin of Admiration) | a 2.79% gain; smooths the combat loop and speeds up the team's damage rhythm | battle skill and combo multipliers ×1.15; the Wolven Ambrage from her battle skill returns 10 SP once it hits an enemy |
+| Potential 2 (Gap to Perfection) | an 8.13% gain; a pure stat gain; one of the more noticeable potentials | relative to potential 1 |
+| Potential 3 (Tangible Duties) | a 4.24% gain; raises her talent's damage multiplier and her survivability | relative to potential 2, counting damage only |
+| Potential 4 (Innocent Wish) | a faster loop: lowers the Ultimate Energy needed and speeds up her ultimate cycle | — |
+| Potential 5 (Legendary Destination) | a 10.26% gain; one of the more noticeable potentials | relative to potential 4; a higher ultimate multiplier and extra Critical DMG |
+
 ## Level and skills
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1eC9TByEUz/) |
@@ -39,6 +54,10 @@ sources:
 | Tip | Seething Wolfblood and Crimson Shadow rank low: level 9 is enough; if you must master one, consider Crimson Shadow, though it is still not recommended, as mastering two skills is already expensive. |
 | Reason | No Mastery for the basic attack: her kit has too few ways to boost basic attack damage, and getting the most out of her takes combined rotations; Crimson Shadow has a low multiplier, but in some Arts rotations it is used often while charging because of its extra charge, so in an Arts or mixed team Mastery for it can be considered, while in a physical team neither needs leveling. |
 | Tip | The field materials for the recommended build take 2 days to gather; full Mastery takes 7. |
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1bu9jBfEri/) |
+| --- | --- |
+| Tip | "Razorclaw" Ambuscade and Moment of Blazing Shadow come first, both to Mastery 3 if resources allow; Crimson Shadow next, at level 9 or more; Seething Wolfblood last, though worth maxing if Rossi is your controlled operator. |
 
 ## Weapons and gear
 
@@ -64,6 +83,19 @@ sources:
 | Tip | Rossi's strong rotations in version 1.1 all kill with one ultimate, two at most, so the creator uses the Yinglung variant. |
 | Tip | Players without potentials are safer with the classic build: 70% Critical Rate is fairly unsteady, and one piece can be swapped later as needed. |
 | Tip | A max-potential Rossi wears the Yinglung crit build. |
+
+| Item | Gain ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1bu9jBfEri/)) | Conditions |
+| --- | --- | --- |
+| Lupine Scarlet | potential 0: 100%; max potential: 134.09% | against Lupine Scarlet at potential 0 as 100%; from the arsenal; calculated for the physical mixed team |
+| Glorious Memory | potential 0: 75.67%; max potential: 88.12%; a lesser option | against Lupine Scarlet at potential 0 as 100%; a pass weapon; calculated for the physical mixed team |
+| Rapid Ascent | potential 0: 78.17%; max potential: 92.44%; the burst must be lined up with Stagger, which is harder to play | against Lupine Scarlet at potential 0 as 100%; from the arsenal; assumes optimal play |
+| Sundering Steel | max potential: 68.87%; a lesser stand-in for Rapid Ascent when you have none of the three above | against Lupine Scarlet at potential 0 as 100% |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Tip | Lupine Scarlet is the first choice, with a high ATK multiplier; its effect adds Physical and Heat DMG after critical damage, a good match for Rossi. |
+| Tip | For the highest damage ceiling, take three MI Security pieces (Type I armor, gloves and kit) with LYNX Slab; refine the plate's main attribute percentage, the kit's Critical Rate, and Agility on armor and gloves first. |
+| Tip | For steadier damage, take three MI Security pieces with Redeemer Gloves: MI Security Scope T1 kits and Redeemer Gloves gloves; refine the kits' Critical Rate and Agility on armor and gloves first. Refining materials for Redeemer Gloves are scarce, so four MI Security pieces will do in the meantime. |
 
 ## Teams and rotations
 
@@ -139,6 +171,67 @@ sources:
 | Gilberta | Delivery Guaranteed or Stanza of Memorials | Eternal Xiranite | unchanged |
 | Ardelia | Dreams of the Starry Beach | Eternal Xiranite or LYNX | LYNX for some extra healing |
 
+### mixed Physical/Arts team
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1bu9jBfEri/) |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Gilberta](/operators/gilberta/) + [Endministrator](/operators/endministrator/) or [Da Pan](/operators/da-pan/) + [Perlica](/operators/perlica/) or [Ardelia](/operators/ardelia/) |
+| Note | the most recommended team; the Endministrator + Perlica pair can be swapped as a pair for Da Pan + Ardelia, but Endministrator + Ardelia is usually avoided, since both need SP; Gilberta's combo applies Vulnerability to start Rossi and her ultimate gives Arts Susceptibility; slot 3 is a Crush user who consumes Vulnerability stacks for extra damage; slot 4 applies Arts statuses to trigger Gilberta's combo skill |
+| Rotation | basic approach (Rossi controlled): Rossi: Basic attack → Final Strike (keep attacking; cast combo skills as they light up); Rossi: Battle skill (once the enemy has 1 Vulnerability stack; 2 stacks after it); Perlica: Battle skill (applies Arts Infliction); Rossi: Combo skill (both sequences: the Lift gives 1 stack and a perfectly timed second sequence 1 more, for a full 4); Endministrator: Battle skill (at 4 Vulnerability stacks, consumes them with Crush); Perlica: Ultimate (to burst, the supporters' ultimates go first); Gilberta: Ultimate; Rossi: Ultimate. enough for daily play; Endministrator's ultimate is for breaking red circles, with little damage value; with Da Pan + Ardelia it works the same, casting Gilberta's battle skill at 2 Vulnerability stacks and then pressing whatever lights up |
+| Rotation | advanced rotation: start-up (enemy at 0 Vulnerability): Rossi: Final Strike (Rossi controlled); Perlica: Combo skill (applies Electrification); Gilberta: Combo skill (after switching control to Endministrator; 1st Vulnerability stack); Endministrator: Combo skill; Rossi: Battle skill; Perlica: Battle skill (against groups Gilberta's battle skill works instead; Perlica's is smoother against one target); Rossi: Combo skill (the first sequence at once, the second timed as precisely as possible, straight to 4 Vulnerability stacks) |
+| Rotation | advanced rotation: loop (enemy at 4 Vulnerability): Rossi: Final Strike (switch back to Rossi); Perlica: Combo skill (if her ultimate is up, cast it first); Endministrator: Combo skill (after Perlica's ultimate, switch control to Endministrator; pause briefly after it); Gilberta: Combo skill; Endministrator: Battle skill (at once, Crush collects the crystal and the Vulnerability, and gains from the vulnerability the combo crystal puts on the enemy); Rossi: Battle skill; Perlica: Battle skill (press this string as fast as you can); Rossi: Combo skill (both sequences, once the wolf head from her battle skill appears) |
+| Rotation | advanced rotation: ultimate burst (enemy at 4 Vulnerability): Rossi: Final Strike; Perlica: Ultimate (once her combo is triggered, ultimate first); Perlica: Combo skill; Endministrator: Combo skill; Gilberta: Combo skill; Endministrator: Battle skill; Rossi: Battle skill; Perlica: Battle skill (as fast as you can); Rossi: Combo skill (both sequences, once the wolf head appears); Gilberta: Ultimate (a moment after Rossi's second combo sequence); Rossi: Ultimate |
+| Tip | In the simple rotation Rossi's ultimate misses Perlica's Electrification, but in the advanced rotation it gets it; Eternal Xiranite on both Perlica and Gilberta does not stack. |
+| Tip | Detonation Unit is not recommended for Perlica in the mixed team. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Rossi | Lupine Scarlet or Glorious Memory or Rapid Ascent or Sundering Steel | MI Security | for a high ceiling and high expected total damage: MI Security Armor T1, MI Security Gloves T1, MI Security Scope T1, LYNX Slab, refining Agility on armor and gloves, the plate's main attribute and the kit's Critical Rate first; for stability: MI Security Armor T1, Redeemer Gloves, two MI Security Scope T1, refining Agility on armor and gloves and the kits' Critical Rate first; Sundering Steel at max potential; skills "Razorclaw" Ambuscade (Mastery 3) = Moment of Blazing Shadow (Mastery 3) > Crimson Shadow > Seething Wolfblood |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials or Opus: Etch Figure | Eternal Xiranite or Swordmancer | pure support with a faster ultimate: Eternal Xiranite Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm, refining the kits' Ultimate Gain Efficiency first, then the gloves'; for Stagger and charge: Swordmancer Light Armor, Eternal Xiranite Gloves T1, two Swordmancer NAV Beacon, refining Ultimate Gain Efficiency and Arts Intensity; Delivery Guaranteed and Stanza of Memorials are about equal; Arcane Staff: Gravity Field to Mastery 1 |
+| Endministrator | Grand Vision or Eminent Repute or Rapid Ascent or Sundering Steel | Swordmancer | for more burst while the enemy is Staggered: Swordmancer Heavy Armor, Æthertech Gloves, two Swordmancer Flint, refining Arts Intensity; Grand Vision and Eminent Repute are about equal; skills Sealing Sequence > Bombardment Sequence = Constructive Sequence > Destructive Sequence |
+| Da Pan | Exemplar or Sundered Prince or Ancient Canal or Seeker of Dark Lung | Swordmancer | for high damage: Type 50 Yinglung Heavy Armor or Æthertech Plating, Swordmancer TAC Gloves, two Swordmancer NAV Beacon; for Ultimate charge: Swordmancer Light Armor, Hot Work Gloves, two Swordmancer NAV Beacon; both refine Strength and Arts Intensity first, then the damage bonus; Exemplar and Sundered Prince are about equal; skills MORE SPICE! > CHOP 'N DUNK! = FLIP DA WOK! > ROLLING CUT! |
+| Perlica | Stanza of Memorials or Wild Wanderer or Monaihe | Pulser Labs or Eternal Xiranite | to pile on Arts Intensity and get the most from her combo skill's Electrification: Pulser Labs Disruptor Suit, Eternal Xiranite Gloves T1, two Pulser Labs Calibrator, refining the gloves' charge first, then Arts Intensity on kits and armor; for Ultimate charge and a smoother loop: Eternal Xiranite Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm, refining the armor's Arts Intensity first, then charge on kits and gloves; no skill levels needed |
+| Ardelia | Dreams of the Starry Beach or Monaihe or Stanza of Memorials | Eternal Xiranite or LYNX | pure support with a faster ultimate: Tide Fall Light Armor, Eternal Xiranite Gloves, two Eternal Xiranite Power Core; for survival under heavy pressure: LYNX Cuirass, Eternal Xiranite Gloves T1, two LYNX Aegis Injector; neither needs refining; Monaihe and Stanza of Memorials are about equal; raise Dolly Rush first and Wooly Party as you see fit |
+
+### Arts team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Gilberta](/operators/gilberta/) + [Perlica](/operators/perlica/) + [Tangtang](/operators/tangtang/) |
+| Note | Tangtang replaces Endministrator: Gilberta's and Perlica's Arts buffs are strong, but Endministrator only uses the Vulnerability and wastes them; Tangtang applies Infliction, deals solid damage of her own, and gives back Arts Susceptibility and vulnerability that lift Rossi's damage |
+| Rotation | basic flow (Rossi controlled): Rossi: Basic attack → Final Strike (cast combo skills when available); Rossi: Battle skill (applies her debuff and Vulnerability); Tangtang: Battle skill (applies Arts Infliction); Rossi: Combo skill (both sequences); Tangtang: Combo skill; Perlica: Ultimate (once everyone has an ultimate, in this order); Tangtang: Ultimate; Gilberta: Ultimate; Rossi: Ultimate |
+| Tip | The Arts team plays like the mixed team, except that all of Perlica's and Endministrator's battle skills become Tangtang's; before casting Tangtang's battle skill always wait for her combo cooldown, which is ready when the white line under her portrait at the bottom left is full. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Tangtang | Brigand's Calling or Home Longing or Wedge or OBJ Velocitous | Bonekrusha or Eternal Xiranite | for damage: Bonekrusha Heavy Armor, Bonekrusha Wristband T1, Bonekrusha Mask T2, Eternal Xiranite Power Core, refining the kits' Battle Skill DMG Bonus first, then Agility; for Ultimate charge and stronger support: Type 50 Yinglung Heavy Armor T1, Eternal Xiranite Gloves, two Eternal Xiranite Power Core, refining the kits' charge first, then Agility; skills IMA WAVERIDAAH! (Mastery 3) > RIVER, TO ME! (Mastery 3) ≈ DA CHIEF SEES YOU! (Mastery 3) > I'LL BLOW YOUR MIND! (level 6) |
+
+### Physical team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Akekuri](/operators/akekuri/) or [Wulfgard](/operators/wulfgard/) + [Endministrator](/operators/endministrator/) or [Pogranichnik](/operators/pogranichnik/) or [Da Pan](/operators/da-pan/) or [Lifeng](/operators/lifeng/) or [Chen Qianyu](/operators/chen-qianyu/) + [Ember](/operators/ember/) or [Endministrator](/operators/endministrator/) or [Pogranichnik](/operators/pogranichnik/) or [Da Pan](/operators/da-pan/) or [Lifeng](/operators/lifeng/) or [Chen Qianyu](/operators/chen-qianyu/) |
+| Note | without Gilberta, Rossi's own Arts damage is ordinary, so she is better off stacking Vulnerability; slot 2 must apply Arts Infliction; the other two come from the usual physical roster, and Ember can fill one for survival; the demo team is Rossi, Akekuri, Endministrator, Ember |
+| Rotation | loop (Rossi controlled): Ember: Combo skill (triggers when you are hit, or cast her battle skill at the start; 1 Vulnerability stack); Rossi: Battle skill (her debuff and the 2nd Vulnerability stack); Akekuri: Battle skill (applies Arts Infliction); Rossi: Combo skill (both sequences: the Lift gives 1 stack and a perfectly timed second sequence 1 more, for a full 4); Endministrator: Battle skill (Crush). to burst, cast any ultimate that is ready |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Akekuri | Thermite Cutter or OBJ Edge of Lightness | — | mainly support, casting her ultimate often for SP: Tide Fall Light Armor, Eternal Xiranite Gloves, two Redeemer Seal, refining charge; skill SQUAD! ON ME! |
+| Ember | Sundered Prince or Thunderberge or OBJ Heavy Burden | Swordmancer or LYNX | for better Stagger efficiency: Swordmancer Light Armor, LYNX Gloves, two Swordmancer Micro Filter; for survival: LYNX Heavy Armor, LYNX Gloves, two LYNX Connector T1; neither needs refining; skills Re-Ignited Oath > Frontline Support > Sword Art of Assault (level 6/9) |
+
+### Heat team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Laevatain](/operators/laevatain/) + [Gilberta](/operators/gilberta/) + [Wulfgard](/operators/wulfgard/) |
+| Note | Wulfgard's Heat application mostly covers the start-up, at the cost of giving up Laevatain's enhanced battle skill during her ultimate; harder to play, with limited real gain |
+| Tip | In the Heat team, let Laevatain's Final Strike absorb the Heat Infliction first and only then cast Rossi's combo skill, so Rossi does not eat it. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Laevatain | Forgeborn Scathe or Umbral Torch or White Night Nova or Fortmaker | Hot Work | for the highest burst: Hot Work Exo-Rig, Hot Work Gauntlets, Hot Work Pyrometer, LYNX Slab; for daily play: Tide Fall Light Armor, Hot Work Gauntlets, two Redeemer Seal; both refine Intellect on armor and gloves and the kits' damage bonus first, then the damage bonus on armor and gloves and the kits' Intellect; skills Twilight = Smouldering Fire > Flaming Cinders = Seethe |
+| Wulfgard | Clannibal or Rational Farewell | Catastrophe | to grease the Heat team for a smoother start: Catastrophe Heavy Armor T1, Eternal Xiranite Gloves, two Catastrophe Gauze Cartridge T1, refining charge; at potential 5, resetting his combo cooldown with his ultimate: Tide Fall Light Armor, Eternal Xiranite Gloves, two Redeemer Seal, refining charge; no skill levels needed |
+
 ## Playing tips
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1eC9TByEUz/) |
@@ -149,3 +242,11 @@ sources:
 | Tip | No need to force Combustion onto the enemy before the ultimate for Seething Blood's 1.5× bonus: squeezing Combustion into the rotation costs other buffs. |
 | Tip | Her rotations are simple and brutal because of two mechanics missing from her skill text, double charge and uninterruptible damage reduction; just casting her battle skill gets SP, super armor and damage reduction all at once. |
 | Tip | Consuming the Arts Infliction with someone else before Rossi's second combo sequence does not work: if the enemy has no Arts Infliction when it is cast, it gives no Vulnerability at all. |
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1bu9jBfEri/) |
+| --- | --- |
+| Tip | She charges her ultimate fast with the enhanced battle skill and combo skill, then bursts with it, and the ultimate is where most of her damage comes from; her battle skill is enhanced when the Vulnerability icon shows right of the enemy's HP bar, and her combo skill is available when the enemy has both Vulnerability and Arts Infliction. |
+| Tip | Casting the second combo sequence while it glows gold adds 1 more Vulnerability stack: aim for it when other Physical operators are in the team, a miss costs only a little damage, and Arts-leaning teams need not bother. The window is wide and she has super armor during the combo, so casting it is not a worry. |
+| Tip | Leave the first Vulnerability stack to someone else: Rossi's battle skill applies its debuff only to an enemy that already has Vulnerability, or the damage is wasted; the debuff lasts 25 s, so land the enhanced battle skill as early as you can. |
+| Tip | Cast Rossi's ultimate after her own enhanced battle skill and after Gilberta's ultimate: its Heat damage then benefits from both her debuff's vulnerability and Gilberta's Arts Susceptibility. |
+| Tip | Her ultimate also applies Arts Infliction, and her next combo then needs only 1 Vulnerability stack to trigger; apart from the ultimate, her basic attack, combo skill and battle skill all move her, which helps dodge attacks. |

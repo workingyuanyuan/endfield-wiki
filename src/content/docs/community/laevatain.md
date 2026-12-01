@@ -6,14 +6,18 @@ aliases:
   - "レーヴァテイン攻略"
   - "레바테인 공략"
   - "莱万汀攻略"
-appliesTo: "Version 1.0, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-01-23; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.0, CN server; 2 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组 (Bilibili, published 2026-01-22 to 2026-01-23; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "了解你的莱万汀：开荒战神！武装&配队&打法全面讲解 (Bilibili, 让你爱上学习, 2026-01-23)"
     url: https://www.bilibili.com/video/BV16VzKBLEnM/
   - title: "瞭解你的萊萬汀：開荒戰神！武裝&配隊&打法全面講解 (YouTube, 让你爱上学习, 2026-08-06)"
     url: https://www.youtube.com/watch?v=NgurPu1TGzg
+  - title: "【终末地】莱万汀攻略 开服T0级火队大C！细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-01-22)"
+    url: https://www.bilibili.com/video/BV1oKznBjEH4/
+  - title: "【終末地】萊萬汀攻略 開服T0級火隊大C！細節養成作業+進階技巧 (YouTube, 叫我棉被, 终末协约攻略组, 2026-01-25)"
+    url: https://www.youtube.com/watch?v=m8C8Qk3l7-Y
 ---
 
 ## Pulls and potentials
@@ -32,6 +36,19 @@ sources:
 | Potential 3 (Fragments from the Past) | even with the higher Combustion multiplier, it adds little to her total damage | the Combustion her battle skill forcibly applies is level 1, the lowest multiplier; Combustion is a small share of Laevatain's total damage and its multiplier is low |
 | Potential 4 (Ice Cream Furnace) | for Laevatain, whose loop centres on her ultimate, it improves the feel more than the same potential does for other operators, more so with certain gear; helpful either way | 15% less Ultimate Energy needed |
 | Potential 5 (Proof of Existence) | with the full extension, in theory it stretches 17 hits in 15 s to 25 hits in 22 s, two more Final Strike rounds; but stages with only a few elites or a boss have no small enemies to extend the time, and daily clearing ends within 15 s, so the extra time goes unused; it does well only where enemies come in swarms | the ultimate's enhanced basic attacks deal 1.2× their multiplier; each enemy defeated during the ultimate adds 1 s, up to 7 s |
+
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1oKznBjEH4/)) |
+| --- |
+| Laevatain is a T0 main damage dealer for Heat teams at the open launch: most of her damage comes from enhanced basic attacks after her ultimate, while her enhanced battle skill adds Ultimate Energy; she handles single targets and groups, and her team and controls are easy, with little worry about a broken rotation. |
+| Laevatain is demanding about her teammates, but most of them are given away or 4-star: Antal and Akekuri are 4-star, and the 5-star Wulfgard is given by the main story. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Heart of Melting Flame) | a 4.7% gain; the returned SP eases the loop's SP pressure somewhat, but not very noticeably | the battle skill's additional attack ×1.2, and 20 SP returned on hit |
+| Potential 2 (Pursuit of Memories) | a 4.2% gain; plain extra damage | — |
+| Potential 3 (Fragments from the Past) | a 5.1% gain; the Combustion her battle skill forces goes from 5 s to 7.5 s, which changes damage little | the battle skill's Combustion lasts 50% longer and deals 1.5× damage; White Night Nova and Hot Work trigger on applying Combustion, so a longer Combustion does not raise their uptime |
+| Potential 4 (Ice Cream Furnace) | marked as a charge gain; only "76.5% ultimate charge" then has to be put together, so entering the first round with 0 energy, one enhanced battle skill plus one combo skill (and two teammate battle skills) bring the ultimate up fast | Ultimate Energy needed −15% |
+| Potential 5 (Proof of Existence) | 8.5%, the highest of the five; but battle skills deal a good part of the damage in this play, which thins the gain somewhat | enhanced basic attack multiplier ×1.2, and the ultimate can be extended by up to 7 s; counted over a round of 3 battle skills and 1 ultimate |
 
 ## Level and skills
 
@@ -70,6 +87,28 @@ sources:
 | Reason | The Ultimate charge loadout gives up set effects for raw numbers: all four pieces carry Ultimate Gain Efficiency, the standalone kits have higher base values, and it reaches 84.2% before refining; one enhanced battle skill and one combo skill fill most of the gauge, and with both of those kits refined to level 1 and Potential 4 they fill it outright; without Potential 4, food makes up the difference. |
 | Tip | Every ultimate has a 10–15 s cooldown, so with the Ultimate charge loadout the gauge can be full while the ultimate is still cooling down. |
 | Reason | On the basic rotation the first round of 4 Melting Flame stacks comes about 11 s in, and the Hot Work loadout has the ultimate up about 30 s into a fight; Tide Surge charges about as fast; the Ultimate charge loadout gives up the damage ceiling entirely to make play as simple as possible, so Hot Work stays the recommendation for this version. |
+
+| Item | Gain ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1oKznBjEH4/)) | Conditions |
+| --- | --- | --- |
+| Forgeborn Scathe | potential 0: 100%; max potential: 119.5% | against Forgeborn Scathe at potential 0 as 100%; from the arsenal banner; real rotations vary |
+| Umbral Torch | potential 0: 76.7%; max potential: 88.2% | against Forgeborn Scathe at potential 0 as 100%; a pass weapon, listed as a lesser option; real rotations vary |
+| White Night Nova | potential 0: 68.0%; max potential: 77.9% | against Forgeborn Scathe at potential 0 as 100%; from the arsenal banner, listed as a lesser option; real rotations vary |
+| Fortmaker | max potential: 53.9% | against Forgeborn Scathe at potential 0 as 100%; listed as a lesser option; real rotations vary |
+| Tide Surge | 7% less damage; not really recommended | with Forgeborn Scathe; pieces Tide Fall Light Armor, Tide Surge Gauntlets, Hanging River O2 Tube and Turbid Cutting Torch |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Tip | For her weapon, Forgeborn Scathe comes first: it gives her 39% ATK and a 210% Basic Attack DMG bonus. |
+| Tip | The other weapons fall well short in numbers and are recommended only as stopgaps. |
+| Reason | Umbral Torch's Heat DMG bonus is triggered by enemies with Combustion or Corrosion, 22.4% for each such enemy up to 2 stacks, a solid bonus when full. |
+| Reason | White Night Nova's 33.6% Arts DMG bonus lasts 15 s after Laevatain's battle skill applies Combustion; she casts her battle skill so often while dealing damage that the bonus hardly ever drops. |
+| Reason | Fortmaker adds mainly raw numbers and falls well behind the others overall. |
+| Tip | Raising the weapon's three secondary stats to levels 6/6/3 with Essence is enough to finish it; the top standard is 9/9/4. |
+| Tip | Before farming Essence, preview which Essence the Energy Alluvium drops and check that it suits the weapon you are building. |
+| Tip | With Forgeborn Scathe, Hot Work is the preferred recommendation (Tide Fall Light Armor, Hot Work Gauntlets and two Hot Work Pyrometer); it keeps good uptime mainly against groups. |
+| Reason | Laevatain's enhanced battle skill applies Combustion, which triggers the Hot Work effect directly: 50% more Heat DMG for 10 s. |
+| Reason | To keep Hot Work up throughout on a single target, you can cast one enhanced battle skill before the ultimate and slip another between the enhanced basic attack strings, but that spends 4 Melting Flame stacks early; a boss offers little Heat Infliction to convert and no energy is regained during the ultimate, so one cast fewer easily stalls the loop. |
+| Reason | Tide Surge is not really recommended: its effect changed from lowering resistance to a damage bonus, and Forgeborn Scathe's own large Basic Attack DMG bonus dilutes the set's small Basic Attack DMG bonus. |
 
 ## Teams and rotations
 
@@ -126,6 +165,26 @@ sources:
 | Members | [Laevatain](/operators/laevatain/) + [Wulfgard](/operators/wulfgard/) + [Gilberta](/operators/gilberta/) + [Ember](/operators/ember/) |
 | Note | another team to consider |
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1oKznBjEH4/) |
+| --- | --- |
+| Reason | Applying Heat Infliction is the key to a Laevatain Heat team: of her 4 Melting Flame stacks, 1 comes from her own combo skill, and the other 3 come from Heat Infliction applied by teammates and converted by her Final Strike. |
+
+### Laevatain Heat team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Laevatain](/operators/laevatain/) + [Wulfgard](/operators/wulfgard/) + [Antal](/operators/antal/) or [Akekuri](/operators/akekuri/) + [Ardelia](/operators/ardelia/) |
+| Note | the first choice for early progress; Wulfgard and Antal apply Heat Infliction, Ardelia's combo skill forces Corrosion; Antal against single targets, Akekuri against groups |
+| Rotation | warm-up at the start (no ultimate yet): Antal: Battle skill (applies Heat Susceptibility for 60 s); Wulfgard: Battle skill (1 stack of Heat Infliction, triggering both combo skills); Antal: Combo skill (1 stack of Heat Infliction); Wulfgard: Combo skill (1 stack of Heat Infliction, 3 in all); Laevatain: Basic attack → Final Strike (the Final Strike turns the 3 Heat Infliction stacks into 3 Melting Flame stacks); Laevatain: Basic attack → Final Strike (another Final Strike round triggers Ardelia's combo skill); Ardelia: Combo skill (forces Corrosion); Laevatain: Combo skill (the 4th Melting Flame stack); Laevatain: Battle skill (the enhanced battle skill, for Ultimate Energy). with normal gear, two passes give her the ultimate |
+| Rotation | dealing damage: Laevatain: Ultimate; Laevatain: Basic attack (enhanced basic attacks); Combo skill (whenever any operator's combo skill lights up); Laevatain: Battle skill (the enhanced battle skill whenever it is ready). then repeat once 2 bars of SP are saved |
+| Tip | Time Antal's ultimate after Laevatain's and before her first Final Strike lands: the Amp lasts only 12 s, shorter than Laevatain's 15 s ultimate, and this timing keeps nearly every later Final Strike inside it. |
+| Tip | If there are 2 bars of SP before Laevatain's ultimate, you can cast Ardelia's battle skill: it consumes Corrosion and applies Arts Susceptibility for 30 s. |
+| Tip | At average investment, Wulfgard's ultimate adds little as damage and is better saved to interrupt a boss's red-circle charge. |
+| Reason | Against groups, bring Akekuri: her combo skill triggers when an enemy's Stagger bar fills or reaches a certain point and gives SP on a 10 s cooldown, so against swarms of small enemies it triggers often and lets Laevatain cast more enhanced battle skills. |
+| Tip | When sharing SP in the group Heat team, if Wulfgard does not need to apply Heat Infliction to trigger his own combo skill, let Laevatain cast the battle skill instead: it also gives 1 Melting Flame stack and has a higher multiplier than Wulfgard's or Akekuri's, for higher team DPS. |
+| Tip | After Laevatain's ultimate ends, you can switch to Wulfgard or Antal as the controlled operator and basic attack with them, letting her cast off-field the enhanced battle skill built up during the ultimate: this skips its recovery and keeps battle skills from breaking her basic attack rhythm. |
+| Tip | Besides Akekuri and Antal, Gilberta also fits the support slot; her grouping of enemies is very handy in early progress. |
+
 ## Playing tips
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV16VzKBLEnM/) |
@@ -136,3 +195,17 @@ sources:
 | Tip | Against enemies that keep moving, relying on enhanced basic attacks alone during the ultimate loses damage. |
 | Tip | During the ultimate, the enhanced battle skill and the combo skill pause its 15 s duration while buffs keep running, so the 17 enhanced hits and the enhanced battle skill do not compete; casting skills loses no damage. |
 | Tip | Laevatain's battle skill withstands all damage without being staggered, so in fights with no boss that kills in one hit, you can tank hits through it to speed up damage output. |
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1oKznBjEH4/) |
+| --- | --- |
+| Tip | Her play revolves around Melting Flame: at full stacks, the enhanced battle skill buys Ultimate Energy, and once the ultimate is up, enhanced basic attacks deal the damage. |
+| Tip | You can also skip a fixed order and press whatever lights up: watch the Melting Flame next to her HP bar, cast the ultimate at 4 stacks, then the battle skill and basic attacks; it costs a little damage, but the Heat team's skills fit together, so there is little risk of a wrong Infliction order wrecking the loop. |
+| Tip | In most cases cast the enhanced battle skill as soon as it is ready instead of keeping it for the ultimate: the Ultimate charge from extra casts is worth more than the bonus it would get during the ultimate. |
+| Reason | Her battle skill multiplier is higher during the ultimate, but most of her actual damage still comes from the enhanced basic attacks after it. |
+| Tip | Against a single target, one enhanced battle skill per ultimate is about right: no Ultimate Energy is gained during the ultimate and Heat Infliction is scarce on one target, so more casts risk running short of both Ultimate Energy and SP. |
+| Tip | Against swarms of small enemies there is no need to follow an order: cast the enhanced battle skill whenever Melting Flame is full; with normal gear its damage is enough to clear them, ultimate or not. |
+| Tip | With Melting Flame already full, put the combo skill after the enhanced battle skill so the extra stack does not go to waste. |
+| Tip | During the ultimate, the second attack of each basic attack string and the closing Final Strike have long recovery; in combat, deliberately cancel them with a dodge. |
+| Tip | Dodge-cancelling the second attack of a string loses one of its two hits, but fits one more basic attack string into the ultimate (5 instead of 4): slightly less total damage, more flexibility against enemies. |
+| Tip | The combo skill's recovery can be dodge-cancelled too, once the sword is planted in the ground; the remaining damage still lands. |
+| Tip | If the enhanced battle skill is dodge-cancelled before its second hit, or the second hit misses, it spends only 1 bar of SP and keeps Melting Flame, so the stacks are not wasted when an enemy dies or runs off. |

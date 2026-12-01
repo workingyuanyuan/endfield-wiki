@@ -5,14 +5,18 @@ aliases:
   - "祀攻略"
   - "スー攻略"
   - "사 공략"
-appliesTo: "Version 1.6, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-10-15; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.6, CN server; 2 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组 (Bilibili, published 2026-10-15; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "祀：冰火第四人，锦上添花还是画龙点睛？干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-10-15)"
     url: https://www.bilibili.com/video/BV1rCpS6iESY/
   - title: "祀：冰火第四人，錦上添花還是畫龍點睛？幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-10-16)"
     url: https://www.youtube.com/watch?v=FiamLbX05_s
+  - title: "【终末地】祀首日攻略 冰队火队两开花 队伍解析+养成推荐 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-10-15)"
+    url: https://www.bilibili.com/video/BV1ZRJk6PEq8/
+  - title: "【終末地】祀首日攻略 冰隊火隊兩開花 隊伍解析+養成推薦 (YouTube, 叫我棉被, 终末协约攻略组, 2026-10-21)"
+    url: https://www.youtube.com/watch?v=tAKsr2XmygM
 ---
 
 ## Pulls and potentials
@@ -36,6 +40,19 @@ sources:
 | Potential 4 (Perfectly Composed in Spirit) | a stock potential that lets Si's rotation reach her ultimate with two fewer battle skills; not especially important | marked faster cycling |
 | Potential 5 (Brush Dab in Eye's White) | second only to Potential 1 and worth a try: the combo skill is her core damage skill, and this potential both cuts its cooldown and raises its multiplier | counts one extra Infliction stack as consumed, so consuming four stacks sets the multiplier as for five, and it links with Potential 2 for 3% more ATK; marked combo skill gain, large gain |
 
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ZRJk6PEq8/)) |
+| --- |
+| Si adds a burst layer to Cryo and Heat teams alike: her battle skill stores part of the damage the team deals to a target and later blasts it outward, which also makes switching targets and clearing mobs easier. |
+| Si can also carry the damage herself: with Arcane in the Will form, Xaihi and Tangtang holding the field, her heavy damage comes from her combo skill. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Spring and Autumn as Ink) | a 6% gain; with Potential 5, one of the two clearest gains | gain in team damage, estimated on a simple rotation |
+| Potential 2 (Three Marks Deep in Wood) | a 3% gain | gain in team damage, estimated on a simple rotation |
+| Potential 3 (Study of Muscles and Bones) | a 4% gain | gain in team damage, estimated on a simple rotation |
+| Potential 4 (Perfectly Composed in Spirit) | marked as a faster loop | — |
+| Potential 5 (Brush Dab in Eye's White) | an 8% gain; with Potential 1, one of the two clearest gains | gain in team damage, estimated on a simple rotation |
+
 ## Level and skills
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1rCpS6iESY/) |
@@ -47,6 +64,10 @@ sources:
 | Tip | Brushwork Realm and No One Spoils the Fun share the next priority; Mastery 3 is fine but not required: both affect her support value, but only slightly; Mastery 3 raises the battle skill's Fixed DMG ratio from 10% without Mastery to 13%, and the ultimate's Amp from 30% to 36%. |
 | Tip | Artistic Urge comes last, level 9 is enough: few teams need Si as the controlled operator. |
 | Tip | Promotion IV and the last weapon tuning both need the new high-tier material of this version, so farm the stages and stock up whenever you have time. |
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ZRJk6PEq8/) |
+| --- | --- |
+| Tip | Level Fully Envisioned first, as her main damage; then Brushwork Realm and No One Spoils the Fun, about equal, which raise the damage record ratio and the amp values for the whole team; Artistic Urge last. |
 
 ## Weapons and gear
 
@@ -68,6 +89,20 @@ sources:
 | Tip | Artifice the Ultimate charge stat first, on the other team members' gear as well: charge thresholds are tight this time, and every bit of charge adds margin for error. |
 | Tip | This time both the pass weapon and the signature weapon have strong numbers; the signature's lead over the pass weapon is about the same as for other limited operators, not as extreme as Arcane's signature weapon. |
 | Tip | Si has no 5-star greatsword stand-in: the 5-star greatswords all give Strength; failing that, use the pass weapon. |
+
+| Item | Gain ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ZRJk6PEq8/)) | Conditions |
+| --- | --- | --- |
+| Jade Vessel | potential 0: 100%; max potential: 112% | against Jade Vessel at potential 0 as 100%; estimated on a simple rotation |
+| Long Heritage | potential 0: 89%; max potential: 91% | against Jade Vessel at potential 0 as 100%; a pass weapon, listed as a lesser option; estimated on a simple rotation |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Tip | For both Jade Vessel and Long Heritage, the essences to look for carry Intellect, Cryo DMG and Efficacy. |
+| Tip | Jade Vessel ranks first: lots of ATK and damage bonus for Si herself, plus higher DMG Taken on the enemy, covering both damage and support. |
+| Tip | With Si in a support role, the pass weapon Long Heritage is the lesser stand-in and the team keeps 90% of its damage with Jade Vessel (a simple-rotation estimate). |
+| Tip | To play Si for damage, use Type 50 Yinglung: Type 50 Yinglung Soft Armor, Type 50 Yinglung Hands PPE and Type 50 Yinglung Beacon, plus Redeemer Seal. |
+| Reason | Si deals her damage through her combo skill, which is exactly what Type 50 Yinglung's large combo skill damage bonus rewards. |
+| Tip | As a support, Eternal Xiranite is recommended, stacking as much Ultimate charge as possible: Eternal Xiranite Overalls, Eternal Xiranite Gloves and Eternal Xiranite Rangefinder, with Eternal Xiranite Power Core or Redeemer Seal as the fourth piece. |
 
 ## Teams and rotations
 
@@ -196,6 +231,60 @@ sources:
 | Members | [Laevatain](/operators/laevatain/) + [Camille](/operators/camille/) + [Wulfgard](/operators/wulfgard/) + [Si](/operators/si/) |
 | Note | the four named in a reply to a viewer |
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ZRJk6PEq8/) |
+| --- | --- |
+| Tip | Si fits best beside a Cryo or Heat main DPS (Yvonne, Last Rite, Laevatain or Rossi); Arcane in the Will form plus one support completes the team, and every team has a stand-in when Arcane is missing. |
+| Tip | The fourth member, the support, follows the main DPS's element: Ardelia or Camille for Heat, Xaihi or Tangtang for Cryo. |
+| Tip | With Si as the main DPS, put her in Team Position 01: the cooldown cut from Proxy's Patronage then lands on her own combo skill, adding damage in the burst phase. |
+| Tip | Team Position 01 need not go to Si: given to Laevatain, her combo skill comes back sooner and Melting Flame builds faster; a sub-DPS like Tangtang or another support works too. |
+| Tip | Swapping Si in for Ardelia in a Heat team of Laevatain, Wulfgard and a 4-star Vanguard usually leaves survival fine; if survival feels tight, swap out Wulfgard or the 4-star Vanguard instead. |
+| Tip | Teams work without Arcane too: Heat teams take Camille and Ardelia instead, Cryo teams Xaihi or Tangtang. |
+
+### Last Rite Cryo team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Si](/operators/si/) + [Last Rite](/operators/last-rite/) + [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) |
+| Note | Si in Team Position 01, with Arcane in the Will form and Tangtang |
+
+### Si main DPS team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Si](/operators/si/) + [Arcane](/operators/arcane/) + [Xaihi](/operators/xaihi/) + [Tangtang](/operators/tangtang/) |
+| Note | Si in Team Position 01 as the main damage dealer, supported by Arcane in the Will form, Xaihi and Tangtang |
+
+### Yvonne Cryo team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Arcane](/operators/arcane/) + [Si](/operators/si/) + [Yvonne](/operators/yvonne/) + [Tangtang](/operators/tangtang/) or [Xaihi](/operators/xaihi/) or [Gilberta](/operators/gilberta/) |
+| Note | Arcane in the Will form sits in Team Position 01; for the fourth slot, Xaihi pushes the burst ceiling but is harder to play, Tangtang makes clearing easy, and Gilberta suits timing damage around the enemy's Stagger |
+| Rotation | basic play: Si: Battle skill (opens by applying Cryo Infliction); Arcane: Combo skill (Team Position 01; one more Cryo Infliction); Yvonne: Battle skill (eats the Cryo Infliction, dealing damage while building her ultimate); Tangtang: Battle skill (only with 2 Whirlpools up; applies Cryo Infliction and Arts Susceptibility); Yvonne: Battle skill (eats the Cryo Infliction once more); Si: Ultimate; Arcane: Ultimate; Tangtang: Ultimate; Yvonne: Ultimate (when Yvonne's ultimate is full, all four cast theirs together). stay on Yvonne with basic attacks and fire each combo skill the moment it is back; SP goes first to Si, Yvonne and Tangtang |
+| Reason | Even without Xaihi, Si's amp on Yvonne keeps the team performing well. |
+| Reason | Enemies can barely move against this team, so dealing damage is easy: Si immobilizes them and pins the target with her Inksoul, Tangtang's ultimate controls the field and her Whirlpools slow, and Arcane's field in the Will form slows them further. |
+| Tip | Team Position 01 is best given to Arcane in the Will form: Si's ultimate shortens Arcane's combo skill cooldown, so its Susceptibility is still available during Yvonne's ultimate. |
+
+### Laevatain Heat team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Laevatain](/operators/laevatain/) + [Si](/operators/si/) + [Arcane](/operators/arcane/) + [Camille](/operators/camille/) or [Ardelia](/operators/ardelia/) |
+| Note | the core three are Laevatain, Si and Arcane in the Will form; for the fourth, bring Ardelia for a bigger amp on Laevatain's battle skill, or Camille for target switching in groups and a smoother loop |
+| Rotation | with Camille in the fourth slot: Si: Battle skill (applies Heat Infliction; it is Heat only when the Team Position 01 operator is Heat); Camille: Battle skill (Heat Infliction as well); Arcane: Combo skill (adds more Heat Infliction); Laevatain: Final Strike (absorbs the Heat Infliction as Melting Flame); Laevatain: Battle skill (the enhanced battle skill at 4 Melting Flame stacks, for damage and charge); Ultimate (everyone casts together once all ultimates are full). stay on Laevatain with basic attacks and fire each combo skill the moment it is back; SP goes first to Si, Camille and Laevatain |
+| Reason | The Ardelia version has no Vanguard, so its loop runs a little less smoothly. |
+| Tip | The Camille version lacks Ardelia's combo skill and Laevatain triggers combos less often; switch her to a charge armor to compensate. |
+| Tip | This team's Team Position 01 goes to either Laevatain or Camille; either one smooths the team's loop. |
+| Tip | Without Arcane, Ardelia can take her place in the Laevatain Heat team. |
+
+### Rossi Heat team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Perlica](/operators/perlica/) or [Arcane](/operators/arcane/) + [Gilberta](/operators/gilberta/) or [Camille](/operators/camille/) + [Si](/operators/si/) |
+| Note | classic lineups are Rossi + Perlica + Gilberta + Si, Rossi + Arcane in the Will form + Gilberta + Si, and Rossi + Perlica + Camille + Si, chosen by your roster; it plays like a usual Rossi Heat team |
+| Reason | A Rossi team with Si should lean Arts and can drop the Crush dealer: her Heat Amp sharply lifts the Heat burst of Rossi's ultimate but does little for Crush dealers. |
+
 ## Playing tips
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1rCpS6iESY/) |
@@ -208,3 +297,9 @@ sources:
 | Tip | In combat it is hard to have every combo skill consume full Infliction stacks, and extra stacks add only limited multiplier; in content that needs speed, use the combo skill whenever it is ready and do not worry about stacks. |
 | Tip | No One Spoils the Fun can go right after her combo skill: the combo skill is instant and runs on its own, so it is not interrupted, and since most of its damage is in the last hit, that hit gets the Amp. |
 | Tip | Talent 1 (Proxy's Patronage) cuts 20 s straight off the Team Position 01 operator's combo skill cooldown; apart from Fluorite, Antal and Purrchena, whose cooldowns are especially long, anyone can follow a combo skill with Si's ultimate and then another combo skill, which makes the talent very strong in a well-planned rotation. |
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ZRJk6PEq8/) |
+| --- | --- |
+| Tip | How she plays: open with her battle skill, press her combo skill whenever it lights up, and save her ultimate for when the main DPS enters its burst phase. |
+| Tip | When a red circle appears on the target, a heavy hit on the Inksoul interrupts it too. |
+| Tip | The third form of her battle skill, Final Stroke, costs no SP: use it to recall the Inksoul early and set off the Artful Intent burst, to adjust the rotation or finish an enemy off. |

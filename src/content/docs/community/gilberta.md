@@ -6,15 +6,31 @@ aliases:
   - "ギルベルタ攻略"
   - "질베르타 공략"
   - "洁尔佩塔攻略"
-appliesTo: "Version 1.0, CN server; 1 guide by 让你爱上学习, 帝江攻略组 (Bilibili, published 2026-02-06; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.0, CN server; 2 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习, 帝江攻略组 (Bilibili, published 2026-02-06 to 2026-02-07; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】洁尔佩塔攻略 什么队都能进的万用插件？细节配队攻略+养成作业 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-02-07)"
+    url: https://www.bilibili.com/video/BV1ShFpz8EeE/
   - title: "了解你的洁尔佩塔：控拐一体！武装&配队&打法全面讲解 (Bilibili, 让你爱上学习, 帝江攻略组, 2026-02-06)"
     url: https://www.bilibili.com/video/BV1EAFzz9EFX/
 ---
 
 ## Pulls and potentials
+
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ShFpz8EeE/)) |
+| --- |
+| Gilberta combines pulling enemies together with damage support; her Arts Susceptibility is the strongest in the game, which suits burst teams such as Yvonne's Cryo team, and against groups her pulling alone gets her into most teams, making early progress and daily stages much easier. |
+| Only with a very ample budget is raising Gilberta to Potential 2 worth considering: her potentials mostly make her smoother to play and help damage little. |
+| One copy is enough for Gilberta to join most teams on her pulling alone, making early progress and daily clears more comfortable; her best fit is still Yvonne's Cryo team, and players with money to spare who are set on that team can consider pulling one copy. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Above the Clouds) | no extra damage, a quality-of-life gain; not worth getting Potential 1 for it alone | battle skill pull range +20%: scattered daily mobs are easier to gather in one go, and large enemies less often leave the range and miss the Infliction |
+| Potential 2 (Wind Walker) | about +6.7–10.8% to her own share, one of her better potentials by the numbers | 1 extra Vulnerability stack is counted and each stack adds twice the Arts Susceptibility: at least +9%, and +15% when the enemy has 3 stacks |
+| Potential 3 (Quick, Gentle Steps) | worth about one extra charge armor piece, so fewer reforges are needed; Strikers do not get it, so overall it does little | strengthens her talent Messenger's Song: Guards, Casters and Supporters get +12% Ultimate Gain Efficiency in all |
+| Potential 4 (Dances with Clouds) | eases her charge pressure another step and widens her gear choices | Ultimate Energy needed −15%; once her charge is enough, more Arts Intensity gear lets her forced Lift deal more Stagger |
+| Potential 5 (Special Mail) | a smoother loop | combo skill cooldown −2 s, and its DMG multiplier rises to 1.3× the original |
 
 | Advice ([让你爱上学习, 帝江攻略组](https://www.bilibili.com/video/BV1EAFzz9EFX/)) |
 | --- |
@@ -30,6 +46,11 @@ sources:
 
 ## Level and skills
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ShFpz8EeE/) |
+| --- | --- |
+| Tip | Skill order: Arcane Staff: Gravity Field (Arts Susceptibility) first, Arcane Staff: Gravity Mode (pulling enemies) second, Arcane Staff: Matrix Displacement third; Arcane Staff: Beam Cohesion Arts is optional. |
+| Reason | At Mastery 1, Arcane Staff: Gravity Field already gives a 30% base Arts Susceptibility, +3% for each Vulnerability stack on the enemy; her own combo skill gives at least 1 stack, and longer fights stack more. |
+
 |  | [让你爱上学习, 帝江攻略组](https://www.bilibili.com/video/BV1EAFzz9EFX/) |
 | --- | --- |
 | Reason | Late Reply adds only a little healing; her usual play ignores healing, so there is no reason to give up her Main Attribute to raise her Secondary Attribute, Intellect. |
@@ -38,6 +59,27 @@ sources:
 | Tip | Arcane Staff: Beam Cohesion Arts, Arcane Staff: Gravity Mode and Arcane Staff: Matrix Displacement can go to level 9, though leaving them is fine too; even for the sub-DPS play they are not essential. |
 
 ## Weapons and gear
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ShFpz8EeE/) |
+| --- | --- |
+| Tip | Stanza of Memorials is a top 5-star pick: it triggers when she casts her ultimate, a condition that matches how she plays. |
+| Reason | Stanza of Memorials raises by a percentage the ATK of teammates whose element differs from the wielder's, and at the same value ATK is worth more than a DMG bonus; as a 5-star weapon, its potential is also far easier to raise than a 6-star's. |
+| Tip | Among 6-star weapons Delivery Guaranteed is the top recommendation: its support is close to Stanza of Memorials's, and its large Ultimate Gain Efficiency lets her gear carry fewer charge stats. |
+| Tip | When she is short of charge and has no Delivery Guaranteed, the 5-star Monaihe can take its place. |
+| Tip | Chivalric Virtues comes after these and only suits group fights: its effect needs her talent to heal the controlled operator, which takes the last hit of her battle skill or her combo skill landing on two or more enemies. |
+| Reason | The pass weapon Opus: Etch Figure is likewise a DMG-bonus buff, but its numbers trail Delivery Guaranteed's and it gives no charge, so Stanza of Memorials is the better pick over it. |
+| Tip | In Heat or Electric teams she can also carry the 5-star OBJ Arts Identifier: the forced Lift of her combo skill counts as a Physical Status, so after her combo skill the whole team gains Electric and Heat DMG bonuses. |
+| Tip | For gear, Eternal Xiranite with its Ultimate Gain Efficiency stats comes first: Bonekrusha Poncho T1, Eternal Xiranite Gloves T1 and two Eternal Xiranite Auxiliary Arm; its buff is ample, it goes with any weapon, and it keeps her ultimate loop going. |
+| Tip | In short loops (for example 4 battle skills and 2 of her combo skills per loop), unreforged Eternal Xiranite cannot keep up an ultimate every round: reforge the charge stats of the two kits first, about three reforges in all; with only 1 combo skill per loop, a charge weapon and fully reforged gear are needed. |
+| Tip | Until reforging is possible, a stopgap is Monaihe fitted with an Essence carrying charge efficiency +2. |
+| Tip | Once her charge is covered but SP is short at the start, Catastrophe with its Arts Intensity serves as a stopgap: Catastrophe Heavy Armor T1, Catastrophe Gloves and two Catastrophe Filter; it adds Stagger in daily clears, and her battle skill returns 50 SP (once per battle) for smoother damage. |
+| Tip | Where heavy Stagger is needed, switch to Swordmancer for more Stagger: Swordmancer Heavy Armor, Swordmancer TAC Gauntlets, Swordmancer Flint and one Redeemer Seal; all-out runs short on charge can mix in loose charge pieces, but in most loops Eternal Xiranite's charge alone is enough. |
+| Tip | In an Electric team there is another option: max out Arts Intensity with Eternal Xiranite Armor, Eternal Xiranite Gloves T1 and two Hot Work Power Cartridge to get more from Corrosion. |
+| Reason | Her talent Messenger's Song gives extra Ultimate Gain Efficiency only to Guards, Casters and Supporters, not to Vanguards or Defenders; before Potential 3 its value is low and cannot replace a piece of charge gear. |
+| Reason | Chivalric Virtues works with her because her talent's healing is an extra effect added to her battle and combo skills, unlike the healing of Ardelia and Antal. |
+| Reason | How the charge is worked out: Ultimate Energy needed divided by the energy gained per loop; at Potential 0 her ultimate needs 90, each of her combo skills gives 10 and each battle skill by anyone in the team 6.5, and the operator's own base charge efficiency is then taken off. |
+| Tip | The Ultimate Gain Efficiency her gear and weapon need: in a loop of 4 battle skills, 150% with one of her combo skills and 95.7% with two; 111.8% and 71.5% with 5 battle skills; 83.7% and 52.6% with 6. |
+| Tip | Counting her talent's 7%: a 400-SP loop with one combo skill needs a charge weapon plus fully reforged gear (150.9%); a 400-SP loop with two combo skills needs only reforged charge gear, with the charge stats reforged three times; with 500 SP and one combo skill, the armor can be reforged one time fewer as long as the rest is fully reforged; 500 SP with two combo skills and 600 SP with one need Eternal Xiranite; 600 SP with two needs only two charge kits. |
 
 | Item | Gain ([让你爱上学习, 帝江攻略组](https://www.bilibili.com/video/BV1EAFzz9EFX/)) | Conditions |
 | --- | --- | --- |
@@ -62,6 +104,101 @@ sources:
 | Tip | In a Yvonne Cryo team that needs her ultimate every round, her signature weapon Delivery Guaranteed makes it much more comfortable; her ultimate needs only 90 energy and comes round quickly in a short rotation. |
 
 ## Teams and rotations
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ShFpz8EeE/) |
+| --- | --- |
+| Reason | For strength she belongs with operators who already use Nature Infliction, Yvonne for one: Yvonne's battle skill consumes Cryo or Nature Infliction to apply Solidification, gaining more Ultimate Energy the more stacks it consumes, and since she bursts with her ultimate she gets the full Arts Susceptibility. |
+| Reason | Her combo skill forcibly Lifts when the team causes an Arts Reaction and adds 1 Vulnerability stack, yet Vulnerability mainly serves physical teams, which have no use for her ultimate's Arts Susceptibility; and this single stack adds little to the Susceptibility. |
+| Reason | Where the Lift really pays off is Shatter: a Physical Status on a Solidified enemy uses up the Solidification and adds a hit of Physical DMG, so she pairs well with freezers such as Yvonne and Estella. |
+
+### Yvonne Cryo team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Yvonne](/operators/yvonne/) + [Xaihi](/operators/xaihi/) + [Gilberta](/operators/gilberta/) + [Alesh](/operators/alesh/) |
+| Note | the team that fits Gilberta best; Yvonne is the controlled operator and main damage dealer, the other three are supporters |
+| Rotation | against groups: Xaihi: Battle skill (before engaging, for free SP); Gilberta: Battle skill (after engaging, for Nature Infliction); Yvonne: Battle skill (Solidification); Yvonne: Final Strike (triggers every combo skill); Combo skill (every combo skill, for Shatter); Alesh: Ultimate (if the enemies are still alive); Yvonne: Battle skill → Final Strike (Solidification again); Combo skill (every combo skill); Yvonne: Ultimate (if they are still alive). Yvonne controlled |
+| Rotation | against a single target: Xaihi: Battle skill (before engaging; engage once SP has refilled to 2 bars); Gilberta: Battle skill (Nature Infliction); Yvonne: Battle skill (Solidification); Yvonne: Final Strike (triggers her own combo skill); Combo skill (every lit combo skill; Xaihi's adds Cryo Infliction again); Yvonne: Battle skill (Solidification again; it comes so soon that the combo skills are still cooling down and do not trigger); Xaihi: Battle skill; Yvonne: Final Strike (keep landing Final Strikes until Xaihi's combo skill triggers); Xaihi: Combo skill (stacks Cryo Infliction); Alesh: Ultimate (Cryo Infliction, 2 stacks on the enemy); Yvonne: Battle skill → Final Strike (triggers Yvonne's combo skill, building Ultimate Energy); Combo skill (every combo skill; Yvonne's Ultimate Energy is now about full); Yvonne: Ultimate; Gilberta: Ultimate (once Yvonne turns around; it also applies Nature Infliction, so the next loop need not open with her battle skill). use Yvonne's battle and combo skills often to charge her ultimate faster; Yvonne controlled |
+| Reason | How this team gets its Shatter: Yvonne's battle skill eats the Nature Infliction left by Gilberta's battle skill and freezes the enemy; Yvonne's Final Strike triggers her own combo skill first, then Gilberta's combo skill Lifts the frozen enemy into a Shatter, piling up Stagger. |
+| Reason | After the Shatter, Yvonne's combo skill freezes the enemy again, so the extra Stagger costs nothing in Solidification uptime during her ultimate; Yvonne's ultimate warms up for 2 s and then fires at full power for 5 s, and those 5 s are exactly covered by the 5 s of Gilberta's ultimate. |
+| Tip | Stanza of Memorials's effect does not stack with itself, so only one of Gilberta and Xaihi should carry it. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Yvonne | Artzy Tyrannical or Navigator or Wedge or Opus: The Living | MI Security or Aburrey's Legacy | MI Security (MI Security Overalls, MI Security Hands PPE, two MI Security Toolkit) for a large Critical DMG bonus; Aburrey's Legacy early on; Navigator and Wedge are about equal |
+| Xaihi | Detonation Unit or Dreams of the Starry Beach or Chivalric Virtues or Monaihe | Eternal Xiranite or Frontiers | Eternal Xiranite (Tide Fall Light Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Power Core) for a faster ultimate and full buff uptime; Frontiers (Frontiers Armor T3, Eternal Xiranite Gloves T1, two Frontiers Extra O2 Tube) for a stronger ultimate and a bigger buff each time; Catastrophe early on; Dreams of the Starry Beach and Chivalric Virtues are about equal |
+| Gilberta | Stanza of Memorials or Delivery Guaranteed or Chivalric Virtues | Eternal Xiranite or Catastrophe | Eternal Xiranite (Bonekrusha Poncho T1, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm) for pure support and a faster ultimate; Catastrophe (Catastrophe Heavy Armor T1, Eternal Xiranite Gloves T1, two Catastrophe Filter) to ease SP at the start of the first round; this loop needs 171.5% charge efficiency from her |
+| Alesh | Thermite Cutter or Fortmaker | Catastrophe | loose pieces: Tide Fall Light Armor, Eternal Xiranite Gloves, two Redeemer Seal, piling on Intellect for a stronger combo skill and a buff, with a faster ultimate; or Catastrophe (Catastrophe Heavy Armor T1, Eternal Xiranite Gloves, two Catastrophe Gauze Cartridge T1) to ease the SP needed to start |
+
+### Laevatain Heat team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Wulfgard](/operators/wulfgard/) + [Gilberta](/operators/gilberta/) or [Ardelia](/operators/ardelia/) + [Laevatain](/operators/laevatain/) + [Akekuri](/operators/akekuri/) |
+| Note | Laevatain is the controlled operator and main damage dealer; for daily progress or stages with many enemies |
+| Rotation | against groups: Gilberta: Battle skill (pulls enemies in while Laevatain uses basic attacks; Nature Infliction when it ends); Wulfgard: Combo skill (Combustion); Gilberta: Combo skill; Laevatain: Combo skill (1 Melting Flame stack); Akekuri: Battle skill (with the enemies pulled together, Heat Infliction on several at once); Laevatain: Basic attack → Final Strike (the Final Strike absorbs Heat Infliction into Melting Flame); Laevatain: Battle skill (the enhanced battle skill once 4 Melting Flame stacks are saved); Laevatain: Ultimate (as soon as it is ready). two passes at this pace about fill the ultimate; Laevatain controlled |
+| Tip | Against hard bosses, the choice between Gilberta and Ardelia depends on Laevatain's damage: if one loop finishes the enemy, take Gilberta for a higher short burst; if not, take Ardelia for steadier damage. In daily progress and stages with many enemies, Gilberta serves as a pulling add-on. |
+| Tip | For daily mobs, a well-built Laevatain clears them with her enhanced battle skill alone, so her ultimate need not be saved; SP refills out of combat, so she can cast the enhanced battle skill often and build Ultimate Energy along the way. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Wulfgard | Clannibal or Rational Farewell | Catastrophe | Catastrophe (Catastrophe Heavy Armor T1, LYNX Gloves, two Catastrophe Gauze Cartridge T1) oils the Heat team for a smoother start; at Potential 5, loose pieces instead: Tide Fall Light Armor, LYNX Gloves, two Redeemer Seal, refreshing the combo skill cooldown with the ultimate |
+| Gilberta | Stanza of Memorials or Delivery Guaranteed or OBJ Arts Identifier | Eternal Xiranite or Catastrophe | Eternal Xiranite (Eternal Xiranite Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm) for pure support and a faster ultimate; Catastrophe (Catastrophe Heavy Armor T1, Eternal Xiranite Gloves T1, two Catastrophe Filter) to ease SP at the start of the first round, and early on |
+| Ardelia | Dreams of the Starry Beach or Monaihe or Stanza of Memorials | Eternal Xiranite or LYNX | Eternal Xiranite (Tide Fall Light Armor, Eternal Xiranite Gloves, two Eternal Xiranite Power Core) for pure support and a faster ultimate; LYNX (LYNX Cuirass, Eternal Xiranite Gloves T1, two LYNX Aegis Injector) to stay alive under pressure; Catastrophe early on; Monaihe and Stanza of Memorials are about equal |
+| Laevatain | Forgeborn Scathe or Umbral Torch or White Night Nova or Fortmaker | Hot Work | top burst: Tide Fall Light Armor, Hot Work Gauntlets, two Hot Work Pyrometer; to keep Twilight going in daily content: Tide Fall Light Armor, Hot Work Gauntlets, two Redeemer Seal; Aburrey's Legacy early on; Umbral Torch and White Night Nova are about equal |
+| Akekuri | Thermite Cutter or OBJ Edge of Lightness | — | loose pieces: Tide Fall Light Armor, Eternal Xiranite Gloves T1, two Redeemer Seal, mainly support, casting her ultimate often to restore SP; Catastrophe early on |
+
+### Electric team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Avywenna](/operators/avywenna/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) + [Akekuri](/operators/akekuri/) or [Arclight](/operators/arclight/) |
+| Note | Avywenna is the main damage dealer, Gilberta and the fourth slot are free; Akekuri's Link further boosts Avywenna's lance-recall burst for more damage, while Arclight deals a little less but needs much less charge |
+| Rotation | with Akekuri in the fourth slot: Avywenna: Final Strike (Final Strikes throughout the early part); Perlica: Battle skill (Electric Infliction); Combo skill (whenever a combo skill lights up); Gilberta: Ultimate (once the enemy is Staggered, ultimates in this order); Avywenna: Ultimate; Akekuri: Ultimate (all buffs up); Avywenna: Battle skill (to finish) |
+| Reason | Avywenna's damage lands all at once when her battle skill recalls the lances she has built up, so Gilberta's high but brief Arts Susceptibility suits a burst main damage dealer like her. |
+| Reason | Spare Electric Infliction in an Electric team often turns straight into Corrosion when it meets the Nature Infliction of Gilberta's ultimate; resistance is a scarce multiplier, and level-4 Corrosion cuts it by up to 24, about 24% more final damage. |
+| Reason | Charge is no problem in an Electric team: Perlica's forced Electrification triggers Gilberta's combo skill again and again, and its forced Lift supplies the Stagger the team needs. |
+| Tip | The Electric team is a joy to play, but a 5-star main damage dealer's numbers cannot carry late-game damage, so it is mainly for early progress; players past that stage need not build it just for Gilberta. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Avywenna | JET or Cohesive Traction | Bonekrusha | Bonekrusha Poncho T1, Type 50 Yinglung Gloves T1, two Bonekrusha Figurine, for more battle skill burst; Aburrey's Legacy early on |
+| Perlica | Detonation Unit or Wild Wanderer or Monaihe | Pulser Labs or Catastrophe | Pulser Labs (Pulser Labs Disruptor Suit, Æthertech Gloves, two Pulser Labs Calibrator) piles on Arts Intensity to get the most from her combo skill's Electrification; Catastrophe (Pulser Labs Disruptor Suit, Catastrophe Gloves, two Catastrophe Filter) eases the SP the Electric team needs to start; Catastrophe or Aburrey's Legacy early on; Wild Wanderer and Monaihe are about equal |
+| Gilberta | Stanza of Memorials or Delivery Guaranteed or Monaihe | Eternal Xiranite | four Eternal Xiranite pieces (Eternal Xiranite Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm) for pure support and a faster ultimate; or Eternal Xiranite Armor, Eternal Xiranite Gloves T1 and two Hot Work Power Cartridge to pile on Arts Intensity for more Corrosion; Catastrophe early on against groups |
+| Akekuri | Thermite Cutter or OBJ Edge of Lightness | — | loose pieces: Tide Fall Light Armor, Eternal Xiranite Gloves T1, two Redeemer Seal, mainly support, casting her ultimate often to restore SP; Catastrophe early on |
+
+### Last Rite Cryo team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) + [Gilberta](/operators/gilberta/) + [Estella](/operators/estella/) |
+| Note | Last Rite is the controlled operator and main damage dealer; Xaihi and Estella make clearing mobs even easier |
+| Rotation | daily mob clearing: Xaihi: Battle skill (before engaging, for free SP); Last Rite: Battle skill (before engaging, for free SP); Gilberta: Battle skill (to open, Nature Infliction); Last Rite: Basic attack → Final Strike (Cryo Infliction, causing Solidification); Estella: Combo skill (for Shatter); Last Rite: Battle skill (keep the battle skill up and land 2 Final Strikes); Estella: Battle skill (the 3rd Cryo Infliction stack; or one more Final Strike from Last Rite); Last Rite: Combo skill (triggered by 3 Cryo Infliction stacks, to finish). Last Rite controlled |
+| Reason | Last Rite is weak at clearing mobs on her own, but once Gilberta pulls them together, her battle skill's follow-ups and small-area damage handle most daily clears, so Gilberta's job here is again mainly pulling. |
+| Tip | This slows Last Rite's damage rhythm; in return, clearing small enemies with Estella's Shatter later on is comfortable. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Last Rite | Khravengger or Sundered Prince or Seeker of Dark Lung | Tide Surge | Tide Fall Light Armor, Tide Surge Gauntlets, two Hanging River O2 Tube; Aburrey's Legacy early on |
+| Xaihi | Detonation Unit or Dreams of the Starry Beach or Chivalric Virtues or Monaihe | Eternal Xiranite or Frontiers | Eternal Xiranite (Tide Fall Light Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Power Core) for a faster ultimate and full buff uptime; Frontiers (Frontiers Armor T3, Eternal Xiranite Gloves T1, two Frontiers Extra O2 Tube) for a stronger ultimate and a bigger buff each time; Catastrophe early on; Dreams of the Starry Beach and Chivalric Virtues are about equal |
+| Gilberta | Stanza of Memorials or Delivery Guaranteed or Chivalric Virtues | Eternal Xiranite or Catastrophe | Eternal Xiranite (Bonekrusha Poncho T1, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm) for pure support and a faster ultimate; Catastrophe (Catastrophe Heavy Armor T1, Eternal Xiranite Gloves T1, two Catastrophe Filter) to ease SP at the start of the first round; Catastrophe early on |
+| Estella | OBJ Razorhorn | Eternal Xiranite or Type 50 Yinglung | Eternal Xiranite (Tide Fall Light Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm) gives the team some buff and 2 ultimates per loop; Type 50 Yinglung (Type 50 Yinglung Light Armor, Swordmancer TAC Gloves, two Type 50 Yinglung Radar) maximises her own damage, for playing her as a Shatter team's main damage dealer; Catastrophe or Aburrey's Legacy early on |
+
+### Physical Shatter team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Estella](/operators/estella/) + [Gilberta](/operators/gilberta/) + [Endministrator](/operators/endministrator/) or [Pogranichnik](/operators/pogranichnik/) + [Chen Qianyu](/operators/chen-qianyu/) |
+| Note | Estella and Gilberta form a small Shatter loop, and Chen Qianyu with Endministrator or Pogranichnik use up the extra Vulnerability stacks |
+| Rotation | with Endministrator: Gilberta: Battle skill (pulls enemies in, Nature Infliction when it ends); Estella: Battle skill (Cryo Infliction, Solidification); Estella: Combo skill (Lift, for Shatter); Gilberta: Combo skill (Lift); Endministrator: Combo skill (more Lift, stacking Vulnerability); Chen Qianyu: Combo skill (the enemy now has 3 Vulnerability stacks); Endministrator: Battle skill (Crush to finish the enemy). keep Lifting until Vulnerability reaches 3 stacks, then finish with Endministrator's or Pogranichnik's battle skill; Endministrator controlled |
+| Reason | A pure physical team is not a good place for Gilberta, who does little there besides pulling; a Physical Shatter team of one Cryo and two physical operators instead makes everyday group fights great fun. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Estella | OBJ Razorhorn | Eternal Xiranite or Type 50 Yinglung | Eternal Xiranite (Tide Fall Light Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm) gives the team some buff and 2 ultimates per loop; Type 50 Yinglung (Type 50 Yinglung Light Armor, Swordmancer TAC Gloves, two Type 50 Yinglung Radar) maximises her own damage, for playing her as a Shatter team's main damage dealer; Catastrophe or Aburrey's Legacy early on |
+| Gilberta | Stanza of Memorials or Delivery Guaranteed or Chivalric Virtues | Eternal Xiranite or Catastrophe | Eternal Xiranite (Eternal Xiranite Armor, Eternal Xiranite Gloves T1, two Eternal Xiranite Auxiliary Arm) for pure support and a faster ultimate; Catastrophe (Catastrophe Heavy Armor T1, Eternal Xiranite Gloves T1, two Catastrophe Filter) to ease SP at the start of the first round, and early on |
+| Endministrator | Grand Vision or Rapid Ascent or Eminent Repute or Sundering Steel | Swordmancer | Swordmancer Heavy Armor, Swordmancer TAC Gauntlets, two Swordmancer Flint, for more burst while the enemy is Staggered; Aburrey's Legacy early on; Eminent Repute and Sundering Steel are about equal |
+| Chen Qianyu | Sundering Steel or Rapid Ascent or Aspirant or Grand Vision | Swordmancer | Swordmancer Heavy Armor, Swordmancer TAC Gloves or Swordmancer TAC Gauntlets, two Swordmancer Flint; Aburrey's Legacy early on; Sundering Steel and Rapid Ascent are about equal |
 
 |  | [让你爱上学习, 帝江攻略组](https://www.bilibili.com/video/BV1EAFzz9EFX/) |
 | --- | --- |
@@ -115,6 +252,12 @@ sources:
 | Gilberta | — | Hot Work | Eternal Xiranite armor, Hot Work gloves (Type I) and two Hot Work kits; with Detonation Unit as her weapon, Stagger builds even faster |
 
 ## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ShFpz8EeE/) |
+| --- | --- |
+| Tip | Against groups she takes little thought: her battle skill opens by pulling enemies in, her combo skill goes whenever it lights up, and her ultimate is held for the moment the main damage dealer bursts. |
+| Tip | Her Arts Susceptibility has the highest value but lasts only 5 s, so the charge is worked out when the team is built, making sure her ultimate is ready before every burst; that is the key to using her well. |
+| Tip | Large enemies are hard for her battle skill to hold, and if they move about they easily leave the range so the Infliction misses; but such fights usually have no small enemies around, so her battle skill is rarely needed there anyway. |
 
 |  | [让你爱上学习, 帝江攻略组](https://www.bilibili.com/video/BV1EAFzz9EFX/) |
 | --- | --- |

@@ -5,14 +5,18 @@ aliases:
   - "小刻攻略"
   - "ケーちゃん攻略"
   - "케르 공략"
-appliesTo: "Version 1.7, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-11-25; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.7, CN server; 3 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01)"
+lastVerified: 2026-12-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1jL1TzLEyt/
   - title: "小刻：飞刻时代，沸腾期待！干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1Lb1wzcEv2/
   - title: "小刻：飛刻時代，沸騰期待！幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-11-28)"
     url: https://www.youtube.com/watch?v=KWq_Oa9BSZE
+  - title: "【终末地】小刻首日攻略 提弗洛斯队全新搭档 回技增伤治疗三合一 队伍解析+养成推荐 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV1GXyBz4Ezv/
 ---
 
 ## Pulls and potentials
@@ -33,7 +37,25 @@ sources:
 | Potential 4 ("Bonkie I Made") | decent: the ultimate needs only 127.5 energy, the same as four more combo skills; but Kay's teams have no strict timing needs, so a slower ultimate is fine | marked faster cycling |
 | Potential 5 ("Kwikker Smash") | not bad: the combo skill gives 15.6 SP instead of 12, and the shorter cooldown is fine; but it means little for the Typhoeus rotation | the base 6 s cooldown with Frontiers already lines up perfectly with each Typhoeus burst, and one second less does not change that; marked faster cycling |
 
+| Advice ([叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1GXyBz4Ezv/)) |
+| --- |
+| Kay is a Nature Vanguard with three strengths: her battle skill with her talent raises the team's Arts DMG, her combo skill restores SP, and her ultimate is kept for when teammates need healing. |
+| The Typhoeus Nature team is a good home for Kay: Typhoeus needs Signs, and Kay's combo skill forces Nature Bursts that supply them, which steadies her damage rhythm. |
+| Measured by the Typhoeus Nature team's total damage, the clear gain among Kay's potentials comes mainly from Potential 1; the rest mostly add to her own damage. |
+
+| Item | Gain (叫我棉被, 终末协约攻略组) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Wildness Ignited) | a 4% gain; she enters combat with 1 Hot Edgy Naives stack, and her talent's damage bonus for Typhoeus rises from 9% to 21% | by total damage of the Typhoeus Nature team; the figures are estimates from a simple rotation |
+| Potential 2 (Expert Roamer) | mainly raises Kay's own damage: more Strength and Nature DMG | — |
+| Potential 3 (Picnic Prep) | mainly raises Kay's own damage: a higher extra battle skill multiplier from Hot Edgy Naives and a higher ultimate multiplier | — |
+| Potential 4 ("Bonkie I Made") | mainly eases Ultimate charging | — |
+| Potential 5 ("Kwikker Smash") | a shorter combo skill cooldown, with higher damage multiplier and SP recovery | — |
+
 ## Level and skills
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
+| --- | --- |
+| Tip | Skill order: "Really Kwik Smash" (Mastery 3) > "Really Sweet Combi-Bonker!" > "Really Heavy Bash" > Wild Wacky-Whack. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1Lb1wzcEv2/) |
 | --- | --- |
@@ -44,7 +66,17 @@ sources:
 | Tip | "Really Sweet Combi-Bonker!" and "Really Heavy Bash" rank about the same, but the ultimate is the better one to take to Mastery 3: 27 SP restored at level 9, 30 at Mastery 3. |
 | Tip | "Really Heavy Bash" has a high multiplier, but Kay deals little damage overall, so level 9 is enough; Wild Wacky-Whack at level 9 too. |
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1GXyBz4Ezv/) |
+| --- | --- |
+| Tip | With resources to spare, "Really Heavy Bash" can be levelled as you see fit. |
+
 ## Weapons and gear
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
+| --- | --- |
+| Tip | Recommended weapons: Sweet Deal and Raid Comet. |
+| Tip | Gear: Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Redeemer Seal, for a shorter combo skill cooldown and more damage for the whole team; forge Strength, Agility and Ultimate charge efficiency. |
+| Tip | For Kay's kit, Rift Trekker Silver Blade and Redeemer Seal both work. |
 
 | Item | Gain ([让你爱上学习](https://www.bilibili.com/video/BV1Lb1wzcEv2/)) | Conditions |
 | --- | --- | --- |
@@ -66,7 +98,61 @@ sources:
 | Tip | In version 1.7 only Hot Work gives a Strength/Agility build, with fairly high Arts Intensity; that does nothing for her Nature Burst damage and is basically only for Corrosion: with Arcane, leave Corrosion to her, and without Arcane, Kay can stand in, so Hot Work is the backup. |
 | Tip | Players short on Arsenal Tickets can go straight to the pass weapon; at low potential the signature and pass weapons each have their edge, and the pass weapon's support value is close to nil whatever its potential. |
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1GXyBz4Ezv/) |
+| --- | --- |
+| Reason | Sweet Deal ranks first for the ATK and Arts DMG it adds to the whole team; the pass weapon Raid Comet ranks second, with similar damage for Kay herself but a smaller buff for her teammates. |
+| Tip | Gear aims at Kay's charge efficiency: three Frontiers pieces (Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA) plus the loose charge piece Rift Trekker Silver Blade, while the set also gives the whole team 16% more damage. |
+
 ## Teams and rotations
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
+| --- | --- |
+| Tip | With no other choice, Fluorite also works. |
+
+### Typhoeus Nature team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) |
+| Note | Arcane in the Intellect form. Single-target burst falls to Typhoeus and group clearing mainly to Arcane, who also shares some single-target work; Kay brings SP and an Arts DMG bonus and helps Typhoeus fill her Signs faster; Liino covers the ATK buff, Nature Amp and survival; with Gilberta in that slot, Arts Susceptibility magnifies Typhoeus's burst instead |
+| Rotation | a simple flow with nothing to memorise: Liino: Battle skill (at the start); Typhoeus: Battle skill (1 SP bar each round, entering Hovering); Arcane: Combo skill → Battle skill (1 SP bar; cast the battle skill for burst once the combo skill has put Nature Susceptibility and Imprisonment on the enemy); Kay: Battle skill (the last SP bar; recovers her Weapons and applies Combustion to charge Liino); Kay: Ultimate (any time); Arcane: Ultimate; Liino: Ultimate; Arcane: Ultimate (the second-stage ultimate); Typhoeus: Ultimate. control Typhoeus and keep up basic attacks when there is nothing else to do; apart from Arcane's, cast combo skills as soon as they light up |
+| Tip | Keep Kay's battle skill and Arcane's ultimate apart: that gives one more Corrosion and one more trigger of Liino's combo skill. |
+| Reason | While Typhoeus sits out gathering Signs, Kay and Arcane carry the damage, and once the Signs are in the team switches back to Kay with Typhoeus; splitting the work like this is possible because Kay returns enough SP for both sides. |
+| Tip | To simplify further: cast Typhoeus's combo skill when it is ready, then her battle skill; do the same with Arcane, combo skill first, then battle skill. |
+| Tip | Without Arcane, the Typhoeus team can consider Purrchena. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Typhoeus | Umbra of Frigid Eventide or Suffering's End | Deep Rampart | for Arts DMG and Arts Intensity: at low potential Deep Rampart Armor, Rift Trekker HVY Gauntlets and two Deep Rampart Comms, forging Agility, Arts Intensity and Heat and Nature DMG; at high potential Deep Rampart Armor, Deep Rampart Gauntlets, Deep Rampart Comms and LYNX Slab, forging Agility, Arts Intensity and Main Attribute; skills: battle skill (Mastery 3) > combo skill (Mastery 3) > ultimate > basic attack |
+| Arcane | Type 42: Solemn Phalanx or Junction Point | Tide Surge | for skill and Arts DMG: Hot Work Exo-Rig, Deepsink Gloves and two Turbid Cutting Torch T1, forging Intellect and DMG bonus; for a higher ceiling: Tide Fall Light Armor T1, Deepsink Gloves, Turbid Cutting Torch T1 and LYNX Slab, forging Intellect, DMG bonus and Main Attribute; skills: combo skill (Mastery 3) > ultimate > battle skill = basic attack |
+| Kay | Sweet Deal or Raid Comet | Frontiers |  |
+| Liino | Bedazzling Night Debut or Golden Age | Eternal Xiranite | to raise teammates' damage, with the slab adding Main Attribute: Eternal Xiranite Light Armor, Eternal Xiranite Hands, Eternal Xiranite Auxiliary Arm and LYNX Slab, forging Will, Agility, Ultimate charge efficiency and Main Attribute; skills: combo skill (Mastery 3) > ultimate (Mastery 3) > battle skill (Mastery 3) |
+| Gilberta | Delivery Guaranteed or Junction Point | Eternal Xiranite | weapons with as much charge as possible; to raise teammates' damage and pile on charge efficiency: Eternal Xiranite Light Armor, Eternal Xiranite Wraps, Eternal Xiranite Power Core and Redeemer Seal, forging Will, Agility and Ultimate charge efficiency; skills: ultimate at Mastery 1 |
+
+### Intellect Arcane Nature team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) |
+| Note | Arcane in the Intellect form carries the damage; Argent Flow's combo skill takes up the Nature Infliction and turns it into Electrification; Gilberta gives a short, high Susceptibility buff; Kay supplies SP |
+| Rotation | a simple flow with nothing to memorise: Arcane: Battle skill (SP spent on damage); Kay: Battle skill (applies Combustion, triggering Gilberta's combo skill); Gilberta: Combo skill; Argent Flow: Combo skill (takes up the Nature Infliction and applies Electrification, buffing Arcane and stacking Sunderization for himself); Arcane: Ultimate (once Ultimate Energy is full, in this order); Gilberta: Ultimate (can go out whenever it is ready); Kay: Ultimate; Argent Flow: Ultimate. control Arcane, keep up basic attacks when there is nothing else to do, and cast combo skills as soon as they light up; apart from Arcane and Kay, the team spends almost no SP |
+| Reason | In one line: press Arcane's battle skill whenever it is available. The idea behind it: get Imprisonment and Nature Susceptibility onto the enemy, detonate early with Arcane's battle skill for Explosion DMG, then keep adding Nature Infliction to set off Nature Bursts. |
+| Tip | Cast Arcane's battle skill a little later, when about a quarter of the Imprisonment remains, and Kay's combo skill triggers more reliably. |
+| Tip | Without Argent Flow, consider Perlica. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Arcane | Type 42: Solemn Phalanx or Junction Point | Tide Surge | the same as in the Typhoeus Nature team |
+| Kay | Sweet Deal or Raid Comet | Frontiers |  |
+| Argent Flow | Lunar Calling or Complexed Industry | Pulser Labs | to pile on Arts Intensity: Pulser Labs Light Armor, Pulser Labs Light Gauntlets, Pulser Labs Armor Slab and LYNX Slab, forging Will, Arts Intensity, Cryo and Electric DMG, and Main Attribute; skills: battle skill (Mastery 3) > ultimate (Mastery 3) = combo skill (Mastery 3) > basic attack |
+| Gilberta | Delivery Guaranteed or Junction Point | Eternal Xiranite | the same as in the Typhoeus Nature team |
+
+### Typhoeus Nature team (without Arcane)
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) |
+| Note | Argent Flow as sub-DPS; everyone's weapons and gear are the same as in the other two teams |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1Lb1wzcEv2/) |
 | --- | --- |
@@ -133,7 +219,34 @@ sources:
 | Tangtang | Brigand's Calling | Qingbo or Bonekrusha | little difference between them; without Tangtang, only Fluorite remains |
 | Xaihi | Chivalric Virtues or Detonation Unit | Eternal Xiranite | few gear constraints, so carry some charge; his Amp dilutes Si's, so high Intellect is not worth chasing |
 
+### Typhoeus Nature team
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1GXyBz4Ezv/) |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) or [Fluorite](/operators/fluorite/) + [Kay](/operators/kay/) + [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) |
+| Note | Arcane in the Intellect form clears groups, with Purrchena or Fluorite in her place if you lack her; Typhoeus handles bosses; Liino gives damage buffs and healing, or Xaihi without her; Kay supplies SP |
+| Rotation | the basic play: Liino: Battle skill (at the start); Typhoeus: Battle skill (she starts with 4 Hunting Arrows); Arcane: Battle skill → Combo skill → Battle skill (repeat after Typhoeus lands); Kay: Battle skill (to recover her Weapons after 3 combo skills); Typhoeus: Combo skill → Battle skill (once 8 Signs are gathered and the combo skill lights up); Arcane: Ultimate (once Ultimate Energy is full, in this order); Liino: Ultimate; Kay: Ultimate. control Typhoeus and keep up basic attacks, casting everyone's combo skills as soon as they are ready; SP goes to Kay, Typhoeus and Arcane, with Kay's used mainly to recover her Weapons; Typhoeus can cast her battle skill for damage whenever she has arrows |
+
+### Intellect Arcane team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Si](/operators/si/) + [Xaihi](/operators/xaihi/) or [Tangtang](/operators/tangtang/) |
+| Note | Arcane in the Intellect form |
+| Reason | An Intellect Arcane team can consider Kay too, for a combo skill with an easy trigger that serves as a source of SP. |
+
+### Typhoeus Nature team (pinned chart)
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) or [Fluorite](/operators/fluorite/) + [Gilberta](/operators/gilberta/) |
+| Note | the pinned chart has Gilberta in the fourth slot, while the video has Liino or Xaihi; control Typhoeus on basic attacks, with SP mainly for Kay, Typhoeus and Arcane |
+
 ## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
+| --- | --- |
+| Tip | A rotation is really a decision about who gets SP: remember where the 2 opening bars and every later bar go, and there is nothing to memorise. This is a simple, easy flow rather than the best rotation; it loses some damage, but is more than enough for the difficulty of version 1.7. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1Lb1wzcEv2/) |
 | --- | --- |
@@ -145,3 +258,7 @@ sources:
 | Tip | "Really Sweet Combi-Bonker!" has a very long start-up, a full two seconds of swinging during which neither battle skill nor combo skill can be used, so avoid it when combo skill timing is tight; it does have very high poise then and is hardly ever interrupted. |
 | Reason | For Kay, who is a poor fit for healing injectors, Agility or Secondary Attribute does pay off in healing: not counting healing-received bonuses, with a normal build one Picnic Snack heals about 1,000 HP, and close to 1,300 with Beacon of Duty and a Secondary Attribute kit; three snacks restore most of an operator's HP and give 30 extra SP, speeding up the loop normally and saving lives in a pinch. |
 | Tip | Avoid playing Kay as the controlled operator: she uses so many combo skills that, while controlled, her Final Strike chain comes very slowly. |
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1GXyBz4Ezv/) |
+| --- | --- |
+| Tip | Kay's Weapons must be recovered once thrown: all 3 are out after 3 combo skills, and no combo skill can go out until they are back; her battle skill does most of the recovering, though the controlled operator can also walk over and pick them up. |
