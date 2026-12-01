@@ -9,6 +9,9 @@ python3 -I pipeline/build_pages.py     # operator pages (en, zh-tw, ja, ko) from
 python3 -I pipeline/build_lists.py     # names, weapons, dijiang, recipes, enemies from records/
 python3 -I pipeline/build_story.py     # operator file pages from records/story/
 python3 -I pipeline/build_community.py [--check <claims.json>]   # community/ (en, zh-tw, ja, ko) from records/community/; --check validates one claims file, writes nothing
+pnpm scout watch   # new guides in the places of records/community/watch.json, not yet a source or declined (../COMMUNITY.md, Unattended runs)
+pnpm scout seen <id> --published <date> --reason "<why>"   # record a declined candidate in records/community/seen.json
+pnpm scout hold <id> --published <date> --reason "<what it waits on>"   # one waiting on a decision or a script change; `release <id>` lists it again
 pnpm scout search 终末地 弭弗 攻略 --since 2026-11-25   # newest guide videos on Bilibili; * = already a source
 pnpm scout read <BV id> [--out DIR]   # a guide's description, tags, pinned comment with its pictures, the creator's replies (BILIBILI_COOKIES = cookie file); nothing it writes is committed
 python3 -I pipeline/gametext.py        # the game's descriptions and official introductions -> records/gametext/, gear-sets.json effects
