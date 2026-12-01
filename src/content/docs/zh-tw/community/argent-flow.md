@@ -197,8 +197,8 @@ sources:
 
 |  | 叫我棉被、終末協約攻略組 |
 | --- | --- |
-| 成員 | [明河](/zh-tw/operators/argent-flow/) + [陳千語](/zh-tw/operators/chen-qianyu/) + [黎風](/zh-tw/operators/lifeng/) + [弭弗](/zh-tw/operators/mi-fu/)或[管理員](/zh-tw/operators/endministrator/) |
-| 備註 | 增益由明河、黎風負責（易傷、脆弱）；陳千語兼顧副C輸出並白送破防層數；主要傷害交給弭弗或管理員的猛擊 |
+| 成員 | [黎風](/zh-tw/operators/lifeng/) + [明河](/zh-tw/operators/argent-flow/) + [陳千語](/zh-tw/operators/chen-qianyu/) + [弭弗](/zh-tw/operators/mi-fu/)或[管理員](/zh-tw/operators/endministrator/) |
+| 備註 | 黎風在 1 號位；增益由明河、黎風負責（易傷、脆弱）；陳千語兼顧副C輸出並白送破防層數；主要傷害交給弭弗或管理員的猛擊 |
 | 出招順序 | 基本打法：黎風：戰技（開局先放）；明河：連攜技；明河：戰技（強化戰技；破防疊到 3 層）；弭弗：戰技第 2 段 → 戰技第 3 段；終結技（終結技充滿後四人連著開）。全程操作弭弗普攻，連攜技一亮就用；技力集中給黎風、明河、弭弗轉循環 |
 | 技巧 | 物理隊中明河的連攜技要靠隊友先上破防來觸發；接著放出強化戰技，敵人就帶上 2 層破防與 2 級導電。 |
 | 理由 | 明河的導電因天賦對所有傷害類型都生效，所以物理隊同樣受益；破防最後交給物理主C的猛擊消耗。 |

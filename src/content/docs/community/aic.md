@@ -45,6 +45,7 @@ sources:
 | Tip | Only the Electric Mining Rig Mk II can mine Ferrium Ore, so leave the other two ores to the Electric Mining Rig, which draws less power; the Portable Originium Rig is mainly a crafting material for those two rigs and a stopgap early on, since its ore has to be collected by hand every time. |
 | Tip | The Thermal Bank (a second-tier technology), the Electric Pylon and the Relay Tower are the power technologies to unlock first early on; the other power technologies can come later. |
 | Reason | To let mining rigs run on their own, pair them with Electric Pylons and Relay Towers; outside the base, power travels by Relay Tower, whose line reaches 80 m, while Electric Pylons can stand at most 30 m apart. |
+| Tip | Place Thermal Banks inside the base and feed fuel into them. |
 | Tip | Fuel Thermal Banks with Originium Ore early on, and switch to batteries later once you can afford it. |
 | Reason | Plan the wiring routes before laying them: a whole map has a single grid, and a facility built anywhere draws on the same power limit. |
 | Tip | Finish the whole column of nine material-processing technologies in the tree, because every kind of material and item is made with those facilities. |
@@ -56,11 +57,13 @@ sources:
 | Tip | If Elastic Goods have no good buying price today, wait a day: the daily purchase allowance accumulates until it reaches its cap. |
 | Tip | In the early game the base needs Stock Bills everywhere, so do not sit on goods; sell at once whenever goods yield more than 4,000. |
 | Tip | Raise the Recycling Station to level 3 early, and to level 4 later once Stock Bills are plentiful. |
+| Reason | Depot Node crates come in three levels: level 1 can be delivered as usual, level 2 loses integrity whenever you take damage, and level 3 also loses it with every jump. |
 | Tip | For Depot Node deliveries of level 2 and 3 crates, build a complete Zipline Pylon route straight to the destination first: teleporting costs integrity, while Zipline Pylons cost none. |
 | Tip | Build the plantations as soon as they unlock to stop combing the open world: several medicine ingredients come only from plantation harvests or from gathering in the field. |
 | Tip | Grow Umbraline in Valley IV (harvested every hour) and Redjade Ginseng in Wuling (harvested every 12 hours). |
 | Reason | In Wuling, making advanced consumables brings a more tangible damage gain than making top-tier healing medicine. |
 | Tip | In Wuling, players willing to put in the time can rotate crops: grow Thorny Yazhen by day and harvest it every hour, then replant every plot with Redjade Ginseng before bed. |
+| Tip | Once Seed-Picking Units and Planting Units are linked in a loop, putting seeds in the Seed-Picking Unit in the middle, or plants in the loop's first Planting Unit, produces plants without end. |
 | Tip | To save Depot Unloader space, supply Sandleaf straight from the planting line instead of drawing it from the depot. |
 | Tip | This blueprint cannot use up all its Sandleaf Powder (one Sandleaf yields three); to use every bit, feed Sandleaf Powder directly into a Grinding Unit or pass the surplus to another line. |
 | Tip | Batteries are both a key power source for the base and a well-paid product, so make them first. |

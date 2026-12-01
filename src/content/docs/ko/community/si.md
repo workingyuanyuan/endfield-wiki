@@ -244,8 +244,8 @@ sources:
 
 |  | 叫我棉被, 终末协约攻略组 |
 | --- | --- |
-| 멤버 | [사](/ko/operators/si/) + [라스트 라이트](/ko/operators/last-rite/) + [결](/ko/operators/arcane/) + [탕탕](/ko/operators/tangtang/) |
-| 비고 | 사를 1번 슬롯에 두고 의지 형태 결과 탕탕을 함께 쓴다 |
+| 멤버 | [사](/ko/operators/si/) + [라스트 라이트](/ko/operators/last-rite/) + [결](/ko/operators/arcane/) |
+| 비고 | 사를 1번 슬롯에 두고 의지 형태 결과 함께 쓴다 |
 
 ### 사 메인 딜러 파티
 

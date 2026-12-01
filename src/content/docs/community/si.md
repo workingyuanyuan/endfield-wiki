@@ -244,8 +244,8 @@ sources:
 
 |  | 叫我棉被, 终末协约攻略组 |
 | --- | --- |
-| Members | [Si](/operators/si/) + [Last Rite](/operators/last-rite/) + [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) |
-| Note | Si in Team Position 01, with Arcane in the Will form and Tangtang |
+| Members | [Si](/operators/si/) + [Last Rite](/operators/last-rite/) + [Arcane](/operators/arcane/) |
+| Note | Si in Team Position 01, with Arcane in the Will form |
 
 ### Si main DPS team
 

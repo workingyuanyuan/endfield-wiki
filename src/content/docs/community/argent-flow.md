@@ -197,8 +197,8 @@ sources:
 
 |  | 叫我棉被, 终末协约攻略组 |
 | --- | --- |
-| Members | [Argent Flow](/operators/argent-flow/) + [Chen Qianyu](/operators/chen-qianyu/) + [Lifeng](/operators/lifeng/) + [Mi Fu](/operators/mi-fu/) or [Endministrator](/operators/endministrator/) |
-| Note | Argent Flow and Lifeng handle the buffs (DMG Taken and Susceptibility); Chen Qianyu doubles as sub-DPS and adds Vulnerability stacks at no cost; the main damage is Mi Fu's or Endministrator's Crush |
+| Members | [Lifeng](/operators/lifeng/) + [Argent Flow](/operators/argent-flow/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mi Fu](/operators/mi-fu/) or [Endministrator](/operators/endministrator/) |
+| Note | Lifeng in Team Position 01; Argent Flow and Lifeng handle the buffs (DMG Taken and Susceptibility); Chen Qianyu doubles as sub-DPS and adds Vulnerability stacks at no cost; the main damage is Mi Fu's or Endministrator's Crush |
 | Rotation | basic play: Lifeng: Battle skill (first, at the start); Argent Flow: Combo skill; Argent Flow: Battle skill (the enhanced battle skill; Vulnerability up to 3 stacks); Mi Fu: Battle skill move 2 → Battle skill move 3; Ultimate (once the ultimates are full, all four in a row). stay on Mi Fu with basic attacks and fire each combo skill as it lights up; SP is pooled on Lifeng, Argent Flow and Mi Fu to turn the loop |
 | Tip | In a Physical team, a teammate's Vulnerability triggers Argent Flow's combo skill; then cast his enhanced battle skill, and the enemy carries 2 Vulnerability stacks and level-2 Electrification. |
 | Reason | Thanks to his talent, Argent Flow's Electrification raises damage taken of every type, so Physical teams benefit as well; the Vulnerability is then left for the Physical main DPS's Crush to consume. |

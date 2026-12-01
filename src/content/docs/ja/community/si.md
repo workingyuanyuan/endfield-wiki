@@ -244,8 +244,8 @@ sources:
 
 |  | 叫我棉被、终末协约攻略组 |
 | --- | --- |
-| メンバー | [スー](/ja/operators/si/) + [ラストライト](/ja/operators/last-rite/) + [オクギ](/ja/operators/arcane/) + [タンタン](/ja/operators/tangtang/) |
-| 注記 | スーを01位置に置き、意志形態のオクギとタンタンを組み合わせる |
+| メンバー | [スー](/ja/operators/si/) + [ラストライト](/ja/operators/last-rite/) + [オクギ](/ja/operators/arcane/) |
+| 注記 | スーを01位置に置き、意志形態のオクギを組み合わせる |
 
 ### スーメインアタッカーチーム
 

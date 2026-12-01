@@ -91,6 +91,7 @@ sources:
 | Tip | Gather every blue and green gatherable you meet early on, especially those that make key tactical items and consumables. |
 | Tip | Never make blue items when the line can make purple ones; power each ore source as soon as it unlocks; before going to sleep, switch to the best-output base blueprint for your progress. |
 | Tip | Always carry Industrial Explosives, tactical items and damage-boosting consumables. |
+| Tip | In Wuling, also carry a bottle filled with Liquid Xiranite; storing everything with one tap puts it in the depot, so take it back out. |
 | Tip | Temporary Energy Alluvium sites do not appear on the map, so clear one whenever you run into it, or mark the spot on the map if you have no time. |
 | Tip | A dodge breaks off a basic attack chain without losing it: move a short way after the dodge and your next swing continues the chain; repeat while stamina lasts to keep your Final Strike ready and fight while evading in hard groups of enemies. |
 | Tip | Against a boss, swing the first hits of the basic attack chain in the last 1–2 seconds of its invulnerability or from beyond a certain distance from it, so your first contact is a Final Strike, and combine it with other operators' combo skills for a fast start. |

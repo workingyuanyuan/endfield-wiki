@@ -28686,6 +28686,18 @@
    "source": "mianbei-beginner",
    "kind": "tip",
    "topic": "play",
+   "at": 1638,
+   "text": {
+    "zh-tw": "在武陵另外帶上裝了液化息壤的瓶子；一鍵存放會把它收進倉庫，記得再取出來。",
+    "en": "In Wuling, also carry a bottle filled with Liquid Xiranite; storing everything with one tap puts it in the depot, so take it back out.",
+    "ja": "武陵では液化息壌を入れたボトルも持っていく。一括収納すると倉庫に入ってしまうので、取り出しておく。",
+    "ko": "무릉에서는 액체 식양을 담은 병도 따로 챙긴다. 일괄 보관하면 창고로 들어가니 다시 꺼내 둔다."
+   }
+  },
+  {
+   "source": "mianbei-beginner",
+   "kind": "tip",
+   "topic": "play",
    "at": 1640,
    "text": {
     "zh-tw": "暫存能量淤積點不會顯示在地圖上，碰到就順手打掉；來不及打就先在地圖上做記號。",
@@ -28764,6 +28776,18 @@
     "en": "To let mining rigs run on their own, pair them with Electric Pylons and Relay Towers; outside the base, power travels by Relay Tower, whose line reaches 80 m, while Electric Pylons can stand at most 30 m apart.",
     "ja": "採鉱機を自動で動かすには、そばに送電スタンドと中継タワーを組み合わせる。基地の外では中継タワーで送電する。その線は80 m届くが、送電スタンド同士は最大30 mしか離せないからだ。",
     "ko": "채굴기를 자동으로 돌리려면 옆에 전력 공급기와 중계기를 함께 둔다. 기지 밖에서는 중계기로 전력을 보내는데, 그 선은 80m까지 닿지만 전력 공급기끼리는 최대 30m까지만 떨어질 수 있기 때문이다."
+   }
+  },
+  {
+   "source": "mianbei-aic-basics",
+   "kind": "tip",
+   "topic": "aic",
+   "at": 199,
+   "text": {
+    "zh-tw": "熱能池擺在基地範圍內，把燃料接進去即可。",
+    "en": "Place Thermal Banks inside the base and feed fuel into them.",
+    "ja": "発電機は基地の範囲内に置き、燃料を送り込めばよい。",
+    "ko": "열에너지 뱅크는 기지 범위 안에 두고 연료를 넣어 주면 된다."
    }
   },
   {
@@ -28900,6 +28924,18 @@
   },
   {
    "source": "mianbei-aic-basics",
+   "kind": "reason",
+   "topic": "aic",
+   "at": 545,
+   "text": {
+    "zh-tw": "倉儲節點的貨箱分三級：一級箱照常送就好，二級箱一受傷就掉完整度，三級箱除了不能受傷，每跳一次也會掉。",
+    "en": "Depot Node crates come in three levels: level 1 can be delivered as usual, level 2 loses integrity whenever you take damage, and level 3 also loses it with every jump.",
+    "ja": "保管ボックスの貨物箱は3段階ある：レベル1は普通に運べばよく、レベル2は被弾するたびに完全度が下がり、レベル3はさらにジャンプのたびにも下がる。",
+    "ko": "저장고 노드의 화물 상자는 3단계다. 1단계는 평소대로 운반하면 되고, 2단계는 피해를 입을 때마다 완전도가 줄며, 3단계는 점프할 때마다 줄기도 한다."
+   }
+  },
+  {
+   "source": "mianbei-aic-basics",
    "kind": "tip",
    "topic": "aic",
    "at": 559,
@@ -28956,6 +28992,18 @@
     "en": "In Wuling, players willing to put in the time can rotate crops: grow Thorny Yazhen by day and harvest it every hour, then replant every plot with Redjade Ginseng before bed.",
     "ja": "武陵で時間をかけられるなら輪作してもよい：日中は茨芽針を育てて1時間ごとに収穫し、寝る前に畑をすべて玉葉人参に植え替える。",
     "ko": "무릉에서 시간을 더 쓸 수 있다면 돌려짓기를 해도 된다. 낮에는 가시 야침을 길러 1시간마다 수확하고, 자기 전에 밭을 전부 홍옥 인삼으로 바꿔 심는다."
+   }
+  },
+  {
+   "source": "mianbei-aic-basics",
+   "kind": "tip",
+   "topic": "aic",
+   "at": 654,
+   "text": {
+    "zh-tw": "採種機與種植機接成循環後，只要在中央的採種機放種子，或在循環中第一台種植機放植物，就能無限產出植物。",
+    "en": "Once Seed-Picking Units and Planting Units are linked in a loop, putting seeds in the Seed-Picking Unit in the middle, or plants in the loop's first Planting Unit, produces plants without end.",
+    "ja": "採種機と栽培機をループにつないだら、中央の採種機に種を入れるか、ループ内の最初の栽培機に植物を入れれば、植物を無限に生産できる。",
+    "ko": "씨앗 추출기와 재배기를 순환으로 연결한 뒤, 가운데 씨앗 추출기에 씨앗을 넣거나 순환의 첫 번째 재배기에 식물을 넣으면 식물을 끝없이 생산한다."
    }
   },
   {
@@ -43462,16 +43510,13 @@
     ],
     [
      "诀"
-    ],
-    [
-     "汤汤"
     ]
    ],
    "note": {
-    "zh-tw": "{op:祀}在 1 號位，搭配意形態的{op:诀}與{op:汤汤}",
-    "en": "{op:祀} in Team Position 01, with {op:诀} in the Will form and {op:汤汤}",
-    "ja": "{op:祀}を01位置に置き、意志形態の{op:诀}と{op:汤汤}を組み合わせる",
-    "ko": "{op:祀}를 1번 슬롯에 두고 의지 형태 {op:诀}과 {op:汤汤}을 함께 쓴다"
+    "zh-tw": "{op:祀}在 1 號位，搭配意形態的{op:诀}",
+    "en": "{op:祀} in Team Position 01, with {op:诀} in the Will form",
+    "ja": "{op:祀}を01位置に置き、意志形態の{op:诀}を組み合わせる",
+    "ko": "{op:祀}를 1번 슬롯에 두고 의지 형태 {op:诀}과 함께 쓴다"
    }
   },
   {
@@ -44461,13 +44506,13 @@
    },
    "members": [
     [
+     "黎风"
+    ],
+    [
      "明河"
     ],
     [
      "陈千语"
-    ],
-    [
-     "黎风"
     ],
     [
      "弭弗",
@@ -44475,10 +44520,10 @@
     ]
    ],
    "note": {
-    "zh-tw": "增益由{op:明河}、{op:黎风}負責（易傷、脆弱）；{op:陈千语}兼顧副C輸出並白送破防層數；主要傷害交給{op:弭弗}或{op:管理员}的猛擊",
-    "en": "{op:明河} and {op:黎风} handle the buffs (DMG Taken and Susceptibility); {op:陈千语} doubles as sub-DPS and adds Vulnerability stacks at no cost; the main damage is {op:弭弗}'s or {op:管理员}'s Crush",
-    "ja": "バフは{op:明河}と{op:黎风}が担う（被ダメージアップと脆弱）。{op:陈千语}はサブアタッカーを兼ねつつクラッシュの段階数を無償で足し、主なダメージは{op:弭弗}か{op:管理员}の猛撃に任せる",
-    "ko": "버프는 {op:明河}와 {op:黎风}이 맡는다(받는 피해 증가와 취약). {op:陈千语}는 서브 딜러를 겸하며 방어 불능 스택을 공짜로 더하고, 주된 피해는 {op:弭弗}나 {op:管理员}의 강타에 맡긴다"
+    "zh-tw": "{op:黎风}在 1 號位；增益由{op:明河}、{op:黎风}負責（易傷、脆弱）；{op:陈千语}兼顧副C輸出並白送破防層數；主要傷害交給{op:弭弗}或{op:管理员}的猛擊",
+    "en": "{op:黎风} in Team Position 01; {op:明河} and {op:黎风} handle the buffs (DMG Taken and Susceptibility); {op:陈千语} doubles as sub-DPS and adds Vulnerability stacks at no cost; the main damage is {op:弭弗}'s or {op:管理员}'s Crush",
+    "ja": "{op:黎风}を01位置に置く。バフは{op:明河}と{op:黎风}が担う（被ダメージアップと脆弱）。{op:陈千语}はサブアタッカーを兼ねつつクラッシュの段階数を無償で足し、主なダメージは{op:弭弗}か{op:管理员}の猛撃に任せる",
+    "ko": "{op:黎风}을 1번 슬롯에 둔다. 버프는 {op:明河}와 {op:黎风}이 맡는다(받는 피해 증가와 취약). {op:陈千语}는 서브 딜러를 겸하며 방어 불능 스택을 공짜로 더하고, 주된 피해는 {op:弭弗}나 {op:管理员}의 강타에 맡긴다"
    }
   },
   {
