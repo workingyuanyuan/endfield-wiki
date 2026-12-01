@@ -1,0 +1,63 @@
+{
+ "_about": "The places `pnpm scout watch` reads for new guides of the community section (../COMMUNITY.md): `match`, words of which a creator's upload, a feed entry or a thread must hold one in its title (creators post other games too); `days`, how far back it looks, and `min_age_days`, how old a candidate must be before it is listed; Bilibili creators (mid), search keywords in the players' own words, and `search_floor`, the views and length a searched video by a creator not watched needs before it is listed; YouTube channels (id); NGA boards (fid, with the words a guide's subject holds) and named threads that their author updates. A creator whose guide becomes a source is added here.",
+ "days": 45,
+ "min_age_days": 2,
+ "match": [
+  "终末地",
+  "終末地",
+  "Endfield"
+ ],
+ "search_floor": {
+  "views": 20000,
+  "seconds": 240
+ },
+ "bilibili": {
+  "creators": [
+   {
+    "mid": 152353856,
+    "name": "让你爱上学习"
+   },
+   {
+    "mid": 6014992,
+    "name": "叫我棉被"
+   }
+  ],
+  "keywords": [
+   "终末地 强度榜",
+   "终末地 配队",
+   "终末地 攻略",
+   "终末地 一图流"
+  ]
+ },
+ "youtube": {
+  "channels": [
+   {
+    "id": "UCdMJGqThF9GsD3iEnIvvkxw",
+    "name": "让你爱上学习"
+   },
+   {
+    "id": "UCwSo3m1YUgHostxoMWnr89A",
+    "name": "叫我棉被"
+   }
+  ]
+ },
+ "nga": {
+  "boards": [
+   {
+    "fid": 510553,
+    "words": [
+     "攻略",
+     "配队",
+     "强度",
+     "养成",
+     "一图流",
+     "测算",
+     "毕业"
+    ]
+   }
+  ],
+  "threads": [
+   46216467
+  ]
+ }
+}

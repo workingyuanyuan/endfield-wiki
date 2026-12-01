@@ -28,7 +28,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 | Line | Meaning | What to do |
 | --- | --- | --- |
 | `new update notes` | A notice titled "Update Notes": a new version, or a content update within one | A new version: follow "A new version" below. A content update: update what it changes |
-| `community section may be old` | Comes with `new update notes`: the community section's guides are for the versions it names | Once the version is out, look for guides of the new version as `../COMMUNITY.md` says |
+| `community section may be old` | Comes with `new update notes`: the community section's guides are for the versions it names | Once the version is out, the daily watch (`pnpm scout watch`) lists guides of the new version as they appear (`../COMMUNITY.md`) |
 | `new headhunting notice` | A notice with "Headhunting" or "Release Celebration" in its title: a new Chartered, Special or RE-Factor banner | Follow "A new banner" below |
 | `new arsenal notice` | A notice titled "[… Issue] LTO Details", "Limited-Time Offer Details" or "RE-Factor Issue": a new Arsenal Issue | Follow "A new banner" below |
 | `new notice to classify` | A notice in the "notices" tab that matches no known kind (a new kind of banner title, a policy, a rule change) | Read it. If a page rests on it, update the page; if it is a new kind of banner, add its title to `KINDS` in `scripts/upstream.mjs`; if it is a kind that is never needed, add a word to `NOTE_TITLE` |
