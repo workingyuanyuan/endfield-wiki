@@ -244,8 +244,8 @@ sources:
 
 |  | 叫我棉被、终末协约攻略组 |
 | --- | --- |
-| 成员 | [祀](/zh-cn/operators/si/) + [别礼](/zh-cn/operators/last-rite/) + [诀](/zh-cn/operators/arcane/) + [汤汤](/zh-cn/operators/tangtang/) |
-| 备注 | 祀在 1 号位，搭配意形态的诀与汤汤 |
+| 成员 | [祀](/zh-cn/operators/si/) + [别礼](/zh-cn/operators/last-rite/) + [诀](/zh-cn/operators/arcane/) |
+| 备注 | 祀在 1 号位，搭配意形态的诀 |
 
 ### 祀主C队
 
