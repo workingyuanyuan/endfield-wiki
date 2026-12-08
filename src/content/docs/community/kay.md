@@ -5,8 +5,8 @@ aliases:
   - "小刻攻略"
   - "ケーちゃん攻略"
   - "케르 공략"
-appliesTo: "Version 1.7, CN server; 3 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01)"
-lastVerified: 2026-12-01
+appliesTo: "Version 1.7, CN server; 4 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习, 春风满马 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05)"
+lastVerified: 2026-12-05
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
@@ -17,6 +17,8 @@ sources:
     url: https://www.youtube.com/watch?v=KWq_Oa9BSZE
   - title: "【终末地】小刻首日攻略 提弗洛斯队全新搭档 回技增伤治疗三合一 队伍解析+养成推荐 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1GXyBz4Ezv/
+  - title: "【明日方舟终末地】蜜饼，好甜！小刻上手攻略一图流 提弗队标配先锋 含技能解析 武器装备 配队推荐 (Bilibili, 春风满马, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV11syBz1E55/
 ---
 
 ## Pulls and potentials
@@ -70,6 +72,10 @@ sources:
 | --- | --- |
 | Tip | With resources to spare, "Really Heavy Bash" can be levelled as you see fit. |
 
+|  | [春风满马](https://www.bilibili.com/video/BV11syBz1E55/) |
+| --- | --- |
+| Tip | Skill order: "Really Sweet Combi-Bonker!" > "Really Kwik Smash" > "Really Heavy Bash" > Wild Wacky-Whack. |
+
 ## Weapons and gear
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -102,6 +108,14 @@ sources:
 | --- | --- |
 | Reason | Sweet Deal ranks first for the ATK and Arts DMG it adds to the whole team; the pass weapon Raid Comet ranks second, with similar damage for Kay herself but a smaller buff for her teammates. |
 | Tip | Gear aims at Kay's charge efficiency: three Frontiers pieces (Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA) plus the loose charge piece Rift Trekker Silver Blade, while the set also gives the whole team 16% more damage. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV11syBz1E55/) |
+| --- | --- |
+| Tip | First choice of weapon is Sweet Deal: its 30-second 9.6% ATK and 9.6% Arts DMG bonus is up almost all the time, the buff is not limited to Nature teams, and it is versatile. |
+| Tip | Second is Raid Comet: more charge, better in rotations that need charge, but its buff to the team is very low, close to none. |
+| Tip | If it is only for charge, the Beacon of Duty you already have will do. |
+| Tip | For gear, the new charge-oriented Frontiers set plus a charge seal is enough: Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Redeemer Seal, practically made to measure for Kay. |
+| Tip | Redeemer Seal comes first for convenience, since the seal sees much everyday use and it saves Artificing Catalysts; on stats alone Rift Trekker Silver Blade fits better, but the two make almost no difference to overall damage, so pick either. |
 
 ## Teams and rotations
 
@@ -242,6 +256,58 @@ sources:
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) or [Fluorite](/operators/fluorite/) + [Gilberta](/operators/gilberta/) |
 | Note | the pinned chart has Gilberta in the fourth slot, while the video has Liino or Xaihi; control Typhoeus on basic attacks, with SP mainly for Kay, Typhoeus and Arcane |
 
+|  | [春风满马](https://www.bilibili.com/video/BV11syBz1E55/) |
+| --- | --- |
+| Reason | Kay can serve as the lubricant of an Arts team: she mainly restores SP, adds Nature Infliction and triggers Nature Bursts, and also gives some Arts DMG bonus and HP recovery. |
+| Reason | Kay is not limited to Nature teams: in another Arts team, as long as it can stack 2 Inflictions of one kind, the Arts Burst triggers her combo skill and the team gets her SP. |
+| Tip | Besides a little damage, the Combustion can trigger the combo skills of Gilberta, Liino and others and refill their Ultimate Energy; whether the team wants Combustion or Infliction depends on the team. |
+| Reason | Teams such as Rossi's and Argent Flow's can also consider Kay: her Arts DMG buff is not limited by element, and her SP supports their frequent battle skills; Rossi can use Kay's Combustion to trigger her talent's damage bonus, and Argent Flow can turn Nature Infliction into Electrification and keep stacking Sunderization. |
+| Tip | In those teams, though, Inflictions usually have a set purpose: when Kay applies Nature Infliction, when the main DPS consumes it and whether Kay's combo skill can trigger again afterwards all need a rotation of their own. |
+
+### Typhoeus main DPS team
+
+|  | 春风满马 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) + [Liino](/operators/liino/) |
+| Note | Typhoeus as main DPS; Kay restores SP and applies Infliction; Arcane in the Will form, or Purrchena, supports and applies Infliction; Liino raises damage and heals |
+| Reason | The core of this team is Typhoeus and Kay; with Kay, Typhoeus depends much less on Arcane and gathers Signs freely even without her. |
+| Reason | Kay's combo skill forces a Nature Burst that builds Typhoeus's Signs, and Typhoeus's own Nature Bursts trigger Kay's combo skill in turn: the two lift each other up. |
+| Tip | When Typhoeus is still airborne and this round of arrows will not fill 8 Signs, let an arrow's Nature Burst trigger Kay's combo skill for one more Nature Burst, fill the Signs before the fifth arrow, and trigger Typhoeus's combo skill to refresh her aerial attacks: she keeps using the current buffs and saves the SP of taking off again after landing; when a new wave or a target switch leaves the Signs short of plan, Kay fills them too. |
+| Reason | Arcane in the Will form still provides Nature Infliction and Nature Susceptibility, and applying Infliction with her combo skill costs no SP, leaving more SP for Typhoeus and the others. |
+| Tip | Without Arcane, consider Purrchena, who adds Nature Infliction, Arts Susceptibility and survivability. |
+| Reason | The other slot goes preferably to Liino, who provides Nature Amp, ATK and healing over time. |
+| Tip | Mind Liino's ultimate charge: before, Corrosion or Electrification from teammates such as Perlica triggered her combo skill; with Kay it takes the Combustion of a three-stack battle skill, which triggers it less often, so she needs more charge. |
+| Reason | Gilberta also works, with Arts Susceptibility and grouping enemies; but Typhoeus's burst of 18 aerial arrows lasts a long time and Gilberta's ultimate Susceptibility covers only part of it, so Liino is preferred. |
+
+| Operator | Weapon (春风满马) | Gear set | Note |
+| --- | --- | --- | --- |
+| Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Redeemer Seal; skills: ultimate > combo skill > battle skill > basic attack |
+
+### Intellect Arcane main DPS team
+
+|  | 春风满马 |
+| --- | --- |
+| Members | [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Tangtang](/operators/tangtang/) + [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) |
+| Note | Arcane in the Intellect form as main DPS; Kay restores SP and applies Infliction; Tangtang as sub-DPS applying Infliction; Liino or Xaihi raises damage and heals |
+| Reason | With Intellect Arcane as the sole main DPS, Kay again covers SP and Arts DMG support and cuts the wait for SP; with her the 2-Corrosion loop runs far more smoothly on SP. |
+
+| Operator | Weapon (春风满马) | Gear set | Note |
+| --- | --- | --- | --- |
+| Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | the same as in the Typhoeus main DPS team |
+
+### Typhoeus and Arcane double DPS team
+
+|  | 春风满马 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) |
+| Note | Typhoeus and Arcane in the Intellect form are both main DPS; Kay restores SP and applies Infliction; Liino or Xaihi raises damage and heals |
+| Reason | The Typhoeus and Intellect Arcane double DPS team gains a lot from Kay: both used to spend SP on battle skills, and though Arcane returns some, it still ate resources; now Kay both restores SP and fills Signs with Nature Bursts, so Arcane no longer has to stay in the Will form feeding Infliction to Typhoeus, and in the Intellect form she uses Kay's SP for her own battle skill, follow-ups and ultimate damage. |
+| Tip | The Corrosion from Intellect Arcane's ultimate also gives Liino one more combo skill trigger, so Liino's gear can carry less charge and more Will to strengthen her Amp. |
+
+| Operator | Weapon (春风满马) | Gear set | Note |
+| --- | --- | --- | --- |
+| Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | the same as in the Typhoeus main DPS team |
+
 ## Playing tips
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -262,3 +328,9 @@ sources:
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1GXyBz4Ezv/) |
 | --- | --- |
 | Tip | Kay's Weapons must be recovered once thrown: all 3 are out after 3 combo skills, and no combo skill can go out until they are back; her battle skill does most of the recovering, though the controlled operator can also walk over and pick them up. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV11syBz1E55/) |
+| --- | --- |
+| Tip | No need to keep picking weapons up: the basic loop is three combo skills to throw the weapons, then "Really Heavy Bash" to recall them all at once, filling her Hot Edgy Naives and the team's Arts DMG buff. |
+| Tip | When Nature Infliction is needed, "Really Heavy Bash" can go out early, but without three Hot Edgy Naives to consume it adds no Combustion. |
+| Tip | Kay's honey cakes restore SP as well as HP, so they are all the more worth picking up. |

@@ -5,10 +5,12 @@ aliases:
   - "明河攻略"
   - "ミンホ攻略"
   - "명하 공략"
-appliesTo: "Version 1.6, CN server; 2 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组 (Bilibili, published 2026-11-05; read 2026-11-29, 2026-12-01)"
-lastVerified: 2026-12-01
+appliesTo: "Version 1.6, CN server; 3 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-11-05 to 2026-11-07; read 2026-11-29, 2026-12-01, 2026-12-04)"
+lastVerified: 2026-12-04
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】明河 拒绝背轴攻略！养成作业+省心操作讲解 已更新：明河核爆队 物理猛击队 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-07)"
+    url: https://www.bilibili.com/video/BV1tm4E6TEM6/
   - title: "明河：物理猛击？殷雷核爆！干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-11-05)"
     url: https://www.bilibili.com/video/BV14Mxd6vE1B/
   - title: "明河：物理猛擊？殷雷核爆！幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-11-06)"
@@ -61,6 +63,12 @@ sources:
 
 ## Weapons and gear
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1tm4E6TEM6/) |
+| --- | --- |
+| Tip | Supports in the nuke style need very little charge: Argent Flow needs none, nor does Arcane with her signature weapon, while with Detonation Unit she needs one charge piece; Liino needs charge pieces and Eternal Xiranite Light Armor to pile up Ultimate charge efficiency. |
+| Tip | In the pinned one-image chart, Gilberta's gear is Eternal Xiranite Light Armor, Eternal Xiranite Wraps and two Eternal Xiranite Auxiliary Arm, with a warning not to bring Swordmancer: it usually Staggers the boss too early. |
+| Tip | The pinned one-image chart differs from the video in two places for the Physical team: Argent Flow forges Intellect and combo skill DMG bonus, with skills combo skill (Mastery 3) > battle skill (Mastery 3) ≈ ultimate (Mastery 3) > basic attack; Pogranichnik no longer needs to Breach and carries Frontiers for enough charge instead: any Frontiers armor, Frontiers Fiber Gloves, any Frontiers kit and Redeemer Seal, with any forging. |
+
 | Item | Gain ([让你爱上学习](https://www.bilibili.com/video/BV14Mxd6vE1B/)) | Conditions |
 | --- | --- | --- |
 | Lunar Calling | Arts team: potential 0 100%, max potential 120%; physical team: potential 0 100%, max potential 118% | team DPS, relative: in each team, potential-0 Argent Flow with Lunar Calling at potential 0 counted as 100%; the Arts team includes Antal and Gilberta, the physical team Chen Qianyu and Lifeng; his signature weapon |
@@ -92,6 +100,54 @@ sources:
 | Tip | These gear picks are an early estimate; finer rotation work and calculation will show whether they are best, so hold off on artificing. |
 
 ## Teams and rotations
+
+### Argent Flow main DPS Arts nuke team
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1tm4E6TEM6/) |
+| --- | --- |
+| Members | [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) + [Arcane](/operators/arcane/) or [Antal](/operators/antal/) + [Liino](/operators/liino/) or [Antal](/operators/antal/) |
+| Note | Arcane in the Will form. Argent Flow deals one burst; Gilberta gives a short, high Susceptibility buff; Arcane adds infliction stacks so Argent Flow builds Sunderization fast; Liino gives a large Electric Amp; Antal can stand in for Arcane, and in special cases for Liino |
+| Rotation | basic loop: Liino: Battle skill (first, at the start); Argent Flow: Battle skill; Argent Flow: Combo skill; Arcane: Combo skill; Argent Flow: Battle skill (the enhanced battle skill); Gilberta: Combo skill; Liino: Combo skill. control Arcane and keep basic attacking; cast the others' combo skills as soon as they are ready, and remember to renew Liino's battle skill |
+| Rotation | advanced loop with Corrosion: Argent Flow: Battle skill; Argent Flow: Combo skill; Argent Flow: Battle skill (the enhanced battle skill; hold Arcane's combo skill until after it); Arcane: Combo skill; Gilberta: Combo skill; Liino: Combo skill; Arcane: Battle skill (turns the Electric Infliction into Corrosion); Liino: Combo skill (triggered once more). control Arcane and keep basic attacking; Argent Flow's part is the same as in the basic loop |
+| Rotation | ultimate burst: Argent Flow: Battle skill; Argent Flow: Combo skill; Argent Flow: Battle skill (the enhanced battle skill); Gilberta: Ultimate; Arcane: Combo skill (held until after Gilberta's ultimate); Gilberta: Combo skill; Liino: Combo skill; Arcane: Ultimate; Liino: Ultimate (no need to wait); Argent Flow: Ultimate (hold the key and release it at once). once the ultimates are full |
+| Rotation | Gilberta triggering Argent Flow's combo skill: Argent Flow: Battle skill (the enhanced battle skill); Arcane: Combo skill; Liino: Combo skill; Arcane: Battle skill; Liino: Combo skill; Gilberta: Combo skill (keep this second combo skill in hand and cast it as Argent Flow's combo skill cooldown is about to end). first place Liino ahead of Gilberta in the team order, so Gilberta's combo skill can be held; hold her first combo skill too; as long as the boss does not move and make the combo skill miss, the gain is large |
+| Tip | This team suits a one-burst kill on a boss: everyone waits while Argent Flow stacks Sunderization, and the burst goes out the moment the boss is Staggered. |
+| Reason | Slotting Arcane's battle skill in after Argent Flow's enhanced battle skill trades 2 Sunderization stacks for level-1 Corrosion and triggers Liino's combo skill once more; since Liino's combo skill has a short cooldown, spreading the combo skills out also eases the pressure on charging. |
+| Reason | Hold Argent Flow's ultimate right after Liino's, so that Liino's Electrification is overwritten by Argent Flow's level-3 Electrification. |
+| Tip | If the boss is still standing when the burst ends, switch off Liino's ultimate: Argent Flow's burst lasts only while his ultimate runs, and it is enough that this window gets it. |
+| Tip | With Antal in place of Arcane, simply swap each of Arcane's combo skills for Antal's; he needs one more Focus battle skill, and though his ultimate gives a lot, far fewer Sunderization stacks build up and the very valuable Corrosion is lost. |
+| Tip | A step further: Argent Flow's combo skill triggers when the enemy receives Vulnerability, usually from his own battle skill, but you can delay Gilberta's second combo skill and trigger it with that; this saves one Argent Flow battle skill, the SP goes to one more Arcane battle skill, and Argent Flow's ultimate then lands on level-4 Electrification with 11 Sunderization stacks instead of level 3 with 10. |
+| Tip | Gilberta's short, high burst of DMG Taken fits very well; another operator can take her place, at somewhat lower damage. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Argent Flow | Lunar Calling or White Night Nova | Pulser Labs | at low investment, a standard buffer and damage dealer at once: Pulser Labs Light Armor, Pulser Labs Light Gauntlets, Pulser Labs Calibrator and Hot Work Power Cartridge; at high investment, once talent and signature weapon have stacked Arts Intensity, LYNX Slab instead to raise Main Attribute and the ceiling; forging is not strict: Arts Intensity first, then Will and the like; skills: battle skill (Mastery 3) > ultimate (Mastery 3) ≈ combo skill (Mastery 3) > basic attack |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials | Eternal Xiranite | Delivery Guaranteed at high potential, Stanza of Memorials suggested at low potential; for extra Stagger and enough charge: Eternal Xiranite Light Armor, Eternal Xiranite Gloves T1 and two Eternal Xiranite Auxiliary Arm, forging Ultimate charge efficiency; skills: combo skill (Mastery 3) = battle skill (Mastery 3) > ultimate (Mastery 3) |
+| Arcane | Type 42: Solemn Phalanx or Detonation Unit | Hot Work | Will form. With Detonation Unit, charge falls a little short at low investment and is made up by switching Liino's battle skill on and off; with the signature weapon: Eternal Xiranite Armor, Hot Work Gloves and two Hot Work Power Cartridge; without it, carrying Detonation Unit: Eternal Xiranite Armor, Eternal Xiranite Hands and two Hot Work Power Cartridge; forging Arts Intensity and Ultimate charge efficiency, with enough Will to keep the Will form; skills: combo skill (Mastery 3) > ultimate > battle skill = basic attack |
+| Antal | Detonation Unit | Qingbo | Antal's combo skill cooldown is too long, so Qingbo speeds it up: Qingbo Heavy Armor, Qingbo Gloves, any Qingbo piece to complete the set, and Redeemer Seal; no forging needed; a pure support, his skills can stay unlevelled |
+| Liino | Bedazzling Night Debut or Golden Age | LYNX | needs to fill her ultimate with 6 battle skills and 3 combo skills: Eternal Xiranite Light Armor, LYNX Gauntlets T1 and two LYNX Slab, forging Ultimate charge efficiency, Will and Main Attribute; skills: combo skill (Mastery 3) > battle skill (Mastery 3) ≈ ultimate (Mastery 3) > basic attack |
+
+### Argent Flow Crush Physical team
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
+| Members | [Argent Flow](/operators/argent-flow/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) or [Lifeng](/operators/lifeng/) + [Da Pan](/operators/da-pan/) or [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) |
+| Note | Argent Flow stacks Vulnerability and applies DMG Taken; Chen Qianyu is sub-DPS and adds Vulnerability stacks for free; Pogranichnik gives the Physical team all sorts of buffs; Da Pan's Crush does the main damage |
+| Rotation | the most basic play: Da Pan: Battle skill (at the start, puts Vulnerability on the enemy); Argent Flow: Combo skill; Argent Flow: Battle skill (the enhanced battle skill); Argent Flow: Ultimate (once the ultimates are full, together with Da Pan's); Da Pan: Ultimate. control Chen Qianyu and keep basic attacking, pressing the others' combo skills as they light up and letting Crush do the damage; Chen Qianyu's and Pogranichnik's ultimates can go out any time, or be used to interrupt red circles |
+| Tip | This team suits several waves of mid-HP elites coming one after another. |
+| Tip | Da Pan can be swapped for Endministrator or Mi Fu: Endministrator's Crush must be timed with shattering Originium Crystals, Mi Fu's double Crush is tight on SP, and Da Pan is the easiest to play. |
+| Tip | Without Pogranichnik, Lifeng or another operator can fill in, though the team's loop suffers somewhat. |
+| Tip | A Physical team can be played however you like, with flexible rotations; just keep the cooldowns tight to trigger Argent Flow's and Da Pan's combo skills. |
+| Tip | Three basic ways to build 4 Vulnerability stacks: Da Pan's battle skill (with his passive) + Argent Flow's enhanced battle skill + Chen Qianyu's combo skill; two Da Pan battle skills + Argent Flow's enhanced battle skill + Chen Qianyu's combo skill; or Da Pan's battle skill + Chen Qianyu's combo skill + Argent Flow's enhanced battle skill + Chen Qianyu's combo skill, which makes the most of Chen Qianyu's combo skill. |
+| Reason | Argent Flow and Da Pan open their ultimates together so that Argent Flow consumes some of the Vulnerability that Da Pan's own combo skill cannot. |
+| Tip | For the Physical team, Da Pan is the recommended Crush dealer: very easy and mindless to play. |
+
+| Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
+| --- | --- | --- | --- |
+| Argent Flow | Lunar Calling or White Night Nova | Pulser Labs |  |
+| Chen Qianyu | Glorious Memory or Rapid Ascent or Sundering Steel | Swordmancer | an ultimate tool who also feels good as the controlled operator: Swordmancer Heavy Armor T1, Redeemer Gloves and two Swordmancer Dagger, forging Ultimate DMG bonus and Agility; skills: combo skill (Mastery 3) > ultimate > battle skill = basic attack |
+| Pogranichnik | Thermite Cutter or Never Rest | Hot Work | Thermite Cutter over Never Rest; to pile on Arts Intensity and raise the Breach bonus: Bonekrusha Poncho T1, Hot Work Gloves and two Hot Work Power Cartridge, forging first Ultimate charge efficiency on the armor and Arts Intensity on the kits, then Will on armor, gloves and kits and Agility on the armor; skills: combo skill (Mastery 3) ≥ battle skill (Mastery 3) > ultimate (Mastery 3 optional) > basic attack |
+| Da Pan | Exemplar | Swordmancer | Exemplar and Da Pan's talents already give plenty of Physical DMG, so the gear mainly adds Arts Intensity: Rift Trekker Heavy Armor, Swordmancer TAC Gauntlets T1 and two Swordmancer NAV Beacon, forging Arts Intensity, Strength and DMG bonus; skills: combo skill > ultimate = battle skill > basic attack |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV14Mxd6vE1B/) |
 | --- | --- |
@@ -204,6 +260,10 @@ sources:
 | Reason | Thanks to his talent, Argent Flow's Electrification raises damage taken of every type, so Physical teams benefit as well; the Vulnerability is then left for the Physical main DPS's Crush to consume. |
 
 ## Playing tips
+
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1tm4E6TEM6/) |
+| --- | --- |
+| Tip | Argent Flow needs no memorised rotation: a simple idea of how to share out resources is enough for ample damage. |
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1HWxZ6AEqd/) |
 | --- | --- |

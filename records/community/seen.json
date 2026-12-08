@@ -1,4 +1,1119 @@
 {
- "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, so the watch stops listing them: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen`, which drops entries published more than twice the watch window ago.",
- "seen": []
+ "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
+ "seen": [
+  {
+   "id": "BV1QWJk6xE4z",
+   "published": "2026-10-18",
+   "decided": "2026-12-02 11:47",
+   "creator": "星海浩瀚VU",
+   "title": "终末地囤玉必看！26下半年到27年春-全活动安排&6星抽卡规划",
+   "reason": "pull planning by event and banner dates (time-limited)"
+  },
+  {
+   "id": "nga:47743363",
+   "published": "2026-10-18",
+   "decided": "2026-12-02 11:47",
+   "creator": "Visure2209",
+   "title": "缘缘庄老饕需求速查表",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "nga:47746107",
+   "published": "2026-10-19",
+   "decided": "2026-12-02 11:47",
+   "creator": "柯温哈特",
+   "title": "种田产量太溢出了，所以该追求美观一点",
+   "reason": "not a guide: decoration chat"
+  },
+  {
+   "id": "BV123nw6KEZN",
+   "published": "2026-10-20",
+   "decided": "2026-12-02 11:47",
+   "creator": "主播圈内事",
+   "title": "月咒终末地1.6战斗攻略几天暴涨1万粉丝",
+   "reason": "not a guide: news, preview or promotion"
+  },
+  {
+   "id": "BV19YnF6GECw",
+   "published": "2026-10-20",
+   "decided": "2026-12-02 11:47",
+   "creator": "主播圈内事",
+   "title": "Zc测试虎牢关放餐厅门口效果惊人",
+   "reason": "not a guide: news, preview or promotion"
+  },
+  {
+   "id": "BV1BCJf62EbX",
+   "published": "2026-10-20",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry: 缘缘庄 event"
+  },
+  {
+   "id": "BV1dJnN64E5c",
+   "published": "2026-10-21",
+   "decided": "2026-12-02 11:47",
+   "creator": "夢華幽曇",
+   "title": "【全网首发】陈千语单人镀层《祀》",
+   "reason": "not a guide: challenge showcase in a rotating mode"
+  },
+  {
+   "id": "BV1sknz6zEvF",
+   "published": "2026-10-21",
+   "decided": "2026-12-02 11:47",
+   "creator": "长日达平-",
+   "title": "（更新至食有老饕）烟火生缘全主题满星懒人攻略",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "nga:47760270",
+   "published": "2026-10-21",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry: 缘缘庄 recipes"
+  },
+  {
+   "id": "BV1Ajn16QEqF",
+   "published": "2026-10-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "白樱iridescent",
+   "title": "【终末地影拓丰碑】深林呓语苦难难度",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1Jnnp6SEQr",
+   "published": "2026-10-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "崩铁符玄的狗",
+   "title": "食有老饕最强焚决！",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1SAn168EGB",
+   "published": "2026-10-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "YZ-月咒",
+   "title": "【丰碑8期·单关攻略】第3关·相引之骸",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1aznm6CEfV",
+   "published": "2026-10-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "大毛猴猴",
+   "title": "【影拓丰碑】深林呓语原理攻略",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1bUnm6qEzn",
+   "published": "2026-10-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "全部都是无诀配队！影拓丰碑镀层攻略1.6之深林呓语",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1iPnk6AEfa",
+   "published": "2026-10-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "白樱iridescent",
+   "title": "【终末地】烟火生缘活动全流程攻略合集（part2）食有老饕",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1thn26cEup",
+   "published": "2026-10-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "萧然Q",
+   "title": "【终末地】影拓丰碑·深林呓语全苦难",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "nga:47764208",
+   "published": "2026-10-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "xxooxooxoo",
+   "title": "食有老饕简单逃课法",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "yt:cxa1iHAvqIc",
+   "published": "2026-10-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "2分鐘搞定隱藏成就“最帥氣的龍”",
+   "reason": "not a guide: collection route, quest walkthrough or achievements"
+  },
+  {
+   "id": "BV1BcnY6VE7x",
+   "published": "2026-10-23",
+   "decided": "2026-12-02 11:47",
+   "creator": "管理员是萝莉控",
+   "title": "[终末地][游戏优化] 终末地 1.6 版本帧数优化教程",
+   "reason": "not a guide to play: device settings"
+  },
+  {
+   "id": "BV1Vvnp6gELD",
+   "published": "2026-10-23",
+   "decided": "2026-12-02 11:47",
+   "creator": "夢華幽曇",
+   "title": "【全网首发】陈千语单通相引之骸",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1XVnW6VEXq",
+   "published": "2026-10-23",
+   "decided": "2026-12-02 11:47",
+   "creator": "快把潇潇带走",
+   "title": "【终末地】只做一种汤让你老饕关卡五星高分",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1eDnH6gEnM",
+   "published": "2026-10-23",
+   "decided": "2026-12-02 11:47",
+   "creator": "力吱",
+   "title": "【Minecraft · 教程】跃迁中继门--地狱门装饰",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "yt:eAKyvaPOUAc",
+   "published": "2026-10-23",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "全部都是無訣配隊！影拓豐碑鍍層攻略1.6之深林囈語",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV14bnd6WExX",
+   "published": "2026-10-26",
+   "decided": "2026-12-02 11:47",
+   "creator": "__Mioo",
+   "title": "【理雪剿灭】六步删除千嶂边城",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1GGn964EmW",
+   "published": "2026-10-26",
+   "decided": "2026-12-02 11:47",
+   "creator": "__Mioo",
+   "title": "【理雪剿灭】六人删除燃烧街区",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1MSnf6iEQp",
+   "published": "2026-10-27",
+   "decided": "2026-12-02 11:47",
+   "creator": "__Mioo",
+   "title": "【理雪剿灭】四步删除积水潮窟",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "nga:47791758",
+   "published": "2026-10-27",
+   "decided": "2026-12-02 11:47",
+   "creator": "忍野忍二号机",
+   "title": "现在毕业的血药是哪种?",
+   "reason": "not a guide: a question or chat thread"
+  },
+  {
+   "id": "nga:47801392",
+   "published": "2026-10-28",
+   "decided": "2026-12-02 11:47",
+   "creator": "翻不开的书",
+   "title": "很有技术的一个请教，汤汤进祀的配队替换赛希到底能有多大提升？",
+   "reason": "not a guide: a question or chat thread"
+  },
+  {
+   "id": "BV1poxc65E9K",
+   "published": "2026-10-29",
+   "decided": "2026-12-02 11:47",
+   "creator": "小雷观天下",
+   "title": "德国之声：姆巴佩对中国的愚蠢言论",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "nga:47806448",
+   "published": "2026-10-29",
+   "decided": "2026-12-02 11:47",
+   "creator": "紫纔",
+   "title": "余烬大车队轻松暴打百趣演武",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "nga:47808100",
+   "published": "2026-10-29",
+   "decided": "2026-12-02 11:47",
+   "creator": "Abel_Tim",
+   "title": "百趣演武概率计算",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1AJxv6qEFP",
+   "published": "2026-10-30",
+   "decided": "2026-12-02 11:47",
+   "creator": "院长今天又划水",
+   "title": "从终末地反向入坑方舟本家，你需要知道什么？（干员篇）",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1T5xq6UEzC",
+   "published": "2026-10-30",
+   "decided": "2026-12-02 11:47",
+   "creator": "最高裁判长四季",
+   "title": "【四季酱】奥奇传说灵初王者龙尊攻略",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1hwxq6oESe",
+   "published": "2026-10-30",
+   "decided": "2026-12-02 11:47",
+   "creator": "-苍叶-",
+   "title": "单人·盲打·祀·禁回复·禁药 “做一项不可能的事”",
+   "reason": "not a guide: challenge showcase"
+  },
+  {
+   "id": "BV1zKxi6NEs4",
+   "published": "2026-10-30",
+   "decided": "2026-12-02 11:47",
+   "creator": "公孙长乐",
+   "title": "自动生成帝江号作业！终末地帝江号的高效率一图流排班表一键输出",
+   "reason": "a player-built tool, which the site does not cover"
+  },
+  {
+   "id": "yt:54T-d_RPdPc",
+   "published": "2026-10-30",
+   "decided": "2026-12-04 11:14",
+   "creator": "",
+   "title": "",
+   "reason": "an upload of a source already taken (aishangxuexi-tangtang-2, read from the Bilibili copy)"
+  },
+  {
+   "id": "BV142xk6wELE",
+   "published": "2026-10-31",
+   "decided": "2026-12-02 11:47",
+   "creator": "亦歌电竞",
+   "title": "TES战胜BLG队内麦克风曝光",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1MHxr68EMG",
+   "published": "2026-10-31",
+   "decided": "2026-12-02 11:47",
+   "creator": "愚蠢的狐nick",
+   "title": "速通万圣节「予众魂的新光影」网页活动 拿满奖励",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1hxxi6HE1J",
+   "published": "2026-10-31",
+   "decided": "2026-12-02 11:47",
+   "creator": "一块铅矾",
+   "title": "【仰望】终末地摄影活动#3 【宣传/规则介绍PV】",
+   "reason": "not a guide: news, preview or promotion"
+  },
+  {
+   "id": "BV1DHxp62E7N",
+   "published": "2026-11-01",
+   "decided": "2026-12-02 11:47",
+   "creator": "青春的独角戏",
+   "title": "4w同接却难得落寞，血狼测试塔露拉输出",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1bKxW62Es1",
+   "published": "2026-11-01",
+   "decided": "2026-12-02 11:47",
+   "creator": "白樱iridescent",
+   "title": "【明日方舟】凛御银灰模组新神已至！",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1pzxp6KEQf",
+   "published": "2026-11-01",
+   "decided": "2026-12-02 11:47",
+   "creator": "__Mioo",
+   "title": "「时间啊，向前！」TL-1~TL-10 有初雪就能摆完挂机",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "yt:d8q4kaKIaEw",
+   "published": "2026-11-02",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "【仰望】終末地攝影活動#3 【宣傳 規則介紹PV】",
+   "reason": "not a guide: news, preview or promotion"
+  },
+  {
+   "id": "BV196436ZE5s",
+   "published": "2026-11-03",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: joke tutorial on basic controls"
+  },
+  {
+   "id": "BV1pH4u6PEZB",
+   "published": "2026-11-03",
+   "decided": "2026-12-02 11:47",
+   "creator": "洢然娱乐",
+   "title": "原来本子里面女主被开发之后，男主认不出来是真的",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1zg4g68Evh",
+   "published": "2026-11-03",
+   "decided": "2026-12-02 11:47",
+   "creator": "加油努力O_o",
+   "title": "bbfps猛偷流svd跑狙顶级教学局",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1tUx26jEws",
+   "published": "2026-11-04",
+   "decided": "2026-12-02 11:47",
+   "creator": "惊魂影院Z",
+   "title": "以前大户人家的女儿确实漂亮！",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "yt:OS4_4jMyf9k",
+   "published": "2026-11-04",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "人均9萬面數的建模是什麼概念？終末地三測前瞻",
+   "reason": "not a guide: news, preview or promotion"
+  },
+  {
+   "id": "BV11q4h6aELA",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "萧然Q",
+   "title": "【终末地】无祀 别礼冰队 浸蓝行动作战48首周登顶",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV16n486sEUq",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "杨颜同学",
+   "title": "汉堡王联动！周边搜打撤攻略",
+   "reason": "not a guide: collaboration merchandise"
+  },
+  {
+   "id": "BV17S4b62E3F",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "萧然Q",
+   "title": "【终末地】危机合约·浸蓝测试作战 40级镀层",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV18c4t68ENR",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "YZ-月咒",
+   "title": "【危机合约#2浸蓝作战】3人全网首杀 卡祀诀 登顶48分",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1Cq4b69EFL",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "YZ-月咒",
+   "title": "【危机合约#2浸蓝作战】卡祀诀 3人首杀登顶",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1Dn4b6vEkM",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "夢華幽曇",
+   "title": "【全网首发·旧约】<浸蓝测试>陈千语单通41星危机合约",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1Jn4t62EzZ",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "自在道爷",
+   "title": "【浸蓝测试作战】危机合约30镀层挂机流",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1K44469Ei3",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "YZ-月咒",
+   "title": "【危机合约#2简单好抄】40分批发 汤祀诀梨",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1KX486YEZV",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "夢華幽曇",
+   "title": "【全网首发·旧约】<浸蓝测试>陈千语单通42星危机合约",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1L1446rE9H",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "-苍叶-",
+   "title": "【全网首杀·浸蓝作战】卡契尔单人35",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1Up4b6PEkp",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "爱吃爱弥斯吧",
+   "title": "直播记录480轻松拿下大结果",
+   "reason": "not a guide: pull showcase or gacha talk"
+  },
+  {
+   "id": "BV1W34t6XENX",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "金乌___",
+   "title": "【浸蓝测试48】首日登顶 祀汤诀梨",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1bF4t6cEYm",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "金乌___",
+   "title": "【浸蓝作战】48分 提弗洛斯解",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1dU446BE4m",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "__Mioo",
+   "title": "1+1决 单人 42分镀层丨危机合约 浸蓝测试作战",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1gr4t6AEQz",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "白樱iridescent",
+   "title": "【终末地】危机合约 浸蓝测试作战，蚀刻章30分镀层",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1iy4463EZo",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "金乌___",
+   "title": "【浸蓝作战】3人48分登顶 祀汤诀",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1q24b6UEiV",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "卡洛-伊廉蒙比",
+   "title": "【危机合约】 秋栗单人35分 又是类魂",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1tP4t6tE9c",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "YZ-月咒",
+   "title": "【危机合约#2浸蓝作战】卡祀诀梨 首日登顶 48分",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1vD446TEV7",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "YZ-月咒",
+   "title": "【危机合约#2简单好抄】 40分批发 卡祀诀梨",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "nga:47856642",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "熙浅丶丶丶",
+   "title": "合约40分轮椅打法(已更新至43和视频)",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "yt:qqFLpZoZ6WA",
+   "published": "2026-11-05",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "清波意訣！訣祀湯梨登頂，浸藍測試作戰舊約48",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1aT4i6tEBe",
+   "published": "2026-11-06",
+   "decided": "2026-12-02 11:47",
+   "creator": "丶SADAME丶",
+   "title": "「危机合约·浸蓝」历经磨难，终达彼岸！",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1aj4B6FENB",
+   "published": "2026-11-06",
+   "decided": "2026-12-02 11:47",
+   "creator": "熊人族嗷非秀",
+   "title": "【战技锁】马头核爆！ 新电C登顶48 合约危机S2",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1sX486YEny",
+   "published": "2026-11-06",
+   "decided": "2026-12-02 11:47",
+   "creator": "大毛猴猴",
+   "title": "【危机合约】无抽卡角色双人难民攻略",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1tW4B6sEDG",
+   "published": "2026-11-06",
+   "decided": "2026-12-02 11:47",
+   "creator": "YZ-月咒",
+   "title": "【危机合约#2浸蓝作战】祀 诀双人登顶 48分",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "nga:47866994",
+   "published": "2026-11-06",
+   "decided": "2026-12-02 11:47",
+   "creator": "冷吃兔超好吃",
+   "title": "也许你该试试打铁流登顶旧约48",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV15V476rEY8",
+   "published": "2026-11-07",
+   "decided": "2026-12-02 11:47",
+   "creator": "楼楼地给给",
+   "title": "神人合约：不战技，不大招，不走路，不闪避 纯挂机通关危机合约？",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1C74n6vE3B",
+   "published": "2026-11-07",
+   "decided": "2026-12-02 11:47",
+   "creator": "MT-UwU",
+   "title": "【全网首发】<浸蓝测试>佩丽卡单通40星危机合约",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1JP4J6xEij",
+   "published": "2026-11-07",
+   "decided": "2026-12-02 11:47",
+   "creator": "唐傀",
+   "title": "【危机合约#2】简单好凹！01祀诀洁梨辅助战舰批发旧约48",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1fq4L6jEyb",
+   "published": "2026-11-07",
+   "decided": "2026-12-02 11:47",
+   "creator": "金乌___",
+   "title": "【浸蓝作战】单人46分 旧约之巅",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1uL4V69E6D",
+   "published": "2026-11-07",
+   "decided": "2026-12-02 11:47",
+   "creator": "夢華幽曇",
+   "title": "【全网首发·旧约】<浸蓝测试>陈千语单通43星危机合约",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1YEWW6DEC3",
+   "published": "2026-11-09",
+   "decided": "2026-12-02 11:47",
+   "creator": "九条樱子桑",
+   "title": "【危机合约#2】伊冯汤汤纯冰队48首杀无祀登顶",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1cnWn6XEqG",
+   "published": "2026-11-09",
+   "decided": "2026-12-02 11:47",
+   "creator": "EDTA--2Na",
+   "title": "6分16秒！不跳动画无邪道速通 影之刃零66天难度",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1iHWt6NEPb",
+   "published": "2026-11-09",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: joke video (沙雕, 神人)"
+  },
+  {
+   "id": "yt:322DZNu0b7o",
+   "published": "2026-11-09",
+   "decided": "2026-12-04 11:14",
+   "creator": "",
+   "title": "",
+   "reason": "an upload of a source already taken (mianbei-argent-flow-2, read from the Bilibili copy)"
+  },
+  {
+   "id": "BV12NWu6PEy5",
+   "published": "2026-11-10",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: joke video (沙雕, 神人)"
+  },
+  {
+   "id": "BV11bW96xE5e",
+   "published": "2026-11-12",
+   "decided": "2026-12-02 11:47",
+   "creator": "绝命笋干",
+   "title": "【终末地密境行者四期】密境行者-画外遗光全宝箱三星攻略",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1CdWR6dE82",
+   "published": "2026-11-12",
+   "decided": "2026-12-02 11:47",
+   "creator": "你的影月月",
+   "title": "【终末地】密境行者-画外遗光 活动攻略",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1CfWR69EMk",
+   "published": "2026-11-12",
+   "decided": "2026-12-02 11:47",
+   "creator": "楼楼地给给",
+   "title": "神人新约：不战技，不大招，不走路，不闪避，居轻松镀层？",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1WiW96DEP2",
+   "published": "2026-11-12",
+   "decided": "2026-12-02 11:47",
+   "creator": "YZ-月咒",
+   "title": "【危机合约#2浸蓝作战】诀祀洁梨 55分登顶",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1XkWo6VEYs",
+   "published": "2026-11-12",
+   "decided": "2026-12-02 11:47",
+   "creator": "自在道爷",
+   "title": "【浸蓝测试作战】霍金也能抄的镀层作业",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1fHWX63EC5",
+   "published": "2026-11-12",
+   "decided": "2026-12-02 11:47",
+   "creator": "萧然Q",
+   "title": "【终末地】密境行者四期 画外遗光 全三星宝箱攻略",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1vasP6PEks",
+   "published": "2026-11-16",
+   "decided": "2026-12-02 11:47",
+   "creator": "YaCkylove",
+   "title": "【卫戍协议】基础运营思路+全阵容玩法速览",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1YUsy6yErx",
+   "published": "2026-11-18",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "终末地拿下GooglePlay2026年度最佳游戏，TGA提名年度最佳移动游戏",
+   "reason": "not a guide: news, preview or promotion"
+  },
+  {
+   "id": "nga:47946313",
+   "published": "2026-11-19",
+   "decided": "2026-12-02 11:47",
+   "creator": "氵游",
+   "title": "以防有的人不知道，祀的画里刷珠子点位可以速降",
+   "reason": "not a guide: exploration trick"
+  },
+  {
+   "id": "BV13YyxzXEt4",
+   "published": "2026-11-20",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: joke play (整活搞笑)"
+  },
+  {
+   "id": "BV1iJyWzXEMx",
+   "published": "2026-11-20",
+   "decided": "2026-12-02 11:47",
+   "creator": "天马行空draw",
+   "title": "一句话评价卫戍协议所有装备",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV15ZyYzUEqz",
+   "published": "2026-11-21",
+   "decided": "2026-12-02 11:47",
+   "creator": "爱画画的暮雨",
+   "title": "【终末地】什么是罗德岛？前世与今生的详细讲解",
+   "reason": "not a guide: world lore"
+  },
+  {
+   "id": "BV1FUyYzRE9M",
+   "published": "2026-11-21",
+   "decided": "2026-12-02 11:47",
+   "creator": "辩天仙",
+   "title": "锐评卫戍五本六本干员规程赛季还有谁要叠层！",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1fUyYz9E4K",
+   "published": "2026-11-21",
+   "decided": "2026-12-02 11:47",
+   "creator": "二色彩虹",
+   "title": "小刻前瞻解析，并非自然队专属！",
+   "reason": "not a guide: preview analysis before the operator was released"
+  },
+  {
+   "id": "BV1fuyYznE2u",
+   "published": "2026-11-21",
+   "decided": "2026-12-02 11:47",
+   "creator": "梦轩dada",
+   "title": "【终末地】9个新角色？凯尔希莅临！小刻进池？",
+   "reason": "not a guide: preview of the next version"
+  },
+  {
+   "id": "BV1r1yYzdErS",
+   "published": "2026-11-21",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "好想玩终末地2.0！十个新卫星，四张新地图，厂长变村长",
+   "reason": "not a guide: preview of the next version"
+  },
+  {
+   "id": "BV1agyiz7EAi",
+   "published": "2026-11-22",
+   "decided": "2026-12-02 11:47",
+   "creator": "叫我棉被",
+   "title": "【终末地】1.7前瞻省流 小刻技能/配队解析 2.0版本罗德岛登场",
+   "reason": "not a guide: preview of the next version"
+  },
+  {
+   "id": "BV1kFyHzZEuK",
+   "published": "2026-11-23",
+   "decided": "2026-12-02 11:47",
+   "creator": "克劳德的第九艺术世界",
+   "title": "【终末地】重铸物理荣光！即将迎来大变！米米诺 技能解析 配队预测",
+   "reason": "not a guide: preview of the next version"
+  },
+  {
+   "id": "nga:47970075",
+   "published": "2026-11-23",
+   "decided": "2026-12-02 11:47",
+   "creator": "联星回响",
+   "title": "话说这次前瞻把2.0预告了，1.7后半还会有前瞻视频看吗",
+   "reason": "not a guide: a question or chat thread"
+  },
+  {
+   "id": "BV1zayozXEJx",
+   "published": "2026-11-24",
+   "decided": "2026-12-02 11:47",
+   "creator": "再见261",
+   "title": "【终末地】1.7-春节回坑玩家性价比最高的抽取规划",
+   "reason": "pull planning tied to banner dates (time-limited)"
+  },
+  {
+   "id": "BV14uyrzWE3t",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:47",
+   "creator": "澈澈Fault",
+   "title": "【终末地】战争回响·游离赛季 丨全残酷关卡三星",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV185yBzpEvm",
+   "published": "2026-11-25",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: collection route, quest walkthrough or achievements"
+  },
+  {
+   "id": "BV1VXy6zNEyJ",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:47",
+   "creator": "你的影月月",
+   "title": "【终末地一条龙全收集】旧水坝",
+   "reason": "not a guide: collection route, quest walkthrough or achievements"
+  },
+  {
+   "id": "BV1mCyzzHEUK",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:47",
+   "creator": "星野余情",
+   "title": "【终末地1.7】新采集植物健谈的蘑菇跟跑收集视频",
+   "reason": "not a guide: collection route, quest walkthrough or achievements"
+  },
+  {
+   "id": "BV1neyBzzExo",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:47",
+   "creator": "绝命笋干",
+   "title": "【终末地一条龙全收集】武陵-旧水坝",
+   "reason": "not a guide: collection route, quest walkthrough or achievements"
+  },
+  {
+   "id": "BV1uFyrz8ESJ",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:47",
+   "creator": "你的影月月",
+   "title": "【终末地】旧水坝新增任务/武陵1.7",
+   "reason": "not a guide: collection route, quest walkthrough or achievements"
+  },
+  {
+   "id": "yt:cz53osO0KN8",
+   "published": "2026-11-25",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "好想玩终末地2.0！十个新卫星，四张新地图，厂长变村长",
+   "reason": "not a guide: preview of the next version"
+  },
+  {
+   "id": "BV1cWyCzQE8c",
+   "published": "2026-11-26",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: an eight-hour live exploration stream"
+  },
+  {
+   "id": "BV1kr1jzEEkf",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:47",
+   "creator": "最高裁判长四季",
+   "title": "孩子们，米提亚卡池什么时候才能复刻啊？",
+   "reason": "not a guide: pull showcase or gacha talk"
+  },
+  {
+   "id": "BV1q5y2zsEdy",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:47",
+   "creator": "谜之小海旋",
+   "title": "一个视频帮你获取1.7三个隐藏蚀刻章！",
+   "reason": "not a guide: collection route, quest walkthrough or achievements"
+  },
+  {
+   "id": "yt:F9gSH9-2e2o",
+   "published": "2026-11-26",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "終末地拿下GooglePlay2026年度最佳遊戲",
+   "reason": "not a guide: news, preview or promotion"
+  },
+  {
+   "id": "BV1Dw14zRE8e",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:47",
+   "creator": "楼楼地给给",
+   "title": "弱智攻略：诡异装备，神人技能，毫无逻辑的屎山代码攻略诞生！",
+   "reason": "not a guide: parody video"
+  },
+  {
+   "id": "yt:ahprJ_tsLJk",
+   "published": "2026-11-27",
+   "decided": "2026-12-02 11:47",
+   "creator": "让你爱上学习",
+   "title": "鷹角網絡公開登記“女管企鵝”美術著作權",
+   "reason": "not a guide: news, preview or promotion"
+  },
+  {
+   "id": "BV1ei14zaEz5",
+   "published": "2026-11-28",
+   "decided": "2026-12-02 11:47",
+   "creator": "路过的卡密呦",
+   "title": "谁是爱吃蜜饼的“概念神”？啥狗小刻是个怎样的人？【终末地人物志】",
+   "reason": "not a guide: character lore"
+  },
+  {
+   "id": "BV1xg1LzDETM",
+   "published": "2026-11-29",
+   "decided": "2026-12-02 11:47",
+   "creator": "自闭流星菇",
+   "title": "【明日方舟终末地】1.7版本干员梯度榜",
+   "reason": "a tier list: the section has no page for tier lists yet; waits on the owner deciding where tier lists go",
+   "held": true
+  },
+  {
+   "id": "BV1LN1dzjEnR",
+   "published": "2026-11-30",
+   "decided": "2026-12-02 11:47",
+   "creator": "楼楼地给给",
+   "title": "我开发了游戏内可视化技能轴工具，小刻也能学会大佬排轴了！",
+   "reason": "a player-built tool, which the site does not cover"
+  },
+  {
+   "id": "BV1M21iz2EVC",
+   "published": "2026-12-01",
+   "decided": "2026-12-05 18:16",
+   "creator": "一只钢铠鸦",
+   "title": "终末地1.7全干员强度综合评价，从夯到拉",
+   "reason": "a tier list: the section has no page for tier lists yet; waits on the owner deciding where tier lists go",
+   "held": true
+  },
+  {
+   "id": "nga:48014067",
+   "published": "2026-12-01",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "a mechanic (acting during the ultimate animation): a game fact for a fact page, not the section; named as a lead in the report"
+  },
+  {
+   "id": "BV11k1CzaEHz",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV15A1kz3EFC",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1F51CzQE3J",
+   "published": "2026-12-02",
+   "decided": "2026-12-05 18:16",
+   "creator": "Catmos",
+   "title": "【三位一体】究极轮椅难度8 不闪不躲 全程按死左键 01可用3套阵容参考",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry: 三位一体"
+  },
+  {
+   "id": "BV1GDkvz5EBM",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1Lq16zuE3j",
+   "published": "2026-12-02",
+   "decided": "2026-12-05 18:19",
+   "creator": "Riod卡可",
+   "title": "【明日方舟终末地】冰 电 火 物 自然「贯穿记录： 弩·残酷」视频攻略",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry: 战争回响 (贯穿记录)"
+  },
+  {
+   "id": "BV1Lq16zuEXH",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1SjkvzqEFB",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1TF1CzwEtD",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry: 战争回响, played as a joke"
+  },
+  {
+   "id": "BV1YA1kzgEkH",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1cT1rzUEBH",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1ca1kzHET1",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "BV1hK16z8ESg",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not this game (another game or Arknights main game)"
+  },
+  {
+   "id": "BV1pM1CzdEqw",
+   "published": "2026-12-02",
+   "decided": "2026-12-05 18:16",
+   "creator": "艾尔黛拉举世无双",
+   "title": "以防大家不知道，鹰角给我们留了一条武陵主基地到工业区的滑索路线",
+   "reason": "not a guide: exploration trick"
+  },
+  {
+   "id": "BV1uv1CzMEp8",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "nga:48026248",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "time-limited content (event or rotating challenge mode), which the section does not carry"
+  },
+  {
+   "id": "yt:Qv1g03MAWY8",
+   "published": "2026-12-02",
+   "decided": "2026-12-04 10:42",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: talk about paid test access and rebates"
+  },
+  {
+   "id": "yt:_gURdZkF3Wk",
+   "published": "2026-12-03",
+   "decided": "2026-12-05 18:16",
+   "creator": "让你爱上学习",
+   "title": "70%內容優化翻新！終末地全面測試前瞻直播細節梳理",
+   "reason": "not a guide: preview of the next version (test preview livestream)"
+  }
+ ]
 }
