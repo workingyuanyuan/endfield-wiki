@@ -8,7 +8,7 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版，國服；讓你愛上學習、叫我棉被、終末協約攻略組、bluemushoom、流曳、帝江攻略組、春风满马、大毛猴猴的 50 份攻略（Bilibili、NGA，2026-01-20 至 2026-11-28 發布，2026-11-29、2026-11-30、2026-12-01、2026-12-04、2026-12-05 讀取）"
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版，國服；讓你愛上學習、叫我棉被、終末協約攻略組、bluemushoom、流曳、帝江攻略組、春風滿馬、大毛猴猴的 50 份攻略（Bilibili、NGA，2026-01-20 至 2026-11-28 發布，2026-11-29、2026-11-30、2026-12-01、2026-12-04、2026-12-05 讀取）"
 lastVerified: 2026-12-05
 caveat: "每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。"
 sources:
@@ -50,7 +50,7 @@ sources:
     url: https://www.youtube.com/watch?v=KWq_Oa9BSZE
   - title: "【终末地】小刻首日攻略 提弗洛斯队全新搭档 回技增伤治疗三合一 队伍解析+养成推荐（Bilibili，叫我棉被、終末協約攻略組，2026-11-25）"
     url: https://www.bilibili.com/video/BV1GXyBz4Ezv/
-  - title: "【明日方舟终末地】蜜饼，好甜！小刻上手攻略一图流 提弗队标配先锋 含技能解析 武器装备 配队推荐（Bilibili，春风满马，2026-11-25）"
+  - title: "【明日方舟终末地】蜜饼，好甜！小刻上手攻略一图流 提弗队标配先锋 含技能解析 武器装备 配队推荐（Bilibili，春風滿馬，2026-11-25）"
     url: https://www.bilibili.com/video/BV11syBz1E55/
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解（Bilibili，叫我棉被、終末協約攻略組，2026-11-28）"
     url: https://www.bilibili.com/video/BV1jL1TzLEyt/
@@ -199,7 +199,7 @@ sources:
 | 叫我棉被、終末協約攻略組 | [【终末地】洁尔佩塔攻略 什么队都能进的万用插件？细节配队攻略+养成作业](https://www.bilibili.com/video/BV1ShFpz8EeE/) | 2026-02-07 | 國服 | 1.0 版 | [潔爾佩塔](/zh-tw/operators/gilberta/) |
 | 讓你愛上學習 | [小刻：飞刻时代，沸腾期待！干员实战攻略，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV1Lb1wzcEv2/)（[YouTube](https://www.youtube.com/watch?v=KWq_Oa9BSZE)） | 2026-11-25 | 國服 | 1.7 版 | [小刻](/zh-tw/operators/kay/) |
 | 叫我棉被、終末協約攻略組 | [【终末地】小刻首日攻略 提弗洛斯队全新搭档 回技增伤治疗三合一 队伍解析+养成推荐](https://www.bilibili.com/video/BV1GXyBz4Ezv/) | 2026-11-25 | 國服 | 1.7 版 | [小刻](/zh-tw/operators/kay/) |
-| 春风满马 | [【明日方舟终末地】蜜饼，好甜！小刻上手攻略一图流 提弗队标配先锋 含技能解析 武器装备 配队推荐](https://www.bilibili.com/video/BV11syBz1E55/) | 2026-11-25 | 國服 | 1.7 版 | [小刻](/zh-tw/operators/kay/) |
+| 春風滿馬 | [【明日方舟终末地】蜜饼，好甜！小刻上手攻略一图流 提弗队标配先锋 含技能解析 武器装备 配队推荐](https://www.bilibili.com/video/BV11syBz1E55/) | 2026-11-25 | 國服 | 1.7 版 | [小刻](/zh-tw/operators/kay/) |
 | 叫我棉被、終末協約攻略組 | [【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解](https://www.bilibili.com/video/BV1jL1TzLEyt/) | 2026-11-28 | 國服 | 1.7 版 | [小刻](/zh-tw/operators/kay/) |
 | 大毛猴猴 | [【终末地】开服回坑必看！莱万汀 原理攻略，火队全配队详解](https://www.bilibili.com/video/BV19eni67Eov/) | 2026-10-21 | 國服 | 1.6 版 | [萊萬汀](/zh-tw/operators/laevatain/) |
 | bluemushoom、流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-10-15 | 國服 | 1.6 版 | [別禮](/zh-tw/operators/last-rite/) |
