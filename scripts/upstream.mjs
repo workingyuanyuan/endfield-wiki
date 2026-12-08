@@ -6,6 +6,10 @@
 //   pnpm upstream --write    also record the notices and operator entries seen and the fingerprints
 //                            of the cited notices in upstream/manifest.json (exit 0 whatever it reports)
 //
+// A line whose `kind: id` is a key of upstream/held.json is printed as `held: <line> — <reason>`,
+// does not count as a difference, and --write does not record its notice or operator entry
+// (upstream/README.md).
+//
 // Four things are watched, read from the English pages, the pipeline scripts and the sources:
 //
 //   1. The official notice list (the bulletin API of web-news.gryphline.com), every page of it:
@@ -28,6 +32,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const DOCS = join(ROOT, 'src/content/docs');
 const MANIFEST = join(ROOT, 'upstream/manifest.json');
+const HELD = join(ROOT, 'upstream/held.json');
 const write = process.argv.includes('--write');
 
 const API = 'https://web-news.gryphline.com/api/bulletin';
@@ -62,6 +67,8 @@ const LANGUAGE_DIRS = new Set(['zh-tw', 'zh-cn', 'ja', 'ko']);
 // A plain client name, without personal details (see the root AGENTS.md).
 const HEADERS = { 'user-agent': 'Mozilla/5.0 (compatible; docs-site-upstream-check)' };
 
+/** The key a line is held by: its kind and id, the first two fields. */
+const keyOf = (line) => line.split(': ').slice(0, 2).join(': ');
 const sha256 = (text) => createHash('sha256').update(text).digest('hex');
 const day = (seconds) => new Date((seconds + 8 * 3600) * 1000).toISOString().slice(0, 10); // UTC+8
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -200,6 +207,9 @@ async function main() {
 	const oldNotices = new Map(old.notices.map((n) => [n.cid, n]));
 	const oldCited = old.cited;
 	const oldOperators = new Map(old.operators.map((o) => [o.key, o]));
+	const held = existsSync(HELD) ? JSON.parse(readFileSync(HELD, 'utf8')) : {};
+	// The ids of held lines: --write leaves their notices, fingerprints and operator entries as they were.
+	const heldIds = new Set(Object.keys(held).map((key) => key.split(': ')[1]));
 
 	const pages = englishPages(YAML);
 	const differences = [];
@@ -348,7 +358,12 @@ async function main() {
 		}
 	});
 
-	for (const line of [...differences, ...notes]) console.log(line);
+	const holding = differences.filter((line) => Object.hasOwn(held, keyOf(line)));
+	const open = differences.filter((line) => !Object.hasOwn(held, keyOf(line)));
+	for (const key of Object.keys(held)) if (!differences.some((line) => keyOf(line) === key)) notes.push(`note: held, not reported: ${key}`);
+	for (const line of open) console.log(line);
+	for (const line of holding) console.log(`held: ${line} — ${held[keyOf(line)]}`);
+	for (const line of notes) console.log(line);
 	const summary = [
 		`${counts.list ?? 0} notices in the list`,
 		`${counts.cited} cited notices of ${current.id} read`,
@@ -357,23 +372,36 @@ async function main() {
 		`${counts.operators ?? 0} operator entries`,
 		`${pages.length} pages`,
 	].filter(Boolean);
-	console.log(`${summary.join(', ')}; ${differences.length} differences, ${notes.length} notes.`);
+	console.log(`${summary.join(', ')}; ${open.length} differences, ${notes.length} notes, ${holding.length} held.`);
 	if (failures.length) throw new Error(failures.join('; '));
 
 	if (write) {
+		// A held notice that was not known stays out; a held cited notice or operator entry keeps its record.
+		for (const cid of heldIds) {
+			if (!notices.has(cid)) continue;
+			if (oldNotices.has(cid)) notices.set(cid, oldNotices.get(cid));
+			else notices.delete(cid);
+		}
+		for (const cid of Object.keys(cited)) {
+			if (!heldIds.has(cid)) continue;
+			if (oldCited[cid]) cited[cid] = oldCited[cid];
+			else delete cited[cid];
+		}
+		const recorded = operators.flatMap((e) => (!heldIds.has(e.key) ? [e] : oldOperators.has(e.key) ? [oldOperators.get(e.key)] : []));
+		for (const key of heldIds) if (oldOperators.has(key) && !operators.some((e) => e.key === key)) recorded.push(oldOperators.get(key));
 		const manifest = {
 			api: `${API}?${QUERY}`,
 			read: new Date().toISOString().slice(0, 10),
 			notices: [...notices.values(), ...[...citedBy.keys()].filter((cid) => !notices.has(cid) && oldNotices.has(cid)).map((cid) => oldNotices.get(cid))].sort((a, b) => b.date.localeCompare(a.date) || b.cid.localeCompare(a.cid)),
 			cited,
-			operators,
+			operators: recorded,
 		};
 		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest updated.');
 		return 0;
 	}
-	return differences.length ? 1 : 0;
+	return open.length ? 1 : 0;
 }
 
 try {
