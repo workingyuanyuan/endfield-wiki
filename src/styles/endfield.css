@@ -1,7 +1,8 @@
 /* Skin for the Endfield wiki. It borrows the layout language of the game's official
    site: white ground, grey panels, near-black ink, one signal yellow (#fffa00), square
-   corners, small spaced labels and a double slash before section names. No wordmark,
-   image or font of the publisher is used.
+   corners, small spaced labels and a double slash before section names; and from the
+   game's interface and trailers the traits at the end of this file (brackets, label
+   chips, hatching, '+' grid, tick ring). No wordmark, image or font of the publisher is used.
    Rule: every mark and prefix here is drawn with CSS and is never written into the page
    text, so the text an agent extracts from a page stays clean. Motion is at the end of
    this file. */
@@ -653,8 +654,9 @@ starlight-toc a[aria-current='true'] {
    flicker (opacity 0, 0.5, 0, 0.5, 0, then up to 1); a thin yellow line draws across
    before the title lands; a panel opens with a wipe from the left. Every animation runs
    once, on load or when the element first scrolls into view (the script in
-   SiteTitle.astro adds .ef-in). Nothing loops, images do not move, and all of it sits
-   inside prefers-reduced-motion: no-preference. A block waits unseen for its entrance
+   SiteTitle.astro adds .ef-in). Only the tick ring behind the table of contents keeps
+   going (end of this file); images do not move, and all of it sits inside
+   prefers-reduced-motion: no-preference. A block waits unseen for its entrance
    only while the script runs; without it, every block shows at once. */
 :root {
 	--ef-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -836,3 +838,134 @@ starlight-toc a[aria-current='true'] {
 .sl-markdown-content sup > a[data-footnote-ref]::after { content: ']'; }
 .sl-markdown-content .data-footnote-backref { text-decoration: none; margin-inline-start: 0.4em; }
 .sl-markdown-content .data-footnote-backref::after { content: '↩'; }
+
+/* Traits from the game's interface, menus and trailers, beside those of the official site:
+   square brackets around a name, a black label chip beside a grey value field, fine
+   diagonal hatching, a faint grid of '+' marks and a dotted tick ring that turns slowly.
+   All are drawn with backgrounds, borders and masks; no text is added to the page. */
+:root {
+	--ef-bracket: var(--ef-muted);
+	--ef-chip-bg: #e6e6e6;
+	--ef-chip-text: #111111;
+	--ef-field: #232323;
+	--ef-hatch: rgb(255 255 255 / 0.09);
+	--ef-trace: rgb(255 255 255 / 0.085);
+}
+:root[data-theme='light'] {
+	--ef-chip-bg: #191919;
+	--ef-chip-text: #ffffff;
+	--ef-field: #f0f0f0;
+	--ef-hatch: rgb(0 0 0 / 0.08);
+	--ef-trace: rgb(0 0 0 / 0.07);
+}
+
+/* Brackets around the page title, drawn as thin corner strokes, so a wrapped title never
+   leaves a bracket alone on a line and no glyph reaches the extracted text. */
+.content-panel h1#_top {
+	width: fit-content;
+	padding: 0.05em 0.55em;
+	background:
+		linear-gradient(var(--ef-bracket), var(--ef-bracket)) left top / 2px 100% no-repeat,
+		linear-gradient(var(--ef-bracket), var(--ef-bracket)) left top / 0.32em 2px no-repeat,
+		linear-gradient(var(--ef-bracket), var(--ef-bracket)) left bottom / 0.32em 2px no-repeat,
+		linear-gradient(var(--ef-bracket), var(--ef-bracket)) right top / 2px 100% no-repeat,
+		linear-gradient(var(--ef-bracket), var(--ef-bracket)) right top / 0.32em 2px no-repeat,
+		linear-gradient(var(--ef-bracket), var(--ef-bracket)) right bottom / 0.32em 2px no-repeat;
+}
+
+/* Two-column tables (a thing and its value): each row is a label chip beside a value field,
+   with a small gap between rows. Wider tables keep the inverse header row. */
+.sl-markdown-content table:not(:has(th:nth-child(3))):not(:where(.not-content *)) {
+	border-collapse: separate;
+	border-spacing: 0 3px;
+}
+.sl-markdown-content table:not(:has(th:nth-child(3))) th:not(:where(.not-content *)) {
+	background: transparent;
+	color: var(--ef-muted);
+	padding-block: 0 0.25rem;
+	border-bottom: 0;
+}
+.sl-markdown-content table:not(:has(th:nth-child(3))) tbody tr:not(:where(.not-content *)) {
+	background: transparent;
+}
+.sl-markdown-content table:not(:has(th:nth-child(3))) td:not(:where(.not-content *)) {
+	border-bottom: 0;
+	background: var(--ef-field);
+}
+.sl-markdown-content table:not(:has(th:nth-child(3))) td:first-child:not(:where(.not-content *)) {
+	background: var(--ef-chip-bg);
+	color: var(--ef-chip-text);
+	padding-inline-end: 1.25rem;
+}
+/* On a wide window the chip keeps its label on one line and takes only the width it needs;
+   on a phone it may wrap, so the value keeps room. */
+@media (min-width: 50rem) {
+	.sl-markdown-content table:not(:has(th:nth-child(3))) td:first-child:not(:where(.not-content *)) {
+		white-space: nowrap;
+		width: 1%;
+	}
+}
+.sl-markdown-content table:not(:has(th:nth-child(3))) td:first-child a:not(:where(.not-content *)),
+:root:not([data-theme='light']) .sl-markdown-content table:not(:has(th:nth-child(3))) td:first-child a:not(:where(.not-content *)) {
+	color: var(--ef-chip-text);
+	text-decoration-color: var(--ef-chip-text);
+}
+.sl-markdown-content td:not(:where(.not-content *)) {
+	font-variant-numeric: tabular-nums;
+}
+
+/* Page notes: a band of fine hatching under the heavy rule, and the labels as chips. */
+.sl-markdown-content .facts {
+	background:
+		repeating-linear-gradient(-45deg, var(--ef-hatch) 0 1px, transparent 1px 6px) top left / 100% 10px no-repeat,
+		var(--ef-panel);
+	padding-top: calc(1rem + 10px);
+}
+.sl-markdown-content .facts dt {
+	align-self: start;
+	width: fit-content;
+	padding: 0.05rem 0.5rem;
+	background: var(--ef-chip-bg);
+	color: var(--ef-chip-text);
+}
+
+/* Behind the sidebars only (LOOK.md, Motion): a faint grid of '+' marks that fades out
+   before the text column, and a dotted tick ring low in the table-of-contents column. */
+@media (min-width: 72rem) {
+	body::before {
+		content: '';
+		position: fixed;
+		inset: var(--sl-nav-height) 0 0 0;
+		z-index: -1;
+		pointer-events: none;
+		background-color: var(--ef-trace);
+		mask-image:
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cpath d='M48 43v10M43 48h10' stroke='%23000' stroke-width='1'/%3E%3C/svg%3E"),
+			linear-gradient(90deg, #000 0, #000 calc(var(--frame-gap) + var(--sl-sidebar-width) - 6rem), transparent calc(var(--frame-gap) + var(--sl-sidebar-width)), transparent calc(100% - var(--frame-gap) - var(--sl-sidebar-width)), #000 calc(100% - var(--frame-gap) - var(--sl-sidebar-width) + 6rem), #000 100%);
+		mask-composite: intersect;
+		mask-size: 96px 96px, 100% 100%;
+		mask-repeat: repeat, no-repeat;
+	}
+	:root[data-has-toc] body::after {
+		content: '';
+		position: fixed;
+		inset-inline-end: calc(var(--frame-gap) - 9rem);
+		bottom: -9rem;
+		width: 30rem;
+		height: 30rem;
+		z-index: -1;
+		pointer-events: none;
+		background-color: var(--ef-trace);
+		mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cg fill='none' stroke='%23000'%3E%3Ccircle cx='200' cy='200' r='190' stroke-width='10' stroke-dasharray='1.5 8.45'/%3E%3Ccircle cx='200' cy='200' r='168' stroke-width='5' stroke-dasharray='190 40 120 40 300 50 216'/%3E%3Ccircle cx='200' cy='200' r='150' stroke-width='1'/%3E%3Cpath d='M200 40v24M200 336v24M40 200h24M336 200h24' stroke-width='1.5'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+	}
+}
+/* The ring turns once in 240 s and keeps going. Its phase is set from the clock by the
+   script in SiteTitle.astro, so it does not start again on each page. */
+@media (prefers-reduced-motion: no-preference) and (min-width: 72rem) {
+	:root[data-has-toc] body::after {
+		animation: ef-turn 240s linear var(--ef-turn-at, 0s) infinite;
+	}
+}
+@keyframes ef-turn {
+	to { transform: rotate(1turn); }
+}

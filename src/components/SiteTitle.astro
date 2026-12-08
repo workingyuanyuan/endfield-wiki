@@ -34,6 +34,9 @@ const sections = sidebar
 	// without IntersectionObserver nothing is hidden.
 	const motion = matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window;
 	if (motion) document.documentElement.classList.add('ef-motion');
+	// The tick ring behind the table of contents takes its phase from the clock, so that it
+	// carries on across pages instead of starting again (end of endfield.css).
+	document.documentElement.style.setProperty('--ef-turn-at', `${-((Date.now() / 1000) % 240)}s`);
 	document.addEventListener('DOMContentLoaded', () => {
 		if (!motion) return;
 		const targets = document.querySelectorAll(
