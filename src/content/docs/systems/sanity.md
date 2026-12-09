@@ -48,7 +48,7 @@ A Sanity Usage Permit doubles both the Sanity spent and the rewards of a claim; 
 
 ## Exploration Level
 
-The Exploration Level sets the operator level cap and the lowest enemy level in the world, and opens higher Protocol Space levels, Severe Energy Alluvium and Deep Dive Mode. Levels 4 to 7 each need an Authority Level and a mission.
+The Exploration Level sets the operator level cap and the lowest enemy level in the world, and opens higher Protocol Space levels, Severe Energy Alluvium and Deep Dive Mode. Levels 4 to 7 each need an [Authority Level](/systems/authority-level/) and a mission.
 
 | Exploration Level | Operator level cap | Lowest enemy level | Authority Level needed | Opens |
 | --- | --- | --- | --- | --- |

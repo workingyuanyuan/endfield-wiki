@@ -26,6 +26,7 @@ sources:
 | [Combat mechanics](/systems/combat/) | Damage types, Arts Inflictions, Arts Bursts and Reactions, Physical Statuses, Stagger, SP |
 | [Operator progression](/systems/operator-progression/) | Level caps, promotion materials, skill levels, talents, potentials, attributes |
 | [Sanity and Protocol Spaces](/systems/sanity/) | Sanity recovery and cap, Exploration Levels, what each Protocol Space, Crisis Drill and RE-Crisis gives, Severe Energy Alluvium stats by site and by weapon |
+| [Authority and Exploration Levels](/systems/authority-level/) | Operational EXP and rewards of all 60 Authority Levels, the Operational Manual, what each Exploration Level needs and opens |
 | [Materials list](/systems/materials/) | Every progression and rare material with its use and sources, Mastery and Promotion IV materials of each operator, weapon Tuning |
 | [Weapons list](/systems/weapons/) | All 86 weapons by type and rarity, with Essence stats, the operators the game recommends them for, and names in three scripts |
 | [Gear sets](/systems/gear/) | The 24 gear sets and their 3-piece effects |

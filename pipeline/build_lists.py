@@ -1,8 +1,8 @@
 """Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
-materials.
+materials, Authority and Exploration Levels.
 
 Usage: python3 -I pipeline/build_lists.py
-Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials}.md
+Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -475,6 +475,42 @@ SANITY = load('sanity.json')
 SITE_NAME = re.compile(r'^.*?(?:: |\s*[·・]\s*)')
 
 
+def sanity_unlocks():
+    """Exploration Level at which Protocol Space Levels 3 to 5 open, Severe Energy Alluvium appears
+    and Deep Dive Mode opens."""
+    unlock = {}
+    for s in SANITY['series']:
+        for st in s['stages']:
+            if st['unlockEL']:
+                assert unlock.setdefault(st['difficulty'], st['unlockEL']) == st['unlockEL'], st['id']
+    first_severe = min(x['level'] for x in SANITY['explorationLevels'] if x['alluvium'][0])
+    return unlock, first_severe, SANITY['sanity']['deepDiveLevel']
+
+
+def el_table(lang):
+    """The Exploration Level table of the Sanity and Authority Level pages, and the disagreement
+    with the English fan wiki under it."""
+    L = chooser(lang)
+    T = lambda en: SANITY['terms'][en][lang]  # noqa: E731
+    sep = bp.sep_of(lang)
+    ps, el, al, sea = T('Protocol Space'), T('Exploration Level'), T('Authority Level'), T('Severe Energy Alluvium')
+    dd, rc, cd = T('Deep Dive Mode'), T('RE-Crisis'), T('Crisis Drills')
+    unlock, first_severe, dl = sanity_unlocks()
+    opens = {}
+    for d in sorted(unlock):
+        opens.setdefault(unlock[d], []).append(L(f'Protocol Space Level {d}', f'協議空間等級 {d}', f'{ps}レベル{d}', f'{ps} 레벨 {d}'))
+    opens.setdefault(first_severe, []).append(sea)
+    opens.setdefault(dl, []).append(L(f'{dd} of Crisis Drills and RE-Crisis', f'{cd}與{rc}的{dd}', f'{cd}と{rc}の{dd}', f'{josa(cd, AND)} {rc}의 {dd}'))
+    out = [L(f'| {el} | Operator level cap | Lowest enemy level | {al} needed | Opens |', f'| {el} | 幹員等級上限 | 敵人最低等級 | 需要的{al} | 開放 |',
+             f'| {el} | オペレーターのレベル上限 | 敵の最低レベル | 必要な{al} | 開放 |', f'| {el} | 오퍼레이터 레벨 상한 | 적 최저 레벨 | 필요한 {al} | 개방 |'),
+           '| --- | --- | --- | --- | --- |']
+    for x in SANITY['explorationLevels']:
+        out.append(f"| {x['level']} | {x['operatorCap']} | {x['enemyLevel']} | {x['authority'] or '–'} | {sep.join(opens.get(x['level'], []))} |")
+    out += ['', L('The English fan wiki ties Authority Level 25 to Exploration Level 3 instead of 4.', f'英文玩家維基把{al} 25 列為{el} 3 的條件，而不是 4。',
+                  f'英語のファンWikiは、{al}25を{el}4ではなく3の条件としている。', f'영어 팬 위키는 {al} 25를 {el} 4가 아닌 3의 조건으로 적는다.')]
+    return out
+
+
 def sanity(lang):
     L = chooser(lang)
     S = SANITY['sanity']
@@ -492,14 +528,8 @@ def sanity(lang):
     max_cap, start_cap = caps[60], caps[1]
     per_day = 86400 // S['regenSeconds'] * S['regenValue']
     mins, secs = divmod(S['regenSeconds'], 60)
-    unlock = {}
-    for s in SANITY['series']:
-        for st in s['stages']:
-            if st['unlockEL']:
-                assert unlock.setdefault(st['difficulty'], st['unlockEL']) == st['unlockEL'], st['id']
+    unlock, first_severe, dl = sanity_unlocks()
     u3, u4, u5 = unlock[3], unlock[4], unlock[5]
-    dl = S['deepDiveLevel']
-    first_severe = min(x['level'] for x in SANITY['explorationLevels'] if x['alluvium'][0])
     desc = L(f'Sanity is the stamina spent on Protocol Spaces and Severe Energy Alluvium: {per_day} a day, a cap of {start_cap} to {max_cap}.',
              f'理智是用於協議空間與重度能量淤積點的體力：每天恢復 {per_day}，上限 {start_cap} 到 {max_cap}。',
              f'{san}は{ps}と{sea}で使うスタミナで、1日{per_day}回復し、上限は{start_cap}〜{max_cap}。',
@@ -575,23 +605,13 @@ def sanity(lang):
               f'{josa(sp, OBJ)} 쓰면 한 번 받을 때 소모하는 {josa(san, AND)} 보상이 모두 2배가 된다. 소모 {san} {pm}마다 1장이 필요하다.')]
 
     # Exploration Level
-    opens = {}
-    for d in sorted(unlock):
-        opens.setdefault(unlock[d], []).append(L(f'Protocol Space Level {d}', f'協議空間等級 {d}', f'{ps}レベル{d}', f'{ps} 레벨 {d}'))
-    opens.setdefault(first_severe, []).append(sea)
-    opens.setdefault(dl, []).append(L(f'{dd} of Crisis Drills and RE-Crisis', f'{cd}與{rc}的{dd}', f'{cd}と{rc}の{dd}', f'{josa(cd, AND)} {rc}의 {dd}'))
+    al_link = link(lang, al, 'systems/authority-level')
     out += ['', f'## {el}', '',
-            L('The Exploration Level sets the operator level cap and the lowest enemy level in the world, and opens higher Protocol Space levels, Severe Energy Alluvium and Deep Dive Mode. Levels 4 to 7 each need an Authority Level and a mission.',
-              f'{el}決定幹員等級上限與野外敵人的最低等級，並開放更高的協議空間等級、{sea}與{dd}。等級 4 到 7 各需要一定的{al}並完成一項任務。',
-              f'{el}はオペレーターのレベル上限とフィールドの敵の最低レベルを決め、より高い{ps}レベル、{sea}、{dd}を開放する。レベル4〜7には、それぞれ{al}と任務1つが必要である。',
-              f'{josa(el, TOPIC)} 오퍼레이터 레벨 상한과 필드 적의 최저 레벨을 정하고, 더 높은 {ps} 레벨, {sea}, {josa(dd, OBJ)} 연다. 레벨 4~7에는 각각 {josa(al, AND)} 임무 1개가 필요하다.'), '',
-            L(f'| {el} | Operator level cap | Lowest enemy level | {al} needed | Opens |', f'| {el} | 幹員等級上限 | 敵人最低等級 | 需要的{al} | 開放 |',
-              f'| {el} | オペレーターのレベル上限 | 敵の最低レベル | 必要な{al} | 開放 |', f'| {el} | 오퍼레이터 레벨 상한 | 적 최저 레벨 | 필요한 {al} | 개방 |'),
-            '| --- | --- | --- | --- | --- |']
-    for x in SANITY['explorationLevels']:
-        out.append(f"| {x['level']} | {x['operatorCap']} | {x['enemyLevel']} | {x['authority'] or '–'} | {sep.join(opens.get(x['level'], []))} |")
-    out += ['', L('The English fan wiki ties Authority Level 25 to Exploration Level 3 instead of 4.', f'英文玩家維基把{al} 25 列為{el} 3 的條件，而不是 4。',
-                  f'英語のファンWikiは、{al}25を{el}4ではなく3の条件としている。', f'영어 팬 위키는 {al} 25를 {el} 4가 아닌 3의 조건으로 적는다.')]
+            L(f'The Exploration Level sets the operator level cap and the lowest enemy level in the world, and opens higher Protocol Space levels, Severe Energy Alluvium and Deep Dive Mode. Levels 4 to 7 each need an {al_link} and a mission.',
+              f'{el}決定幹員等級上限與野外敵人的最低等級，並開放更高的協議空間等級、{sea}與{dd}。等級 4 到 7 各需要一定的{al_link}並完成一項任務。',
+              f'{el}はオペレーターのレベル上限とフィールドの敵の最低レベルを決め、より高い{ps}レベル、{sea}、{dd}を開放する。レベル4〜7には、それぞれ{al_link}と任務1つが必要である。',
+              f'{josa(el, TOPIC)} 오퍼레이터 레벨 상한과 필드 적의 최저 레벨을 정하고, 더 높은 {ps} 레벨, {sea}, {josa(dd, OBJ)} 연다. 레벨 4~7에는 각각 {josa(al, AND).replace(al, al_link)} 임무 1개가 필요하다.'), '']
+    out += el_table(lang)
 
     # Protocol Spaces
     two_sets = [s for s in SANITY['series'] if any('otherSet' in st for st in s['stages'])]
@@ -891,6 +911,145 @@ def materials(lang):
     write('systems', 'materials', lang, out)
 
 
+AUTHORITY = load('authority.json')
+
+
+def authority(lang):
+    L = chooser(lang)
+    A = AUTHORITY
+    T = lambda en: A['terms'][en][lang]  # noqa: E731
+    I = lambda i: A['items'][i][lang]  # noqa: E731
+    sep = bp.sep_of(lang)
+    al, el, opx, om, oro = T('Authority Level'), T('Exploration Level'), T('Operational EXP'), T('Operational Manual'), T('Oroberyl')
+    san, ps, sea = T('Sanity'), T('Protocol Space'), T('Severe Energy Alluvium')
+    titles = {EN: 'Authority and Exploration Levels', ZH: '權限等階與探索等級', CN: '权限等阶与探索等级',
+              JA: f"{A['terms']['Authority Level'][JA]}と{A['terms']['Exploration Level'][JA]}",
+              KO: f"{josa(A['terms']['Authority Level'][KO], AND)} {A['terms']['Exploration Level'][KO]}"}
+    lv = A['levels']
+    top, n_el = lv[-1]['level'], len(SANITY['explorationLevels'])
+    total = lv[-1]['total']
+    at50 = next(x['total'] for x in lv if x['level'] == 50)
+    late = total - at50
+    pct = round(late * 100 / total)
+    gates = [x['authority'] for x in SANITY['explorationLevels'] if x['authority']]
+    g_from = min(x['level'] for x in SANITY['explorationLevels'] if x['authority'])
+    g_to = max(x['level'] for x in SANITY['explorationLevels'])
+    gl = sep.join(str(g) for g in gates)
+    X = A['exploration']
+    assert g_from == X['trialFrom'] + 1
+    desc = L(f'Authority Level: {top} levels, raised by Operational EXP. The {n_el} Exploration Levels set the operator level cap.',
+             f'{al}共 {top} 級，靠{opx}提升；{el}共 {n_el} 級，決定幹員等級上限與野外敵人等級。',
+             f'{al}は全{top}段階で{opx}で上がり、{el}は全{n_el}段階でオペレーターのレベル上限と敵のレベルを決める。',
+             f'{josa(al, TOPIC)} 총 {top}단계로 {josa(opx, TO)} 오르고, {josa(el, TOPIC)} 총 {n_el}단계로 오퍼레이터 레벨 상한과 적 레벨을 정한다.')
+    caveat = L(f'The Exploration Level does not rise with the main missions alone: Levels {g_from} to {g_to} each need Authority Level {gl} first, then a trial mission.',
+               f'{el}不會只隨主線任務提升：{g_from} 到 {g_to} 級要先分別達到{al} {gl}，再完成一項試煉任務。',
+               f'{el}はメイン任務だけでは上がらない。レベル{g_from}〜{g_to}には、それぞれ先に{al}{gl}が必要で、そのうえで試練の任務を1つクリアする。',
+               f'{josa(el, TOPIC)} 메인 임무만으로는 오르지 않는다. 레벨 {g_from}~{g_to}에는 각각 먼저 {al} {josa(gl, SUBJ)} 필요하고, 그다음 시련 임무 1개를 완료해야 한다.')
+    ui_src = bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/TextTable.json'
+    sources = [(L('In-game text of the Authority Level, Operational Manual and Exploration Level screens, TextTable (game data 1.7)',
+                  f'遊戲內{al}、{om}與{el}畫面的文字，TextTable（遊戲資料 1.7）',
+                  f'ゲーム内の{al}・{om}・{el}画面のテキスト、TextTable（ゲームデータ 1.7）',
+                  f'게임 내 {al}·{om}·{el} 화면 텍스트, TextTable(게임 데이터 1.7)'), ui_src),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (L('Endfield Talos Wiki, Authority Level', 'Endfield Talos Wiki 的 Authority Level 頁', 'Endfield Talos Wiki、Authority Level', 'Endfield Talos Wiki, Authority Level'),
+                'https://endfield.wiki.gg/wiki/Authority_Level'),
+               (L('Endfield Talos Wiki, Operational Manual', 'Endfield Talos Wiki 的 Operational Manual 頁', 'Endfield Talos Wiki、Operational Manual', 'Endfield Talos Wiki, Operational Manual'),
+                'https://endfield.wiki.gg/wiki/Operational_Manual'),
+               (L('Endfield Talos Wiki, Exploration Level', 'Endfield Talos Wiki 的 Exploration Level 頁', 'Endfield Talos Wiki、Exploration Level', 'Endfield Talos Wiki, Exploration Level'),
+                'https://endfield.wiki.gg/wiki/Exploration_Level')]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-09')
+
+    # Authority Level
+    oro_total = sum(n for x in lv for i, n in x['rewards'] if i == 'item_diamond')
+    tpl = lambda x: [i for i, _ in x['rewards'] if i.startswith('item_formu_')]  # noqa: E731
+    other = lambda x: [(i, n) for i, n in x['rewards'] if i != 'item_diamond' and not i.startswith('item_formu_')]  # noqa: E731
+    with_tpl = [x['level'] for x in lv if tpl(x)]
+    gear_type = {A['itemType'][i][lang] for x in lv for i in tpl(x)}
+    assert len(gear_type) == 1
+    gear_type = gear_type.pop()
+    assert A['templates'] == sum(len(tpl(x)) for x in lv)
+    gear = link(lang, L('Gear sets', '裝備套裝', '装備セット', '장비 세트'), 'systems/gear')
+    sl = link(lang, san, 'systems/sanity')
+    out += [f'## {al}', '',
+            L(f'Raising the Authority Level from 1 to {top} takes {total:,} {opx} in all; Level 50 is reached at {at50:,}, and the last ten levels take the other {late:,} ({pct}%). Each level up gives {oro}, {oro_total:,} in all, and raises the {sl} cap. Of the levels from {with_tpl[0]} to {with_tpl[-1]}, {len(with_tpl)} also give {gear_type}s, which unlock crafting a piece of gear ({gear}), {A["templates"]} in all. Some main missions go on only from a given {al}.',
+              f'{al}從 1 級升到 {top} 級共需 {total:,} 點{opx}；到 50 級需 {at50:,} 點，最後十級另需 {late:,} 點（{pct}%）。每升一級得到{oro}，共 {oro_total:,} 個，並提高{sl}上限。{with_tpl[0]} 到 {with_tpl[-1]} 級之中有 {len(with_tpl)} 級另給{gear_type}，用來解鎖對應裝備的製造（{gear}），共 {A["templates"]} 個。部分主線任務要達到一定的{al}才能繼續。',
+              f'{al}を1から{top}まで上げるには{opx}が合計{total:,}必要で、50までに{at50:,}、最後の10段階に残りの{late:,}（{pct}%）がかかる。1段階上がるごとに{oro}が手に入り（合計{oro_total:,}）、{sl}の上限が上がる。{with_tpl[0]}〜{with_tpl[-1]}のうち{len(with_tpl)}段階では、装備の製造を解放する{gear_type}も手に入る（{gear}、合計{A["templates"]}個）。メイン任務の一部は、一定の{al}に達するまで先に進めない。',
+              f'{josa(al, OBJ)} 1에서 {top}까지 올리려면 {josa(opx, SUBJ)} 총 {total:,} 필요하며, 50까지 {at50:,}, 마지막 10단계에 나머지 {late:,}({pct}%)가 든다. 1단계 오를 때마다 {josa(oro, OBJ)} 받으며(총 {oro_total:,}), {sl} 상한이 오른다. {with_tpl[0]}~{with_tpl[-1]} 중 {len(with_tpl)}단계에서는 장비 제작을 여는 {gear_type}도 받는다({gear}, 총 {A["templates"]}개). 일부 메인 임무는 일정 {al}에 이르러야 계속할 수 있다.'), '',
+            L(f'| {al} | {opx} to reach it | {opx} in all | {san} cap | {oro} | {gear_type} | Other rewards |',
+              f'| {al} | 升到此級的{opx} | 累計{opx} | {san}上限 | {oro} | {gear_type} | 其他獎勵 |',
+              f'| {al} | この段階までの{opx} | 累計{opx} | {san}上限 | {oro} | {gear_type} | その他の報酬 |',
+              f'| {al} | 이 단계까지의 {opx} | 누적 {opx} | {san} 상한 | {oro} | {gear_type} | 기타 보상 |'),
+            '| --- | --- | --- | --- | --- | --- | --- |']
+    for x in lv:
+        o = dict(x['rewards']).get('item_diamond', 0)
+        out.append(f"| {x['level']} | {x['exp'] and f'{x["exp"]:,}' or '–'} | {x['total']:,} | {x['sanityCap']} | {o or '–'} | {sep.join(I(i) for i in tpl(x))} | "
+                   f"{sep.join(f'{I(i)} ×{n:,}' if n > 1 else I(i) for i, n in other(x))} |")
+    fc = [x['level'] for x in lv if any(i == 'item_equip_script_2' for i, _ in x['rewards'])]
+    t28 = [x for x in with_tpl if x >= 28]
+    fcn = I('item_equip_script_2')
+    out += ['', L(f'The English fan wiki gives the {gear_type}s of Levels {t28[0]} to {t28[-1]} each one level later, and {fcn} at Levels {fc[0] + 2} to {fc[-1] + 2} instead of {fc[0]} to {fc[-1]}.',
+                  f'英文玩家維基把 {t28[0]} 到 {t28[-1]} 級的{gear_type}各列在下一級，把{fcn}列在 {fc[0] + 2} 到 {fc[-1] + 2} 級，而不是 {fc[0]} 到 {fc[-1]} 級。',
+                  f'英語のファンWikiは、{t28[0]}〜{t28[-1]}の{gear_type}をそれぞれ1つ上の段階に、{fcn}を{fc[0]}〜{fc[-1]}ではなく{fc[0] + 2}〜{fc[-1] + 2}に載せている。',
+                  f'영어 팬 위키는 {t28[0]}~{t28[-1]}의 {josa(gear_type, OBJ)} 각각 한 단계 위에, {josa(fcn, OBJ)} {fc[0]}~{fc[-1]}이 아닌 {fc[0] + 2}~{fc[-1] + 2}에 적는다.')]
+
+    # Operational EXP and the Operational Manual
+    per_sanity = {x['alluvium'][1] // x['alluvium'][0] for x in SANITY['explorationLevels'] if x['alluvium'][0]}
+    assert per_sanity == {6}, per_sanity
+    per_sanity = per_sanity.pop()
+    sev = [x['alluvium'][1] for x in SANITY['explorationLevels'] if x['alluvium'][0]]
+    sev_s = [x['alluvium'][0] for x in SANITY['explorationLevels'] if x['alluvium'][0]]
+    stages = A['manual']
+    exps = sorted({t['exp'] for s in stages for t in s['tasks']})
+    region = {'valley': T('Valley IV'), 'wuling': T('Wuling')}
+    out += ['', f'## {opx}', '',
+            L(f'{opx} comes from missions, exploring the world, {ps}s, placing mining rigs and the {om}. Each {san} spent on rewards gives {per_sanity} {opx}: a claim at a {sea} costs {sev_s[0]} to {sev_s[-1]} {san} and gives {sev[0]} to {sev[-1]}.',
+              f'{opx}來自任務、野外探索、{ps}、擺放礦機與{om}。領取獎勵時每消耗 1 點{san}得到 {per_sanity} 點{opx}：{sea}每次領取消耗 {sev_s[0]} 到 {sev_s[-1]} 點{san}，得到 {sev[0]} 到 {sev[-1]} 點。',
+              f'{opx}は任務、フィールド探索、{ps}、採掘機の設置、{om}で手に入る。報酬の受け取りで{san}を1使うごとに{opx}が{per_sanity}手に入る。{sea}では1回に{san}を{sev_s[0]}〜{sev_s[-1]}使い、{sev[0]}〜{sev[-1]}手に入る。',
+              f'{josa(opx, TOPIC)} 임무, 필드 탐색, {ps}, 채굴기 설치, {om}에서 얻는다. 보상을 받을 때 {josa(san, OBJ)} 1 쓸 때마다 {josa(opx, SUBJ)} {per_sanity} 들어온다. {sea}에서는 1회에 {josa(san, OBJ)} {sev_s[0]}~{sev_s[-1]} 쓰고 {sev[0]}~{sev[-1]}을 얻는다.'), '',
+            f'### {om}', '',
+            L(f'The {om} has {len(stages)} stages of missions; a stage opens once every mission of the one before it is done. Each mission gives {exps[0]} to {exps[-1]} {opx}, and each finished stage gives the stage reward below.',
+              f'{om}的任務分 {len(stages)} 個階段，完成一個階段的所有任務後開放下一階段。每項任務給 {exps[0]} 到 {exps[-1]} 點{opx}，完成一個階段另得下表的階段獎勵。',
+              f'{om}の任務は{len(stages)}段階に分かれ、ひとつの段階の任務をすべて終えると次の段階が開く。任務1つで{opx}が{exps[0]}〜{exps[-1]}手に入り、段階を終えるとさらに下の表の段階報酬が手に入る。',
+              f'{om}의 임무는 {len(stages)}단계로 나뉘며, 한 단계의 임무를 모두 마치면 다음 단계가 열린다. 임무 1개마다 {josa(opx, SUBJ)} {exps[0]}~{exps[-1]} 들어오고, 단계를 마치면 아래 표의 단계 보상을 받는다.'), '',
+            L(f'| Stage | Missions | {opx} per mission | Stage reward |', f'| 階段 | 任務 | 每項任務的{opx} | 階段獎勵 |',
+              f'| 段階 | 任務 | 任務1つの{opx} | 段階報酬 |', f'| 단계 | 임무 | 임무당 {opx} | 단계 보상 |'),
+            '| --- | --- | --- | --- |']
+    for s in stages:
+        slots = [t for t in s['tasks'] if t['region'] != 'wuling']
+        pairs = sum(1 for t in s['tasks'] if t['region'] == 'wuling')
+        n = str(len(slots))
+        if pairs:
+            n += L(f' ({pairs} with a {region["valley"]} form and a {region["wuling"]} form)', f'（其中 {pairs} 項分{region["valley"]}版與{region["wuling"]}版）',
+                   f'（うち{pairs}つは{region["valley"]}版と{region["wuling"]}版がある）', f'(그중 {pairs}개는 {region["valley"]}판과 {region["wuling"]}판이 있음)')
+        e = {t['exp'] for t in s['tasks']}
+        assert len(e) == 1, s['stage']
+        out.append(f"| {s['stage']} | {n} | {e.pop()} | {sep.join(f'{I(i)} ×{c:,}' if c > 1 else I(i) for i, c in s['reward'])} |")
+    crate = next(i for i, _ in stages[-1]['reward'] if i.startswith('item_case_'))
+    ecc = MATERIALS['materials']['item_expcard_stage2_low']['name'][lang]   # Elementary Cognitive Carrier
+    out += ['', L(f'The English fan wiki gives {ecc} ×8 for stage {len(stages)} instead of {I(crate)} ×8.',
+                  f'英文玩家維基把第 {len(stages)} 階段的{I(crate)} ×8 列為{ecc} ×8。',
+                  f'英語のファンWikiは、第{len(stages)}段階の{I(crate)}×8を{ecc}×8としている。',
+                  f'영어 팬 위키는 {len(stages)}단계의 {I(crate)} ×8을 {ecc} ×8로 적는다.')]
+
+    # Exploration Level
+    eff = {int(k): v for k, v in X['levelUpEffects'].items()}
+    assert all(X['gatherablesUp'] in eff[k] and X['enemiesUp'] in eff[k] for k in eff if k > 1), eff
+    lf, wh = X['lowerFrom'], X['lowerWaitHours']
+    out += ['', f'## {el}', '',
+            L(f'The Exploration Level rises with the main missions; from Level {g_from} each level also needs a trial mission and an {al}. Each level up raises the enemy level in every area, and the number of some rare gatherables and rare minerals in the world and how many grow back each day.',
+              f'{el}隨主線任務提升；{g_from} 級起每級還要完成一項試煉任務並達到一定的{al}。每升一級，各地區的敵人等級提高，部分稀有採集物與稀有礦物的存在數量上限和每日更新數量也提高。',
+              f'{el}はメイン任務の進行とともに上がり、レベル{g_from}からは各レベルに試練の任務と{al}も必要である。レベルが上がるごとに各地域の敵のレベルが上がり、一部のレアな採集物とレア鉱物の存在数の上限と毎日の再生数も増える。',
+              f'{josa(el, TOPIC)} 메인 임무 진행에 따라 오르며, 레벨 {g_from}부터는 레벨마다 시련 임무와 {al}도 필요하다. 레벨이 오를 때마다 각 지역의 적 레벨이 오르고, 일부 희귀 채집물과 희귀 광물의 존재 수 상한과 매일 재생 수도 늘어난다.'), '',
+            L(f'From Level {lf} the {el} can be lowered by hand, and raised back to the reached level at any time; after lowering it, it cannot be lowered again for {wh} hours. A lower level also lowers the operator level cap, but operators already above it keep their level.',
+              f'{lf} 級起可以手動降低{el}，並隨時恢復到已達到的等級；降低後 {wh} 小時內不能再降低。降低後幹員等級上限也跟著降低，但已超過上限的幹員等級不變。',
+              f'レベル{lf}から{el}を手動で下げられ、到達したレベルへはいつでも戻せる。下げたあと{wh}時間は再び下げられない。下げるとオペレーターのレベル上限も下がるが、すでに上限を超えているオペレーターのレベルは変わらない。',
+              f'레벨 {lf}부터 {josa(el, OBJ)} 직접 낮출 수 있고, 도달한 레벨로 언제든 되돌릴 수 있다. 낮춘 뒤 {wh}시간 동안은 다시 낮출 수 없다. 낮추면 오퍼레이터 레벨 상한도 내려가지만, 이미 상한을 넘은 오퍼레이터의 레벨은 그대로다.'), '']
+    out += el_table(lang)
+    write('systems', 'authority-level', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -900,4 +1059,5 @@ if __name__ == '__main__':
         enemies(lang)
         sanity(lang)
         materials(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials written in', ', '.join(LANGS))
+        authority(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level written in', ', '.join(LANGS))
