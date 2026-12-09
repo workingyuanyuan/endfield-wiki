@@ -1,8 +1,8 @@
 """Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
-materials, Authority and Exploration Levels.
+materials, Authority and Exploration Levels, trust and gifts.
 
 Usage: python3 -I pipeline/build_lists.py
-Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level}.md
+Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level,trust}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -288,11 +288,12 @@ def dijiang(lang):
             if sk['kind'] not in kinds_in[sk['room']]:
                 kinds_in[sk['room']].append(sk['kind'])
     trust_j, trust_k = J('Trust'), K('Trust')
+    tl = link(lang, L('trust', '信賴值', trust_j, trust_k), 'systems/trust')
     what = {
-        'control': L("Manages the whole ship and every room's assignments. Its level decides how many rooms can be built and how far they can be upgraded. Operators assigned here gain trust over time, also while the player is away.",
-                     '管理整艘飛船與所有艙室的進駐。它的等級決定能建造多少艙室、艙室能升到幾級。進駐這裡的幹員會隨時間累積信賴值，玩家不在帝江號時也會累積。',
-                     f"船全体とすべての{cab_j}の{asg_j}を管理する。そのレベルで、建てられる{cab_j}の数と、{cab_j}を上げられるレベルが決まる。ここに{asg_j}されたオペレーターは、プレイヤーがいない間も時間とともに{trust_j}が上がる。",
-                     f"함선 전체와 모든 {cab_k}의 {josa(asg_k, OBJ)} 관리한다. 레벨에 따라 지을 수 있는 {cab_k} 수와 {cab_k}의 최대 레벨이 정해진다. 여기에 {asg_k}된 오퍼레이터는 플레이어가 없는 동안에도 시간이 지나면 {josa(trust_k, SUBJ)} 오른다."),
+        'control': L(f"Manages the whole ship and every room's assignments. Its level decides how many rooms can be built and how far they can be upgraded. Operators assigned here gain {tl} over time, also while the player is away.",
+                     f'管理整艘飛船與所有艙室的進駐。它的等級決定能建造多少艙室、艙室能升到幾級。進駐這裡的幹員會隨時間累積{tl}，玩家不在帝江號時也會累積。',
+                     f"船全体とすべての{cab_j}の{asg_j}を管理する。そのレベルで、建てられる{cab_j}の数と、{cab_j}を上げられるレベルが決まる。ここに{asg_j}されたオペレーターは、プレイヤーがいない間も時間とともに{tl}が上がる。",
+                     f"함선 전체와 모든 {cab_k}의 {josa(asg_k, OBJ)} 관리한다. 레벨에 따라 지을 수 있는 {cab_k} 수와 {cab_k}의 최대 레벨이 정해진다. 여기에 {asg_k}된 오퍼레이터는 플레이어가 없는 동안에도 시간이 지나면 {tl}{josa(trust_k, SUBJ)[len(trust_k):]} 오른다."),
         'manufacturing': L('Makes operator and weapon progression materials over time from a chosen MFG Plan. Each item takes part of the room\'s MFG Load, which caps how many can be queued.',
                            '依選定的製造方案，隨時間製造幹員與武器的培養材料。每個物品占用艙室的一部分製造載荷，載荷決定一次能排多少。',
                            f"選んだ{J('MFG Plan')}に従い、オペレーターと武器の育成素材を時間とともに製造する。各アイテムは{cab_j}の{J('MFG Load')}の一部を使い、{J('MFG Load')}が予約できる数の上限になる。",
@@ -1050,6 +1051,141 @@ def authority(lang):
     write('systems', 'authority-level', lang, out)
 
 
+TRUST = load('trust.json')
+
+
+def trust(lang):
+    L = chooser(lang)
+    R = TRUST
+    T = lambda en: R['terms'][en][lang]  # noqa: E731
+    G = lambda t: R['tags'][t][lang]  # noqa: E731
+    sep = bp.sep_of(lang)
+    tv, gift, cn, sr, pop = T('Trust'), T('Gift'), T('Control Nexus'), T('Stock Redistribution'), T('Popular')
+    am, ai, inn, dj = T('Ability Matrix'), T('Attribute Increase'), T('Innkeeping'), T('Dijiang')
+    if lang == EN:
+        tv = 'trust'   # the game capitalizes Trust only as a label
+    hob, pref = R['groups']['tag_group_hobby'][lang], R['groups']['tag_group_giftperfer'][lang]
+    lv, top = R['levels'], R['maxTrust']
+    p, o = R['gift']['point'], R['gift']['other']
+    o = int(o) if o == int(o) else o
+    tiers = R['gift']['tiers']
+    day = tiers[-1]['upTo']
+    full = lv[1]['trust']          # shown in the game as 100%
+    assert [x['trust'] for x in lv] == [0, full, top] and full == 300 and top == 1500
+    shown = {0: '0%', full: '100%', top: '200%'}
+    n_gift, n_op = len(R['gifts']), len(R['operators'])
+    titles = {EN: 'Trust and Gifts', ZH: '信賴值與禮物', CN: '信赖度与礼物',
+              JA: f"{R['terms']['Trust'][JA]}と{R['terms']['Gift'][JA]}",
+              KO: f"{josa(R['terms']['Trust'][KO], AND)} {R['terms']['Gift'][KO]}"}
+    desc = L(f'Operator trust: {len(lv)} levels up to {top:,}, raised by gifts and the {cn}. Each of {n_gift} gifts suits 2 hobbies.',
+             f'幹員{tv}共 {len(lv)} 個等級、最高 {top}，靠送禮與進駐{cn}提升；{n_gift} 種{gift}各對應兩種{hob}。',
+             f'オペレーターの{tv}は{len(lv)}段階・最大{top}で、{gift}と{cn}への配属で上がる。{gift}{n_gift}種はそれぞれ{hob}2つに対応する。',
+             f'오퍼레이터 {josa(tv, TOPIC)} {len(lv)}단계, 최대 {top}이며 {josa(gift, AND)} {cn} 배치로 오른다. {gift} {n_gift}종은 각각 {hob} 2개에 대응한다.')
+    caveat = L(f'An operator accepts only gifts that match at least one of their two hobbies; such a gift gives {p} trust when its preference type is also theirs, and only {o} otherwise.',
+               f'幹員只接受至少符合其一項{hob}的{gift}；{pref}類型也相同時給 {p} 點{tv}，否則只給 {o} 點。',
+               f'オペレーターは{hob}の少なくとも1つに合う{gift}しか受け取らない。{pref}の種類も同じなら{tv}が{p}、そうでなければ{o}しか上がらない。',
+               f'오퍼레이터는 {hob} 중 하나 이상에 맞는 {josa(gift, OBJ)} 받는다. {pref} 유형도 같으면 {josa(tv, SUBJ)} {p}, 아니면 {o}만 오른다.')
+    tut_src = bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'
+    ui_src = bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/TextTable.json'
+    sources = [(L('In-game tutorial on operator trust and gifts, WikiTutorialPageTable (game data 1.7)', '遊戲內幹員信賴值與送禮的教學，WikiTutorialPageTable（遊戲資料 1.7）',
+                  f'ゲーム内の{tv}と{gift}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {tv}·{gift} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), tut_src),
+               (L('In-game text of the trust and gift screens, TextTable (game data 1.7)', f'遊戲內{tv}與送禮畫面的文字，TextTable（遊戲資料 1.7）',
+                  f'ゲーム内の{tv}・{gift}画面のテキスト、TextTable（ゲームデータ 1.7）', f'게임 내 {tv}·{gift} 화면 텍스트, TextTable(게임 데이터 1.7)'), ui_src),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (L('Endfield Talos Wiki, Trust', 'Endfield Talos Wiki 的 Trust 頁', 'Endfield Talos Wiki、Trust', 'Endfield Talos Wiki, Trust'), 'https://endfield.wiki.gg/wiki/Trust'),
+               (L('Endfield Talos Wiki, Operator Gifts', 'Endfield Talos Wiki 的 Operator Gifts 頁', 'Endfield Talos Wiki、Operator Gifts', 'Endfield Talos Wiki, Operator Gifts'),
+                'https://endfield.wiki.gg/wiki/Item/Operator_Gifts')]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-09')
+
+    # Trust levels and what trust unlocks
+    prog = link(lang, L('Operator progression', '幹員養成', 'オペレーター育成', '오퍼레이터 육성'), 'systems/operator-progression')
+    story = link(lang, L('Operator files', '幹員檔案', 'プロファイル', '오퍼레이터 파일'), 'story')
+    out += [L('## Trust levels', f'## {tv}等級', f'## {tv}の段階', f'## {tv} 단계'), '',
+            L(f'| Level | Trust | Shown in the game |', f'| 等級 | {tv} | 遊戲顯示 |', f'| 段階 | {tv} | ゲーム内の表示 |', f'| 단계 | {tv} | 게임 내 표시 |'), '| --- | --- | --- |']
+    for x in lv:
+        out.append(f"| {x['name'][lang]} | {x['trust']:,} | {shown[x['trust']]} |")
+    att = R['attribute']
+    out += ['', L(f'Besides the {ai} nodes below, some profile entries, voice lines and trust dialogs need {full} or {top:,} {tv} ({story}), and operators with more trust interact differently with the Endministrator aboard {dj}.',
+                  f'除了下表的{ai}節點，部分檔案、語音與信賴對話要{tv}達到 {full} 或 {top} 才解鎖（{story}），{tv}較高的幹員在{dj}上與管理員的互動也不同。',
+                  f'下の表の{ai}のほか、一部の記録・ボイス・信頼会話は{tv}{full}または{top}で解放され（{story}）、{tv}が高いオペレーターは{dj}で管理人との交流が変わる。',
+                  f'아래 표의 {ai} 외에도 일부 기록·음성·신뢰 대화는 {josa(tv, SUBJ)} {full} 또는 {top}에 이르러야 열리며({story}), {josa(tv, SUBJ)} 높은 오퍼레이터는 {dj}에서 관리자와의 교류가 달라진다.'), '',
+            f'### {ai}', '',
+            L(f'The {am} of every operator but the Endministrator has {len(att)} {ai} nodes, one opening at each Elite stage from 1 to {att[-1]["elite"]}; each also needs the {tv} below ({prog}).',
+              f'除管理員外，每名幹員的{am}有 {len(att)} 個{ai}節點，各在精英化 1 到 {att[-1]["elite"]} 開放，啟用時另需下表的{tv}（{prog}）。',
+              f'管理人以外の各オペレーターの{am}には{ai}のノードが{len(att)}つあり、昇進1〜{att[-1]["elite"]}でひとつずつ開く。有効化には下の表の{tv}も必要である（{prog}）。',
+              f'관리자를 제외한 모든 오퍼레이터의 {am}에는 {ai} 노드가 {len(att)}개 있으며, 정예화 1~{att[-1]["elite"]}에서 하나씩 열린다. 활성화하려면 아래 표의 {tv}도 필요하다({prog}).'), '',
+            L(f'| Elite stage | Trust | Shown in the game |', f'| 精英化 | {tv} | 遊戲顯示 |', f'| 昇進 | {tv} | ゲーム内の表示 |', f'| 정예화 | {tv} | 게임 내 표시 |'), '| --- | --- | --- |']
+    for a in att:
+        assert a['trust'] <= full
+        out.append(f"| {a['elite']} | {a['trust']} | {round(a['trust'] * 100 / full)}% |")
+
+    # Raising trust
+    dij = link(lang, dj, 'systems/dijiang')
+    si = op_link('si', lang)
+    stars = R['innkeeping']
+    out += ['', L('## Raising trust', f'## 提升{tv}', f'## {tv}の上げ方', f'## {tv} 올리기'), '',
+            L(f'Trust rises with gifts, given to operators aboard {dij}, and over time for operators assigned to the {cn}; that trust builds up while the Endministrator is away from {dj} too, and is added on the next return. {si} also gains trust from each round of {inn}, by the stars of the round:',
+              f'{tv}靠在{dij}上送{gift}給幹員，以及進駐{cn}的幹員隨時間累積；管理員不在{dj}時也會累積，在下次返回時取得。{si}另外每局{inn}依得到的星數增加{tv}：',
+              f'{tv}は{dij}でオペレーターに{gift}を贈るか、{cn}に配属して時間とともに上がる。管理人が{dj}にいない間も蓄積され、次に戻ったときに加算される。{si}は{inn}の1回ごとに、獲得した星の数に応じて{tv}も上がる。',
+              f'{josa(tv, TOPIC)} {dij}에서 오퍼레이터에게 {josa(gift, OBJ)} 주거나 {cn}에 배치해 시간이 지나면 오른다. 관리자가 {dj}에 없을 때도 쌓이며 다음에 돌아오면 더해진다. {josa(si, TOPIC)} {inn} 1회마다 얻은 별 수에 따라 {josa(tv, SUBJ)} 더 오른다.'), '',
+            L(f'| Stars | Trust |', f'| 星數 | {tv} |', f'| 星の数 | {tv} |', f'| 별 수 | {tv} |'), '| --- | --- |']
+    for s, n in enumerate(stars):
+        out.append(f'| {s} | {n} |')
+
+    # Gift rules
+    import math
+    out += ['', L('## Gift rules', '## 送禮規則', f'## {gift}のルール', f'## {gift} 규칙'), '',
+            L(f'Gifts are bought from each region\'s {sr}. An operator accepts only gifts that match at least one of their {len(R["operators"][0]["hobbies"])} hobbies. Such a gift gives {o} trust, or {p} when the gift\'s preference type is the operator\'s too. A gift in {pop} status also gives more trust; that status lasts for a limited time, shown by a countdown. {pop} gives {p} like a preferred gift, and a gift that is both gives no more[^1].',
+              f'{gift}在各地區的{sr}購買。幹員只接受至少符合其一項{hob}的{gift}，每份給 {o} 點{tv}；{gift}的{pref}類型也與幹員相同時給 {p} 點。處於{pop}狀態的{gift}也給較多{tv}，{pop}狀態有時限，結束前會顯示倒數。{pop}與符合{pref}一樣給 {p} 點，兩者都符合也不會更多[^1]。',
+              f'{gift}は各地域の{sr}で買う。オペレーターは{hob}の少なくとも1つに合う{gift}しか受け取らず、1つで{tv}が{o}上がる。{gift}の{pref}の種類もオペレーターと同じなら{p}上がる。{pop}状態の{gift}も{tv}が多く上がり、{pop}の状態には期限があって終了前にカウントダウンが表示される。{pop}は{pref}に合う{gift}と同じく{p}で、両方に当てはまっても増えない[^1]。',
+              f'{josa(gift, TOPIC)} 각 지역의 {sr}에서 산다. 오퍼레이터는 {hob} 중 하나 이상에 맞는 {gift}만 받으며, 1개에 {josa(tv, SUBJ)} {o} 오른다. {gift}의 {pref} 유형도 오퍼레이터와 같으면 {p} 오른다. {pop} 상태인 {gift}도 {josa(tv, OBJ)} 더 많이 올리며, {pop} 상태는 기한이 있어 끝나기 전에 카운트다운이 표시된다. {josa(pop, TOPIC)} {pref}에 맞는 {gift}처럼 {p}이고, 둘 다 해당해도 더 늘지 않는다[^1].'), '',
+            L(f'The trust an operator can gain from gifts in one day is capped at {day}, and once the trust gained from gifts that day reaches a tier, later gifts give less:',
+              f'每名幹員每天靠送禮最多提升 {day} 點{tv}；當天送禮已提升的{tv}每達到一檔，之後的{gift}收益就降低：',
+              f'1人のオペレーターが1日に{gift}で上げられる{tv}は{day}までで、その日に{gift}で上がった{tv}が段階に達するたびに、その後の{gift}の効果が下がる。',
+              f'오퍼레이터 1명이 하루에 {gift}로 올릴 수 있는 {josa(tv, TOPIC)} 최대 {day}이며, 그날 {gift}로 오른 {josa(tv, SUBJ)} 단계에 이를 때마다 이후 {gift}의 효과가 줄어든다.'), '',
+            L(f'| Trust gained from gifts that day | Each later gift gives | A preferred gift gives |',
+              f'| 當天送禮已提升的{tv} | 之後每份{gift}的收益 | 符合{pref}的{gift} |',
+              f'| その日に{gift}で上がった{tv} | その後の{gift}の効果 | {pref}に合う{gift} |',
+              f'| 그날 {gift}로 오른 {tv} | 이후 {gift} 효과 | {pref}에 맞는 {gift} |'), '| --- | --- | --- |']
+    start = 0
+    for t in tiers:
+        r = t['ratio']
+        out.append(f"| {L(f'{start} to {t["upTo"] - 1}', f'{start} 到 {t["upTo"] - 1}', f'{start}〜{t["upTo"] - 1}', f'{start}~{t["upTo"] - 1}')} | {round(r * 100)}% | {p * r:g} |")
+        start = t['upTo']
+    out.append(f"| {day} | {L('none', '不再提升', '上がらない', '오르지 않음')} | – |")
+    d1, d2 = math.ceil(full / day), math.ceil(top / day)
+    out += ['', L(f'With gifts alone, trust takes at least {d1} days to reach {full} and {d2} days to reach {top:,}.',
+                  f'只靠送禮，{tv}升到 {full} 至少要 {d1} 天，升到 {top} 至少要 {d2} 天。',
+                  f'{gift}だけで上げると、{tv}{full}まで最低{d1}日、{top}まで最低{d2}日かかる。',
+                  f'{gift}만으로는 {tv} {full}까지 최소 {d1}일, {top}까지 최소 {d2}일이 걸린다.')]
+
+    # Gifts, and who gets the most from each
+    rank = {s: (-OPS[s]['rarity'], OPS[s]['name'][EN]) for s in OPS}
+    prefers = lambda g, op: op['preference'] == g['preference'] and set(op['hobbies']) & set(g['hobbies'])  # noqa: E731
+    out += ['', L('## Gifts', f'## {gift}列表', f'## {gift}一覧', f'## {gift} 목록'), '',
+            L(f'Each gift suits two hobbies and has one preference type.',
+              f'每種{gift}對應兩種{hob}和一種{pref}類型。',
+              f'{gift}はそれぞれ{hob}2つと{pref}1種類に対応する。',
+              f'{gift}은 각각 {hob} 2개와 {pref} 유형 1개에 대응한다.'), '',
+            L(f'| Gift | {hob} | {pref} | {p} trust for |', f'| {gift} | {hob} | {pref} | 得到 {p} 點的幹員 |',
+              f'| {gift} | {hob} | {pref} | {p}上がるオペレーター |', f'| {gift} | {hob} | {pref} | {p} 오르는 오퍼레이터 |'), '| --- | --- | --- | --- |']
+    for g in R['gifts']:
+        who = sorted((op['slug'] for op in R['operators'] if prefers(g, op)), key=lambda s: rank[s])
+        out.append(f"| {g['name'][lang]} | {sep.join(G(t) for t in g['hobbies'])} | {G(g['preference'])} | {sep.join(op_link(s, lang) for s in who) or '–'} |")
+
+    out += ['', L('## Hobbies and preference of each operator', f'## 各幹員的{hob}與{pref}', f'## オペレーターごとの{hob}と{pref}', f'## 오퍼레이터별 {josa(hob, AND)} {pref}'), '',
+            L(f'| Operator | {hob} | {pref} | Gifts that give {p} |', f'| 幹員 | {hob} | {pref} | 給 {p} 點的{gift} |',
+              f'| オペレーター | {hob} | {pref} | {p}上がる{gift} |', f'| 오퍼레이터 | {hob} | {pref} | {p} 오르는 {gift} |'), '| --- | --- | --- | --- |']
+    for op in sorted(R['operators'], key=lambda op: rank[op['slug']]):
+        gs = [g['name'][lang] for g in R['gifts'] if prefers(g, op)]
+        out.append(f"| {op_link(op['slug'], lang)} | {sep.join(G(t) for t in op['hobbies'])} | {G(op['preference'])} | {sep.join(gs) or '–'} |")
+    out += ['', L('[^1]: [Endfield Talos Wiki, Trust](https://endfield.wiki.gg/wiki/Trust)', '[^1]: [Endfield Talos Wiki 的 Trust 頁](https://endfield.wiki.gg/wiki/Trust)',
+                  '[^1]: [Endfield Talos Wiki、Trust](https://endfield.wiki.gg/wiki/Trust)', '[^1]: [Endfield Talos Wiki, Trust](https://endfield.wiki.gg/wiki/Trust)')]
+    write('systems', 'trust', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -1060,4 +1196,5 @@ if __name__ == '__main__':
         sanity(lang)
         materials(lang)
         authority(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level written in', ', '.join(LANGS))
+        trust(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust written in', ', '.join(LANGS))

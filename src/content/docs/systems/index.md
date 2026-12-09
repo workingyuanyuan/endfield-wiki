@@ -32,4 +32,5 @@ sources:
 | [Gear sets](/systems/gear/) | The 24 gear sets and their 3-piece effects |
 | [Enemy resistances](/systems/enemies/) | Physical, Heat, Electric, Cryo and Nature resistances of every enemy, its class and where it lives |
 | [Dijiang](/systems/dijiang/) | The base ship: rooms, operator assignments, mood and shifts, and which operators' base skills suit each room |
+| [Trust and Gifts](/systems/trust/) | Trust levels and what they unlock, gift rules and the daily limit, the hobbies and gift preference of every operator |
 | [Names in three scripts](/systems/names/) | Operators, classes, elements, weapon types, factions and races in English, Traditional and Simplified Chinese |

@@ -22,7 +22,7 @@ Operators assigned to Dijiang's rooms make progression materials, grow plants, f
 
 | Room | What it does | Base skills that work there |
 | --- | --- | --- |
-| Control Nexus | Manages the whole ship and every room's assignments. Its level decides how many rooms can be built and how far they can be upgraded. Operators assigned here gain trust over time, also while the player is away. | Mood recovery of all operators |
+| Control Nexus | Manages the whole ship and every room's assignments. Its level decides how many rooms can be built and how far they can be upgraded. Operators assigned here gain [trust](/systems/trust/) over time, also while the player is away. | Mood recovery of all operators |
 | MFG Cabin | Makes operator and weapon progression materials over time from a chosen MFG Plan. Each item takes part of the room's MFG Load, which caps how many can be queued. | Slower mood drop in the room; Weapon EXP materials, faster; Operator EXP materials, faster |
 | Growth Chamber | Grows materials for promotions, skill upgrades and weapon tuning. Growing needs seed materials, extracted from existing materials, which uses those up. | Slower mood drop in the room; Rare minerals, faster; Vitrified plants, faster; Fungal matter, faster |
 | Reception Room | Operators here collect clues and earn credits over time. A full set of clue types starts a Clue Exchange; clues can be given to and received from friends. | Slower mood drop in the room; Chance of one clue; Clue collection, faster |
