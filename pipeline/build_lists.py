@@ -1,7 +1,7 @@
-"""Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies.
+"""Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity.
 
 Usage: python3 -I pipeline/build_lists.py
-Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies}.md
+Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -30,13 +30,13 @@ def chooser(lang):
     return lambda en, zh, ja, ko: {EN: en, ZH: zh, JA: ja, KO: ko}[lang]
 
 
-def front(lang, titles, desc, applies, caveat, effective, sources):
+def front(lang, titles, desc, applies, caveat, effective, sources, verified=TODAY):
     """Frontmatter. titles maps en, zh-TW, zh-CN, ja and ko to the page's title in each."""
     title = titles[lang]
     assert len(desc) <= MAX_DESC[lang], (title, len(desc), desc)
     aliases = bp.aliases_of(titles, title)
     fm = ['---', f'title: {quote(title)}', f'description: {quote(desc)}', f'appliesTo: {quote(applies)}', f'caveat: {quote(caveat)}',
-          f'lastVerified: {TODAY}', f'effectiveDate: {effective}', 'aliases:'] + [f'  - {quote(a)}' for a in aliases] + ['sources:']
+          f'lastVerified: {verified}', f'effectiveDate: {effective}', 'aliases:'] + [f'  - {quote(a)}' for a in aliases] + ['sources:']
     for t, u in sources:
         fm += [f'  - title: {quote(t)}', f'    url: {u}']
     return fm + ['---', '']
@@ -470,6 +470,227 @@ def enemies(lang):
     write('systems', 'enemies', lang, out)
 
 
+SANITY = load('sanity.json')
+SITE_NAME = re.compile(r'^.*?(?:: |\s*[·・]\s*)')
+
+
+def sanity(lang):
+    L = chooser(lang)
+    S = SANITY['sanity']
+    T = lambda en: SANITY['terms'][en][lang]  # noqa: E731
+    I = lambda i: SANITY['items'][i][lang]  # noqa: E731
+    sep = bp.sep_of(lang)
+    san, ps, el, al = T('Sanity'), T('Protocol Space'), T('Exploration Level'), T('Authority Level')
+    sea, dd, rc, cd = T('Severe Energy Alluvium'), T('Deep Dive Mode'), T('RE-Crisis'), T('Crisis Drills')
+    fe, ogm, opx = T('Flawless Essence'), T('Origeometry'), T('Operational EXP')
+    titles = {EN: 'Sanity and Protocol Spaces', ZH: '理智與協議空間', CN: '理智与协议空间',
+              JA: f"{SANITY['terms']['Sanity'][JA]}と{SANITY['terms']['Protocol Space'][JA]}",
+              KO: f"{josa(SANITY['terms']['Sanity'][KO], AND)} {SANITY['terms']['Protocol Space'][KO]}"}
+    caps = dict((lv, c) for lv, c in S['capByAuthority'])
+    assert max(caps) == 60
+    max_cap, start_cap = caps[60], caps[1]
+    per_day = 86400 // S['regenSeconds'] * S['regenValue']
+    mins, secs = divmod(S['regenSeconds'], 60)
+    unlock = {}
+    for s in SANITY['series']:
+        for st in s['stages']:
+            if st['unlockEL']:
+                assert unlock.setdefault(st['difficulty'], st['unlockEL']) == st['unlockEL'], st['id']
+    u3, u4, u5 = unlock[3], unlock[4], unlock[5]
+    dl = S['deepDiveLevel']
+    first_severe = min(x['level'] for x in SANITY['explorationLevels'] if x['alluvium'][0])
+    desc = L(f'Sanity is the stamina spent on Protocol Spaces and Severe Energy Alluvium: {per_day} a day, a cap of {start_cap} to {max_cap}.',
+             f'理智是用於協議空間與重度能量淤積點的體力：每天恢復 {per_day}，上限 {start_cap} 到 {max_cap}。',
+             f'{san}は{ps}と{sea}で使うスタミナで、1日{per_day}回復し、上限は{start_cap}〜{max_cap}。',
+             f'{josa(san, TOPIC)} {josa(ps, AND)} {sea}에 쓰는 스태미나로, 하루 {per_day} 회복되며 상한은 {start_cap}~{max_cap}이다.')
+    caveat = L(f'Protocol Space Levels 3, 4 and 5 open only at Exploration Level {u3}, {u4} and {u5}. Severe Energy Alluvium needs Exploration Level {first_severe}; Deep Dive Mode, the only way to spend Sanity on Crisis Drills and RE-Crisis, needs Exploration Level {dl}.',
+               f'協議空間的等級 3、4、5 要到探索等級 {u3}、{u4}、{u5} 才開放。重度能量淤積點需要探索等級 {first_severe}；深潛模式是危境預演與危境再現唯一消耗理智的方式，需要探索等級 {dl}。',
+               f'{ps}のレベル3・4・5は{el}{u3}・{u4}・{u5}で開放される。{sea}には{el}{first_severe}が必要で、{cd}と{rc}で{san}を使う唯一の方法である{dd}には{el}{dl}が必要である。',
+               f'{ps}의 레벨 3·4·5는 {el} {u3}·{u4}·{u5}에서 열린다. {sea}에는 {josa(f"{el} {first_severe}", SUBJ)} 필요하고, {josa(cd, AND)} {rc}에서 {josa(san, OBJ)} 쓰는 유일한 방법인 {dd}에는 {josa(f"{el} {dl}", SUBJ)} 필요하다.')
+    tut = bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'
+    sources = [(L('In-game tutorials Sanity, Protocol Space and Energy Alluvium, WikiTutorialPageTable (game data 1.7)',
+                  '遊戲內教學「理智」「協議空間」「能量淤積點」，WikiTutorialPageTable（遊戲資料 1.7）',
+                  f'ゲーム内チュートリアル「{san}」「{ps}」「{sea}」、WikiTutorialPageTable（ゲームデータ 1.7）',
+                  f'게임 내 튜토리얼 「{san}」 「{ps}」 「{sea}」, WikiTutorialPageTable(게임 데이터 1.7)'), tut),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (L('[Homecoming] Version Update Notes', '「向淵行」版本更新說明', '「向淵行」バージョンアップデートの説明', '「심연으로」 버전 업데이트 설명'),
+                'https://endfield.gryphline.com/en-us/news/5200'),
+               (L('[Sanctuary of Ink] Version Update Notes', '「丹青渡」版本更新說明', '「丹青渡」 バージョンアップデートについて', '「단청도」 버전 업데이트 설명'),
+                'https://endfield.gryphline.com/en-us/news/9560'),
+               (L('Arknights: Endfield Zeroth Directive: DEV Comm', '《明日方舟：終末地》「零號委託」開發組通訊', '『アークナイツ：エンドフィールド』「初号指令」開発通信', '「명일방주: 엔드필드」 [미션 제로] 개발자 통신'),
+                'https://endfield.gryphline.com/en-us/news/3846'),
+               (L('Endfield Talos Wiki, Exploration Level', 'Endfield Talos Wiki 的 Exploration Level 頁', 'Endfield Talos Wiki、Exploration Level', 'Endfield Talos Wiki, Exploration Level'),
+                'https://endfield.wiki.gg/wiki/Exploration_Level'),
+               (L('Endfield Talos Wiki, Protocol Space', 'Endfield Talos Wiki 的 Protocol Space 頁', 'Endfield Talos Wiki、Protocol Space', 'Endfield Talos Wiki, Protocol Space'),
+                'https://endfield.wiki.gg/wiki/Protocol_Space'),
+               (L('GameWith, Arknights: Endfield Sanity guide', 'GameWith 的 Arknights: Endfield 理智攻略（英文）', 'GameWith、Arknights: Endfield の理性攻略（英語）', 'GameWith, Arknights: Endfield 이성 공략(영어)'),
+                'https://gamewith.net/akendfield/72705')]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-09')
+
+    def bundle(b, counts=True):
+        return sep.join(f'{I(i)} ×{n:,}' if counts and n else I(i) for i, n in b['fixed'] if i != 'item_adventureexp')
+
+    def ladder(first, last):
+        step = caps[first] - caps[first - 1]
+        assert all(caps[x] - caps[x - 1] == step for x in range(first, last + 1)), (first, last)
+        return step, caps[last]
+    s1, c35 = ladder(2, 35)
+    s2, c50 = ladder(36, 50)
+    s3, c60 = ladder(51, 60)
+    ex = S['restoreByOrigeometry']
+    n_o = len(S['origeometryCosts'])
+    ladder_o = sep.join(str(c) for c in S['origeometryCosts'])
+    meds = sep.join(str(m) for m in S['meds'])
+    se, sx, sm, sp, tm = T('Sanity Essence'), T('Sanity Extractor'), T('Sanity Meds'), T('Sanity Usage Permit'), T('Transmute')
+    ess, ep, pm = S['essenceRestores'], S['essenceMax'], S['permitPerSanity']
+    out += ['', f'## {san}', '',
+            L(f'Sanity recovers by {S["regenValue"]} every {mins} minutes {secs} seconds, {per_day} a day, until it reaches the cap. The cap is {start_cap} at Authority Level 1 and rises with each Authority Level: by {s1} up to level 35 ({c35}), by {s2} up to level 50 ({c50}) and by {s3} up to level 60 ({c60}).',
+              f'理智每 {mins} 分 {secs} 秒恢復 {S["regenValue"]} 點，每天 {per_day} 點，恢復到上限為止。上限在權限等階 1 時為 {start_cap}，之後每升一級提高：到 35 級每級 +{s1}（{c35}），到 50 級每級 +{s2}（{c50}），到 60 級每級 +{s3}（{c60}）。',
+              f'{san}は{mins}分{secs}秒ごとに{S["regenValue"]}、1日{per_day}回復し、上限に達すると止まる。上限は{al}1で{start_cap}、{al}が1上がるごとに、35までは{s1}（{c35}）、50までは{s2}（{c50}）、60までは{s3}（{c60}）増える。',
+              f'{josa(san, TOPIC)} {mins}분 {secs}초마다 {S["regenValue"]}, 하루 {per_day}씩 회복되며 상한에 이르면 멈춘다. 상한은 {al} 1에서 {start_cap}이고, {josa(al, SUBJ)} 1 오를 때마다 35까지는 {s1}({c35}), 50까지는 {s2}({c50}), 60까지는 {s3}({c60})씩 늘어난다.'), '',
+            L(f'Sanity pays for the rewards of Protocol Spaces, Crisis Drills, RE-Crisis in Deep Dive Mode and Severe Energy Alluvium, and for a larger yield from Transmute, which turns high-tier materials into lower-tier ones in the Crafting screen. Each Sanity spent on those rewards also gives 6 Operational EXP, which raises the Authority Level.',
+              f'理智用於領取協議空間、危境預演、深潛模式的危境再現與重度能量淤積點的獎勵，也可在製作畫面的{tm}（把高階材料轉為低階材料）中提高產量。領取上述獎勵時，每消耗 1 點理智另得 6 點{opx}，用於提升權限等階。',
+              f'{san}は{ps}、{cd}、{dd}の{rc}、{sea}の報酬を受け取るときに使い、クラフト画面の{tm}（上位素材を下位素材に変える）で産出を増やすときにも使う。これらの報酬で{san}を1使うごとに、{al}を上げる{opx}が6手に入る。',
+              f'{josa(san, TOPIC)} {ps}, {cd}, {dd}의 {rc}, {sea}의 보상을 받을 때 쓰며, 제작 화면의 {tm}(상위 재료를 하위 재료로 바꾸기)에서 산출량을 늘릴 때도 쓴다. 이 보상에 {josa(san, OBJ)} 1 쓸 때마다 {josa(al, OBJ)} 올리는 {josa(opx, SUBJ)} 6 들어온다.'), '',
+            L('## Restoring Sanity', '## 恢復理智', f'## {san}の回復', f'## {san} 회복'), '',
+            L('| Item | Sanity | How it works |', '| 道具 | 理智 | 說明 |', f'| アイテム | {san} | 説明 |', f'| 아이템 | {san} | 설명 |'), '| --- | --- | --- |',
+            L(f'| {ogm} | {ex} per use | The uses of one day cost {ladder_o} Origeometry; at most {n_o} a day[^1] |',
+              f'| {ogm} | 每次 {ex} | 同一天內各次依序消耗 {ladder_o} 個{ogm}，每天最多 {n_o} 次[^1] |',
+              f'| {ogm} | 1回{ex} | 同じ日の各回に{ogm}を順に{ladder_o}個使う。1日最大{n_o}回[^1] |',
+              f'| {ogm} | 1회 {ex} | 같은 날 각 회차에 {josa(ogm, OBJ)} 차례로 {ladder_o}개 쓴다. 하루 최대 {n_o}회[^1] |'),
+            L(f'| {se} | {ess} | Made by filling a {sx} with {ess} Sanity; at most {ep} held |',
+              f'| {se} | {ess} | 在{sx}中注入 {ess} 點理智製成，最多持有 {ep} 個 |',
+              f'| {se} | {ess} | {sx}に{san}を{ess}注いで作る。最大{ep}個まで持てる |',
+              f'| {se} | {ess} | {sx}에 {josa(san, OBJ)} {ess} 넣어 만든다. 최대 {ep}개까지 보유 |'),
+            L(f'| {sm} | {meds} | Since Version 1.6, meds with an end date are used by themselves on that date; Sanity beyond the cap then fills {sx}s |',
+              f'| {sm} | {meds} | 自 1.6 版起，有使用期限的{sm}在期限當天自動使用；超出上限的理智注入{sx} |',
+              f'| {sm} | {meds} | バージョン1.6から、使用期限のある{sm}はその日に自動で使われ、上限を超えた{san}は{sx}に注がれる |',
+              f'| {sm} | {meds} | 1.6 버전부터 사용 기한이 있는 {josa(sm, TOPIC)} 그날 자동으로 사용되며, 상한을 넘는 {josa(san, TOPIC)} {sx}에 채워진다 |'), '',
+            L(f'A {sp} doubles both the Sanity spent and the rewards of a claim; it takes 1 permit for every {pm} Sanity consumed.',
+              f'{sp}可讓一次領取消耗雙倍理智並獲得雙倍獎勵；每消耗 {pm} 點理智需要 1 張。',
+              f'{sp}を使うと、1回の受け取りで消費する{san}と報酬がどちらも2倍になる。消費{san}{pm}ごとに1枚必要である。',
+              f'{josa(sp, OBJ)} 쓰면 한 번 받을 때 소모하는 {josa(san, AND)} 보상이 모두 2배가 된다. 소모 {san} {pm}마다 1장이 필요하다.')]
+
+    # Exploration Level
+    opens = {}
+    for d in sorted(unlock):
+        opens.setdefault(unlock[d], []).append(L(f'Protocol Space Level {d}', f'協議空間等級 {d}', f'{ps}レベル{d}', f'{ps} 레벨 {d}'))
+    opens.setdefault(first_severe, []).append(sea)
+    opens.setdefault(dl, []).append(L(f'{dd} of Crisis Drills and RE-Crisis', f'{cd}與{rc}的{dd}', f'{cd}と{rc}の{dd}', f'{josa(cd, AND)} {rc}의 {dd}'))
+    out += ['', f'## {el}', '',
+            L('The Exploration Level sets the operator level cap and the lowest enemy level in the world, and opens higher Protocol Space levels, Severe Energy Alluvium and Deep Dive Mode. Levels 4 to 7 each need an Authority Level and a mission.',
+              f'{el}決定幹員等級上限與野外敵人的最低等級，並開放更高的協議空間等級、{sea}與{dd}。等級 4 到 7 各需要一定的{al}並完成一項任務。',
+              f'{el}はオペレーターのレベル上限とフィールドの敵の最低レベルを決め、より高い{ps}レベル、{sea}、{dd}を開放する。レベル4〜7には、それぞれ{al}と任務1つが必要である。',
+              f'{josa(el, TOPIC)} 오퍼레이터 레벨 상한과 필드 적의 최저 레벨을 정하고, 더 높은 {ps} 레벨, {sea}, {josa(dd, OBJ)} 연다. 레벨 4~7에는 각각 {josa(al, AND)} 임무 1개가 필요하다.'), '',
+            L(f'| {el} | Operator level cap | Lowest enemy level | {al} needed | Opens |', f'| {el} | 幹員等級上限 | 敵人最低等級 | 需要的{al} | 開放 |',
+              f'| {el} | オペレーターのレベル上限 | 敵の最低レベル | 必要な{al} | 開放 |', f'| {el} | 오퍼레이터 레벨 상한 | 적 최저 레벨 | 필요한 {al} | 개방 |'),
+            '| --- | --- | --- | --- | --- |']
+    for x in SANITY['explorationLevels']:
+        out.append(f"| {x['level']} | {x['operatorCap']} | {x['enemyLevel']} | {x['authority'] or '–'} | {sep.join(opens.get(x['level'], []))} |")
+    out += ['', L('The English fan wiki ties Authority Level 25 to Exploration Level 3 instead of 4.', f'英文玩家維基把{al} 25 列為{el} 3 的條件，而不是 4。',
+                  f'英語のファンWikiは、{al}25を{el}4ではなく3の条件としている。', f'영어 팬 위키는 {al} 25를 {el} 4가 아닌 3의 조건으로 적는다.')]
+
+    # Protocol Spaces
+    two_sets = [s for s in SANITY['series'] if any('otherSet' in st for st in s['stages'])]
+    n_two = len(two_sets)
+    lo = min(st['difficulty'] for s in two_sets for st in s['stages'] if 'otherSet' in st)
+    assert all(st['difficulty'] >= lo for s in two_sets for st in s['stages'] if 'otherSet' in st)
+    out += ['', L('## Protocol Spaces for progression materials', f'## 培養材料的{ps}', f'## 育成素材の{ps}', f'## 육성 재료 {ps}'), '',
+            L(f'Each Protocol Space below has five levels. Each level opens once the level below it is cleared; Levels 3, 4 and 5 also need Exploration Level {u3}, {u4} and {u5}. The rewards of a claim are fixed. In {n_two} of them, Levels {lo} to 5 offer two reward sets, and the player chooses one before entering.',
+              f'以下每個{ps}有五個等級，通關前一級後開放下一級；等級 3、4、5 另需{el} {u3}、{u4}、{u5}。每次領取的獎勵固定。其中 {n_two} 個的等級 {lo} 到 5 有兩組獎勵，進入前選擇其一。',
+              f'以下の{ps}にはそれぞれ5つのレベルがあり、1つ下のレベルをクリアすると次が開く。レベル3・4・5には{el}{u3}・{u4}・{u5}も必要である。1回の受け取りの報酬は固定である。そのうち{n_two}つではレベル{lo}〜5に報酬セットが2つあり、入る前にどちらか1つを選ぶ。',
+              f'아래 {ps}에는 각각 5개의 레벨이 있으며, 아래 레벨을 클리어하면 다음 레벨이 열린다. 레벨 3·4·5에는 {el} {u3}·{u4}·{u5}도 필요하다. 한 번 받는 보상은 고정이다. 그중 {n_two}개는 레벨 {lo}~5에 보상 세트가 2개 있어, 입장 전에 하나를 고른다.')]
+    for s in SANITY['series']:
+        two = any('otherSet' in st for st in s['stages'])
+        head = L('| Level | Stage | Sanity | Recommended level | Rewards |', '| 等級 | 關卡 | 理智 | 推薦等級 | 獎勵 |', f'| レベル | ステージ | {san} | 推奨レベル | 報酬 |', f'| 레벨 | 스테이지 | {san} | 권장 레벨 | 보상 |')
+        if two:
+            head += L(' Other set |', ' 另一組獎勵 |', ' もう1つの報酬セット |', ' 다른 보상 세트 |')
+        out += ['', f"### {s['name'][lang]}", '', head, '|' + ' --- |' * (6 if two else 5)]
+        for st in s['stages']:
+            row = f"| {st['difficulty']} | {st['name'][lang]} | {st['sanity']} | {st['level']} | {bundle(st['rewards'])} |"
+            if two:
+                row += f" {bundle(st['otherSet']) if 'otherSet' in st else ''} |"
+            out.append(row)
+
+    def deep_table(group, label):
+        rows = ['', L(f'| {label} | Deep Dive stage | Sanity | Drops | Chance drops | First clear |', f'| {label} | 深潛關卡 | 理智 | 掉落 | 機率掉落 | 首次通關 |',
+                      f'| {label} | {dd}のステージ | {san} | ドロップ | 確率ドロップ | 初回クリア |', f'| {label} | {dd} 스테이지 | {san} | 드롭 | 확률 드롭 | 최초 클리어 |'),
+                '| --- | --- | --- | --- | --- | --- |']
+        for s in group:
+            st = next(x for x in s['stages'] if x['deepDive'])
+            r = st['deepDiveRewards']
+            rows.append(f"| {s['name'][lang]} | {st['name'][lang]} | {st['deepDive']} | {bundle(r, counts=False)} | {sep.join(I(i) for i in r['chance'])} | {bundle(st['firstClear'])} |")
+        return rows
+    cd_cost = {st['deepDive'] for s in SANITY['advanced'] for st in s['stages']}
+    rc_cost = {st['deepDive'] for s in SANITY['recrisis'] for st in s['stages'] if st['deepDive']}
+    assert len(cd_cost) == 1 and len(rc_cost) == 1
+    cd_cost, rc_cost = cd_cost.pop(), rc_cost.pop()
+    a0, a5 = SANITY['advanced'][0]['name'][lang], SANITY['advanced'][-1]['name'][lang]
+    pro = link(lang, L('Operator progression', '幹員養成', 'オペレーター育成', '오퍼레이터 육성'), 'systems/operator-progression')
+    out += ['', f'## {cd}', '',
+            L(f'Crisis Drills ({a0} to {a5}) give the rare materials of Promotion IV ({pro}). Sanity is spent on them only in Deep Dive Mode, from Exploration Level {dl}, at {cd_cost} a claim; the first clear gives a fixed reward.',
+              f'{cd}（{a0}到{a5}）產出精英化 IV 的稀有材料（{pro}）。只有{dd}會消耗理智，{el} {dl} 起開放，每次領取 {cd_cost} 點；首次通關有固定獎勵。',
+              f'{cd}（{a0}〜{a5}）では、{J("Promotion IV")}のレア素材が手に入る（{pro}）。{san}を使うのは{dd}のみで、{el}{dl}から1回{cd_cost}。初回クリアには固定報酬がある。',
+              f'{cd}({a0}~{a5})에서는 {K("Promotion IV")}의 희귀 재료를 얻는다({pro}). {josa(san, OBJ)} 쓰는 것은 {dd}뿐이며, {el} {dl}부터 1회 {cd_cost}이다. 최초 클리어에는 고정 보상이 있다.')]
+    out += deep_table(SANITY['advanced'], L('Crisis Drill', cd, cd, cd))
+    out += ['', f'## {rc}', '',
+            L(f'Each RE-Crisis is a boss fight in three or four stages, which cost no Sanity and give a first-clear reward. The last stage also has Deep Dive Mode from Exploration Level {dl}, at {rc_cost} Sanity a claim.',
+              f'每個{rc}是分成三或四個關卡的首領戰，關卡不消耗理智，首次通關有獎勵。最後一關在{el} {dl} 起另有{dd}，每次領取 {rc_cost} 點理智。',
+              f'{rc}はそれぞれ3〜4ステージのボス戦で、ステージ自体は{san}を使わず、初回クリア報酬がある。最後のステージには{el}{dl}から{dd}があり、1回{rc_cost}{san}を使う。',
+              f'{josa(rc, TOPIC)} 각각 3~4개 스테이지로 된 보스전으로, 스테이지 자체는 {josa(san, OBJ)} 쓰지 않으며 최초 클리어 보상이 있다. 마지막 스테이지에는 {el} {dl}부터 {josa(dd, SUBJ)} 있고, 1회 {josa(f"{san} {rc_cost}", OBJ)} 쓴다.')]
+    out += deep_table(SANITY['recrisis'], rc)
+
+    # Severe Energy Alluvium
+    stats = bp.ESSENCE['stats']
+    st_name = lambda t: stats[t]['name'][lang]  # noqa: E731
+    attrs = sep.join(st_name(t) for t in ('attr_str', 'attr_agi', 'attr_wisd', 'attr_will', 'attr_main'))
+    region = {'valley': T('Valley IV'), 'wuling': T('Wuling')}
+    vp, wp = T('Valley Engraving Permit'), T('Wuling Engraving Permit')
+    out += ['', f'## {sea}', '',
+            L(f'From Exploration Level {first_severe} every Energy Alluvium is a Severe Energy Alluvium: once its enemies are defeated, Sanity claims {fe}s. Each site gives Essences from its own range of stats: any of the five attribute stats ({attrs}) and the secondary and skill stats below. An engraving permit of the region ({vp} in Valley IV, {wp} in Wuling) pre-engraves stats to narrow that range.',
+              f'{el} {first_severe} 起，所有能量淤積點都變為{sea}：擊敗敵人後，以理智領取{fe}。每個地點的基質詞條有各自的範圍：五種能力值詞條（{attrs}）都可能出現，副屬性與技能詞條見下表。該區域的刻寫券（四號谷地用{vp}，武陵用{wp}）可預先刻寫詞條，縮小範圍。',
+              f'{el}{first_severe}から、すべてのエネルギー体は{sea}になり、敵を倒したあと{san}で{fe}を受け取る。地点ごとに基質のステータスの範囲が決まっており、能力値は5種（{attrs}）すべて、サブとスキルは下の表のとおりである。地域の刻印券（{region["valley"]}は{vp}、{region["wuling"]}は{wp}）でステータスを事前刻印し、範囲を絞れる。',
+              f'{el} {first_severe}부터 모든 에너지체는 {josa(sea, SUBJ)} 되며, 적을 쓰러뜨린 뒤 {josa(san, TO)} {josa(fe, OBJ)} 받는다. 지점마다 기질 능력치의 범위가 정해져 있으며, 능력치는 5종({attrs}) 모두, 보조와 스킬은 아래 표와 같다. 지역 각인권({josa(region["valley"], TOPIC)} {vp}, {josa(region["wuling"], TOPIC)} {wp})으로 능력치를 미리 각인해 범위를 좁힐 수 있다.'), '',
+            L(f'| {el} | Sanity a claim |', f'| {el} | 每次領取的理智 |', f'| {el} | 1回の{san} |', f'| {el} | 1회 {san} |'), '| --- | --- |']
+    for x in SANITY['explorationLevels']:
+        if x['alluvium'][0]:
+            out.append(f"| {x['level']} | {x['alluvium'][0]} |")
+    out += ['', L('| Site | Region | Secondary stats | Skill stats |', '| 地點 | 區域 | 副屬性詞條 | 技能詞條 |', '| 地点 | 地域 | サブステータス | スキルステータス |', '| 지점 | 지역 | 보조 능력치 | 스킬 능력치 |'),
+            '| --- | --- | --- | --- |']
+    for s in SANITY['alluvium']:
+        out.append(f"| {SITE_NAME.sub('', s['name'][lang])} | {region[s['region']]} | {sep.join(st_name(t) for t in s['secondary'])} | {sep.join(st_name(t) for t in s['skill'])} |")
+
+    # Weapons
+    wl = link(lang, L('Weapons list', '武器列表', '武器一覧', '무기 목록'), 'systems/weapons')
+    out += ['', L(f'## Where each weapon\'s {fe} drops', f'## 各武器的{fe}在哪裡掉落', f'## 武器ごとの{fe}の入手地点', f'## 무기별 {fe} 획득 지점'), '',
+            L(f'An Essence fits a weapon fully when it carries all three of the weapon\'s Essence stats ({wl}). Every site gives every attribute stat, so the secondary and skill stats decide which sites can give a weapon\'s full Essence.',
+              f'基質帶有武器全部三個基質詞條時，才完全對應該武器（{wl}）。每個地點都會出所有能力值詞條，因此由副屬性與技能詞條決定哪些地點能出該武器的完整基質。',
+              f'基質が武器の3つの基質ステータスをすべて持つとき、その武器に完全に合う（{wl}）。能力値はどの地点でも出るため、サブとスキルのステータスで、その武器に完全に合う基質が出る地点が決まる。',
+              f'기질이 무기의 기질 능력치 3개를 모두 가질 때 그 무기에 완전히 맞는다({wl}). 능력치는 모든 지점에서 나오므로, 보조와 스킬 능력치가 그 무기에 완전히 맞는 기질이 나오는 지점을 정한다.'), '',
+            ]
+    for rarity in sorted({w['rarity'] for w in WEAPONS if bp.ESSENCE['weapons'].get(w['id'])}, reverse=True):
+        out += [L(f'### {rarity}-star weapons', f'### {rarity} 星武器', f'### 星{rarity}の武器', f'### {rarity}성 무기'), '',
+                L('| Weapon | Essence stats | Sites |', '| 武器 | 基質詞條 | 地點 |', f"| 武器 | {J('Essence Stats')} | 地点 |", f"| 무기 | {K('Essence Stats')} | 지점 |"),
+                '| --- | --- | --- |']
+        for w in sorted((w for w in WEAPONS if w['rarity'] == rarity), key=lambda w: w['name'][EN]):
+            tags = bp.ESSENCE['weapons'].get(w['id'])
+            if not tags:
+                continue
+            _, sec, skill = tags
+            where = [SITE_NAME.sub('', s['name'][lang]) for s in SANITY['alluvium'] if sec in s['secondary'] and skill in s['skill']]
+            assert where, w['id']
+            out.append(f"| {w['name'][lang]} | {sep.join(st_name(t) for t in tags)} | {sep.join(where)} |")
+        out.append('')
+    out.pop()
+    out += ['', L('[^1]: [GameWith, Arknights: Endfield Sanity guide, in English](https://gamewith.net/akendfield/72705)',
+                  '[^1]: [GameWith 的 Arknights: Endfield 理智攻略（英文）](https://gamewith.net/akendfield/72705)',
+                  '[^1]: [GameWith、Arknights: Endfield の理性攻略（英語）](https://gamewith.net/akendfield/72705)',
+                  '[^1]: [GameWith, Arknights: Endfield 이성 공략(영어)](https://gamewith.net/akendfield/72705)')]
+    write('systems', 'sanity', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -477,4 +698,5 @@ if __name__ == '__main__':
         dijiang(lang)
         recipes(lang)
         enemies(lang)
-    print('names, weapons, dijiang, recipes, enemies written in', ', '.join(LANGS))
+        sanity(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity written in', ', '.join(LANGS))

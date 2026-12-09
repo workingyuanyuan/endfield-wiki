@@ -25,6 +25,7 @@ sources:
 | [Platforms and requirements](/systems/platforms/) | PC, PlayStation 5, iOS and Android, launchers, system requirements, controllers |
 | [Combat mechanics](/systems/combat/) | Damage types, Arts Inflictions, Arts Bursts and Reactions, Physical Statuses, Stagger, SP |
 | [Operator progression](/systems/operator-progression/) | Level caps, promotion materials, skill levels, talents, potentials, attributes |
+| [Sanity and Protocol Spaces](/systems/sanity/) | Sanity recovery and cap, Exploration Levels, what each Protocol Space, Crisis Drill and RE-Crisis gives, Severe Energy Alluvium stats by site and by weapon |
 | [Weapons list](/systems/weapons/) | All 84 weapons by type and rarity, with Essence stats, the operators the game recommends them for, and names in three scripts |
 | [Gear sets](/systems/gear/) | The 24 gear sets and their 3-piece effects |
 | [Enemy resistances](/systems/enemies/) | Physical, Heat, Electric, Cryo and Nature resistances of every enemy, its class and where it lives |

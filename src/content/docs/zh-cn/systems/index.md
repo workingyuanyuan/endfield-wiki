@@ -25,6 +25,7 @@ sources:
 | [平台与配备需求](/zh-cn/systems/platforms/) | PC、PlayStation 5、iOS 与 Android、启动器、配备需求、控制器 |
 | [战斗机制](/zh-cn/systems/combat/) | 伤害类型、法术附着、法术爆发与法术异常、物理异常、失衡、技力 |
 | [干员养成](/zh-cn/systems/operator-progression/) | 等级上限、精英化材料、技能等级、天赋、潜能、能力值 |
+| [理智与协议空间](/zh-cn/systems/sanity/) | 理智恢复与上限、探索等级、各协议空间与危境预演、危境再现的奖励、重度能量淤积点各地点与各武器的基质词条 |
 | [武器列表](/zh-cn/systems/weapons/) | 84 把武器的类型与稀有度、基质词条、游戏推荐的干员与三种文字的名称 |
 | [装备套装](/zh-cn/systems/gear/) | 24 套装备与 3 件套装效果 |
 | [敌人抗性](/zh-cn/systems/enemies/) | 每种敌人的物理、灼热、电磁、寒冷、自然抗性、等级与分布地区 |

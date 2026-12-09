@@ -25,6 +25,7 @@ sources:
 | [平台與配備需求](/zh-tw/systems/platforms/) | PC、PlayStation 5、iOS 與 Android、啟動器、配備需求、控制器 |
 | [戰鬥機制](/zh-tw/systems/combat/) | 傷害類型、法術附著、法術爆發與法術異常、物理異常、失衡、技力 |
 | [幹員養成](/zh-tw/systems/operator-progression/) | 等級上限、精英化材料、技能等級、天賦、潛能、能力值 |
+| [理智與協議空間](/zh-tw/systems/sanity/) | 理智恢復與上限、探索等級、各協議空間與危境預演、危境再現的獎勵、重度能量淤積點各地點與各武器的基質詞條 |
 | [武器列表](/zh-tw/systems/weapons/) | 84 把武器的類型與稀有度、基質詞條、遊戲推薦的幹員與三種文字的名稱 |
 | [裝備套裝](/zh-tw/systems/gear/) | 24 套裝備與 3 件套裝效果 |
 | [敵人抗性](/zh-tw/systems/enemies/) | 每種敵人的物理、灼熱、電磁、寒冷、自然抗性、等級與分布地區 |

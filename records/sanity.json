@@ -1,0 +1,3717 @@
+{
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+ "sanity": {
+  "regenSeconds": 432,
+  "regenValue": 1,
+  "capByAuthority": [
+   [
+    1,
+    125
+   ],
+   [
+    2,
+    130
+   ],
+   [
+    3,
+    135
+   ],
+   [
+    4,
+    140
+   ],
+   [
+    5,
+    145
+   ],
+   [
+    6,
+    150
+   ],
+   [
+    7,
+    155
+   ],
+   [
+    8,
+    160
+   ],
+   [
+    9,
+    165
+   ],
+   [
+    10,
+    170
+   ],
+   [
+    11,
+    175
+   ],
+   [
+    12,
+    180
+   ],
+   [
+    13,
+    185
+   ],
+   [
+    14,
+    190
+   ],
+   [
+    15,
+    195
+   ],
+   [
+    16,
+    200
+   ],
+   [
+    17,
+    205
+   ],
+   [
+    18,
+    210
+   ],
+   [
+    19,
+    215
+   ],
+   [
+    20,
+    220
+   ],
+   [
+    21,
+    225
+   ],
+   [
+    22,
+    230
+   ],
+   [
+    23,
+    235
+   ],
+   [
+    24,
+    240
+   ],
+   [
+    25,
+    245
+   ],
+   [
+    26,
+    250
+   ],
+   [
+    27,
+    255
+   ],
+   [
+    28,
+    260
+   ],
+   [
+    29,
+    265
+   ],
+   [
+    30,
+    270
+   ],
+   [
+    31,
+    275
+   ],
+   [
+    32,
+    280
+   ],
+   [
+    33,
+    285
+   ],
+   [
+    34,
+    290
+   ],
+   [
+    35,
+    295
+   ],
+   [
+    36,
+    298
+   ],
+   [
+    37,
+    301
+   ],
+   [
+    38,
+    304
+   ],
+   [
+    39,
+    307
+   ],
+   [
+    40,
+    310
+   ],
+   [
+    41,
+    313
+   ],
+   [
+    42,
+    316
+   ],
+   [
+    43,
+    319
+   ],
+   [
+    44,
+    322
+   ],
+   [
+    45,
+    325
+   ],
+   [
+    46,
+    328
+   ],
+   [
+    47,
+    331
+   ],
+   [
+    48,
+    334
+   ],
+   [
+    49,
+    337
+   ],
+   [
+    50,
+    340
+   ],
+   [
+    51,
+    342
+   ],
+   [
+    52,
+    344
+   ],
+   [
+    53,
+    346
+   ],
+   [
+    54,
+    348
+   ],
+   [
+    55,
+    350
+   ],
+   [
+    56,
+    352
+   ],
+   [
+    57,
+    354
+   ],
+   [
+    58,
+    356
+   ],
+   [
+    59,
+    358
+   ],
+   [
+    60,
+    360
+   ]
+  ],
+  "restoreByOrigeometry": 40,
+  "origeometryCosts": [
+   1,
+   1,
+   2,
+   2,
+   2,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "permitPerSanity": 10,
+  "essenceRestores": 120,
+  "essenceMax": 10,
+  "deepDiveLevel": 5,
+  "meds": [
+   10,
+   40,
+   60,
+   100
+  ]
+ },
+ "terms": {
+  "Sanity": {
+   "en": "Sanity",
+   "zh-TW": "理智",
+   "zh-CN": "理智",
+   "ja": "理性",
+   "ko": "이성"
+  },
+  "Protocol Space": {
+   "en": "Protocol Space",
+   "zh-TW": "協議空間",
+   "zh-CN": "协议空间",
+   "ja": "協約空間",
+   "ko": "프로토콜 공간"
+  },
+  "Exploration Level": {
+   "en": "Exploration Level",
+   "zh-TW": "探索等級",
+   "zh-CN": "探索等级",
+   "ja": "探索レベル",
+   "ko": "탐색 레벨"
+  },
+  "Authority Level": {
+   "en": "Authority Level",
+   "zh-TW": "權限等階",
+   "zh-CN": "权限等阶",
+   "ja": "行動レベル",
+   "ko": "권한 등급"
+  },
+  "Severe Energy Alluvium": {
+   "en": "Severe Energy Alluvium",
+   "zh-TW": "重度能量淤積點",
+   "zh-CN": "重度能量淤积点",
+   "ja": "重度超域活性点",
+   "ko": "고위 에너지 응집점"
+  },
+  "Origeometry": {
+   "en": "Origeometry",
+   "zh-TW": "衍質源石",
+   "zh-CN": "衍质源石",
+   "ja": "展延源石",
+   "ko": "파생 오리지늄"
+  },
+  "Sanity Usage Permit": {
+   "en": "Sanity Usage Permit",
+   "zh-TW": "理智消耗許可",
+   "zh-CN": "理智消耗许可",
+   "ja": "理性消費許可証",
+   "ko": "이성 소모 허가증"
+  },
+  "Sanity Essence": {
+   "en": "Sanity Essence",
+   "zh-TW": "理智精粹藥劑",
+   "zh-CN": "理智精粹药剂",
+   "ja": "精粋理性回復剤",
+   "ko": "이성 정수 약제"
+  },
+  "Sanity Extractor": {
+   "en": "Sanity Extractor",
+   "zh-TW": "理智萃取器",
+   "zh-CN": "理智萃取器",
+   "ja": "理性抽出器",
+   "ko": "이성 추출기"
+  },
+  "Operational EXP": {
+   "en": "Operational EXP",
+   "zh-TW": "行動資歷",
+   "zh-CN": "行动资历",
+   "ja": "行動遍歴",
+   "ko": "작전 경력"
+  },
+  "RE-Crisis": {
+   "en": "RE-Crisis",
+   "zh-TW": "危境再現",
+   "zh-CN": "危境再现",
+   "ja": "危境再現",
+   "ko": "위험한 재현"
+  },
+  "Deep Dive Mode": {
+   "en": "Deep Dive Mode",
+   "zh-TW": "深潛模式",
+   "zh-CN": "深潜模式",
+   "ja": "深潜モード",
+   "ko": "심층 모드"
+  },
+  "Valley Engraving Permit": {
+   "en": "Valley Engraving Permit",
+   "zh-TW": "谷地刻寫券",
+   "zh-CN": "谷地刻写券",
+   "ja": "谷地刻印券",
+   "ko": "협곡 각인권"
+  },
+  "Wuling Engraving Permit": {
+   "en": "Wuling Engraving Permit",
+   "zh-TW": "武陵刻寫券",
+   "zh-CN": "武陵刻写券",
+   "ja": "武陵刻印券",
+   "ko": "무릉 각인권"
+  },
+  "Flawless Essence": {
+   "en": "Flawless Essence",
+   "zh-TW": "無瑕基質",
+   "zh-CN": "无瑕基质",
+   "ja": "純粋基質",
+   "ko": "무결 기질"
+  },
+  "Valley IV": {
+   "en": "Valley IV",
+   "zh-TW": "四號谷地",
+   "zh-CN": "四号谷地",
+   "ja": "四号谷地",
+   "ko": "4번 협곡"
+  },
+  "Wuling": {
+   "en": "Wuling",
+   "zh-TW": "武陵",
+   "zh-CN": "武陵",
+   "ja": "武陵",
+   "ko": "무릉"
+  },
+  "Transmute": {
+   "en": "Transmute",
+   "zh-TW": "轉化",
+   "zh-CN": "转化",
+   "ja": "転換",
+   "ko": "전환"
+  },
+  "Crisis Drills": {
+   "en": "Crisis Drills",
+   "zh-TW": "危境預演",
+   "zh-CN": "危境预演",
+   "ja": "危境演習",
+   "ko": "위험한 리허설"
+  },
+  "Essence Wishlist": {
+   "en": "Essence Wishlist",
+   "zh-TW": "基質願望清單",
+   "zh-CN": "基质愿望单",
+   "ja": "基質厳選リスト",
+   "ko": "기질 찜 목록"
+  },
+  "Sanity Meds": {
+   "en": "Sanity Meds",
+   "zh-TW": "理智藥劑",
+   "zh-CN": "理智药剂",
+   "ja": "理性回復剤",
+   "ko": "이성 약제"
+  }
+ },
+ "series": [
+  {
+   "id": "dung01_group_charbreak01",
+   "name": {
+    "en": "Protocol Space: Promotions",
+    "zh-TW": "協議空間·幹員進階",
+    "zh-CN": "协议空间·干员进阶",
+    "ja": "協約空間・昇進素材",
+    "ko": "프로토콜 공간 · 오퍼레이터 돌파"
+   },
+   "stages": [
+    {
+     "id": "dung01_charbreak01",
+     "name": {
+      "en": "Tacit Brook",
+      "zh-TW": "心照涓流",
+      "zh-CN": "心照涓流",
+      "ja": "印象細流",
+      "ko": "마음으로 본 개울"
+     },
+     "difficulty": 1,
+     "sanity": 40,
+     "deepDive": 0,
+     "level": 20,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        240
+       ],
+       [
+        "item_char_break_stage_1_2",
+        8
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_charbreak02",
+     "name": {
+      "en": "Tacit Canal",
+      "zh-TW": "心照溝瀆",
+      "zh-CN": "心照沟渎",
+      "ja": "印象深溝",
+      "ko": "마음으로 본 물길"
+     },
+     "difficulty": 2,
+     "sanity": 50,
+     "deepDive": 0,
+     "level": 40,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        300
+       ],
+       [
+        "item_char_break_stage_1_2",
+        14
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_charbreak03",
+     "name": {
+      "en": "Tacit Mere",
+      "zh-TW": "心照靜湖",
+      "zh-CN": "心照静湖",
+      "ja": "印象静湖",
+      "ko": "마음으로 본 호수"
+     },
+     "difficulty": 3,
+     "sanity": 60,
+     "deepDive": 0,
+     "level": 60,
+     "unlockEL": 3,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_char_break_stage_1_2",
+        20
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_char_break_stage_3_4",
+        8
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_charbreak04",
+     "name": {
+      "en": "Tacit Undercurrent",
+      "zh-TW": "心照暗潮",
+      "zh-CN": "心照暗潮",
+      "ja": "印象暗潮",
+      "ko": "마음으로 본 조류"
+     },
+     "difficulty": 4,
+     "sanity": 70,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": 5,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_char_break_stage_1_2",
+        27
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_char_break_stage_3_4",
+        11
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_charbreak05",
+     "name": {
+      "en": "Tacit Maelstrom",
+      "zh-TW": "心照亂海",
+      "zh-CN": "心照乱海",
+      "ja": "印象乱海",
+      "ko": "마음으로 본 혼돈"
+     },
+     "difficulty": 5,
+     "sanity": 80,
+     "deepDive": 0,
+     "level": 85,
+     "unlockEL": 6,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_break_stage_3_4",
+        14
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_break_stage_1_2",
+        34
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung01_group_skill01",
+   "name": {
+    "en": "Protocol Space: Skill Up",
+    "zh-TW": "協議空間·技能提升",
+    "zh-CN": "协议空间·技能提升",
+    "ja": "協約空間・スキル強化",
+    "ko": "프로토콜 공간 · 스킬 업그레이드"
+   },
+   "stages": [
+    {
+     "id": "dung01_skill01",
+     "name": {
+      "en": "Shadow of the Tower",
+      "zh-TW": "高塔暗影",
+      "zh-CN": "高塔暗影",
+      "ja": "高塔の影",
+      "ko": "고탑의 그림자"
+     },
+     "difficulty": 1,
+     "sanity": 40,
+     "deepDive": 0,
+     "level": 20,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        240
+       ],
+       [
+        "item_char_skill_level_1_6",
+        21
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_skill02",
+     "name": {
+      "en": "Speck of the Tower",
+      "zh-TW": "高塔殘塵",
+      "zh-CN": "高塔残尘",
+      "ja": "高塔遺塵",
+      "ko": "고탑의 잔재"
+     },
+     "difficulty": 2,
+     "sanity": 50,
+     "deepDive": 0,
+     "level": 40,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        300
+       ],
+       [
+        "item_char_skill_level_1_6",
+        35
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_skill03",
+     "name": {
+      "en": "Remorse of the Tower",
+      "zh-TW": "高塔餘念",
+      "zh-CN": "高塔余念",
+      "ja": "高塔未練",
+      "ko": "고탑의 흔적"
+     },
+     "difficulty": 3,
+     "sanity": 60,
+     "deepDive": 0,
+     "level": 60,
+     "unlockEL": 3,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_char_skill_level_1_6",
+        50
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_char_skill_level_7_12",
+        10
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_skill04",
+     "name": {
+      "en": "Echoes of the Tower",
+      "zh-TW": "高塔遺聲",
+      "zh-CN": "高塔遗声",
+      "ja": "高塔余韻",
+      "ko": "고탑의 메아리"
+     },
+     "difficulty": 4,
+     "sanity": 70,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": 5,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_char_skill_level_1_6",
+        69
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_char_skill_level_7_12",
+        14
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_skill05",
+     "name": {
+      "en": "Mirage of the Tower",
+      "zh-TW": "高塔幻景",
+      "zh-CN": "高塔幻景",
+      "ja": "高塔幻影",
+      "ko": "고탑의 환영"
+     },
+     "difficulty": 5,
+     "sanity": 80,
+     "deepDive": 0,
+     "level": 85,
+     "unlockEL": 6,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_skill_level_7_12",
+        17
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_skill_level_1_6",
+        85
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung01_group_exp01",
+   "name": {
+    "en": "Protocol Space: Operator EXP",
+    "zh-TW": "協議空間·幹員經驗",
+    "zh-CN": "协议空间·干员经验",
+    "ja": "協約空間・経験値",
+    "ko": "프로토콜 공간 · 오퍼레이터 경험치"
+   },
+   "stages": [
+    {
+     "id": "dung01_exp01",
+     "name": {
+      "en": "Derivative Memories",
+      "zh-TW": "記憶衍化之地",
+      "zh-CN": "记忆衍化之地",
+      "ja": "記憶変異",
+      "ko": "기억 변화의 대지"
+     },
+     "difficulty": 1,
+     "sanity": 40,
+     "deepDive": 0,
+     "level": 20,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        240
+       ],
+       [
+        "item_expcard_stage1_low",
+        3
+       ],
+       [
+        "item_expcard_stage1_mid",
+        2
+       ],
+       [
+        "item_expcard_stage1_high",
+        4
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_exp02",
+     "name": {
+      "en": "Derivative Trials",
+      "zh-TW": "試煉衍化之地",
+      "zh-CN": "试炼衍化之地",
+      "ja": "試練変異",
+      "ko": "시련 변화의 대지"
+     },
+     "difficulty": 2,
+     "sanity": 50,
+     "deepDive": 0,
+     "level": 40,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        300
+       ],
+       [
+        "item_expcard_stage1_low",
+        4
+       ],
+       [
+        "item_expcard_stage1_mid",
+        9
+       ],
+       [
+        "item_expcard_stage1_high",
+        6
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_exp03",
+     "name": {
+      "en": "Derivative Suffering",
+      "zh-TW": "苦難衍化之地",
+      "zh-CN": "苦难衍化之地",
+      "ja": "苦難変異",
+      "ko": "고난 변화의 대지"
+     },
+     "difficulty": 3,
+     "sanity": 60,
+     "deepDive": 0,
+     "level": 60,
+     "unlockEL": 3,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_expcard_stage1_low",
+        4
+       ],
+       [
+        "item_expcard_stage1_mid",
+        9
+       ],
+       [
+        "item_expcard_stage1_high",
+        9
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_expcard_stage2_high",
+        4
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_exp04",
+     "name": {
+      "en": "Derivative Destruction",
+      "zh-TW": "毀滅衍化之地",
+      "zh-CN": "毁灭衍化之地",
+      "ja": "破滅変異",
+      "ko": "파멸 변화의 대지"
+     },
+     "difficulty": 4,
+     "sanity": 70,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": 5,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_expcard_stage1_low",
+        2
+       ],
+       [
+        "item_expcard_stage1_mid",
+        7
+       ],
+       [
+        "item_expcard_stage1_high",
+        13
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_expcard_stage2_high",
+        5
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_exp05",
+     "name": {
+      "en": "Manifested Nightmares",
+      "zh-TW": "噩夢昭顯之地",
+      "zh-CN": "噩梦昭显之地",
+      "ja": "悪夢顕現",
+      "ko": "악몽 구현의 대지"
+     },
+     "difficulty": 5,
+     "sanity": 80,
+     "deepDive": 0,
+     "level": 85,
+     "unlockEL": 6,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_expcard_stage2_low",
+        8
+       ],
+       [
+        "item_expcard_stage2_high",
+        6
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_expcard_stage1_high",
+        17
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung01_group_gold01",
+   "name": {
+    "en": "Protocol Space: T-Creds",
+    "zh-TW": "協議空間·錢幣收集",
+    "zh-CN": "协议空间·钱币收集",
+    "ja": "協約空間・通貨",
+    "ko": "프로토콜 공간 · 화폐 수집"
+   },
+   "stages": [
+    {
+     "id": "dung01_gold01",
+     "name": {
+      "en": "Blessing of Tin",
+      "zh-TW": "錫幣之祝",
+      "zh-CN": "锡币之祝",
+      "ja": "錫貨祝福",
+      "ko": "주석 화폐의 축복"
+     },
+     "difficulty": 1,
+     "sanity": 40,
+     "deepDive": 0,
+     "level": 20,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        240
+       ],
+       [
+        "item_gold",
+        8500
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_gold02",
+     "name": {
+      "en": "Blessing of Ferrium",
+      "zh-TW": "鐵幣之祝",
+      "zh-CN": "铁币之祝",
+      "ja": "鉄貨祝福",
+      "ko": "강철 화폐의 축복"
+     },
+     "difficulty": 2,
+     "sanity": 50,
+     "deepDive": 0,
+     "level": 40,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        300
+       ],
+       [
+        "item_gold",
+        13500
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_gold03",
+     "name": {
+      "en": "Blessing of Cuprium",
+      "zh-TW": "銅幣之祝",
+      "zh-CN": "铜币之祝",
+      "ja": "銅貨祝福",
+      "ko": "동전의 축복"
+     },
+     "difficulty": 3,
+     "sanity": 60,
+     "deepDive": 0,
+     "level": 60,
+     "unlockEL": 3,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_gold",
+        19500
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_gold04",
+     "name": {
+      "en": "Blessing of Argenta",
+      "zh-TW": "銀幣之祝",
+      "zh-CN": "银币之祝",
+      "ja": "銀貨祝福",
+      "ko": "은전의 축복"
+     },
+     "difficulty": 4,
+     "sanity": 70,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": 5,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_gold",
+        27500
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_gold05",
+     "name": {
+      "en": "Blessing of Oros",
+      "zh-TW": "金幣之祝",
+      "zh-CN": "金币之祝",
+      "ja": "金貨祝福",
+      "ko": "금전의 축복"
+     },
+     "difficulty": 5,
+     "sanity": 80,
+     "deepDive": 0,
+     "level": 85,
+     "unlockEL": 6,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_gold",
+        34000
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung01_group_wpexp01",
+   "name": {
+    "en": "Protocol Space: Weapon EXP",
+    "zh-TW": "協議空間·武器經驗",
+    "zh-CN": "协议空间·武器经验",
+    "ja": "協約空間・武器経験値",
+    "ko": "프로토콜 공간 · 무기 경험치"
+   },
+   "stages": [
+    {
+     "id": "dung01_wpexp01",
+     "name": {
+      "en": "Gunsmith's Dig",
+      "zh-TW": "銃匠們的挖掘場",
+      "zh-CN": "铳匠们的挖掘场",
+      "ja": "銃匠発掘場",
+      "ko": "총기 장인들의 발굴지"
+     },
+     "difficulty": 1,
+     "sanity": 40,
+     "deepDive": 0,
+     "level": 20,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        240
+       ],
+       [
+        "item_weapon_expcard_low",
+        7
+       ],
+       [
+        "item_weapon_expcard_mid",
+        6
+       ],
+       [
+        "item_weapon_expcard_high",
+        4
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_wpexp02",
+     "name": {
+      "en": "Gunsmith's Reserve",
+      "zh-TW": "銃匠們的狩獵地",
+      "zh-CN": "铳匠们的狩猎地",
+      "ja": "銃匠狩猟地",
+      "ko": "총기 장인들의 사냥터"
+     },
+     "difficulty": 2,
+     "sanity": 50,
+     "deepDive": 0,
+     "level": 40,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        300
+       ],
+       [
+        "item_weapon_expcard_low",
+        4
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_weapon_expcard_high",
+        6
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_wpexp03",
+     "name": {
+      "en": "Gunsmith's Hermitage",
+      "zh-TW": "銃匠們的隱居處",
+      "zh-CN": "铳匠们的隐居处",
+      "ja": "銃匠隠居処",
+      "ko": "총기 장인들의 은신처"
+     },
+     "difficulty": 3,
+     "sanity": 60,
+     "deepDive": 0,
+     "level": 60,
+     "unlockEL": 3,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_weapon_expcard_low",
+        1
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_weapon_expcard_high",
+        9
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_wpexp04",
+     "name": {
+      "en": "Gunsmith's Utopia",
+      "zh-TW": "銃匠們的理想國",
+      "zh-CN": "铳匠们的理想国",
+      "ja": "銃匠理想郷",
+      "ko": "총기 장인들의 유토피아"
+     },
+     "difficulty": 4,
+     "sanity": 70,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": 5,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_weapon_expcard_low",
+        7
+       ],
+       [
+        "item_weapon_expcard_mid",
+        16
+       ],
+       [
+        "item_weapon_expcard_high",
+        12
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_wpexp05",
+     "name": {
+      "en": "Gunsmith's Mound",
+      "zh-TW": "銃匠們的埋骨塚",
+      "zh-CN": "铳匠们的埋骨冢",
+      "ja": "銃匠墓場",
+      "ko": "총기 장인들의 매장지"
+     },
+     "difficulty": 5,
+     "sanity": 80,
+     "deepDive": 0,
+     "level": 85,
+     "unlockEL": 6,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_weapon_expcard_mid",
+        10
+       ],
+       [
+        "item_weapon_expcard_high",
+        16
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung01_group_wpbreak01",
+   "name": {
+    "en": "Protocol Space: Weapon Tune",
+    "zh-TW": "協議空間·武器進階",
+    "zh-CN": "协议空间·武器进阶",
+    "ja": "協約空間・武器突破",
+    "ko": "프로토콜 공간 · 무기 돌파"
+   },
+   "stages": [
+    {
+     "id": "dung01_wpbreak01",
+     "name": {
+      "en": "Forge Trials Lv.1",
+      "zh-TW": "錘鍛檢定Lv.1",
+      "zh-CN": "锤锻检定Lv1",
+      "ja": "鍛造検定Lv.1",
+      "ko": "단조 검증 1레벨"
+     },
+     "difficulty": 1,
+     "sanity": 40,
+     "deepDive": 0,
+     "level": 20,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        240
+       ],
+       [
+        "item_weapon_break_low",
+        8
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_wpbreak02",
+     "name": {
+      "en": "Forge Trials Lv.2",
+      "zh-TW": "錘鍛檢定Lv.2",
+      "zh-CN": "锤锻检定Lv2",
+      "ja": "鍛造検定Lv.2",
+      "ko": "단조 검증 2레벨"
+     },
+     "difficulty": 2,
+     "sanity": 50,
+     "deepDive": 0,
+     "level": 40,
+     "unlockEL": null,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        300
+       ],
+       [
+        "item_weapon_break_low",
+        14
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_wpbreak03",
+     "name": {
+      "en": "Forge Trials Lv.3",
+      "zh-TW": "錘鍛檢定Lv.3",
+      "zh-CN": "锤锻检定Lv3",
+      "ja": "鍛造検定Lv.3",
+      "ko": "단조 검증 3레벨"
+     },
+     "difficulty": 3,
+     "sanity": 60,
+     "deepDive": 0,
+     "level": 60,
+     "unlockEL": 3,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_weapon_break_low",
+        20
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        360
+       ],
+       [
+        "item_weapon_break_high",
+        8
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_wpbreak04",
+     "name": {
+      "en": "Forge Trials Lv.4",
+      "zh-TW": "錘鍛檢定Lv.4",
+      "zh-CN": "锤锻检定Lv4",
+      "ja": "鍛造検定Lv.4",
+      "ko": "단조 검증 4레벨"
+     },
+     "difficulty": 4,
+     "sanity": 70,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": 5,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_weapon_break_low",
+        27
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        420
+       ],
+       [
+        "item_weapon_break_high",
+        11
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_wpbreak05",
+     "name": {
+      "en": "Forge Trials Lv.5",
+      "zh-TW": "錘鍛檢定Lv.5",
+      "zh-CN": "锤锻检定Lv5",
+      "ja": "鍛造検定Lv.5",
+      "ko": "단조 검증 5레벨"
+     },
+     "difficulty": 5,
+     "sanity": 80,
+     "deepDive": 0,
+     "level": 85,
+     "unlockEL": 6,
+     "rewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_weapon_break_high",
+        14
+       ]
+      ],
+      "chance": []
+     },
+     "otherSet": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_weapon_break_low",
+        34
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  }
+ ],
+ "advanced": [
+  {
+   "id": "dung_group_ss02",
+   "name": {
+    "en": "Protocol Space: Advanced Progression Ⅰ",
+    "zh-TW": "協議空間·高階培養I",
+    "zh-CN": "协议空间·高阶培养Ⅰ",
+    "ja": "協約空間・上級育成強化Ⅰ",
+    "ko": "프로토콜 공간 · 고급 육성 I"
+   },
+   "stages": [
+    {
+     "id": "dung_ss02",
+     "name": {
+      "en": "Hazardous Material Collection Site",
+      "zh-TW": "高危險材料收集處",
+      "zh-CN": "高危材料收集处",
+      "ja": "危険素材回収場",
+      "ko": "고위험 재료 수집소"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 80,
+     "level": 80,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_skill_specialize_2",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_1",
+       "item_char_skill_specialize_5"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_2",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung_group_ss01",
+   "name": {
+    "en": "Protocol Space: Advanced Progression Ⅱ",
+    "zh-TW": "協議空間·高階培養II",
+    "zh-CN": "协议空间·高阶培养Ⅱ",
+    "ja": "協約空間・上級育成強化Ⅱ",
+    "ko": "프로토콜 공간 · 고급 육성 II"
+   },
+   "stages": [
+    {
+     "id": "dung_ss01",
+     "name": {
+      "en": "Hazardous Material Landfill",
+      "zh-TW": "高危險材料掩埋場",
+      "zh-CN": "高危材料填埋场",
+      "ja": "危険素材処理場",
+      "ko": "고위험 재료 매립장"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 80,
+     "level": 80,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_skill_specialize_1",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_4",
+       "item_char_skill_specialize_5"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_1",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung_group_ss03",
+   "name": {
+    "en": "Protocol Space: Advanced Progression Ⅲ",
+    "zh-TW": "協議空間·高階培養III",
+    "zh-CN": "协议空间·高阶培养Ⅲ",
+    "ja": "協約空間・上級育成強化Ⅲ",
+    "ko": "프로토콜 공간 · 고급 육성 III"
+   },
+   "stages": [
+    {
+     "id": "dung_ss03",
+     "name": {
+      "en": "Hazardous Material Management Room",
+      "zh-TW": "高危險材料管理室",
+      "zh-CN": "高危材料管理室",
+      "ja": "危険素材管理室",
+      "ko": "고위험 재료 관리실"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 80,
+     "level": 80,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_skill_specialize_3",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_1",
+       "item_char_skill_specialize_2"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_3",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung_group_ss04",
+   "name": {
+    "en": "Protocol Space: Advanced Progression Ⅳ",
+    "zh-TW": "協議空間·高階培養IV",
+    "zh-CN": "协议空间·高阶培养Ⅳ",
+    "ja": "協約空間・上級育成強化Ⅳ",
+    "ko": "프로토콜 공간 · 고급 육성 IV"
+   },
+   "stages": [
+    {
+     "id": "dung_ss04",
+     "name": {
+      "en": "Hazardous Material Institute",
+      "zh-TW": "高危險材料研究所",
+      "zh-CN": "高危材料研究所",
+      "ja": "危険素材研究所",
+      "ko": "고위험 재료 연구소"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 80,
+     "level": 80,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_skill_specialize_4",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_2",
+       "item_char_skill_specialize_3"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_4",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung_group_ss05",
+   "name": {
+    "en": "Protocol Space: Advanced Progression Ⅴ",
+    "zh-TW": "協議空間·高階培養V",
+    "zh-CN": "协议空间·高阶培养Ⅴ",
+    "ja": "協約空間・上級育成強化Ⅴ",
+    "ko": "프로토콜 공간 · 고급 육성 V"
+   },
+   "stages": [
+    {
+     "id": "dung_ss05",
+     "name": {
+      "en": "Hazardous Material Containment Vault",
+      "zh-TW": "高危險材料封存庫",
+      "zh-CN": "高危材料封存库",
+      "ja": "危険素材保存場",
+      "ko": "고위험 재료 보관 창고"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 80,
+     "level": 80,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_skill_specialize_5",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_3",
+       "item_char_skill_specialize_4"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_5",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung_group_ss06",
+   "name": {
+    "en": "Protocol Space: Advanced Progression VI",
+    "zh-TW": "協議空間·高階培養VI",
+    "zh-CN": "协议空间·高阶培养VI ",
+    "ja": "協約空間・上級育成強化Ⅵ",
+    "ko": "프로토콜 공간 · 고급 육성 VI"
+   },
+   "stages": [
+    {
+     "id": "dung_ss06",
+     "name": {
+      "en": "Hazardous Material Dissolving Pool",
+      "zh-TW": "高危險材料溶解池",
+      "zh-CN": "高危材料溶解池",
+      "ja": "危険素材処理槽",
+      "ko": "고위험 재료 용해조"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 80,
+     "level": 80,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        480
+       ],
+       [
+        "item_char_skill_specialize_6",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_1",
+       "item_char_skill_specialize_3"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_6",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  }
+ ],
+ "recrisis": [
+  {
+   "id": "dung01_group_bossrush01",
+   "name": {
+    "en": "RE-Crisis: Rhodagn",
+    "zh-TW": "危境再現·羅丹",
+    "zh-CN": "危境再现·罗丹",
+    "ja": "危境再現 - ロダン",
+    "ko": "위험한 재현 · 로댄"
+   },
+   "stages": [
+    {
+     "id": "dung01_bossrush01_01",
+     "name": {
+      "en": "Crisis Reflection: Rhodagn",
+      "zh-TW": "危境遺影·羅丹",
+      "zh-CN": "危境遗影·罗丹",
+      "ja": "危機遺影・ロダン",
+      "ko": "위험한 잔상 · 로댄"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 40,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage1_mid",
+        9
+       ],
+       [
+        "item_weapon_expcard_mid",
+        7
+       ],
+       [
+        "item_char_skill_level_1_6",
+        5
+       ],
+       [
+        "item_gold",
+        3350
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_bossrush01_02",
+     "name": {
+      "en": "Crisis Extension: Rhodagn",
+      "zh-TW": "危境延影·羅丹",
+      "zh-CN": "危境延影·罗丹",
+      "ja": "危機延影・ロダン",
+      "ko": "위험한 그림자 · 로댄"
+     },
+     "difficulty": 2,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 60,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        4050
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_bossrush01_03",
+     "name": {
+      "en": "Crisis Calamity: Rhodagn",
+      "zh-TW": "危境禍影·羅丹",
+      "zh-CN": "危境祸影·罗丹",
+      "ja": "危機禍影・ロダン",
+      "ko": "위험한 재앙 · 로댄"
+     },
+     "difficulty": 3,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        5750
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_bossrush01_04",
+     "name": {
+      "en": "Crisis Pandemonium: Rhodagn",
+      "zh-TW": "危境狂影·羅丹",
+      "zh-CN": "危境狂影·罗丹",
+      "ja": "危機狂影・ロダン",
+      "ko": "위험한 그림자 · 로댄"
+     },
+     "difficulty": 4,
+     "sanity": 0,
+     "deepDive": 120,
+     "level": 90,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        720
+       ],
+       [
+        "item_char_skill_specialize_1",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_2",
+       "item_char_skill_specialize_3"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_1",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung01_group_bossrush02",
+   "name": {
+    "en": "RE-Crisis: Triaggelos",
+    "zh-TW": "危境再現·三位一體",
+    "zh-CN": "危境再现·三位一体",
+    "ja": "危境再現 - トリアンゲロス",
+    "ko": "위험한 재현 · 트리아겔로스"
+   },
+   "stages": [
+    {
+     "id": "dung01_bossrush02_01",
+     "name": {
+      "en": "Crisis Reflection: Triaggelos",
+      "zh-TW": "危境遺影·三位一體",
+      "zh-CN": "危境遗影·三位一体",
+      "ja": "危機遺影・トリアンゲロス",
+      "ko": "위험한 잔상 · 트리아겔로스"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 60,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        4050
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_bossrush02_02",
+     "name": {
+      "en": "Crisis Extension: Triaggelos",
+      "zh-TW": "危境延影·三位一體",
+      "zh-CN": "危境延影·三位一体",
+      "ja": "危機延影・トリアンゲロス",
+      "ko": "위험한 그림자 · 트리아겔로스"
+     },
+     "difficulty": 2,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        5750
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_bossrush02_03",
+     "name": {
+      "en": "Crisis Calamity: Triaggelos",
+      "zh-TW": "危境禍影·三位一體",
+      "zh-CN": "危境祸影·三位一体",
+      "ja": "危機禍影・トリアンゲロス",
+      "ko": "위험한 재앙 · 트리아겔로스"
+     },
+     "difficulty": 3,
+     "sanity": 0,
+     "deepDive": 120,
+     "level": 90,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        720
+       ],
+       [
+        "item_char_skill_specialize_2",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_3",
+       "item_char_skill_specialize_4"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_2",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung01_group_bossrush03",
+   "name": {
+    "en": "RE-Crisis: Marble Aggelomoirai",
+    "zh-TW": "危境再現·白堊界衛",
+    "zh-CN": "危境再现·白垩界卫",
+    "ja": "危境再現 - 白亜・アンゲロミラ",
+    "ko": "위험한 재현 · 마블 아겔로미레"
+   },
+   "stages": [
+    {
+     "id": "dung01_bossrush03_01",
+     "name": {
+      "en": "Crisis Reflection: Marble Aggelomoirai",
+      "zh-TW": "危境遺影·白堊界衛",
+      "zh-CN": "危境遗影·白垩界卫",
+      "ja": "危機遺影・白亜・アンゲロミラ",
+      "ko": "위험한 잔상 · 마블 아겔로미레"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 60,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        4050
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_bossrush03_02",
+     "name": {
+      "en": "Crisis Extension: Marble Aggelomoirai",
+      "zh-TW": "危境延影·白堊界衛",
+      "zh-CN": "危境延影·白垩界卫",
+      "ja": "危機延影・白亜・アンゲロミラ",
+      "ko": "위험한 그림자 · 마블 아겔로미레"
+     },
+     "difficulty": 2,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        5750
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung01_bossrush03_03",
+     "name": {
+      "en": "Crisis Calamity: Marble Aggelomoirai",
+      "zh-TW": "危境禍影·白堊界衛",
+      "zh-CN": "危境祸影·白垩界卫",
+      "ja": "危機禍影・白亜・アンゲロミラ",
+      "ko": "위험한 재앙 · 마블 아겔로미레"
+     },
+     "difficulty": 3,
+     "sanity": 0,
+     "deepDive": 120,
+     "level": 90,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        720
+       ],
+       [
+        "item_char_skill_specialize_3",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_4",
+       "item_char_skill_specialize_5"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_3",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung02_group_bossrush01",
+   "name": {
+    "en": "RE-Crisis: Ruan Yi",
+    "zh-TW": "危境再現·阮一",
+    "zh-CN": "危境再现·阮一",
+    "ja": "危境再現 - ルアン・イー",
+    "ko": "위험한 재현 · 원일"
+   },
+   "stages": [
+    {
+     "id": "dung02_bossrush01_01",
+     "name": {
+      "en": "Crisis Reflection: Ruan Yi",
+      "zh-TW": "危境遺影·阮一",
+      "zh-CN": "危境遗影·阮一",
+      "ja": "危機遺影・ルアン・イー",
+      "ko": "위험한 잔상 · 원일"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 70,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        4050
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung02_bossrush01_02",
+     "name": {
+      "en": "Crisis Extension: Ruan Yi",
+      "zh-TW": "危境延影·阮一",
+      "zh-CN": "危境延影·阮一",
+      "ja": "危機延影・ルアン・イー",
+      "ko": "위험한 그림자 · 원일"
+     },
+     "difficulty": 2,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        5750
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung02_bossrush01_03",
+     "name": {
+      "en": "Crisis Calamity: Ruan Yi",
+      "zh-TW": "危境禍影·阮一",
+      "zh-CN": "危境祸影·阮一",
+      "ja": "危機禍影・ルアン・イー",
+      "ko": "위험한 재앙 · 원일"
+     },
+     "difficulty": 3,
+     "sanity": 0,
+     "deepDive": 120,
+     "level": 90,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        720
+       ],
+       [
+        "item_char_skill_specialize_4",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_1",
+       "item_char_skill_specialize_5"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_4",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung02_group_bossrush02",
+   "name": {
+    "en": "RE-Crisis: Nefarith",
+    "zh-TW": "危境再現·聶菲斯",
+    "zh-CN": "危境再现·聂菲斯",
+    "ja": "危境再現 - ネファリス",
+    "ko": "위험한 재현 · 네파리스"
+   },
+   "stages": [
+    {
+     "id": "dung02_bossrush02_01",
+     "name": {
+      "en": "Crisis Reflection: Nefarith",
+      "zh-TW": "危境遺影·聶菲斯",
+      "zh-CN": "危境遗影·聂菲斯",
+      "ja": "危機遺影・ネファリス",
+      "ko": "위험한 잔상 · 네파리스"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 70,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        4050
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung02_bossrush02_02",
+     "name": {
+      "en": "Crisis Extension: Nefarith",
+      "zh-TW": "危境延影·聶菲斯",
+      "zh-CN": "危境延影·聂菲斯",
+      "ja": "危機延影・ネファリス",
+      "ko": "위험한 그림자 · 네파리스"
+     },
+     "difficulty": 2,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        5750
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung02_bossrush02_03",
+     "name": {
+      "en": "Crisis Calamity: Nefarith",
+      "zh-TW": "危境禍影·聶菲斯",
+      "zh-CN": "危境祸影·聂菲斯",
+      "ja": "危機禍影・ネファリス",
+      "ko": "위험한 재앙 · 네파리스"
+     },
+     "difficulty": 3,
+     "sanity": 0,
+     "deepDive": 120,
+     "level": 90,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        720
+       ],
+       [
+        "item_char_skill_specialize_5",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_1",
+       "item_char_skill_specialize_2"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_5",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung02_group_bossrush03",
+   "name": {
+    "en": "RE-Crisis: Alleikhreos",
+    "zh-TW": "危境再現·阿萊克琉斯",
+    "zh-CN": "危境再现·阿莱克琉斯",
+    "ja": "危境再現 - アレイクレウス",
+    "ko": "위험한 재현 · 알레이크레오스"
+   },
+   "stages": [
+    {
+     "id": "dung02_bossrush03_01",
+     "name": {
+      "en": "Crisis Reflection: Alleikhreos",
+      "zh-TW": "危境遺影·阿萊克琉斯",
+      "zh-CN": "危境遗影·阿莱克琉斯",
+      "ja": "危機遺影・アレイクレウス",
+      "ko": "위험한 잔상 · 알레이크레오스"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 70,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        4050
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung02_bossrush03_02",
+     "name": {
+      "en": "Crisis Extension: Alleikhreos",
+      "zh-TW": "危境延影·阿萊克琉斯",
+      "zh-CN": "危境延影·阿莱克琉斯",
+      "ja": "危機延影・アレイクレウス",
+      "ko": "위험한 그림자 · 알레이크레오스"
+     },
+     "difficulty": 2,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        5750
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung02_bossrush03_03",
+     "name": {
+      "en": "Crisis Calamity: Alleikhreos",
+      "zh-TW": "危境禍影·阿萊克琉斯",
+      "zh-CN": "危境祸影·阿莱克琉斯",
+      "ja": "危機禍影・アレイクレウス",
+      "ko": "위험한 재앙 · 알레이크레오스"
+     },
+     "difficulty": 3,
+     "sanity": 0,
+     "deepDive": 120,
+     "level": 90,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        720
+       ],
+       [
+        "item_char_skill_specialize_1",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_3",
+       "item_char_skill_specialize_4"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_1",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  },
+  {
+   "id": "dung02_group_bossrush04",
+   "name": {
+    "en": "RE-Crisis: Si",
+    "zh-TW": "危境再現·祀",
+    "zh-CN": "危境再现·祀",
+    "ja": "危境再現 - スー",
+    "ko": "위험한 재현 · 사"
+   },
+   "stages": [
+    {
+     "id": "dung02_bossrush04_01",
+     "name": {
+      "en": "Crisis Reflection: Si",
+      "zh-TW": "危境遺影·祀",
+      "zh-CN": "危境遗影·祀",
+      "ja": "危機遺影・スー",
+      "ko": "위험한 잔상 · 사"
+     },
+     "difficulty": 1,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 70,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        4050
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung02_bossrush04_02",
+     "name": {
+      "en": "Crisis Extension: Si",
+      "zh-TW": "危境延影·祀",
+      "zh-CN": "危境延影·祀",
+      "ja": "危機延影・スー",
+      "ko": "위험한 그림자 · 사"
+     },
+     "difficulty": 2,
+     "sanity": 0,
+     "deepDive": 0,
+     "level": 80,
+     "unlockEL": null,
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_expcard_stage2_low",
+        5
+       ],
+       [
+        "item_weapon_expcard_mid",
+        9
+       ],
+       [
+        "item_char_skill_level_7_12",
+        1
+       ],
+       [
+        "item_gold",
+        5750
+       ]
+      ],
+      "chance": []
+     }
+    },
+    {
+     "id": "dung02_bossrush04_03",
+     "name": {
+      "en": "Crisis Calamity: Si",
+      "zh-TW": "危境禍影·祀",
+      "zh-CN": "危境祸影·祀",
+      "ja": "危機禍影・スー",
+      "ko": "위험한 재앙 · 사"
+     },
+     "difficulty": 3,
+     "sanity": 0,
+     "deepDive": 120,
+     "level": 90,
+     "unlockEL": null,
+     "deepDiveRewards": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        720
+       ],
+       [
+        "item_char_skill_specialize_6",
+        0
+       ]
+      ],
+      "chance": [
+       "item_char_skill_specialize_2",
+       "item_char_skill_specialize_5"
+      ]
+     },
+     "firstClear": {
+      "fixed": [
+       [
+        "item_adventureexp",
+        200
+       ],
+       [
+        "item_diamond",
+        50
+       ],
+       [
+        "item_char_skill_specialize_6",
+        3
+       ]
+      ],
+      "chance": []
+     }
+    }
+   ]
+  }
+ ],
+ "explorationLevels": [
+  {
+   "level": 1,
+   "operatorCap": 30,
+   "enemyLevel": 1,
+   "authority": 0,
+   "alluvium": [
+    0,
+    0
+   ]
+  },
+  {
+   "level": 2,
+   "operatorCap": 50,
+   "enemyLevel": 20,
+   "authority": 0,
+   "alluvium": [
+    0,
+    0
+   ]
+  },
+  {
+   "level": 3,
+   "operatorCap": 50,
+   "enemyLevel": 30,
+   "authority": 0,
+   "alluvium": [
+    0,
+    0
+   ]
+  },
+  {
+   "level": 4,
+   "operatorCap": 70,
+   "enemyLevel": 40,
+   "authority": 25,
+   "alluvium": [
+    50,
+    300
+   ]
+  },
+  {
+   "level": 5,
+   "operatorCap": 70,
+   "enemyLevel": 50,
+   "authority": 35,
+   "alluvium": [
+    60,
+    360
+   ]
+  },
+  {
+   "level": 6,
+   "operatorCap": 90,
+   "enemyLevel": 55,
+   "authority": 40,
+   "alluvium": [
+    70,
+    420
+   ]
+  },
+  {
+   "level": 7,
+   "operatorCap": 90,
+   "enemyLevel": 60,
+   "authority": 44,
+   "alluvium": [
+    80,
+    480
+   ]
+  }
+ ],
+ "alluvium": [
+  {
+   "id": "world_energy_point_group01",
+   "name": {
+    "en": "Severe Energy Alluvium: The Hub",
+    "zh-TW": "重度能量淤積點·樞紐區",
+    "zh-CN": "重度能量淤积点·枢纽区",
+    "ja": "重度超域活性点・中枢エリア",
+    "ko": "고위 에너지 응집점 · 거점 지역"
+   },
+   "region": "valley",
+   "permit": "item_gem_stable_energy_point_tundra",
+   "secondary": [
+    "attr_atk",
+    "attr_firedam",
+    "attr_pulsedam",
+    "attr_icedam",
+    "attr_naturaldam",
+    "attr_physpell",
+    "attr_usp",
+    "attr_magicdam"
+   ],
+   "skill": [
+    "force",
+    "tactic",
+    "combo",
+    "smash",
+    "phyabn",
+    "burst",
+    "tacafter",
+    "keyword"
+   ]
+  },
+  {
+   "id": "world_energy_point_group02",
+   "name": {
+    "en": "Severe Energy Alluvium: Originium Science Park",
+    "zh-TW": "重度能量淤積點·源石研究園",
+    "zh-CN": "重度能量淤积点·源石研究园",
+    "ja": "重度超域活性点・源石研究パーク",
+    "ko": "고위 에너지 응집점 · 오리지늄 연구 구역"
+   },
+   "region": "valley",
+   "permit": "item_gem_stable_energy_point_tundra",
+   "secondary": [
+    "attr_atk",
+    "attr_phydam",
+    "attr_pulsedam",
+    "attr_icedam",
+    "attr_naturaldam",
+    "attr_crirate",
+    "attr_usp",
+    "attr_magicdam"
+   ],
+   "skill": [
+    "tactic",
+    "combo",
+    "spirit",
+    "phyabn",
+    "magabn",
+    "heal",
+    "crit",
+    "keyword"
+   ]
+  },
+  {
+   "id": "world_energy_point_group03",
+   "name": {
+    "en": "Severe Energy Alluvium: Origin Lodespring",
+    "zh-TW": "重度能量淤積點·礦脈源區",
+    "zh-CN": "重度能量淤积点·矿脉源区",
+    "ja": "重度超域活性点・鉱山エリア",
+    "ko": "고위 에너지 응집점 · 광맥 구역"
+   },
+   "region": "valley",
+   "permit": "item_gem_stable_energy_point_tundra",
+   "secondary": [
+    "attr_hp",
+    "attr_phydam",
+    "attr_firedam",
+    "attr_icedam",
+    "attr_naturaldam",
+    "attr_crirate",
+    "attr_physpell",
+    "attr_heal"
+   ],
+   "skill": [
+    "force",
+    "tactic",
+    "phyabn",
+    "break",
+    "magabn",
+    "burst",
+    "ult",
+    "keyword"
+   ]
+  },
+  {
+   "id": "world_energy_point_group04",
+   "name": {
+    "en": "Severe Energy Alluvium: Power Plateau",
+    "zh-TW": "重度能量淤積點·供能高地",
+    "zh-CN": "重度能量淤积点·供能高地",
+    "ja": "重度超域活性点・エネルギー高地",
+    "ko": "고위 에너지 응집점 · 에너지 공급 고지"
+   },
+   "region": "valley",
+   "permit": "item_gem_stable_energy_point_tundra",
+   "secondary": [
+    "attr_atk",
+    "attr_hp",
+    "attr_phydam",
+    "attr_firedam",
+    "attr_naturaldam",
+    "attr_crirate",
+    "attr_physpell",
+    "attr_heal"
+   ],
+   "skill": [
+    "combo",
+    "smash",
+    "spirit",
+    "break",
+    "magabn",
+    "heal",
+    "crit",
+    "tacafter"
+   ]
+  },
+  {
+   "id": "world_energy_point_group05",
+   "name": {
+    "en": "Severe Energy Alluvium: Wuling City",
+    "zh-TW": "重度能量淤積點·武陵城",
+    "zh-CN": "重度能量淤积点·武陵城",
+    "ja": "重度超域活性点・武陵城",
+    "ko": "고위 에너지 응집점 · 무릉성"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_atk",
+    "attr_hp",
+    "attr_pulsedam",
+    "attr_icedam",
+    "attr_crirate",
+    "attr_usp",
+    "attr_magicdam",
+    "attr_heal"
+   ],
+   "skill": [
+    "force",
+    "smash",
+    "break",
+    "heal",
+    "crit",
+    "burst",
+    "ult",
+    "tacafter"
+   ]
+  },
+  {
+   "id": "world_energy_point_group06",
+   "name": {
+    "en": "Severe Energy Alluvium: Qingbo Stockade",
+    "zh-TW": "重度能量淤積點·清波寨",
+    "zh-CN": "重度能量淤积点·清波寨",
+    "ja": "重度超域活性点・清波砦",
+    "ko": "고위 에너지 응집점 · 청파채"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_hp",
+    "attr_phydam",
+    "attr_pulsedam",
+    "attr_icedam",
+    "attr_physpell",
+    "attr_usp",
+    "attr_magicdam",
+    "attr_heal"
+   ],
+   "skill": [
+    "tactic",
+    "smash",
+    "spirit",
+    "phyabn",
+    "heal",
+    "crit",
+    "burst",
+    "ult"
+   ]
+  },
+  {
+   "id": "world_energy_point_group07",
+   "name": {
+    "en": "Severe Energy Alluvium: Marker Stone",
+    "zh-TW": "重度能量淤積點·首墩",
+    "zh-CN": "重度能量淤积点·首墩",
+    "ja": "重度超域活性点・首礎",
+    "ko": "고위 에너지 응집점 · 수돈"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_atk",
+    "attr_phydam",
+    "attr_firedam",
+    "attr_pulsedam",
+    "attr_naturaldam",
+    "attr_crirate",
+    "attr_usp",
+    "attr_magicdam"
+   ],
+   "skill": [
+    "force",
+    "combo",
+    "spirit",
+    "break",
+    "magabn",
+    "ult",
+    "tacafter",
+    "keyword"
+   ]
+  },
+  {
+   "id": "world_energy_point_group08",
+   "name": {
+    "en": "Severe Energy Alluvium: Test Area",
+    "zh-TW": "重度能量淤積點·實驗園區",
+    "zh-CN": "重度能量淤积点·试验园区",
+    "ja": "重度超域活性点・実験区域",
+    "ko": "고위 에너지 응집점 · 실험 구역"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_hp",
+    "attr_firedam",
+    "attr_pulsedam",
+    "attr_icedam",
+    "attr_naturaldam",
+    "attr_physpell",
+    "attr_usp",
+    "attr_heal"
+   ],
+   "skill": [
+    "tactic",
+    "smash",
+    "phyabn",
+    "break",
+    "magabn",
+    "crit",
+    "ult",
+    "tacafter"
+   ]
+  },
+  {
+   "id": "world_energy_point_group09",
+   "name": {
+    "en": "Severe Energy Alluvium: Sword Vault Dale",
+    "zh-TW": "重度能量淤積點·藏劍谷",
+    "zh-CN": "重度能量淤积点·藏剑谷",
+    "ja": "重度超域活性点・蔵剣谷",
+    "ko": "고위 에너지 응집점 · 장검 골짜기"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_atk",
+    "attr_hp",
+    "attr_phydam",
+    "attr_firedam",
+    "attr_icedam",
+    "attr_naturaldam",
+    "attr_physpell",
+    "attr_heal"
+   ],
+   "skill": [
+    "force",
+    "combo",
+    "spirit",
+    "phyabn",
+    "heal",
+    "crit",
+    "burst",
+    "keyword"
+   ]
+  },
+  {
+   "id": "world_energy_point_group10",
+   "name": {
+    "en": "Severe Energy Alluvium: Yinglung Pass",
+    "zh-TW": "重度能量淤積點·應龍關",
+    "zh-CN": "重度能量淤积点·应龙关",
+    "ja": "重度超域活性点・応龍関",
+    "ko": "고위 에너지 응집점 · 응룡 관문"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_atk",
+    "attr_phydam",
+    "attr_pulsedam",
+    "attr_icedam",
+    "attr_naturaldam",
+    "attr_crirate",
+    "attr_physpell",
+    "attr_magicdam"
+   ],
+   "skill": [
+    "tactic",
+    "combo",
+    "phyabn",
+    "break",
+    "magabn",
+    "burst",
+    "tacafter",
+    "keyword"
+   ]
+  },
+  {
+   "id": "world_energy_point_group11",
+   "name": {
+    "en": "Severe Energy Alluvium: North Wuling EZ",
+    "zh-TW": "重度能量淤積點·北部禁區",
+    "zh-CN": "重度能量淤积点·北部禁区",
+    "ja": "重度超域活性点・北部封鎖区域",
+    "ko": "고위 에너지 응집점 · 북쪽 금지 구역"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_hp",
+    "attr_phydam",
+    "attr_firedam",
+    "attr_naturaldam",
+    "attr_crirate",
+    "attr_physpell",
+    "attr_magicdam",
+    "attr_heal"
+   ],
+   "skill": [
+    "force",
+    "tactic",
+    "combo",
+    "smash",
+    "spirit",
+    "magabn",
+    "heal",
+    "keyword"
+   ]
+  },
+  {
+   "id": "world_energy_point_group12",
+   "name": {
+    "en": "Severe Energy Alluvium: Snowy Forest",
+    "zh-TW": "重度能量淤積點·雪松林",
+    "zh-CN": "重度能量淤积点·雪松林",
+    "ja": "重度超域活性点・雪松林",
+    "ko": "고위 에너지 응집점 · 눈 덮인 소나무 숲"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_atk",
+    "attr_hp",
+    "attr_firedam",
+    "attr_pulsedam",
+    "attr_crirate",
+    "attr_usp",
+    "attr_magicdam",
+    "attr_heal"
+   ],
+   "skill": [
+    "force",
+    "smash",
+    "spirit",
+    "break",
+    "heal",
+    "burst",
+    "ult",
+    "tacafter"
+   ]
+  },
+  {
+   "id": "world_energy_point_group13",
+   "name": {
+    "en": "Severe Energy Alluvium: Si's Painting",
+    "zh-TW": "重度能量淤積點·祀的畫",
+    "zh-CN": "重度能量淤积点·祀的画",
+    "ja": "重度超域活性点・スーの絵",
+    "ko": "고위 에너지 응집점 · 사의 그림"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_atk",
+    "attr_phydam",
+    "attr_firedam",
+    "attr_icedam",
+    "attr_naturaldam",
+    "attr_crirate",
+    "attr_physpell",
+    "attr_usp"
+   ],
+   "skill": [
+    "tactic",
+    "combo",
+    "phyabn",
+    "magabn",
+    "crit",
+    "burst",
+    "tacafter",
+    "keyword"
+   ]
+  },
+  {
+   "id": "world_energy_point_group14",
+   "name": {
+    "en": "Severe Energy Alluvium: Old Dam",
+    "zh-TW": "重度能量淤積點·舊水壩",
+    "zh-CN": "重度能量淤积点·旧水坝",
+    "ja": "重度超域活性点・廃ダム",
+    "ko": "고위 에너지 응집점 · 옛 댐"
+   },
+   "region": "wuling",
+   "permit": "item_gem_stable_energy_point_wuling",
+   "secondary": [
+    "attr_hp",
+    "attr_firedam",
+    "attr_pulsedam",
+    "attr_icedam",
+    "attr_naturaldam",
+    "attr_crirate",
+    "attr_usp",
+    "attr_magicdam"
+   ],
+   "skill": [
+    "force",
+    "combo",
+    "spirit",
+    "break",
+    "heal",
+    "crit",
+    "ult",
+    "keyword"
+   ]
+  }
+ ],
+ "severeExample": {
+  "en": "Severe Energy Alluvium: Old Dam",
+  "zh-TW": "重度能量淤積點·舊水壩",
+  "zh-CN": "重度能量淤积点·旧水坝",
+  "ja": "重度超域活性点・廃ダム",
+  "ko": "고위 에너지 응집점 · 옛 댐"
+ },
+ "items": {
+  "item_adventureexp": {
+   "en": "Operational EXP",
+   "zh-TW": "行動資歷",
+   "zh-CN": "行动资历",
+   "ja": "行動遍歴",
+   "ko": "작전 경력"
+  },
+  "item_char_break_stage_1_2": {
+   "en": "Protodisk",
+   "zh-TW": "協議圓盤",
+   "zh-CN": "协议圆盘",
+   "ja": "協約ディスク",
+   "ko": "프로토콜 디스크"
+  },
+  "item_char_break_stage_3_4": {
+   "en": "Protoset",
+   "zh-TW": "協議圓盤組",
+   "zh-CN": "协议圆盘组",
+   "ja": "協約ディスクセット",
+   "ko": "프로토콜 디스크 세트"
+  },
+  "item_char_skill_level_1_6": {
+   "en": "Protoprism",
+   "zh-TW": "協議稜柱",
+   "zh-CN": "协议棱柱",
+   "ja": "協約角柱",
+   "ko": "프로토콜 프리즘"
+  },
+  "item_char_skill_level_7_12": {
+   "en": "Protohedron",
+   "zh-TW": "協議稜柱組",
+   "zh-CN": "协议棱柱组",
+   "ja": "協約角柱セット",
+   "ko": "프로토콜 프리즘 세트"
+  },
+  "item_char_skill_specialize_1": {
+   "en": "Metadiastima Photoemission Tube",
+   "zh-TW": "超距輝映管",
+   "zh-CN": "超距辉映管",
+   "ja": "超距離分光管",
+   "ko": "초거리 빛 반사 파이프"
+  },
+  "item_char_skill_specialize_2": {
+   "en": "D96 Steel Sample 4",
+   "zh-TW": "D96鋼樣品四",
+   "zh-CN": "D96钢样品四",
+   "ja": "D96鋼試料Ⅳ",
+   "ko": "D96강 시제품 4번"
+  },
+  "item_char_skill_specialize_3": {
+   "en": "Tachyon Screening Lattice",
+   "zh-TW": "迅子遴撿晶格",
+   "zh-CN": "快子遴捡晶格",
+   "ja": "タキオン精選格子",
+   "ko": "타키온 차폐 구조체"
+  },
+  "item_char_skill_specialize_4": {
+   "en": "Quadrant Fitting Fluid",
+   "zh-TW": "象限擬合液",
+   "zh-CN": "象限拟合液",
+   "ja": "象限適合液",
+   "ko": "정합용 유체"
+  },
+  "item_char_skill_specialize_5": {
+   "en": "Triphasic Nanoflake",
+   "zh-TW": "三相奈米片",
+   "zh-CN": "三相纳米片",
+   "ja": "三相ナノフレーク",
+   "ko": "3상 나노 플레이크 칩"
+  },
+  "item_char_skill_specialize_6": {
+   "en": "Warp Plasma-Coated Slide",
+   "zh-TW": "躍遷漿體塗片",
+   "zh-CN": "跃迁浆体涂片",
+   "ja": "遷移スラリー塗抹標本",
+   "ko": "도약 교질 도말 표본"
+  },
+  "item_diamond": {
+   "en": "Oroberyl",
+   "zh-TW": "嵌晶玉",
+   "zh-CN": "嵌晶玉",
+   "ja": "赤晶玉",
+   "ko": "오로베릴"
+  },
+  "item_expcard_stage1_high": {
+   "en": "Advanced Combat Record",
+   "zh-TW": "高級作戰紀錄",
+   "zh-CN": "高级作战记录",
+   "ja": "上級作戦記録",
+   "ko": "고급 작전 기록"
+  },
+  "item_expcard_stage1_low": {
+   "en": "Elementary Combat Record",
+   "zh-TW": "初級作戰紀錄",
+   "zh-CN": "初级作战记录",
+   "ja": "初級作戦記録",
+   "ko": "초급 작전 기록"
+  },
+  "item_expcard_stage1_mid": {
+   "en": "Intermediate Combat Record",
+   "zh-TW": "中級作戰紀錄",
+   "zh-CN": "中级作战记录",
+   "ja": "中級作戦記録",
+   "ko": "중급 작전 기록"
+  },
+  "item_expcard_stage2_high": {
+   "en": "Advanced Cognitive Carrier",
+   "zh-TW": "高級認知載體",
+   "zh-CN": "高级认知载体",
+   "ja": "上級認識媒体",
+   "ko": "고급 인지 매개체"
+  },
+  "item_expcard_stage2_low": {
+   "en": "Elementary Cognitive Carrier",
+   "zh-TW": "初級認知載體",
+   "zh-CN": "初级认知载体",
+   "ja": "初級認識媒体",
+   "ko": "초급 인지 매개체"
+  },
+  "item_gem_stable_energy_point_tundra": {
+   "en": "Valley Engraving Permit",
+   "zh-TW": "谷地刻寫券",
+   "zh-CN": "谷地刻写券",
+   "ja": "谷地刻印券",
+   "ko": "협곡 각인권"
+  },
+  "item_gem_stable_energy_point_wuling": {
+   "en": "Wuling Engraving Permit",
+   "zh-TW": "武陵刻寫券",
+   "zh-CN": "武陵刻写券",
+   "ja": "武陵刻印券",
+   "ko": "무릉 각인권"
+  },
+  "item_gold": {
+   "en": "T-Creds",
+   "zh-TW": "折金票",
+   "zh-CN": "折金票",
+   "ja": "折金券",
+   "ko": "탈로시안 화폐"
+  },
+  "item_weapon_break_high": {
+   "en": "Heavy Cast Die",
+   "zh-TW": "重型強固模具",
+   "zh-CN": "重型强固模具",
+   "ja": "重硬質金型",
+   "ko": "중형 모형 틀"
+  },
+  "item_weapon_break_low": {
+   "en": "Cast Die",
+   "zh-TW": "強固模具",
+   "zh-CN": "强固模具",
+   "ja": "硬質金型",
+   "ko": "모형 틀"
+  },
+  "item_weapon_expcard_high": {
+   "en": "Arms INSP Set",
+   "zh-TW": "武器檢查套組",
+   "zh-CN": "武器检查套组",
+   "ja": "武器検査ボックス",
+   "ko": "무기 점검 세트"
+  },
+  "item_weapon_expcard_low": {
+   "en": "Arms Inspector",
+   "zh-TW": "武器檢查單元",
+   "zh-CN": "武器检查单元",
+   "ja": "武器検査ユニット",
+   "ko": "무기 점검 유닛"
+  },
+  "item_weapon_expcard_mid": {
+   "en": "Arms INSP Kit",
+   "zh-TW": "武器檢查裝置",
+   "zh-CN": "武器检查装置",
+   "ja": "武器検査セット",
+   "ko": "무기 점검 장치"
+  }
+ }
+}
