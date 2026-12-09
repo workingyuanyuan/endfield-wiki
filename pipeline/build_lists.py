@@ -1,7 +1,8 @@
-"""Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity.
+"""Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
+materials.
 
 Usage: python3 -I pipeline/build_lists.py
-Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity}.md
+Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -690,6 +691,205 @@ def sanity(lang):
                   '[^1]: [GameWith, Arknights: Endfield 이성 공략(영어)](https://gamewith.net/akendfield/72705)')]
     write('systems', 'sanity', lang, out)
 
+MATERIALS = load('materials.json')
+ROMAN = {1: 'I', 2: 'II', 3: 'III', 4: 'IV'}
+
+
+def span(nums, dash):
+    """1, 2, 3 -> '1–3'; one number alone."""
+    nums = sorted(nums)
+    assert nums == list(range(nums[0], nums[-1] + 1)), nums
+    return str(nums[0]) if len(nums) == 1 else f'{nums[0]}{dash}{nums[-1]}'
+
+
+def materials(lang):
+    L = chooser(lang)
+    M = MATERIALS['materials']
+    T = lambda en: MATERIALS['terms'][en][lang]  # noqa: E731
+    I = lambda i: M[i]['name'][lang] if i in M else MATERIALS['gold'][lang]  # noqa: E731
+    sep = bp.sep_of(lang)
+    dash = L('–', '–', '～', '~')
+    n_ops, n_wpn = len(MATERIALS['operators']), MATERIALS['weaponCount']
+    seeds = [i for i in M if '_seed_' in i]
+    items = [i for i in M if i not in seeds]
+    prog = [i for i in items if M[i]['group'] == 'progression']
+    plants = [i for i in items if M[i]['group'] == 'rare']
+    assert all(M[i].get('seed') for i in plants) and len(plants) == len(seeds)
+    mastery = T('Mastery')
+    seed = L('seed', MATERIALS['seedType'][ZH], '基核', '재배 코어')   # ja, ko: the word of the game's extraction text
+    titles = {EN: 'Materials list', ZH: '材料列表', CN: '材料列表', JA: '素材一覧', KO: '재료 목록'}
+    desc = L(f'The {len(items)} progression and rare materials spent on operators, weapons and Essences, and {len(seeds)} seeds that grow plants.',
+             f'{T("Progression Materials")}與{T("Rare Materials")}：用於幹員、武器與基質的 {len(items)} 種道具，以及 {len(seeds)} 種{seed}。',
+             f'オペレーター・武器・基質に使う素材{len(items)}種と、植物を育てる{seed}{len(seeds)}種。',
+             f'{T("Progression Materials")}와 {T("Rare Materials")}: 오퍼레이터·무기·기질에 쓰는 아이템 {len(items)}종과 식물을 키우는 {seed} {len(seeds)}종.')
+    other = sum(1 for o in MATERIALS['operators'] if o['promotion4'][0][0] not in [x[0] for x in o['mastery']])
+    caveat = L(f'Each operator takes two rare materials for {mastery} and one for {T("Promotion IV")}, and for {other} of the {n_ops} operators the Promotion IV material is neither of the two.',
+               f'每名幹員的{mastery}用兩種珍貴培養材料，{T("Promotion IV")}用一種；{n_ops} 名幹員中有 {other} 名的{T("Promotion IV")}材料不在{mastery}的兩種之內。',
+               f'各オペレーターの{mastery}には2種、{T("Promotion IV")}には1種の貴重素材が必要で、{n_ops}人中{other}人は{T("Promotion IV")}の素材が{mastery}の2種のどちらでもない。',
+               f'오퍼레이터마다 {josa(mastery, SUBJ)} 희귀 재료 2종, {josa(T("Promotion IV"), SUBJ)} 1종을 쓰며, {n_ops}명 중 {other}명은 {T("Promotion IV")} 재료가 {mastery} 재료 2종 중 어느 것도 아니다.')
+    sources = [(bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (L('Endfield Talos Wiki, Weapon (Tuning costs)', 'Endfield Talos Wiki 的 Weapon 頁（突破花費）', 'Endfield Talos Wiki、Weapon（突破費用）', 'Endfield Talos Wiki, Weapon(돌파 비용)'),
+                'https://endfield.wiki.gg/wiki/Weapon'),
+               (L('Endfield Talos Wiki, Operator (skill upgrade costs)', 'Endfield Talos Wiki 的 Operator 頁（技能升級花費）', 'Endfield Talos Wiki、Operator（スキル強化費用）', 'Endfield Talos Wiki, Operator(스킬 강화 비용)'),
+                'https://endfield.wiki.gg/wiki/Operator')]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-09')
+
+    def ops_n(n):
+        return L(f'{n} operator' + ('s' if n > 1 else ''), f'{n} 名幹員', f'{n}人', f'{n}명')
+
+    def uses(i):
+        m, parts = M[i], []
+        u = m.get('uses', {})
+        pro = u.get('promotion', {})
+        if pro:
+            names_ = sep.join(T(f'Promotion {ROMAN[int(st)]}') for st in sorted(pro, key=int))
+            counts = set(pro.values())
+            assert len(counts) == 1, i
+            n = counts.pop()
+            parts.append(names_ if n == n_ops else L(f'{names_} ({ops_n(n)})', f'{names_}（{ops_n(n)}）', f'{names_}（{ops_n(n)}）', f'{names_}({ops_n(n)})'))
+        sk = {int(k): v for k, v in u.get('skill', {}).items()}
+        low = [k for k in sk if k <= 9]
+        if low:
+            assert {sk[k] for k in low} == {n_ops}, i
+            r = span(low, dash)
+            parts.append(L(f'skill levels {r}', f'技能 {r} 級', f'スキルレベル{r}', f'스킬 레벨 {r}'))
+        high = [k - 9 for k in sk if k >= 10]
+        if high:
+            counts = {sk[k + 9] for k in high}
+            assert len(counts) == 1, i
+            n = counts.pop()
+            r = span(high, dash)
+            base = L(f'{mastery} {r}', f'{mastery} {r}', f'{mastery}{r}', f'{mastery} {r}')
+            parts.append(base if n == n_ops else L(f'{base} ({ops_n(n)})', f'{base}（{ops_n(n)}）', f'{base}（{ops_n(n)}）', f'{base}({ops_n(n)})'))
+        if u.get('node'):
+            parts.append(L('Ability Matrix nodes', '天賦陣列的節點', '素質・配属スキルのノード', '재능 배열 노드'))
+        tun = u.get('tuning', {})
+        if tun:
+            counts = set(tun.values())
+            assert len(counts) == 1, i
+            n = counts.pop()
+            r = span([int(k) for k in tun], dash)
+            base = L(f'Tuning {r}', f'{T("Tune")} {r}', f'{T("Tune")}{r}', f'{T("Tune")} {r}')
+            parts.append(base if n == n_wpn else L(f'{base} ({n} weapons)', f'{base}（{n} 把武器）', f'{base}（武器{n}種）', f'{base}(무기 {n}종)'))
+        e = m.get('exp')
+        if e:
+            v = f"{e['value']:,}"
+            parts.append({'operator': L(f'{T("Operator EXP")} {v}, up to level 60', f'幹員經驗 {v}，用於 60 級以前', f'オペレーターEXP {v}、レベル60まで', f'오퍼레이터 경험치 {v}, 60레벨까지'),
+                          'operator-61': L(f'{T("Operator EXP")} {v}, levels 61 to 90', f'幹員經驗 {v}，用於 61 至 90 級', f'オペレーターEXP {v}、レベル61～90', f'오퍼레이터 경험치 {v}, 61~90레벨'),
+                          'weapon': L(f'Weapon EXP {v}', f'武器經驗 {v}', f'武器EXP {v}', f'무기 경험치 {v}')}[e['kind']])
+        if m.get('etching'):
+            parts.append(T('Essence Etching'))
+        if i.startswith('item_gem_stable_energy_point_'):
+            region = T('Valley IV') if i.endswith('_tundra') else T('Wuling')
+            sl = link(lang, T('Severe Energy Alluvium'), 'systems/sanity')
+            parts.append(L(f'choosing an Essence stat in advance at {sl} in {region}', f'在{region}的{sl}預先刻寫基質詞條',
+                           f'{region}の{sl}で基質ステータスを事前に刻印', f'{region}의 {sl}에서 기질 능력치를 미리 각인'))
+        assert parts, i
+        return sep.join(parts)
+
+    def obtained(i):
+        seen, out_ = set(), []
+        for w in M[i]['obtain']:
+            n = w['name'][lang]
+            if lang == EN and w['way'].startswith('item_obtain_gather_map'):
+                n = 'Gathering: ' + n
+            if n not in seen:
+                seen.add(n)
+                out_.append(n)
+        return sep.join(out_)
+
+    out += [f'## {T("Progression Materials")}', '',
+            L('| Material | Rarity | Use | Obtained from |', '| 材料 | 稀有度 | 用途 | 取得方式 |', '| 素材 | レア度 | 用途 | 入手方法 |', '| 재료 | 희귀도 | 용도 | 획득 방법 |'),
+            '| --- | --- | --- | --- |']
+    out += [f"| {I(i)} | {M[i]['rarity']} | {uses(i)} | {obtained(i)} |" for i in prog]
+
+    extraction = {w['name'][lang] for s in seeds for w in M[s]['obtain']}
+    assert len(extraction) == 1, extraction
+    ext = extraction.pop()
+    gc = T('Growth Chamber')
+    st = seed
+    out += ['', f'## {T("Rare Materials")}', '',
+            L(f'Every plant also grows in the {gc} of the Dijiang from its {st}; a {st} comes only from extraction in the {gc} ({ext}).',
+              f'每種植物都能在帝江號的{gc}由對應的{st}種出；{st}只能在{gc}提取（{ext}）。',
+              f'どの植物も帝江号の{gc}で対応する{st}から育てられ、{st}は{gc}での抽出でのみ手に入る（{ext}）。',
+              f'모든 식물은 제강호 {gc}에서 해당 {st}로 키울 수 있으며, {josa(st, TOPIC)} {gc} 추출로만 얻는다({ext}).'), '',
+            L('| Plant | Rarity | Seed | Use | Obtained from |', f'| 植物 | 稀有度 | {st} | 用途 | 取得方式 |', f'| 植物 | レア度 | {st} | 用途 | 入手方法 |', f'| 식물 | 희귀도 | {st} | 용도 | 획득 방법 |'),
+            '| --- | --- | --- | --- | --- |']
+    out += [f"| {I(i)} | {M[i]['rarity']} | {I(M[i]['seed'])} | {uses(i)} | {obtained(i)} |" for i in plants]
+
+    # Mastery and Promotion IV of every operator
+    each = {c for o in MATERIALS['operators'] for x in o['mastery'] for c in [x[1] // len(x[2])]}
+    plant_each = {o['masteryPlant'][1] // 4 for o in MATERIALS['operators']}
+    assert len(each) == 1 and len(plant_each) == 1
+    each, plant_each = each.pop(), plant_each.pop()
+    slots = {'basic': T('Basic Attack'), 'battle': T('Battle Skill'), 'combo': T('Combo Skill'), 'ultimate': T('Ultimate')}
+    pairs = {tuple(x[2]) for o in MATERIALS['operators'] for x in o['mastery']}
+    assert pairs == {('basic', 'combo'), ('battle', 'ultimate')}, pairs
+    bc, bu = (L(f'{slots[a]} and {slots[b]}', f'{slots[a]}與{slots[b]}', f'{slots[a]}と{slots[b]}', f'{josa(slots[a], AND)} {slots[b]}') for a, b in sorted(pairs))
+    out += ['', L(f'## {mastery} and {T("Promotion IV")} materials of every operator', f'## 各幹員的{mastery}與{T("Promotion IV")}材料',
+                  f'## オペレーターごとの{mastery}と{T("Promotion IV")}の素材', f'## 오퍼레이터별 {josa(mastery, AND)} {T("Promotion IV")} 재료'), '',
+            L(f'For every operator the {bc} share one rare material at {mastery} 1 to 3, and the {bu} share the other: {each} for each skill. All four skills also take {plant_each} of one plant each.',
+              f'每名幹員的{bc}在{mastery} 1 至 3 共用一種珍貴培養材料，{bu}共用另一種，每個技能各需 {each} 個。四個技能另各需同一種植物 {plant_each} 個。',
+              f'どのオペレーターも、{mastery}1～3で{bc}が1種、{bu}がもう1種の貴重素材を共有し、スキルごとに{each}個ずつ必要である。4つのスキルはさらに同じ植物を{plant_each}個ずつ使う。',
+              f'모든 오퍼레이터는 {mastery} 1~3에서 {josa(bc, SUBJ)} 희귀 재료 1종을, {josa(bu, SUBJ)} 다른 1종을 함께 쓰며, 스킬마다 {each}개씩 필요하다. 스킬 4개는 같은 식물도 {plant_each}개씩 쓴다.'), '',
+            L(f'| Operator | {T("Promotion IV")} | {mastery}: {bc} | {mastery}: {bu} | {mastery}: plant |',
+              f'| 幹員 | {T("Promotion IV")} | {mastery}：{bc} | {mastery}：{bu} | {mastery}：植物 |',
+              f'| オペレーター | {T("Promotion IV")} | {mastery}：{bc} | {mastery}：{bu} | {mastery}：植物 |',
+              f'| 오퍼레이터 | {T("Promotion IV")} | {mastery}: {bc} | {mastery}: {bu} | {mastery}: 식물 |'),
+            '| --- | --- | --- | --- | --- |']
+    order = sorted(MATERIALS['operators'], key=lambda o: (-o['rarity'], OPS[o['slug']]['name'][EN]))
+    for o in order:
+        mm = {tuple(x[2]): x for x in o['mastery']}
+        cell = lambda x: f'{I(x[0])} ×{x[1]}'  # noqa: E731
+        out.append(f"| {op_link(o['slug'], lang)} | {sep.join(cell(x) for x in o['promotion4'])} | {cell(mm[('basic', 'combo')])} | {cell(mm[('battle', 'ultimate')])} | {cell(o['masteryPlant'])} |")
+
+    # What one operator takes in all
+    tot = {o['slug']: dict(map(tuple, o['total'])) for o in MATERIALS['operators']}
+    keys = set.union(*(set(t) for t in tot.values()))
+    specific = {x[0] for o in MATERIALS['operators'] for x in o['promotion4'] + o['mastery'] + [o['masteryPlant']]}
+    same = sorted((k for k in keys - specific if len({t.get(k) for t in tot.values()}) == 1), key=lambda k: list(M).index(k) if k in M else -1)
+    vary = [k for k in ('item_char_skill_level_1_6', 'item_char_skill_level_7_12', 'item_gold') if k in keys]
+    assert keys - specific == set(same) | set(vary), keys - specific - set(same) - set(vary)
+    same_txt = sep.join(f'{I(k)} ×{next(iter(tot.values()))[k]:,}' for k in same if k != 'item_gold')
+    out += ['', L('## Everything one operator takes', '## 一名幹員的全部花費', '## オペレーター1人に必要な素材の合計', '## 오퍼레이터 1명에게 필요한 재료 합계'), '',
+            L(f'All four promotions with their Outfitting nodes, all four skills to {mastery} 3 and every Ability Matrix node take, for every operator, {same_txt}, the materials of the table above, and the following. Operator EXP for levels and its T-Creds are not counted.',
+              f'四次精英化與各自的配裝節點、四個技能升到{mastery} 3、天賦陣列的所有節點，每名幹員都需要{same_txt}、上表的材料，以及下表的數量。升級所需的幹員經驗與其{MATERIALS["gold"][lang]}不計在內。',
+              f'4回の昇進とその装備適正ノード、4つのスキルの{mastery}3まで、素質・配属スキルの全ノードには、どのオペレーターも{same_txt}、上の表の素材、そして下の表の数が必要である。レベルアップのオペレーターEXPとその{MATERIALS["gold"][lang]}は含まない。',
+              f'정예화 4회와 각 장비 노드, 스킬 4개의 {mastery} 3까지, 재능 배열의 모든 노드에는 오퍼레이터마다 {same_txt}, 위 표의 재료, 그리고 아래 표의 수량이 필요하다. 레벨업에 드는 오퍼레이터 경험치와 그 {MATERIALS["gold"][lang]}는 포함하지 않는다.'), '',
+            f"| {L('Operator', '幹員', 'オペレーター', '오퍼레이터')} | " + ' | '.join(I(k) for k in vary) + ' |',
+            '| --- |' + ' --- |' * len(vary)]
+    for o in order:
+        out.append(f"| {op_link(o['slug'], lang)} | " + ' | '.join(f"{tot[o['slug']][k]:,}" for k in vary) + ' |')
+
+    # Weapon Tuning
+    tune = T('Tune')
+    tl = lambda n: L(f'Tuning {n}', f'{tune} {n}', f'{tune}{n}', f'{tune} {n}')  # noqa: E731
+    wnames = {w['id']: w['name'][lang] for w in WEAPONS}
+    fourth = MATERIALS['tuning']['fourth']
+    golds = {b['gold'] for b in fourth}
+    die = {tuple(x) for b in fourth for x in b['items'] if x[0] == 'item_weapon_break_high'}
+    assert len(golds) == 1 and len(die) == 1
+    die = die.pop()
+    rare = lambda b: next(x for x in b['items'] if x[0].startswith('item_char_skill_specialize_'))  # noqa: E731
+    plant = lambda b: next(x for x in b['items'] if x[0].startswith('item_plant_'))  # noqa: E731
+    out += ['', L('## Weapon Tuning', f'## 武器{tune}', f'## 武器の{tune}', f'## 무기 {tune}'), '',
+            L(f'Tuning 1 to 3 cost the same for all {n_wpn} weapons; Tuning 4 takes a rare material and a plant that depend on the weapon, not on its rarity.',
+              f'{n_wpn} 把武器的{tune} 1 至 3 花費相同；{tune} 4 另需的珍貴培養材料與植物依武器而定，與稀有度無關。',
+              f'{n_wpn}種の武器の{tune}1～3は費用が同じで、{tune}4で必要な貴重素材と植物は武器ごとに決まり、レア度とは関係がない。',
+              f'무기 {n_wpn}종의 {tune} 1~3은 비용이 같고, {tune} 4에 필요한 희귀 재료와 식물은 레어도가 아니라 무기마다 정해진다.'), '',
+            L('| Stage | From level | Materials |', '| 階段 | 等級 | 材料 |', '| 段階 | レベル | 素材 |', '| 단계 | 레벨 | 재료 |'), '| --- | --- | --- |']
+    for st in MATERIALS['tuning']['shared']:
+        out.append(f"| {tl(st['stage'])} | {st['fromLevel']} | {sep.join(f'{I(i)} ×{n:,}' for i, n in st['items'] + [['item_gold', st['gold']]])} |")
+    out.append(f"| {tl(4)} | 80 | {I(die[0])} ×{die[1]}{sep}{L('a rare material', '珍貴培養材料', '貴重素材', '희귀 재료')} ×{rare(fourth[0])[1]}{sep}{L('a plant', '植物', '植物', '식물')} ×{plant(fourth[0])[1]}{sep}{I('item_gold')} ×{golds.pop():,} |")
+    out += ['', L(f'### {tl(4)} materials of every weapon', f'### 各武器的{tune} 4 材料', f'### 武器ごとの{tune}4の素材', f'### 무기별 {tune} 4 재료'), '',
+            L('| Rare material | Plant | Weapons |', '| 珍貴培養材料 | 植物 | 武器 |', '| 貴重素材 | 植物 | 武器 |', '| 희귀 재료 | 식물 | 무기 |'), '| --- | --- | --- |']
+    for b in sorted(fourth, key=lambda b: (list(M).index(rare(b)[0]), list(M).index(plant(b)[0]))):
+        ws = sorted((wnames[w] for w in b['weapons']), key=lambda n: n)
+        out.append(f"| {I(rare(b)[0])} | {I(plant(b)[0])} | {sep.join(ws)} |")
+    write('systems', 'materials', lang, out)
+
 
 if __name__ == '__main__':
     for lang in LANGS:
@@ -699,4 +899,5 @@ if __name__ == '__main__':
         recipes(lang)
         enemies(lang)
         sanity(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity written in', ', '.join(LANGS))
+        materials(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials written in', ', '.join(LANGS))

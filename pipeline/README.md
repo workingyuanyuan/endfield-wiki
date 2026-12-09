@@ -6,7 +6,7 @@ Read this before running a script in this folder or changing a record. `../AGENT
 
 ```
 python3 -I pipeline/build_pages.py     # operator pages (en, zh-tw, ja, ko) from records/
-python3 -I pipeline/build_lists.py     # names, weapons, dijiang, recipes, enemies, sanity from records/
+python3 -I pipeline/build_lists.py     # names, weapons, dijiang, recipes, enemies, sanity, materials from records/
 python3 -I pipeline/build_story.py     # operator file pages from records/story/
 python3 -I pipeline/build_community.py [--check <claims.json>]   # community/ (en, zh-tw, ja, ko) from records/community/; --check validates one claims file, writes nothing
 pnpm scout watch   # new guides in the places of records/community/watch.json, not yet a source or declined (../COMMUNITY.md, Unattended runs)
@@ -24,14 +24,15 @@ python3 -I pipeline/wf_extract.py cache/third/wf/<lang>-<slug>.html [...]   # a 
 python3 -I pipeline/wf_misc.py         # terms, tutorials, facilities, weapons, gear sets from the cache
 python3 -I pipeline/ed_extract.py      # recommended weapons, base skills, Essence stats, recipes, enemies from cache/third/ed/<commit>/
 python3 -I pipeline/ed_sanity.py       # records/sanity.json: Sanity, Protocol Spaces, Exploration Levels, Severe Energy Alluvium sites
+python3 -I pipeline/ed_materials.py    # records/materials.json: progression and rare materials, their sources and uses, Mastery and Tuning costs
 python3 -I pipeline/notice_text.py cache/official/art/en-us-<cid>.json   # an official notice from the cache as text
 ```
 
-After a change to a record: `names_jako.py` (when names changed), `build_pages.py`, `build_lists.py`, `build_community.py`, `to-zh-cn.py`, `check_jako_names.py`, `pnpm build`, `node scripts/prose-review.mjs run`, then `pnpm verify`. After new game data: fetch the pages again into `cache/third/wf/` (the fetch scripts are kept there), then `wf_extract.py`, `build_records.py`, `names_voc.py`, `ed_extract.py`, `ed_sanity.py` and `gametext.py`.
+After a change to a record: `names_jako.py` (when names changed), `build_pages.py`, `build_lists.py`, `build_community.py`, `to-zh-cn.py`, `check_jako_names.py`, `pnpm build`, `node scripts/prose-review.mjs run`, then `pnpm verify`. After new game data: fetch the pages again into `cache/third/wf/` (the fetch scripts are kept there), then `wf_extract.py`, `build_records.py`, `names_voc.py`, `ed_extract.py`, `ed_sanity.py`, `ed_materials.py` and `gametext.py`.
 
 ## Records and folders
 
-- Records: `records/operators/<slug>.json` (names and numbers, rebuilt by `build_records.py`); `records/gametext/` and `records/story/` (the game's text, written by `gametext.py` and `story_extract.py`); `recommend.json`, `base-skills.json`, `weapon-essence.json`, `recipes.json`, `enemies.json`, `gear-pieces.json` (written by `ed_extract.py`); `sanity.json` (written by `ed_sanity.py`); `banners.json`, `versions.json`, `obtain.json`, `changes.json`, `weapons.json` are kept by hand from the notices and the game data, with ja and ko prose where they carry prose.
+- Records: `records/operators/<slug>.json` (names and numbers, rebuilt by `build_records.py`); `records/gametext/` and `records/story/` (the game's text, written by `gametext.py` and `story_extract.py`); `recommend.json`, `base-skills.json`, `weapon-essence.json`, `recipes.json`, `enemies.json`, `gear-pieces.json` (written by `ed_extract.py`); `sanity.json` (written by `ed_sanity.py`); `materials.json` (written by `ed_materials.py`); `banners.json`, `versions.json`, `obtain.json`, `changes.json`, `weapons.json` are kept by hand from the notices and the game data, with ja and ko prose where they carry prose.
 - `records/community/`: `sources.json` (one record per guide: a video, or one operator's card of a forum post) and `claims.json` (one record per piece of advice, with the second of the video or the floor of the post it rests on); the `_about` of each gives the fields, and `build_community.py` resolves every name in a claim against the records or stops. Claims carry en, zh-tw, ja and ko; `to-zh-cn.py` writes the zh-cn pages. A source's `subject` is an operator or a topic page of `TOPIC_PAGES` in the builder (`beginner`, `aic`). The builder sets the Korean particle after a placeholder to fit the Korean name. Gear is named by set (`{gear:X}`) or by piece (`{piece:X}`, `records/gear-pieces.json`, written by `ed_extract.py`). Transcripts, frames and pictures of a guide stay out of the repository (`../COMMUNITY.md`).
 - The game's text: `gametext.py` fills each description template with the values of warfarin.wiki's English text and writes every language; operator pages quote the introduction, skills and talents as block quotes and put potentials and base skills in table cells. Checks 12 and 13 of `check-dist.mjs` fail when a line of a record is not on its page unchanged; `check_prose.py`, `check_jako_names.py` and the prose ledger skip this text. No line on a page says the text is the game's. Details: `SOURCES.md`.
 

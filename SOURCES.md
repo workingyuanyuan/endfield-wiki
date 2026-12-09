@@ -66,6 +66,13 @@ warfarin.wiki: its `robots.txt` carries `ai-train=no, use=reference` and it stat
 - The two reward sets of a Protocol Space level are `reward_<stage>_A` and `_B`; the stage's `rewardId` is the default the game shows, which is the rarer set at Level 5 (1.5 update notes, notice 5200). Crisis Drill and RE-Crisis Deep Dive rewards list their first item with a count of 0 and two more in `probItemBundles`; the page names them without counts.
 - Checked against Endfield Talos Wiki (pages Sanity, Protocol Space, Protocol Space: Promotions, Exploration Level, Energy Alluvium, read 2026-12-09): regeneration, caps, costs, reward sets, unlock levels and the 14 sites' stat pools agree. It differs on the Authority Level for Exploration Level 3; the page says so.
 
+## Materials list (2026-12-09)
+
+- `systems/materials` is written by `build_lists.py` from `records/materials.json`, which `pipeline/ed_materials.py` reads from the game tables at the commit of `ed_extract.py`. The items are the encyclopedia groups Progression Materials and Rare Materials (`WikiEntryTable`); where each comes from is the item's `obtainWayIds` read through `SystemJumpTable`, whose `desc` is the game's own label in every language.
+- Obtain ways left out as time-limited: the Protocol Pass, its selection crates and events. Protocolized Weapon Pattern, whose only way is the paid pass, is left out of the page.
+- What spends each item is counted over the 35 operators (`CharGrowthTable`: promotions, the four skills to level 12, every Ability Matrix node) and the 86 weapons (`WeaponBreakThroughTemplateTable`); `wpn_sword_0021_ink` counts as one weapon with `wpn_sword_0021`. For every operator the basic attack and combo skill share one Mastery material and the battle skill and ultimate the other; for 34 of 35 the Promotion IV material is neither.
+- Japanese and Korean name the seeds 基核 and 재배 코어, the word of the game's own extraction label; the item type label (基核培養素材, 재배 코어 육성) reads as a process. The game's Simplified text writes 培养素材 and never 培养材料, so a name pair now carries that term to every zh-cn page.
+
 ## Version 1.7: what the pages lack and why
 
 - Mimino (5-star, given by the event Workers' Guards: Roll Call from 2026-12-16) has no page: warfarin.wiki has no page for her (404 on 2026-11-26), and the pipeline reads her stats and the values in her skill texts there. She is named as plain text on the version page and the operator list; her page follows when warfarin.wiki has her. The 5-star weapon Star of Tomorrow is missing from the weapon list for the same reason.

@@ -128,7 +128,7 @@ Each operator has four skills (basic attack, battle skill, combo skill, ultimate
 | Mastery 2 | Promotion IV | Mark of Perseverance ×2, Protohedron ×24, T-Creds ×30,000 |
 | Mastery 3 | Promotion IV | Mark of Perseverance ×3, Protohedron ×50, T-Creds ×65,000 |
 
-Levels 2 to 9 also take one or two of a plant material, and Mastery levels take rare materials and plants as well. One skill from level 1 to Mastery 3 costs T-Creds ×172,200, Protoprism ×82, Protohedron ×118 and Mark of Perseverance ×6, plus those materials. Version 1.4 added Crimson Spearleaf as a skill mastery material.
+Levels 2 to 9 also take one or two of a plant material, and Mastery levels take rare materials and plants as well. One skill from level 1 to Mastery 3 costs T-Creds ×172,200, Protoprism ×82, Protohedron ×118 and Mark of Perseverance ×6, plus those materials. Version 1.4 added Crimson Spearleaf as a skill mastery material. For every operator the basic attack and combo skill share one Mastery rare material and the battle skill and ultimate another ([Materials list](/systems/materials/)).
 
 What a level changes:
 
