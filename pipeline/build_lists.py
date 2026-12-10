@@ -1,9 +1,9 @@
 """Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
-materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage, Innkeeping.
+materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage, Innkeeping, Path of Glory, Crafting.
 
 Usage: python3 -I pipeline/build_lists.py
 Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level,trust,
-etchspace-salvage,innkeeping}.md
+etchspace-salvage,innkeeping,path-of-glory,crafting}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -1781,6 +1781,160 @@ def glory(lang):
     write('systems', 'path-of-glory', lang, out)
 
 
+CRAFT = load('crafting.json')
+
+
+def crafting(lang):
+    L = chooser(lang)
+    R = CRAFT
+    T = lambda en: R['terms'][en][lang]  # noqa: E731
+    N = lambda x: inline(x[lang])  # noqa: E731  game text: names, effects, labels
+    I = lambda k: inline(R['names'][k][lang])  # noqa: E731
+    sep = bp.sep_of(lang)
+    cr, cm, ue, te = T('Crafting'), T('Crafting Manual'), T('Usage Effect'), T('Tactical Effect')
+    tac, con, dev = T('Tacticals'), T('type52'), T('type101')
+    tabs = R['tabs']
+    tab_names = sep.join(N(t['name']) for t in tabs)
+    recipes, usables, devices = R['recipes'], R['usables'], R['devices']
+    tacs = [u for u in usables if u['type'] == 'tactical']
+    cons = [u for u in usables if u['type'] == 'consumable']
+    ups = [u for u in tacs if 'upgrade' in u]
+    oro = I('item_diamond')
+    titles = {EN: 'Crafting', ZH: R['terms']['Crafting'][ZH], 'zh-CN': R['terms']['Crafting']['zh-CN'],
+              JA: R['terms']['Crafting'][JA], KO: R['terms']['Crafting'][KO]}
+    desc = L(f'Crafting makes items from the backpack: {len(recipes)} recipes for tacticals, consumables, plots and personal devices.',
+             f'{cr}在背包中製作物品，共 {len(recipes)} 個配方，可做{tac}、{con}、田塊與{dev}。',
+             f'{cr}はバックパックでアイテムを作る機能で、{len(recipes)}個のレシピがある。',
+             f'{josa(cr, TOPIC)} 가방에서 아이템을 만드는 기능으로, 레시피가 {len(recipes)}개 있다.')
+    caveat = L(f'Once a tactical\'s uses in a battle run out, only those marked "Uses are restored after depletion" get one use back, after 60 seconds.',
+               f'戰術物品在一場戰鬥中的次數用盡後，只有標明「用盡後恢復次數」的會在 60 秒後恢復 1 次。',
+               f'戦闘補助アイテムは1回の戦闘で使用回数を使い切ると、「すべて使い切ると回数が回復」と書かれたものだけが60秒後に1回分回復する。',
+               f'전술 아이템은 한 전투에서 사용 횟수를 모두 쓰면, "소진 시 횟수 회복"이 표시된 것만 60초 후 1회 회복된다.')
+    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
+    wiki_title = L('Endfield Talos Wiki, Crafting/Crafting Manual', 'Endfield Talos Wiki 的 Crafting/Crafting Manual 頁',
+                   'Endfield Talos Wiki、Crafting/Crafting Manual', 'Endfield Talos Wiki, Crafting/Crafting Manual')
+    sources = [(L(f'In-game tutorials on {cr}, the {cm}, tacticals and personal devices, WikiTutorialPageTable (game data 1.7)',
+                  f'遊戲內{cr}、{cm}、{tac}與{dev}的教學，WikiTutorialPageTable（遊戲資料 1.7）',
+                  f'ゲーム内の{cr}・{cm}・{tac}・{dev}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）',
+                  f'게임 내 {cr}·{cm}·{tac}·{dev} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), blob + '/WikiTutorialPageTable.json'),
+               (L('Recipes, FactoryManualCraftTable (game data 1.7)', '配方，FactoryManualCraftTable（遊戲資料 1.7）',
+                  'レシピ、FactoryManualCraftTable（ゲームデータ 1.7）', '레시피, FactoryManualCraftTable(게임 데이터 1.7)'), blob + '/FactoryManualCraftTable.json'),
+               (L(f'{cm} rewards, FactoryManualCraftFormulaUnlockTable (game data 1.7)', f'{cm}獎勵，FactoryManualCraftFormulaUnlockTable（遊戲資料 1.7）',
+                  f'{cm}の報酬、FactoryManualCraftFormulaUnlockTable（ゲームデータ 1.7）', f'{cm} 보상, FactoryManualCraftFormulaUnlockTable(게임 데이터 1.7)'),
+                blob + '/FactoryManualCraftFormulaUnlockTable.json'),
+               (L('Effects of usable items, UseItemTable (game data 1.7)', '道具的使用效果，UseItemTable（遊戲資料 1.7）',
+                  'アイテムの使用効果、UseItemTable（ゲームデータ 1.7）', '아이템 사용 효과, UseItemTable(게임 데이터 1.7)'), blob + '/UseItemTable.json'),
+               (L('Tactical triggers and uses per battle, EquipItemTable (game data 1.7)', '戰術物品的觸發條件與次數，EquipItemTable（遊戲資料 1.7）',
+                  '戦闘補助アイテムの発動条件と回数、EquipItemTable（ゲームデータ 1.7）', '전술 아이템 발동 조건과 횟수, EquipItemTable(게임 데이터 1.7)'), blob + '/EquipItemTable.json'),
+               (L('Personal devices, ItemPortableDeviceTable (game data 1.7)', '隨身裝置，ItemPortableDeviceTable（遊戲資料 1.7）',
+                  '携帯アイテム、ItemPortableDeviceTable（ゲームデータ 1.7）', '휴대 장치, ItemPortableDeviceTable(게임 데이터 1.7)'), blob + '/ItemPortableDeviceTable.json'),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (wiki_title, R['wikigg']['page'])]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; recipes and effects from game data 1.7',
+                                      '《明日方舟：終末地》國際版，1.7 版；配方與效果出自遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。レシピと効果はゲームデータ 1.7 による',
+                                      f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 레시피와 효과는 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-10')
+    n_items = len(R['manual'])
+    out += [L('## Rules', '## 規則', '## ルール', '## 규칙'), '',
+            L(f'- {cr} has {len(tabs)} sections: {tab_names}.',
+              f'- {cr}分為 {len(tabs)} 類：{tab_names}。',
+              f'- {cr}は{len(tabs)}つの区分に分かれる：{tab_names}。',
+              f'- {josa(cr, TOPIC)} {len(tabs)}개 구분으로 나뉜다: {tab_names}.'),
+            L(f'- The {cm} counts how many of each item have been gathered in total. Reaching a count gives a crafting formula, a product upgrade or {oro}: {R["oroberyl"]:,} {oro} over {n_items} items.',
+              f'- {cm}記錄每種物品的累計採集數量，累計到指定數量可領取簡製配方、產物升級或{oro}；{n_items} 種物品共可領 {R["oroberyl"]:,} {oro}。',
+              f'- {cm}は各アイテムの累計採集数を記録し、決まった数に達すると製作レシピ、製作物の強化、{oro}を受け取れる。{n_items}種類で{oro}は計{R["oroberyl"]:,}個。',
+              f'- {josa(cm, TOPIC)} 아이템별 누적 채집 수를 기록하며, 정해진 수에 이르면 제작 레시피, 제작물 업그레이드, {josa(oro, OBJ)} 받는다. {n_items}종에서 {oro} 총 {R["oroberyl"]:,}개.'),
+            L(f'- Acquiring a plant unlocks the recipe for its plot.',
+              f'- 獲得植物即解鎖其田塊的配方。',
+              f'- 植物を入手すると、その植物の畑のレシピが解放される。',
+              f'- 식물을 얻으면 그 식물의 논배미 레시피가 해금된다.'),
+            L(f'- Each operator can be equipped with 1 tactical on the Gear screen. In battle it is used automatically when its {te} is met, up to its uses per battle.',
+              f'- 每名幹員可在裝備介面裝備 1 種{tac}；戰鬥中符合{te}的條件時自動使用，次數以單場上限為限。',
+              f'- オペレーターは装備画面で{tac}を1種類装備できる。戦闘中、{te}の条件を満たすと自動で使われ、1回の戦闘の上限回数まで使える。',
+              f'- 오퍼레이터는 장비 화면에서 {josa(tac, OBJ)} 1종 장착할 수 있다. 전투 중 {te} 조건을 충족하면 자동으로 사용되며, 전투당 상한 횟수까지 쓸 수 있다.'),
+            L(f'- A product upgrade gives +1 use per battle to every copy of that tactical, made before or after. {len(ups)} tacticals have one.',
+              f'- 產物升級讓該{tac}現有與日後製作的每一個都多 1 次單場使用次數；{len(ups)} 種{tac}有產物升級。',
+              f'- 製作物の強化を受けると、その{tac}は既存のものも今後作るものも1回の戦闘で使える回数が1回増える。強化がある{tac}は{len(ups)}種類。',
+              f'- 제작물 업그레이드를 받으면 그 {tac}의 기존 및 이후 제작분 모두 전투당 사용 횟수가 1회 늘어난다. 업그레이드가 있는 {josa(tac, SUBJ)} {len(ups)}종이다.'),
+            L(f'- A {dev} works only in a {dev} slot of the backpack.',
+              f'- {dev}放在背包的{dev}格才會生效。',
+              f'- {dev}はバックパックの{dev}枠に置いたときだけ効果がある。',
+              f'- {josa(dev, TOPIC)} 가방의 {dev} 칸에 넣어야만 효과가 있다.'), '']
+
+    def gather(item, count):
+        x = I(item)
+        return L(f'Gather {count} {x} in total', f'累計採集{x} {count} 個', f'{x}を累計{count}個採集', f'{x} 누적 {count}개 채집')
+
+    def source(s):
+        if s['kind'] == 'crafting':
+            return cr
+        if s['kind'] == 'aic':
+            return L('AIC: ', '集成工業：', '集成工業：', '통합 공업: ') + N(s['name'])
+        return N(s['name'])
+
+    colon = L(': ', '：', '：', ': ')
+    up_label = L('Product upgrade', '產物升級', '製作物の強化', '제작물 업그레이드')
+    from_label = L('Obtained from', '取得', '入手', '획득')
+    # Lists, not tables: a table of long Chinese and Japanese cells makes a readability-style
+    # extractor keep the table alone and drop the answer (as on the gear page).
+    out += [f'## {tac}', '']
+    for u in tacs:
+        out += [f"- **{N(u['name'])}**",
+                f"  - {ue}{colon}{N(u['effect'])}",
+                f"  - {te}{colon}{N(u['equip'])}"]
+        if 'upgrade' in u:
+            out.append(f"  - {up_label}{colon}{gather(u['upgrade']['item'], u['upgrade']['count'])}")
+        out.append(f"  - {from_label}{colon}{sep.join(source(s) for s in u['sources'])}")
+    out += ['', f'## {con}', '']
+    for u in cons:
+        out += [f"- **{N(u['name'])}**",
+                f"  - {ue}{colon}{N(u['effect'])}",
+                f"  - {from_label}{colon}{sep.join(source(s) for s in u['sources'])}"]
+    out += ['', f'## {dev}', '',
+            L(f'| {dev} | Type | Effect |', f'| {dev} | 類型 | 效果 |', f'| {dev} | 種類 | 効果 |', f'| {dev} | 종류 | 효과 |'),
+            '| --- | --- | --- |']
+    for d in devices:
+        out.append(f"| {N(d['name'])} | {N(d['type'])} | {N(d['effect'])} |")
+    out += ['', L(f'## {cr} recipes', f'## {cr}配方', f'## {cr}のレシピ', f'## {cr} 레시피')]
+
+    def unlock(u):
+        if u['kind'] == 'manual':
+            return gather(u['item'], u['count'])
+        if u['kind'] == 'item':
+            x = I(u['item'])
+            return L(f'Obtain {x}', f'獲得{x}', f'{x}を入手', f'{josa(x, OBJ)} 얻기')
+        if u['hint']:
+            return N(u['hint'])
+        return I(u['formula'])
+
+    def made(r):
+        x = I(r['item'])
+        return x + (f" ×{r['count']}" if r['count'] > 1 else '')
+
+    for t in tabs:
+        rows = [r for r in recipes if r['tab'] == t['id']]
+        plots = t['id'] == 20
+        out += ['', f"### {N(t['name'])}", '',
+                L('| Product | Materials |' + ('' if plots else ' Unlocked by |'), '| 產物 | 材料 |' + ('' if plots else ' 解鎖 |'),
+                  '| 製作物 | 素材 |' + ('' if plots else ' 解放条件 |'), '| 제작물 | 재료 |' + ('' if plots else ' 해금 조건 |')),
+                '| --- | --- |' + ('' if plots else ' --- |')]
+        for r in rows:
+            mats = sep.join(f"{I(i['item'])} ×{i['count']}" for i in r['ingredients'])
+            out.append(f"| {made(r)} | {mats} |" + ('' if plots else f" {unlock(r['unlock'])} |"))
+        if t['id'] == 19:
+            # Every disagreement is about a reward of this section or the upgrade of one of its products.
+            dif = R['wikigg']['differ']
+            parts = sep.join(L(f"{I(d['reward'])} at {d['wiki']} {I(d['item'])}", f"{I(d['reward'])}為{I(d['item'])} {d['wiki']} 個",
+                               f"{I(d['reward'])}を{I(d['item'])}{d['wiki']}個", f"{josa(I(d['reward']), OBJ)} {I(d['item'])} {d['wiki']}개") for d in dif)
+            out += ['', L(f'The English fan wiki gives other gathered counts for {len(dif)} rewards: {parts}[^1].',
+                          f'英文玩家維基列出的累計採集數量有 {len(dif)} 項不同：{parts}[^1]。',
+                          f'英語のファンWikiでは、{len(dif)}つの報酬の累計採集数が異なり、{parts}としている[^1]。',
+                          f'영어 팬 위키는 보상 {len(dif)}개의 누적 채집 수를 다르게 적어, {parts}로 둔다[^1].')]
+    out += ['', f'[^1]: [{wiki_title}]({R["wikigg"]["page"]})']
+    write('systems', 'crafting', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -1795,4 +1949,5 @@ if __name__ == '__main__':
         etchspace(lang)
         innkeeping(lang)
         glory(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory written in', ', '.join(LANGS))
+        crafting(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting written in', ', '.join(LANGS))

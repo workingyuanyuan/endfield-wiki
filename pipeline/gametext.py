@@ -113,6 +113,16 @@ def page_texts(rel):
         out += [(c, 'inline') for m in glory['medals'] for c in m.get('trim', [])]
         out += [(c['name'], 'inline') for c in glory['categories']]
         out += [(g['name'], 'inline') for c in glory['categories'] for g in c['groups'] if g['name']]
+    if rel == 'systems/crafting.md':
+        craft = json.load(open(os.path.join(ROOT, 'records', 'crafting.json'), encoding='utf8'))
+        out += [(t, 'inline') for t in craft['terms'].values()]
+        out += [(t['name'], 'inline') for t in craft['tabs']]
+        out += [(t, 'inline') for t in craft['names'].values()]
+        for u in craft['usables']:
+            out += [(u['name'], 'inline'), (u['effect'], 'inline')] + ([(u['equip'], 'inline')] if 'equip' in u else [])
+            out += [(s['name'], 'inline') for s in u['sources'] if 'name' in s]
+        out += [(d[k], 'inline') for d in craft['devices'] for k in ('name', 'type', 'effect')]
+        out += [(r['unlock']['hint'], 'inline') for r in craft['recipes'] if r['unlock'].get('hint')]
     return out
 
 

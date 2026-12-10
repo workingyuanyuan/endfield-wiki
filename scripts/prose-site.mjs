@@ -25,6 +25,14 @@ export default {
 			return lines(texts, lang);
 		}
 		if (bare === 'systems/gear/') return lines(json('records/gear-sets.json').flatMap((s) => [s.name, s.effect]), lang);
+		if (bare === 'systems/crafting/') {
+			const c = json('records/crafting.json');
+			const texts = [...Object.values(c.names), ...c.tabs.map((t) => t.name)];
+			for (const u of c.usables) texts.push(u.name, u.effect, u.equip, ...u.sources.map((s) => s.name));
+			for (const d of c.devices) texts.push(d.name, d.type, d.effect);
+			for (const r of c.recipes) texts.push(r.unlock.hint);
+			return lines(texts, lang);
+		}
 		const story = /^story\/([a-z-]+)\/$/.exec(bare);
 		if (story && existsSync(new URL(`../records/story/${story[1]}.json`, import.meta.url))) {
 			const rec = json(`records/story/${story[1]}.json`);
