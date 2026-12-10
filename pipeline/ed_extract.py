@@ -177,6 +177,14 @@ def main():
         for x in ins + outs:
             recipes['items'].setdefault(x['id'], names(items_t[x['id']]['name']))
         recipes['recipes'].append({'id': rid, 'machine': r['machineId'], 'inputs': ins, 'outputs': outs, 'seconds': r['progressRound']})
+    # A canister full of a gas has the empty canister's name in the game; the gas tells them apart,
+    # as in ed_craft.py and Endfield Talos Wiki: "Cuprium Canister (Inergen)", "赤銅耐壓罐（惰氣）".
+    for k, j in table('FullGasJarTable').items():
+        if k not in recipes['items']:
+            continue
+        jar, gas = recipes['items'][k], names(items_t[j['gasId']]['name'])
+        assert jar == names(items_t[j['emptyJarId']]['name']), k
+        recipes['items'][k] = {lang: f'{jar[lang]} ({gas[lang]})' if lang in ('en', 'ko') else f'{jar[lang]}（{gas[lang]}）' for lang in TEXT}
 
     # Enemies of the in-game encyclopedia (WikiEntryTable entries wiki_<template id>): class,
     # where they are found, and the resistances of the base enemy (enemy id = template id).

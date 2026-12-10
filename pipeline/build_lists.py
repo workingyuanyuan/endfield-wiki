@@ -182,12 +182,14 @@ def recipes(lang):
     # Merge recipes that differ only in the facility (Reactor and Expanded Crucible).
     merged = {}
     n_fill = n_sep = 0
+    bag = lambda xs: tuple(sorted((x['id'], x['count']) for x in xs))  # noqa: E731
+    emptied = {(bag(r['inputs']), bag(r['outputs'])) for r in data['recipes'] if r['machine'] in sep_unit}
     for r in data['recipes']:
         if r['machine'] in sep_unit:
             n_sep += 1
             continue
-        if r['machine'] in fill and items[r['outputs'][0]['id']][EN] in [items[x['id']][EN] for x in r['inputs']]:
-            n_fill += 1  # a container filled with a fluid or gas: same name as the empty one
+        if r['machine'] in fill and (bag(r['outputs']), bag(r['inputs'])) in emptied:
+            n_fill += 1  # a container filled with a fluid or gas, which the Separating Unit empties again
             continue
         key = (tuple((x['id'], x['count']) for x in r['inputs']), tuple((x['id'], x['count']) for x in r['outputs']), r['seconds'])
         merged.setdefault(key, [])
