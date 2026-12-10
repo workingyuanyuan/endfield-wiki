@@ -1,9 +1,9 @@
 """Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
-materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage.
+materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage, Innkeeping.
 
 Usage: python3 -I pipeline/build_lists.py
 Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level,trust,
-etchspace-salvage}.md
+etchspace-salvage,innkeeping}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -16,6 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_pages as bp  # noqa: E402
 from build_pages import EN, ZH, JA, KO, LANGS, FOLDER, MAX_DESC, OPS, TODAY, J, K, josa, link, load, quote  # noqa: E402
 from build_pages import TOPIC, SUBJ, OBJ, AND, TO  # noqa: E402
+from gametext import inline  # noqa: E402
 
 CN = 'zh-CN'
 COP = ('이다', '다')
@@ -1062,7 +1063,7 @@ def trust(lang):
     G = lambda t: R['tags'][t][lang]  # noqa: E731
     sep = bp.sep_of(lang)
     tv, gift, cn, sr, pop = T('Trust'), T('Gift'), T('Control Nexus'), T('Stock Redistribution'), T('Popular')
-    am, ai, inn, dj = T('Ability Matrix'), T('Attribute Increase'), T('Innkeeping'), T('Dijiang')
+    am, ai, inn, dj = T('Ability Matrix'), T('Attribute Increase'), link(lang, T('Innkeeping'), 'systems/innkeeping'), T('Dijiang')
     if lang == EN:
         tv = 'trust'   # the game capitalizes Trust only as a label
     hob, pref = R['groups']['tag_group_hobby'][lang], R['groups']['tag_group_giftperfer'][lang]
@@ -1390,6 +1391,293 @@ def etchspace(lang):
     write('systems', 'etchspace-salvage', lang, out)
 
 
+INN = load('inn.json')
+
+
+def innkeeping(lang):
+    L = chooser(lang)
+    R = INN
+    T = lambda en: R['terms'][en][lang]  # noqa: E731
+    I = lambda i: R['items'][i][lang]  # noqa: E731
+    C = lambda c: R['categories'][c]['name'][lang]  # noqa: E731
+    G = lambda t: R['tags'][t]['name'][lang]  # noqa: E731
+    sep = bp.sep_of(lang)
+    n = lambda x: f'{x:,}'  # noqa: E731
+    bundle = lambda rows: sep.join(f"{I(r['id'])} {n(r['count'])}" for r in rows)  # noqa: E731
+    ik, inn_, sp, wl, ir = T('Innkeeping'), T('Yuanyuan Manor Inn'), T("Si's Painting"), T('Wuling'), T('Inn Rating')
+    sm, gm, ra, af, ts = I(R['inn']['currency']), T('Gourmand'), T('Ranch'), T('Auto-Farmer'), T('Agricultural Test Site')
+    rf, gt, th, exp = T('Refine Crop'), T('Green Touch'), T('Theme'), T('Innkeeping EXP')
+    stars, pat, fb, jr, ch = T('Inn Stars'), T('Patrons'), T('Full Blaze'), T('Job Rusher'), T('Choice')
+    sat, hap, plot, kit = T('Satiety'), T('Happiness'), T('Plot'), T('Kitchen')
+    si = op_link('si', lang)
+    lv = R['levels']
+    W = R['wikigg']
+    inn = R['inn']
+    titles = {EN: 'Innkeeping', ZH: T('Innkeeping') if lang == ZH else R['terms']['Innkeeping'][ZH],
+              CN: R['terms']['Innkeeping'][CN], JA: R['terms']['Innkeeping'][JA], KO: R['terms']['Innkeeping'][KO]}
+    desc = L(f"Innkeeping is a restaurant mode at {inn_} in {sp}, Wuling, stocked by a Ranch and farms.",
+             f'{ik}是武陵{sp}中{inn_}的餐館經營玩法，食材來自{ra}與農田。',
+             f'{ik}は武陵の{sp}にある{inn_}で店を切り盛りするモードで、食材は{ra}と畑で育てる。',
+             f'{josa(ik, TOPIC)} 무릉 {sp}의 {inn_}에서 식당을 운영하는 모드이며, 식재료는 {josa(ra, AND)} 밭에서 얻는다.')
+    s3, s4 = lv[2]['stars'], lv[3]['stars']
+    caveat = L(f'{ir} 3 and 4 need, besides {exp}, a total of {s3} and {s4} {stars}, which come from the stars of {th}s.',
+               f'{ir} 3 與 4 除了{exp}，還分別要{stars}累計 {s3} 與 {s4}；評星來自{th}。',
+               f'{ir}3と4には{exp}のほか、{stars}がそれぞれ{s3}と{s4}必要で、★は{th}で得る。',
+               f'{ir} 3과 4에는 {exp} 외에 {josa(stars, SUBJ)} 각각 {s3}, {s4} 필요하며, 성급은 {th}에서 얻는다.')
+    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
+    wg = {k: f'https://endfield.wiki.gg/wiki/{k}' for k in ('Innkeeping/Theme', 'Innkeeping/Recipe', 'Ranching', 'Innkeeping')}
+    wl_ = lambda k: L(f'Endfield Talos Wiki, {k}', f'Endfield Talos Wiki 的 {k} 頁', f'Endfield Talos Wiki、{k}', f'Endfield Talos Wiki, {k}')  # noqa: E731
+    sources = [(L(f'In-game tutorials on {ik}, the Ranch and planting, WikiTutorialPageTable (game data 1.7)', f'遊戲內{ik}、{ra}與種植的教學，WikiTutorialPageTable（遊戲資料 1.7）',
+                  f'ゲーム内の{ik}・{ra}・栽培のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {ik}·{ra}·재배 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), blob + '/WikiTutorialPageTable.json'),
+               (L(f'In-game rule notes of {ik} and the Ranch, InstructionBook (game data 1.7)', f'遊戲內{ik}與{ra}的規則說明，InstructionBook（遊戲資料 1.7）',
+                  f'ゲーム内の{ik}・{ra}のルール説明、InstructionBook（ゲームデータ 1.7）', f'게임 내 {ik}·{ra} 규칙 설명, InstructionBook(게임 데이터 1.7)'), blob + '/InstructionBook.json'),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])] + [(wl_(k), wg[k]) for k in ('Innkeeping', 'Innkeeping/Theme', 'Innkeeping/Recipe', 'Ranching')]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-10')
+
+    # Rules
+    m1, m2 = T('A Painting Open for Business'), T('Paint with Fresh Ink')
+    regen_h = 3600 // inn['regenSeconds'] * inn['regenAmount']
+    out += [L('## Rules', '## 規則', '## ルール', '## 규칙'), '',
+            L(f'- {ik} opens with the side mission "{m1}", which follows the main mission Chapter II Process VIII "{m2}". Serving patrons earns {sm}, spent on renovations, the {ra}, the {af} of {sp} and the shop of {jr}.',
+              f'- 完成主線任務第二章進度 VIII「{m2}」後可接支線任務「{m1}」，完成後開放{ik}。接待客人賺取{sm}，用於客棧擴建、{ra}、{sp}的{af}與{jr}的商店。',
+              f'- メイン任務第二章進行度Ⅷ「{m2}」の後に受けられるサブ任務「{m1}」で{ik}が開放される。客をもてなすと{sm}が得られ、宿屋拡張・{ra}・{sp}の{af}・{jr}の店で使う。',
+              f'- 메인 임무 제2장 진행도 VIII 「{m2}」 이후 받을 수 있는 서브 임무 「{m1}」{josa(m1, OBJ)[len(m1):]} 완료하면 {josa(ik, SUBJ)} 열린다. 손님을 응대하면 {josa(sm, OBJ)} 얻으며, 객잔 확장·{ra}·{sp}의 {af}·{jr} 상점에 쓴다.'),
+            L(f'- A session lasts {inn["playSeconds"] // 60} minutes and uses {inn["session"]} {pat}; {pat} come back at {regen_h} an hour up to the limit, and each new {ir} refills some at once, past the limit.',
+              f'- 正式經營一局 {inn["playSeconds"] // 60} 分鐘，消耗 {inn["session"]} {pat}；{pat}每小時恢復 {regen_h}，直到上限，每次提升{ir}會一次補充一批（可超出上限）。',
+              f'- 1回の営業は{inn["playSeconds"] // 60}分で、{pat}を{inn["session"]}消費する。{pat}は1時間に{regen_h}ずつ上限まで回復し、{ir}が上がるたびに一度に補充される（上限を超えられる）。',
+              f'- 정식 운영 1회는 {inn["playSeconds"] // 60}분이며 {josa(pat, OBJ)} {inn["session"]} 소모한다. {josa(pat, TOPIC)} 1시간에 {regen_h}씩 최대치까지 회복되고, {josa(ir, SUBJ)} 오를 때마다 한 번에 보충된다(최대치 초과 가능).'),
+            L(f'- Each dish cooked may come out {ch}, which earns a larger tip; dishes and drinks of a {th}\'s hot types and tags earn {inn["hotTip"]}% more tips.',
+              f'- 每道菜品有機率做成{ch}，賞錢較多；符合{th}流行類型或特性的菜品與飲品，賞錢加成 {inn["hotTip"]}%。',
+              f'- 料理は一定の確率で{ch}になり、チップが多くなる。{th}の流行の種類・特性に合う料理と飲み物はチップが{inn["hotTip"]}%増える。',
+              f'- 요리는 일정 확률로 {josa(ch, SUBJ)} 되어 팁이 늘어난다. {th}의 유행 유형·특성에 맞는 요리와 음료는 팁이 {inn["hotTip"]}% 늘어난다.'),
+            L(f'- From {ir} 2, {gm}s come: they describe what they want instead of ordering from the menu. From {ir} {inn["blazeLevel"]}, serving orders in full fills the stove; a full stove starts {fb}, which lasts 1 minute and doubles tips. A streak of 5, 10 and 20 adds 3, 5 and 10 points per serve.',
+              f'- {ir} 2 起會出現{gm}，他們不直接點菜，而是描述想吃什麼。{ir} {inn["blazeLevel"]} 起，完整上齊客人點的餐品會累積灶中火，灶火滿後可開啟{fb}，持續 1 分鐘，賞錢翻倍；連續上餐數達到 5、10、20 時，每次上餐另加 3、5、10 點。',
+              f'- {ir}2から{gm}が来店する。{gm}はメニューから直接注文せず、食べたいものを説明する。{ir}{inn["blazeLevel"]}からは、注文をすべて提供すると「賑わい」がたまり、最大になると{fb}を開始でき、1分間チップが2倍になる。連続配膳数が5・10・20に達すると、配膳ごとに3・5・10が追加される。',
+              f'- {ir} 2부터 {josa(gm, SUBJ)} 온다. {josa(gm, TOPIC)} 메뉴에서 바로 주문하지 않고 먹고 싶은 것을 설명한다. {ir} {inn["blazeLevel"]}부터는 주문을 모두 제공하면 화력이 쌓이고, 최대가 되면 {josa(fb, OBJ)} 발동할 수 있으며 1분간 팁이 두 배가 된다. 연속 서빙이 5, 10, 20회에 이르면 서빙마다 3, 5, 10이 추가된다.'),
+            L(f'- {ir} rises with the game\'s "Rate Now" once {exp} (from milestones) and, from {ir} 3, {stars} (from {th}s) reach the table below.',
+              f'- {exp}（來自里程碑）達到下表，{ir} 3 起另需{stars}（來自{th}）也達到時，即可「開始評級」提升{ir}。',
+              f'- {exp}（マイルストーンで得る）と、{ir}3からは{stars}（{th}で得る）が下の表に達すると、「評価開始」で{ir}が上がる。',
+              f'- {exp}(마일스톤에서 얻음)와 {ir} 3부터는 {stars}({th}에서 얻음){josa(stars, SUBJ)[len(stars):]} 아래 표에 이르면 「등급 평가 시작」으로 {josa(ir, SUBJ)} 오른다.')]
+
+    # Inn Rating
+    role = lambda x: x['role'][lang] if x['role'] else '–'  # noqa: E731
+    out += ['', f'## {ir}', '',
+            L(f'| {ir} | {exp} | {stars} | Tables | Patron limit | Dishes on the menu | Drinks on the menu | Tip bonus | {ch} chance | {si}\'s assist role |',
+              f'| {ir} | {exp} | {stars} | 餐桌 | {pat}上限 | 菜單菜品 | 菜單飲品 | 客棧賞錢加成 | {ch}機率 | {si}的協助職責 |',
+              f'| {ir} | {exp} | {stars} | 卓数 | {pat}上限 | メニューの料理 | メニューの飲み物 | チップボーナス・宿屋 | {ch}の確率 | {si}の業務支援 |',
+              f'| {ir} | {exp} | {stars} | 식탁 | {pat} 최대치 | 메뉴 요리 | 메뉴 음료 | 객잔 팁 보너스 | {ch} 확률 | {si}의 지원 역할 |'),
+            '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |']
+    rng = lambda r: str(r[0]) if r[0] == r[1] else f'{r[0]}–{r[1]}'  # noqa: E731
+    for x in lv:
+        refill = L(f' (+{x["refill"]} at once)', f'（立即補充 {x["refill"]}）', f'（即時に{x["refill"]}補充）', f'(즉시 {x["refill"]} 보충)') if x['refill'] else ''
+        out.append(f"| {x['level']} | {n(x['exp'])} | {x['stars']} | {x['tables']} | {n(x['patrons'])}{refill} | {rng(x['dishes'])} | {rng(x['drinks'])} | {x['tip']}% | {x['choice']}% | {role(x)} |")
+    out += ['', L(f'| {ir} | Opens |', f'| {ir} | 開放 |', f'| {ir} | 開放 |', f'| {ir} | 개방 |'), '| --- | --- |']
+    seen = set()
+    for x in lv:
+        new = [c for c in x['categories'] if c not in seen]
+        seen.update(x['categories'])
+        cells = [L(f'Dish types: {sep.join(C(c) for c in new)}', f'菜品類型：{sep.join(C(c) for c in new)}', f'料理の種類：{sep.join(C(c) for c in new)}', f'요리 유형: {sep.join(C(c) for c in new)}')] if new else []
+        if x['opens']:
+            cells.append(inline(x['opens'][lang]))
+        cells += [inline(u[lang]) for u in x['unlocks']]
+        out.append(f"| {x['level']} | {L('; ', '；', '；', '; ').join(cells)} |")
+
+    # Renovations
+    eff = R['effects']
+    out += ['', L('## Inn renovations', '## 客棧擴建', '## 宿屋拡張', '## 객잔 확장'), '',
+            L(f'Renovations are bought with {sm} once the {ir} is reached; a second step needs the first.',
+              f'{ir}達到下表等級後，可用{sm}購買擴建；第二階需先完成第一階。',
+              f'拡張は{ir}に達したあと{sm}で購入する。2段階目には1段階目が必要である。',
+              f'확장은 {ir}에 이른 뒤 {josa(sm, TO)} 구입한다. 2단계는 1단계가 먼저 필요하다.'), '',
+            L(f'| Renovation | {ir} | {sm} | Change |', f'| 擴建 | {ir} | {sm} | 變化 |', f'| 拡張 | {ir} | {sm} | 変化 |', f'| 확장 | {ir} | {sm} | 변화 |'), '| --- | --- | --- | --- |']
+    for r in sorted(R['renovations'], key=lambda r: (r['level'], r['cost'])):
+        ch_ = sep.join(f"{eff[f][lang]} {a} → {b}" for f, (a, b) in r['change'].items())
+        out.append(f"| {r['name'][lang]} | {r['level']} | {n(r['cost'])} | {ch_} |")
+
+    # Themes
+    themes = [t for t in R['themes'] if t['type'] == 1]
+    other = [t for t in R['themes'] if t['type'] != 1]
+    assert len(themes) == W['themes'] and len(themes) * 5 == W['stars']
+    hot = lambda t: sep.join(C(h) if h in R['categories'] else G(h) for h in t['hot']) or '–'  # noqa: E731
+    out += ['', f'## {th}', '',
+            L(f'Each {th} has menu rules, hot types and tags, and an effect. Its score earns up to 5 stars; the {len(themes)} {th}s below give at most {W["stars"]} {stars}[^1]. {other[0]["name"][lang]} has no star rewards.',
+              f'每個{th}有菜單條件、流行類型與特性，以及特殊效果。依得分最多得 5 顆評星，下表 {len(themes)} 個{th}合計最多 {W["stars"]} 顆[^1]。{other[0]["name"][lang]}沒有評星獎勵。',
+              f'{th}ごとにメニューの条件、流行の種類・特性、効果がある。スコアで最大★5を得て、下の{len(themes)}の{th}で{stars}は最大{W["stars"]}[^1]。{other[0]["name"][lang]}には★の報酬がない。',
+              f'{th}마다 메뉴 조건, 유행 유형·특성, 효과가 있다. 점수로 최대 5성을 얻으며, 아래 {len(themes)}개 {th}에서 {josa(stars, TOPIC)} 최대 {W["stars"]}이다[^1]. {other[0]["name"][lang]}에는 성급 보상이 없다.'), '',
+            L(f'| {th} | {ir} | Menu needs | Hot | Effect |', f'| {th} | {ir} | 菜單條件 | 流行 | 效果 |', f'| {th} | {ir} | メニューの条件 | 流行 | 効果 |', f'| {th} | {ir} | 메뉴 조건 | 유행 | 효과 |'),
+            '| --- | --- | --- | --- | --- |']
+    for t in sorted(R['themes'], key=lambda t: (t['type'], t['level'])):
+        out.append(f"| {t['name'][lang]} | {t['level']} | {inline(t['menu'][lang])} | {hot(t)} | {inline(t['effect'][lang]) if t['effect'] else '–'} |")
+    recipe_name = {d['id']: I(d['id']) for d in R['dishes']}
+    out += ['', L(f'Each star of a {th} needs the score shown. A {th} gives a recipe at 2 stars and another at 4, and other rewards that add up over the five stars:',
+                  f'每顆評星需要達到表中分數。{th}在 2 星與 4 星各給一份食譜，其他獎勵為五顆星合計：',
+                  f'★ごとに表のスコアが必要。{th}は★2と★4でレシピを1つずつ与え、その他の報酬は★5つ分の合計である。',
+                  f'성급마다 표의 점수가 필요하다. {josa(th, TOPIC)} 2성과 4성에서 요리법을 하나씩 주며, 기타 보상은 5성까지의 합계다.'), '',
+            L(f'| {th} | Scores | Recipes | Other rewards | Bonus goal |', f'| {th} | 分數 | 食譜 | 其他獎勵 | 主題目標 |', f'| {th} | スコア | レシピ | その他の報酬 | テーマ目標 |', f'| {th} | 점수 | 요리법 | 기타 보상 | 테마 목표 |'),
+            '| --- | --- | --- | --- | --- |']
+    dish_of = {d.get('theme'): [] for d in R['dishes']}
+    for d in R['dishes']:
+        if 'theme' in d:
+            dish_of[d['theme']].append(d)
+    for t in sorted(themes, key=lambda t: t['level']):
+        tot = {}
+        for s in t['stars']:
+            for r in s:
+                if not r['id'].startswith('item_inn_recipe_'):
+                    tot[r['id']] = tot.get(r['id'], 0) + r['count']
+        rec = sep.join(f"{recipe_name[d['id']]} ★{d['star']}" for d in sorted(dish_of.get(t['id'], []), key=lambda d: d['star']))
+        oth = sep.join(f'{I(i)} {n(c)}' for i, c in sorted(tot.items(), key=lambda kv: (kv[0] != R['inn']['currency'], kv[0])))
+        out.append(f"| {t['name'][lang]} | {' / '.join(n(s) for s in t['scores'])} | {rec} | {oth} | {inline(t['bonus'][lang]) if t['bonus'] else '–'} |")
+
+    # Recipes
+    out += ['', L('## Recipes', '## 食譜', '## レシピ', '## 요리법'), '',
+            L(f'{len(R["dishes"])} dishes are cooked in the {kit}s; the price is what a patron pays, the time is the cooking time.',
+              f'{len(R["dishes"])} 道菜品在{kit}製作；售價是客人支付的金額，時間是製作時間。',
+              f'{len(R["dishes"])}品の料理を{kit}で作る。価格は客が払う額、時間は調理時間である。',
+              f'{len(R["dishes"])}가지 요리를 {kit}에서 만든다. 가격은 손님이 내는 금액, 시간은 조리 시간이다.'), '',
+            L('| Dish | Type | Tags | Ingredients | Price | Seconds | Unlock |', '| 菜品 | 類型 | 特性 | 食材 | 售價 | 秒 | 取得 |',
+              '| 料理 | 種類 | 特性 | 食材 | 価格 | 秒 | 入手 |', '| 요리 | 유형 | 특성 | 식재료 | 가격 | 초 | 획득 |'), '| --- | --- | --- | --- | --- | --- | --- |']
+    theme_name = {t['id']: t['name'][lang] for t in R['themes']}
+    mission = T('A Day to Remember')
+    for d in sorted(R['dishes'], key=lambda d: (R['categories'][d['category']]['sort'], d['price'], d['id'])):
+        if 'level' in d:
+            how = f'{ir} {d["level"]}'
+        elif 'theme' in d:
+            how = f"{theme_name[d['theme']]} ★{d['star']}"
+        else:
+            how = L(f'Mission "{mission}"[^2]', f'任務「{mission}」[^2]', f'任務「{mission}」[^2]', f'임무 「{mission}」[^2]')
+        out.append(f"| {I(d['id'])} | {C(d['category'])} | {sep.join(G(t) for t in d['tags']) or '–'} | {bundle(d['ingredients'])} | {d['price']} | {d['seconds']} | {how} |")
+    dp = W['differ']['price']
+    di = W['differ']['ingredient']
+    (pk, pv), = dp.items()
+    (ik_, (ours, theirs)), = di.items()
+    out += ['', L(f'The English fan wiki gives a price of {pv} for {I(pk)}, and lists {I(theirs)} in place of {I(ours)} for {I(ik_)}[^2].',
+                  f'英文玩家維基把{I(pk)}的售價列為 {pv}，並把{I(ik_)}食材中的{I(ours)}寫成{I(theirs)}[^2]。',
+                  f'英語のファンWikiは、{I(pk)}の価格を{pv}とし、{I(ik_)}の食材の{I(ours)}を{I(theirs)}としている[^2]。',
+                  f'영어 팬 위키는 {I(pk)}의 가격을 {josa(str(pv), TO)} 적고, {I(ik_)} 식재료의 {josa(I(ours), OBJ)} {I(theirs)}{josa(I(theirs), TO)[len(I(theirs)):]} 적는다[^2].')]
+    out += ['', L(f'Drinks are bought, not cooked. {I(next(d["id"] for d in R["drinks"] if d["free"]))} never runs out.',
+                  f'飲品不需製作，直接購買。{I(next(d["id"] for d in R["drinks"] if d["free"]))}不會用完。',
+                  f'飲み物は調理せず購入する。{I(next(d["id"] for d in R["drinks"] if d["free"]))}はなくならない。',
+                  f'음료는 조리하지 않고 구입한다. {josa(I(next(d["id"] for d in R["drinks"] if d["free"])), TOPIC)} 떨어지지 않는다.'), '',
+            L(f'| Drink | Tags | Price | {ir} |', f'| 飲品 | 特性 | 售價 | {ir} |', f'| 飲み物 | 特性 | 価格 | {ir} |', f'| 음료 | 특성 | 가격 | {ir} |'), '| --- | --- | --- | --- |']
+    for d in R['drinks']:
+        out.append(f"| {I(d['id'])} | {sep.join(G(t) for t in d['tags']) or '–'} | {d['price']} | {d['level']} |")
+
+    # Kitchen bonuses
+    B = R['bonuses']
+    def effect(b):
+        if b['kind'] == 'speed':
+            return L(f"{C(b['target'])} cooking speed +{b['value']}%", f"{C(b['target'])}製作速度 +{b['value']}%", f"{C(b['target'])}の調理速度 +{b['value']}%", f"{C(b['target'])} 조리 속도 +{b['value']}%")
+        if b['kind'] == 'choice':
+            return L(f"{ch} chance +{b['value']}%", f"{ch}機率 +{b['value']}%", f"{ch}の確率 +{b['value']}%", f"{ch} 확률 +{b['value']}%")
+        return L(f"{G(b['tag'])} dishes: cooking speed and {ch} chance +{b['value']}%", f"「{G(b['tag'])}」特性菜品的製作速度與{ch}機率 +{b['value']}%",
+                 f"「{G(b['tag'])}」の料理の調理速度と{ch}の確率 +{b['value']}%", f"[{G(b['tag'])}] 요리의 조리 속도와 {ch} 확률 +{b['value']}%")
+    el_level = {b['level'] for b in B.values() if b['kind'] == 'element'}
+    assert len(el_level) == 1
+    el_level = el_level.pop()
+    trust = link(lang, L('hobbies', '愛好', '趣味', '취미'), 'systems/trust')
+    out += ['', L(f'## Kitchen bonuses of operators', f'## 幹員的{kit}加成', f'## オペレーターの{kit}ボーナス', f'## 오퍼레이터 {kit} 보너스'), '',
+            L(f'An operator assigned to a {kit} speeds it up by their two {trust} and, from {ir} {el_level}, by their element. Bonuses of the same kind add up. {si} assists in the hall and does not cook; the Endministrator has the element bonus only.',
+              f'派進{kit}的幹員依兩項{trust}與屬性加成該{kit}，屬性加成自{ir} {el_level} 起生效；同類加成可疊加。{si}在店內協助，不進{kit}；管理員只有屬性加成。',
+              f'{kit}に配置したオペレーターは、2つの{trust}と属性によってその{kit}を強化する。属性のボーナスは{ir}{el_level}から有効で、同じ種類のボーナスは重なる。{si}は店内で支援し、{kit}には入らない。管理人は属性のボーナスのみ持つ。',
+              f'{kit}에 배치한 오퍼레이터는 {trust} 2개와 속성으로 그 {josa(kit, OBJ)} 강화한다. 속성 보너스는 {ir} {el_level}부터 적용되며, 같은 종류의 보너스는 중첩된다. {josa(si, TOPIC)} 홀에서 지원하며 {kit}에 들어가지 않는다. 관리자는 속성 보너스만 있다.'), '',
+            L('| From | Name | Bonus |', '| 來源 | 名稱 | 加成 |', '| 由来 | 名前 | ボーナス |', '| 출처 | 이름 | 보너스 |'), '| --- | --- | --- |']
+    kind = lambda b: L('element', '屬性', '属性', '속성') if b['kind'] == 'element' else L('hobby', '愛好', '趣味', '취미')  # noqa: E731
+    for b in B.values():
+        out.append(f"| {kind(b)} | {b['source'][lang]} | {effect(b)} |")
+    rank = {s: (-OPS[s]['rarity'], OPS[s]['name'][EN]) for s in OPS}
+    out += ['', L('| Operator | Bonuses |', '| 幹員 | 加成 |', '| オペレーター | ボーナス |', '| 오퍼레이터 | 보너스 |'), '| --- | --- |']
+    for o in sorted(R['operators'], key=lambda o: rank[o['slug']]):
+        bs = sorted((B[k] for k in o['bonuses']), key=lambda b: b['kind'] == 'element')
+        out.append(f"| {op_link(o['slug'], lang)} | {sep.join(f'{b['source'][lang]}: {effect(b)}' for b in bs)} |")
+
+    # Milestones
+    total = sum(t['exp'] for t in R['tasks'])
+    each = {t['exp'] for t in R['tasks']}
+    assert len(each) == 1
+    out += ['', L('## Milestones', '## 里程碑', '## マイルストーン', '## 마일스톤'), '',
+            L(f'Each of the {len(R["tasks"])} milestone tasks gives {R["tasks"][0]["exp"]} {exp}, {n(total)} in all. {exp} raises the {ir} and fills the milestone phases:',
+              f'{len(R["tasks"])} 個里程碑任務各給 {R["tasks"][0]["exp"]} {exp}，共 {n(total)}。{exp}用來提升{ir}，也推進里程碑階段：',
+              f'{len(R["tasks"])}件のマイルストーン任務はそれぞれ{exp}を{R["tasks"][0]["exp"]}与え、合計{n(total)}。{exp}は{ir}を上げ、マイルストーンの段階も進める。',
+              f'마일스톤 과제 {len(R["tasks"])}개는 각각 {exp} {R["tasks"][0]["exp"]}을 주며, 합계 {n(total)}이다. {josa(exp, TOPIC)} {josa(ir, OBJ)} 올리고 마일스톤 단계도 진행시킨다.'), '',
+            L(f'| Phase | {exp} | Rewards |', f'| 階段 | {exp} | 獎勵 |', f'| 段階 | {exp} | 報酬 |', f'| 단계 | {exp} | 보상 |'), '| --- | --- | --- |']
+    for k, p in enumerate(R['phases'], 1):
+        out.append(f"| {k} | {n(p['exp'])} | {bundle(p['rewards'])} |")
+    out += ['', L('| Milestone task |', '| 里程碑任務 |', '| マイルストーン任務 |', '| 마일스톤 과제 |'), '| --- |']
+    for t in R['tasks']:
+        out.append(f"| {inline(t['text'][lang])} |")
+
+    # Ranch
+    pn = R['penNames']
+    out += ['', f'## {ra}', '',
+            L(f'Beasts in the {ra} yield ingredients while fed. {sat} gives normal products and {hap} quality products, from {ir} 3. Products wait in the {ra} up to a cap. Auto-Feed costs {n(inn["autoFeed"])} {sm} once.',
+              f'{ra}的牲畜在餵食後持續產出食材：{sat}期間產出普通產物，{hap}期間產出優質產物（{ir} 3 起）。產物存在{ra}，有上限。自動餵食一次付 {n(inn["autoFeed"])} {sm}永久開啟。',
+              f'{ra}の家畜は餌を与えると食材を生み出し続ける。{sat}がある間は通常の産物、{hap}がある間は高品質の産物（{ir}3から）。産物は{ra}に上限までたまる。自動給餌は{sm}{n(inn["autoFeed"])}で永続的に開放する。',
+              f'{ra}의 가축은 먹이를 주면 식재료를 계속 생산한다. {sat} 동안 일반 산물, {hap} 동안 고급 산물({ir} 3부터)을 낸다. 산물은 {ra}에 최대치까지 쌓인다. 자동 급여는 {sm} {n(inn["autoFeed"])}로 영구 개방한다.'), '',
+            L(f'| Pen | {ir} | {sm} |', f'| 欄位 | {ir} | {sm} |', f'| 畜舎 | {ir} | {sm} |', f'| 우리 | {ir} | {sm} |'), '| --- | --- | --- |']
+    count = {}
+    for p in R['pens']:
+        count[p['group']] = count.get(p['group'], 0) + 1
+        out.append(f"| {pn[str(p['group'])][lang]} {count[p['group']]} | {p['level']} | {n(p['cost'])} |")
+    rate = lambda k, r, m: L(f'{k}: {r} an hour[^3], cap {m}', f'{k}：每小時 {r}[^3]，上限 {m}', f'{k}：1時間に{r}[^3]、上限{m}', f'{k}: 시간당 {r}[^3], 최대 {m}')  # noqa: E731
+    out += ['', L(f'| Beast | Pen | Normal product | Quality product |', f'| 牲畜 | 欄位 | 普通產物 | 優質產物 |', f'| 家畜 | 畜舎 | 通常の産物 | 高品質の産物 |', f'| 가축 | 우리 | 일반 산물 | 고급 산물 |'),
+            '| --- | --- | --- | --- |']
+    for b in R['beasts']:
+        out.append(f"| {b['name'][lang]} | {pn[str(b['group'])][lang]} | {rate(I(b['normal']), b['normalRate'], b['normalMax'])} | {rate(I(b['quality']), b['qualityRate'], b['qualityMax'])} |")
+    out += ['', L(f'| Feed | {sat} | {hap} |', f'| 飼料 | {sat} | {hap} |', f'| 飼料 | {sat} | {hap} |', f'| 사료 | {sat} | {hap} |'), '| --- | --- | --- |']
+    hr = lambda h: L(f'{h} hours', f'{h} 小時', f'{h}時間', f'{h}시간') if h else '–'  # noqa: E731
+    for f in R['feeds']:
+        out.append(f"| {I(f['id'])} | {hr(f['satiety'])} | {hr(f['happiness'])} |")
+
+    # Farming
+    farms = R['farms']
+    out += ['', L('## Farming', '## 種植', '## 栽培', '## 재배'), '',
+            L(f'A {plot} goes through germination, watering, growth and harvest; some need several rounds of watering and growth, and each growth phase takes one fertilizer. The {af} germinates and harvests the plots of its farm by itself and stores the crops; it stands at the {ts} of Wuling City and in {sp}.',
+              f'{plot}依序經過育苗、澆水、生長、收穫；部分{plot}要澆水與生長數輪，每個生長階段可施肥一次。{af}自動為所在農田育苗與收穫並存放作物，設在武陵城的{ts}與{sp}。',
+              f'{plot}は栽培・水やり・成長・収穫の順に進み、水やりと成長を何度か繰り返すものもある。成長段階ごとに1回施肥できる。{af}は農地の栽培と収穫を自動で行って作物を保管し、武陵城の{ts}と{sp}にある。',
+              f'{josa(plot, TOPIC)} 육묘, 물 주기, 성장, 수확 순으로 진행되며, 물 주기와 성장을 여러 번 반복하는 것도 있다. 성장 단계마다 비료를 한 번 줄 수 있다. {josa(af, TOPIC)} 농지의 육묘와 수확을 자동으로 하고 작물을 보관하며, 무릉성의 {josa(ts, AND)} {sp}에 있다.')]
+    feat = {'autoReclaim': L('auto-germinate', '自動育苗', '自動栽培', '자동 육묘'), 'autoHarvest': L('auto-harvest', '自動收穫', '自動収穫', '자동 수확'),
+            'enableMutation': rf, 'enableNeighborIncrease': gt}
+    for f in farms:
+        place = ts if f['place'] == 'Agricultural Test Site' else sp
+        out += ['', f'### {af}: {place}' if lang == EN else f'### {place}的{af}' if lang in (ZH, JA) else f'### {place} {af}', '',
+                L(f'| Level | {I(f["currency"])} | {ir} | Storage | Features |', f'| 等級 | {I(f["currency"])} | {ir} | 容量 | 功能 |',
+                  f'| レベル | {I(f["currency"])} | {ir} | 容量 | 機能 |', f'| 레벨 | {I(f["currency"])} | {ir} | 용량 | 기능 |'), '| --- | --- | --- | --- | --- |']
+        prev = set()
+        for x in f['levels']:
+            on = [k for k in feat if x[k]]
+            new = [feat[k] for k in on if k not in prev]
+            prev.update(on)
+            out.append(f"| {x['level']} | {n(x['levelUpCost'])} | {x['unlockInnLevel'] or '–'} | {x['depotCapacity']} | {sep.join(new) or '–'} |")
+    out += ['', L(f'{rf} and {gt} work in {sp} from {af} level 3. A {plot} of Cabbage, Relishroom or Sourberry kept wholly in a Xiranite environment, made with a Gas Dispersing Unit, becomes refined and yields quality crops as well. Refined {plot}s connected to {plot}s of the same crop build up {gt} and yield extra crops when it is full.',
+                  f'{sp}的{af}升到 3 級後可用{rf}與{gt}。青菜、多味菇、青葉莓的{plot}整塊處於散氣機造成的息壤環境中，會逐漸優質化，收穫時另得優質作物；優質化的{plot}與同種作物的{plot}相接時累積{gt}，累積滿後收穫額外作物。',
+                  f'{sp}の{af}がレベル3になると{rf}と{gt}が使える。青野菜・多味キノコ・青葉ベリーの{plot}を散気装置が作る息壌環境にまるごと置くと高品質化し、収穫時に高品質の作物も得られる。高品質化した{plot}が同じ作物の{plot}と接していると{gt}がたまり、満タンで収穫が増える。',
+                  f'{sp}의 {josa(af, SUBJ)} 레벨 3이 되면 {josa(rf, AND)} {josa(gt, OBJ)} 쓸 수 있다. 청경채·다미버섯·청엽베리 {josa(plot, OBJ)} 산기기가 만든 식양 환경에 통째로 두면 고급화되어 수확 때 고급 작물도 얻는다. 고급화된 {josa(plot, SUBJ)} 같은 작물의 {plot}와 맞닿아 있으면 {josa(gt, SUBJ)} 쌓이고, 가득 차면 수확이 늘어난다.'), '',
+            L(f'| {plot} | Growth | Waterings | Harvest | Refined harvest |', f'| {plot} | 生長時間 | 澆水次數 | 收穫 | 優質化後收穫 |',
+              f'| {plot} | 成長時間 | 水やり回数 | 収穫 | 高品質化後の収穫 |', f'| {plot} | 성장 시간 | 물 주기 횟수 | 수확 | 고급화 후 수확 |'), '| --- | --- | --- | --- | --- |']
+    def dur(s):
+        h, m = divmod(s // 60, 60)
+        if h and not m:
+            return L(f'{h} h', f'{h} 小時', f'{h}時間', f'{h}시간')
+        if not h:
+            return L(f'{m} min', f'{m} 分鐘', f'{m}分', f'{m}분')
+        return L(f'{h} h {m} min', f'{h} 小時 {m} 分鐘', f'{h}時間{m}分', f'{h}시간 {m}분')
+    for p in R['plots']:
+        out.append(f"| {p['name'][lang]} | {dur(p['growSeconds'])} | {p['waterings']} | {bundle(p['yield'])} | {bundle(p['refined']) if 'refined' in p else '–'} |")
+    out += ['', L('| Fertilizer | Growth shortened by | Raises the harvest |', '| 肥料 | 縮短生長 | 增加收穫 |', '| 肥料 | 成長の短縮 | 収穫の増加 |', '| 비료 | 성장 단축 | 수확 증가 |'),
+            '| --- | --- | --- |']
+    yes = L('yes', '是', 'あり', '있음')
+    for f in R['fertilizers']:
+        out.append(f"| {I(f['id'])} | {hr(f['faster']) if f.get('faster') else '–'} | {yes if f.get('more') else '–'} |")
+    out += ['', L(f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})", f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})",
+                  f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})", f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})"),
+            f"[^2]: [{wl_('Innkeeping/Recipe')}]({wg['Innkeeping/Recipe']})",
+            f"[^3]: [{wl_('Ranching')}]({wg['Ranching']})"]
+    write('systems', 'innkeeping', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -1402,4 +1690,5 @@ if __name__ == '__main__':
         authority(lang)
         trust(lang)
         etchspace(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage written in', ', '.join(LANGS))
+        innkeeping(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping written in', ', '.join(LANGS))

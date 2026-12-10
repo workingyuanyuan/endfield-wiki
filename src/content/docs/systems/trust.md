@@ -46,7 +46,7 @@ The Ability Matrix of every operator but the Endministrator has 4 Attribute Incr
 
 ## Raising trust
 
-Trust rises with gifts, given to operators aboard [Dijiang](/systems/dijiang/), and over time for operators assigned to the Control Nexus; that trust builds up while the Endministrator is away from Dijiang too, and is added on the next return. [Si](/operators/si/) also gains trust from each round of Innkeeping, by the stars of the round:
+Trust rises with gifts, given to operators aboard [Dijiang](/systems/dijiang/), and over time for operators assigned to the Control Nexus; that trust builds up while the Endministrator is away from Dijiang too, and is added on the next return. [Si](/operators/si/) also gains trust from each round of [Innkeeping](/systems/innkeeping/), by the stars of the round:
 
 | Stars | Trust |
 | --- | --- |

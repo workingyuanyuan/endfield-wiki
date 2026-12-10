@@ -100,6 +100,12 @@ def page_texts(rel):
         out += [(lv['text'], 'inline') for sk in base['operators'].get(m.group(1), []) for lv in sk['levels']]
     if rel == 'systems/gear.md':
         out += [(s['effect'], 'inline') for s in json.load(open(os.path.join(ROOT, 'records', 'gear-sets.json'), encoding='utf8'))]
+    if rel == 'systems/innkeeping.md':
+        inn = json.load(open(os.path.join(ROOT, 'records', 'inn.json'), encoding='utf8'))
+        out += [(lv['opens'], 'inline') for lv in inn['levels'] if lv['opens']]
+        out += [(u, 'inline') for lv in inn['levels'] for u in lv['unlocks']]
+        out += [(t[k], 'inline') for t in inn['themes'] for k in ('menu', 'effect', 'bonus') if t[k]]
+        out += [(t['text'], 'inline') for t in inn['tasks']]
     return out
 
 
