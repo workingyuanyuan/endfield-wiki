@@ -1,0 +1,1187 @@
+{
+ "id": "e0m0",
+ "name": {
+  "en": "Process: Cold Start",
+  "zh-TW": "進度·冷啟動",
+  "zh-CN": "进程·冷启动",
+  "ja": "プロセス・冷起動",
+  "ko": "프로세스 · 냉가동"
+ },
+ "description": {
+  "en": "The final mission has begun. The Endministrator lands at the surface and sees \"her\" waiting at the place.",
+  "zh-TW": "最終任務開始。管理員來到地面，見到了在那裡等待自己的「她」。",
+  "zh-CN": "最终任务开始。管理员来到地面，见到了在那里等待自己的“她”。",
+  "ja": "最終任務が始まった。管理人が地上に立つと、そこに「彼女」がいた。",
+  "ko": "마지막 임무가 시작됐다. 지상으로 올라간 관리자는 자기를 기다리고 있던 '그녀'와 만나게 된다."
+ },
+ "parts": [
+  "e0m0"
+ ],
+ "chapter": {
+  "n": 0,
+  "num": {
+   "en": "Prologue",
+   "zh-TW": "序章",
+   "zh-CN": "序章",
+   "ja": "序章",
+   "ko": "프롤로그"
+  },
+  "name": {
+   "en": "A Dead Second",
+   "zh-TW": "跳秒",
+   "zh-CN": "跳秒",
+   "ja": "失われし刹那",
+   "ko": "초단위 도약"
+  }
+ },
+ "process": {
+  "ep": 0,
+  "num": null,
+  "name": {
+   "en": "Force Start",
+   "zh-TW": "強啟動",
+   "zh-CN": "硬启动",
+   "ja": "再起動",
+   "ko": "강제 가동"
+  }
+ },
+ "prev": null,
+ "next": {
+  "id": "e0m2",
+  "name": {
+   "en": "Process: Awakening",
+   "zh-TW": "進度·復甦",
+   "zh-CN": "进程·复苏",
+   "ja": "プロセス・復活",
+   "ko": "프로세스 · 복구"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e0m0_q#4",
+    "e0m0_q#5",
+    "e0m0_q#6",
+    "e0m0_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Use the zipline to get across the chasm",
+     "zh-TW": "使用滑索通過峽谷",
+     "zh-CN": "使用滑索通过峡谷",
+     "ja": "ジップラインを使って峡谷を渡る",
+     "ko": "집라인을 사용하여 협곡을 통과하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e0m0_q#8",
+    "e0m0_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Keep pace with the past",
+     "zh-TW": "追上往事",
+     "zh-CN": "追上往事",
+     "ja": "過去を辿る",
+     "ko": "과거의 일을 쫓아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e0m0_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the past",
+     "zh-TW": "進入過去",
+     "zh-CN": "进入过去",
+     "ja": "過去に入る",
+     "ko": "과거로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e0m0_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Reach the end point",
+     "zh-TW": "前往終點",
+     "zh-CN": "前往终点",
+     "ja": "終着点に到達する",
+     "ko": "마지막 목적지로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e0m0_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat Ereignis",
+     "zh-TW": "擊敗埃爾埃格尼斯",
+     "zh-CN": "击败埃尔埃格尼斯",
+     "ja": "エアアイグニスを倒す",
+     "ko": "엘 아이그니스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e0m0_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Go forth and awaken life",
+     "zh-TW": "喚醒生命",
+     "zh-CN": "唤醒生命",
+     "ja": "命を呼び覚ます",
+     "ko": "생명을 깨어나게 하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e0m0_0d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e0m0_0d5_001",
+       "text": {
+        "en": "You cannot remember these names but they trigger a sense of sorrow that brings slight pain to your chest. You try to think back but only recall fragmented images.",
+        "zh-TW": "你記不起這些名字，但悲傷令你胸口微痛。你努力去回想，只能得到一些零星的畫面。",
+        "zh-CN": "你记不起这些名字，但悲伤令你胸口微痛。你努力去回想，只能得到一些零星的画面。",
+        "ja": "名前は思い出せない。でも、鋭い痛みが哀しみと共に胸に突き刺さる……思い出そうとしても、浮かんでくるのは断片的な記憶だけだ……",
+        "ko": "이 이름들이 전혀 기억나지 않는다. 하지만 이유 모를 슬픔이 마음을 아프게 한다. 기억을 떠올리려 애써 보지만, 생각나는 건 희미한 기억의 조각들 뿐이다."
+       }
+      },
+      {
+       "key": "dlg_e0m0_0d5_002",
+       "text": {
+        "en": "You see a crumbling ark, silently steering away from the ravaged land.",
+        "zh-TW": "那是一艘搖搖欲墜的船舶，正遠離火光連天的大地，航行於沉默。",
+        "zh-CN": "那是一艘摇摇欲坠的船舶，正远离火光连天的大地，航行于沉默。",
+        "ja": "今にも崩れ落ちそうな船だ……火の明かりに包まれた大地を背に、静寂の中、進んでいく……",
+        "ko": "꼭 불길에 휩싸인 대지를 떠나 침묵 속을 항해하는 위태로운 배 같다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e0m0_0d7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e0m0_0d7_001",
+       "text": {
+        "en": "A gossamer of nostalgia envelops you. A voice stirs a list of names...",
+        "zh-TW": "薄紗般的思念籠罩著你，某一個聲音喚起了名諱……",
+        "zh-CN": "薄纱般的思念笼罩着你，某一个声音唤起了名讳……",
+        "ja": "ヴェールのような想いに包まれ、いくつもの名が蘇ってきた……",
+        "ko": "얇은 베일 같은 그리움이 주변을 감싸며 어떤 목소리가 이름을 불러낸다..."
+       }
+      },
+      {
+       "key": "dlg_e0m0_0d7_002",
+       "text": {
+        "en": "Kal'tsit, Theresa, Theresis...",
+        "zh-TW": "凱爾希、特蕾西婭、特雷西斯……",
+        "zh-CN": "凯尔希、特蕾西娅、特雷西斯……",
+        "ja": "ケルシー、テレジア、テレシス……",
+        "ko": "켈시, 테레시아, 테레시스..."
+       }
+      },
+      {
+       "key": "dlg_e0m0_0d7_003",
+       "text": {
+        "en": "Scout, Ace, Outcast, Whitesmith...",
+        "zh-TW": "Scout、Ace、Outcast、Whitesmith……",
+        "zh-CN": "Scout、Ace、Outcast、Whitesmith……",
+        "ja": "Scout、Ace、Outcast、Whitesmith……",
+        "ko": "스카우트, 에이스, 아웃캐스트, 화이트스미스..."
+       }
+      },
+      {
+       "key": "dlg_e0m0_0d7_004",
+       "text": {
+        "en": "Buldrokkas'tee, Yelena, Kristen Wright, Rankin...",
+        "zh-TW": "博卓卡斯替、葉蓮娜、克麗斯騰·萊特、雷爾金……",
+        "zh-CN": "博卓卡斯替、叶莲娜、克丽斯腾·莱特、雷尔金……",
+        "ja": "ボジョカスティ、エレーナ、クリステン・ライト、ランキン……",
+        "ko": "불드록카스티, 옐레나, 크리스틴 라이트, 렌킨..."
+       }
+      },
+      {
+       "key": "dlg_e0m0_0d7_005",
+       "text": {
+        "en": "The voice intends to continue, but it suddenly disappears like melting snow.",
+        "zh-TW": "綿延的聲音仍想要繼續，卻突然像雪花融化般消失不見。",
+        "zh-CN": "绵延的声音仍想要继续，却突然像雪花融化般消失不见。",
+        "ja": "連なるはずだった声は、ひとひらの雪のように溶けて消えてしまった。",
+        "ko": "끝없이 이어지려던 소리는 문득 눈송이가 녹아내리듯 사라져 버린다."
+       }
+      },
+      {
+       "key": "dlg_e0m0_0d7_006",
+       "text": {
+        "en": "Only that every step you take is still planted upon solid ground, and every breath an inhalation of frigid air.",
+        "zh-TW": "唯有你腳下的道路十分厚實，呼吸冰冷。",
+        "zh-CN": "唯有你脚下的道路十分厚实，呼吸冰冷。",
+        "ja": "足元に延びる道だけが確かで、冷たい呼吸をただ繰り返す……",
+        "ko": "차갑게 숨 쉬는 건... 오직 발밑의 길뿐이다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e0m0_0d8",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e0m0_0d8_001",
+       "text": {
+        "en": "Words of different languages overlap upon this tombstone. You try to make out the letters but you realize that they are flowing, colliding, and fighting each other. Your head hurts from this attempt.",
+        "zh-TW": "不同語言的文字在墓碑表面重疊在一起。你試圖辨認，卻發現文字在流動、在碰撞、在廝殺，令你頭昏腦漲。",
+        "zh-CN": "不同语言的文字在墓碑表面重叠在一起。你试图辨认，却发现文字在流动，在碰撞，在厮杀，令你头昏脑涨。",
+        "ja": "墓碑には、さまざまな言語が重なっている……読もうとすると、文字が流れ、衝突し、相殺され……目眩がする……",
+        "ko": "다른 언어의 문자들이 묘비의 표면에서 서로 부딪히고 뒤엉킨다. 읽어내려 애써보지만, 문자들이 물처럼 흐르고 충돌하며 머릿속을 어지럽힌다."
+       }
+      },
+      {
+       "key": "dlg_e0m0_0d8_002",
+       "text": {
+        "en": "This is the history of countless individuals and it recites the same tale. Everyone now rests in this place. You must press forward.",
+        "zh-TW": "這是無數的歷史，也是同一段故事。但現在它們都被埋葬於此。你必須前進了。",
+        "zh-CN": "这是无数的历史，也是同一段故事。但现在它们都被埋葬于此。你得前进了。",
+        "ja": "それは無数の歴史であり、同時に1つの物語でもある。しかし、今はすべて、ここに葬られている……進まなければ……",
+        "ko": "무수한 역사이자, 같은 순간의 이야기. 하지만 지금 이 모든 것들은 이곳에 묻힌다. 이제 앞으로 나아갈 시간이다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e0m0_0d9",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e0m0_0d9_001",
+       "text": {
+        "en": "This tombstone has been split through the middle. Its words are barely legible. You notice a shadow dancing in the cracks.",
+        "zh-TW": "這塊墓碑從正中間裂開了，碑文模糊不清。你注視著裂縫間跳動的陰影。",
+        "zh-CN": "这块墓碑从正中间裂开了，碑文模糊不清。你注视着裂缝间跳动的阴影。",
+        "ja": "中央に亀裂の入った墓碑だ。刻まれた文字は、掠れていて読めない……亀裂の中に、脈打つ影が見えて――",
+        "ko": "묘비의 중간이 갈라져 뭐라고 적힌 건지 제대로 알아볼 수가 없다. 갈라진 틈 사이에서 움직이는 그림자가 눈에 들어올 뿐이다."
+       }
+      },
+      {
+       "key": "dlg_e0m0_0d9_002",
+       "text": {
+        "en": "It could've been yours all along — you suddenly recall — a fate meant just for you.",
+        "zh-TW": "它或許本屬於你，你突然想到，屬於你的命運。",
+        "zh-CN": "它或许本属于你，你突然想到，属于你的命运。",
+        "ja": "この墓碑はもしかすると、自分自身の、自分の運命そのものなのかもしれないと……その瞬間、ふと頭によぎった――",
+        "ko": "어쩌면 이 모든 게 나의 운명일지도 모른다. 문득, 그런 생각이 든다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_1_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Originium is the pillar of life, the link that connects everyone.",
+        "zh-TW": "源石是生命的支柱，連繫著每一個人。",
+        "zh-CN": "源石是生命的支柱，联系着每一个人。",
+        "ja": "源石は、すべての人をつなぐ命の柱――",
+        "ko": "오리지늄은 우리를 연결하는 생명의 원천이야."
+       }
+      },
+      {
+       "key": "radio_e0m0_1_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "This expedition must not fail.",
+        "zh-TW": "必須阻止汙染，這場遠征不能失敗。",
+        "zh-CN": "必须阻止污染，这场远征不能失败。",
+        "ja": "穢れは必ず食い止めないと。失敗は許されない……",
+        "ko": "오염되지 않도록 해야 돼, 이번 원정은 실패하면 안 돼."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_1d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_1d5_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "This *will* be a difficult campaign.",
+        "zh-TW": "遠征注定充滿艱險。",
+        "zh-CN": "征程注定充满艰险。",
+        "ja": "征く先に待つのは苦難……",
+        "ko": "험난한 여정이 될 거야."
+       }
+      },
+      {
+       "key": "radio_e0m0_1d5_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Zip across when you're ready.",
+        "zh-TW": "用滑索跨過阻礙吧。",
+        "zh-CN": "用滑索跨过阻碍吧。",
+        "ja": "ジップラインで越えられる。",
+        "ko": "집라인을 타고 건너가자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_2_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "The enemy is here. Time to fight.",
+        "zh-TW": "敵人就在眼前，開始戰鬥吧。",
+        "zh-CN": "敌人就在眼前，开始战斗吧。",
+        "ja": "敵が来る。戦闘の準備を。",
+        "ko": "적이야, 전투를 시작해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_2d8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_2d8_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Aggeloi, a most alien lifeform that never tires.",
+        "zh-TW": "天使，這些遙遠的生命永遠不知疲倦。",
+        "zh-CN": "天使，这些遥远的生命永远不知疲倦。",
+        "ja": "アンゲロス――永遠に動き続ける、遥かなる生命。",
+        "ko": "아겔로스... 이 아득한 생명체는 절대 지치지 않아."
+       }
+      },
+      {
+       "key": "radio_e0m0_2d8_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "For over a hundred years we resisted their ruin and devastation.",
+        "zh-TW": "牠們散播災難，帶來毀滅。這場對抗已經持續了百餘年。",
+        "zh-CN": "它们散播灾难，带来毁灭。这场对抗已经持续了百余年。",
+        "ja": "災いを撒き、滅びを生み……争いは100年以上も続いている。",
+        "ko": "재앙을 퍼뜨리고, 파멸을 불러일으키지. 이런 대립은 백 년 넘게 계속되어 왔어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_3d2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_3d2_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "The Aggeloi grow in number.",
+        "zh-TW": "天使的數量還在增加。",
+        "zh-CN": "天使的数量还在增加。",
+        "ja": "アンゲロスが次々と湧いてくる……",
+        "ko": "아겔로스가 계속 늘어나고 있어."
+       }
+      },
+      {
+       "key": "radio_e0m0_3d2_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Press on. This challenge cannot stop us.",
+        "zh-TW": "前進吧，這些困難阻止不了我們。",
+        "zh-CN": "前进吧，这些困难阻止不了我们。",
+        "ja": "先へ進もう。この程度で止められることはない。",
+        "ko": "계속 앞으로 가자. 이 정도로 우릴 막을 순 없어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_5d6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_5d6_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "These flowers are...",
+        "zh-TW": "這些花是……",
+        "zh-CN": "这些花是……",
+        "ja": "この花は……",
+        "ko": "이 꽃들은..."
+       }
+      },
+      {
+       "key": "radio_e0m0_5d6_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "A legacy. A tomb. A lonely soul never meant to bear such burdens.",
+        "zh-TW": "一份遺產，一座墓碑。一個孤獨的靈魂不該背負如此重任。",
+        "zh-CN": "一份遗产，一座墓碑。一个孤独的灵魂不该背负如此重任。",
+        "ja": "遺志、墓碑……孤独な魂が背負うには、あまりにも荷が重い。",
+        "ko": "유산이자, 묘비야... 하나의 영혼이 짊어지기에는 너무 무거운 책임이지."
+       }
+      },
+      {
+       "key": "radio_e0m0_5d6_003",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "In the end ... you chose not to let go.",
+        "zh-TW": "而你最終……沒有選擇放下。",
+        "zh-CN": "而你最终……没有选择放下。",
+        "ja": "あなたは……投げ出す選択をしなかった。",
+        "ko": "근데 넌... 그걸 내려놓지 않았어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_8d4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_8d4_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "We can no longer retreat. Let's stride forth.",
+        "zh-TW": "我們早已無路可退，邁進吧。",
+        "zh-CN": "我们早已退无可退，迈进吧。",
+        "ja": "後には退けない。進もう。",
+        "ko": "더 이상 물러설 수 없어, 계속 가자."
+       }
+      },
+      {
+       "key": "radio_e0m0_8d4_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Use your true weapon. Forge a path for the living.",
+        "zh-TW": "用你真正的武器，開闢生路。",
+        "zh-CN": "用你真正的武器，开辟生路。",
+        "ja": "「真」の武器で、道を切り拓いて……",
+        "ko": "네가 가진 진정한 무기로 길을 열어 봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_8d8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_8d8_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Life always fights back. It is our nature, and our fate.",
+        "zh-TW": "生命總會反抗，這是我們的天性，也是我們的命運。",
+        "zh-CN": "生命总会反抗，这是我们的天性，也是我们的命运。",
+        "ja": "生命は常に抗うもの――それは本能であり、運命。",
+        "ko": "생명은 언제나 저항해. 그게 우리의 본성이자... 운명이야."
+       }
+      },
+      {
+       "key": "radio_e0m0_8d8_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Rise from ruin, and be reborn in the ashes.",
+        "zh-TW": "從殘骸中奮起，在灰燼裡重生。",
+        "zh-CN": "从残骸中奋起，在灰烬里重生。",
+        "ja": "瓦礫の中から立ち上がり、灰の中から蘇る。",
+        "ko": "잔해 속에서 몸을 일으키고... 재 속에서 다시 태어나는 거지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_8d9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_8d9_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "The end draws closer.",
+        "zh-TW": "終點越來越近了。",
+        "zh-CN": "终点越来越近了。",
+        "ja": "終着点は目の前……",
+        "ko": "끝이 점점 가까워지고 있어."
+       }
+      },
+      {
+       "key": "radio_e0m0_8d9_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Cross this chasm to face your final trial.",
+        "zh-TW": "跨過這裡，你將面對最後的考驗。",
+        "zh-CN": "跨过这里，你将面对最后的考验。",
+        "ja": "この先に、最後の試練が待ち受けている。",
+        "ko": "여길 지나면, 넌 마지막 시련과 마주하게 될 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_9_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Even you ... have decided to help me.",
+        "zh-TW": "你……也在幫我。",
+        "zh-CN": "你……也在帮我。",
+        "ja": "君も……助けてくれるんだね。",
+        "ko": "당신도... 날 도와주는 건가."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_11_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "You traveled beyond the stars, through death as chill as the cosmic abyss, yet your heart kept hope alive.",
+        "zh-TW": "你跨過星河，跨過和寰宇深處一樣冰冷的死亡，仍然心懷對生命的期望。",
+        "zh-CN": "你跨过星河，跨过和寰宇深处一样冰冷的死亡，仍然心怀对生命的期望。",
+        "ja": "銀河を渡り、深淵ほどに冷たい死を越え、なおも命への希望を失わず……",
+        "ko": "우주의 심연처럼 차가운 죽음을 경험했으면서도 넌 여전히 생명에 대한 기대를 품고 있어."
+       }
+      },
+      {
+       "key": "radio_e0m0_11_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "For our sake, and for the days to come — you sacrificed yourself.",
+        "zh-TW": "為了我們，為了明天，你犧牲了自我。",
+        "zh-CN": "为了我们，为了明天，你牺牲了自我。",
+        "ja": "私たち、そして明日のために自らを犠牲にした。",
+        "ko": "우리를, 그리고 미래를 위해서... 자신을 희생한 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_12_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Truth be told, I've always wished ... that you would find the answer on your own...",
+        "zh-TW": "其實……我一直都希望……你能……自己去找到答案……",
+        "zh-CN": "其实……我一直都希望……你能……自己去找到答案……",
+        "ja": "ずっと願っていた――あなたには自分で答えを……",
+        "ko": "난 항상 바랐어... 네가... 스스로 답을 찾을 수 있기를..."
+       }
+      },
+      {
+       "key": "radio_e0m0_12_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "And find your true self...",
+        "zh-TW": "去找到你自己……",
+        "zh-CN": "去找到你自己……",
+        "ja": "あなた自身を、見つけてほしいと……",
+        "ko": "너 자신을 찾을 수 있기를..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_13_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Careful, don't get hit.",
+        "zh-TW": "小心，注意躲避。",
+        "zh-CN": "小心，注意躲避。",
+        "ja": "注意して。回避しないと……",
+        "ko": "조심해서 피해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_14_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Now! Break its arm!",
+        "zh-TW": "趁現在，破壞牠的手臂！",
+        "zh-CN": "趁现在，破坏它的手臂！",
+        "ja": "今のうちに、腕を破壊して。",
+        "ko": "지금이야, 저 팔을 파괴해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_15_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Its powers are running rampant...",
+        "zh-TW": "牠的力量在失控……",
+        "zh-CN": "它的力量在失控……",
+        "ja": "力が暴走している……",
+        "ko": "힘을 통제할 수 없는 상태야..."
+       }
+      },
+      {
+       "key": "radio_e0m0_15_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Unleash your full attack!",
+        "zh-TW": "傾盡全力進攻吧！",
+        "zh-CN": "倾尽全力进攻吧！",
+        "ja": "すべてを出し尽くして！",
+        "ko": "전력을 다해 공격해야 해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_16_001",
+       "speaker": {
+        "en": "Deep Murmurs {Murmurs of Ereignis}",
+        "zh-TW": "深邃的呢喃{埃爾埃格尼斯的呢喃}",
+        "zh-CN": "深邃的呢喃{埃尔埃格尼斯的呢喃}",
+        "ja": "深淵の囁き{エアアイグニスの囁き}",
+        "ko": "심연의 속삭임 {엘 아이그니스의 속삭임}"
+       },
+       "text": {
+        "en": "Saw I the throne-bearer, lost unto his lore.",
+        "zh-TW": "吾曾見，統御者，遺忘自我。",
+        "zh-CN": "吾曾见，统御者，遗忘自我。",
+        "ja": "吾は見た――統べんと欲する者が、己を見失ったことを。",
+        "ko": "나는 보았다, 지배하려는 자가 자아를 잃어가는 것을."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_17_001",
+       "speaker": {
+        "en": "Deep Murmurs {Murmurs of Ereignis}",
+        "zh-TW": "深邃的呢喃{埃爾埃格尼斯的呢喃}",
+        "zh-CN": "深邃的呢喃{埃尔埃格尼斯的呢喃}",
+        "ja": "深淵の囁き{エアアイグニスの囁き}",
+        "ko": "심연의 속삭임 {엘 아이그니스의 속삭임}"
+       },
+       "text": {
+        "en": "O'er boundless realms no crown endureth evermore.",
+        "zh-TW": "漫漫長疆，無人永治。",
+        "zh-CN": "漫漫长疆，无人永治。",
+        "ja": "果て無き地を、永劫治むる者など無い。",
+        "ko": "끝없는 이 땅에 영원한 주인은 없다."
+       }
+      },
+      {
+       "key": "radio_e0m0_17_002",
+       "speaker": {
+        "en": "Deep Murmurs {Murmurs of Ereignis}",
+        "zh-TW": "深邃的呢喃{埃爾埃格尼斯的呢喃}",
+        "zh-CN": "深邃的呢喃{埃尔埃格尼斯的呢喃}",
+        "ja": "深淵の囁き{エアアイグニスの囁き}",
+        "ko": "심연의 속삭임 {엘 아이그니스의 속삭임}"
+       },
+       "text": {
+        "en": "Glory lifteth thee.",
+        "zh-TW": "興起。",
+        "zh-CN": "兴起。",
+        "ja": "兆し……",
+        "ko": "불꽃처럼 타올라..."
+       }
+      },
+      {
+       "key": "radio_e0m0_17_003",
+       "speaker": {
+        "en": "Deep Murmurs {Murmurs of Ereignis}",
+        "zh-TW": "深邃的呢喃{埃爾埃格尼斯的呢喃}",
+        "zh-CN": "深邃的呢喃{埃尔埃格尼斯的呢喃}",
+        "ja": "深淵の囁き{エアアイグニスの囁き}",
+        "ko": "심연의 속삭임 {엘 아이그니스의 속삭임}"
+       },
+       "text": {
+        "en": "Honour enthroneth thee.",
+        "zh-TW": "登峰。",
+        "zh-CN": "登峰。",
+        "ja": "栄え……",
+        "ko": "절정에 달하면..."
+       }
+      },
+      {
+       "key": "radio_e0m0_17_004",
+       "speaker": {
+        "en": "Deep Murmurs {Murmurs of Ereignis}",
+        "zh-TW": "深邃的呢喃{埃爾埃格尼斯的呢喃}",
+        "zh-CN": "深邃的呢喃{埃尔埃格尼斯的呢喃}",
+        "ja": "深淵の囁き{エアアイグニスの囁き}",
+        "ko": "심연의 속삭임 {엘 아이그니스의 속삭임}"
+       },
+       "text": {
+        "en": "Time seizeth thee.",
+        "zh-TW": "隕落。",
+        "zh-CN": "陨落。",
+        "ja": "崩れ墜ちる……",
+        "ko": "무너지리라..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_20_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "That voice... We must stop that countdown!",
+        "zh-TW": "那聲音是……必須阻止倒數計時！",
+        "zh-CN": "那声音是……必须阻止倒计时！",
+        "ja": "あの声は……刻限は目の前。止めないと。",
+        "ko": "저 소리는... 얼른 막아야 해!"
+       }
+      },
+      {
+       "key": "radio_e0m0_20_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Death ... is nearing the shore...",
+        "zh-TW": "「死亡」……快要靠岸了……",
+        "zh-CN": "“死亡”……快要靠岸了……",
+        "ja": "「死」が……岸へと迫り来る……",
+        "ko": "이 땅에... '죽음'이 내리고 있어..."
+       }
+      },
+      {
+       "key": "radio_e0m0_20_003",
+       "speaker": {
+        "en": "Deep Murmurs {Murmurs of Ereignis}",
+        "zh-TW": "深邃的呢喃{埃爾埃格尼斯的呢喃}",
+        "zh-CN": "深邃的呢喃{埃尔埃格尼斯的呢喃}",
+        "ja": "深淵の囁き{エアアイグニスの囁き}",
+        "ko": "심연의 속삭임 {엘 아이그니스의 속삭임}"
+       },
+       "text": {
+        "en": "Dawn. Dusk.",
+        "zh-TW": "新生，沉寂。",
+        "zh-CN": "新生，沉寂。",
+        "ja": "命は生まれ、沈黙する……",
+        "ko": "새롭게 태어난 생명은 다시 침묵 속으로 가라앉을 것이다..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_22",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_22_001",
+       "speaker": {
+        "en": "Deep Murmurs {Murmurs of Ereignis}",
+        "zh-TW": "深邃的呢喃{埃爾埃格尼斯的呢喃}",
+        "zh-CN": "深邃的呢喃{埃尔埃格尼斯的呢喃}",
+        "ja": "深淵の囁き{エアアイグニスの囁き}",
+        "ko": "심연의 속삭임 {엘 아이그니스의 속삭임}"
+       },
+       "text": {
+        "en": "Saw I the war-wielder, fall'n amid the gore.",
+        "zh-TW": "吾曾見，征服者，斃於征途。",
+        "zh-CN": "吾曾见，征服者，毙于征途。",
+        "ja": "吾は見た――征服を望みし者が、道半ばで倒れたことを。",
+        "ko": "나는 보았다, 정복하려는 자가 목숨을 잃어가는 것을."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e0m0_23",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e0m0_23_001",
+       "speaker": {
+        "en": "Deep Murmurs {Murmurs of Ereignis}",
+        "zh-TW": "深邃的呢喃{埃爾埃格尼斯的呢喃}",
+        "zh-CN": "深邃的呢喃{埃尔埃格尼斯的呢喃}",
+        "ja": "深淵の囁き{エアアイグニスの囁き}",
+        "ko": "심연의 속삭임 {엘 아이그니스의 속삭임}"
+       },
+       "text": {
+        "en": "Saw I the grave-mocker, lost upon death's shore.",
+        "zh-TW": "吾曾見，拒亡者，一無所有。",
+        "zh-CN": "吾曾见，拒亡者，一无所有。",
+        "ja": "吾は見た――死を拒まんとする者が、全てを失ったことを。",
+        "ko": "나는 보았다, 죽음을 거부하려는 자가 그 무엇도 얻지 못하는 것을."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e0m0.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e0m0"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

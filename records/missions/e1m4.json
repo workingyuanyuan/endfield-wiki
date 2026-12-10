@@ -1,0 +1,895 @@
+{
+ "id": "e1m4",
+ "name": {
+  "en": "Westward into the Vale",
+  "zh-TW": "西行入谷",
+  "zh-CN": "西行入谷",
+  "ja": "西の谷地へ",
+  "ko": "협곡 진입"
+ },
+ "description": {
+  "en": "The Landbreakers have attacked the Valley Fort. Rendezvous with the Landbreaker specialist at the Bridge Approach and go to the Valley Pass.",
+  "zh-TW": "裂地者已經襲擊了谷地要塞。在橋頭工事與「裂地者專家」會合，前往谷地通道。",
+  "zh-CN": "裂地者已经袭击了谷地要塞。在桥头工事与“裂地者专家”会合，前往谷地通道。",
+  "ja": "ランドブレーカーが谷地要塞を襲撃したようだ。橋頭建設場で「ランドブレーカーの専門家」と合流し、谷地通路に向かおう。",
+  "ko": "랜드브레이커들이 협곡 요새를 습격했다. 다리 입구 공사장에서 '랜드브레이커 전문가'와 합류하여 함께 협곡길로 이동해야 한다."
+ },
+ "parts": [
+  "e1m4"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 1,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "The Broken Lands",
+   "zh-TW": "碎裂大地",
+   "zh-CN": "碎裂大地",
+   "ja": "砕かれし大地",
+   "ko": "파괴된 대지"
+  }
+ },
+ "prev": {
+  "id": "e1m3",
+  "name": {
+   "en": "Rally and Unite",
+   "zh-TW": "重整旗鼓",
+   "zh-CN": "重整旗鼓",
+   "ja": "仕切り直し",
+   "ko": "재출발"
+  }
+ },
+ "next": {
+  "id": "e1m5",
+  "name": {
+   "en": "Secure Sanctuary",
+   "zh-TW": "庇護之所",
+   "zh-CN": "庇护之所",
+   "ja": "守る場所",
+   "ko": "보호의 장소"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e1m4_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Bridge Approach",
+     "zh-TW": "前往橋頭工事",
+     "zh-CN": "前往桥头工事",
+     "ja": "橋頭建設場に向かう",
+     "ko": "다리 입구 공사장으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m4_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers",
+     "zh-TW": "擊敗裂地者",
+     "zh-CN": "击败裂地者",
+     "ja": "ランドブレーカーを倒す",
+     "ko": "랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m4_q#4",
+    "e1m4_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Make a piece of basic gear for operators",
+     "zh-TW": "為幹員製造任意一件簡易裝備",
+     "zh-CN": "为干员制造任意一件简易装备",
+     "ja": "任意の簡易装備を1つ製造する",
+     "ko": "오퍼레이터를 위해 임의의 간편 장비를 제작하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m4_q#13",
+    "e1m4_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers",
+     "zh-TW": "擊敗裂地者",
+     "zh-CN": "击败裂地者",
+     "ja": "ランドブレーカーを倒す",
+     "ko": "랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m4_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Check the bridge switch",
+     "zh-TW": "檢查橋梁升降開關",
+     "zh-CN": "检查桥梁升降开关",
+     "ja": "橋の制御装置を調べる",
+     "ko": "다리의 승강 스위치를 검사하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m4_q#10",
+    "e1m4_q#5",
+    "e1m4_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the Core AIC Area",
+     "zh-TW": "返回集成核心區域",
+     "zh-CN": "返回集成核心区域",
+     "ja": "集成工業エリアに戻る",
+     "ko": "통합 핵심 구역으로 돌아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m4_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Transmit power to the Bridge Approach Electric Nexus",
+     "zh-TW": "運輸電力至橋頭的供電終端",
+     "zh-CN": "运输电力至桥头的供电终端",
+     "ja": "電力を橋のたもとの給電端末まで送る",
+     "ko": "전력을 다리 입구의 전력 단말기로 운송하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m4_q#7",
+    "e1m4_q#9",
+    "e1m4_q#15",
+    "e1m4_q#16",
+    "e1m4_q#17",
+    "e1m4_q#18",
+    "e1m4_q#19",
+    "e1m4_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Activate the bridge switch",
+     "zh-TW": "啟動橋梁升降開關",
+     "zh-CN": "启动桥梁升降开关",
+     "ja": "橋の制御装置を起動する",
+     "ko": "다리의 승강 스위치를 켜기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m4_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m4_4_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The switch isn't working... It's out of juice.",
+        "zh-TW": "這開關……按不動，已經沒電了。",
+        "zh-CN": "这开关……按不动，已经没电了。",
+        "ja": "このレバー、引いても反応しないね。電気、切られてるのかも。",
+        "ko": "이 스위치... 눌러도 반응이 없잖아. 전원이 끊긴 거 같은데."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m4_4_1_001",
+         "text": {
+          "en": "This feels like something we encountered back at the Hub Base.",
+          "zh-TW": "就像樞紐區基地遭遇的那樣。",
+          "zh-CN": "就像枢纽区基地遭遇的那样。",
+          "ja": "中枢基地と同じ状況だ。",
+          "ko": "거점 지역 기지 때랑 똑같네."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m4_4_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We must reconnect it to an electrical grid — like the one provided by the PAC.",
+        "zh-TW": "我們需要幫它通電——用協議核心的電力。",
+        "zh-CN": "我们得给它通电——用协议核心的电力。",
+        "ja": "まずはこれに電気を通さないと――協約核心の電力を使いましょう。",
+        "ko": "전원을 연결해야 해. 프로토콜 코어의 전력을 사용하자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e1m4_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m4_5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We now have a road to reach the Valley Pass.",
+        "zh-TW": "這樣一來，前往谷地通道的路就通了。",
+        "zh-CN": "这样一来，前往谷地通道的路就通了。",
+        "ja": "これで、谷地通路への道が開けたわ。",
+        "ko": "이제 협곡길로 갈 수 있어."
+       }
+      },
+      {
+       "key": "dlg_e1m4_5_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Before we go, any intel on the Valley Pass?",
+        "zh-TW": "在行動之前，我希望先盡可能瞭解谷地通道的情況。",
+        "zh-CN": "在行动之前，我希望先尽可能了解谷地通道的情况。",
+        "ja": "その前に、谷地通路の状況をできるだけ確認しておきたい。",
+        "ko": "작전에 들어가기 전에, 최대한 협곡길의 상황을 파악하고 싶은데."
+       }
+      },
+      {
+       "key": "dlg_e1m4_5_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Fiona, please update us on the latest situation.",
+        "zh-TW": "菲奧娜，請給我們最新的形勢評估。",
+        "zh-CN": "菲奥娜，请给我们最新的形势评估。",
+        "ja": "フィオナ、情報をまとめてもらえる？",
+        "ko": "피오나, 현재 상황을 정리해 줘."
+       }
+      },
+      {
+       "key": "dlg_e1m4_5_004",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "Give me a moment. I'm sending you the algorithmic model.",
+        "zh-TW": "稍等，我把推演模型傳送過去。",
+        "zh-CN": "稍等，我把推演模型发送过去。",
+        "ja": "ちょっと待って。シミュレーターを送るね。",
+        "ko": "잠시만요, 시뮬레이션 모델을 보내드릴게요."
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e1m4_6",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m4_6_001",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "I've rescued a number of civilians nearby. From what they told me, key leaders of the Bonekrushers might be active in this area.",
+        "zh-TW": "我剛在附近救出了一些平民。根據描述，似乎有碾骨氏族的核心成員在活動。",
+        "zh-CN": "我刚在附近救出了一些平民。根据描述，似乎有碾骨氏族的核心成员在活动。",
+        "ja": "さっき、近くで助けたヤツから話を聞いた。どうやら、ボーンクラッシャーの幹部が動いてるみたいだな。",
+        "ko": "아까 근처에서 민간인 몇 명을 구조했거든. 그 사람들이 하는 말을 들어봤을 때는 이 근방에 본 크러셔 집단의 핵심 구성원들이 활동 중인 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e1m4_6_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "There are also tracks even I do not recognize. Such as strange-looking flames illuminating the skies at night. They are using some power I am not familiar with.",
+        "zh-TW": "還有連我也無法辨別的一些蹤跡。夜裡附近偶爾會有異樣的火光照亮天空，他們在利用我不熟悉的力量。",
+        "zh-CN": "还有连我也无法辨别的一些踪迹。夜里附近偶尔会有异样的火光照亮天空，他们在利用我不熟悉的力量。",
+        "ja": "それに、何なのかわからない痕跡もいくつかあった。夜になると、空が不自然に光る……俺も知らない力を使うヤツがいるのは間違いない。",
+        "ko": "그리고 나도 식별할 수 없는 흔적들이 있었어. 밤에는 가끔 하늘을 비추는 이상한 불빛이 보이기도 하고 말이야. 내가 모르는 다른 힘을 사용하고 있는 게 분명해."
+       }
+      },
+      {
+       "key": "dlg_e1m4_6_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Whatever they're up to, it's big. We better hurry.",
+        "zh-TW": "陣仗還真大啊，我們得趕快了。",
+        "zh-CN": "阵仗还真大啊，咱们得赶快了。",
+        "ja": "ほーん……なんか、大がかりっていうか……とにかく、急ごうよ。",
+        "ko": "준비를 단단히 했네, 우리도 서둘러야겠어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m4_0d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m4_0d7_001",
+       "speaker": {
+        "en": "Landbreaker Chief {e1m4-Cruel Landbreaker}",
+        "zh-TW": "裂地者頭目{e1m4-殘忍的裂地者}",
+        "zh-CN": "裂地者头目{e1m4-残忍的裂地者}",
+        "ja": "ランドブレーカーの頭目{e1m4-残忍なランドブレーカー}",
+        "ko": "랜드브레이커 두목 {e1m4 - 잔인한 랜드브레이커}"
+       },
+       "text": {
+        "en": "Useless trash! Watch and learn how to really kill!",
+        "zh-TW": "哼，廢物。讓我來！",
+        "zh-CN": "哼，废物。让我来！",
+        "ja": "チッ……役立たずめ。オレがやる……",
+        "ko": "흥, 머저리 같은 놈. 비켜!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e1m4_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m4_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ugh, more LBs?",
+        "zh-TW": "沒完沒了！",
+        "zh-CN": "没完没了！",
+        "ja": "もう、キリないな！",
+        "ko": "정말 끝이 없네!"
+       }
+      },
+      {
+       "key": "radio_e1m4_1_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Careful, Perlica! These mobs are something else!",
+        "zh-TW": "佩麗卡，這些人可不是一般的裂地者！",
+        "zh-CN": "佩丽卡，这些人可不是一般的裂地者！",
+        "ja": "ペリカ、なんか……そこらへんのやつと違うよ！",
+        "ko": "펠리카, 이놈들 평범한 랜드브레이커가 아닌 것 같아!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e1m4_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m4_3_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "A brave one. Impressive. You must be the legendary Endministrator.",
+        "zh-TW": "的確膽識過人。看來，你就是傳聞中的那位管理員。",
+        "zh-CN": "的确胆识过人。看来，你就是传闻中的那位管理员。",
+        "ja": "……まあ、度胸はありそうだな。お前が噂の管理人か。",
+        "ko": "확실히 보통이 아니군. 그쪽이 바로 말로만 듣던 관리자인가."
+       }
+      },
+      {
+       "key": "dlg_e1m4_3_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Catello Wulfgard Luppino. Formally reporting for duty, Endministrator.",
+        "zh-TW": "卡特洛·狼衛·盧皮諾，正式向管理員報到。",
+        "zh-CN": "卡特洛·狼卫·卢皮诺，正式向管理员报到。",
+        "ja": "キャトロ・ウルフガード・ルピーノだ。管理人に報告する。",
+        "ko": "카텔로 울프가드 루피노, 정식으로 인사하지."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m4_3_1_001",
+         "text": {
+          "en": "You're the Landbreaker specialist?",
+          "zh-TW": "你就是「裂地者專家」？",
+          "zh-CN": "你就是“裂地者专家”？",
+          "ja": "君が「ランドブレーカーの専門家」？",
+          "ko": "네가 바로 '랜드브레이커 전문가'인가?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m4_3_003",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "That's how Supervisor Perlica usually introduces me. Two words that go straight to the point.",
+        "zh-TW": "佩麗卡監督經常這樣介紹我，這個解釋最簡單。",
+        "zh-CN": "佩丽卡监督经常这样介绍我，这个解释最简单。",
+        "ja": "ペリカ監察官はいつもそう紹介するな。まあ、確かに一番わかりやすい説明だ。",
+        "ko": "펠리카 감독관이 날 소개할 때 자주 그렇게 말하곤 하지. 그렇게 이해하는 게 제일 빠르니까."
+       }
+      },
+      {
+       "key": "dlg_e1m4_3_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Wulfgard is an Endfield Specialist Tech Division operator. He's an expert in covert combat, solo operations, and ... Landbreaker issues. You can trust his skills.",
+        "zh-TW": "狼衛是終末地特種技術部門的幹員，精通隱匿作戰和單人行動，尤其擅長解決裂地者問題，能力值得信賴。",
+        "zh-CN": "狼卫是终末地特种技术部门的干员，精通隐匿作战和单人行动，尤其擅长解决裂地者问题，能力值得信赖。",
+        "ja": "ウルフガードはエンドフィールド特殊技術部のオペレーターです。隠密行動や単独行動を得意としていて、ランドブレーカーについては、特に信頼の置ける存在……",
+        "ko": "울프가드는 엔드필드 특수 기술부 소속 오퍼레이터로 비밀 작전과 단독 임무에 능하고, 특히 랜드브레이커 문제를 제일 잘 해결해. 아주 믿을만한 능력을 갖췄지."
+       }
+      },
+      {
+       "key": "dlg_e1m4_3_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Listen, Wulfgard, pointing your gun at a fellow Endfielder is never acceptable. Have I made myself clear?",
+        "zh-TW": "——但，狼衛，「銃口不能朝著隊友」，我們應該反覆強調過。",
+        "zh-CN": "——但，狼卫，“铳口不能朝着队友”，我们应该反复强调过。",
+        "ja": "……ただ、ウルフガード。「仲間に銃口を向けてはいけない」――何度も言ったはずだけれど。",
+        "ko": "하지만 울프가드... '팀원한테 총구를 겨눠서는 안 된다'라고... 몇 번이고 강조했을 텐데."
+       }
+      },
+      {
+       "key": "dlg_e1m4_3_006",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Apologies, Supervisor Perlica. It was an emergency and I failed to notice the Endministrator. It won't happen again.",
+        "zh-TW": "收到，佩麗卡監督。情況緊急，沒能確認管理員的身分，是我的疏忽。",
+        "zh-CN": "收到，佩丽卡监督。情况紧急，没能确认管理员的身份，是我的疏忽。",
+        "ja": "ああ、悪かった、ペリカ監察官。まあ、状況が状況だったしな……でも、管理人のことを確認しなかったのは、俺のミスだ。",
+        "ko": "미안해, 펠리카 감독관. 상황이 급하다보니, 관리자의 신분을 제대로 확인하지 못했어."
+       }
+      },
+      {
+       "key": "dlg_e1m4_3_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I will hold you to that. Valley IV is in a state of emergency, and the Crisis Team requires your assistance.",
+        "zh-TW": "四號谷地處於緊急狀態，危機處理小組需要你一起配合行動。",
+        "zh-CN": "四号谷地处于紧急状态，危机处理小组需要你一起配合行动。",
+        "ja": "今、四号谷地は混乱の最中にある……あなたの力が必要よ。",
+        "ko": "지금 4번 협곡은 상황이 심상치가 않아, 위기 대책팀이랑 같이 행동해 줘야겠어."
+       }
+      },
+      {
+       "key": "dlg_e1m4_3_008",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "I'm on it. The Bonekrushers have sabotaged the devices for controlling the bridge and severed the power cables.",
+        "zh-TW": "正有此意。碾骨氏族已經破壞了大橋的控制設備，同時切斷了供電線路。",
+        "zh-CN": "正有此意。碾骨氏族已经破坏了大桥的控制设备，同时切断了供电线路。",
+        "ja": "わかった。とりあえず、ボーンクラッシャーは……橋の制御装置と電気回路を壊していった。",
+        "ko": "나도 그럴 생각이었어. 본 크러셔 집단이 다리의 제어 설비를 파괴한 데다가 전력 공급 회로도 끊어버렸거든."
+       }
+      },
+      {
+       "key": "dlg_e1m4_3_009",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "These raiders only focused on raiding and looting in the past. Such actions are too well thought out. This isn't their style.",
+        "zh-TW": "太有條理了。他們以前只知道掠奪，這不是他們的風格。",
+        "zh-CN": "太有条理了。他们以前只知道掠夺，这不是他们的风格。",
+        "ja": "今まで奪うことしか知らなかったヤツらにしては、手際が良すぎる……いつものやり方とも違う。",
+        "ko": "너무 치밀해. 약탈하는 것밖에 모르던 놈들인데, 이건 놈들답지 않아."
+       }
+      },
+      {
+       "key": "dlg_e1m4_3_010",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hmm. This control panel's busted... Those LBs might have stripped its parts off.",
+        "zh-TW": "嗯？這個控制台……剛才的裂地者身上，好像有從這裡卸下來的零件？",
+        "zh-CN": "嗯？这个控制台……刚才的裂地者身上，似乎有从这儿卸下来的零件？",
+        "ja": "ん？　この制御装置……さっきのランドブレーカーが、なんか部品っぽいの持ってたかも。",
+        "ko": "응? 이 제어기... 조금 전 그 랜드브레이커가 제어기 부품을 갖고 있던 것 같은데..."
+       }
+      },
+      {
+       "key": "dlg_e1m4_3_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The power issue is something we can handle. The Automation-Core will give us an easy fix.",
+        "zh-TW": "至於電力問題，就交給我們吧。有協議核心在，很快就能解決。",
+        "zh-CN": "至于电力问题，就交给我们吧。有协议核心在，很快就能解决。",
+        "ja": "電力については、協約核心を使えば復旧できるはずよ。",
+        "ko": "전력 문제는 우리한테 맡겨줘. 프로토콜 코어가 있으니까 금방 해결할 수 있을 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m4_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m4_2_001",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "The cable is too short, Endmin. We must deploy more Relay Towers to relay the electricity to the bridge.",
+        "zh-TW": "管理員，電纜的長度不夠啊，要想延伸到橋頭，我們得多部署幾個中繼器。",
+        "zh-CN": "管理员，线缆的长度不够啊，要想延伸到桥头，咱们得多部署几个中继器。",
+        "ja": "管理人、ケーブルの長さが足りないみたいだね。橋までの間に中継タワーをいくつか設置しよう。",
+        "ko": "관리자님, 케이블 길이가 부족하네요. 다리 입구에 직접 연결하려면 중계기를 몇 대 더 배치해야 해요."
+       }
+      },
+      {
+       "key": "radio_e1m4_2_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "If it were up to me, I'd tell the Engineering Division to make longer cables!",
+        "zh-TW": "要我說，我們該開發點加長纜線了！",
+        "zh-CN": "要我说，咱们该开发点加长线缆了！",
+        "ja": "うーん……いつか長いケーブル、絶対開発してもらわなきゃ。",
+        "ko": "내 생각에는 말이야, 엔드필드에서 더 긴 케이블을 개발해야 해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m4_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m4_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wulfgard, got a question for you but it might sound inappropriate—",
+        "zh-TW": "狼衛，有個問題不知該不該問——",
+        "zh-CN": "狼卫，有个问题不知当不当问——",
+        "ja": "ね、ウルフガード。質問、いい？　ちょっとさ、聞きにくいんだけど。",
+        "ko": "울프가드, 궁금한 게 있는데, 물어봐도 되나 싶긴 해서..."
+       }
+      },
+      {
+       "key": "radio_e1m4_3_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "If it's inappropriate, keep it to yourself.",
+        "zh-TW": "不知該不該問，那你就別問了。",
+        "zh-CN": "不知当不当问，那你就别问了。",
+        "ja": "聞きにくいなら、質問するな。",
+        "ko": "그럼 묻지 않는 게 좋을 것 같은데."
+       }
+      },
+      {
+       "key": "radio_e1m4_3_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Aiyo! C'mon, I just heard we have a Landbreaker specialist — and that he's from a Landbreaker clan. Are you...?",
+        "zh-TW": "欸！我聽說我們的「裂地者專家」以前就是裂地者氏族出身，你……？",
+        "zh-CN": "嗐！我听说咱们的“裂地者专家”以前就是裂地者氏族出身，你……？",
+        "ja": "なんかさ、「ランドブレーカーの専門家」が「ランドブレーカー出身」だって聞いたことあるんだよね。それって……",
+        "ko": "흠... 우리의 '랜드브레이커 전문가'가 원래 랜드브레이커 집단 출신이라고 들었는데, 혹시...?"
+       }
+      },
+      {
+       "key": "radio_e1m4_3_004",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "My clan is called the Pack. Unlike the Bonekrushers, we are disciplined. We know when to dispense violence.",
+        "zh-TW": "……我的氏族叫作「狼群」。和碾骨氏族不一樣，我的族人有紀律，知道應該在什麼時候使用暴力。",
+        "zh-CN": "……我的氏族叫作“狼群”。和碾骨氏族不一样，我的族人有纪律，知道应当在什么时候使用暴力。",
+        "ja": "……俺は「狼群」だ。狼群には掟がある。力を使うのはどういうときかもわかってる。ボーンクラッシャーと一緒にするな。",
+        "ko": "...내가 있던 곳은 '울프팀'이라는 곳이야. 본 크러셔 집단이랑은 다르게, 우린 우리의 규칙이 있고, 언제 무력을 행사해야 하는지 잘 알고 있지."
+       }
+      },
+      {
+       "key": "radio_e1m4_3_008",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "So that means ... the Bonekrushers are bandit raiders while the Pack are the heroic wildland rangers?",
+        "zh-TW": "所以……就是說，他們是土匪，你們是大俠囉？",
+        "zh-CN": "所以……就是说，他们是土匪，你们是大侠咯？",
+        "ja": "つまり……あっちはヤクザ、こっちは任侠……ってこと？",
+        "ko": "그러니까... 그 녀석들은 깡패고, 너희들은 대협이라는 거지?"
+       }
+      },
+      {
+       "key": "radio_e1m4_3_009",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m4_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m4_4_001",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "Hi folks. The Hub Base crew has prepared several Relay Towers for us. Let's use them to connect the bridge to the grid.",
+        "zh-TW": "基地的工人們為我們提前準備了一些中繼器，我們把電力接到橋頭吧。",
+        "zh-CN": "基地的工人们为我们提前准备了一些中继器，我们把电力接到桥头吧。",
+        "ja": "基地の作業員が中継タワーを用意してくれてるよ。早速、橋に電力の供給ができるように準備しよう！",
+        "ko": "기지의 작업자분들이 중계기를 몇 대 준비해 주셨어요. 전력을 다리 입구에 연결해 보죠."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e1m4_1"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e1m4.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e1m4"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

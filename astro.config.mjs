@@ -19,6 +19,10 @@ const operatorSlugs = slugsIn('operators');
 const storySlugs = new Set(slugsIn('story'));
 // The operator guide pages of the community section, in the operator list's order (pipeline/build_community.py writes it).
 const guideSlugs = JSON.parse(readFileSync(new URL('./src/community-guides.json', import.meta.url), 'utf-8'));
+// The main missions have one index page per chapter (pipeline/build_missions.py); the sidebar
+// lists those, not the 72 missions, which would push the start of every page past the first
+// 5,000 characters of its text.
+const missionChapters = ['prologue', 'chapter-1', 'chapter-2'];
 
 export default defineConfig({
 	site: ORIGIN,
@@ -64,6 +68,11 @@ export default defineConfig({
 							...(storySlugs.has(s) ? [{ slug: `story/${s}`, attrs: { class: 'operator-file' } }] : []),
 						]),
 					],
+				},
+				{
+					label: 'Main missions',
+					translations: { 'zh-TW': '主線任務', 'zh-CN': '主线任务', ja: 'メイン任務', ko: '메인 임무' },
+					items: [{ slug: 'missions' }, ...missionChapters.map((s) => ({ slug: `missions/${s}` }))],
 				},
 				{
 					label: 'Systems',

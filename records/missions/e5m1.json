@@ -1,0 +1,2820 @@
+{
+ "id": "e5m1",
+ "name": {
+  "en": "Arrival at Wuling",
+  "zh-TW": "初探武陵",
+  "zh-CN": "初探武陵",
+  "ja": "武陵到着",
+  "ko": "무릉 첫 방문"
+ },
+ "description": {
+  "en": "Fiona informs that preparations for heading to Wuling City are complete. She needs you to return to Dijiang for further discussions.",
+  "zh-TW": "菲奧娜告知前往武陵城的準備已經完成，需要管理員返回帝江號進行下一步的商討。",
+  "zh-CN": "菲奥娜告知前往武陵城的准备已经妥当，需要管理员返回帝江号进行下一步的商讨。",
+  "ja": "フィオナは武陵城へ向かう準備が整ったこと、そして帝江号に戻って次の計画を話し合う必要があることを伝えた。",
+  "ko": "피오나는 무릉성으로 향할 준비가 모두 완료되었음을 알리며, 다음 단계를 위해 관리자가 제강호로 복귀해야 한다고 전한다."
+ },
+ "parts": [
+  "e5m1",
+  "e5m2d5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 5,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "Lost in the Marsh",
+   "zh-TW": "迷津",
+   "zh-CN": "迷津",
+   "ja": "迷津",
+   "ko": "안개의 나루"
+  }
+ },
+ "prev": {
+  "id": "e4m1d5",
+  "name": {
+   "en": "Conference of the Four",
+   "zh-TW": "四方會議",
+   "zh-CN": "四方会议",
+   "ja": "四方会議",
+   "ko": "사방 회의"
+  }
+ },
+ "next": {
+  "id": "e5m2",
+  "name": {
+   "en": "Stumbling Into Qingbo Stockade",
+   "zh-TW": "誤入清波寨",
+   "zh-CN": "误入清波寨",
+   "ja": "迷い込んだ清波砦",
+   "ko": "청파채 난입"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e5m1_q#1",
+    "e5m1_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica",
+     "zh-TW": "與佩麗卡交談",
+     "zh-CN": "与佩丽卡交谈",
+     "ja": "ペリカと話す",
+     "ko": "펠리카와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m1_1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m1_1_001",
+         "speaker": {
+          "en": "Fiona the Comms Officer",
+          "zh-TW": "聯絡員菲奧娜",
+          "zh-CN": "联络员菲奥娜",
+          "ja": "連絡員フィオナ",
+          "ko": "연락원 피오나"
+         },
+         "text": {
+          "en": "Endmin... I've made some progress!",
+          "zh-TW": "管理員……我這邊有進展了！",
+          "zh-CN": "管理员……我这边有进展了！",
+          "ja": "管理人、進捗を報告するね！",
+          "ko": "관리자님! 좋은 소식이 있어서 연락드렸어요!"
+         }
+        },
+        {
+         "key": "radio_e5m1_1_002",
+         "speaker": {
+          "en": "Fiona the Comms Officer",
+          "zh-TW": "聯絡員菲奧娜",
+          "zh-CN": "联络员菲奥娜",
+          "ja": "連絡員フィオナ",
+          "ko": "연락원 피오나"
+         },
+         "text": {
+          "en": "We completed our high confidentiality level handshake with HAS. Landing protocol is in the works.",
+          "zh-TW": "已與宏科院完成高機密合作確認，著陸程序也在準備中。",
+          "zh-CN": "与宏科院的高密级握手已经完成，着陆程序也在准备中。",
+          "ja": "こっちは宏科院との権限認証プロセスが終わって、準備を進めてるところだよ。",
+          "ko": "홍산 과학원과 최고 기밀 수준의 협력이 성사됐어요. 지금 착륙 절차도 순조롭게 진행 중이고요."
+         }
+        },
+        {
+         "key": "radio_e5m1_1_003",
+         "speaker": {
+          "en": "Fiona the Comms Officer",
+          "zh-TW": "聯絡員菲奧娜",
+          "zh-CN": "联络员菲奥娜",
+          "ja": "連絡員フィオナ",
+          "ko": "연락원 피오나"
+         },
+         "text": {
+          "en": "Supervisor Perlica will be waiting for you aboard Dijiang.",
+          "zh-TW": "佩麗卡監督會在帝江號等你。",
+          "zh-CN": "佩丽卡监督会在帝江号等你。",
+          "ja": "ペリカ監察官が、帝江号で待ってるからね。",
+          "ko": "펠리카 감독관님이 제강호에서 기다리고 계세요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m1_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica and go to Wuling City",
+     "zh-TW": "與佩麗卡對話，前往武陵城",
+     "zh-CN": "与佩丽卡对话，前往武陵城",
+     "ja": "ペリカと話して武陵城に向かう",
+     "ko": "펠리카와 대화한 후, 무릉성으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Chen Qianyu",
+     "zh-TW": "與陳千語交談",
+     "zh-CN": "与陈千语交谈",
+     "ja": "チェン・センユーと話す",
+     "ko": "진천우와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e5m1_4",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e5m1_4_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I've only stayed at Wuling for a year or so, but it's the prettiest city I've ever seen.",
+          "zh-TW": "雖然我只在那裡待了一年多，但武陵是我見過最美的城市。",
+          "zh-CN": "虽然我只在那里待了一年多，但武陵是我见过最美的城市。",
+          "ja": "武陵、1年くらいしかいなかったけど。今まで行った中で一番きれいだったなあ……",
+          "ko": "사실... 내가 무릉에 오랫동안 머물렀던 건 아니야, 고작 1년 정도지. 하지만 내가 본 도시 중에 가장 아름다운 곳이라는 건 확신할 수 있어."
+         }
+        },
+        {
+         "key": "dlg_e5m1_4_013",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I can't stand the thought of this peachy sanctuary getting attacked... Endmin, we gotta hurry.",
+          "zh-TW": "我不想看見那片桃花源被敵人荼毒……我們得趕快了，管理員。",
+          "zh-CN": "我不想看见那片桃花源被敌人荼毒……我们可得赶紧了，管理员。",
+          "ja": "桃源郷みたいな……だから、好き勝手させるわけにいかないよ。急ごう、管理人！",
+          "ko": "이런 아름다운 낙원이 적들에게 짓밟히는 모습은 보고 싶지 않아... 서두르자, 관리자."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e5m1_4_1_001",
+           "text": {
+            "en": "What is a \"Blight Tide\"?",
+            "zh-TW": "「侵蝕潮」是什麼？",
+            "zh-CN": "“侵蚀潮”是什么？",
+            "ja": "「侵蝕潮」って何？",
+            "ko": "'침식 조류'가 뭐야?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e5m1_4_002",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "It's a form of Blight. Wuling is built next to lakes and rivers. So, the local Blight tends to be associated with water, and will look a little different from the Blight we see in Valley IV.",
+              "zh-TW": "是一種侵蝕現象。武陵傍水而生，那裡的侵蝕形態也和水高度相關。這和我們在四號谷地遭遇的侵蝕現象不太一樣。",
+              "zh-CN": "是一种侵蚀现象。武陵傍水而生，那里的侵蚀形态也和水高度相关。这和我们在四号谷地遭遇的侵蚀现象不太一样。",
+              "ja": "武陵の侵蝕、四号谷地のとちょっと違っててさ。水に囲まれたとこだから、侵蝕も全体的になんか水に関係してるっていうか……",
+              "ko": "일종의 침식 현상이야. 무릉에는 물이 많다 보니, 침식의 형태도 물이랑 깊은 관련이 있거든. 4번 협곡에서 봤던 침식 현상이랑은 조금 다를 거야."
+             }
+            },
+            {
+             "key": "dlg_e5m1_4_005",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "And since Wuling is close to rivers, the regular tides also intensify Blight activity in the city. But it's no big deal to the locals. They're used to it.",
+              "zh-TW": "加上比鄰江河，週期性的潮水也會加劇武陵的侵蝕活躍程度。不過當地人早就習以為常，不算是一件大事。",
+              "zh-CN": "加之毗邻江河，周期性的潮水也会加剧武陵的侵蚀活跃程度。不过当地人早就习以为常，不算是一件大事。",
+              "ja": "潮の満ち引きに合わせて、侵蝕が活発になったりするんだよね。でも、地元の人たちは慣れてるって感じで、あんまり気にしてないっぽかったけど……",
+              "ko": "무릉성 옆에는 강물이 흐르기 때문에 주기적으로 밀물과 썰물이 발생해. 그리고 이런 현상은 침식 활동을 더 심하게 만들기도 하지. 다행인 건, 무릉의 주민들은 이미 이런 현상에 익숙해서 크게 신경 쓰지 않는다는 거야."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e5m1_4_1_002",
+           "text": {
+            "en": "What type of person is Zhuang Fangyi?",
+            "zh-TW": "莊方宜是一個什麼樣的人？",
+            "zh-CN": "庄方宜是一个什么样的人？",
+            "ja": "ゾアン・ファンイはどんな人なの？",
+            "ko": "장 선생님은 어떤 사람이야?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e5m1_4_006",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "I saw her from afar a couple of times when I was assigned to Wuling for my training...",
+              "zh-TW": "以前在武陵駐紮訓練的時候，我遠遠地看過她幾次……",
+              "zh-CN": "以前在武陵驻扎训练的时候，我远远地见过她几回……",
+              "ja": "武陵で訓練してたとき、遠くから見たことあったけど……",
+              "ko": "음... 무릉에서 훈련할 때, 멀리서 몇 번 본 적이 있긴 한데..."
+             }
+            },
+            {
+             "key": "dlg_e5m1_4_007",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "The only thing I know about her is that she's the youngest Viceroy in charge of an HAS developmental district.",
+              "zh-TW": "只知道，她是宏科院最年輕的發展區管代。",
+              "zh-CN": "只知道，她是宏科院最年轻的发展区管代。",
+              "ja": "知ってるのは、「宏科院で一番若い発展区の代理」ってことくらいかなあ。",
+              "ko": "내가 아는 건 그분이 홍산 과학원에서 가장 젊은 발전 구역 책임자라는 것뿐이야."
+             }
+            },
+            {
+             "key": "dlg_e5m1_4_008",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "As for other things... They're mostly gossip and hearsay.",
+              "zh-TW": "至於其他的嘛……都是些坊間傳聞。",
+              "zh-CN": "至于其他的嘛……都是些坊间传闻。",
+              "ja": "あとはちょっと、噂話……",
+              "ko": "그것 말고도 알고 있는 게 있긴 한데, 그냥 소문에 불과해서..."
+             }
+            },
+            {
+             "key": "dlg_e5m1_4_009",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "People say she never sleeps. If she gets angry, the skies will darken with booming thunderclouds. Some even claim that she's a secret chief leading the Tianshi Bureau of Great Yan...",
+              "zh-TW": "比如，說她從不睡覺，一生氣天上就會打雷，還有說她其實是大炎天師府的隱藏魁首什麼的……",
+              "zh-CN": "比如，说她从不睡觉，一生气天上就会打雷，还有说她其实是大炎天师府的隐藏魁首什么的……",
+              "ja": "なんか、寝なくても平気とか、怒ると雷になっちゃうとか……実は炎国天師府、裏で牛耳ってるとか……！",
+              "ko": "예를 들면, 잠을 안 잔다느니, 화를 내면 하늘에서 천둥이 친다느니, 심지어는 염국 천사부의 숨겨진 실세라는 얘기도 있어..."
+             }
+            },
+            {
+             "key": "dlg_e5m1_4_015",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Her students really worship her. That's why the stories keep getting crazier.",
+              "zh-TW": "學生們都很崇拜她，所以也越傳越玄了。",
+              "zh-CN": "学生们都很崇拜她，所以也越传越玄乎了。",
+              "ja": "憧れてる人多かったし、どんどん盛られちゃったのかも。",
+              "ko": "장 선생님을 우러러보는 학생들이 많거든. 그만큼 소문이 점점 더 크게 부풀려지는 거지."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e5m1_4_1_003",
+           "text": {
+            "en": "I hardly heard you talk about Wuling.",
+            "zh-TW": "不常聽你說起在武陵時的事。",
+            "zh-CN": "不常听你说起在武陵时的事。",
+            "ja": "武陵にいた頃の話はあまりしないんだね。",
+            "ko": "그러고 보니, 네가 무릉에 있었던 얘긴 거의 못 들어봤네."
+           },
+           "lines": [
+            {
+             "key": "dlg_e5m1_4_010",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "I, uh... I was only there for around a year! I've actually been an Endfielder for longer than that!",
+              "zh-TW": "我……畢竟只在那裡待過一年多，還沒有我在終末地的時間長嘛！",
+              "zh-CN": "我……毕竟只在那里待过一年多，还没有我在终末地的时间长嘛！",
+              "ja": "うーん……なんていうかさ。1年しかいなかったし、エンドフィールドに来てからのが長いし……",
+              "ko": "뭐... 사실 무릉에 1년 정도밖에 안 있었으니까. 엔드필드에서 보낸 시간보다도 짧은걸!"
+             }
+            },
+            {
+             "key": "dlg_e5m1_4_011",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "And it was a while ago. There's really nothing much to say.",
+              "zh-TW": "都是一些過去的事了，其實也沒什麼好說的。",
+              "zh-CN": "都是些过去的事了，其实也没什么好说的。",
+              "ja": "だいぶ昔だから……そんな話すこともないんだよね。",
+              "ko": "다 지난 일이야, 딱히 할 말도 없고."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e5m1_4_1_004",
+           "text": {
+            "en": "I've got nothing to ask.",
+            "zh-TW": "我沒什麼要問的。",
+            "zh-CN": "我没什么要问的。",
+            "ja": "聞きたいことはもうないかな。",
+            "ko": "더 궁금한 건 없어."
+           },
+           "lines": [
+            {
+             "key": "dlg_e5m1_4_016",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Let's not dally, then. Time to move out.",
+              "zh-TW": "事不宜遲，我們這就出發吧。",
+              "zh-CN": "事不宜迟，我们这就出发吧。",
+              "ja": "じゃあ、早く行こう！",
+              "ko": "더 늦기 전에 바로 출발하자!"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m1_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Prepare to go to Wuling City",
+     "zh-TW": "準備前往武陵城",
+     "zh-CN": "准备前往武陵城",
+     "ja": "武陵城に向かう",
+     "ko": "무릉성으로 출발할 준비하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Progress down the trail",
+     "zh-TW": "沿著小路前進",
+     "zh-CN": "沿着小路前进",
+     "ja": "道に沿って進む",
+     "ko": "작은 길을 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Ardashir",
+     "zh-TW": "與阿達希爾交談",
+     "zh-CN": "与阿达希尔交谈",
+     "ja": "アルダシルと話す",
+     "ko": "아다시르와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#8",
+    "e5m1_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Wait for Ardashir to board the raft",
+     "zh-TW": "等待阿達希爾登上竹筏",
+     "zh-CN": "等待阿达希尔登上竹筏",
+     "ja": "アルダシルがいかだに乗るのを待つ",
+     "ko": "아다시르가 뗏목에 탑승할 때까지 기다리기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Pass through the grove and keep going",
+     "zh-TW": "穿過竹林，繼續前行",
+     "zh-CN": "穿过竹林，继续前行",
+     "ja": "竹林を通って先へ進む",
+     "ko": "대나무 숲을 지나, 계속 앞으로 가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m1_8d5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m1_8d5_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Ardashir... He hasn't gone far.",
+          "zh-TW": "阿達希爾……果然還沒走遠。",
+          "zh-CN": "阿达希尔……果然还没走远。",
+          "ja": "アルダシルさん……やはり、まだ近くにいたみたいですね。",
+          "ko": "아다시르 씨야... 역시 멀리는 못 가셨던 것 같네."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m1_q#44"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Ardashir",
+     "zh-TW": "與阿達希爾交談",
+     "zh-CN": "与阿达希尔交谈",
+     "ja": "アルダシルと話す",
+     "ko": "아다시르와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e5m1_9",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e5m1_9_004",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "Ah! My prayers have been answered... I knew you would eventually catch up to me.",
+          "zh-TW": "啊！謝天謝地……我就知道你們會追上來的。",
+          "zh-CN": "啊！谢天谢地……我就知道你们会追上来的。",
+          "ja": "ああ、助かった。きっと、追いついてくれると思っていたんだ。",
+          "ko": "오! 왔어? 너희랑 다시 만나게 될 거라고 생각했는데."
+         }
+        },
+        {
+         "key": "dlg_e5m1_9_001",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "Once again I find myself in a similar scene as before. I seem to be lost...",
+          "zh-TW": "這裡的景色跟剛才完全一樣，我好像迷路了……",
+          "zh-CN": "这里的景色跟刚才完全一样，我似乎迷路了……",
+          "ja": "どれだけ進んでも、ずっと景色が変わらない……どうやら、道に迷ってしまったみたいだね。",
+          "ko": "계속 똑같은 풍경이 반복되고 있어. 아무래도 길을 잃은 것 같아."
+         }
+        },
+        {
+         "key": "dlg_e5m1_9_005",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "Perhaps I was not seeing things. The bamboo trees can actually move... Is it some kind of Arts?",
+          "zh-TW": "難道我沒有看錯，竹子真的會動……？這是某種法術嗎？",
+          "zh-CN": "难道我没有看错，竹子真的会动……？这是某种法术吗？",
+          "ja": "見間違いじゃなかった……竹が動くなんてね。これもアーツなのかな……？",
+          "ko": "내가 잘못 본 게 아니라면, 분명 대나무가 움직인 것 같은데... 아츠의 일종인가?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e5m1_9_1_001",
+           "text": {
+            "en": "Sure. Tag along.",
+            "zh-TW": "一起走吧。",
+            "zh-CN": "一起走吧。",
+            "ja": "一緒に行こうか。",
+            "ko": "같이 가시죠."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e5m1_9_1_002",
+           "text": {
+            "en": "Well, we can't just leave you in the grove alone...",
+            "zh-TW": "也不能丟下你不管……",
+            "zh-CN": "也不能丢下你不管……",
+            "ja": "君を置いていくわけには……",
+            "ko": "모른 척 버리고 갈 수도 없겠네요..."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e5m1_9_002",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "And it gladdens me so. I knew you would not abandon me.",
+          "zh-TW": "太好了，我知道你不會拋下我的。",
+          "zh-CN": "太好了，我知道你不会抛下我的。",
+          "ja": "よかった。君なら、僕を見捨てたりしないって思っていたよ。",
+          "ko": "고마워, 너희가 날 도와줄 줄 알았어."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m1_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Walk through the grove with Ardashir",
+     "zh-TW": "與阿達希爾一起穿過竹林",
+     "zh-CN": "与阿达希尔一同穿过竹林",
+     "ja": "アルダシルと一緒に竹林を抜ける",
+     "ko": "아다시르와 함께 대나무 숲을 지나가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#46"
+   ],
+   "objectives": [
+    {
+     "en": "Search for a way out of the grove",
+     "zh-TW": "在竹林中尋找可通的路",
+     "zh-CN": "在竹林中寻找通路",
+     "ja": "竹林で道を探す",
+     "ko": "대나무 숲에서 길을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#53"
+   ],
+   "objectives": [
+    {
+     "en": "Touch the guiding lights left by the Tianshi",
+     "zh-TW": "觸碰天師留下的引導燈",
+     "zh-CN": "触碰天师留下的引导灯",
+     "ja": "天師が残した案内灯に触れる",
+     "ko": "천사가 남긴 유도등을 만지기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m1_33",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m1_33_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "It worked!",
+          "zh-TW": "成功了！",
+          "zh-CN": "成功了！",
+          "ja": "やったね！",
+          "ko": "열렸어!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m1_q#54"
+   ],
+   "objectives": [
+    {
+     "en": "Search for a way out of the grove",
+     "zh-TW": "在竹林中尋找可通的路",
+     "zh-CN": "在竹林中寻找通路",
+     "ja": "竹林で道を探す",
+     "ko": "대나무 숲에서 길을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Touch the mechanism next to the statue",
+     "zh-TW": "觸碰雕像旁的機關",
+     "zh-CN": "触碰雕像旁的机关",
+     "ja": "石像のそばにある仕掛けに触れる",
+     "ko": "조각상 옆에 있는 장치를 만지기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m1_37",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m1_37_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Wait. There are words carved on the statue.",
+          "zh-TW": "等等，雕像上還刻著字？",
+          "zh-CN": "等等，雕像上还刻着字？",
+          "ja": "ん……？　待って、なんか書いてある。",
+          "ko": "잠깐만, 여기 조각상에 글이 적혀 있는데?"
+         }
+        },
+        {
+         "key": "radio_e5m1_37_005",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "\"Return here to illuminate the path. For emergencies, switch on the guiding lights or call the emergency hotline of the Wuling Scientific Developmental District\"...",
+          "zh-TW": "「復歸於此，前路自明。如遇危險請點亮引導燈，或聯絡武陵科學發展區緊急救助熱線」？",
+          "zh-CN": "“复归于此，前路自明。如遇危险请点亮引导灯，或联系武陵科学发展区紧急救助热线”？",
+          "ja": "「ここに戻れば、道は自ずと開かれん――危険を感じた際には案内灯をつけるか、武陵科学発展区緊急ホットラインまで」……？",
+          "ko": "'이곳으로 돌아오면 길은 스스로 그 모습을 드러낼 것입니다. 만약 위험한 상황이라면 유도등을 밝히거나 무릉 과학 발전 구역 긴급 구조 번호로 연락해 주시기를 바랍니다.'"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m1_q#19",
+    "e5m1_q#49"
+   ],
+   "objectives": [
+    {
+     "en": "Search for a way out of the grove",
+     "zh-TW": "在竹林中尋找可通的路",
+     "zh-CN": "在竹林中寻找通路",
+     "ja": "竹林で道を探す",
+     "ko": "대나무 숲에서 길을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#50"
+   ],
+   "objectives": [
+    {
+     "en": "Use the guiding lights to try and leave the grove",
+     "zh-TW": "使用引導燈設法離開竹林",
+     "zh-CN": "使用引导灯设法离开竹林",
+     "ja": "案内灯を使って竹林を抜ける",
+     "ko": "유도등을 사용해 대나무 숲을 떠나기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m1_26",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m1_26_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "The way is now open.",
+          "zh-TW": "道路打開了——",
+          "zh-CN": "道路打开了——",
+          "ja": "これで通れるね！",
+          "ko": "길이 열렸어!"
+         }
+        },
+        {
+         "key": "radio_e5m1_26_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Um, I'm not feeling super positive about this. Are we taking the right path?",
+          "zh-TW": "——唉，但已經開心不起來了啊，這條路對不對啊？",
+          "zh-CN": "——唉，但已经开心不起来了呀，这条路对不对啊？",
+          "ja": "ふー……なんか、素直に喜べないなあ。この道、合ってるのかな。",
+          "ko": "휴... 근데 이제 기뻐할 힘도 안 나네. 진짜 이 길이 맞긴 하겠지?"
+         }
+        },
+        {
+         "key": "radio_e5m1_26_003",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "Have you found the way?",
+          "zh-TW": "你們找到路了嗎？",
+          "zh-CN": "你们找到路了吗？",
+          "ja": "そっちはどうかな、道は見つかった？",
+          "ko": "길을 찾은 거야?"
+         }
+        },
+        {
+         "key": "radio_e5m1_26_006",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I think we have! Let's figure out how to meet up!",
+          "zh-TW": "算是！先想辦法會合吧！",
+          "zh-CN": "算是！先想办法会合吧！",
+          "ja": "うーん、多分！　どうやって合流する？",
+          "ko": "그런 것 같아요! 일단 합류할 방법부터 찾아보죠!"
+         }
+        },
+        {
+         "key": "radio_e5m1_26_005",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "Good. Then I shall need you to seek me out by following my voice.",
+          "zh-TW": "那麻煩各位循著聲音來找我了。",
+          "zh-CN": "那麻烦各位循着声音来找我了。",
+          "ja": "そうだね……僕の声がする方に来られるかな。",
+          "ko": "그럼 내 소리를 따라와."
+         }
+        },
+        {
+         "key": "radio_e5m1_26_007",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "But be careful out here. I have picked up other voices, and they sound rather bestial in nature...",
+          "zh-TW": "但務必小心，我還聽到些其他聲音，或許是野獸……",
+          "zh-CN": "但务必小心，我还听到些其他声音，或许是野兽……",
+          "ja": "ところで、さっきから変な音が聞こえるんだ……野獣かもしれない。気を付けてね。",
+          "ko": "조심하고, 좀 이상한 소리가 들렸거든. 야수일지도 몰라."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m1_29",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m1_29_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "There! Those must be the \"guiding lights\" mentioned by the statue.",
+          "zh-TW": "這裡！這些應該就是雕像處提到的「引導燈」。",
+          "zh-CN": "这里！这些应该就是雕像处提到的“引导灯”。",
+          "ja": "あ、これ……「案内灯」ってやつかな。",
+          "ko": "여기야! 이게 그 조각상에 적혀 있던 '유도등'인 것 같아."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m1_q#51"
+   ],
+   "objectives": [
+    {
+     "en": "Search for a way out of the grove",
+     "zh-TW": "在竹林中尋找可通的路",
+     "zh-CN": "在竹林中寻找通路",
+     "ja": "竹林で道を探す",
+     "ko": "대나무 숲에서 길을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#52",
+    "e5m1_q#47"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the quillbeasts",
+     "zh-TW": "擊敗球刺獸",
+     "zh-CN": "击败球刺兽",
+     "ja": "球刺獣を倒す",
+     "ko": "프릭비스트를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m1_q#48",
+    "e5m2d5_q#adaxier"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Ardashir",
+     "zh-TW": "與阿達希爾交談",
+     "zh-CN": "与阿达希尔交谈",
+     "ja": "アルダシルと話す",
+     "ko": "아다시르와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Progress down the trail",
+     "zh-TW": "沿著小路前進",
+     "zh-CN": "沿着小路前进",
+     "ja": "道に沿って進む",
+     "ko": "작은 길을 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#2",
+    "e5m2d5_q#3",
+    "e5m2d5_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the attacking Aggeloi",
+     "zh-TW": "擊敗襲來的天使",
+     "zh-CN": "击败袭来的天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "몰려온 아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Chen Qianyu",
+     "zh-TW": "與陳千語商議",
+     "zh-CN": "与陈千语商议",
+     "ja": "チェン・センユーと相談する",
+     "ko": "진천우와 상의하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Tangtang",
+     "zh-TW": "與湯湯交談",
+     "zh-CN": "与汤汤交谈",
+     "ja": "タンタンと話す",
+     "ko": "탕탕과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Clean out the Aggeloi in the way",
+     "zh-TW": "清理攔路的天使",
+     "zh-CN": "清理拦路的天使",
+     "ja": "道を塞ぐアンゲロスを倒す",
+     "ko": "길을 막고 있는 아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Find Perlica",
+     "zh-TW": "尋找佩麗卡",
+     "zh-CN": "寻找佩丽卡",
+     "ja": "ペリカを探す",
+     "ko": "펠리카를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Find where the argument is coming from",
+     "zh-TW": "探尋爭吵聲的源頭",
+     "zh-CN": "探寻争吵声的源头",
+     "ja": "言い争う声がする方に向かう",
+     "ko": "소란의 시작점을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#10",
+    "e5m2d5_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Discuss the next step with Perlica",
+     "zh-TW": "與佩麗卡商議下一步對策",
+     "zh-CN": "与佩丽卡商议下一步对策",
+     "ja": "ペリカと次の動きを相談する",
+     "ko": "펠리카와 다음 계획을 상의하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Tangtang",
+     "zh-TW": "與湯湯交談",
+     "zh-CN": "与汤汤交谈",
+     "ja": "タンタンと話す",
+     "ko": "탕탕과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2d5_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Listen in to Tangtang and Ruan Yi's conversation",
+     "zh-TW": "旁聽湯湯與阮一的交談",
+     "zh-CN": "旁听汤汤与阮一的交谈",
+     "ja": "タンタンとルアン・イーの会話を聞く",
+     "ko": "탕탕과 원일의 대화를 엿듣기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e5m1_11",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m1_11_001",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "We finally meet again.",
+        "zh-TW": "終於又見面了。",
+        "zh-CN": "终于又见面了。",
+        "ja": "やっと会えたね。",
+        "ko": "드디어 만났네."
+       }
+      },
+      {
+       "key": "dlg_e5m1_11_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You look totally unfazed by this entire thing... How did you find your way out?",
+        "zh-TW": "你倒是游刃有餘的樣子……怎麼找到路的？",
+        "zh-CN": "你倒是游刃有余的样子……怎么找到路的？",
+        "ja": "なんか余裕って感じだけど……道、どうやって見つけたの？",
+        "ko": "되게 여유로워 보이시네요... 길은 어떻게 찾으신 거예요?"
+       }
+      },
+      {
+       "key": "dlg_e5m1_11_003",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "I believe fortune was on my side. After our separation, the path I was on remained unchanged.",
+        "zh-TW": "運氣罷了。我們分開之後，道路就從未變化過。",
+        "zh-CN": "运气罢了。我们分开之后，道路就从未变化过。",
+        "ja": "たまたまだよ。ずっと真っ直ぐ歩いてきただけ。",
+        "ko": "운이 좋았어. 따로 떨어진 뒤로 길이 변하지 않았거든."
+       }
+      },
+      {
+       "key": "dlg_e5m1_11_004",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "This has proven to be quite an enlightening experience so far...",
+        "zh-TW": "這還真是新奇的體驗……",
+        "zh-CN": "这还真是新奇的体验……",
+        "ja": "随分、新鮮な体験をさせてもらえたよ……",
+        "ko": "정말 신기한 경험이었어..."
+       }
+      },
+      {
+       "key": "dlg_e5m1_11_005",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "It succeeded in startling me at the beginning. But now that I look back at it, my brief jaunt through this bamboo grove actually feels rather intriguing.",
+        "zh-TW": "雖然剛開始嚇了一跳，但現在回過頭再看，總覺得這片竹林別有韻味。",
+        "zh-CN": "虽然刚开始吓了一跳，但现在回过头再看，总觉得这片竹林别有韵味。",
+        "ja": "最初は驚いたけどね。でも、今思い返してみると……なかなか風情があったと思わない？",
+        "ko": "처음에는 좀 놀랐지만, 지나고 보니까 이 대나무 숲 나름의 운치가 있더라고."
+       }
+      },
+      {
+       "key": "dlg_e5m1_11_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You sure live a life of leisure.",
+        "zh-TW": "你還真是有閒情。",
+        "zh-CN": "你还真是有闲情。",
+        "ja": "ほー……やっぱり余裕だね？",
+        "ko": "진짜 여유가 넘치시네요."
+       }
+      },
+      {
+       "key": "dlg_e5m1_11_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's continue our discussion outside.",
+        "zh-TW": "先出去再說吧。",
+        "zh-CN": "先出去再说吧。",
+        "ja": "話はまず、ここを出てからにしましょう。",
+        "ko": "일단 나가서 얘기하죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e5m1_12",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m1_12_001",
+       "text": {
+        "en": "You just bid farewell to Ardashir at this place.",
+        "zh-TW": "你剛剛在這裡與阿達希爾分別。",
+        "zh-CN": "你刚刚在这里与阿达希尔分别。",
+        "ja": "さっきここでアルダシルと別れたばかりだ。",
+        "ko": "관리자는 이곳에서 아다시르와 헤어진다."
+       }
+      },
+      {
+       "key": "dlg_e5m1_12_002",
+       "text": {
+        "en": "But he was gone in an instant. Where did he go? And how did he leave the place?",
+        "zh-TW": "但轉眼間，他去哪裡了？又是怎麼離開的？",
+        "zh-CN": "可转眼的工夫，他去哪儿了？又是怎么离开的？",
+        "ja": "でも、ほんの一瞬目を離しただけで、姿が見えなくなった。どこに行ったんだろう。それに、どうやって……",
+        "ko": "찰나의 순간, 아다시르는 흔적도 없이 사라진다. 어디로, 또 어떻게 간 걸까?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The raft is over there...! Wait. Who's that?",
+        "zh-TW": "竹筏就在那邊！……欸，還有其他人？",
+        "zh-CN": "竹筏就在那边！……欸，还有其他人？",
+        "ja": "いかだ、あった！……ん？　誰かいるね。",
+        "ko": "저기 뗏목이야! 어, 누군가 있는데?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_3_001",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "I have secured a good footing. You may activate the vessel.",
+        "zh-TW": "我已經站穩了，啟動吧。",
+        "zh-CN": "我已经站稳了，启动吧。",
+        "ja": "うん、準備ができたね。動かせそうだ。",
+        "ko": "난 준비됐어, 작동시켜도 돼."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_4_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Psst. Perlica, the name Ardashir...",
+        "zh-TW": "欸，佩麗卡，「阿達希爾」這個名字……",
+        "zh-CN": "欸，佩丽卡，“阿达希尔”这个名字……",
+        "ja": "あのさ、ペリカ……「アルダシル」って名前だけど……",
+        "ko": "저기... 펠리카, '아다시르'라는 이름 말인데..."
+       }
+      },
+      {
+       "key": "radio_e5m1_4_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It's an ancient Sargonian name. It is not commonly seen amongst the people of Talos-II.",
+        "zh-TW": "是個古薩爾貢人名。對於塔衛二的人來說，並不常見。",
+        "zh-CN": "是个古萨尔贡人名。对于塔卫二的人来说，并不常见。",
+        "ja": "古代サルゴンに由来していて……タロⅡではあまり聞き馴染みがない名前ね。",
+        "ko": "옛 사르곤식 이름이야. 탈로스 II에서는 흔치 않지."
+       }
+      },
+      {
+       "key": "radio_e5m1_4_003",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Sargonian...? Now that's a truly historical name.",
+        "zh-TW": "薩爾貢啊……可真是個遙遠的名字。",
+        "zh-CN": "萨尔贡啊……可真是个遥远的名字。",
+        "ja": "サルゴンか……なんだか、随分遠い時代の響きに思えるよ。",
+        "ko": "사르곤이라... 참 오랜만에 듣는 이름이네."
+       }
+      },
+      {
+       "key": "radio_e5m1_4_004",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "These emeraldine landscapes look far more appealing, in comparison to the windswept lands of ochre dust.",
+        "zh-TW": "可比起漫天的黃沙，眼前翠綠的景色，才更討人喜歡。",
+        "zh-CN": "可比起漫天的黄沙，眼前翠绿的景色，才更讨人喜欢。",
+        "ja": "……空を覆う黄砂なんかより、今目の前に広がる一面の緑のほうが、ずっと魅力的だと思うけどね。",
+        "ko": "끝없이 펼쳐진 사막보다, 이 눈앞에 펼쳐진 푸른 풍경이 훨씬 더 마음에 드는걸?"
+       }
+      },
+      {
+       "key": "radio_e5m1_4_005",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "No matter how the Blight poisons this land, life perseveres, grows, and reclaims...",
+        "zh-TW": "無論侵蝕如何毒害大地，生命總會蓬勃生長……",
+        "zh-CN": "无论侵蚀如何毒害大地，生命总会蓬勃生长……",
+        "ja": "侵蝕が大地を毒そうとも、生命は力強く芽吹くもの……",
+        "ko": "대지가 침식에 물든다 해도, 생명은 언제나 힘차게 피어오르는 법..."
+       }
+      },
+      {
+       "key": "radio_e5m1_4_006",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "...A flowery fragrance rides with the breeze. Is it not pleasing?",
+        "zh-TW": "……風捎來了花香，你們聞到了嗎？",
+        "zh-CN": "……风捎来了花香，你们闻到了吗？",
+        "ja": "……風に乗って、花の香りが届いたみたいだ。気づいたかな？",
+        "ko": "음... 바람이 꽃향기를 싣고 오네, 다들 느껴져?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e5m1_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_8_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We've arrived! Endmin! Watch your step.",
+        "zh-TW": "到了！管理員，小心腳下。",
+        "zh-CN": "到了！管理员，小心脚下。",
+        "ja": "ついたー！　管理人、足元気をつけてね。",
+        "ko": "다 왔다! 관리자, 발밑 조심해."
+       }
+      },
+      {
+       "key": "radio_e5m1_8_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We'll reach Wuling City once we pass through this grove.",
+        "zh-TW": "穿過這片竹林，前面就是武陵城了。",
+        "zh-CN": "穿过这片竹林，前面就是武陵城了。",
+        "ja": "この竹林抜けたら、武陵城まであとちょっとだよ！",
+        "ko": "이 대나무 숲만 지나면 바로 무릉성이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_8d2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_8d2_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "These bamboo trees ... can move.",
+        "zh-TW": "這些竹子……在動？",
+        "zh-CN": "这些竹子……在动？",
+        "ja": "竹が……動いた……？",
+        "ko": "대나무가... 움직이는 것 같은데?"
+       }
+      },
+      {
+       "key": "radio_e5m1_8d2_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ah! They're grovenymphs! Bamboo bugs! Aww, this will be tough. I forgot about the secrets of navigating through this...",
+        "zh-TW": "啊！是竹林蟲！這就有點難搞了，我記不住找路的訣竅……",
+        "zh-CN": "啊！是竹林虫！这就有点难办了，我记不住找路的诀窍……",
+        "ja": "あ……竹林虫！　困ったなあ。どうやって道、見つけるんだっけ……",
+        "ko": "이런...! 죽림충이야! 큰일인데... 이런 상황에서 길을 찾는 방법이 있긴 한데, 이미 잊어버린 지 오래라서..."
+       }
+      },
+      {
+       "key": "radio_e5m1_8d2_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Grovenymphs? Does that mean these bamboo trees are just...",
+        "zh-TW": "竹、竹林蟲？難道這些竹子全都是……",
+        "zh-CN": "竹、竹林虫？难道这些竹子全都是……",
+        "ja": "ち、竹林虫……？　もしかして、この竹は全部……",
+        "ko": "죽, 죽림충이라고? 설마 여기 있는 모든 대나무가..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_9_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "These grovenymphs... Is there any rule that dictates their movement?",
+        "zh-TW": "這些竹林蟲的運動……有什麼規律嗎？",
+        "zh-CN": "这些竹林虫的运动……有什么规律吗？",
+        "ja": "この「竹林虫」の動きだけれど……パターンがありそうね。",
+        "ko": "이 죽림충들... 움직임에 무슨 규칙이라도 있는 건가?"
+       }
+      },
+      {
+       "key": "radio_e5m1_9_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Of course! Those Tianshi totally researched that but ... I ... uh ... can't remember the details...",
+        "zh-TW": "當然啦！天師們研究過，只不過，我實在是記不住那些東西……",
+        "zh-CN": "当然啦！天师们研究过，只不过，我实在记不住那些东西……",
+        "ja": "うん。天師が研究してたやつ……でもあたし……全然覚えれなくってさ……",
+        "ko": "있어! 전에 천사들이 모여서 연구한 적이 있거든. 음, 그게 뭐였는지 기억은 잘 안 나지만 말이야, 헤헤..."
+       }
+      },
+      {
+       "key": "radio_e5m1_9_004",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Hehe. Fortunately, these creatures are not aggressive...",
+        "zh-TW": "呵呵，好在牠們沒有什麼攻擊性……",
+        "zh-CN": "呵呵，好在它们没有什么攻击性……",
+        "ja": "どうやら攻撃しようという気は無いみたいだし……",
+        "ko": "하하, 재밌네. 공격성은 없어 보여서 다행이야."
+       }
+      },
+      {
+       "key": "radio_e5m1_9_005",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Perhaps we can solve this mystery on our own.",
+        "zh-TW": "也許可以靠我們自己解開這個謎。",
+        "zh-CN": "也许可以靠我们自己解开这个谜。",
+        "ja": "僕たちだけでも、謎が解けるかもしれないね。",
+        "ko": "우리가 힘을 합치면 이 수수께끼를 풀 수 있을지도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_10_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "You seem to be enjoying yourself, Ardashir.",
+        "zh-TW": "你好像樂在其中。",
+        "zh-CN": "你似乎乐在其中。",
+        "ja": "アルダシルさんは……楽しそうですね。",
+        "ko": "즐거워 보이시네요."
+       }
+      },
+      {
+       "key": "radio_e5m1_10_002",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "I am. My journey has taken me to numerous places, but Talos-II never ceases to amaze me.",
+        "zh-TW": "是啊，哪怕我已經走過很多地方，塔衛二還是持續給人帶來驚喜。",
+        "zh-CN": "是啊，哪怕我已经走过很多地方，塔卫二还是持续给人带来惊喜。",
+        "ja": "うん。いろんなところを旅してきたけど……タロⅡは新鮮な驚きに満ちた場所だ。",
+        "ko": "하하, 수많은 곳을 다녀봤지만... 탈로스 II는 매번 색다른 놀라움을 주거든."
+       }
+      },
+      {
+       "key": "radio_e5m1_10_003",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "And what about you? You bear the logo of ... \"Endfield\". What is it that you do?",
+        "zh-TW": "你們呢？你身上的標誌……「終末地」是做什麼的？",
+        "zh-CN": "你们呢？你身上的标志……“终末地”是做什么的？",
+        "ja": "ところで、君たちは……そのマーク、「エンドフィールド」って……何をするところ？",
+        "ko": "안 그래? 음, 그러고 보니 그 옷에 있는 표시... '엔드필드'는 뭐 하는 곳이야?"
+       }
+      },
+      {
+       "key": "radio_e5m1_10_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We are Endfield Industries. We strive for the growth and prosperity of the Civilization Band.",
+        "zh-TW": "……終末地工業，致力於文明環帶的建設和復興。",
+        "zh-CN": "……终末地工业，致力于文明环带的建设和复兴。",
+        "ja": "……私たちはエンドフィールド工業。文明地帯の建設と復興を目的としています。",
+        "ko": "...저희 엔드필드 공업은 문명 밴드의 건설과 부흥을 위해 노력하고 있어요."
+       }
+      },
+      {
+       "key": "radio_e5m1_10_007",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "So, are you visiting Wuling for official business?",
+        "zh-TW": "那各位去武陵，是有公務在身？",
+        "zh-CN": "那各位去武陵，是有公务在身？",
+        "ja": "それなら、武陵には仕事で行くんだね？",
+        "ko": "오, 그럼 무릉은 공무를 수행하러 가는 건가?"
+       }
+      },
+      {
+       "key": "radio_e5m1_10_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Our visit might be considered as that.",
+        "zh-TW": "算是吧。",
+        "zh-CN": "算是吧。",
+        "ja": "ええ、そうです。",
+        "ko": "그런 셈이죠."
+       }
+      },
+      {
+       "key": "radio_e5m1_10_005",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "You have a most admirable pursuit.",
+        "zh-TW": "真是了不起。",
+        "zh-CN": "真是了不起。",
+        "ja": "とても立派な仕事をしているんだね。",
+        "ko": "멋지네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_10d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_10d5_001",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "...The wind ... is changing.",
+        "zh-TW": "……風向變了。",
+        "zh-CN": "……风向变了。",
+        "ja": "……風向きが変わった。",
+        "ko": "...바람이 변했어."
+       }
+      },
+      {
+       "key": "radio_e5m1_10d5_002",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "The climate here changes on a whim... It is vastly different compared to the north.",
+        "zh-TW": "這裡的天氣變化無常……和北方很不一樣。",
+        "zh-CN": "这里的天气变化无常……和北方很不一样。",
+        "ja": "ここの天気は気まぐれで……北方とは随分違う。",
+        "ko": "여기 날씨는 참 변덕스러워... 북쪽이랑은 전혀 달라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_10d6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_10d6_002",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "I have met diverse individuals during my travels. People lack things, far more than they realize.",
+        "zh-TW": "我在旅行中見過各式各樣的人，人們缺乏的，比他們意識到的還要多。",
+        "zh-CN": "我在旅行中见过各式各样的人，人们缺乏的，比他们意识到的还要多。",
+        "ja": "旅の中で、本当にいろんな人と出会った……人というのは、自分に欠けているものの大きさに、案外気付かず生きているものなんだよ。",
+        "ko": "난 지금까지 참 많은 사람을 만났어, 하지만 대부분은 자기한테 부족한 게 뭔지를 잘 모르는 사람들이었지."
+       }
+      },
+      {
+       "key": "radio_e5m1_10d6_003",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "If you actually helped so many people, can I assume that some of them are treating you as \"heroes?\"",
+        "zh-TW": "如果你們真的幫助過很多人，是不是有人把你們當作「英雄」？",
+        "zh-CN": "如果你们真的帮助过很多人，是不是有人把你们当作“英雄”？",
+        "ja": "もし、君たちがたくさんの人を救ってきたなら……「英雄」と呼ばれることもあったんだろうね。",
+        "ko": "너희가 많은 사람을 도와줬다면... 누군가에게 너희는 '영웅' 같은 존재로 기억되겠네?"
+       }
+      },
+      {
+       "key": "radio_e5m1_10d6_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Not quite, to be honest.",
+        "zh-TW": "那倒是也不至於啦。",
+        "zh-CN": "那倒也不至于啦。",
+        "ja": "うーん、そこまではさすがに……",
+        "ko": "그 정도로 대단하진 않아요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_10d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_10d7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hey, why are you stopping here?",
+        "zh-TW": "咦，小哥，你怎麼停下來了？",
+        "zh-CN": "咦，小哥，你怎么停下来了？",
+        "ja": "ん……？　どうしたの、急に止まって……",
+        "ko": "응? 무슨 일 있으세요?"
+       }
+      },
+      {
+       "key": "radio_e5m1_10d7_002",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Hmm...",
+        "zh-TW": "嗯……",
+        "zh-CN": "唔……",
+        "ja": "うん……",
+        "ko": "음..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_11_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I see light up ahead. This must be the exit!",
+        "zh-TW": "前面有亮光，出口應該就是這裡了！",
+        "zh-CN": "前面有亮光，出口应该就是这里了！",
+        "ja": "前、光見える！　もうすぐ出口のはずだよ！",
+        "ko": "앞에 빛이 보여요, 출구가 바로 저긴가 봐요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_12d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_12d5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ugh... The wind is so strong!",
+        "zh-TW": "唔……風好大！",
+        "zh-CN": "唔……风好大！",
+        "ja": "わ……すごい風！",
+        "ko": "으으... 바람이 너무 세!"
+       }
+      },
+      {
+       "key": "radio_e5m1_12d5_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Look! A Tianshi Pillar! I think we're back on the main road!",
+        "zh-TW": "看，天師樁！看來我們回到主路了！",
+        "zh-CN": "看，天师桩！看来我们回到主路了！",
+        "ja": "あ、天師杭だ！　戻ってこれたね。",
+        "ko": "봐, 천사장이야! 드디어 길을 제대로 찾았나 봐!"
+       }
+      },
+      {
+       "key": "radio_e5m1_12d5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Wait. Someone's over there...",
+        "zh-TW": "慢著，那裡好像有人……",
+        "zh-CN": "慢着，那里似乎有人……",
+        "ja": "待って。あそこに誰か……",
+        "ko": "잠깐만, 저기 누군가 있는 것 같은데..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_13_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The Tianshi Pillar can no longer contain the Blight!",
+        "zh-TW": "天師樁遏制不住那些侵蝕了！",
+        "zh-CN": "天师桩遏制不住那些侵蚀了！",
+        "ja": "侵蝕……天師杭でも、抑えられないよ！",
+        "ko": "천사장이 더는 버티지 못할 거야!"
+       }
+      },
+      {
+       "key": "radio_e5m1_13_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Aggeloi adapt their forms to the environment. Do not let your guard down.",
+        "zh-TW": "天使的形態會根據環境變化，別掉以輕心。",
+        "zh-CN": "天使的形态会根据环境变化，别掉以轻心。",
+        "ja": "アンゲロスの形態は環境によって変化します。油断しないように！",
+        "ko": "아겔로스의 형태는 환경에 따라 변해. 방심하지 마."
+       }
+      },
+      {
+       "key": "radio_e5m1_13_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, focus on their attack maneuvers.",
+        "zh-TW": "管理員，注意觀察牠們的攻擊模式。",
+        "zh-CN": "管理员，注意观察它们的攻击模式。",
+        "ja": "管理人、攻撃パターンをよく見てください！",
+        "ko": "관리자, 공격에 어떤 규칙성이 있을 거야. 잘 봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_14_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "There are too many of them! We better pull back!",
+        "zh-TW": "數量太多了，纏鬥下去沒有意義！",
+        "zh-CN": "数量太多了，缠斗下去没有意义！",
+        "ja": "数が多い……ここで戦うのは得策ではないわ。",
+        "ko": "적이 너무 많아, 이렇게 계속 싸워서는 끝이 없겠어."
+       }
+      },
+      {
+       "key": "radio_e5m1_14_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Go that way! Get on the raft and leave!",
+        "zh-TW": "往那邊走！先用竹筏離開這！",
+        "zh-CN": "往那边走！先用竹筏离开这儿！",
+        "ja": "あっち！　いかだに乗れるよ！",
+        "ko": "저쪽으로 가자! 일단 뗏목을 타고 여기서 벗어나야 해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_16_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Whoah!",
+        "zh-TW": "哇！",
+        "zh-CN": "哇！",
+        "ja": "わっ！",
+        "ko": "와!"
+       }
+      },
+      {
+       "key": "radio_e5m1_16_002",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Be careful. It will do us well to stay in a group.",
+        "zh-TW": "小心一點吧，我們最好別走散了。",
+        "zh-CN": "小心一些吧，我们最好别走散了。",
+        "ja": "危ないよ。はぐれないように、気をつけないと。",
+        "ko": "조심해, 서로 너무 떨어지지 않는 게 좋겠어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e5m1_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_18_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "— Oh no! The grove got between us. Hey! Are you alright?",
+        "zh-TW": "——糟了！竹子把我們分開了。喂！你還好嗎？",
+        "zh-CN": "——糟了！竹子把我们分开了。喂！你还好吗？",
+        "ja": "――あ……！　道、塞がれちゃった！　おーい、大丈夫？",
+        "ko": "어? 큰일 났다! 대나무 때문에 길이 막혀버렸어. 저기요, 괜찮아요?"
+       }
+      },
+      {
+       "key": "radio_e5m1_18_001",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "I'm alright... I can see a trail from here. Let us meet up ahead.",
+        "zh-TW": "沒事……我這裡有一條小道。我們在前方會合吧。",
+        "zh-CN": "没事……我这里有一条小道。我们在前方会合吧。",
+        "ja": "うん、平気だよ……こっちにも道があるんだ。先でまた合流できるんじゃないかな。",
+        "ko": "괜찮아, 여기 작은 샛길이 보이는데... 이쪽으로 가면 다시 만날 수 있을 거야."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e5m1_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_17_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ah! Look there!",
+        "zh-TW": "啊！看那邊！",
+        "zh-CN": "啊！看那儿！",
+        "ja": "あ、あれ！",
+        "ko": "어? 저기 좀 봐!"
+       }
+      },
+      {
+       "key": "radio_e5m1_17_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These little critters travel in and out of groves to feed. Maybe we can make use of that—",
+        "zh-TW": "這些小傢伙是竹林的常客，要是能利用牠們穿行竹林內外覓食的習性——",
+        "zh-CN": "这些小家伙是竹林的常客，要是能利用它们穿行竹林内外觅食的习性——",
+        "ja": "竹林にいつもいる子たちだ。いろんなとこでエサ探してるから、なんかヒントに――",
+        "ko": "대나무 숲에서 자주 보이는 녀석들이야. 숲 안팎으로 먹이를 찾아다니는 습성이 있어. 그걸 활용할 수만 있다면..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_20_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Careful, Endmin!",
+        "zh-TW": "小心，管理員！",
+        "zh-CN": "小心，管理员！",
+        "ja": "管理人、危ない！",
+        "ko": "관리자, 조심해!"
+       }
+      },
+      {
+       "key": "radio_e5m1_20_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Look! The pantails must have been attracted by that pillar. It's a Tianshi Bureau facility! Maybe we can make use of it!",
+        "zh-TW": "看那邊！小蟠獸們都是被那根樁子吸引來的，那是天師府的設備！應該能派上用場！",
+        "zh-CN": "看那边！小蟠兽们都是被那根桩子吸引来的，那是天师府的设备！应该能派上用场！",
+        "ja": "ほー……蟠獣が集まってる……多分天師府の設備だと思うし、使えるかも。",
+        "ko": "저것 봐! 판테일비스트들이 저 기둥 때문에 이끌려온 거 같아. 저건 천사부의 설비 같은데, 분명 도움이 될 거야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_21",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_21_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Phewie —! After spending all that time running about in the grove, am I glad to see such a refreshing sight!",
+        "zh-TW": "呼啊——！繞了這麼久，難得見到這麼讓人神清氣爽的景色！",
+        "zh-CN": "呼啊——！绕了这么久，难得见到这么让人神清气爽的景色！",
+        "ja": "ほー……！　すっごい歩き回ったけど……こんな景色、なかなか見れないよ！",
+        "ko": "후아! 진짜 한참 헤맸네... 그래도 이렇게 속이 뻥 뚫리는 풍경이 보상이라면 괜찮은 것 같기도 해!"
+       }
+      },
+      {
+       "key": "radio_e5m1_21_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "A refreshing sight indeed. But we still have a mission to carry out.",
+        "zh-TW": "確實難得，但我們還有任務在身。",
+        "zh-CN": "确实难得，可我们还有任务在身。",
+        "ja": "本当ね。でも、まだ任務中だから、気を抜かないように……",
+        "ko": "이런 풍경은 진짜 오랜만이네... 하지만 우리한테는 아직 해야 할 임무가 있어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e5m1_22",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_22_001",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Can you hear me? I believe I have found something!",
+        "zh-TW": "你們聽得見嗎？我好像發現了什麼！",
+        "zh-CN": "你们听得见吗？我似乎发现了什么！",
+        "ja": "聞こえるかな？　こっちで、見つけたものがあるんだ。",
+        "ko": "다들 들려? 내가 뭔가 발견한 것 같아."
+       }
+      },
+      {
+       "key": "radio_e5m1_22_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I hear you! We're still looking for a way out!",
+        "zh-TW": "別急，我們還在找路呢！",
+        "zh-CN": "别急，我们还在找路呢！",
+        "ja": "ちょっと待って、まだ道探してるとこ……！",
+        "ko": "금방 갈게요! 아직 길을 찾고 있어서요!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e5m1_35",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_35_003",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Is there a statue on your side? I have found one here, but I cannot read the writing on it.",
+        "zh-TW": "附近有座雕像……你們能找到一樣的嗎？旁邊寫了點什麼，但我看不懂。",
+        "zh-CN": "附近有座雕像……你们能找到一样的吗？旁边写着些什么，但我看不懂。",
+        "ja": "それから、近くには石像があるよ。そっちにもあるかな。横に何か書かれているんだけど、僕には読めなくて。",
+        "ko": "근처에 조각상도 있는데... 혹시 그쪽에도 있어? 옆에 뭐라고 적혀 있는데 무슨 뜻인지는 잘 모르겠거든..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_24",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_24_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I think we're back to where we started getting lost...",
+        "zh-TW": "好像又回到了我們迷路的起點……",
+        "zh-CN": "好像又回到了我们迷路的起点……",
+        "ja": "最初のとこ、戻ってきちゃったね。",
+        "ko": "처음 길을 잃었던 곳으로 돌아왔나 봐..."
+       }
+      },
+      {
+       "key": "radio_e5m1_24_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That statue seems to be designed to help people escape. We should be able to figure a way out if we head back there.",
+        "zh-TW": "那座雕像應該是為了助人脫困設置的，回到那裡應該能找到辦法。",
+        "zh-CN": "那座雕像应该是为了助人脱困设置的，回到那里应该能找到办法。",
+        "ja": "あの石像は、道に迷った人を助けるためにあるはず……戻って手がかりを探してみてもいいかもしれません。",
+        "ko": "아까 그 조각상이 탈출용 장치인 것 같아. 다시 거기로 가보면 방법이 있을지도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_25",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_25_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Careful! These waterlamps spit acid!",
+        "zh-TW": "小心！這些水燈蟲會釋放酸液！",
+        "zh-CN": "小心！这些水灯虫会释放酸液！",
+        "ja": "この水灯虫が飛ばしてくるやつ……溶けちゃうから、気を付けて！",
+        "ko": "조심해! 저 수등충들은 산성 액체를 뿜어낼 수도 있어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_27",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_27_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Careful! This is a quillbeast! Be wary of the sharp spines on its body!",
+        "zh-TW": "小心，是球刺獸，小心牠們身上的尖刺！",
+        "zh-CN": "当心，是球刺兽，小心它们身上的尖刺！",
+        "ja": "球刺獣よ！　身体の棘に注意して！",
+        "ko": "프릭비스트야! 몸에 날카로운 가시가 있으니까, 조심해!"
+       }
+      },
+      {
+       "key": "radio_e5m1_27_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I don't think it likes us being here.",
+        "zh-TW": "看上去不怎麼歡迎我們呢。",
+        "zh-CN": "看上去不怎么欢迎我们呢。",
+        "ja": "うーん、やっぱ歓迎されてないってことかな。",
+        "ko": "우리가 반갑지는 않나 보네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_30",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_30_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, this is your first visit to Wuling, right?",
+        "zh-TW": "管理員，這是現在的你第一次來武陵，對吧？",
+        "zh-CN": "管理员，这是现在的你第一次来武陵，对吧？",
+        "ja": "今の管理人はさ……武陵、初めてだよね？",
+        "ko": "관리자, 이번에 깨어난 뒤로 무릉은 처음이지?"
+       }
+      },
+      {
+       "key": "radio_e5m1_30_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "It's so different from Valley IV, isn't it? Heh. Just you wait. There are even more surprises in store.",
+        "zh-TW": "是不是和四號谷地截然不同？嘿嘿，能讓你吃驚的還在後面呢。",
+        "zh-CN": "是不是和四号谷地截然不同？嘿嘿，能让你吃惊的还在后面呢。",
+        "ja": "どう？　四号谷地と全然違うよね？　うんうん、驚くのはまだまだ……これからだよ。",
+        "ko": "4번 협곡이랑은 완전히 다르지 않아? 헤헤, 깜짝 놀랄 일은 앞으로 더 많을 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_31",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_31_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wait. What was that?",
+        "zh-TW": "嗯？什麼動靜？",
+        "zh-CN": "嗯？什么动静？",
+        "ja": "ん？　何の音だろ。",
+        "ko": "어? 무슨 소리지?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_32",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_32_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hey, why don't we just cut down the bamboo? Not that I want to, but...",
+        "zh-TW": "要不然，乾脆劈開這些竹子？雖然有點不忍心……",
+        "zh-CN": "要不，干脆劈开这些竹子？虽然有点不忍心……",
+        "ja": "うーん。この竹、切っちゃう……？　ちょっとかわいそうだけど。",
+        "ko": "이 대나무들, 그냥 싹 다 베어버릴까? 좀 아깝긴 한데..."
+       }
+      },
+      {
+       "key": "radio_e5m1_32_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I understand, but such scenery and environments are rare and valuable to Talosians.",
+        "zh-TW": "這樣的景象，對居住在塔衛二的人而言，實在是可貴。",
+        "zh-CN": "这样的景象，对居住在塔卫二的人而言，实在是可贵。",
+        "ja": "この景色は……タロⅡでもとても珍しいわ。本当に貴重なものよ。",
+        "ko": "탈로스 II에서 이런 경치는 보기 드물지."
+       }
+      },
+      {
+       "key": "radio_e5m1_32_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Plus, given the size of this grove, resorting to desperate measures might be unwise. We don't know how it would react.",
+        "zh-TW": "而且，竹林如此廣袤，貿然刺激它們，不知道會發生什麼。",
+        "zh-CN": "而且，竹林如此广袤，贸然刺激它们，不知道会发生什么。",
+        "ja": "それにこれほど広大な場所を、下手に刺激してしまったら、大変なことになる可能性も……",
+        "ko": "게다가 숲이 너무 넓기도 하고... 괜히 함부로 건드렸다가는 무슨 일이 생길지도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m1_36",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m1_36_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This looks like the statue that Ardashir mentioned.",
+        "zh-TW": "這好像就是阿達希爾提到的雕像。",
+        "zh-CN": "这好像就是阿达希尔提到的雕像。",
+        "ja": "これが、アルダシルさんが言っていた石像……？",
+        "ko": "이게 아다시르 씨가 얘기한 조각상인가 봐."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e5m1_1",
+  "dlg_e5m1_5",
+  "dlg_e5m1_6",
+  "dlg_e5m1_7",
+  "dlg_e5m1_9d5",
+  "dlg_e5m1_10"
+ ],
+ "notPlayed": [
+  "dlg_e5m1_3"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e5m1.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e5m2d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e5m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

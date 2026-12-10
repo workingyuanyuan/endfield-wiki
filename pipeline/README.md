@@ -1,6 +1,6 @@
 # The pipeline: scripts, records and their order
 
-Read this before running a script in this folder or changing a record. `../AGENTS.md` holds the rules and the commands every change needs; `../SOURCES.md` the sources and how the game's text is derived; each script's header says what it reads and writes.
+Read this before running a script in this folder or changing a record. `../AGENTS.md` holds the rules and the commands every change needs; `../SOURCES.md` the sources; `GAMETEXT.md` how the game's text is derived; each script's header says what it reads and writes.
 
 ## Commands
 
@@ -8,6 +8,8 @@ Read this before running a script in this folder or changing a record. `../AGENT
 python3 -I pipeline/build_pages.py     # operator pages (en, zh-tw, ja, ko) from records/
 python3 -I pipeline/build_lists.py     # names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting, trial-of-swordmancy, archery-range from records/
 python3 -I pipeline/build_story.py     # operator file pages from records/story/
+python3 -I pipeline/mission_extract.py [mission ...]   # records/missions/ and missions-order.json from the game data and 555me's dialogue trees
+python3 -I pipeline/build_missions.py  # missions/: the main mission pages, the index and one page per chapter, from records/missions/
 python3 -I pipeline/build_community.py [--check <claims.json>]   # community/ (en, zh-tw, ja, ko) from records/community/; --check validates one claims file, writes nothing
 pnpm scout watch   # new guides in the places of records/community/watch.json, not yet a source or declined (../COMMUNITY.md, Unattended runs)
 pnpm scout seen <id> --published <date> --reason "<why>"   # record a declined candidate in records/community/seen.json
@@ -52,6 +54,7 @@ After a change to a record: `names_jako.py` (when names changed), `build_pages.p
 ## What the page scripts write
 
 - Operator pages follow one structure: portrait, Profile, How to obtain, Recommended weapons, Skills (with each skill's own SP cost, Ultimate Energy cost and combo cooldown, from the record), Skill values (level 1 and 12), Talents, Potentials, Base skills, Base stats, Promotion materials, Changes since release. Portraits are the card images of the official operator list, as WebP in `public/art/operators/<slug>.webp`.
+- Main mission pages (`missions/<mission id>`): the sidebar group Main missions lists the index and the three chapter pages, not the 72 missions; its sources and how the steps, dialogues and branches are laid out are in `GAMETEXT.md`.
 - Operator file pages (`story/<slug>`) have no sidebar section: each follows its operator in the Operators group and shows only on that operator's pages; the index `story/` follows the operator list, and the operator page links its file page in a Profile row named by the game's term.
 
 ## Japanese and Korean

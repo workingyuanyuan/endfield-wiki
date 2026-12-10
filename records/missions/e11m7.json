@@ -1,0 +1,305 @@
+{
+ "id": "e11m7",
+ "name": {
+  "en": "\"Homecoming\"",
+  "zh-TW": "「歸途」",
+  "zh-CN": "“归途”",
+  "ja": "「帰路」",
+  "ko": "'귀로'"
+ },
+ "description": {
+  "en": "Bring the Xiranite Nexus and go to the Wuling Very Large Rift with your team.",
+  "zh-TW": "帶著樞壤儀，和同伴們一起前往武陵甚大裂隙。",
+  "zh-CN": "带着枢壤仪，和同伴们一起前往武陵甚大裂隙。",
+  "ja": "枢壌儀を持って、仲間たちと一緒に武陵の巨大な裂け目に向かおう。",
+  "ko": "중추 식양 장치를 챙겨, 동료들과 함께 무릉 대균열로 이동한다."
+ },
+ "parts": [
+  "e11m7",
+  "e11m7d5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 11,
+  "num": {
+   "en": "Process VII",
+   "zh-TW": "進度VII",
+   "zh-CN": "进程VII",
+   "ja": "プロセスⅦ",
+   "ko": "프로세스 VII"
+  },
+  "name": {
+   "en": "Ruins in the Miasma",
+   "zh-TW": "墟煙",
+   "zh-CN": "墟烟",
+   "ja": "墟の煙",
+   "ko": "폐허의 연기"
+  }
+ },
+ "prev": {
+  "id": "e11m6",
+  "name": {
+   "en": "Finally Breaks the Hanging Clouds",
+   "zh-TW": "撥雲見日",
+   "zh-CN": "拨云见日",
+   "ja": "雲間に差す光",
+   "ko": "걷힌 구름 뒤의 빛"
+  }
+ },
+ "next": {
+  "id": "e11m8",
+  "name": {
+   "en": "Stubbornly Lingers the Setting Sun",
+   "zh-TW": "餘暉未卻",
+   "zh-CN": "余晖未却",
+   "ja": "薄明、なお消えず",
+   "ko": "지지 않는 노을"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e11m7_q#1",
+    "e11m7_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Bring the Xiranite Nexus to the Wuling Very Large Rift",
+     "zh-TW": "帶著樞壤儀前往武陵甚大裂隙",
+     "zh-CN": "带着枢壤仪前往武陵甚大裂隙",
+     "ja": "枢壌儀を持って武陵の巨大な裂け目に向かう",
+     "ko": "중추 식양 장치를 챙겨 무릉 대균열로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e11m7_2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e11m7_2_001",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "Time to finish our last mission.",
+          "zh-TW": "該完成我們最後的任務了。",
+          "zh-CN": "该完成我们最后的任务了。",
+          "ja": "任務もこれで終わりだ。",
+          "ko": "임무를 끝낼 때가 왔군요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e11m7d5_q#1",
+    "e11m7d5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Approach the Wuling Very Large Rift",
+     "zh-TW": "靠近武陵甚大裂隙",
+     "zh-CN": "靠近武陵甚大裂隙",
+     "ja": "武陵の巨大な裂け目に近づく",
+     "ko": "무릉 대균열에 가까이 다가가기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e11m7_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e11m7_1_005",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The pillars ... and the path taken by the Tianshi...",
+        "zh-TW": "那些樁，還有天師們走過的道路……",
+        "zh-CN": "那些桩，还有天师们走过的道路……",
+        "ja": "あの杭は……天師が歩んできた道……",
+        "ko": "저 기둥들, 그리고 천사들이 걸어온 길..."
+       }
+      },
+      {
+       "key": "dlg_e11m7_1_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Yes, the very road we took.",
+        "zh-TW": "嗯，是我們的來路。",
+        "zh-CN": "嗯，是我们的来路。",
+        "ja": "それに、私たちの「帰路」でもある。",
+        "ko": "우리가 걸어온 길이기도 하죠."
+       },
+       "male": {
+        "ja": "それに、僕たちの「帰路」でもある。"
+       }
+      },
+      {
+       "key": "dlg_e11m7_1_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Much of the Blight Miasma has dissipated... I believe the Tianshi reinforcements have arrived.",
+        "zh-TW": "侵蝕瘴散去了大半……後援的天師們似乎已經抵達了。",
+        "zh-CN": "侵蚀瘴散去了大半……后援的天师们似乎已经抵达了。",
+        "ja": "霧も概ね晴れた……天師たちも、到着した。",
+        "ko": "침식 안개도 거의 사라졌고... 후발대 천사들도 거의 도착한 거 같군요."
+       }
+      },
+      {
+       "key": "dlg_e11m7_1_006",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "That will be ... the first light to shine upon the revival of our homes.",
+        "zh-TW": "那會是……家園復興的第一縷光。",
+        "zh-CN": "那会是……家园复兴的第一缕光。",
+        "ja": "「家」を蘇らせる……最初の光になる。",
+        "ko": "저건... 고향을 밝히는 첫 번째 등불이 될 겁니다."
+       }
+      },
+      {
+       "key": "dlg_e11m7_1_008",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Soon, the name \"Exclusion Zone\" will no longer apply to this place.",
+        "zh-TW": "很快，這裡將不會再被叫作「禁區」。",
+        "zh-CN": "很快，这里将不会再被叫作“禁区”。",
+        "ja": "もうすぐ、ここは「封鎖区域」じゃなくなる。",
+        "ko": "머지않아 여기도 더 이상 '금지 구역'이라 불리지 않을 거예요."
+       }
+      },
+      {
+       "key": "dlg_e11m7_1_009",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "But now, we must keep going.",
+        "zh-TW": "繼續前進吧。",
+        "zh-CN": "继续前进吧。",
+        "ja": "行こう。",
+        "ko": "계속 가죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m7_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m7_1_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The Very Large Rift...",
+        "zh-TW": "甚大裂隙……",
+        "zh-CN": "甚大裂隙……",
+        "ja": "巨大な裂け目……",
+        "ko": "대균열..."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e11m7_2"
+ ],
+ "notPlayed": [
+  "dlg_e11m7_3"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e11m7.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e11m7d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e11m7"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

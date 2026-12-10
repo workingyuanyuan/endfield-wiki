@@ -1,0 +1,943 @@
+{
+ "id": "e3m4",
+ "name": {
+  "en": "Frontline Rush",
+  "zh-TW": "前線奔襲",
+  "zh-CN": "前线奔袭",
+  "ja": "いざ前線へ",
+  "ko": "전선 돌파"
+ },
+ "description": {
+  "en": "To reach the Æther Test Site, you must use beacons to mark locations near the denstacks. The UWST will then provide fire support based on the coordinates and secure the area to help you move forward.",
+  "zh-TW": "為了抵達超域實驗場，管理員一行人需要用信標在巢雕附近做定位。工團會根據座標位置提供火力支援並占領該區域，協助眾人繼續前進。",
+  "zh-CN": "为了抵达超域试验场，管理员一行人需要用信标在巢雕附近进行定位。工团会根据坐标位置提供火力支援并占领该区域，协助众人继续前进。",
+  "ja": "巣彫の近くにビーコンを設置して位置を指定しよう。工業団がその座標に基づいて砲撃を行い、エリアを制圧して超域実験場へ向かうための協力をしてくれる。",
+  "ko": "초자연 실험장에 도착하기 위해, 먼저 지옥의 용광로 주변에서 신호기를 이용해 좌표를 표시해야 한다. 공단은 좌표에 따라 화력 지원을 제공하고, 해당 구역을 점령하여 앞으로 나아갈 수 있도록 돕는다."
+ },
+ "parts": [
+  "e3m4"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 4,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Smoking Embers",
+   "zh-TW": "餘火狼煙",
+   "zh-CN": "余火狼烟",
+   "ja": "燻る残り火",
+   "ko": "잔불과 전쟁의 연기"
+  }
+ },
+ "prev": {
+  "id": "e3m3",
+  "name": {
+   "en": "Scaldings of Utjug",
+   "zh-TW": "烙鐵灼痕",
+   "zh-CN": "烙铁灼痕",
+   "ja": "「烙鉄」の灼痕",
+   "ko": "인두의 상흔"
+  }
+ },
+ "next": {
+  "id": "e3m5",
+  "name": {
+   "en": "Undying Cinders",
+   "zh-TW": "未熄火種",
+   "zh-CN": "未熄火种",
+   "ja": "消えぬ火種",
+   "ko": "꺼지지 않는 불씨"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e3m4_q#3",
+    "e3m4_q#1_1",
+    "e3m4_q#2",
+    "e3m4_q#5",
+    "e3m4_q#1_2",
+    "e3m4_q#2_1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the coordinates of the first denstack",
+     "zh-TW": "前往第一座巢雕處標記座標",
+     "zh-CN": "前往第一座巢雕处标记坐标",
+     "ja": "1つ目の巣彫へ向かいビーコンを設置する",
+     "ko": "첫 번째 지옥의 용광로로 이동해서 좌표를 표시하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e3m4_6",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "branch": [
+        [],
+        [
+         {
+          "key": "dlg_e3m4_6_001",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "The location of the rift is up ahead. There's a good chance that Nefarith is there.",
+           "zh-TW": "前面就是裂隙所在之處了，聶菲斯可能就在那裡。",
+           "zh-CN": "前面就是裂隙所在之处了，聂菲斯可能就在那里。",
+           "ja": "この先に裂け目があります。ネファリスも、おそらくそこに……",
+           "ko": "이 앞이 바로 균열이 있는 곳이야. 네파리스도 아마 여기에 있겠지."
+          }
+         },
+         {
+          "key": "dlg_e3m4_6_002",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "Endmin, the purpose of our mission is not to defeat Nefarith or die trying. Our objective is to find a way to seal the rift.",
+           "zh-TW": "管理員，我們此行並非是要和聶菲斯決一死戰，想辦法關上裂隙，才是最終目的。",
+           "zh-CN": "管理员，我们此行并非是要和聂菲斯决一死战，想办法关上裂隙，才是最终目的。",
+           "ja": "管理人。今回の目的は、ネファリスとの戦闘ではありません。まずは、何とかして裂け目を閉じる……これが最優先です。",
+           "ko": "관리자, 우린 지금 네파리스를 쓰러뜨리러 온 게 아니야. 무슨 수를 써서라도 균열을 닫아야 해, 그게 우리의 진짜 목적이야."
+          }
+         },
+         {
+          "key": "dlg_e3m4_6_003",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "That's why moving Tata to the epicenter of the rift will be a key challenge. I have an idea to make that happen...",
+           "zh-TW": "所以，如何把塔塔送到裂隙中心是最重要的問題。我有一個想法……",
+           "zh-CN": "所以，如何把塔塔送到裂隙中心是最重要的问题。我有一个想法……",
+           "ja": "どうやってタタを裂け目の中心まで連れて行くか、ですが……1つ、考えがあります。",
+           "ko": "그러니까, 어떻게 하면 타타를 균열의 중심에 위치시킬 수 있을지가 가장 중요한 문제라는 거지. 나한테 생각이 있어..."
+          }
+         },
+         {
+          "key": "dlg_e3m4_6_004",
+          "speaker": {
+           "en": "Tata {TA-TA Prototype}",
+           "zh-TW": "塔塔{TA-TA原型機}",
+           "zh-CN": "塔塔{TA-TA原型机}",
+           "ja": "タタ{TA-TA試作モデル}",
+           "ko": "타타 {TA-TA 프로토타입}"
+          },
+          "text": {
+           "en": "*Worried emote*",
+           "zh-TW": "（擔憂的表情）",
+           "zh-CN": "（担忧的表情）",
+           "ja": "（不安そうな顔）",
+           "ko": "(걱정하는 표정)"
+          }
+         },
+         {
+          "option": [
+           {
+            "key": "option_dlg_e3m4_6_1_001",
+            "text": {
+             "en": "Don't worry. We'll help you complete your mission safely.",
+             "zh-TW": "放心，我們一定會帶你完成使命。",
+             "zh-CN": "放心，我们一定会带你完成使命。",
+             "ja": "安心して。皆がいる。必ずできるよ。",
+             "ko": "걱정하지 마, 꼭 네가 사명을 완수할 수 있게 도와줄게."
+            },
+            "lines": []
+           },
+           {
+            "key": "option_dlg_e3m4_6_1_002",
+            "text": {
+             "en": "Have no fear. Leave it to us.",
+             "zh-TW": "別擔心，交給我們。",
+             "zh-CN": "别担心，交给我们。",
+             "ja": "心配いらないよ。任せて。",
+             "ko": "걱정하지 마, 우리한테 맡겨."
+            },
+            "lines": []
+           }
+          ]
+         },
+         {
+          "key": "dlg_e3m4_6_005",
+          "speaker": {
+           "en": "Chen Qianyu",
+           "zh-TW": "陳千語",
+           "zh-CN": "陈千语",
+           "ja": "チェン・センユー",
+           "ko": "진천우"
+          },
+          "text": {
+           "en": "Relax, Tata. We've survived so many dangers together and made it this far already. I'm sure this is going to end well.",
+           "zh-TW": "沒錯，放輕鬆。我們跨過那麼多艱難險阻，都走到這一步了，一定會有好結果的。",
+           "zh-CN": "没错，放轻松。我们跨过那么多艰难险阻，都走到这一步了，一定会有好结果的。",
+           "ja": "うんうん、気楽にね。ここまでいろいろあったけど……なんとかなったしさ。絶対うまくいくって。",
+           "ko": "맞아, 안심해. 지금 이 순간까지 오기 위해서 수많은 어려움을 잘 극복해 왔잖아? 분명 좋은 결과가 우릴 기다리고 있을 거야!"
+          }
+         },
+         {
+          "key": "dlg_e3m4_6_006",
+          "speaker": {
+           "en": "Tata {TA-TA Prototype}",
+           "zh-TW": "塔塔{TA-TA原型機}",
+           "zh-CN": "塔塔{TA-TA原型机}",
+           "ja": "タタ{TA-TA試作モデル}",
+           "ko": "타타 {TA-TA 프로토타입}"
+          },
+          "text": {
+           "en": "*Happy emote*",
+           "zh-TW": "（開心的表情）",
+           "zh-CN": "（开心的表情）",
+           "ja": "（嬉しそうな顔）",
+           "ko": "(신나는 표정)"
+          }
+         },
+         {
+          "key": "dlg_e3m4_6_011",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "......",
+           "zh-TW": "……",
+           "zh-CN": "……",
+           "ja": "……",
+           "ko": "......"
+          }
+         },
+         {
+          "key": "dlg_e3m4_6_008",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "You're right. Endfield once overcame tribulations far more terrible than this... Today, we shall fight alongside our Endministrator once again.",
+           "zh-TW": "你說得對，終末地曾克服過比現在還要艱難得多的險境……而現在，我們終於能再次和管理員並肩作戰。",
+           "zh-CN": "你说得对，终末地曾克服过比现在还要艰难得多的险境……而现在，我们终于能再次和管理员并肩作战。",
+           "ja": "チェンの言う通りね。エンドフィールドは、もっと大きな危機を何度も乗り越えてきました。そして、今……私たちはまた、管理人と肩を並べて戦うことができるのですから。",
+           "ko": "맞는 말이야. 지금까지 엔드필드는 수많은 시련을 이겨내 왔으니까... 그리고 지금, 우린 또 한 번 관리자랑 같이 싸울 수 있게 됐어."
+          }
+         },
+         {
+          "key": "dlg_e3m4_6_009",
+          "speaker": {
+           "en": "Perlica",
+           "zh-TW": "佩麗卡",
+           "zh-CN": "佩丽卡",
+           "ja": "ペリカ",
+           "ko": "펠리카"
+          },
+          "text": {
+           "en": "Make your final preparations. We shall restore peace to Valley IV.",
+           "zh-TW": "做好最後的準備吧，四號谷地也該恢復平靜了。",
+           "zh-CN": "做好最后的准备吧，四号谷地也该恢复平静了。",
+           "ja": "最後の準備をしましょう。四号谷地の平穏を――取り戻すときが来ました。",
+           "ko": "이제 마지막 전투를 준비하자, 4번 협곡에 평화를 되찾아줄 시간이야."
+          }
+         }
+        ]
+       ]
+      },
+      {
+       "key": "dlg_e3m4_6_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The time has come to end this. Are you ready, Endmin?",
+        "zh-TW": "結束這一切的時刻就在眼前，準備好了嗎，管理員？",
+        "zh-CN": "结束这一切的时刻就在眼前，准备好了吗，管理员？",
+        "ja": "すべてを終わらせる時が……目前に迫っています。準備はできましたか？　管理人。",
+        "ko": "이 모든 걸 끝낼 때가 됐어. 관리자, 준비됐어?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e3m4_6_2_001",
+         "text": {
+          "en": "I'm ready.",
+          "zh-TW": "準備好了。",
+          "zh-CN": "准备好了。",
+          "ja": "準備はできたよ。",
+          "ko": "준비됐어."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e3m4_6_2_002",
+         "text": {
+          "en": "Not yet. Give me some time.",
+          "zh-TW": "還需要一點時間。",
+          "zh-CN": "还需要一点时间。",
+          "ja": "もう少しだけ、待って欲しい。",
+          "ko": "시간이 조금 더 필요할 것 같아."
+         },
+         "lines": [
+          {
+           "key": "dlg_e3m4_6_012",
+           "speaker": {
+            "en": "Perlica",
+            "zh-TW": "佩麗卡",
+            "zh-CN": "佩丽卡",
+            "ja": "ペリカ",
+            "ko": "펠리카"
+           },
+           "text": {
+            "en": "I agree. We cannot afford any lapse for the final battle.",
+            "zh-TW": "嗯，決戰之前，不能有任何疏忽。",
+            "zh-CN": "嗯，决战之前，不能有任何疏忽。",
+            "ja": "ええ。決戦の前です。少しの油断でも、命取りになりますから。",
+            "ko": "괜찮아, 준비는 철저하게 해야지."
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e3m4_7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e3m4_7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The time has come to end this. Are you ready, Endmin?",
+        "zh-TW": "結束這一切的時刻就在眼前，準備好了嗎，管理員？",
+        "zh-CN": "结束这一切的时刻就在眼前，准备好了吗，管理员？",
+        "ja": "すべてを終わらせる時が……目前に迫っています。準備はできましたか？　管理人。",
+        "ko": "이 모든 걸 끝낼 때가 됐어. 관리자, 준비됐어?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e3m4_7_1_001",
+         "text": {
+          "en": "I'm ready.",
+          "zh-TW": "準備好了。",
+          "zh-CN": "准备好了。",
+          "ja": "準備はできたよ。",
+          "ko": "준비됐어."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e3m4_7_1_002",
+         "text": {
+          "en": "Not yet. Give me some time.",
+          "zh-TW": "還需要一點時間。",
+          "zh-CN": "还需要一点时间。",
+          "ja": "もう少しだけ、待って欲しい。",
+          "ko": "시간이 조금 더 필요할 것 같아."
+         },
+         "lines": [
+          {
+           "key": "dlg_e3m4_7_002",
+           "speaker": {
+            "en": "Perlica",
+            "zh-TW": "佩麗卡",
+            "zh-CN": "佩丽卡",
+            "ja": "ペリカ",
+            "ko": "펠리카"
+           },
+           "text": {
+            "en": "I agree. We cannot afford any lapse for the final battle.",
+            "zh-TW": "嗯，決戰之前，不能有任何疏忽。",
+            "zh-CN": "嗯，决战之前，不能有任何疏忽。",
+            "ja": "ええ。決戦の前です。少しの油断でも、命取りになりますから。",
+            "ko": "괜찮아, 준비는 철저하게 해야지."
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e3m4_0d2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_0d2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hakk! Kaff! What's wrong with this haze...",
+        "zh-TW": "咳咳！這些霧是怎麼回事……",
+        "zh-CN": "咳咳！这些雾是怎么回事……",
+        "ja": "けほっ……なんか、嫌な煙……",
+        "ko": "쿨럭! 이 연기, 뭐가 어떻게 된 거지..."
+       }
+      },
+      {
+       "key": "radio_e3m4_0d2_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Look! Over there!",
+        "zh-TW": "看那邊！",
+        "zh-CN": "看那边！",
+        "ja": "あれは……",
+        "ko": "어? 저쪽 벽에..."
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e3m4_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e3m4_3_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Can there be any connections between these mechanisms ... and those symbols?",
+        "zh-TW": "這些機關與那些符號之間……好像有什麼關聯。",
+        "zh-CN": "这些机关与那些符号之间……似乎有什么关联。",
+        "ja": "仕掛けとマークの間には、何か関係があるようね……",
+        "ko": "이 장치들이랑 기호... 뭔가 관련이 있는 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e3m4_3_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The symbols suddenly appeared on the wall when we were in the haze...",
+        "zh-TW": "剛才在霧氣裡，牆上的符號就突然浮現了出來……",
+        "zh-CN": "刚才在雾气里，墙上的符号就突然浮现了出来……",
+        "ja": "さっき、煙の中に入ったら……壁のマークが突然浮かび上がったように見えた。",
+        "ko": "아까 연기에 가려졌을 때 벽에 있던 기호가 갑자기 나타났으니까..."
+       }
+      },
+      {
+       "key": "dlg_e3m4_3_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The symbols... Maybe we have to be affected by the haze to see them...",
+        "zh-TW": "那些符號……難道說受到霧氣的影響才能看見那些符號？",
+        "zh-CN": "那些符号……难道说受到雾气的影响才能看见那些符号？",
+        "ja": "このマークは、もしかして……煙の中でだけ見えるということ……？",
+        "ko": "저 기호들... 설마 연기의 영향을 받을 때만 보이는 거 아닐까?"
+       }
+      },
+      {
+       "key": "dlg_e3m4_3_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's give it a try.",
+        "zh-TW": "我們試試看吧。",
+        "zh-CN": "我们试试看吧。",
+        "ja": "一度、試してみましょう。",
+        "ko": "한번 해보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m4_0d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_0d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Tag the coordinates with the beacon. UWST support will arrive shortly.",
+        "zh-TW": "用信標進行定位，工團的支援馬上就到。",
+        "zh-CN": "用信标进行定位，工团的支援马上就到。",
+        "ja": "照準ビーコンで座標位置をマークしましょう。すぐに工業団の支援を呼べるはずです。",
+        "ko": "신호기로 위치를 표시하면 금방 공단의 지원이 도착할 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m4_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Let's end this quickly!",
+        "zh-TW": "速戰速決！",
+        "zh-CN": "速战速决！",
+        "ja": "よーっし、さっさとやっちゃおう！",
+        "ko": "속전속결!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m4_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_4_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Out of our way!",
+        "zh-TW": "別擋路！",
+        "zh-CN": "别挡道！",
+        "ja": "邪魔だなあ！",
+        "ko": "저리 비켜!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m4_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The UWST will fire at where you've marked.",
+        "zh-TW": "工團會遠程轟擊信標放置的位置。",
+        "zh-CN": "工团会远程轰击信标放置的位置。",
+        "ja": "照準ビーコンでマークされた場所を、工業団が遠隔で砲撃してくれます。",
+        "ko": "공단이 신호기의 위치에 원거리 폭격을 진행할 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e3m4_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_6_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Leave this to the crew mates. We should keep moving.",
+        "zh-TW": "這裡就交給工人們了，我們把握時間。",
+        "zh-CN": "这里就交给工人们了，我们抓紧时间。",
+        "ja": "ここは作業員に任せて、私たちは先を急ぎましょう。",
+        "ko": "이제 작업자분들한테 맡기자, 시간이 별로 없어."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e3m4_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_12_001",
+       "speaker": {
+        "en": "Aleeza Collins",
+        "zh-TW": "艾萊札·柯林斯",
+        "zh-CN": "艾莱扎·柯林斯",
+        "ja": "アリーザ・コリンズ",
+        "ko": "알리자 콜린스"
+       },
+       "text": {
+        "en": "Don't worry. We'll take it from here.",
+        "zh-TW": "放心吧，我們會接管這裡！",
+        "zh-CN": "放心吧，我们会接管这里！",
+        "ja": "大丈夫。ここは私たちで何とかするよ！",
+        "ko": "걱정하지 마세요, 여긴 저희가 맡을게요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m4_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_9_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, the Æther Test Site is right ahead!",
+        "zh-TW": "管理員，超域實驗場就在眼前了！",
+        "zh-CN": "管理员，超域试验场就在眼前了！",
+        "ja": "管理人、超域実験場は目の前です。行きましょう。",
+        "ko": "관리자, 초자연 실험장이 바로 앞이야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m4_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_10_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The sequence doesn't look right. Maybe one more try?",
+        "zh-TW": "好像順序不太對，我們再試一次？",
+        "zh-CN": "好像顺序不太对，我们再试一次？",
+        "ja": "うーん、順番が違うのかな。もう一回やってみようよ。",
+        "ko": "순서가 틀린 것 같아, 다시 한번 해보는 건 어때?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m4_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_11_001",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "Hit confirmed! Leave the rest to us!",
+        "zh-TW": "已確認完成目標打擊！剩下的交給我們！",
+        "zh-CN": "已确认完成目标打击！剩下的交给我们！",
+        "ja": "よし、目標は確認した。あとはわしらに任せろ！",
+        "ko": "목표가 쓰러진 걸 확인했네! 남은 건 우리한테 맡겨도 좋아!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m4_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_13_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "*Hakk, kaff*... The smoke is so thick. I can't see anything.",
+        "zh-TW": "咳咳……好濃的煙霧，什麼都看不見了。",
+        "zh-CN": "咳咳……好浓的烟雾，什么都看不见了。",
+        "ja": "けほっ……すごい煙……なんも見えないよ。",
+        "ko": "큼큼... 연기가 너무 짙어서 아무 것도 안 보여..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e3m4_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_14_001",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "Beautifully done! Now it's our turn to kick their butts!",
+        "zh-TW": "幹得漂亮！該我們上了，給他們點顏色瞧瞧！",
+        "zh-CN": "干得漂亮！该我们上了，给他们点颜色瞧瞧！",
+        "ja": "よくやった！　ここからはわしらの出番じゃ。目にもの見せてやる！",
+        "ko": "완벽해! 이제 우리가 등장할 차례인가? 본때를 보여주겠어!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e3m4_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The UWST retaliation will arrive soon.",
+        "zh-TW": "工團的反擊頃刻即到。",
+        "zh-CN": "工团的反击顷刻即到。",
+        "ja": "まもなく、「工業団の反撃」が始まりますね。",
+        "ko": "공단의 반격이 곧 시작될 거야."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e3m4_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_15_001",
+       "speaker": {
+        "en": "Fabian Collins",
+        "zh-TW": "法比安·柯林斯",
+        "zh-CN": "法比安·柯林斯",
+        "ja": "ファビアン・コリンズ",
+        "ko": "파비안 콜린스"
+       },
+       "text": {
+        "en": "Thanks a lot. The rest will be our job.",
+        "zh-TW": "感謝你們，接下來就是我們的工作了。",
+        "zh-CN": "感谢你们，接下来就是我们的工作了。",
+        "ja": "助かった。あとは俺たちに任せろ。",
+        "ko": "수고하셨습니다, 남은 건 저희가 처리하도록 하죠."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e3m4_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m4_8_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Almost done. Keep advancing!",
+        "zh-TW": "就差一點了，繼續前進！",
+        "zh-CN": "就差一点了，继续前进！",
+        "ja": "もう少しです。行きましょう。",
+        "ko": "이제 얼마 안 남았어, 이대로만 가는 거야!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [
+  "dlg_e3m4_8"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e3m4.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e3m4"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}
