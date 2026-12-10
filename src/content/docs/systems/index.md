@@ -37,4 +37,6 @@ sources:
 | [Innkeeping](/systems/innkeeping/) | Yuanyuan Manor Inn in Si's Painting: Inn Rating, themes, 44 recipes, operators' kitchen bonuses, the Ranch, Auto-Farmers and plots |
 | [Path of Glory](/systems/path-of-glory/) | Achievement medals: 8 categories, each medal's levels and conditions, Reforge, Trim and Verification of Finality |
 | [Crafting](/systems/crafting/) | Backpack crafting: 115 recipes in 5 sections, the Crafting Manual, the effects of 52 tacticals and 38 consumables, 21 personal devices |
+| [Trial of Swordmancy](/systems/trial-of-swordmancy/) | Wuling combat mode: Trial Arena levels, Wuling Stock Bills by Battle Points, the 28 Dataplates of 7 decks |
+| [Typhoeus's Archery Range](/systems/archery-range/) | Wuling archery mode: range levels, 5 arrow chips, 9 Simulation stages, 4 Daily Exercises |
 | [Names in three scripts](/systems/names/) | Operators, classes, elements, weapon types, factions and races in English, Traditional and Simplified Chinese |

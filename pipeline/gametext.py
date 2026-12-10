@@ -123,6 +123,18 @@ def page_texts(rel):
             out += [(s['name'], 'inline') for s in u['sources'] if 'name' in s]
         out += [(d[k], 'inline') for d in craft['devices'] for k in ('name', 'type', 'effect')]
         out += [(r['unlock']['hint'], 'inline') for r in craft['recipes'] if r['unlock'].get('hint')]
+    if rel in ('systems/trial-of-swordmancy.md', 'systems/archery-range.md'):
+        trials = json.load(open(os.path.join(ROOT, 'records', 'trials.json'), encoding='utf8'))
+        page = rel[len('systems/'):-len('.md')]
+        out += [(trials['terms'][t], 'inline') for t in trials['page_terms'][page]]
+        out += [(trials['names'][k], 'inline') for k in trials['page_names'][page]]
+        if page == 'trial-of-swordmancy':
+            return out
+        a = trials['archery']
+        out += [(lv['how'], 'inline') for lv in a['levels']]
+        out += [(c[k], 'inline') for c in a['chips'] for k in ('name', 'effect')]
+        out += [(s[k], 'inline') for s in a['stages'] for k in ('name', 'desc')]
+        out += [(d['name'], 'inline') for d in a['daily']] + [(g, 'inline') for g in a['groups'].values()]
     return out
 
 

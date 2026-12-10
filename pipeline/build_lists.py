@@ -1,9 +1,11 @@
 """Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
-materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage, Innkeeping, Path of Glory, Crafting.
+materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage, Innkeeping, Path of Glory, Crafting,
+Trial of Swordmancy, Typhoeus's Archery Range.
 
 Usage: python3 -I pipeline/build_lists.py
 Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level,trust,
-etchspace-salvage,innkeeping,path-of-glory,crafting}.md
+etchspace-salvage,innkeeping,path-of-glory,crafting,
+trial-of-swordmancy,archery-range}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -1937,6 +1939,235 @@ def crafting(lang):
     write('systems', 'crafting', lang, out)
 
 
+TRIALS = load('trials.json')
+WULING = {EN: 'Wuling', ZH: '武陵', JA: '武陵', KO: '무릉'}
+WIKIGG_FACILITY = 'https://endfield.wiki.gg/wiki/Facility_%28Regional_Development%29'
+# Its costs for Trial Arena levels 1 and 2 (read 2026-12-10); its Trial of Swordmancy page and the tables give 10,000 and 150,000.
+WIKIGG_FACILITY_COSTS = (30000, 60000)
+WIKIGG_ARCHERY = "https://endfield.wiki.gg/wiki/Typhoeus%27s_Archery_Range"
+
+
+def trial_terms(lang):
+    R = TRIALS
+    return (lambda en: R['terms'][en][lang]), (lambda x: inline(x[lang])), (lambda k: inline(R['names'][k][lang]))
+
+
+def table_source(lang, what, name):
+    L = chooser(lang)
+    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
+    return (L(f'{what[0]}, {name} (game data 1.7)', f'{what[1]}，{name}（遊戲資料 1.7）',
+              f'{what[2]}、{name}（ゲームデータ 1.7）', f'{what[3]}, {name}(게임 데이터 1.7)'), f'{blob}/{name}.json')
+
+
+def swordmancy(lang):
+    L = chooser(lang)
+    T, N, I = trial_terms(lang)
+    S = TRIALS['swordmancy']
+    sep = bp.sep_of(lang)
+    ts, arena, dbl, ab = T('Trial of Swordmancy'), T('Trial Arena'), T('Rewards Doubling'), T('Abandon')
+    free, ovf, bill, rdm = T('Free Trial Mode'), T('Data Overflow'), T('Wuling Stock Bill'), T('Regional Development Metric')
+    plate = L('Dataplate', '資料銘牌', 'データカード', '데이터 플레이트')
+    bpt = L('Battle Points', '戰力點', '戦力ポイント', '전투력 포인트')
+    rew = L('rewarded trial', '獎勵演算', '報酬演算', '보상 연산')
+    levels, plates = S['levels'], S['plates']
+    lv_all = {p['level'] for p in plates}
+    assert len(lv_all) == 1
+    elv = lv_all.pop()
+    titles = {x: TRIALS['terms']['Trial of Swordmancy'][x] for x in (EN, ZH, CN, JA, KO)}
+    desc = L(f'{ts} is a {WULING[EN]} combat mode that pays {bill}s by the {bpt} drawn.',
+             f'{ts}是武陵的戰鬥玩法：抽取{plate}、擊敗其上敵人，依{bpt}之和獲得{bill}。',
+             f'{ts}は武陵の戦闘モードで、{plate}を引いて敵を倒し、{bpt}の合計に応じて{bill}を得る。',
+             f'{josa(ts, TOPIC)} 무릉의 전투 모드로, {josa(plate, OBJ)} 뽑아 적을 쓰러뜨리고 {bpt} 합계에 따라 {josa(bill, OBJ)} 얻는다.')
+    caveat = L(f'Over 10 {bpt} triggers {ovf}: the {bpt} total resets to 0 and the enemies drawn gain {S["overflow_levels"]} levels.',
+               f'{bpt}之和超過 10 點會觸發{ovf}：{bpt}之和歸 0，抽出的敵人等級提高 {S["overflow_levels"]} 級。',
+               f'{bpt}の合計が10を超えると{ovf}が起き、{bpt}の合計は0に戻り、引いた敵のレベルが{S["overflow_levels"]}上がる。',
+               f'{bpt} 합계가 10을 넘으면 {josa(ovf, SUBJ)} 발생해 {bpt} 합계가 0으로 돌아가고, 뽑은 적의 레벨이 {S["overflow_levels"]} 오른다.')
+    facility = L('Endfield Talos Wiki, Facility (Regional Development)', 'Endfield Talos Wiki 的 Facility (Regional Development) 頁',
+                 'Endfield Talos Wiki、Facility (Regional Development)', 'Endfield Talos Wiki, Facility (Regional Development)')
+    sources = [(L(f'In-game tutorials and rule texts of {ts}, WikiTutorialPageTable (game data 1.7)',
+                  f'遊戲內{ts}的教學與規則文字，WikiTutorialPageTable（遊戲資料 1.7）',
+                  f'ゲーム内の{ts}のチュートリアルとルール文、WikiTutorialPageTable（ゲームデータ 1.7）',
+                  f'게임 내 {ts} 튜토리얼과 규칙 텍스트, WikiTutorialPageTable(게임 데이터 1.7)'),
+                bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'),
+               table_source(lang, ('Draws, trials per day, decks', '抽取張數、每日次數與牌庫', '引ける枚数・1日の回数・山札', '뽑기 수, 일일 횟수, 덱'),
+                            'SimulationTrainingConst'),
+               table_source(lang, (f'{arena} levels', f'{arena}等級', f'{arena}のレベル', f'{arena} 레벨'), 'SimulationTrainingLevelTable'),
+               table_source(lang, (f'{plate}s', plate, plate, plate), 'SimulationTrainingCardTable'),
+               table_source(lang, ('Decks', '牌庫', '山札', '덱'), 'SimulationTrainingCardPoolTable'),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (facility, WIKIGG_FACILITY)]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; game data 1.7',
+                                      '《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。ゲームデータ 1.7 による',
+                                      f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-10')
+    mission, vault, act = T('Trial of Swordmancy'), T('Deep Vaulted Steel'), T('Activate Trial Arena')
+    out += [L('## Rules', '## 規則', '## ルール', '## 규칙'), '',
+            L(f'- {ts} opens when the side mission [{mission}] reaches [{act}]. Complete the side mission [{vault}] to unlock [{mission}].',
+              f'- 在支線任務「{mission}」中完成「{act}」後開放；完成支線任務「{vault}」後才會出現「{mission}」。',
+              f'- サブ任務「{mission}」で「{act}」を完了すると開放される。「{mission}」はサブ任務「{vault}」の完了で解放される。',
+              f'- 서브 임무 [{mission}]에서 [{act}]를 완료하면 열린다. [{mission}]는 서브 임무 [{vault}]를 완료하면 해금된다.'),
+            L(f'- A trial draws up to {S["draws"]} {plate}s, then all their enemies attack at once. A {plate} carries 1 to 5 {bpt}; defeating every enemy pays {bill}s by the {bpt} total.',
+              f'- 每局最多抽 {S["draws"]} 張{plate}，再與所有銘牌上的敵人同時作戰；每張{plate}有 1 至 5 {bpt}，擊敗全部敵人後依{bpt}之和獲得{bill}。',
+              f'- 1回の演算で{plate}を最大{S["draws"]}枚引き、その敵すべてと同時に戦う。{plate}の{bpt}は1～5で、敵をすべて倒すと{bpt}の合計に応じて{bill}を得る。',
+              f'- 한 번의 연산에서 {josa(plate, OBJ)} 최대 {S["draws"]}장 뽑고, 그 적 전부와 동시에 싸운다. {plate}의 {josa(bpt, TOPIC)} 1~5이며, 적을 모두 쓰러뜨리면 {bpt} 합계에 따라 {josa(bill, OBJ)} 얻는다.'),
+            L(f'- Every enemy on a {plate} is level {elv}.',
+              f'- {plate}上的敵人都是 {elv} 級。',
+              f'- {plate}の敵はすべてレベル{elv}。',
+              f'- {plate}의 적은 모두 {elv}레벨이다.'),
+            L(f'- {S["rewarded"]} {rew}s a day. After them, {free} has no limit and no trial rewards; after a number of free trials in a day, enemy drops fall sharply until the next day.',
+              f'- 每日 {S["rewarded"]} 次{rew}；用完後進入{free}，次數不限、沒有演算獎勵。當日在{free}演算超過一定次數後，敵人掉落大幅減少，次日重置。',
+              f'- {rew}は1日{S["rewarded"]}回。使い切ると{free}になり、回数制限はなく演算報酬もない。1日に一定回数を超えると敵のドロップが大幅に減り、翌日にリセットされる。',
+              f'- {josa(rew, TOPIC)} 하루 {S["rewarded"]}회. 다 쓰면 {josa(free, SUBJ)} 되어 횟수 제한이 없고 연산 보상도 없다. 하루에 일정 횟수를 넘으면 적 드롭이 크게 줄고, 다음 날 초기화된다.'),
+            L(f'- {dbl} opens at {arena} level 2. It is set after the first draw and before the third; a won trial then pays double.',
+              f'- {dbl}在{arena}等級 2 起可用，於抽出第 1 張後、抽第 3 張前開啟；挑戰成功即獲得雙倍獎勵。',
+              f'- {dbl}は{arena}のレベル2から使え、1枚目を引いた後から3枚目を引く前まで有効にできる。挑戦に成功すると報酬が2倍になる。',
+              f'- {josa(dbl, TOPIC)} {arena} 2레벨부터 쓸 수 있으며, 첫 장을 뽑은 뒤부터 세 번째를 뽑기 전까지 켤 수 있다. 도전에 성공하면 보상이 2배가 된다.'),
+            L(f'- {ab}: {S["abandons"]} times a day; each {ab} after that costs one {rew}.',
+              f'- {ab}抽取結果每日 {S["abandons"]} 次；之後再{ab}會扣除 1 次{rew}。',
+              f'- {ab}は1日{S["abandons"]}回まで。それ以降の{ab}は{rew}の回数を1回減らす。',
+              f'- {josa(ab, TOPIC)} 하루 {S["abandons"]}회. 그 뒤의 {josa(ab, TOPIC)} {rew} 횟수를 1회 차감한다.'),
+            L(f'- The deck changes every {S["rotation"]} days among {len(S["deck_sizes"])} decks, which differ in size and enemies.',
+              f'- 銘牌庫每 {S["rotation"]} 天輪換一次，共 {len(S["deck_sizes"])} 副，銘牌數量與敵人種類各不相同。',
+              f'- 山札は{S["rotation"]}日ごとに{len(S["deck_sizes"])}種類の中で入れ替わり、枚数と敵の種類が変わる。',
+              f'- 플레이트 덱은 {S["rotation"]}일마다 {len(S["deck_sizes"])}종 중에서 바뀌며, 장수와 적 종류가 다르다.'),
+            L(f'- Raising the {arena} level takes progress in the mission [{mission}] and {bill}s.',
+              f'- 提升{arena}等級需要推進任務「{mission}」並花費{bill}。',
+              f'- {arena}のレベルを上げるには任務「{mission}」の進行と{bill}が必要。',
+              f'- {arena} 레벨을 올리려면 임무 [{mission}] 진행과 {josa(bill, SUBJ)} 필요하다.'), '']
+    out += [L(f'## {arena} levels', f'## {arena}等級', f'## {arena}のレベル', f'## {arena} 레벨'), '',
+            L(f'| Level | Cost ({bill}) | {rdm} | {dbl} per day | Most per trial |',
+              f'| 等級 | 費用（{bill}） | {rdm} | 每日{dbl}次數 | 單局最高獎勵 |',
+              f'| レベル | 費用（{bill}） | {rdm} | 1日の{dbl}回数 | 1回の最大報酬 |',
+              f'| 레벨 | 비용({bill}) | {rdm} | 일일 {dbl} 횟수 | 1회 최대 보상 |'),
+            '| --- | --- | --- | --- | --- |']
+    for lv in levels:
+        out.append(f"| {lv['level']} | {lv['cost']:,} | {lv['metric']:,} | {lv['doubling']} | {lv['awards'][-1]:,} |")
+    a, b = (f'{c:,}' for c in WIKIGG_FACILITY_COSTS)
+    out += ['', L(f"The English fan wiki's facility list gives the level 1 and 2 costs as {a} and {b} {bill}s[^1].",
+                  f'英文玩家維基的設施列表把 1 級與 2 級的費用寫成 {a} 與 {b} {bill}[^1]。',
+                  f'英語のファンWikiの施設一覧は、レベル1と2の費用を{a}と{b}{bill}としている[^1]。',
+                  f'영어 팬 위키의 시설 목록은 1레벨과 2레벨 비용을 {josa(a, AND)} {b} {josa(bill, TO)} 적는다[^1].'), '']
+    out += [L(f'## {T("Trial Rewards")}', f'## {T("Trial Rewards")}', f'## {T("Trial Rewards")}', f'## {T("Trial Rewards")}'), '',
+            L(f'{bill}s for a won {rew}, by {bpt} total and {arena} level, before {dbl}.',
+              f'獎勵演算成功時的{bill}，依{bpt}之和與{arena}等級，未計{dbl}。',
+              f'{rew}に勝ったときの{bill}。{bpt}の合計と{arena}のレベル別、{dbl}前。',
+              f'{rew} 성공 시 {bill}. {bpt} 합계와 {arena} 레벨별, {dbl} 전.'), '',
+            '| ' + L(f'{bpt} total', f'{bpt}之和', f'{bpt}合計', f'{bpt} 합계') + ' | '
+            + ' | '.join(L(f'Level {lv["level"]}', f'{lv["level"]} 級', f'Lv.{lv["level"]}', f'{lv["level"]}레벨') for lv in levels) + ' |',
+            '| --- |' + ' --- |' * len(levels)]
+    for pts in range(1, 11):
+        out.append(f'| {pts} | ' + ' | '.join(f"{lv['awards'][pts]:,}" for lv in levels) + ' |')
+    deck = L('Deck', '牌庫', '山札', '덱')
+    out += ['', L(f'## {plate}s', f'## {plate}', f'## {plate}', f'## {plate}'), '',
+            L('| Enemy |', '| 敵人 |', '| 敵 |', '| 적 |') + f' {bpt} |' + ''.join(f' {deck} {i + 1} |' for i in range(len(S['deck_sizes']))),
+            '| --- | --- |' + ' --- |' * len(S['deck_sizes'])]
+    for p in plates:
+        who = sep.join(f"{I(e['id'])} ×{e['count']}" for e in p['enemies'])
+        out.append(f"| {who} | {p['bp']} | " + ' | '.join(str(n) if n else '–' for n in p['decks']) + ' |')
+    out.append(L('| **Total** | |', '| **合計** | |', '| **合計** | |', '| **합계** | |') + ''.join(f' {n} |' for n in S['deck_sizes']))
+    out += ['', f'[^1]: [{facility}]({WIKIGG_FACILITY})']
+    write('systems', 'trial-of-swordmancy', lang, out)
+
+
+def archery(lang):
+    L = chooser(lang)
+    T, N, I = trial_terms(lang)
+    A = TRIALS['archery']
+    sep = bp.sep_of(lang)
+    colon = L(': ', '：', '：', ': ')
+    rng, chip, sim, daily = T("Typhoeus's Archery Range"), T('Arrow Chip'), T('Simulation'), T('Daily Exercise')
+    bill, rdm, setc, first = T('Wuling Stock Bill'), T('Regional Development Metric'), T('Set Chip'), T('1st Clear Rewards')
+    basic, adv = N(A['groups']['sim_level_basic']), N(A['groups']['sim_level_challenge'])
+    stages = {s['id']: s for s in A['stages']}
+    titles = {x: TRIALS['terms']["Typhoeus's Archery Range"][x] for x in (EN, ZH, CN, JA, KO)}
+    desc = L(f"{rng} is a {WULING[EN]} archery mode with {sim} and {daily} stages.",
+             f'{rng}是武陵的射箭玩法，以{chip}擊破標靶，有{sim}與{daily}兩類關卡。',
+             f'{rng}は武陵の弓術モードで、{chip}で的を壊す{sim}と{daily}のステージがある。',
+             f'{josa(rng, TOPIC)} 무릉의 활쏘기 모드로, {chip}으로 표적을 부수는 {josa(sim, AND)} {daily} 스테이지가 있다.')
+    gates = sep.join(f"{lv['level']}" for lv in A['levels'][1:])
+    caveat = L(f'Each {rng} level above 1 needs the previous {daily} stage cleared as well as {bill}s.',
+               f'{rng}升到 2 級以上，除了{bill}，還要先通關前一個{daily}關卡。',
+               f'{rng}をレベル2以上に上げるには、{bill}のほかに前の{daily}のクリアが必要。',
+               f'{josa(rng, OBJ)} 2레벨 이상으로 올리려면 {bill} 외에 이전 {daily} 클리어가 필요하다.')
+    assert gates
+    wiki = L("Endfield Talos Wiki, Typhoeus's Archery Range", "Endfield Talos Wiki 的 Typhoeus's Archery Range 頁",
+             "Endfield Talos Wiki、Typhoeus's Archery Range", "Endfield Talos Wiki, Typhoeus's Archery Range")
+    sources = [(L(f'In-game tutorials of {rng}, WikiTutorialPageTable (game data 1.7)', f'遊戲內{rng}的教學，WikiTutorialPageTable（遊戲資料 1.7）',
+                  f'ゲーム内の{rng}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {rng} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'),
+                bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'),
+               table_source(lang, ('Levels', '等級', 'レベル', '레벨'), 'TyphoeaArcheryLevelTable'),
+               table_source(lang, (f'{chip}s', chip, chip, chip), 'TyphoeaArcheryChipTable'),
+               table_source(lang, (f'{sim} stages', f'{sim}關卡', f'{sim}のステージ', f'{sim} 스테이지'), 'TyphoeaArcherySimulateTrainTable'),
+               table_source(lang, (f'{daily} stages', f'{daily}關卡', f'{daily}のステージ', f'{daily} 스테이지'), 'TyphoeaArcheryDailyTrainTable'),
+               table_source(lang, ('Targets of each stage', '各關卡的標靶', '各ステージの的', '스테이지별 표적'), 'DungeonTable'),
+               table_source(lang, (first, first, first, first), 'RewardTable'),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (wiki, WIKIGG_ARCHERY)]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; game data 1.7',
+                                      '《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。ゲームデータ 1.7 による',
+                                      f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-10')
+    cr = link(lang, CRAFT['terms']['Crafting'][lang], 'systems/crafting')
+    out += [L('## Rules', '## 規則', '## ルール', '## 규칙'), '',
+            L(f'- {bill}s raise the level of {rng}; each level opens more stages.',
+              f'- 花費{bill}提升靶場等級，等級越高開放的關卡越多。',
+              f'- {bill}で射場のレベルを上げ、レベルが上がるほどステージが増える。',
+              f'- {josa(bill, OBJ)} 써서 활터 레벨을 올리며, 레벨이 오를수록 스테이지가 늘어난다.'),
+            L(f'- Each {basic} stage gives the formula of an {chip} on its first clear; the chip is made in {cr} and works as a personal device.',
+              f'- 每個{basic}關卡首次通關時給予一種{chip}的配方，晶片在{cr}中製作，作為隨身裝置使用。',
+              f'- {basic}の各ステージは初回クリアで{chip}のレシピを1つ与える。チップは{cr}で作り、携帯アイテムとして使う。',
+              f'- {basic} 스테이지마다 최초 클리어 시 {chip} 레시피를 하나 준다. 칩은 {cr}에서 만들며 휴대 장치로 쓴다.'),
+            L(f'- {basic} stages fix their chips; in {adv} and {daily} stages, {setc} picks up to 2 chips.',
+              f'- {basic}關卡的晶片固定；{adv}與{daily}關卡以{setc}自選，最多同時配備 2 種。',
+              f'- {basic}はチップが固定。{adv}と{daily}では{setc}で最大2種類を選ぶ。',
+              f'- {josa(basic, TOPIC)} 칩이 고정이다. {josa(adv, AND)} {daily}에서는 {josa(setc, TO)} 최대 2종을 고른다.'),
+            L(f'- {daily} goals reset every day. {N(A["daily"][-1]["name"])} has a leaderboard.',
+              f'- {daily}的目標每日重置；{N(A["daily"][-1]["name"])}有排行榜。',
+              f'- {daily}の目標は毎日リセットされる。{N(A["daily"][-1]["name"])}にはランキングがある。',
+              f'- {daily} 목표는 매일 초기화된다. {N(A["daily"][-1]["name"])}에는 랭킹이 있다.'), '']
+    assert [d['ranked'] for d in A['daily']] == [False] * (len(A['daily']) - 1) + [True]
+    out += [L('## Levels', '## 靶場等級', '## 射場のレベル', '## 활터 레벨'), '',
+            L(f'| Level | Cost ({bill}) | {rdm} | Condition |', f'| 等級 | 費用（{bill}） | {rdm} | 條件 |',
+              f'| レベル | 費用（{bill}） | {rdm} | 条件 |', f'| 레벨 | 비용({bill}) | {rdm} | 조건 |'),
+            '| --- | --- | --- | --- |']
+    for lv in A['levels']:
+        out.append(f"| {lv['level']} | {lv['cost']:,} | {lv['metric']:,} | {N(lv['how'])} |")
+    out += ['', f'## {chip}', '',
+            L(f'| {chip} | Effect | Unlocked by |', f'| {chip} | 效果 | 解鎖關卡 |', f'| {chip} | 効果 | 解放ステージ |', f'| {chip} | 효과 | 해금 스테이지 |'),
+            '| --- | --- | --- |']
+    for c in A['chips']:
+        out.append(f"| {N(c['name'])} | {N(c['effect'])} | {basic}{L(': ', '·', '・', ': ')}{N(stages[c['stage']]['name'])} |")
+    lvl = L('Range level', '靶場等級', '射場レベル', '활터 레벨')
+    after = L('After', '前置關卡', '前提ステージ', '선행 스테이지')
+    tg = L('Targets', '標靶', '的', '표적')
+    chips_l = L('Chips', '晶片', 'チップ', '칩')
+    out += ['', f'## {sim}']
+    for g, gname in (('sim_level_basic', basic), ('sim_level_challenge', adv)):
+        out += ['', f'### {gname}', '']
+        for s in A['stages']:
+            if s['group'] != g:
+                continue
+            out += [f"- **{N(s['name'])}**", f"  - {N(s['desc'])}", f"  - {lvl}{colon}{s['level']}"]
+            if s['after']:
+                out.append(f"  - {after}{colon}{N(stages[s['after']]['name'])}")
+            if s['chips']:
+                out.append(f"  - {chips_l}{colon}{sep.join(I(c) for c in s['chips'])}")
+            out += [f"  - {tg}{colon}{sep.join(I(t) for t in s['targets'])}",
+                    f"  - {first}{colon}{sep.join(f'{I(b['id'])} ×{b['count']:,}' for b in s['reward'])}"]
+    out += ['', L(f'The English fan wiki\'s stage list opens {N(stages["dung02_archery03"]["name"])} at level 2 and {N(stages["dung02_archery04"]["name"])} at level 3, and adds {I("tatget_005_shield")} to {N(stages["dung02_archery09"]["name"])}[^1].',
+                  f'英文玩家維基的關卡列表把{N(stages["dung02_archery03"]["name"])}寫成 2 級、{N(stages["dung02_archery04"]["name"])}寫成 3 級開放，並在{N(stages["dung02_archery09"]["name"])}多列{I("tatget_005_shield")}[^1]。',
+                  f'英語のファンWikiのステージ一覧は、{N(stages["dung02_archery03"]["name"])}をレベル2、{N(stages["dung02_archery04"]["name"])}をレベル3で開放とし、{N(stages["dung02_archery09"]["name"])}に{I("tatget_005_shield")}を加えている[^1]。',
+                  f'영어 팬 위키의 스테이지 목록은 {josa(N(stages["dung02_archery03"]["name"]), OBJ)} 2레벨, {josa(N(stages["dung02_archery04"]["name"]), OBJ)} 3레벨에 여는 것으로 적고, {N(stages["dung02_archery09"]["name"])}에 {josa(I("tatget_005_shield"), OBJ)} 더한다[^1].')]
+    out += ['', f'## {daily}', '',
+            L(f'| Stage | {lvl} |', f'| 關卡 | {lvl} |', f'| ステージ | {lvl} |', f'| 스테이지 | {lvl} |'), '| --- | --- |']
+    for d in A['daily']:
+        out.append(f"| {N(d['name'])} | {d['level']} |")
+    out += ['', f'[^1]: [{wiki}]({WIKIGG_ARCHERY})']
+    write('systems', 'archery-range', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -1952,4 +2183,6 @@ if __name__ == '__main__':
         innkeeping(lang)
         glory(lang)
         crafting(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting written in', ', '.join(LANGS))
+        swordmancy(lang)
+        archery(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting, trial-of-swordmancy, archery-range written in', ', '.join(LANGS))

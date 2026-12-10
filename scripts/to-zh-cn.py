@@ -52,6 +52,10 @@ FIXES = {
     # Shifts of a Dijiang room are 班组 in the game's Simplified text; 小组 elsewhere (危机处理小组) stays.
     'systems/dijiang.md': [('A、B 两个小组', 'A、B 两个班组')],
     'versions/1-6.md': [('A、B 两个小组', 'A、B 两个班组')],
+    # 資料銘牌 and 資料過載 are 数据铭牌 and 数据溢出 in the game's Simplified text.
+    'systems/trial-of-swordmancy.md': [('资料铭牌', '数据铭牌'), ('资料过载', '数据溢出')],
+    # 標靶 is 靶标 in the game's Simplified text; game texts are swapped after these.
+    'systems/archery-range.md': [('箭矢晶片击破标靶', '箭矢晶片击破靶标'), ('  - 标靶：', '  - 靶标：'), ('各关卡的标靶', '各关卡的靶标')],
 }
 
 

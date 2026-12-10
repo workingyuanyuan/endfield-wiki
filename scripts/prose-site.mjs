@@ -33,6 +33,19 @@ export default {
 			for (const r of c.recipes) texts.push(r.unlock.hint);
 			return lines(texts, lang);
 		}
+		if (bare === 'systems/trial-of-swordmancy/' || bare === 'systems/archery-range/') {
+			const t = json('records/trials.json');
+			const a = t.archery;
+			const page = bare.slice('systems/'.length, -1);
+			const texts = [...t.page_terms[page].map((k) => t.terms[k]), ...t.page_names[page].map((k) => t.names[k])];
+			if (page === 'archery-range') texts.push(...a.levels.map((l) => l.how), ...Object.values(a.groups));
+			if (page === 'archery-range') {
+				for (const c of a.chips) texts.push(c.name, c.effect);
+				for (const s of a.stages) texts.push(s.name, s.desc);
+				for (const d of a.daily) texts.push(d.name);
+			}
+			return lines(texts, lang);
+		}
 		const story = /^story\/([a-z-]+)\/$/.exec(bare);
 		if (story && existsSync(new URL(`../records/story/${story[1]}.json`, import.meta.url))) {
 			const rec = json(`records/story/${story[1]}.json`);
