@@ -65,6 +65,10 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: 「寻遗散记」版本更新说明
     url: https://endfield.gryphline.com/en-us/news/0758
+  - title: "NGA 论坛讨论串：基础寻访 300 次自选"
+    url: https://bbs.nga.cn/read.php?tid=47737341
+  - title: "游戏内寻访画面的文字，TextTable（游戏数据 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
   - title: Endfield Talos Wiki 的 Headhunting 页（概率、65 与 80 次、50% 概率提升比例、新手寻访）
     url: https://endfield.wiki.gg/wiki/Headhunting
 ---
@@ -77,7 +81,7 @@ sources:
 
 | 类型 | 开放期间 | 内容 | 可使用 |
 | --- | --- | --- | --- |
-| 基础寻访 | 常驻 | 基础卡池，没有概率提升 | 基础寻访凭证 |
+| 基础寻访 | 常驻 | 基础卡池，没有概率提升；累计寻访 300 次后可自选调用一位干员，仅限一次[^1] | 基础寻访凭证 |
 | 特许寻访（UP 池） | 一次一期，从「熔火灼痕」到「万物更新」每期约 16 至 35 天 | 一名概率提升的 6 星干员；卡池共 8 名 6 星干员 | 该期专属寻访凭证、特许寻访凭证、嵌晶玉 |
 | 重构寻访（复刻池） | 依名称编号（#1、#2）；自 1.5 版起 | 曾经概率提升的干员再次登场；卡池共 6 名 6 星干员 | 特许寻访凭证、嵌晶玉 |
 | 特殊寻访 | 辉光庆典，1.2 版 | 没有概率提升；4 名 6 星干员，累计 120 次可从中免费选一名 | 流光庆时寻访凭证、特许寻访凭证、嵌晶玉 |
@@ -188,3 +192,5 @@ sources:
 | 4 星 | 20 |
 
 特许寻访、重构寻访与特殊寻访都给这些数量，从活动、购买与自选凭证获得的干员也相同。武库配额用于在[武库申领](/zh-cn/systems/arsenal/)取得武器。
+
+[^1]: [NGA 论坛讨论串：基础寻访 300 次自选](https://bbs.nga.cn/read.php?tid=47737341)

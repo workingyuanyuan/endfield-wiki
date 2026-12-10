@@ -65,6 +65,10 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: 「尋遺散記」版本更新說明
     url: https://endfield.gryphline.com/en-us/news/0758
+  - title: "NGA 論壇討論串：基礎尋訪 300 次自選"
+    url: https://bbs.nga.cn/read.php?tid=47737341
+  - title: "遊戲內尋訪畫面的文字，TextTable（遊戲資料 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
   - title: Endfield Talos Wiki 的 Headhunting 頁（機率、65 與 80 次、50% 機率提升比例、新手尋訪）
     url: https://endfield.wiki.gg/wiki/Headhunting
 ---
@@ -77,7 +81,7 @@ sources:
 
 | 類型 | 開放期間 | 內容 | 可使用 |
 | --- | --- | --- | --- |
-| 基礎尋訪 | 常駐 | 基礎卡池，沒有機率提升 | 基礎尋訪憑證 |
+| 基礎尋訪 | 常駐 | 基礎卡池，沒有機率提升；累計尋訪 300 次後可自選調用一位幹員，僅限一次[^1] | 基礎尋訪憑證 |
 | 特許尋訪（UP 池） | 一次一期，從「熔火灼痕」到「萬物更新」每期約 16 至 35 天 | 一名機率提升的 6 星幹員；卡池共 8 名 6 星幹員 | 該期專屬尋訪憑證、特許尋訪憑證、嵌晶玉 |
 | 重構尋訪（復刻池） | 依名稱編號（#1、#2）；自 1.5 版起 | 曾經機率提升的幹員再次登場；卡池共 6 名 6 星幹員 | 特許尋訪憑證、嵌晶玉 |
 | 特殊尋訪 | 輝光慶典，1.2 版 | 沒有機率提升；4 名 6 星幹員，累計 120 次可從中免費選一名 | 流光慶時尋訪憑證、特許尋訪憑證、嵌晶玉 |
@@ -188,3 +192,5 @@ sources:
 | 4 星 | 20 |
 
 特許尋訪、重構尋訪與特殊尋訪都給這些數量，從活動、購買與自選憑證獲得的幹員也相同。武庫配額用於在[武庫申領](/zh-tw/systems/arsenal/)取得武器。
+
+[^1]: [NGA 論壇討論串：基礎尋訪 300 次自選](https://bbs.nga.cn/read.php?tid=47737341)
