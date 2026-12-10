@@ -106,6 +106,13 @@ def page_texts(rel):
         out += [(u, 'inline') for lv in inn['levels'] for u in lv['unlocks']]
         out += [(t[k], 'inline') for t in inn['themes'] for k in ('menu', 'effect', 'bonus') if t[k]]
         out += [(t['text'], 'inline') for t in inn['tasks']]
+    if rel == 'systems/path-of-glory.md':
+        glory = json.load(open(os.path.join(ROOT, 'records', 'glory.json'), encoding='utf8'))
+        out += [(m['name'], 'inline') for m in glory['medals']]
+        out += [(c, 'inline') for m in glory['medals'] for lv in m['levels'] for c in lv['conditions']]
+        out += [(c, 'inline') for m in glory['medals'] for c in m.get('trim', [])]
+        out += [(c['name'], 'inline') for c in glory['categories']]
+        out += [(g['name'], 'inline') for c in glory['categories'] for g in c['groups'] if g['name']]
     return out
 
 

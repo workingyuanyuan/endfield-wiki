@@ -68,7 +68,7 @@ export default defineConfig({
 				{
 					label: 'Systems',
 					translations: { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
-					items: [{ slug: 'systems' }, { slug: 'systems/headhunting' }, { slug: 'systems/arsenal' }, { slug: 'systems/combat' }, { slug: 'systems/operator-progression' }, { slug: 'systems/sanity' }, { slug: 'systems/authority-level' }, { slug: 'systems/materials' }, { slug: 'systems/weapons' }, { slug: 'systems/gear' }, { slug: 'systems/enemies' }, { slug: 'systems/dijiang' }, { slug: 'systems/trust' }, { slug: 'systems/etchspace-salvage' }, { slug: 'systems/innkeeping' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/platforms' }, { slug: 'systems/names' }],
+					items: [{ slug: 'systems' }, { slug: 'systems/headhunting' }, { slug: 'systems/arsenal' }, { slug: 'systems/combat' }, { slug: 'systems/operator-progression' }, { slug: 'systems/sanity' }, { slug: 'systems/authority-level' }, { slug: 'systems/materials' }, { slug: 'systems/weapons' }, { slug: 'systems/gear' }, { slug: 'systems/enemies' }, { slug: 'systems/dijiang' }, { slug: 'systems/trust' }, { slug: 'systems/etchspace-salvage' }, { slug: 'systems/innkeeping' }, { slug: 'systems/path-of-glory' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/platforms' }, { slug: 'systems/names' }],
 				},
 				{
 					label: 'AIC',

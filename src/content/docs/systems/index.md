@@ -35,4 +35,5 @@ sources:
 | [Trust and Gifts](/systems/trust/) | Trust levels and what they unlock, gift rules and the daily limit, the hobbies and gift preference of every operator |
 | [Etchspace Salvage](/systems/etchspace-salvage/) | Derangement and extraction in the Valley's Aberrants, the six zones and their drops, Research and Focus Commissions, Operation Metrics rewards |
 | [Innkeeping](/systems/innkeeping/) | Yuanyuan Manor Inn in Si's Painting: Inn Rating, themes, 44 recipes, operators' kitchen bonuses, the Ranch, Auto-Farmers and plots |
+| [Path of Glory](/systems/path-of-glory/) | Achievement medals: 8 categories, each medal's levels and conditions, Reforge, Trim and Verification of Finality |
 | [Names in three scripts](/systems/names/) | Operators, classes, elements, weapon types, factions and races in English, Traditional and Simplified Chinese |

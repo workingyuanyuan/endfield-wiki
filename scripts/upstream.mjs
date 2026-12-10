@@ -45,7 +45,7 @@ const REPO = 'rmxlinux/EndfieldData';
 // The scripts that read the game data tables, and the one that holds the commit they read.
 const TABLE_READERS = ['pipeline/ed_extract.py', 'pipeline/names_jako.py', 'pipeline/build_lists.py', 'pipeline/ed_sanity.py',
 	'pipeline/ed_materials.py', 'pipeline/ed_authority.py', 'pipeline/ed_trust.py', 'pipeline/ed_etchspace.py',
-	'pipeline/ed_inn.py'];
+	'pipeline/ed_inn.py', 'pipeline/ed_glory.py'];
 const PINNING = ['pipeline/ed_extract.py', 'pipeline/names_jako.py'];
 const TABLE_NAME = /\b[A-Z][A-Za-z0-9]*Table(?:_[A-Z]{2})?\b/g;
 // Tables read through table('<name>') whose names do not end in Table (DungeonConst, SpaceshipConst).

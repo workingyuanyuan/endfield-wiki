@@ -1678,6 +1678,109 @@ def innkeeping(lang):
     write('systems', 'innkeeping', lang, out)
 
 
+GLORY = load('glory.json')
+MEDAL_LEVEL = {1: 'Ⅰ', 2: 'Ⅱ', 3: 'Ⅲ'}
+
+
+def glory(lang):
+    L = chooser(lang)
+    R = GLORY
+    T = lambda en: R['terms'][en][lang]  # noqa: E731
+    N = lambda x: x[lang]  # noqa: E731
+    sep = bp.sep_of(lang)
+    pg, em, rf, tr, vf, pf = T('Path of Glory'), T('Engraved Medal'), T('Reforge'), T('Trim'), T('Verification of Finality'), T('Profile')
+    cats = R['categories']
+    total = sum(c['count'] for c in cats)
+    medals = R['medals']
+    event = next(c for c in cats if c['id'] == 'achv_type_event')
+    hidden = [c for c in cats if c['hidden']]
+    assert len(hidden) == 1
+    hid = hidden[0]
+    n_rf = sum(len(m['levels']) > 1 for m in medals)
+    n_tr = sum('trim' in m for m in medals)
+    fin = [m for m in medals if m.get('finality')]
+    titles = {EN: 'Path of Glory', ZH: R['terms']['Path of Glory'][ZH], 'zh-CN': R['terms']['Path of Glory']['zh-CN'],
+              JA: R['terms']['Path of Glory'][JA], KO: R['terms']['Path of Glory'][KO]}
+    desc = L(f'Path of Glory is the achievement system: {total} engraved medals in {len(cats)} categories, each earned by a condition.',
+             f'{pg}是成就系統，共 {len(cats)} 類 {total} 枚{em}，各自達成條件後獲得。',
+             f'{pg}は実績システムで、{len(cats)}種類・計{total}個の{em}があり、条件を達成すると入手できる。',
+             f'{josa(pg, TOPIC)} 업적 시스템으로, {len(cats)}종류 총 {total}개의 {josa(em, SUBJ)} 있으며 조건을 달성하면 얻는다.')
+    caveat = L(f'If {em}s of a higher rarity are added later, a medal loses its {vf} for good and the new medal takes it over.',
+               f'若日後加入更高稀有度的{em}，原本獎章的{vf}會永久移除，轉移到新獎章上。',
+               f'今後より高いレアリティの{em}が追加されると、元の勲章の{vf}は永久に取り消され、新しい勲章に移る。',
+               f'이후 더 높은 희귀도의 {josa(em, SUBJ)} 추가되면 기존 훈장의 {josa(vf, TOPIC)} 영구히 사라지고 새 훈장으로 옮겨진다.')
+    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
+    sources = [(L(f'In-game tutorials on {pg} and the {pf}, WikiTutorialPageTable (game data 1.7)', f'遊戲內{pg}與{pf}的教學，WikiTutorialPageTable（遊戲資料 1.7）',
+                  f'ゲーム内の{pg}・{pf}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {pg}·{pf} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), blob + '/WikiTutorialPageTable.json'),
+               (L('Medals and their conditions, AchievementTable (game data 1.7)', '獎章與條件，AchievementTable（遊戲資料 1.7）',
+                  '勲章と条件、AchievementTable（ゲームデータ 1.7）', '훈장과 조건, AchievementTable(게임 데이터 1.7)'), blob + '/AchievementTable.json'),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; medals from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；獎章出自遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。勲章はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 훈장은 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-10')
+    fin_names = sep.join(N(m['name']) for m in fin)
+    out += [L('## Rules', '## 規則', '## ルール', '## 규칙'), '',
+            L(f'- The {pf} shows the medals chosen for display to other players.',
+              f'- {pf}會向其他玩家展示選定的獎章。',
+              f'- {pf}では、選んだ勲章をほかのプレイヤーに見せられる。',
+              f'- {josa(pf, TOPIC)} 고른 훈장을 다른 플레이어에게 보여 준다.'),
+            L(f'- A medal has a level from Ⅰ to Ⅲ. {n_rf} medals can be {rf}d: meeting the condition of the next level raises the level and changes the look.',
+              f'- 獎章有 Ⅰ 到 Ⅲ 級。{n_rf} 枚獎章可以{rf}：達成下一級的條件後，等級提升，外觀也會改變。',
+              f'- 勲章のレベルはⅠ〜Ⅲ。{n_rf}個の勲章は{rf}でき、次のレベルの条件を達成するとレベルが上がり、外見も変わる。',
+              f'- 훈장 레벨은 Ⅰ~Ⅲ이다. {n_rf}개 훈장은 {josa(rf, OBJ)} 할 수 있으며, 다음 레벨 조건을 달성하면 레벨이 오르고 외형도 바뀐다.'),
+            L(f'- {n_tr} medals can be given a {tr} by meeting one more condition.',
+              f'- {n_tr} 枚獎章再達成一項條件即可{tr}。',
+              f'- {n_tr}個の勲章は、もう1つの条件を達成すると{tr}できる。',
+              f'- {n_tr}개 훈장은 조건을 하나 더 달성하면 {josa(tr, OBJ)} 할 수 있다.'),
+            L(f'- {len(fin)} rare medals ({fin_names}) can undergo {vf} once {rf}d to Ⅲ.',
+              f'- {len(fin)} 枚稀有獎章（{fin_names}）{rf}到 Ⅲ 級後可進行{vf}。',
+              f'- レアな勲章{len(fin)}個（{fin_names}）は、Ⅲまで{rf}すると{vf}を受けられる。',
+              f'- 희귀 훈장 {len(fin)}개({fin_names})는 Ⅲ까지 {rf}하면 {josa(vf, OBJ)} 받을 수 있다.'),
+            L(f'- {N(hid["name"])} medals stay out of view in {pg} until earned.',
+              f'- {N(hid["name"])}在獲得前不會顯示在{pg}中。',
+              f'- {N(hid["name"])}は入手するまで{pg}に表示されない。',
+              f'- {josa(N(hid["name"]), TOPIC)} 얻기 전에는 {pg}에 표시되지 않는다.'),
+            L(f'- The {event["count"]} {N(event["name"])} medals come from events.',
+              f'- {N(event["name"])}共 {event["count"]} 枚，來自活動。',
+              f'- {N(event["name"])}{event["count"]}個はイベントで入手する。',
+              f'- {N(event["name"])} {event["count"]}개는 이벤트에서 얻는다.'), '',
+            L('## Categories', '## 分類', '## 分類', '## 분류'), '',
+            L('| Category | Groups | Medals |', '| 分類 | 子分類 | 獎章數 |', '| 分類 | 小分類 | 勲章数 |', '| 분류 | 하위 분류 | 훈장 수 |'), '| --- | --- | --- |']
+    for c in cats:
+        groups = sep.join(N(g['name']) for g in c['groups'] if g['name']) or '–'
+        out.append(f"| {N(c['name'])} | {groups} | {c['count']} |")
+    head = L('| Medal | Level | Condition |', '| 獎章 | 等級 | 條件 |', '| 勲章 | レベル | 条件 |', '| 훈장 | 레벨 | 조건 |')
+    trim_head = L(f' {tr} |', f' {tr} |', f' {tr} |', f' {tr} |')
+
+    def table(rows):
+        with_trim = any('trim' in m for m in rows)
+        lines = [head + (trim_head if with_trim else ''), '| --- | --- | --- |' + (' --- |' if with_trim else '')]
+        for m in rows:
+            lv = m['levels']
+            rng = MEDAL_LEVEL[lv[0]['level']] + (f"–{MEDAL_LEVEL[lv[-1]['level']]}" if len(lv) > 1 else '')
+            if len(lv) > 1:
+                cond = L('; ', '；', '；', '; ').join(f"{MEDAL_LEVEL[x['level']]}{L(': ', '：', '：', ': ')}{sep.join(inline(c[lang]) for c in x['conditions'])}" for x in lv)
+            else:
+                cond = sep.join(inline(c[lang]) for c in lv[0]['conditions'])
+            row = f"| {N(m['name'])} | {rng} | {cond} |"
+            if with_trim:
+                row += f" {sep.join(inline(c[lang]) for c in m['trim']) if 'trim' in m else '–'} |"
+            lines.append(row)
+        return lines
+
+    for c in cats:
+        if c['id'] == event['id']:
+            continue
+        out += ['', f"## {N(c['name'])}"]
+        named = [g for g in c['groups'] if g['name']]
+        if not named:
+            out += [''] + table([m for m in medals if m['category'] == c['id']])
+            continue
+        for g in c['groups']:
+            out += ['', f"### {N(g['name'])}", ''] + table([m for m in medals if m['group'] == g['id']])
+    write('systems', 'path-of-glory', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -1691,4 +1794,5 @@ if __name__ == '__main__':
         trust(lang)
         etchspace(lang)
         innkeeping(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping written in', ', '.join(LANGS))
+        glory(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory written in', ', '.join(LANGS))

@@ -119,10 +119,18 @@ def page(src, rel):
     for texts, form in page_texts(rel):
         render = quoted if form == 'quoted' else inline
         swaps.append(('\n'.join(conv(x) for x in render(texts['zh-TW']).split('\n')), render(texts['zh-CN'])))
-    for a, b in sorted(swaps, key=lambda ab: -len(ab[0])):
+    # Each text becomes a placeholder first, so that a shorter text (a name) does not match inside a
+    # longer one already swapped; a text found only inside a longer one is swapped with it.
+    done = []
+    for k, (a, b) in enumerate(sorted(swaps, key=lambda ab: -len(ab[0]))):
         if a not in body:
+            if any(a in d for d in done):
+                continue
             sys.exit(f'{rel}: game text not found after conversion: {a[:40]}')
-        body = body.replace(a, b)
+        body = body.replace(a, f'\x00{k}\x00')
+        done.append(a)
+    for k, (a, b) in enumerate(sorted(swaps, key=lambda ab: -len(ab[0]))):
+        body = body.replace(f'\x00{k}\x00', b)
     body = body.replace('/zh-tw/', '/zh-cn/')
 
     dst = os.path.join(root, 'zh-cn', rel)
