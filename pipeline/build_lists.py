@@ -1,8 +1,9 @@
 """Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
-materials, Authority and Exploration Levels, trust and gifts.
+materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage.
 
 Usage: python3 -I pipeline/build_lists.py
-Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level,trust}.md
+Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level,trust,
+etchspace-salvage}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -1186,6 +1187,209 @@ def trust(lang):
     write('systems', 'trust', lang, out)
 
 
+ETCH = load('etchspace.json')
+
+
+def etchspace(lang):
+    L = chooser(lang)
+    R = ETCH
+    T = lambda en: R['terms'][en][lang]  # noqa: E731
+    I = lambda i: R['items'][i][lang]  # noqa: E731
+    sep = bp.sep_of(lang)
+    es, va, dr, dl, om = T('Etchspace Salvage'), T("Valley's Aberrants"), T('Derangement'), T('Derangement Limit'), T('Operation Metrics')
+    fc, rc, kc, ic, ac = T('Focus Commission'), T('Research Commission'), T('Key Commission'), T('Isolation Container'), T('Aurylene Crystal')
+    vs, pn, pm, pc, est = T('Valuables Stash'), T('Precipitation Nodule'), T('Precipitation Manifest'), T('Precipitation Crystal'), T('Exploration Support Tech')
+    al = T('Authority Level')
+    ae = [x[lang] for x in R['terms']['Aberrant Exploration']]
+    oro = I('item_diamond')
+    n = lambda x: f'{x:,}'  # noqa: E731
+    bundle = lambda rows: sep.join(f"{I(r['id'])} {n(r['count'])}" for r in rows)  # noqa: E731
+    raid = R['raid']
+    dtech = next(t for t in R['techs'] if t['type'] == 2)
+    btech = next(t for t in R['techs'] if t['type'] == 1)
+    assert raid['sanity'] == 0
+    titles = {EN: 'Etchspace Salvage', ZH: R['terms']['Etchspace Salvage'][ZH], CN: R['terms']['Etchspace Salvage'][CN],
+              JA: R['terms']['Etchspace Salvage'][JA], KO: R['terms']['Etchspace Salvage'][KO]}
+    desc = L(f"Etchspace Salvage is a {T('Sanity')}-free mode: loot the {va} and get out before {dr} maxes out.",
+             f'{es}是在{va}收集物品、趕在{dr}到達上限前撤離的玩法，不消耗{T("Sanity")}。',
+             f'{es}は{va}で物資を集め、{dr}が上限に達する前に撤退するモードで、{T("Sanity")}を消費しない。',
+             f'{josa(es, TOPIC)} {va}에서 물자를 모아 {josa(dr, SUBJ)} 최대치에 이르기 전에 철수하는 모드로, {josa(T("Sanity"), OBJ)} 소모하지 않는다.')
+    caveat = L(f'Each {om} milestone reward can be claimed once; what renews every week is the {fc}s.',
+               f'{om}每階獎勵只能領一次；每週更新的是{fc}。',
+               f'{om}の各段階の報酬は1回だけ受け取れる。毎週更新されるのは{fc}である。',
+               f'{om} 단계별 보상은 한 번만 받을 수 있다. 매주 갱신되는 것은 {fc}이다.')
+    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
+    wgg = 'https://endfield.wiki.gg/wiki/Etchspace_Salvage'
+    wggc = 'https://endfield.wiki.gg/wiki/Etchspace_Salvage/Commissions'
+    sources = [(L(f'In-game tutorials on {es}, WikiTutorialPageTable (game data 1.7)', f'遊戲內{es}的教學，WikiTutorialPageTable（遊戲資料 1.7）',
+                  f'ゲーム内の{es}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {es} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), blob + '/WikiTutorialPageTable.json'),
+               (L(f'In-game rule notes of {es}, InstructionBook (game data 1.7)', f'遊戲內{es}的規則說明，InstructionBook（遊戲資料 1.7）',
+                  f'ゲーム内の{es}のルール説明、InstructionBook（ゲームデータ 1.7）', f'게임 내 {es} 규칙 설명, InstructionBook(게임 데이터 1.7)'), blob + '/InstructionBook.json'),
+               (L(f'In-game text of the {es} screens, TextTable (game data 1.7)', f'遊戲內{es}畫面的文字，TextTable（遊戲資料 1.7）',
+                  f'ゲーム内の{es}画面のテキスト、TextTable（ゲームデータ 1.7）', f'게임 내 {es} 화면 텍스트, TextTable(게임 데이터 1.7)'), blob + '/TextTable.json'),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (L('Endfield Talos Wiki, Etchspace Salvage', 'Endfield Talos Wiki 的 Etchspace Salvage 頁', 'Endfield Talos Wiki、Etchspace Salvage', 'Endfield Talos Wiki, Etchspace Salvage'), wgg),
+               (L('Endfield Talos Wiki, Etchspace Salvage/Commissions', 'Endfield Talos Wiki 的 Etchspace Salvage/Commissions 頁', 'Endfield Talos Wiki、Etchspace Salvage/Commissions',
+                  'Endfield Talos Wiki, Etchspace Salvage/Commissions'), wggc)]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-10')
+
+    W = R['wikigg']
+    all_ = link(lang, al, 'systems/authority-level')
+    d0, dmax, sec = dtech['base'], dtech['max'], raid['exitSeconds']
+    out += [L('## Rules', '## 規則', '## ルール', '## 규칙'), '',
+            L(f'- {es} opens at {all_} {W['unlockLevel']}, once the mission "{T("The Mission Continues")}" is done[^1].',
+              f'- {all_}達到 {W['unlockLevel']} 並完成任務「{T("The Mission Continues")}」後開放[^1]。',
+              f'- {all_}{W['unlockLevel']}に達し、任務「{T("The Mission Continues")}」をクリアすると開放される[^1]。',
+              f'- {all_} {W['unlockLevel']}를 달성하고 임무 「{T("The Mission Continues")}」{josa(T("The Mission Continues"), OBJ)[len(T("The Mission Continues")):]} 완료하면 개방된다[^1].'),
+            L(f'- {dr} rises over time, and also when you open the core of a {pc}, open a storage point or enter combat. It stops rising in a safe zone, and rises faster in later zones.',
+              f'- {dr}隨時間上升，打開{pc}的核心、打開儲物點與進入戰鬥時也會增加；待在安全區時停止上升，越後面的區域上升越快。',
+              f'- {dr}は時間とともに上がり、{pc}のコアを開く・保管ポイントを開く・戦闘に入るときにも増える。安全区域では上がらず、奥の区域ほど速く上がる。',
+              f'- {josa(dr, TOPIC)} 시간이 지나면 오르고, {pc} 코어를 열거나 보관 지점을 열거나 전투에 들어갈 때도 오른다. 안전 구역에서는 오르지 않으며, 뒤쪽 구역일수록 빨리 오른다.'),
+            L(f'- When {dr} reaches its limit ({d0} at first, up to {n(dmax)} through {rc}s), the team is forced out after {sec} seconds and the run is tallied at once.',
+              f'- {dr}到達上限（起初 {d0}，靠{rc}最高提升到 {n(dmax)}）時，隊伍在 {sec} 秒後被強制撤離並立即結算。',
+              f'- {dr}が上限（初期{d0}、{rc}で最大{n(dmax)}）に達すると、{sec}秒後にチームは強制撤退し、すぐに精算される。',
+              f'- {josa(dr, SUBJ)} 최대치(처음 {d0}, {rc}로 최대 {n(dmax)})에 이르면 팀은 {sec}초 후 강제 철수하고 즉시 정산된다.'),
+            L(f'- {pn}s and {pm}s go into the {ic}, which holds {btech["base"]} at first and up to {btech["max"]}. On extraction, nodules turn into {ac}s and manifests go to the {vs}.',
+              f'- {pn}與{pm}放進{ic}，容量起初 {btech["base"]}、最多 {btech["max"]}。撤離結算時，結核轉化為{ac}，具象物存入{vs}。',
+              f'- {pn}と{pm}は{ic}に入り、容量は初期{btech["base"]}、最大{btech["max"]}。撤退の精算で晶核は{ac}に変わり、物品は{vs}に入る。',
+              f'- {josa(pn, AND)} {josa(pm, TOPIC)} {ic}에 들어가며, 용량은 처음 {btech["base"]}, 최대 {btech["max"]}이다. 철수 정산 때 결핵은 {josa(ac, TO)} 바뀌고 구상물은 {vs}에 들어간다.'),
+            L(f'- Each {ac} converted gives 1 {om}; {fc}s give {om} too. {ac}s are spent on commissions and on refreshing {fc}s.',
+              f'- 每轉化 1 個{ac}得 1 點{om}，{fc}也給{om}。{ac}用來提交委託與更新{fc}。',
+              f'- {ac}が1つ変換されるごとに{om}が1増え、{fc}でも{om}が得られる。{ac}は依頼の提出と{fc}の更新に使う。',
+              f'- {ac} 1개가 변환될 때마다 {om} 1을 얻으며, {fc}로도 {josa(om, OBJ)} 얻는다. {josa(ac, TOPIC)} 의뢰 제출과 {fc} 갱신에 쓴다.')]
+
+    # Zones
+    out += ['', L('## Zones', '## 區域', '## 区域', '## 구역'), '',
+            L(f'The {va} has {len(R["zones"])} zones. Each {pn} turns into the {ac}s shown, at 100% conversion efficiency.',
+              f'{va}共 {len(R["zones"])} 個區域。下表的{ac}數是轉化效率 100% 時每個{pn}轉化的數量。',
+              f'{va}は{len(R["zones"])}区域ある。下の表の{ac}の数は、変換効率100%のときに{pn}1つから得られる量である。',
+              f'{josa(va, TOPIC)} {len(R["zones"])}개 구역이다. 아래 표의 {ac} 수는 변환 효율 100%일 때 {pn} 1개에서 얻는 양이다.'), '',
+            L(f'| Zone | {dr} rate[^2] | {pn}s ({ac}s) | {pm}s | Enemy drops | Boss drops |',
+              f'| 區域 | {dr}增速[^2] | {pn}（{ac}） | {pm} | 敵人掉落 | 首領掉落 |',
+              f'| 区域 | {dr}の上昇倍率[^2] | {pn}（{ac}） | {pm} | 敵のドロップ | ボスのドロップ |',
+              f'| 구역 | {dr} 상승 배율[^2] | {pn}({ac}) | {pm} | 적 드롭 | 보스 드롭 |'), '| --- | --- | --- | --- | --- | --- |']
+    rate = {int(k): v for k, v in W['rate'].items()}
+    for z in R['zones']:
+        nod = sep.join(f"{I(x['id'])} {x['crystals']}" for x in z['nodules'])
+        out.append(f"| {z['name'][lang]} | ×{rate[z['zone']]} | {nod} | {sep.join(I(i) for i in z['manifests'])} | "
+                   f"{sep.join(I(i) for i in z['enemy'])} | {sep.join(I(i) for i in z['boss'])} |")
+
+    # Key Commissions
+    opens = [z['name'][lang] for z in R['zones'][1:]] + ['–']
+    opens[2] += L(f', {fc}s', f'、{fc}', f'、{fc}', f', {fc}')
+    need = {int(k) - 1: v for k, v in W['keyLevel'].items()}
+    out += ['', L(f'## {kc}s', f'## {kc}', f'## {kc}', f'## {kc}'), '',
+            L(f'The {kc}s are done in order[^1].', f'{kc}依序進行[^1]。', f'{kc}は順に進める[^1]。', f'{josa(kc, TOPIC)} 순서대로 진행한다[^1].'), '',
+            L(f'| Commission | {al} needed[^1] | Opens[^1] | Rewards |', f'| 委託 | 需要{al}[^1] | 開放[^1] | 獎勵 |',
+              f'| 依頼 | 必要な{al}[^1] | 開放[^1] | 報酬 |', f'| 의뢰 | 필요 {al}[^1] | 개방[^1] | 보상 |'), '| --- | --- | --- | --- |']
+    for k, c in enumerate(R['key']):
+        out.append(f"| {ae[k]} | {need.get(k, '–')} | {opens[k]} | {bundle(c['rewards'])} |")
+    wk = [(ae[int(k) - 1], i, v) for k, d in W['differ']['key'].items() for i, v in d.items()]
+    assert len({i for _, i, _ in wk}) == 1
+    item_ = I(wk[0][1])
+    out += ['', L(f"The English fan wiki gives {item_} {' and '.join(f'{n(v)} for {c}' for c, _, v in wk)}[^1].",
+                  f"英文玩家維基把{'、'.join(c for c, _, _ in wk)}的{item_}列為 {' 與 '.join(n(v) for _, _, v in wk)}[^1]。",
+                  f"英語のファンWikiは、{'・'.join(c for c, _, _ in wk)}の{item_}を{'・'.join(n(v) for _, _, v in wk)}としている[^1]。",
+                  f"영어 팬 위키는 {', '.join(c for c, _, _ in wk)}의 {item_} 수를 각각 {', '.join(n(v) for _, _, v in wk)}개로 적는다[^1].")]
+
+    # Research Commissions and Exploration Support Tech
+    pct = {3, 4}
+    total_ac = sum(s['count'] for t in R['techs'] for r in t['levels'] for s in r['submit'] if s['id'] == raid['currency']) + \
+        sum(s['count'] for r in R['combat'] for s in r['submit'] if s['id'] == raid['currency'])
+    total_oro = sum(r['oroberyl'] for t in R['techs'] for r in t['levels']) + sum(r['oroberyl'] for r in R['combat'])
+    n_rc = sum(len(t['levels']) for t in R['techs']) + len(R['combat'])
+    out += ['', L(f'## {rc}s and {est}', f'## {rc}與{est}', f'## {rc}と{est}', f'## {josa(rc, AND)} {est}'), '',
+            L(f'Each of the {n_rc} {rc}s grants one level of {est}, for items brought out of the {va}. All of them together take {n(total_ac)} {ac}s and give {n(total_oro)} {oro}.',
+              f'{n_rc} 個{rc}各提升一級{est}，需提交從{va}帶出的物品。全部合計需要 {n(total_ac)} 個{ac}，給 {n(total_oro)} {oro}。',
+              f'{n_rc}件の{rc}はそれぞれ{est}を1段階上げ、{va}から持ち帰った物を提出する。すべて合わせて{ac}{n(total_ac)}個が必要で、{oro}{n(total_oro)}が得られる。',
+              f'{n_rc}개의 {josa(rc, TOPIC)} 각각 {josa(est, OBJ)} 1단계 올리며, {va}에서 가져온 물품을 제출한다. 모두 합쳐 {ac} {n(total_ac)}개가 필요하고 {oro} {n(total_oro)}를 준다.')]
+    for t in R['techs']:
+        u = '%' if t['type'] in pct else ''
+        out += ['', f"### {t['name'][lang]}", '',
+                L(f"| Commission | {t['stat'][lang]} | Submit | {oro} |", f"| 委託 | {t['stat'][lang]} | 提交 | {oro} |",
+                  f"| 依頼 | {t['stat'][lang]} | 提出物 | {oro} |", f"| 의뢰 | {t['stat'][lang]} | 제출 | {oro} |"), '| --- | --- | --- | --- |']
+        v = t['base']
+        for r in t['levels']:
+            nv = v + r['value']
+            out.append(f"| {r['name'][lang]} | {n(v)}{u} → {n(nv)}{u} | {bundle(r['submit']) or '–'} | {r['oroberyl'] or '–'} |")
+            v = nv
+    eff = {
+        'buff_dung_healhp_weekly': lambda p: L(f"Defeating a common / elite enemy heals the operator with the lowest HP by {p['heal_mob']:.0%} / {p['heal_elite']:.0%} of Max HP",
+                                               f"擊敗普通／精英敵人時，生命值最低的幹員回復最大生命值的 {p['heal_mob']:.0%}／{p['heal_elite']:.0%}",
+                                               f"通常／精鋭クラスの敵を倒すと、HPが最も低いオペレーターが最大HPの{p['heal_mob']:.0%}／{p['heal_elite']:.0%}回復",
+                                               f"일반/정예를 처치하면 생명력이 가장 낮은 오퍼레이터가 최대 생명력의 {p['heal_mob']:.0%}/{p['heal_elite']:.0%} 회복"),
+        'buff_dung_atb_add_kill': lambda p: L(f"Each enemy defeated restores {p['atb']:.0f} SP", f"每擊敗一個敵人回復 {p['atb']:.0f} 技力",
+                                              f"敵を倒すたびにSPを{p['atb']:.0f}回復", f"적을 처치할 때마다 스킬 게이지 {p['atb']:.0f} 회복"),
+        'buff_dung_maxhp_01': lambda p: L(f"Operators' Max HP +{p['ratio']:.0%}", f"幹員最大生命值 +{p['ratio']:.0%}", f"オペレーターの最大HP +{p['ratio']:.0%}", f"오퍼레이터 최대 생명력 +{p['ratio']:.0%}"),
+        'buff_dung_normalskill_damage_weekly': lambda p: L(f"The first battle skill cast after entering each battle deals +{p['ratio']:.0%} DMG",
+                                                           f"每次進入戰鬥後施放的第一個戰技傷害 +{p['ratio']:.0%}",
+                                                           f"戦闘に入るたび、最初に発動する戦技のダメージ +{p['ratio']:.0%}",
+                                                           f"전투에 들어갈 때마다 처음 사용하는 배틀 스킬 피해 +{p['ratio']:.0%}"),
+        'buff_dung_ultsp_add_weekly': lambda p: L(f"Each enemy defeated gives every operator {p['sp']:.0%} Ultimate Energy", f"每擊敗一個敵人，全隊幹員獲得 {p['sp']:.0%} 終結技能量",
+                                                  f"敵を倒すたびにチーム全員の必殺チャージを{p['sp']:.0%}回復", f"적을 처치할 때마다 전체 오퍼레이터가 궁극기 에너지 {p['sp']:.0%} 획득"),
+        'buff_dung_atb_recoverspeed_weekly': lambda p: L(f"SP Recovery Rate +{p['ratio']:.0%}", f"技力回復速度 +{p['ratio']:.0%}", f"戦技ポイントの回復速度 +{p['ratio']:.0%}", f"스킬 게이지 회복 속도 +{p['ratio']:.0%}"),
+    }
+    out += ['', L('### Combat techs', '### 戰鬥技術', '### 戦闘技術', '### 전투 기술'), '',
+            L(f'These apply only in the {va}.', f'以下效果只在{va}中生效。', f'以下の効果は{va}の中でのみ有効である。', f'아래 효과는 {va} 안에서만 적용된다.'), '',
+            L(f'| Tech | Effect | Submit | {oro} |', f'| 技術 | 效果 | 提交 | {oro} |', f'| 技術 | 効果 | 提出物 | {oro} |', f'| 기술 | 효과 | 제출 | {oro} |'),
+            '| --- | --- | --- | --- |']
+    for r in R['combat']:
+        out.append(f"| {r['tech'][lang]} | {eff[r['buff']](r['params'])} | {bundle(r['submit'])} | {r['oroberyl']} |")
+    named = {r['id']: r for t in R['techs'] for r in t['levels']} | {r['id']: r for r in R['combat']}
+    for mid, d in W['differ']['research'].items():
+        r = named[mid]
+        nm = r['tech'][lang] if 'tech' in r else r['name'][lang]
+        for i, v in d.items():
+            out += ['', L(f"The English fan wiki gives {I(i)} {v} for {nm}[^1].", f"英文玩家維基把{nm}要提交的{I(i)}列為 {v} 個[^1]。",
+                          f"英語のファンWikiは、{nm}の提出物の{I(i)}を{v}個としている[^1]。", f"영어 팬 위키는 {nm}에 제출할 {I(i)} 수를 {v}개로 적는다[^1].")]
+
+    # Focus Commissions
+    metrics = {r['metrics'] for r in R['focus']}
+    assert len(metrics) == 1
+    fm = metrics.pop()
+    cost = R['refresh']
+    assert cost[0] == 0 and cost[-3:] == [cost[-1]] * 3
+    out += ['', L(f'## {fc}s', f'## {fc}', f'## {fc}', f'## {fc}'), '',
+            L(f'{fc}s are handed out at random and renew every week; each gives {n(fm)} {om}. Up to {raid["hold"]} can be held at once[^2]. Refreshing them costs {ac}s, the first time each week free[^2]:',
+              f'{fc}隨機派發、每週更新，每個給 {n(fm)} {om}，同時最多持有 {raid["hold"]} 個[^2]。更新{fc}要付{ac}，每週第 1 次免費[^2]：',
+              f'{fc}はランダムに配られて毎週更新され、1件で{om}が{n(fm)}得られる。同時に持てるのは{raid["hold"]}件まで[^2]。{fc}の更新には{ac}が要り、毎週1回目は無料[^2]：',
+              f'{josa(fc, TOPIC)} 무작위로 주어지고 매주 갱신되며, 1건에 {om} {n(fm)}을 준다. 동시에 {raid["hold"]}건까지 가질 수 있다[^2]. {fc} 갱신에는 {ac}이 들며, 매주 첫 번째는 무료다[^2].'), '',
+            L(f'| Refresh | {ac}s |', f'| 第幾次更新 | {ac} |', f'| 更新回数 | {ac} |', f'| 갱신 횟수 | {ac} |'), '| --- | --- |']
+    k = 0
+    while k < len(cost):
+        j = k
+        while j + 1 < len(cost) and cost[j + 1] == cost[k]:
+            j += 1
+        span = str(k + 1) if j == k else L(f'{k + 1} to {j + 1}', f'{k + 1} 到 {j + 1}', f'{k + 1}〜{j + 1}', f'{k + 1}~{j + 1}')
+        out.append(f"| {span} | {n(cost[k]) if cost[k] else L('free', '免費', '無料', '무료')} |")
+        k = j + 1
+    out += ['', L(f'| {fc} | Submit |', f'| {fc} | 提交 |', f'| {fc} | 提出物 |', f'| {fc} | 제출 |'), '| --- | --- |']
+    for r in R['focus']:
+        out.append(f"| {r['name'][lang]} | {bundle(r['submit'])} |")
+
+    # Operation Metrics milestones
+    tot = {}
+    for m in R['milestones']:
+        for r in m['rewards']:
+            tot[r['id']] = tot.get(r['id'], 0) + r['count']
+    big = [i for i in ('item_diamond', 'item_ticketgacha_standard_single') if i in tot]
+    out += ['', L(f'## {om} milestones', f'## {om}獎勵', f'## {om}報酬', f'## {om} 보상'), '',
+            L(f'The {len(R["milestones"])} milestones run up to {n(raid["maxMetrics"])} {om}. Together they give {sep.join(f"{I(i)} {n(tot[i])}" for i in big)}.',
+              f'{len(R["milestones"])} 階獎勵直到 {n(raid["maxMetrics"])} {om}，合計{sep.join(f"{I(i)} {n(tot[i])}" for i in big)}。',
+              f'{len(R["milestones"])}段階の報酬は{om}{n(raid["maxMetrics"])}まであり、合計で{sep.join(f"{I(i)} {n(tot[i])}" for i in big)}。',
+              f'{len(R["milestones"])}단계 보상은 {om} {n(raid["maxMetrics"])}까지이며, 합계 {sep.join(f"{I(i)} {n(tot[i])}" for i in big)}이다.'), '',
+            L(f'| {om} | Rewards |', f'| {om} | 獎勵 |', f'| {om} | 報酬 |', f'| {om} | 보상 |'), '| --- | --- |']
+    for m in R['milestones']:
+        out.append(f"| {n(m['metrics'])} | {bundle(m['rewards'])} |")
+    out += ['', L(f'[^1]: [Endfield Talos Wiki, Etchspace Salvage/Commissions]({wggc})', f'[^1]: [Endfield Talos Wiki 的 Etchspace Salvage/Commissions 頁]({wggc})',
+                  f'[^1]: [Endfield Talos Wiki、Etchspace Salvage/Commissions]({wggc})', f'[^1]: [Endfield Talos Wiki, Etchspace Salvage/Commissions]({wggc})'),
+            L(f'[^2]: [Endfield Talos Wiki, Etchspace Salvage]({wgg})', f'[^2]: [Endfield Talos Wiki 的 Etchspace Salvage 頁]({wgg})',
+              f'[^2]: [Endfield Talos Wiki、Etchspace Salvage]({wgg})', f'[^2]: [Endfield Talos Wiki, Etchspace Salvage]({wgg})')]
+    write('systems', 'etchspace-salvage', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -1197,4 +1401,5 @@ if __name__ == '__main__':
         materials(lang)
         authority(lang)
         trust(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust written in', ', '.join(LANGS))
+        etchspace(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage written in', ', '.join(LANGS))
