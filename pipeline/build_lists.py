@@ -1,11 +1,11 @@
 """Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
 materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage, Innkeeping, Path of Glory, Crafting,
-Trial of Swordmancy, Typhoeus's Archery Range, collectibles by area.
+Trial of Swordmancy, Typhoeus's Archery Range, collectibles by area, Umbral Monument.
 
 Usage: python3 -I pipeline/build_lists.py
 Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level,trust,
 etchspace-salvage,innkeeping,path-of-glory,crafting,
-trial-of-swordmancy,archery-range,collectibles}.md
+trial-of-swordmancy,archery-range,collectibles,umbral-monument}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -2258,6 +2258,124 @@ def collectibles(lang):
     write('systems', 'collectibles', lang, out)
 
 
+
+MONUMENT = load('monument.json')
+VERSIONS = {v['number']: v for v in load('versions.json')}
+WIKIGG_MONUMENT = 'https://endfield.wiki.gg/wiki/Umbral_Monument'
+NOTICE = 'https://endfield.gryphline.com/en-us/news/'
+
+
+def monument(lang):
+    L = chooser(lang)
+    R = MONUMENT
+    N = lambda x: inline(x[lang])  # noqa: E731
+    T = lambda en: R['terms'][en][lang]  # noqa: E731
+    I = lambda k: inline(R['names'][k][lang])  # noqa: E731
+    sep = bp.sep_of(lang)
+    colon = L(': ', '：', '：', ': ')
+    um, normal, agony, diff = T('Umbral Monument'), T('Normal'), T('Agony Mode'), T('Difficulty')
+    first, foes = T('1st Clear Rewards'), T('Enemies')
+    sanity = AUTHORITY['terms']['Sanity'][lang]
+    al = link(lang, AUTHORITY['terms']['Authority Level'][lang], 'systems/authority-level')
+    series = R['series']
+    pairs = [s for s in series if s['stages'][0]['modes'][0]['kind'] == 'normal']
+    special = [s for s in series if s['stages'][0]['modes'][0]['kind'] != 'normal']
+    assert len(special) == 1
+    sp = special[0]
+    n_stages = sum(len(s['stages']) for s in series)
+    titles = {x: R['terms']['Umbral Monument'][x] for x in (EN, ZH, CN, JA, KO)}
+    desc = L(f'{um} is a challenge combat mode of {n_stages} stages in {len(series)} series, each with a first-clear reward.',
+             f'{um}是挑戰戰鬥玩法，共 {len(series)} 個系列 {n_stages} 個關卡，每關有首通獎勵。',
+             f'{um}は挑戦型の戦闘モードで、{len(series)}シリーズ{n_stages}ステージがあり、各ステージに初回報酬がある。',
+             f'{josa(um, TOPIC)} {len(series)}개 시리즈 {n_stages}개 스테이지로 된 도전 전투 모드로, 스테이지마다 최초 보상이 있다.')
+    caveat = L(f'Stages cost no {sanity}, and each mode or difficulty gives its reward on the first clear only.',
+               f'關卡不消耗{sanity}，每個模式或難度只在首次通關時給予獎勵。',
+               f'ステージは{sanity}を消費せず、報酬は各モード・難易度の初回クリア時のみ。',
+               f'스테이지는 {josa(sanity, OBJ)} 소모하지 않으며, 보상은 모드나 난이도마다 첫 클리어 때만 준다.')
+    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
+    notes = []
+    for v in sorted({s['version'] for s in series} - {'1.0'}):
+        vv = VERSIONS[v]
+        t = vv['title'][ZH] if lang in (ZH,) else vv['title'][EN]
+        notes.append((L(f'{t} Version Update Notes', f'「{t}」版本更新說明', f'{t} Version Update Notes', f'{t} Version Update Notes'), NOTICE + vv['notes']))
+    wiki = L('Endfield Talos Wiki, Umbral Monument', 'Endfield Talos Wiki 的 Umbral Monument 頁', 'Endfield Talos Wiki、Umbral Monument', 'Endfield Talos Wiki, Umbral Monument')
+    sources = [table_source(lang, ('Series', '系列', 'シリーズ', '시리즈'), 'DungeonSeriesTable'),
+               table_source(lang, ('Stages, enemies and mechanics', '關卡、敵人與機制', 'ステージ、敵、ギミック', '스테이지, 적, 메커니즘'), 'DungeonTable'),
+               table_source(lang, ('What opens each stage', '各關卡的解鎖條件', '各ステージの解放条件', '스테이지 해금 조건'), 'GameMechanicConditionTable'),
+               table_source(lang, ('Unlock of the mode', '玩法的解鎖條件', 'モードの解放条件', '모드 해금 조건'), 'ActivityTable'),
+               table_source(lang, (first, first, first, first), 'RewardTable'),
+               table_source(lang, ('Enemy names', '敵人名稱', '敵の名前', '적 이름'), 'EnemyTemplateDisplayInfoTable'),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])] + notes + [(wiki, WIKIGG_MONUMENT)]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; game data 1.7',
+                                      '《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。ゲームデータ 1.7 による',
+                                      f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-10')
+    # Every Normal and Agony stage gives the same first-clear reward, and its Agony mode opens the same way.
+    regular = [m for s in pairs for st in s['stages'] for m in st['modes']]
+    (bundle,) = {tuple((b['id'], b['count']) for b in m['reward']) for m in regular}
+    (agony_lock,) = {m['unlock']['text'][lang] for m in regular if m['kind'] == 'agony'}
+    levels = {k: {m['level'] for m in regular if m['kind'] == k} for k in ('normal', 'agony')}
+    assert levels == {'normal': {60}, 'agony': {90}}, levels
+    reward_text = lambda b: sep.join(f'{I(i)} ×{n:,}' for i, n in b)  # noqa: E731
+    pg = link(lang, GLORY['terms']['Path of Glory'][lang], 'systems/path-of-glory')
+    out += [L('## Rules', '## 規則', '## ルール', '## 규칙'), '',
+            f"- {L('Unlock', '解鎖', '解放', '해금')}{colon}{N(R['unlock'])}",
+            L(f'- A stage has a {normal} mode, enemies at level 60, and an {agony}, enemies at level 90. {agony}{colon}{inline(agony_lock)}.',
+              f'- 關卡分為{normal}（敵人 60 級）與{agony}（敵人 90 級）。{agony}{colon}{inline(agony_lock)}。',
+              f'- ステージには{normal}（敵レベル60）と{agony}（敵レベル90）がある。{agony}{colon}{inline(agony_lock)}。',
+              f'- 스테이지에는 {normal}(적 레벨 60)과 {agony}(적 레벨 90)가 있다. {agony}{colon}{inline(agony_lock)}.'),
+            L(f'- {N(sp["name"])} has no {agony}: each of its stages has {diff} Ⅰ to Ⅷ.',
+              f'- {N(sp["name"])}沒有{agony}，每個關卡分為{diff} Ⅰ 至 Ⅷ。',
+              f'- {N(sp["name"])}には{agony}がなく、代わりに各ステージに{diff}Ⅰ〜Ⅷがある。',
+              f'- {N(sp["name"])}에는 {agony}가 없고, 스테이지마다 {diff} Ⅰ~Ⅷ이 있다.'),
+            L(f'- {first} of every {normal} and {agony} stage{colon}{reward_text(bundle)}.',
+              f'- 每個{normal}與{agony}關卡的{first}{colon}{reward_text(bundle)}。',
+              f'- {normal}と{agony}の各ステージの{first}{colon}{reward_text(bundle)}。',
+              f'- 모든 {normal}·{agony} 스테이지의 {first}{colon}{reward_text(bundle)}.'), '']
+    medals = {}
+    for s in series:
+        (m,) = [m for m in GLORY['medals'] if any(f'"{s["name"][EN]}"' in c[EN] for lv in m['levels'] for c in lv['conditions'])]
+        medals[s['ids'][0]] = m
+    out += [L('## Series', '## 系列', '## シリーズ', '## 시리즈'), '',
+            L(f'| Series | Version | Stages | Medal ({pg}) |', f'| 系列 | 版本 | 關卡數 | 獎章（{pg}） |', f'| シリーズ | バージョン | ステージ数 | {pg} |', f'| 시리즈 | 버전 | 스테이지 수 | 훈장({pg}) |'),
+            '| --- | --- | ---: | --- |']
+    for s in series:
+        ver = link(lang, s['version'], 'versions/' + s['version'].replace('.', '-'))
+        out.append(f"| {N(s['name'])} | {ver} | {len(s['stages'])} | {inline(medals[s['ids'][0]]['name'][lang])} |")
+    out.append('')
+
+    def mode_lines(m, label):
+        head = f"  - {label}{colon}{L('enemies at level', '敵人', '敵レベル', '적 레벨')} {m['level']}{L('', ' 級', '', '')}"
+        rows = [head, f"    - {foes}{colon}{sep.join(I(e) for e in m['enemies'])}"]
+        rows += [f'    - {N(x)}' for x in m['mechanics']]
+        return rows
+
+    for s in pairs:
+        out += [f"## {N(s['name'])}", '']
+        for st in s['stages']:
+            nm, ag = st['modes']
+            out.append(f"- **{N(nm['name'])}**")
+            out += mode_lines(nm, normal) + mode_lines(ag, agony)
+        out.append('')
+    out += [f"## {N(sp['name'])}", '',
+            L(f'| Stage | {diff} | Enemy level | Unlock | {first} |', f'| 關卡 | {diff} | 敵人等級 | 解鎖 | {first} |',
+              f'| ステージ | {diff} | 敵レベル | 解放 | {first} |', f'| 스테이지 | {diff} | 적 레벨 | 해금 | {first} |'),
+            '| --- | ---: | ---: | --- | --- |']
+    roman = ['Ⅰ', 'Ⅱ', 'Ⅲ', 'Ⅳ', 'Ⅴ', 'Ⅵ', 'Ⅶ', 'Ⅷ']
+    for st in sp['stages']:
+        for m in st['modes']:
+            lock = N(m['unlock']['text']) if m['unlock'] else al + ' 30'
+            out.append(f"| {N(m['name'])} | {roman[m['kind'] - 1]} | {m['level']} | {lock} | {reward_text((b['id'], b['count']) for b in m['reward'])} |")
+    out.append('')
+    for st in sp['stages']:
+        for m in st['modes']:
+            out.append(f"- **{N(m['name'])}**")
+            out.append(f"  - {foes}{colon}{sep.join(I(e) for e in m['enemies'])}")
+            out += [f'  - {N(x)}' for x in m['mechanics']]
+    write('systems', 'umbral-monument', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -2276,4 +2394,5 @@ if __name__ == '__main__':
         swordmancy(lang)
         archery(lang)
         collectibles(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting, trial-of-swordmancy, archery-range, collectibles written in', ', '.join(LANGS))
+        monument(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting, trial-of-swordmancy, archery-range, collectibles, umbral-monument written in', ', '.join(LANGS))

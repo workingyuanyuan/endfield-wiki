@@ -40,6 +40,16 @@ export default {
 			texts.push(...c.kinds.map((k) => k.name), c.supply.name, ...c.medals.map((m) => m.name));
 			return lines(texts, lang);
 		}
+		if (bare === 'systems/umbral-monument/') {
+			const m = json('records/monument.json');
+			const medals = json('records/glory.json').medals;
+			const texts = [...Object.values(m.terms), m.unlock, ...Object.values(m.names)];
+			for (const se of m.series) {
+				texts.push(se.name, ...medals.filter((g) => g.levels.some((lv) => lv.conditions.some((c) => c.en.includes(`"${se.name.en}"`)))).map((g) => g.name));
+				for (const st of se.stages) for (const md of st.modes) texts.push(...(md.kind === 'agony' ? [] : [md.name]), ...md.mechanics, ...(md.unlock ? [md.unlock.text] : []));
+			}
+			return lines(texts, lang);
+		}
 		if (bare === 'systems/trial-of-swordmancy/' || bare === 'systems/archery-range/') {
 			const t = json('records/trials.json');
 			const a = t.archery;

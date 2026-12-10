@@ -81,6 +81,11 @@ warfarin.wiki: its `robots.txt` carries `ai-train=no, use=reference` and it stat
 - Checked: each of the 14 collecting medals of the Path of Glory (Crates, Aurylene, Delta Bots) asks for the sum of its areas; the script asserts it. The crate medals leave out the 14 Supply Crates (`int_trchest_supplybox*`), which carry the crate mark but belong to no collection group. The area infoboxes of Endfield Talos Wiki (read 2026-12-10) agree on every count of Aurylene, Crates, Talosite, Protocol Dataloggers, Repair Logic and Gear Template Crates except Qingbo Stockade's Gear Template Crates: 5 there, 3 in the level data and none in its dungeons. The page states it.
 - `pnpm upstream` does not watch the map marks or the level data.
 
+## Umbral Monument (2026-12-10)
+
+- `systems/umbral-monument` is written by `build_lists.py` from `records/monument.json` (`pipeline/ed_monument.py`: series of `gameCategory` `dungeon_highdifficulty`, their stages, unlock conditions and first-clear rewards). The two series ids of Despot Weaponized are one series. Each version's event around the mode (Monumental Etching) is time-limited and left out; the stages stay. A series' version is the version page's.
+- Checked against Endfield Talos Wiki (read 2026-12-10): the series and their versions, Survive the Gas and every difficulty of the Nefarith stage (levels, rewards) agree.
+
 ## Version 1.7: what the pages lack and why
 
 - Mimino (5-star, given by the event Workers' Guards: Roll Call from 2026-12-16) has no page: warfarin.wiki has no page for her (404 on 2026-11-26), and the pipeline reads her stats and the values in her skill texts there. She is named as plain text on the version page and the operator list; her page follows when warfarin.wiki has her. The 5-star weapon Star of Tomorrow is missing from the weapon list for the same reason.

@@ -34,6 +34,7 @@ sources:
 | [Dijiang](/systems/dijiang/) | The base ship: rooms, operator assignments, mood and shifts, and which operators' base skills suit each room |
 | [Trust and Gifts](/systems/trust/) | Trust levels and what they unlock, gift rules and the daily limit, the hobbies and gift preference of every operator |
 | [Etchspace Salvage](/systems/etchspace-salvage/) | Derangement and extraction in the Valley's Aberrants, the six zones and their drops, Research and Focus Commissions, Operation Metrics rewards |
+| [Umbral Monument](/systems/umbral-monument/) | Challenge combat mode: 9 series, 35 stages with Normal and Agony Modes or 8 difficulties, their enemies, mechanics and first-clear rewards |
 | [Innkeeping](/systems/innkeeping/) | Yuanyuan Manor Inn in Si's Painting: Inn Rating, themes, 44 recipes, operators' kitchen bonuses, the Ranch, Auto-Farmers and plots |
 | [Path of Glory](/systems/path-of-glory/) | Achievement medals: 8 categories, each medal's levels and conditions, Reforge, Trim and Verification of Finality |
 | [Crafting](/systems/crafting/) | Backpack crafting: 115 recipes in 5 sections, the Crafting Manual, the effects of 52 tacticals and 38 consumables, 21 personal devices |

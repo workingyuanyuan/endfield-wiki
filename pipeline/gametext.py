@@ -128,6 +128,18 @@ def page_texts(rel):
         out += [(r['name'], 'inline') for r in col['regions']] + [(a['name'], 'inline') for r in col['regions'] for a in r['areas']]
         out += [(k['name'], 'inline') for k in col['kinds']] + [(col['supply']['name'], 'inline')]
         out += [(m['name'], 'inline') for m in col['medals']]
+    if rel == 'systems/umbral-monument.md':
+        mon = json.load(open(os.path.join(ROOT, 'records', 'monument.json'), encoding='utf8'))
+        glory = json.load(open(os.path.join(ROOT, 'records', 'glory.json'), encoding='utf8'))
+        out += [(t, 'inline') for t in mon['terms'].values()] + [(mon['unlock'], 'inline')] + [(t, 'inline') for t in mon['names'].values()]
+        for se in mon['series']:
+            out.append((se['name'], 'inline'))
+            out += [(m['name'], 'inline') for g in glory['medals'] if any(f'"{se["name"]["en"]}"' in c['en'] for lv in g['levels'] for c in lv['conditions']) for m in [g]]
+            for st in se['stages']:
+                for m in st['modes']:
+                    out += [(m['name'], 'inline')] if m['kind'] != 'agony' else []  # an Agony stage is shown under its Normal name
+                    out += [(x, 'inline') for x in m['mechanics']]
+                    out += [(m['unlock']['text'], 'inline')] if m['unlock'] else []
     if rel in ('systems/trial-of-swordmancy.md', 'systems/archery-range.md'):
         trials = json.load(open(os.path.join(ROOT, 'records', 'trials.json'), encoding='utf8'))
         page = rel[len('systems/'):-len('.md')]
