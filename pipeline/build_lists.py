@@ -1,11 +1,11 @@
 """Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
 materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage, Innkeeping, Path of Glory, Crafting,
-Trial of Swordmancy, Typhoeus's Archery Range.
+Trial of Swordmancy, Typhoeus's Archery Range, collectibles by area.
 
 Usage: python3 -I pipeline/build_lists.py
 Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level,trust,
 etchspace-salvage,innkeeping,path-of-glory,crafting,
-trial-of-swordmancy,archery-range}.md
+trial-of-swordmancy,archery-range,collectibles}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -2168,6 +2168,96 @@ def archery(lang):
     write('systems', 'archery-range', lang, out)
 
 
+COLLECT = load('collectibles.json')
+WIKIGG_QINGBO = 'https://endfield.wiki.gg/wiki/Qingbo_Stockade_(location)'
+# Its Gear Template Crates in Qingbo Stockade (revision 82544, read 2026-12-10); the level data places 3.
+WIKIGG_QINGBO_GEAR = 5
+
+
+def collectibles(lang):
+    L = chooser(lang)
+    R = COLLECT
+    N = lambda x: x[lang]  # noqa: E731
+    sep = bp.sep_of(lang)
+    kinds = R['kinds']
+    kind = {k['id']: N(k['name']) for k in kinds}
+    areas = [a for r in R['regions'] for a in r['areas']]
+    area = {a['id']: N(a['name']) for a in areas}
+    tot = {k['id']: sum(a['counts'][k['id']] for a in areas) for k in kinds}
+    vi, wl = (N(r['name']) for r in R['regions'])
+    crate, coin, star = kind['TrchestCommon'], kind['CoinCommon'], kind['StarCommon']
+    gear = kind['TrchestEquip']
+    supply = N(R['supply']['name'])
+    n_areas = len(areas)
+    c_all, a_all, s_all = f"{tot['TrchestCommon']:,}", tot['CoinCommon'], tot['StarCommon']
+    titles = {EN: 'Collectibles by area', ZH: '各區收集物', CN: '各区收集物', JA: 'エリア別収集物', KO: '지역별 수집품'}
+    desc = L(f'{vi} and {wl} hold {c_all} {crate}s, {a_all} {coin} and {s_all} {star} across {n_areas} areas.',
+             f'{vi}與{wl}的 {n_areas} 個地區共有 {c_all} 個{crate}、{a_all} 個{coin}與 {s_all} 個{star}。',
+             f'{vi}と{wl}の{n_areas}エリアに{crate}{c_all}個、{coin}{a_all}個、{star}{s_all}個がある。',
+             f'{josa(vi, AND)} {wl}의 {n_areas}개 지역에 {crate} {c_all}개, {coin} {a_all}개, {star} {s_all}개가 있다.')
+    pg = link(lang, L('Path of Glory', GLORY['terms']['Path of Glory'][ZH], GLORY['terms']['Path of Glory'][JA], GLORY['terms']['Path of Glory'][KO]),
+              'systems/path-of-glory')
+    pg_plain = L('Path of Glory', GLORY['terms']['Path of Glory'][ZH], GLORY['terms']['Path of Glory'][JA], GLORY['terms']['Path of Glory'][KO])
+    caveat = L(f'The map shows {supply}s with the {crate} icon, but the {crate} counts and the crate medals of the {pg_plain} leave them out.',
+               f'地圖用{crate}的圖示標出{supply}，但{crate}的數量和{pg_plain}的儲藏箱獎章都不計入。',
+               f'マップは{supply}を{crate}のアイコンで示すが、{crate}の数にも、{crate}を集める勲章の条件にも含まれない。',
+               f'지도는 {josa(supply, OBJ)} {crate} 아이콘으로 표시하지만, {crate} 수와 {pg_plain}의 보물 상자 훈장에는 들어가지 않는다.')
+    blob = f"https://github.com/rmxlinux/EndfieldData/blob/{R['commit']}"
+    qingbo_src = L('Endfield Talos Wiki, Qingbo Stockade (location)', 'Endfield Talos Wiki 的 Qingbo Stockade (location) 頁',
+                   'Endfield Talos Wiki、Qingbo Stockade (location)', 'Endfield Talos Wiki, Qingbo Stockade (location)')
+    sources = [(L('Map marks, LevelMapMark (game data 1.7)', '地圖標記，LevelMapMark（遊戲資料 1.7）',
+                  'マップのマーカー、LevelMapMark（ゲームデータ 1.7）', '지도 마커, LevelMapMark(게임 데이터 1.7)'), f'{blob}/Json/GameplayConfig/LevelMapMark.json'),
+               (L('Objects placed in each area, LevelData (game data 1.7)', '各地區配置的物件，LevelData（遊戲資料 1.7）',
+                  '各エリアに置かれたオブジェクト、LevelData（ゲームデータ 1.7）', '지역별 배치 오브젝트, LevelData(게임 데이터 1.7)'),
+                f"https://github.com/rmxlinux/EndfieldData/tree/{R['commit']}/Json/LevelData"),
+               (L('Collection groups, CollectionLabelTable (game data 1.7)', '收集物分類，CollectionLabelTable（遊戲資料 1.7）',
+                  '収集物の分類、CollectionLabelTable（ゲームデータ 1.7）', '수집품 분류, CollectionLabelTable(게임 데이터 1.7)'), f'{blob}/TableCfg/CollectionLabelTable.json'),
+               (L('Medals and their conditions, AchievementTable (game data 1.7)', '獎章與條件，AchievementTable（遊戲資料 1.7）',
+                  '勲章と条件、AchievementTable（ゲームデータ 1.7）', '훈장과 조건, AchievementTable(게임 데이터 1.7)'), f'{blob}/TableCfg/AchievementTable.json'),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (qingbo_src, WIKIGG_QINGBO)]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; game data 1.7',
+                                      '《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。ゲームデータ 1.7 による',
+                                      f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-10')
+    head_area = L('Area', '地區', 'エリア', '지역')
+    total_cell = L('**Total**', '**合計**', '**合計**', '**합계**')
+    for r in R['regions']:
+        cols = [k for k in kinds if any(a['counts'][k['id']] for a in r['areas'])]
+        out += [f"## {N(r['name'])}", '', f'| {head_area} | ' + ' | '.join(N(k['name']) for k in cols) + ' |', '| --- |' + ' ---: |' * len(cols)]
+        for a in r['areas']:
+            out.append(f"| {N(a['name'])} | " + ' | '.join(str(a['counts'][k['id']] or '–') for k in cols) + ' |')
+        out.append(f'| {total_cell} | ' + ' | '.join(f"**{sum(a['counts'][k['id']] for a in r['areas']):,}**" for k in cols) + ' |')
+        out.append('')
+        if r['id'] == 'map02':
+            where = sep.join(f"{area[s]} {n}" for s, n in R['supply']['areas'].items())
+            n_sup = sum(R['supply']['areas'].values())
+            qb = area['map02_lv003']
+            qb_n = next(a for a in r['areas'] if a['id'] == 'map02_lv003')['counts']['TrchestEquip']
+            out += [L(f'- Besides the {crate}s, the map marks {n_sup} {supply}s: {where}.',
+                      f'- 除了{crate}，地圖另標出 {n_sup} 個{supply}：{where}。',
+                      f'- {crate}のほかに、マップには{supply}が{n_sup}個ある：{where}。',
+                      f'- {crate} 외에 지도에는 {supply} {n_sup}개가 표시된다: {where}.'),
+                    L(f'- {qb} has {qb_n} {gear}s in the level data; the English fan wiki gives {WIKIGG_QINGBO_GEAR}[^1].',
+                      f'- {qb}的{gear}在關卡資料中有 {qb_n} 個；英文玩家維基寫 {WIKIGG_QINGBO_GEAR} 個[^1]。',
+                      f'- {qb}の{gear}はレベルデータでは{qb_n}個、英語のファンWikiでは{WIKIGG_QINGBO_GEAR}個[^1]。',
+                      f'- {qb}의 {josa(gear, TOPIC)} 레벨 데이터에서 {qb_n}개이고, 영어 팬 위키는 {WIKIGG_QINGBO_GEAR}개로 적는다[^1].'), '']
+    out += [L('## Collecting medals', '## 收集獎章', '## 収集の勲章', '## 수집 훈장'), '',
+            L(f'At its highest level, each collecting medal of the {pg} asks for every one in its areas.',
+              f'{pg}的收集獎章在最高等級要求的數量，正是所列地區的全部數量。',
+              f'{pg}のうち収集に関するものは、最高レベルで対象エリアのすべてを求める。',
+              f'{pg}의 수집 훈장은 최고 레벨에서 해당 지역의 전부를 요구한다.'), '',
+            L('| Medal | Areas | Kind | Count |', '| 獎章 | 地區 | 種類 | 數量 |', '| 勲章 | エリア | 種類 | 数 |', '| 훈장 | 지역 | 종류 | 수 |'),
+            '| --- | --- | --- | ---: |']
+    vi_all = [a['id'] for a in R['regions'][0]['areas']]
+    for m in R['medals']:
+        where = vi if m['areas'] == vi_all else sep.join(area[s] for s in m['areas'])
+        out.append(f"| {N(m['name'])} | {where} | {kind[m['group']]} | {m['count']} |")
+    out += ['', f'[^1]: [{qingbo_src}]({WIKIGG_QINGBO})']
+    write('systems', 'collectibles', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -2185,4 +2275,5 @@ if __name__ == '__main__':
         crafting(lang)
         swordmancy(lang)
         archery(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting, trial-of-swordmancy, archery-range written in', ', '.join(LANGS))
+        collectibles(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting, trial-of-swordmancy, archery-range, collectibles written in', ', '.join(LANGS))

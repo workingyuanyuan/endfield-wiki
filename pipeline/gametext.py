@@ -123,6 +123,11 @@ def page_texts(rel):
             out += [(s['name'], 'inline') for s in u['sources'] if 'name' in s]
         out += [(d[k], 'inline') for d in craft['devices'] for k in ('name', 'type', 'effect')]
         out += [(r['unlock']['hint'], 'inline') for r in craft['recipes'] if r['unlock'].get('hint')]
+    if rel == 'systems/collectibles.md':
+        col = json.load(open(os.path.join(ROOT, 'records', 'collectibles.json'), encoding='utf8'))
+        out += [(r['name'], 'inline') for r in col['regions']] + [(a['name'], 'inline') for r in col['regions'] for a in r['areas']]
+        out += [(k['name'], 'inline') for k in col['kinds']] + [(col['supply']['name'], 'inline')]
+        out += [(m['name'], 'inline') for m in col['medals']]
     if rel in ('systems/trial-of-swordmancy.md', 'systems/archery-range.md'):
         trials = json.load(open(os.path.join(ROOT, 'records', 'trials.json'), encoding='utf8'))
         page = rel[len('systems/'):-len('.md')]

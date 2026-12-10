@@ -75,6 +75,12 @@ warfarin.wiki: its `robots.txt` carries `ai-train=no, use=reference` and it stat
 - Japanese and Korean name the seeds 基核 and 재배 코어, the word of the game's own extraction label; the item type label (基核培養素材, 재배 코어 육성) reads as a process. The game's Simplified text writes 培养素材 and never 培养材料, so a name pair now carries that term to every zh-cn page.
 - `systems/authority-level`: `ed_authority.py` → `records/authority.json`; gear templates are `EquipFormulaTable` unlockType 1, asserted equal to the level rewards.
 
+## Collectibles by area (2026-12-10)
+
+- `systems/collectibles` is written by `build_lists.py` from `records/collectibles.json`, which `pipeline/ed_collectibles.py` counts from the map marks (`Json/GameplayConfig/LevelMapMark.json`) and the level data (`Json/LevelData/<scene>/`) of the sparse checkout `cache/third/ed-lsd/` at the commit of `ed_extract.py`, grouped by `CollectionLabelTable`. An object counts when the map marks it; 5 Delta Bots that only main missions place are left out.
+- Checked: each of the 14 collecting medals of the Path of Glory (Crates, Aurylene, Delta Bots) asks for the sum of its areas; the script asserts it. The crate medals leave out the 14 Supply Crates (`int_trchest_supplybox*`), which carry the crate mark but belong to no collection group. The area infoboxes of Endfield Talos Wiki (read 2026-12-10) agree on every count of Aurylene, Crates, Talosite, Protocol Dataloggers, Repair Logic and Gear Template Crates except Qingbo Stockade's Gear Template Crates: 5 there, 3 in the level data and none in its dungeons. The page states it.
+- `pnpm upstream` does not watch the map marks or the level data.
+
 ## Version 1.7: what the pages lack and why
 
 - Mimino (5-star, given by the event Workers' Guards: Roll Call from 2026-12-16) has no page: warfarin.wiki has no page for her (404 on 2026-11-26), and the pipeline reads her stats and the values in her skill texts there. She is named as plain text on the version page and the operator list; her page follows when warfarin.wiki has her. The 5-star weapon Star of Tomorrow is missing from the weapon list for the same reason.

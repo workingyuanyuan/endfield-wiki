@@ -46,7 +46,7 @@ const REPO = 'rmxlinux/EndfieldData';
 const TABLE_READERS = ['pipeline/ed_extract.py', 'pipeline/names_jako.py', 'pipeline/build_lists.py', 'pipeline/ed_sanity.py',
 	'pipeline/ed_materials.py', 'pipeline/ed_authority.py', 'pipeline/ed_trust.py', 'pipeline/ed_etchspace.py',
 	'pipeline/ed_inn.py', 'pipeline/ed_glory.py', 'pipeline/ed_craft.py',
-	'pipeline/ed_trials.py'];
+	'pipeline/ed_trials.py', 'pipeline/ed_collectibles.py'];
 const PINNING = ['pipeline/ed_extract.py', 'pipeline/names_jako.py'];
 const TABLE_NAME = /\b[A-Z][A-Za-z0-9]*Table(?:_[A-Z]{2})?\b/g;
 // Tables read through table('<name>') whose names do not end in Table (DungeonConst, SpaceshipConst).
@@ -303,7 +303,8 @@ async function main() {
 			if (commit !== pinned) throw new Error(`${file}: COMMIT ${commit ?? 'missing'} is not the commit the pages cite, ${pinned.slice(0, 7)}`);
 		}
 		const names = [...new Set(TABLE_READERS.flatMap((file) => {
-			const code = readFileSync(join(ROOT, file), 'utf8');
+			// Files of Json/GameplayConfig/ are not tables of TableCfg/ and are not watched.
+			const code = readFileSync(join(ROOT, file), 'utf8').replace(/GameplayConfig\/[A-Za-z]+\.json/g, '');
 			return [...(code.match(TABLE_NAME) ?? []), ...[...code.matchAll(TABLE_CALL)].map((m) => m[1])];
 		}))].sort();
 		if (names.length < 15) throw new Error(`only ${names.length} table names found in the pipeline scripts`);

@@ -1,0 +1,824 @@
+{
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+ "commit": "887923b9e56e132f2570a25e8c2cf5e971508736",
+ "kinds": [
+  {
+   "id": "CoinCommon",
+   "mark": "mark_detector_coin",
+   "name": {
+    "en": "Aurylene",
+    "zh-TW": "醚質",
+    "zh-CN": "醚质",
+    "ja": "オーリレン",
+    "ko": "오리렌"
+   }
+  },
+  {
+   "id": "TrchestCommon",
+   "mark": "mark_detector_treasur_chest",
+   "name": {
+    "en": "Crate",
+    "zh-TW": "儲藏箱",
+    "zh-CN": "储藏箱",
+    "ja": "資源箱",
+    "ko": "보물 상자"
+   }
+  },
+  {
+   "id": "TrchestEquip",
+   "mark": "mark_equip_formula_chest",
+   "name": {
+    "en": "Gear Template Crate",
+    "zh-TW": "裝備模板箱",
+    "zh-CN": "装备模板箱",
+    "ja": "装備設計ボックス",
+    "ko": "장비 템플릿 상자"
+   }
+  },
+  {
+   "id": "StarCommon",
+   "mark": "mark_detector_star",
+   "name": {
+    "en": "Talosite",
+    "zh-TW": "塔晶",
+    "zh-CN": "塔晶",
+    "ja": "タロサイト",
+    "ko": "탈로사이트"
+   }
+  },
+  {
+   "id": "BlackboxEntry",
+   "mark": "mark_dg_blackbox",
+   "name": {
+    "en": "Protocol Datalogger",
+    "zh-TW": "協議採錄樁",
+    "zh-CN": "协议采录桩",
+    "ja": "協約測定装置",
+    "ko": "프로토콜 데이터 수집기"
+   }
+  },
+  {
+   "id": "FixableRobot",
+   "mark": "mark_p_fixablerobot",
+   "name": {
+    "en": "Delta Bot",
+    "zh-TW": "Delta型機器人",
+    "zh-CN": "Delta型机器人",
+    "ja": "Deltaロボット",
+    "ko": "델타 로봇"
+   }
+  },
+  {
+   "id": "PuzzlePiece",
+   "mark": "mark_p_pazzle",
+   "name": {
+    "en": "Repair Logic",
+    "zh-TW": "維修靈感點",
+    "zh-CN": "维修灵感点",
+    "ja": "修理部品スポット",
+    "ko": "수리 영감 포인트"
+   }
+  }
+ ],
+ "regions": [
+  {
+   "id": "map01",
+   "name": {
+    "en": "Valley IV",
+    "zh-TW": "四號谷地",
+    "zh-CN": "四号谷地",
+    "ja": "四号谷地",
+    "ko": "4번 협곡"
+   },
+   "areas": [
+    {
+     "id": "map01_lv001",
+     "name": {
+      "en": "The Hub",
+      "zh-TW": "樞紐區",
+      "zh-CN": "枢纽区",
+      "ja": "中枢エリア",
+      "ko": "거점 지역"
+     },
+     "counts": {
+      "CoinCommon": 43,
+      "TrchestCommon": 107,
+      "TrchestEquip": 0,
+      "StarCommon": 0,
+      "BlackboxEntry": 11,
+      "FixableRobot": 9,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "map01_lv002",
+     "name": {
+      "en": "Valley Pass",
+      "zh-TW": "谷地通道",
+      "zh-CN": "谷地通道",
+      "ja": "谷地通路",
+      "ko": "협곡길"
+     },
+     "counts": {
+      "CoinCommon": 14,
+      "TrchestCommon": 12,
+      "TrchestEquip": 0,
+      "StarCommon": 0,
+      "BlackboxEntry": 4,
+      "FixableRobot": 2,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "map01_lv003",
+     "name": {
+      "en": "Aburrey Quarry",
+      "zh-TW": "阿伯莉採石場",
+      "zh-CN": "阿伯莉采石场",
+      "ja": "アブリー採石場",
+      "ko": "아부레이 채석장"
+     },
+     "counts": {
+      "CoinCommon": 17,
+      "TrchestCommon": 32,
+      "TrchestEquip": 0,
+      "StarCommon": 0,
+      "BlackboxEntry": 3,
+      "FixableRobot": 3,
+      "PuzzlePiece": 1
+     }
+    },
+    {
+     "id": "map01_lv005",
+     "name": {
+      "en": "Originium Science Park",
+      "zh-TW": "源石研究園",
+      "zh-CN": "源石研究园",
+      "ja": "源石研究パーク",
+      "ko": "오리지늄 연구 구역"
+     },
+     "counts": {
+      "CoinCommon": 30,
+      "TrchestCommon": 36,
+      "TrchestEquip": 0,
+      "StarCommon": 0,
+      "BlackboxEntry": 4,
+      "FixableRobot": 8,
+      "PuzzlePiece": 1
+     }
+    },
+    {
+     "id": "map01_lv006",
+     "name": {
+      "en": "Origin Lodespring",
+      "zh-TW": "礦脈源區",
+      "zh-CN": "矿脉源区",
+      "ja": "鉱山エリア",
+      "ko": "광맥 구역"
+     },
+     "counts": {
+      "CoinCommon": 39,
+      "TrchestCommon": 65,
+      "TrchestEquip": 0,
+      "StarCommon": 0,
+      "BlackboxEntry": 3,
+      "FixableRobot": 17,
+      "PuzzlePiece": 2
+     }
+    },
+    {
+     "id": "map01_lv007",
+     "name": {
+      "en": "Power Plateau",
+      "zh-TW": "供能高地",
+      "zh-CN": "供能高地",
+      "ja": "エネルギー高地",
+      "ko": "에너지 공급 고지"
+     },
+     "counts": {
+      "CoinCommon": 23,
+      "TrchestCommon": 36,
+      "TrchestEquip": 0,
+      "StarCommon": 0,
+      "BlackboxEntry": 0,
+      "FixableRobot": 4,
+      "PuzzlePiece": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "map02",
+   "name": {
+    "en": "Wuling",
+    "zh-TW": "武陵",
+    "zh-CN": "武陵",
+    "ja": "武陵",
+    "ko": "무릉"
+   },
+   "areas": [
+    {
+     "id": "map02_lv001",
+     "name": {
+      "en": "Jingyu Valley",
+      "zh-TW": "景玉谷",
+      "zh-CN": "景玉谷",
+      "ja": "景玉谷",
+      "ko": "경옥 골짜기"
+     },
+     "counts": {
+      "CoinCommon": 20,
+      "TrchestCommon": 44,
+      "TrchestEquip": 4,
+      "StarCommon": 0,
+      "BlackboxEntry": 6,
+      "FixableRobot": 9,
+      "PuzzlePiece": 1
+     }
+    },
+    {
+     "id": "map02_lv002",
+     "name": {
+      "en": "Wuling City",
+      "zh-TW": "武陵城",
+      "zh-CN": "武陵城",
+      "ja": "武陵城",
+      "ko": "무릉성"
+     },
+     "counts": {
+      "CoinCommon": 61,
+      "TrchestCommon": 198,
+      "TrchestEquip": 8,
+      "StarCommon": 0,
+      "BlackboxEntry": 8,
+      "FixableRobot": 17,
+      "PuzzlePiece": 1
+     }
+    },
+    {
+     "id": "map02_lv003",
+     "name": {
+      "en": "Qingbo Stockade",
+      "zh-TW": "清波寨",
+      "zh-CN": "清波寨",
+      "ja": "清波砦",
+      "ko": "청파채"
+     },
+     "counts": {
+      "CoinCommon": 14,
+      "TrchestCommon": 36,
+      "TrchestEquip": 3,
+      "StarCommon": 0,
+      "BlackboxEntry": 5,
+      "FixableRobot": 3,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "map02_lv004",
+     "name": {
+      "en": "Marker Stone",
+      "zh-TW": "首墩",
+      "zh-CN": "首墩",
+      "ja": "首礎",
+      "ko": "수돈"
+     },
+     "counts": {
+      "CoinCommon": 26,
+      "TrchestCommon": 48,
+      "TrchestEquip": 3,
+      "StarCommon": 0,
+      "BlackboxEntry": 4,
+      "FixableRobot": 2,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "indie_dg007",
+     "name": {
+      "en": "Marker Stone Interiors",
+      "zh-TW": "首墩內部",
+      "zh-CN": "首墩内部",
+      "ja": "首礎内部",
+      "ko": "수돈 내부"
+     },
+     "counts": {
+      "CoinCommon": 2,
+      "TrchestCommon": 5,
+      "TrchestEquip": 1,
+      "StarCommon": 0,
+      "BlackboxEntry": 0,
+      "FixableRobot": 1,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "map02_lv005",
+     "name": {
+      "en": "Test Area",
+      "zh-TW": "實驗園區",
+      "zh-CN": "试验园区",
+      "ja": "実験区域",
+      "ko": "실험 구역"
+     },
+     "counts": {
+      "CoinCommon": 17,
+      "TrchestCommon": 32,
+      "TrchestEquip": 0,
+      "StarCommon": 0,
+      "BlackboxEntry": 2,
+      "FixableRobot": 3,
+      "PuzzlePiece": 1
+     }
+    },
+    {
+     "id": "map02_lv006",
+     "name": {
+      "en": "Sword Vault Dale",
+      "zh-TW": "藏劍谷",
+      "zh-CN": "藏剑谷",
+      "ja": "蔵剣谷",
+      "ko": "장검 골짜기"
+     },
+     "counts": {
+      "CoinCommon": 15,
+      "TrchestCommon": 40,
+      "TrchestEquip": 2,
+      "StarCommon": 0,
+      "BlackboxEntry": 0,
+      "FixableRobot": 2,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "map02_lv007",
+     "name": {
+      "en": "Yinglung Pass",
+      "zh-TW": "應龍關",
+      "zh-CN": "应龙关",
+      "ja": "応龍関",
+      "ko": "응룡 관문"
+     },
+     "counts": {
+      "CoinCommon": 16,
+      "TrchestCommon": 26,
+      "TrchestEquip": 2,
+      "StarCommon": 8,
+      "BlackboxEntry": 4,
+      "FixableRobot": 0,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "map02_lv008",
+     "name": {
+      "en": "North Wuling Exclusion Zone",
+      "zh-TW": "北部禁區",
+      "zh-CN": "北部禁区",
+      "ja": "北部封鎖区域",
+      "ko": "북쪽 금지 구역"
+     },
+     "counts": {
+      "CoinCommon": 28,
+      "TrchestCommon": 85,
+      "TrchestEquip": 0,
+      "StarCommon": 39,
+      "BlackboxEntry": 4,
+      "FixableRobot": 0,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "map02_lv009",
+     "name": {
+      "en": "Snowy Forest",
+      "zh-TW": "雪松林",
+      "zh-CN": "雪松林",
+      "ja": "雪松林",
+      "ko": "눈 덮인 소나무 숲"
+     },
+     "counts": {
+      "CoinCommon": 13,
+      "TrchestCommon": 39,
+      "TrchestEquip": 2,
+      "StarCommon": 8,
+      "BlackboxEntry": 0,
+      "FixableRobot": 0,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "map02_lv010",
+     "name": {
+      "en": "Si's Painting",
+      "zh-TW": "祀的畫",
+      "zh-CN": "祀的画",
+      "ja": "スーの絵",
+      "ko": "사의 그림"
+     },
+     "counts": {
+      "CoinCommon": 28,
+      "TrchestCommon": 101,
+      "TrchestEquip": 2,
+      "StarCommon": 36,
+      "BlackboxEntry": 0,
+      "FixableRobot": 6,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "map02_lv011",
+     "name": {
+      "en": "Old Dam",
+      "zh-TW": "舊水壩",
+      "zh-CN": "旧水坝",
+      "ja": "廃ダム",
+      "ko": "옛 댐"
+     },
+     "counts": {
+      "CoinCommon": 17,
+      "TrchestCommon": 47,
+      "TrchestEquip": 2,
+      "StarCommon": 18,
+      "BlackboxEntry": 6,
+      "FixableRobot": 0,
+      "PuzzlePiece": 0
+     }
+    },
+    {
+     "id": "indie_dg016",
+     "name": {
+      "en": "Suiming",
+      "zh-TW": "遂明",
+      "zh-CN": "遂明",
+      "ja": "遂明",
+      "ko": "수명"
+     },
+     "counts": {
+      "CoinCommon": 0,
+      "TrchestCommon": 28,
+      "TrchestEquip": 0,
+      "StarCommon": 7,
+      "BlackboxEntry": 0,
+      "FixableRobot": 0,
+      "PuzzlePiece": 0
+     }
+    }
+   ]
+  }
+ ],
+ "supply": {
+  "name": {
+   "en": "Supply Crate",
+   "zh-TW": "物資補給箱",
+   "zh-CN": "物资补给箱",
+   "ja": "物資補給箱",
+   "ko": "물자 보급 상자"
+  },
+  "areas": {
+   "map02_lv001": 2,
+   "map02_lv002": 5,
+   "map02_lv003": 3,
+   "map02_lv005": 4
+  }
+ },
+ "medals": [
+  {
+   "id": "achv_adv_tundra_ether",
+   "name": {
+    "en": "\"Reunited Fragments\"",
+    "zh-TW": "「碎片的再會」",
+    "zh-CN": "“碎片的再会”",
+    "ja": "「欠片の再会」",
+    "ko": "'조각과의 재회'"
+   },
+   "group": "CoinCommon",
+   "areas": [
+    "map01_lv001",
+    "map01_lv002",
+    "map01_lv003",
+    "map01_lv005",
+    "map01_lv006",
+    "map01_lv007"
+   ],
+   "count": 166,
+   "condition": {
+    "en": "In Valley IV, gather 166 Aurylenes",
+    "zh-TW": "於四號谷地收集166個醚質",
+    "zh-CN": "于四号谷地收集166个醚质",
+    "ja": "四号谷地でオーリレンを166個集める",
+    "ko": "4번 협곡에서 오리렌 166개 수집"
+   }
+  },
+  {
+   "id": "achv_adv_tundra_box",
+   "name": {
+    "en": "Valley Crate Master",
+    "zh-TW": "谷地儲藏家獎章",
+    "zh-CN": "谷地储藏家奖章",
+    "ja": "谷地資源コレクター勲章",
+    "ko": "협곡 수집가 훈장"
+   },
+   "group": "TrchestCommon",
+   "areas": [
+    "map01_lv001",
+    "map01_lv002",
+    "map01_lv003",
+    "map01_lv005",
+    "map01_lv006",
+    "map01_lv007"
+   ],
+   "count": 288,
+   "condition": {
+    "en": "In Valley IV, open 288 crates",
+    "zh-TW": "於四號谷地開啟288個儲藏箱",
+    "zh-CN": "于四号谷地开启288个储藏箱",
+    "ja": "四号谷地で資源箱を288個開ける",
+    "ko": "4번 협곡에서 보물 상자 288개 개방"
+   }
+  },
+  {
+   "id": "achv_adv_tundra_fixablerobot",
+   "name": {
+    "en": "\"DELTA Savior\"",
+    "zh-TW": "「Delta救星」",
+    "zh-CN": "“Delta救星”",
+    "ja": "「Deltaを救う者」",
+    "ko": "'델타의 구세주'"
+   },
+   "group": "FixableRobot",
+   "areas": [
+    "map01_lv001",
+    "map01_lv002",
+    "map01_lv003",
+    "map01_lv005",
+    "map01_lv006",
+    "map01_lv007"
+   ],
+   "count": 43,
+   "condition": {
+    "en": "In Valley IV, repair 43 Delta robots",
+    "zh-TW": "於四號谷地修復43個Delta機器人",
+    "zh-CN": "于四号谷地修复43个Delta机器人",
+    "ja": "四号谷地でDeltaロボットを43体修理する",
+    "ko": "4번 협곡의 델타 로봇 43대 수리"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_ether_1",
+   "name": {
+    "en": "\"Re-Congregated Fragments\" Ⅰ",
+    "zh-TW": "「碎片的重聚」·I",
+    "zh-CN": "“碎片的重聚”·Ⅰ",
+    "ja": "「欠片の再集結」Ⅰ",
+    "ko": "'조각의 재집결' I"
+   },
+   "group": "CoinCommon",
+   "areas": [
+    "map02_lv001",
+    "map02_lv002"
+   ],
+   "count": 81,
+   "condition": {
+    "en": "Gather 81 Aurylenes in Jingyu Valley and Wuling City",
+    "zh-TW": "於景玉谷和武陵城收集81個醚質",
+    "zh-CN": "于景玉谷和武陵城收集81个醚质",
+    "ja": "景玉谷と武陵城でオーリレンを合計81個集める",
+    "ko": "경옥 골짜기와 무릉성에서 오리렌 81개 수집"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_box_1",
+   "name": {
+    "en": "Wuling Crate Master Ⅰ",
+    "zh-TW": "武陵儲藏家獎章·I",
+    "zh-CN": "武陵储藏家奖章·Ⅰ",
+    "ja": "武陵資源勲章Ⅰ",
+    "ko": "무릉 수집가 훈장 I"
+   },
+   "group": "TrchestCommon",
+   "areas": [
+    "map02_lv001",
+    "map02_lv002"
+   ],
+   "count": 242,
+   "condition": {
+    "en": "Open 242 storage crates in Jingyu Valley and Wuling City",
+    "zh-TW": "於景玉谷和武陵城開啟242個儲藏箱",
+    "zh-CN": "于景玉谷和武陵城开启242个储藏箱",
+    "ja": "景玉谷と武陵城で資源箱を合計242個開ける",
+    "ko": "경옥 골짜기와 무릉성에서 보물 상자 242개 열기"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_ether_2",
+   "name": {
+    "en": "\"Re-Congregated Fragments\" Ⅱ",
+    "zh-TW": "「碎片的重聚」·II",
+    "zh-CN": "“碎片的重聚”·Ⅱ",
+    "ja": "「欠片の再集結」Ⅱ",
+    "ko": "'조각의 재집결' II"
+   },
+   "group": "CoinCommon",
+   "areas": [
+    "map02_lv003",
+    "map02_lv004",
+    "indie_dg007",
+    "map02_lv005"
+   ],
+   "count": 59,
+   "condition": {
+    "en": "In Qingbo Stockade, Marker Stone, Marker Stone Interiors, and Test Area, gather 59 Aurylenes",
+    "zh-TW": "於清波寨、首墩、首墩內部和實驗園區收集59個醚質",
+    "zh-CN": "于清波寨、首墩、首墩内部和试验园区收集59个醚质",
+    "ja": "清波砦、首礎、首礎内部と実験区域でオーリレンを59個集める",
+    "ko": "청파채, 수돈, 수돈 내부와 실험 구역에서 오리렌 59개 수집"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_box_2",
+   "name": {
+    "en": "Wuling Crate Master Ⅱ",
+    "zh-TW": "武陵儲藏家獎章·II",
+    "zh-CN": "武陵储藏家奖章·Ⅱ",
+    "ja": "武陵資源勲章Ⅱ",
+    "ko": "무릉 수집가 훈장 II"
+   },
+   "group": "TrchestCommon",
+   "areas": [
+    "map02_lv003",
+    "map02_lv004",
+    "indie_dg007",
+    "map02_lv005"
+   ],
+   "count": 121,
+   "condition": {
+    "en": "In Qingbo Stockade, Marker Stone, Marker Stone Interiors, and Test Area, open 121 storage crates",
+    "zh-TW": "於清波寨、首墩、首墩內部和實驗園區開啟121個儲藏箱",
+    "zh-CN": "于清波寨、首墩、首墩内部和试验园区开启121个储藏箱",
+    "ja": "清波砦、首礎、首礎内部と実験区域で資源箱を121個開ける",
+    "ko": "청파채, 수돈, 수돈 내부와 실험 구역에서 보물 상자 121개 개방"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_ether_3",
+   "name": {
+    "en": "Re-Congregated Fragments Ⅲ",
+    "zh-TW": "「碎片的重聚」·III",
+    "zh-CN": "“碎片的重聚”·Ⅲ",
+    "ja": "「欠片の再集結」Ⅲ",
+    "ko": "'조각의 재집결' III"
+   },
+   "group": "CoinCommon",
+   "areas": [
+    "map02_lv006",
+    "map02_lv007",
+    "map02_lv008"
+   ],
+   "count": 59,
+   "condition": {
+    "en": "In Sword Vault Dale, Yinglung Pass, and North Wuling Exclusion Zone, gather 59 Aurylenes",
+    "zh-TW": "於藏劍谷、應龍關和北部禁區收集59個醚質",
+    "zh-CN": "于藏剑谷、应龙关和北部禁区收集59个醚质",
+    "ja": "蔵剣谷、応龍関と北部封鎖区域でオーリレンを59個集める",
+    "ko": "장검 골짜기와 응룡 관문 및 북쪽 금지 구역에서 오리렌 59개 수집"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_box_3",
+   "name": {
+    "en": "Wuling Crate Master Ⅲ",
+    "zh-TW": "武陵儲藏家獎章·III",
+    "zh-CN": "武陵储藏家奖章·Ⅲ",
+    "ja": "武陵資源勲章Ⅲ",
+    "ko": "무릉 수집가 훈장 III"
+   },
+   "group": "TrchestCommon",
+   "areas": [
+    "map02_lv006",
+    "map02_lv007",
+    "map02_lv008"
+   ],
+   "count": 151,
+   "condition": {
+    "en": "In Sword Vault Dale, Yinglung Pass, and North Wuling Exclusion Zone, open 151 crates",
+    "zh-TW": "於藏劍谷、應龍關和北部禁區開啟151個儲藏箱",
+    "zh-CN": "于藏剑谷、应龙关和北部禁区开启151个储藏箱",
+    "ja": "蔵剣谷、応龍関と北部封鎖区域で資源箱を151個開ける",
+    "ko": "장검 골짜기와 응룡 관문 및 북쪽 금지 구역에서 보물 상자 151개 열기"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_minimap_1",
+   "name": {
+    "en": "Suiming Crate Master",
+    "zh-TW": "遂明儲藏家獎章",
+    "zh-CN": "遂明储藏家奖章",
+    "ja": "遂明資源勲章",
+    "ko": "수명 수집가 훈장"
+   },
+   "group": "TrchestCommon",
+   "areas": [
+    "indie_dg016"
+   ],
+   "count": 28,
+   "condition": {
+    "en": "In Suiming, open 28 crates",
+    "zh-TW": "於遂明開啟28個儲藏箱",
+    "zh-CN": "于遂明开启28个储藏箱",
+    "ja": "遂明で資源箱を28個開ける",
+    "ko": "수명에서 보물 상자 28개 개방"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_ether_4",
+   "name": {
+    "en": "\"Re-Congregated Fragments\" Ⅳ",
+    "zh-TW": "「碎片的重聚」 IV",
+    "zh-CN": "“碎片的重聚”·Ⅳ",
+    "ja": "「欠片の再集結」Ⅳ",
+    "ko": "'조각의 재집결' IV"
+   },
+   "group": "CoinCommon",
+   "areas": [
+    "map02_lv009",
+    "map02_lv010"
+   ],
+   "count": 41,
+   "condition": {
+    "en": "In Snowy Forest and Si's Painting, gather 41 Aurylenes",
+    "zh-TW": "於雪松林和祀的畫收集41個醚質",
+    "zh-CN": "于雪松林和祀的画收集41个醚质",
+    "ja": "雪松林とスーの絵でオーリレンを41個集める",
+    "ko": "눈 덮인 소나무 숲과 사의 그림에서 오리렌 41개를 수집"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_box_4",
+   "name": {
+    "en": "Outworldly Crate Master",
+    "zh-TW": "異境儲藏家獎章",
+    "zh-CN": "异境储藏家奖章",
+    "ja": "異境資源勲章",
+    "ko": "이계 수집가 훈장"
+   },
+   "group": "TrchestCommon",
+   "areas": [
+    "map02_lv009",
+    "map02_lv010"
+   ],
+   "count": 140,
+   "condition": {
+    "en": "In Snowy Forest and Si's Painting, open 140 crates",
+    "zh-TW": "於雪松林和祀的畫開啟140個儲藏箱",
+    "zh-CN": "于雪松林和祀的画开启140个储藏箱",
+    "ja": "雪松林とスーの絵で資源箱を140個開ける",
+    "ko": "눈 덮인 소나무 숲과 사의 그림에서 보물 상자를 140개 개방"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_ether_5",
+   "name": {
+    "en": "\"Re-Congregated Fragments\" Ⅴ",
+    "zh-TW": "「碎片的重聚」·V",
+    "zh-CN": "“碎片的重聚”·Ⅴ",
+    "ja": "「欠片の再集結」Ⅴ",
+    "ko": "'조각의 재집결' V"
+   },
+   "group": "CoinCommon",
+   "areas": [
+    "map02_lv011"
+   ],
+   "count": 17,
+   "condition": {
+    "en": "In the Old Dam, gather 17 Aurylenes",
+    "zh-TW": "於舊水壩收集17個醚質",
+    "zh-CN": "于旧水坝收集17个醚质",
+    "ja": "廃ダムでオーリレンを17個集める",
+    "ko": "옛 댐에서 오리렌 17개 수집"
+   }
+  },
+  {
+   "id": "achv_adv_wuling_box_5",
+   "name": {
+    "en": "Shroom World Crate Master",
+    "zh-TW": "蘑境儲藏家獎章",
+    "zh-CN": "蘑境储藏家奖章",
+    "ja": "キノ庫資源勲章",
+    "ko": "버섯 동산 수집가 훈장"
+   },
+   "group": "TrchestCommon",
+   "areas": [
+    "map02_lv011"
+   ],
+   "count": 47,
+   "condition": {
+    "en": "In the Old Dam, open 47 crates",
+    "zh-TW": "於舊水壩開啟47個儲藏箱",
+    "zh-CN": "于旧水坝开启47个储藏箱",
+    "ja": "廃ダムで資源箱を47個開ける",
+    "ko": "옛 댐에서 보물 상자 47개 개방"
+   }
+  }
+ ]
+}

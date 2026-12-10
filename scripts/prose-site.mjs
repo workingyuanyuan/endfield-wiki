@@ -34,6 +34,12 @@ export default {
 			for (const r of c.recipes) texts.push(r.unlock.hint);
 			return lines(texts, lang);
 		}
+		if (bare === 'systems/collectibles/') {
+			const c = json('records/collectibles.json');
+			const texts = [...c.regions.map((r) => r.name), ...c.regions.flatMap((r) => r.areas.map((a) => a.name))];
+			texts.push(...c.kinds.map((k) => k.name), c.supply.name, ...c.medals.map((m) => m.name));
+			return lines(texts, lang);
+		}
 		if (bare === 'systems/trial-of-swordmancy/' || bare === 'systems/archery-range/') {
 			const t = json('records/trials.json');
 			const a = t.archery;
