@@ -1396,6 +1396,7 @@ def etchspace(lang):
 
 
 INN = load('inn.json')
+NGA_FARMER = 'https://bbs.nga.cn/read.php?tid=47734242'
 
 
 def innkeeping(lang):
@@ -1431,11 +1432,17 @@ def innkeeping(lang):
     blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
     wg = {k: f'https://endfield.wiki.gg/wiki/{k}' for k in ('Innkeeping/Theme', 'Innkeeping/Recipe', 'Ranching', 'Innkeeping')}
     wl_ = lambda k: L(f'Endfield Talos Wiki, {k}', f'Endfield Talos Wiki 的 {k} 頁', f'Endfield Talos Wiki、{k}', f'Endfield Talos Wiki, {k}')  # noqa: E731
+    nga_t = L(f'NGA forum thread on what the {af} loses at harvest (2026-10-17)', f'NGA 論壇討論串：{af}收穫時的損耗（2026-10-17）',
+              f'NGA掲示板のスレッド：{af}の収穫時の損失（2026-10-17）', f'NGA 포럼 스레드: {af} 수확 시 손실(2026-10-17)')
     sources = [(L(f'In-game tutorials on {ik}, the Ranch and planting, WikiTutorialPageTable (game data 1.7)', f'遊戲內{ik}、{ra}與種植的教學，WikiTutorialPageTable（遊戲資料 1.7）',
                   f'ゲーム内の{ik}・{ra}・栽培のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {ik}·{ra}·재배 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), blob + '/WikiTutorialPageTable.json'),
                (L(f'In-game rule notes of {ik} and the Ranch, InstructionBook (game data 1.7)', f'遊戲內{ik}與{ra}的規則說明，InstructionBook（遊戲資料 1.7）',
                   f'ゲーム内の{ik}・{ra}のルール説明、InstructionBook（ゲームデータ 1.7）', f'게임 내 {ik}·{ra} 규칙 설명, InstructionBook(게임 데이터 1.7)'), blob + '/InstructionBook.json'),
-               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])] + [(wl_(k), wg[k]) for k in ('Innkeeping', 'Innkeeping/Theme', 'Innkeeping/Recipe', 'Ranching')]
+               (L(f'{af} storage per slot, FactorySoilConst (game data 1.7)', f'{af}每格的存放上限，FactorySoilConst（遊戲資料 1.7）',
+                  f'{af}の1枠あたりの保管上限、FactorySoilConst（ゲームデータ 1.7）', f'{af} 칸당 보관 상한, FactorySoilConst(게임 데이터 1.7)'), blob + '/FactorySoilConst.json'),
+               (L(f'{af} features, SoilMgrFeatureTable (game data 1.7)', f'{af}的功能說明，SoilMgrFeatureTable（遊戲資料 1.7）',
+                  f'{af}の機能説明、SoilMgrFeatureTable（ゲームデータ 1.7）', f'{af} 기능 설명, SoilMgrFeatureTable(게임 데이터 1.7)'), blob + '/SoilMgrFeatureTable.json'),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])] + [(wl_(k), wg[k]) for k in ('Innkeeping', 'Innkeeping/Theme', 'Innkeeping/Recipe', 'Ranching')] + [(nga_t, NGA_FARMER)]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
                                       f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
                 caveat, '2026-11-25', sources, verified='2026-12-10')
@@ -1655,6 +1662,26 @@ def innkeeping(lang):
             new = [feat[k] for k in on if k not in prev]
             prev.update(on)
             out.append(f"| {x['level']} | {n(x['levelUpCost'])} | {x['unlockInnLevel'] or '–'} | {x['depotCapacity']} | {sep.join(new) or '–'} |")
+    two = [p for p in R['plots'] if len(p['yield']) > 1]
+    assert [p['id'] for p in two] == ['soil_corp_bean_1', 'soil_corp_potato_1'], [p['id'] for p in two]
+    b1, b2 = (p['name'][lang] for p in two)
+    cap = R['slotLimit']
+    out += ['', L(f'Each storage slot of an {af} holds up to {cap} of one crop, and with the storage full it does not auto-harvest. A {plot} is harvested as long as part of its crop fits, and what does not fit is lost[^4]:',
+                  f'{af}的倉儲每格最多放同一種作物 {cap} 個，倉儲已滿時不會自動收穫。作物只要放得下一部分就會收穫，放不下的部分直接消失[^4]：',
+                  f'{af}の保管庫は1枠に同じ作物を{cap}個まで入れられ、保管庫が満杯のときは自動収穫しない。作物が一部でも入るなら収穫し、入りきらない分は消える[^4]：',
+                  f'{af}의 저장고는 한 칸에 같은 작물을 {cap}개까지 넣을 수 있고, 저장고가 가득 차면 자동 수확하지 않는다. 작물이 일부라도 들어가면 수확하며, 들어가지 못한 만큼은 사라진다[^4]:'), '',
+            L(f'- A crop with one product: once its slots hold {cap} each and no slot is empty, the excess is lost.',
+              f'- 只有一種產物的作物：該作物的格子都滿 {cap} 個、又沒有空格時，多出的部分消失。',
+              f'- 産物が1種類の作物：その作物の枠がすべて{cap}個になり、空き枠もないとき、超えた分が消える。',
+              f'- 산물이 한 종류인 작물: 그 작물의 칸이 모두 {cap}개가 되고 빈칸도 없으면 넘친 만큼 사라진다.'),
+            L(f'- {b1} and {b2} also yield a byproduct: they are harvested if either product fits. With one empty slot left, the main product is stored and the byproduct lost; when the main product no longer fits but the byproduct does, all of the main product is lost.',
+              f'- {b1}與{b2}另有副產物：主產物或副產物任一放得下就會收穫。只剩一個空格時存主產物，副產物消失；主產物放不下而副產物放得下時，整批主產物消失。',
+              f'- {b1}と{b2}は副産物も出す：主産物か副産物のどちらかが入るなら収穫する。空き枠が1つだけのときは主産物を保管し、副産物は消える。主産物が入らず副産物が入るときは、主産物がすべて消える。',
+              f'- {josa(b1, AND)} {josa(b2, TOPIC)} 부산물도 낸다: 주산물이나 부산물 중 하나라도 들어가면 수확한다. 빈칸이 하나뿐이면 주산물을 보관하고 부산물은 사라진다. 주산물은 들어가지 않고 부산물만 들어가면 주산물이 모두 사라진다.'),
+            L(f'- Refined {plot}s: the normal crop is stored first, and quality crops that do not fit are lost.',
+              f'- 優質化的{plot}：先存普通作物，放不下的優質作物消失。',
+              f'- 高品質化した{plot}：通常の作物を先に保管し、入りきらない高品質の作物は消える。',
+              f'- 고급화된 {plot}: 일반 작물을 먼저 보관하며, 들어가지 못한 고급 작물은 사라진다.')]
     out += ['', L(f'{rf} and {gt} work in {sp} from {af} level 3. A {plot} of Cabbage, Relishroom or Sourberry kept wholly in a Xiranite environment, made with a Gas Dispersing Unit, becomes refined and yields quality crops as well. Refined {plot}s connected to {plot}s of the same crop build up {gt} and yield extra crops when it is full.',
                   f'{sp}的{af}升到 3 級後可用{rf}與{gt}。青菜、多味菇、青葉莓的{plot}整塊處於散氣機造成的息壤環境中，會逐漸優質化，收穫時另得優質作物；優質化的{plot}與同種作物的{plot}相接時累積{gt}，累積滿後收穫額外作物。',
                   f'{sp}の{af}がレベル3になると{rf}と{gt}が使える。青野菜・多味キノコ・青葉ベリーの{plot}を散気装置が作る息壌環境にまるごと置くと高品質化し、収穫時に高品質の作物も得られる。高品質化した{plot}が同じ作物の{plot}と接していると{gt}がたまり、満タンで収穫が増える。',
@@ -1678,7 +1705,7 @@ def innkeeping(lang):
     out += ['', L(f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})", f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})",
                   f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})", f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})"),
             f"[^2]: [{wl_('Innkeeping/Recipe')}]({wg['Innkeeping/Recipe']})",
-            f"[^3]: [{wl_('Ranching')}]({wg['Ranching']})"]
+            f"[^3]: [{wl_('Ranching')}]({wg['Ranching']})", f"[^4]: [{nga_t}]({NGA_FARMER})"]
     write('systems', 'innkeeping', lang, out)
 
 

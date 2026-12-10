@@ -52,7 +52,8 @@ warfarin.wiki: its `robots.txt` carries `ai-train=no, use=reference` and it stat
 - The names of all 34 operators in the game data match the official operator lists in English, Traditional and Simplified Chinese.
 - A skill with two forms (Arcane's Array Arcana: INT and WILL) has its text under each form's condition, as the game shows it; the page gives the condition's name before the text unless the text begins with it.
 - The English and Traditional Chinese texts of one notice can differ: the 1.5 update notes list three wording changes only in English.
-- Basic Headhunting: one operator of choice after 300 pulls, once only (2026-12-10). NGA thread 47737341 (opening post, screenshot) and the screen text `ui_gacha_beginner_selfpick_countdown` (TextTable, "1-time only"); `GachaCharPoolTypeTable` agrees (`choicePackPullCount` 300) but gacha tables are not cited. Neither names the choices.
+- Basic Headhunting, one operator of choice after 300 pulls, once only (2026-12-10): NGA thread 47737341 and TextTable `ui_gacha_beginner_selfpick_countdown`; `GachaCharPoolTypeTable` agrees (300) but is not cited; neither names the choices.
+- Auto-Farmer losses (2026-12-10): NGA thread 47734242 (2026-10-17, 1.6); `FactorySoilConst` gives 50 per slot. Thread 47999902 (conveyor arrays) is not used: its rates were worked out by an AI.
 
 ## The publisher's own wiki (measured 2026-11-22)
 

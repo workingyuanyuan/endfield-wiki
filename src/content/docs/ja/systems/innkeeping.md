@@ -15,6 +15,10 @@ sources:
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
   - title: "ゲーム内の宿屋営業・牧場のルール説明、InstructionBook（ゲームデータ 1.7）"
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/InstructionBook.json
+  - title: "自動農業マシンの1枠あたりの保管上限、FactorySoilConst（ゲームデータ 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactorySoilConst.json
+  - title: "自動農業マシンの機能説明、SoilMgrFeatureTable（ゲームデータ 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/SoilMgrFeatureTable.json
   - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
     url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
   - title: "Endfield Talos Wiki、Innkeeping"
@@ -25,6 +29,8 @@ sources:
     url: https://endfield.wiki.gg/wiki/Innkeeping/Recipe
   - title: "Endfield Talos Wiki、Ranching"
     url: https://endfield.wiki.gg/wiki/Ranching
+  - title: "NGA掲示板のスレッド：自動農業マシンの収穫時の損失（2026-10-17）"
+    url: https://bbs.nga.cn/read.php?tid=47734242
 ---
 
 ## ルール
@@ -344,6 +350,12 @@ sources:
 | 3 | 800 | 3 | 18 | 高品質作物、隣接増産 |
 | 4 | 1,500 | 4 | 24 | – |
 
+自動農業マシンの保管庫は1枠に同じ作物を50個まで入れられ、保管庫が満杯のときは自動収穫しない。作物が一部でも入るなら収穫し、入りきらない分は消える[^4]：
+
+- 産物が1種類の作物：その作物の枠がすべて50個になり、空き枠もないとき、超えた分が消える。
+- 丸豆畑とひらいも畑は副産物も出す：主産物か副産物のどちらかが入るなら収穫する。空き枠が1つだけのときは主産物を保管し、副産物は消える。主産物が入らず副産物が入るときは、主産物がすべて消える。
+- 高品質化した畑：通常の作物を先に保管し、入りきらない高品質の作物は消える。
+
 スーの絵の自動農業マシンがレベル3になると高品質作物と隣接増産が使える。青野菜・多味キノコ・青葉ベリーの畑を散気装置が作る息壌環境にまるごと置くと高品質化し、収穫時に高品質の作物も得られる。高品質化した畑が同じ作物の畑と接していると隣接増産がたまり、満タンで収穫が増える。
 
 | 畑 | 成長時間 | 水やり回数 | 収穫 | 高品質化後の収穫 |
@@ -378,3 +390,4 @@ sources:
 [^1]: [Endfield Talos Wiki、Innkeeping/Theme](https://endfield.wiki.gg/wiki/Innkeeping/Theme)
 [^2]: [Endfield Talos Wiki、Innkeeping/Recipe](https://endfield.wiki.gg/wiki/Innkeeping/Recipe)
 [^3]: [Endfield Talos Wiki、Ranching](https://endfield.wiki.gg/wiki/Ranching)
+[^4]: [NGA掲示板のスレッド：自動農業マシンの収穫時の損失（2026-10-17）](https://bbs.nga.cn/read.php?tid=47734242)

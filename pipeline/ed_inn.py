@@ -8,6 +8,7 @@ Reads cache/third/ed/<commit>/ (the commit of ed_extract.py). Tables: InnManagem
 InnExpansionTable, InnTopicTable, InnRequirementTable, InnDishTable, InnDrinkTable, InnDishCategoryTable,
 InnAffixTable, InnSkillTable, InnCharSkillTable, InnMilestoneTable, InnMilestoneLevelTable,
 InnRanchAnimalTable, InnRanchFeedTable, InnRanchStableGroupTable, RanchConst, SoilMgrTable,
+FactorySoilConst, SoilMgrFeatureTable,
 PlantingDataTable, FertilizeDataTable, FertilizeIncreaseTable, CropObtainWayTable, CharacterTable,
 CharacterTagTable, TagDataTable, RewardTable, ItemTable, WikiTutorialPageTable, InstructionBook and the
 text tables.
@@ -293,6 +294,9 @@ def main():
                                                      'autoHarvest', 'enableMutation', 'enableNeighborIncrease')}
                                  for L in v['levelList']]})
     farms.sort(key=lambda f: list(FARMS.values()).index(f['place']))
+    soil = table('FactorySoilConst')
+    # Auto-Harvest is off once the storage is full (SoilMgrFeatureTable autoHarvest desc2); the page says so.
+    assert table('SoilMgrFeatureTable')['autoHarvest']['desc2']['id'] == -6109690287441900509
     obtain = table('CropObtainWayTable')
     plots = []
     for k, v in table('PlantingDataTable').items():
@@ -340,7 +344,7 @@ def main():
                    'autoFeed': ranch['unlockAutoMoneyCost'], 'start': start},
            'categories': categories, 'tags': tags, 'levels': levels, 'renovations': renos, 'themes': themes,
            'effects': effect, 'dishes': dishes, 'drinks': drinks, 'bonuses': bonus, 'operators': ops, 'phases': phases, 'tasks': tasks,
-           'pens': pens, 'penNames': pen_names, 'beasts': beasts, 'feeds': feeds, 'farms': farms, 'plots': plots,
+           'pens': pens, 'penNames': pen_names, 'beasts': beasts, 'feeds': feeds, 'farms': farms, 'slotLimit': soil['SoilMgrDepotItemLimit'], 'plots': plots,
            'fertilizers': fertilizers, 'increase': incr, 'terms': terms, 'wikigg': WIKIGG,
            'items': {i: names(items[i]['name']) for i in sorted(used)}}
     json.dump(out, open(os.path.join(ROOT, 'records', 'inn.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

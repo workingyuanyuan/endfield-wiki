@@ -15,6 +15,10 @@ sources:
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
   - title: "게임 내 객잔 운영·목장 규칙 설명, InstructionBook(게임 데이터 1.7)"
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/InstructionBook.json
+  - title: "농업 자동화 설비 칸당 보관 상한, FactorySoilConst(게임 데이터 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactorySoilConst.json
+  - title: "농업 자동화 설비 기능 설명, SoilMgrFeatureTable(게임 데이터 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/SoilMgrFeatureTable.json
   - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
     url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
   - title: "Endfield Talos Wiki, Innkeeping"
@@ -25,6 +29,8 @@ sources:
     url: https://endfield.wiki.gg/wiki/Innkeeping/Recipe
   - title: "Endfield Talos Wiki, Ranching"
     url: https://endfield.wiki.gg/wiki/Ranching
+  - title: "NGA 포럼 스레드: 농업 자동화 설비 수확 시 손실(2026-10-17)"
+    url: https://bbs.nga.cn/read.php?tid=47734242
 ---
 
 ## 규칙
@@ -344,6 +350,12 @@ sources:
 | 3 | 800 | 3 | 18 | 작물 고급화, 증산 효과 |
 | 4 | 1,500 | 4 | 24 | – |
 
+농업 자동화 설비의 저장고는 한 칸에 같은 작물을 50개까지 넣을 수 있고, 저장고가 가득 차면 자동 수확하지 않는다. 작물이 일부라도 들어가면 수확하며, 들어가지 못한 만큼은 사라진다[^4]:
+
+- 산물이 한 종류인 작물: 그 작물의 칸이 모두 50개가 되고 빈칸도 없으면 넘친 만큼 사라진다.
+- 둥근 콩 논배미와 납작 감자 논배미는 부산물도 낸다: 주산물이나 부산물 중 하나라도 들어가면 수확한다. 빈칸이 하나뿐이면 주산물을 보관하고 부산물은 사라진다. 주산물은 들어가지 않고 부산물만 들어가면 주산물이 모두 사라진다.
+- 고급화된 논배미: 일반 작물을 먼저 보관하며, 들어가지 못한 고급 작물은 사라진다.
+
 사의 그림의 농업 자동화 설비가 레벨 3이 되면 작물 고급화와 증산 효과를 쓸 수 있다. 청경채·다미버섯·청엽베리 논배미를 산기기가 만든 식양 환경에 통째로 두면 고급화되어 수확 때 고급 작물도 얻는다. 고급화된 논배미가 같은 작물의 논배미와 맞닿아 있으면 증산 효과가 쌓이고, 가득 차면 수확이 늘어난다.
 
 | 논배미 | 성장 시간 | 물 주기 횟수 | 수확 | 고급화 후 수확 |
@@ -378,3 +390,4 @@ sources:
 [^1]: [Endfield Talos Wiki, Innkeeping/Theme](https://endfield.wiki.gg/wiki/Innkeeping/Theme)
 [^2]: [Endfield Talos Wiki, Innkeeping/Recipe](https://endfield.wiki.gg/wiki/Innkeeping/Recipe)
 [^3]: [Endfield Talos Wiki, Ranching](https://endfield.wiki.gg/wiki/Ranching)
+[^4]: [NGA 포럼 스레드: 농업 자동화 설비 수확 시 손실(2026-10-17)](https://bbs.nga.cn/read.php?tid=47734242)

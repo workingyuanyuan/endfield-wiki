@@ -15,6 +15,10 @@ sources:
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
   - title: "In-game rule notes of Innkeeping and the Ranch, InstructionBook (game data 1.7)"
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/InstructionBook.json
+  - title: "Auto-Farmer storage per slot, FactorySoilConst (game data 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactorySoilConst.json
+  - title: "Auto-Farmer features, SoilMgrFeatureTable (game data 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/SoilMgrFeatureTable.json
   - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
     url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
   - title: "Endfield Talos Wiki, Innkeeping"
@@ -25,6 +29,8 @@ sources:
     url: https://endfield.wiki.gg/wiki/Innkeeping/Recipe
   - title: "Endfield Talos Wiki, Ranching"
     url: https://endfield.wiki.gg/wiki/Ranching
+  - title: "NGA forum thread on what the Auto-Farmer loses at harvest (2026-10-17)"
+    url: https://bbs.nga.cn/read.php?tid=47734242
 ---
 
 ## Rules
@@ -344,6 +350,12 @@ A Plot goes through germination, watering, growth and harvest; some need several
 | 3 | 800 | 3 | 18 | Refine Crop, Green Touch |
 | 4 | 1,500 | 4 | 24 | – |
 
+Each storage slot of an Auto-Farmer holds up to 50 of one crop, and with the storage full it does not auto-harvest. A Plot is harvested as long as part of its crop fits, and what does not fit is lost[^4]:
+
+- A crop with one product: once its slots hold 50 each and no slot is empty, the excess is lost.
+- Ballpea Plot and Pingtuber Plot also yield a byproduct: they are harvested if either product fits. With one empty slot left, the main product is stored and the byproduct lost; when the main product no longer fits but the byproduct does, all of the main product is lost.
+- Refined Plots: the normal crop is stored first, and quality crops that do not fit are lost.
+
 Refine Crop and Green Touch work in Si's Painting from Auto-Farmer level 3. A Plot of Cabbage, Relishroom or Sourberry kept wholly in a Xiranite environment, made with a Gas Dispersing Unit, becomes refined and yields quality crops as well. Refined Plots connected to Plots of the same crop build up Green Touch and yield extra crops when it is full.
 
 | Plot | Growth | Waterings | Harvest | Refined harvest |
@@ -378,3 +390,4 @@ Refine Crop and Green Touch work in Si's Painting from Auto-Farmer level 3. A Pl
 [^1]: [Endfield Talos Wiki, Innkeeping/Theme](https://endfield.wiki.gg/wiki/Innkeeping/Theme)
 [^2]: [Endfield Talos Wiki, Innkeeping/Recipe](https://endfield.wiki.gg/wiki/Innkeeping/Recipe)
 [^3]: [Endfield Talos Wiki, Ranching](https://endfield.wiki.gg/wiki/Ranching)
+[^4]: [NGA forum thread on what the Auto-Farmer loses at harvest (2026-10-17)](https://bbs.nga.cn/read.php?tid=47734242)

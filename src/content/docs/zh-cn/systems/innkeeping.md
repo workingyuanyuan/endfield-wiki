@@ -15,6 +15,10 @@ sources:
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
   - title: "游戏内客栈经营与牧场的规则说明，InstructionBook（游戏数据 1.7）"
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/InstructionBook.json
+  - title: "自动农植机每格的存放上限，FactorySoilConst（游戏数据 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactorySoilConst.json
+  - title: "自动农植机的功能说明，SoilMgrFeatureTable（游戏数据 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/SoilMgrFeatureTable.json
   - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-11-25）"
     url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
   - title: "Endfield Talos Wiki 的 Innkeeping 页"
@@ -25,6 +29,8 @@ sources:
     url: https://endfield.wiki.gg/wiki/Innkeeping/Recipe
   - title: "Endfield Talos Wiki 的 Ranching 页"
     url: https://endfield.wiki.gg/wiki/Ranching
+  - title: "NGA 论坛讨论串：自动农植机收获时的损耗（2026-10-17）"
+    url: https://bbs.nga.cn/read.php?tid=47734242
 ---
 
 ## 规则
@@ -344,6 +350,12 @@ sources:
 | 3 | 800 | 3 | 18 | 作物优质化、相接增产 |
 | 4 | 1,500 | 4 | 24 | – |
 
+自动农植机的仓储每格最多放同一种作物 50 个，仓储已满时不会自动收获。作物只要放得下一部分就会收获，放不下的部分直接消失[^4]：
+
+- 只有一种产物的作物：该作物的格子都满 50 个、又没有空格时，多出的部分消失。
+- 球豆田块与平薯田块另有副产物：主产物或副产物任一放得下就会收获。只剩一个空格时存主产物，副产物消失；主产物放不下而副产物放得下时，整批主产物消失。
+- 优质化的田块：先存普通作物，放不下的优质作物消失。
+
 祀的画的自动农植机升到 3 级后可用作物优质化与相接增产。青菜、多味菇、青叶莓的田块整块处于散气机造成的息壤环境中，会逐渐优质化，收获时另得优质作物；优质化的田块与同种作物的田块相接时累积相接增产，累积满后收获额外作物。
 
 | 田块 | 生长时间 | 浇水次数 | 收获 | 优质化后收获 |
@@ -378,3 +390,4 @@ sources:
 [^1]: [Endfield Talos Wiki 的 Innkeeping/Theme 页](https://endfield.wiki.gg/wiki/Innkeeping/Theme)
 [^2]: [Endfield Talos Wiki 的 Innkeeping/Recipe 页](https://endfield.wiki.gg/wiki/Innkeeping/Recipe)
 [^3]: [Endfield Talos Wiki 的 Ranching 页](https://endfield.wiki.gg/wiki/Ranching)
+[^4]: [NGA 论坛讨论串：自动农植机收获时的损耗（2026-10-17）](https://bbs.nga.cn/read.php?tid=47734242)
