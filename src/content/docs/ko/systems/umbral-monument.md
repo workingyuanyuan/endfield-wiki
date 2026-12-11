@@ -3,7 +3,7 @@ title: "그림자 이정표"
 description: "그림자 이정표는 9개 시리즈 35개 스테이지로 된 도전 전투 모드로, 스테이지마다 최초 보상이 있다."
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준"
 caveat: "스테이지는 이성을 소모하지 않으며, 보상은 모드나 난이도마다 첫 클리어 때만 준다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 effectiveDate: 2026-11-25
 aliases:
   - "Umbral Monument"
@@ -41,6 +41,12 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0740
   - title: "Endfield Talos Wiki, Umbral Monument"
     url: https://endfield.wiki.gg/wiki/Umbral_Monument
+  - title: "불균형마다 공격력 증가, buff_eny_0045_agtrinit_poisebreak_hdg034(게임 데이터 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_poisebreak_hdg034.json
+  - title: "재구성마다 최대 생명력과 불균형치 최대치 증가, buff_eny_0045_agtrinit_hdg034_changebuff(게임 데이터 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_changebuff.json
+  - title: "간편 도구 쿨타임, buff_eny_0045_agtrinit_hdg034_createtree(게임 데이터 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_createtree.json
 ---
 
 ## 규칙
@@ -661,3 +667,12 @@ sources:
   - 네파리스는 패배가 임박하면 최후의 발악을 합니다. 메인 컨트롤 오퍼레이터는 홀로 그녀를 상대합니다.
   - 전술 아이템 및 소모품을 사용할 수 없습니다.
   - 적의 모든 속성 저항이 동일하게 조정됩니다.
+
+### 트리아겔로스: 스테이지 효과 수치
+
+| 드러난 악행 · 트리아겔로스의 스테이지 효과 | 시작 난이도 | 수치 |
+| --- | ---: | --- |
+| 트리아겔로스의 불균형 상태 진입마다 공격력 | Ⅱ | +10%, 영구 |
+| 트리아겔로스의 재구성마다 최대 생명력과 불균형치 최대치 | Ⅳ | 각각 +30%, 최대 2회 |
+| 작은 오리지늄 나무 생성 후 간편 도구 쿨타임 | Ⅰ | 18초 |
+

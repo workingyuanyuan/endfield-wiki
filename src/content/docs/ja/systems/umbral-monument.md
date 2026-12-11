@@ -3,7 +3,7 @@ title: "映像の記念碑"
 description: "映像の記念碑は挑戦型の戦闘モードで、9シリーズ35ステージがあり、各ステージに初回報酬がある。"
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。ゲームデータ 1.7 による"
 caveat: "ステージは理性を消費せず、報酬は各モード・難易度の初回クリア時のみ。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 effectiveDate: 2026-11-25
 aliases:
   - "Umbral Monument"
@@ -41,6 +41,12 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0740
   - title: "Endfield Talos Wiki、Umbral Monument"
     url: https://endfield.wiki.gg/wiki/Umbral_Monument
+  - title: "ブレイクごとの攻撃力アップ、buff_eny_0045_agtrinit_poisebreak_hdg034（ゲームデータ 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_poisebreak_hdg034.json
+  - title: "再構成ごとの最大HPとブレイク値上限アップ、buff_eny_0045_agtrinit_hdg034_changebuff（ゲームデータ 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_changebuff.json
+  - title: "探索ツールのクールタイム、buff_eny_0045_agtrinit_hdg034_createtree（ゲームデータ 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_createtree.json
 ---
 
 ## ルール
@@ -661,3 +667,12 @@ sources:
   - 追い詰められたネファリスは、最後の抵抗を試みる。操作中のオペレーターは単独で彼女に立ち向かうことになる。
   - 戦闘補助アイテムおよび消耗品の使用が禁止される。
   - 敵の属性耐性は同一の数値に調整される。
+
+### トリアンゲロス：ステージ効果の数値
+
+| 暴かれし凶行・トリアンゲロスのステージ効果 | 開始難易度 | 数値 |
+| --- | ---: | --- |
+| トリアンゲロスがブレイク状態になるたびの攻撃力 | Ⅱ | +10%、永続 |
+| トリアンゲロスが再構成するたびの最大HPとブレイク値上限 | Ⅳ | それぞれ+30%、最大2回 |
+| 源石樹の苗木を生成した後の探索ツールのクールタイム | Ⅰ | 18秒 |
+

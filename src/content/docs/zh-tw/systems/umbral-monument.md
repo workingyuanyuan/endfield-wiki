@@ -3,7 +3,7 @@ title: "影拓豐碑"
 description: "影拓豐碑是挑戰戰鬥玩法，共 9 個系列 35 個關卡，每關有首通獎勵。"
 appliesTo: "《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7"
 caveat: "關卡不消耗理智，每個模式或難度只在首次通關時給予獎勵。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 effectiveDate: 2026-11-25
 aliases:
   - "Umbral Monument"
@@ -41,6 +41,12 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0740
   - title: "Endfield Talos Wiki 的 Umbral Monument 頁"
     url: https://endfield.wiki.gg/wiki/Umbral_Monument
+  - title: "每次失衡的攻擊力提升，buff_eny_0045_agtrinit_poisebreak_hdg034（遊戲資料 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_poisebreak_hdg034.json
+  - title: "每次重組的最大生命值與失衡值上限提升，buff_eny_0045_agtrinit_hdg034_changebuff（遊戲資料 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_changebuff.json
+  - title: "便捷工具冷卻時間，buff_eny_0045_agtrinit_hdg034_createtree（遊戲資料 1.7）"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_createtree.json
 ---
 
 ## 規則
@@ -661,3 +667,12 @@ sources:
   - 瀕臨失敗時，聶菲斯將進行最後的掙扎。主控幹員將獨自面對她。
   - 禁止使用戰術物品和消耗品。
   - 敵人所有屬性抗性被調整至相同。
+
+### 三位一體：關卡效果數值
+
+| 凶行揭明·三位一體的關卡效果 | 起始難度 | 數值 |
+| --- | ---: | --- |
+| 三位一體每次進入失衡狀態時的攻擊力 | Ⅱ | +10%，永久 |
+| 三位一體每次重組時的最大生命值與失衡值上限 | Ⅳ | 各 +30%，最多 2 次 |
+| 便捷工具創造源石樹苗後的冷卻時間 | Ⅰ | 18 秒 |
+

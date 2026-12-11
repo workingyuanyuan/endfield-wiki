@@ -35,7 +35,7 @@ python3 -I pipeline/ed_glory.py        # records/glory.json: Path of Glory medal
 python3 -I pipeline/ed_craft.py        # records/crafting.json: Crafting recipes and unlocks, Crafting Manual, tacticals, consumables, personal devices
 python3 -I pipeline/ed_trials.py       # records/trials.json: Trial of Swordmancy (levels, rewards, Dataplate decks) and Typhoeus's Archery Range (levels, chips, stages)
 python3 -I pipeline/ed_collectibles.py # records/collectibles.json: collectibles of each area from the map marks and level data (cache/third/ed-lsd/), checked against the medals
-python3 -I pipeline/ed_monument.py    # records/monument.json: Umbral Monument series, stages, enemies, mechanics, unlocks and first-clear rewards
+python3 -I pipeline/ed_monument.py    # records/monument.json: Umbral Monument series, stages, enemies, mechanics, unlocks, first-clear rewards; Triaggelos values from named buff files (cache/third/ed-boss/)
 python3 -I pipeline/notice_text.py cache/official/art/en-us-<cid>.json   # an official notice from the cache as text
 ```
 

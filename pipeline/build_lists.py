@@ -2333,11 +2333,20 @@ def monument(lang):
                table_source(lang, (first, first, first, first), 'RewardTable'),
                table_source(lang, ('Enemy names', '敵人名稱', '敵の名前', '적 이름'), 'EnemyTemplateDisplayInfoTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])] + notes + [(wiki, WIKIGG_MONUMENT)]
+    numbered = [st for s in series for st in s['stages'] if st.get('numbers')]
+    for st in numbered:
+        for key, what in (('stagger', ('ATK gained at each Stagger', '每次失衡的攻擊力提升', 'ブレイクごとの攻撃力アップ', '불균형마다 공격력 증가')),
+                          ('reform', ('Max HP and Max Stagger gained at each reconstitution', '每次重組的最大生命值與失衡值上限提升',
+                                      '再構成ごとの最大HPとブレイク値上限アップ', '재구성마다 최대 생명력과 불균형치 최대치 증가')),
+                          ('sapling', ('Easy Tools cooldown', '便捷工具冷卻時間', '探索ツールのクールタイム', '간편 도구 쿨타임'))):
+            url = st['numbers'][key]['url']
+            sources.append((L(f'{what[0]}, {url.rsplit("/", 1)[1][:-5]} (game data 1.7)', f'{what[1]}，{url.rsplit("/", 1)[1][:-5]}（遊戲資料 1.7）',
+                              f'{what[2]}、{url.rsplit("/", 1)[1][:-5]}（ゲームデータ 1.7）', f'{what[3]}, {url.rsplit("/", 1)[1][:-5]}(게임 데이터 1.7)'), url))
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; game data 1.7',
                                       '《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7',
                                       f'{GAME[JA]}グローバル版、バージョン1.7。ゲームデータ 1.7 による',
                                       f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-10')
+                caveat, '2026-11-25', sources, verified='2026-12-11')
     # Every Normal and Agony stage gives the same first-clear reward, and its Agony mode opens the same way.
     regular = [m for s in pairs for st in s['stages'] for m in st['modes']]
     (bundle,) = {tuple((b['id'], b['count']) for b in m['reward']) for m in regular}
@@ -2400,6 +2409,32 @@ def monument(lang):
             out.append(f"- **{N(m['name'])}**")
             out.append(f"  - {foes}{colon}{sep.join(I(e) for e in m['enemies'])}")
             out += [f'  - {N(x)}' for x in m['mechanics']]
+    for st in numbered:
+        num = st['numbers']
+        (boss,) = {e for m in st['modes'] for e in m['enemies']}
+        b = I(boss)
+        pct = lambda x: f'+{round(x * 100)}%'  # noqa: E731
+        st_name = re.sub(r'\s*[ⅠⅡⅢⅣⅤⅥⅦⅧIVX]+$', '', N(st['modes'][0]['name']))
+        r = num['reform']
+        both = pct(r['hp']) if r['hp'] == r['stagger'] else None
+        assert both
+        out += ['', L(f'### {b}: stage effect values', f'### {b}：關卡效果數值', f'### {b}：ステージ効果の数値', f'### {b}: 스테이지 효과 수치'), '',
+                L(f'| Stage effect in {st_name} | From {diff} | Value |', f'| {st_name}的關卡效果 | 起始{diff} | 數值 |',
+                  f'| {st_name}のステージ効果 | 開始{diff} | 数値 |', f'| {st_name}의 스테이지 효과 | 시작 {diff} | 수치 |'),
+                '| --- | ---: | --- |',
+                L(f"| {b}'s ATK at each Stagger | {roman[num['stagger']['from'] - 1]} | {pct(num['stagger']['atk'])}, permanent |",
+                  f"| {b}每次進入失衡狀態時的攻擊力 | {roman[num['stagger']['from'] - 1]} | {pct(num['stagger']['atk'])}，永久 |",
+                  f"| {b}がブレイク状態になるたびの攻撃力 | {roman[num['stagger']['from'] - 1]} | {pct(num['stagger']['atk'])}、永続 |",
+                  f"| {b}의 불균형 상태 진입마다 공격력 | {roman[num['stagger']['from'] - 1]} | {pct(num['stagger']['atk'])}, 영구 |"),
+                L(f"| {b}'s Max HP and Max Stagger at each reconstitution | {roman[r['from'] - 1]} | {both} each, at most {r['max']} times |",
+                  f"| {b}每次重組時的最大生命值與失衡值上限 | {roman[r['from'] - 1]} | 各 {both}，最多 {r['max']} 次 |",
+                  f"| {b}が再構成するたびの最大HPとブレイク値上限 | {roman[r['from'] - 1]} | それぞれ{both}、最大{r['max']}回 |",
+                  f"| {b}의 재구성마다 최대 생명력과 불균형치 최대치 | {roman[r['from'] - 1]} | 각각 {both}, 최대 {r['max']}회 |"),
+                L(f"| Easy Tools cooldown after creating an Originium Sapling | {roman[num['sapling']['from'] - 1]} | {num['sapling']['cooldown']:g} s |",
+                  f"| 便捷工具創造源石樹苗後的冷卻時間 | {roman[num['sapling']['from'] - 1]} | {num['sapling']['cooldown']:g} 秒 |",
+                  f"| 源石樹の苗木を生成した後の探索ツールのクールタイム | {roman[num['sapling']['from'] - 1]} | {num['sapling']['cooldown']:g}秒 |",
+                  f"| 작은 오리지늄 나무 생성 후 간편 도구 쿨타임 | {roman[num['sapling']['from'] - 1]} | {num['sapling']['cooldown']:g}초 |"),
+                '']
     write('systems', 'umbral-monument', lang, out)
 
 

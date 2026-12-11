@@ -3,7 +3,7 @@ title: "Umbral Monument"
 description: "Umbral Monument is a challenge combat mode of 35 stages in 9 series, each with a first-clear reward."
 appliesTo: "Arknights: Endfield, global service, Version 1.7; game data 1.7"
 caveat: "Stages cost no Sanity, and each mode or difficulty gives its reward on the first clear only."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-11
 effectiveDate: 2026-11-25
 aliases:
   - "影拓豐碑"
@@ -41,6 +41,12 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0740
   - title: "Endfield Talos Wiki, Umbral Monument"
     url: https://endfield.wiki.gg/wiki/Umbral_Monument
+  - title: "ATK gained at each Stagger, buff_eny_0045_agtrinit_poisebreak_hdg034 (game data 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_poisebreak_hdg034.json
+  - title: "Max HP and Max Stagger gained at each reconstitution, buff_eny_0045_agtrinit_hdg034_changebuff (game data 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_changebuff.json
+  - title: "Easy Tools cooldown, buff_eny_0045_agtrinit_hdg034_createtree (game data 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_createtree.json
 ---
 
 ## Rules
@@ -661,3 +667,12 @@ sources:
   - When defeat seems inevitable, Nefarith will make one final gambit and force the controlled operator to fight her alone.
   - Tacticals and consumables cannot be used.
   - Enemies have the same resistance against every element.
+
+### Triaggelos: stage effect values
+
+| Stage effect in Nefarious Revealed: Triaggelos | From Difficulty | Value |
+| --- | ---: | --- |
+| Triaggelos's ATK at each Stagger | Ⅱ | +10%, permanent |
+| Triaggelos's Max HP and Max Stagger at each reconstitution | Ⅳ | +30% each, at most 2 times |
+| Easy Tools cooldown after creating an Originium Sapling | Ⅰ | 18 s |
+

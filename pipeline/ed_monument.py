@@ -11,6 +11,14 @@ EnemyTemplateDisplayInfoTable, ActivityTable, DungeonTypeTable and the text tabl
 Left out: the event that each version wraps round its new series (the ActivityTable entries
 activity_high_difficulty_*, their missions and rewards), which is time-limited; the stages stay.
 The version of each series is the one the version pages give from the update notes (VERSIONS).
+
+Numbers behind three Triaggelos mechanics that the game's text leaves without one (BOSS_BUFFS), read from
+the buff files of the same commit in cache/third/ed-boss/<commit>/Json/BuffData/ (a bounded list of named
+files, fetched from raw.githubusercontent.com). How their codes were read: attributeType 1 and 2 are
+Max HP and ATK (AttributeMetaTable icons icon_attribute_maxHp and icon_attribute_atk); attributeType 20
+is Max Stagger (eny_0045_agtrinit has 280, the SHP that endfield.wiki.gg gives Triaggelos; common
+enemies have 60); formulaItem 6 is a percentage of the base value (modifierType 6 of
+chr_0023_antal_potential_4 is the "Max HP +10%" of Antal's fourth potential).
 """
 import json
 import os
@@ -38,6 +46,14 @@ VERSIONS = {
     'indie_group_h07': ('1.5', 4), 'indie_group_h08': ('1.6', 4), 'indie_group_h09': ('1.7', 1),
     'indie_group_h10': ('1.7', 1),
 }
+BUFFS = os.path.join(ROOT, 'cache', 'third', 'ed-boss', COMMIT, 'Json', 'BuffData')
+BUFF_URL = f'https://github.com/rmxlinux/EndfieldData/blob/{COMMIT}/Json/BuffData/'
+BOSS_BUFFS = {'indie_hard034': {'stagger': 'buff_eny_0045_agtrinit_poisebreak_hdg034',
+                                'reform': 'buff_eny_0045_agtrinit_hdg034_changebuff',
+                                'sapling': 'buff_eny_0045_agtrinit_hdg034_createtree'}}
+# The line of the game's mechanics (English) that each number belongs to.
+BOSS_LINES = {'stagger': 'Whenever Triaggelos is Staggered', 'reform': 'Whenever Triaggelos reconstitutes itself',
+              'sapling': 'creates an Originium Sapling'}
 UNLOCK_ACTIVITY = 'activity_high_difficulty_v1d7'  # its conditions: Authority Level 30 and the key mission
 AUTHORITY_TYPE, CLEARED_TYPE = 5023, 5031  # GameMechanicConditionTable conditionType: Authority Level ≥, stage cleared
 
@@ -58,6 +74,42 @@ def mechanics(ref):
     n = {len(v) for v in lines.values()}
     assert len(n) == 1, (ref, {k: len(v) for k, v in lines.items()})
     return [{lang: lines[lang][i] for lang in lines} for i in range(n.pop())]
+
+
+def buff(name):
+    with open(os.path.join(BUFFS, name + '.json'), encoding='utf8') as f:
+        b = json.load(f)
+    assert b['id'] == name, name
+    mods = {}
+    for m in b['attributeModifier']['attributeModifiers']:
+        assert m['formulaItem'] == 6 and m['modifyAttributeType'] == 0 and not m['param']['useBlackboardKey'], (name, m)
+        mods[m['attributeType']] = round(m['param']['value'], 4)
+    return b, mods
+
+
+def boss_numbers(stage_id, modes):
+    """The numbers of BOSS_BUFFS for one stage, each with the first difficulty whose mechanics state it."""
+    ids = BOSS_BUFFS[stage_id]
+    out = {}
+    for key, line in BOSS_LINES.items():
+        has = [any(line in x['en'] for x in m['mechanics']) for m in modes]
+        first = has.index(True)
+        assert all(has[first:]), (key, has)
+        out[key] = {'from': modes[first]['kind'], 'url': BUFF_URL + ids[key] + '.json'}
+    b, mods = buff(ids['stagger'])  # ATK +10% at each Stagger, permanent (lifeType 1), stacking
+    assert mods == {2: 0.1} and b['lifeType'] == 1 and b['stackingSettings']['maxStackCnt'] == 99, mods
+    out['stagger']['atk'] = mods[2]
+    b, mods = buff(ids['reform'])  # Max HP and Max Stagger +30% at each reconstitution, at most 2 stacks
+    assert mods == {1: 0.3, 20: 0.3} and b['lifeType'] == 1, mods
+    out['reform'].update(hp=mods[1], stagger=mods[20], max=b['stackingSettings']['maxStackCnt'])
+    assert out['reform']['max'] == 2
+    b, _ = buff(ids['sapling'])  # creating the Originium Sapling sets the Easy Tools cooldown (SetGeneralAbilityCd)
+    (cd,) = [a['cdTime'] for e in b['buffEventAction'] for x in e['actions'] for a in x['actionData'] if 'cdTime' in a]
+    assert not cd['useBlackboardKey'], cd
+    cd = cd['value']
+    out['sapling']['cooldown'] = cd
+    assert cd == 18.0, cd
+    return out
 
 
 def main():
@@ -116,6 +168,8 @@ def main():
         if all('_n' in d for d in ids):  # a special series: one stage in eight difficulties
             assert [d.rsplit('_n', 1)[1] for d in ids] == [str(i) for i in range(1, 9)], ids
             stages = [{'id': ids[0].rsplit('_n', 1)[0], 'modes': [stage(d, int(d.rsplit('_n', 1)[1])) for d in ids]}]
+            if stages[0]['id'] in BOSS_BUFFS:
+                stages[0]['numbers'] = boss_numbers(stages[0]['id'], stages[0]['modes'])
         else:  # Normal and Agony of each stage
             assert len(ids) % 2 == 0 and all(b == a + '_s' and raid[a]['RelatedLevel'] == b for a, b in zip(ids[::2], ids[1::2])), ids
             stages = [{'id': a, 'modes': [stage(a, 'normal'), stage(b, 'agony')]} for a, b in zip(ids[::2], ids[1::2])]

@@ -65,7 +65,7 @@ warfarin.wiki: its `robots.txt` carries `ai-train=no, use=reference` and it stat
 
 ## Sanity, Protocol Spaces and Severe Energy Alluvium (2026-12-09)
 
-- `systems/sanity` is written by `build_lists.py` from `records/sanity.json`, which `pipeline/ed_sanity.py` reads from the game tables at the commit of `ed_extract.py`; the 17 tables it uses are byte for byte the same at `3ac2c39` (2026-12-03). Unlock levels come from `GameMechanicConditionTable` (condition 5270, "Reach Exploration Level n to unlock"), not from the level-up tips of `AdventureWorldLevelTable`, which list a higher Protocol Space level at 7 and none at 6.
+- `systems/sanity` is written by `build_lists.py` from `records/sanity.json`, which `pipeline/ed_sanity.py` reads from the game tables at the commit of `ed_extract.py`; its 17 tables are byte-identical at `3ac2c39` (2026-12-03). Unlock levels come from `GameMechanicConditionTable` (condition 5270, "Reach Exploration Level n to unlock"), not from the level-up tips of `AdventureWorldLevelTable`, which list a higher Protocol Space level at 7 and none at 6.
 - The two reward sets of a Protocol Space level are `reward_<stage>_A` and `_B`; the stage's `rewardId` is the default the game shows, which is the rarer set at Level 5 (1.5 update notes, notice 5200). Crisis Drill and RE-Crisis Deep Dive rewards list their first item with a count of 0 and two more in `probItemBundles`; the page names them without counts.
 - Checked against Endfield Talos Wiki (pages Sanity, Protocol Space, Protocol Space: Promotions, Exploration Level, Energy Alluvium, read 2026-12-09): regeneration, caps, costs, reward sets, unlock levels and the 14 sites' stat pools agree. It differs on the Authority Level for Exploration Level 3; the page says so.
 
@@ -85,8 +85,8 @@ warfarin.wiki: its `robots.txt` carries `ai-train=no, use=reference` and it stat
 
 ## Umbral Monument (2026-12-10)
 
-- `systems/umbral-monument` is written by `build_lists.py` from `records/monument.json` (`pipeline/ed_monument.py`: series of `gameCategory` `dungeon_highdifficulty`, their stages, unlock conditions and first-clear rewards). The two series ids of Despot Weaponized are one series. Each version's event around the mode (Monumental Etching) is time-limited and left out; the stages stay. A series' version is the version page's.
-- Checked against Endfield Talos Wiki (read 2026-12-10): the series and their versions, Survive the Gas and every difficulty of the Nefarith stage (levels, rewards) agree.
+- `systems/umbral-monument` is written by `build_lists.py` from `records/monument.json` (`ed_monument.py`, whose docstring names the tables). Despot Weaponized's two series ids are one series. Each version's event around the mode (Monumental Etching) is time-limited and left out; stages stay. A series' version is the version page's. Triaggelos's values: three named buff files (`cache/third/ed-boss/`, codes read per the docstring), as in 让你爱上学习's guide.
+- Checked against Endfield Talos Wiki (read 2026-12-10): series, versions, Survive the Gas and each Nefarith difficulty (levels, rewards) agree.
 
 ## Version 1.7: what the pages lack and why
 
