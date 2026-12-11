@@ -1,11 +1,11 @@
 """Write the lookup pages that come from records: names, weapons, Dijiang, recipes, enemies, Sanity,
 materials, Authority and Exploration Levels, trust and gifts, Etchspace Salvage, Innkeeping, Path of Glory, Crafting,
-Trial of Swordmancy, Typhoeus's Archery Range, collectibles by area, Umbral Monument.
+Trial of Swordmancy, Typhoeus's Archery Range, collectibles by area, Umbral Monument, shops.
 
 Usage: python3 -I pipeline/build_lists.py
 Reads records/ only and writes src/content/docs/systems/{names,weapons,dijiang,enemies,sanity,materials,authority-level,trust,
 etchspace-salvage,innkeeping,path-of-glory,crafting,
-trial-of-swordmancy,archery-range,collectibles,umbral-monument}.md
+trial-of-swordmancy,archery-range,collectibles,umbral-monument,shops}.md
 and aic/recipes.md in English, Traditional Chinese, Japanese and Korean (zh-tw/, ja/, ko/).
 Run scripts/to-zh-cn.py afterwards. Do not edit those pages by hand.
 """
@@ -2438,6 +2438,223 @@ def monument(lang):
     write('systems', 'umbral-monument', lang, out)
 
 
+SHOPS = load('shops.json')
+
+
+def shops(lang):
+    L = chooser(lang)
+    R = SHOPS
+    sep = bp.sep_of(lang)
+    I = lambda i: inline(R['items'][i][lang])  # noqa: E731
+    N = lambda d: inline(d[lang])  # noqa: E731
+    T = lambda en: inline(R['terms'][en][lang])  # noqa: E731
+    reg = lambda d: inline(R['regions'][d][lang])  # noqa: E731
+    find = lambda en: next(i for i, v in R['items'].items() if v['en'] == en)  # noqa: E731
+    v4, wl = reg('domain_1'), reg('domain_2')
+    bill1, bill2 = (I(s['money']) for s in R['stock'])
+    ticket = I(find('Arsenal Ticket'))
+
+    def goods(g):
+        return sep.join(I(b['item']) if b['count'] == 1 else f"{I(b['item'])} ×{b['count']:,}" for b in g['goods'])
+
+    def price(g):
+        if g.get('full') and g['full'] != g['price']:
+            return L(f"{g['price']:,} (full price {g['full']:,})", f"{g['price']:,}（原價 {g['full']:,}）",
+                     f"{g['price']:,}（定価{g['full']:,}）", f"{g['price']:,}(정가 {g['full']:,})")
+        return f"{g['price']:,}"
+
+    def stock(n):
+        return f'{n:,}' if n else L('no limit', '不限', '制限なし', '제한 없음')
+
+    sr, staple, elastic = T('Stock Redistribution'), T('Staple Goods'), T('Elastic Goods')
+    credit, tal, pantry, quota = N(R['credit']['name']), N(R['talosite']['name']), N(R['inn']['name']), N(R['quotaName'])
+    cr, tsite, spirit = I(R['credit']['money']), I(R['talosite']['money']), I(R['inn']['money'])
+    inn = link(lang, T('Innkeeping'), 'systems/innkeeping')
+    arsenal = link(lang, L('Arsenal and Essences', '武庫申領與基質', '武庫申請と基質', '무기고 신청과 기질'), 'systems/arsenal')
+    regional = link(lang, L('Regional Development', '地區建設', '地域建設', '지역 건설'), 'aic/regional-development')
+    n_v = len(R['npc'])
+    titles = {EN: 'Shops', ZH: '商店', CN: '商店', JA: 'ショップ', KO: '상점'}
+    desc = L(f'Shops: {n_v} vendors, {sr}, {credit}, {tal}, {pantry}, {quota}.',
+             f'常駐商店與商品：野外 {n_v} 家商店、{sr}、{credit}、{tal}、{pantry}與{quota}。',
+             f'常設ショップと商品：フィールドの店{n_v}軒、{sr}、{credit}、{tal}、{pantry}、{quota}。',
+             f'상설 상점과 상품: 필드 상점 {n_v}곳, {sr}, {credit}, {tal}, {pantry}, {quota}.')
+    caveat = L(f'Prices are what is paid after the discount the game shows. The {credit} and the drawn goods of the {pantry} change every day, so those tables list what can appear, not one day\'s shelf.',
+               f'價格是扣除遊戲顯示的折扣後實際支付的數額。{credit}與{pantry}的抽選商品每天更換，表中列的是可能出現的商品，不是某一天的貨架。',
+               f'価格はゲームに表示される割引を引いた支払額である。{credit}と{pantry}の抽選商品は毎日入れ替わるため、表は出現しうる商品であって、ある日の品揃えではない。',
+               f'가격은 게임에 표시되는 할인을 뺀 실제 지불액이다. {josa(credit, AND)} {pantry}의 추첨 상품은 매일 바뀌므로, 표는 나올 수 있는 상품이지 어느 날의 진열이 아니다.')
+    wg = lambda en, zh, ja, ko, page: (L(f'Endfield Talos Wiki, {en}', f'Endfield Talos Wiki 的 {zh} 頁', f'Endfield Talos Wiki、{ja}', f'Endfield Talos Wiki, {ko}'), f'https://endfield.wiki.gg/wiki/{page}')  # noqa: E731
+    sources = [(bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               wg('Stock Redistribution', 'Stock Redistribution', 'Stock Redistribution', 'Stock Redistribution', 'Stock_Redistribution'),
+               wg('Acquisition Center', 'Acquisition Center', 'Acquisition Center', 'Acquisition Center', 'Acquisition_Center'),
+               wg('Credits', 'Credits', 'Credits', 'Credits', 'Credits'),
+               wg('Innkeeping', 'Innkeeping', 'Innkeeping', 'Innkeeping', 'Innkeeping')]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
+                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
+                caveat, '2026-11-25', sources, verified='2026-12-11')
+    wiki = L('The English fan wiki', '英文玩家維基', '英語のファンWiki', '영어 팬 위키')
+
+    # Overview
+    never = L('never', '不補貨', '補充なし', '보충 없음')
+    out += [L('## Shops at a glance', '## 常駐商店一覽', '## 常設ショップ一覧', '## 상설 상점 한눈에 보기'), '',
+            L('| Shop | Currency | Stock comes back |', '| 商店 | 貨幣 | 補貨 |', '| ショップ | 通貨 | 在庫の補充 |', '| 상점 | 화폐 | 재고 보충 |'), '| --- | --- | --- |']
+    for v in R['npc']:
+        out.append(f"| {N(v['name'])}{L(', ', '，', '、', ', ')}{N(v['area'])} | {I(v['money'])} | {never} |")
+    for s in R['stock']:
+        out.append(f"| {N(s['name'])} | {I(s['money'])} | {L('some goods every week', '部分商品每週', '一部の商品は毎週', '일부 상품은 매주')} |")
+    out.append(f"| {credit} | {cr} | {L('new goods every day', '每天換新商品', '毎日新しい商品', '매일 새 상품')} |")
+    out.append(f"| {tal} | {tsite} | {never} |")
+    out.append(f"| {pantry} | {spirit} | {L('one tab every day', '一個分頁每天更換', '1つのタブが毎日入れ替わる', '탭 하나가 매일 바뀜')} |")
+    for q in R['quota']:
+        out.append(f"| {quota}{L(': ', '：', '：', ': ')}{N(q['name'])} | {I(q['money'])} | {L('no stock limit on the goods always on sale', '常駐商品不限數量', '常設商品は数量制限なし', '상설 상품은 수량 제한 없음')} |")
+    ae = T('Arsenal Exchange')
+    out += ['', L(f'The {ae} sells for {ticket} ({arsenal}).', f'{ae}收取{ticket}（{arsenal}）。',
+                  f'{ae}は{ticket}で売る（{arsenal}）。', f'{josa(ae, TOPIC)} {josa(ticket, TO)} 판다({arsenal}).')]
+
+    # Vendors
+    out += ['', L('## Vendors', '## 野外商店', '## フィールドの店', '## 필드 상점'), '',
+            L(f'Vendors stand in the towns and outposts of {v4} and {wl} and sell for {bill1} in {v4} and {bill2} in {wl}. Each good can be bought up to its stock, and the stock never comes back.',
+              f'野外商店位於{v4}與{wl}的城鎮和據點，{v4}收取{bill1}，{wl}收取{bill2}。每種商品最多買到庫存數，庫存不會補回。',
+              f'フィールドの店は{v4}と{wl}の町や拠点にあり、{v4}では{bill1}、{wl}では{bill2}で売る。商品は在庫数まで買え、在庫は補充されない。',
+              f'필드 상점은 {josa(v4, AND)} {wl}의 마을과 거점에 있으며, {v4}에서는 {josa(bill1, TO)}, {wl}에서는 {josa(bill2, TO)} 판다. 상품은 재고 수까지 살 수 있고 재고는 보충되지 않는다.')]
+    for d in R['regions']:
+        out += ['', f'### {reg(d)}', '',
+                L('| Vendor | Goods | Price | Stock |', '| 商店 | 商品 | 價格 | 庫存 |', '| 店 | 商品 | 価格 | 在庫 |', '| 상점 | 상품 | 가격 | 재고 |'), '| --- | --- | ---: | ---: |']
+        for v in R['npc']:
+            if v['region'] != d:
+                continue
+            who = f"{N(v['name'])}{L(' (', '（', '（', '(')}{N(v['area'])}{L(')', '）', '）', ')')}"
+            for t in v['tabs']:
+                for g in t['goods']:
+                    out.append(f"| {who} | {goods(g)} | {price(g)} | {g['stock']:,} |")
+
+    # Stock Redistribution
+    out += ['', f'## {sr}', '',
+            L(f'{sr} sells for {bill1} in {v4} and {bill2} in {wl} ({regional}). Each region has three terminals with four levels; a level costs the same Stock Bill and adds goods. A good that several terminals or levels add has the sum of their stock, and goods marked weekly get their stock back every week. {elastic} are bought and sold at prices that change every day; a level raises how many can be bought (limit) and how many come back each day.',
+              f'{sr}在{v4}收取{bill1}，在{wl}收取{bill2}（{regional}）。每個地區有三個調度員，各有四個等級；升級花費同一種貨幣，並增加商品。多個調度員或等級都加入的商品，庫存是各處相加，標示每週的商品每週補回庫存。{elastic}的買賣價格每天變動；升級會提高可購買的上限與每天恢復的數量。',
+              f'{sr}は{v4}では{bill1}、{wl}では{bill2}で売る（{regional}）。各地域に担当者が3人おり、それぞれ4段階のレベルがある。レベルを上げるには同じ通貨が要り、商品が増える。複数の担当者やレベルが加える商品の在庫はそれらの合計で、毎週と記した商品は毎週在庫が戻る。{elastic}は売値と買値が毎日変わり、レベルが上がると購入上限と1日の回復量が増える。',
+              f'{josa(sr, TOPIC)} {v4}에서는 {josa(bill1, TO)}, {wl}에서는 {josa(bill2, TO)} 판다({regional}). 지역마다 담당자가 3명 있고 각각 4단계 레벨이 있다. 레벨을 올리려면 같은 화폐가 들고 상품이 늘어난다. 여러 담당자나 레벨이 추가하는 상품의 재고는 그 합계이며, 매주로 표시한 상품은 매주 재고가 돌아온다. {josa(elastic, TOPIC)} 매일 사고파는 가격이 바뀌며, 레벨이 오르면 구매 상한과 하루 회복량이 늘어난다.')]
+    lvl = lambda n: L(f'Lv{n}', f'{n} 級', f'Lv{n}', f'Lv{n}')  # noqa: E731
+    for s in R['stock']:
+        d = s['region']
+        out += ['', f"### {N(s['name'])}", '',
+                L(f'| Terminal | Level | Cost | {elastic} added | {elastic} limit, per day |', f'| 調度員 | 等級 | 升級費用 | 新增{elastic} | {elastic}上限、每天恢復 |',
+                  f'| 担当者 | レベル | 費用 | 追加される{elastic} | {elastic}の上限・1日の回復 |', f'| 담당자 | 레벨 | 비용 | 추가되는 {elastic} | {elastic} 상한, 하루 회복 |'),
+                '| --- | ---: | ---: | --- | --- |']
+        for t in s['terminals']:
+            for lv in t['levels']:
+                lim = f"+{lv['elasticLimit']}{L(', +', '、+', '、+', ', +')}{lv['elasticDaily']}" if lv['elasticLimit'] else '–'
+                out.append(f"| {N(t['name'])} | {lv['level']} | {lv['cost']:,} | {sep.join(goods(e) for e in lv['elastic']) or '–'} | {lim} |")
+        added = {}
+        for t in s['terminals']:
+            for lv in t['levels']:
+                for g in lv['staple']:
+                    a = added.setdefault(g['id'], {**g, 'stock': 0, 'by': []})
+                    a['stock'] += g['stock']
+                    a['by'].append((t, lv['level'], g['stock']))
+        out += ['', L(f'{staple} of {N(s["name"])}:', f'{N(s["name"])}的{staple}：', f'{N(s["name"])}の{staple}：', f'{N(s["name"])}의 {staple}:'), '',
+                L('| Goods | Type | Price | Stock | Weekly | Added by |', '| 商品 | 類別 | 價格 | 庫存 | 每週補貨 | 加入的調度員與等級 |',
+                  '| 商品 | 種類 | 価格 | 在庫 | 毎週補充 | 追加する担当者とレベル |', '| 상품 | 종류 | 가격 | 재고 | 매주 보충 | 추가하는 담당자와 레벨 |'),
+                '| --- | --- | ---: | ---: | --- | --- |']
+        for g in added.values():
+            per = {}
+            for t, n, k in g['by']:
+                per.setdefault(N(t['name']), []).append(f"{lvl(n)} ({k})" if lang in (EN, KO) else f"{lvl(n)}（{k}）")
+            by = sep.join(f"{t} {sep.join(x)}" for t, x in per.items())
+            weekly = L('yes', '是', '○', '예') if g['weekly'] else '–'
+            out.append(f"| {goods(g)} | {N(R['stockTags'][g['tag']])} | {g['price']:,} | {g['stock']:,} | {weekly} | {by} |")
+    # Where Endfield Talos Wiki differs; the values are asserted so that a change of the tables stops here.
+    hub = R['stock'][0]['terminals'][0]
+    valley = {(g['goods'][0]['item'], g['price']): g['goods'][0]['count'] for t in R['stock'][0]['terminals'] for lv in t['levels'] for g in lv['staple']}
+    kit, disk = find('Arms INSP Kit'), find('Protodisk')
+    assert hub['levels'][3]['cost'] == 380000 and valley[(kit, 400)] == 10 and valley[(disk, 1000)] == 5
+    hn = N(hub['name'])
+    out += ['', L(f'{wiki} gives level 4 of the {hn} as 38,000 {bill1}, where the game tables give 380,000, and sells {I(kit)} ×1 and {I(disk)} ×4 for 400 and 1,000, where the tables give ×10 and ×5[^1].',
+                  f'{wiki}記{hn} 4 級需 38,000 {bill1}，遊戲資料表為 380,000；400 與 1,000 的{I(kit)}與{I(disk)}，該維基記為 ×1 與 ×4，資料表為 ×10 與 ×5[^1]。',
+                  f'{wiki}は{hn}のレベル4を{bill1}38,000とするが、ゲームのデータテーブルでは380,000である。400と1,000の{I(kit)}と{I(disk)}も、同Wikiは×1と×4、データテーブルは×10と×5である[^1]。',
+                  f'{wiki}는 {hn} 4레벨을 {bill1} 38,000으로 적지만 게임 데이터 테이블은 380,000이다. 400과 1,000의 {josa(I(kit), AND)} {I(disk)}도 이 위키는 ×1과 ×4, 데이터 테이블은 ×10과 ×5이다[^1].')]
+
+    # Credit Store
+    c = R['credit']
+    ref = c['refresh']
+    offs = sorted({round((1 - x) * 100) for g in c['goods'] for x in g['discounts'] if x < 1})
+    pct = sep.join(f'{o}%' for o in offs)
+    both = lambda xs: ', '.join(xs[:-1]) + ' and ' + xs[-1]  # noqa: E731
+    either = lambda xs: ', '.join(xs[:-1]) + ' or ' + xs[-1]  # noqa: E731
+    out += ['', f'## {credit}', '',
+            L(f'The {credit} sells for {cr}. Its goods are drawn again every day and can be redrawn by hand {len(ref)} times a day, for {both([str(x) for x in ref])} {cr}. Each good can appear at full price or at {either([f"{o}%" for o in offs])} off. At most {c["carry"]} {cr} carry over to the next day[^2]. {cr} come from {link(lang, T("Dijiang"), "systems/dijiang")}.',
+              f'{credit}收取{cr}。商品每天重新抽選，每天可手動重抽 {len(ref)} 次，依序花費 {sep.join(map(str, ref))} {cr}。每種商品可能以原價或 {pct} 的折扣出現。{cr}最多 {c["carry"]} 點可留到隔天[^2]。{cr}來自{link(lang, T("Dijiang"), "systems/dijiang")}。',
+              f'{credit}は{cr}で売る。商品は毎日抽選し直され、1日に{len(ref)}回、{sep.join(map(str, ref))} {cr}で手動で引き直せる。各商品は定価か{pct}引きで出る。翌日に持ち越せる{cr}は最大{c["carry"]}である[^2]。{cr}は{link(lang, T("Dijiang"), "systems/dijiang")}で得る。',
+              f'{josa(credit, TOPIC)} {josa(cr, TO)} 판다. 상품은 매일 다시 추첨되며 하루 {len(ref)}번, {sep.join(map(str, ref))} {josa(cr, TO)} 직접 다시 뽑을 수 있다. 각 상품은 정가나 {pct} 할인으로 나온다. 다음 날로 넘어가는 {josa(cr, TOPIC)} 최대 {c["carry"]}이다[^2]. {josa(cr, TOPIC)} {link(lang, T("Dijiang"), "systems/dijiang")}에서 얻는다.'), '',
+            L('| Goods | Full price |', '| 商品 | 原價 |', '| 商品 | 定価 |', '| 상품 | 정가 |'), '| --- | ---: |']
+    for g in c['goods']:
+        out.append(f"| {goods(g)} | {g['price']:,} |")
+    cdisk = next(g for g in c['goods'] if g['goods'] == [{'item': disk, 'count': 2}])
+    cticket = next(g for g in c['goods'] if g['goods'][0]['item'] == find('Arsenal Ticket'))
+    assert cdisk['price'] == 140 and {1.0, 0.75} <= set(cticket['discounts'])
+    out += ['', L(f'{wiki} gives {I(disk)} ×2 at 70, where the tables give 140, and says offers of {ticket} always come at least 50% off; the tables also hold them at full price and 25% off[^3].',
+                  f'{wiki}記{I(disk)} ×2 為 70，資料表為 140；該維基也說{ticket}至少打五折出現，資料表另有原價與 75 折的版本[^3]。',
+                  f'{wiki}は{I(disk)}×2を70とするが、データテーブルでは140である。同Wikiは{ticket}が必ず50%以上引きで出るとするが、データテーブルには定価と25%引きのものもある[^3]。',
+                  f'{wiki}는 {I(disk)} ×2를 70으로 적지만 데이터 테이블은 140이다. 이 위키는 {josa(ticket, SUBJ)} 항상 50% 이상 할인으로 나온다고 하지만, 데이터 테이블에는 정가와 25% 할인 항목도 있다[^3].')]
+
+    # Talosite Exchange
+    ta = R['talosite']
+    dev = N(ta['tags']['portable'])
+    out += ['', f'## {tal}', '',
+            L(f'{tal} in {wl} sells for {tsite}. Its stock never comes back; a larger {dev} can be bought once the smaller one has been.',
+              f'{wl}的{tal}收取{tsite}。庫存不會補回；較大的{dev}要先買下較小的才能購買。',
+              f'{wl}の{tal}は{tsite}で売る。在庫は補充されない。大きい{dev}は、小さいものを買った後に買える。',
+              f'{wl}의 {josa(tal, TOPIC)} {josa(tsite, TO)} 판다. 재고는 보충되지 않으며, 큰 {josa(dev, TOPIC)} 작은 것을 산 뒤에 살 수 있다.'), '',
+            L('| Goods | Type | Price | Stock | Unlock |', '| 商品 | 類別 | 價格 | 庫存 | 解鎖 |', '| 商品 | 種類 | 価格 | 在庫 | 解放 |', '| 상품 | 종류 | 가격 | 재고 | 해제 |'),
+            '| --- | --- | ---: | ---: | --- |']
+    for g in ta['goods']:
+        out.append(f"| {goods(g)} | {N(ta['tags'][g['tag']])} | {g['price']:,} | {g['stock']:,} | {N(g['lock']) if g['lock'] else '–'} |")
+
+    # Pantry Shop
+    it = R['inn']
+    daily, *rest = it['tabs']
+    out += ['', f'## {pantry}', '',
+            L(f'The {pantry} of {inn} sells for {spirit} in three tabs. {N(daily["name"])} is drawn again every day and can be redrawn once a day for free; its goods below are always on it, and further goods are drawn from those listed after the table. The other two tabs keep their goods, and their stock never comes back.',
+              f'{inn}的{pantry}收取{spirit}，分三個分頁。{N(daily["name"])}每天重新抽選，每天可免費重抽一次；下表的商品一定在其中，另外的商品從表後所列的商品中抽出。另外兩個分頁的商品固定，庫存不會補回。',
+              f'{inn}の{pantry}は{spirit}で売り、タブが3つある。{N(daily["name"])}は毎日抽選し直され、1日1回無料で引き直せる。下の表の商品は常に並び、ほかの商品は表の後に挙げた中から選ばれる。残り2つのタブは商品が固定で、在庫は補充されない。',
+              f'{inn}의 {josa(pantry, TOPIC)} {josa(spirit, TO)} 팔며 탭이 3개 있다. {josa(N(daily["name"]), TOPIC)} 매일 다시 추첨되며 하루 한 번 무료로 다시 뽑을 수 있다. 아래 표의 상품은 항상 있고, 나머지 상품은 표 뒤에 적은 것 중에서 뽑힌다. 나머지 두 탭은 상품이 고정이며 재고는 보충되지 않는다.'), '',
+            f"### {N(daily['name'])}", '',
+            L('| Goods | Price | Stock |', '| 商品 | 價格 | 庫存 |', '| 商品 | 価格 | 在庫 |', '| 상품 | 가격 | 재고 |'), '| --- | ---: | ---: |']
+    for g in daily['fixed']:
+        out.append(f"| {goods(g)} | {price(g)} | {stock(g['stock'])} |")
+    (n_drawn,) = {g['stock'] for g in daily['drawn']}
+    out += ['', L(f'Goods that can be drawn, {n_drawn} each: ', f'可能抽到的商品，各 {n_drawn} 份：', f'抽選されうる商品（各{n_drawn}個）：', f'뽑힐 수 있는 상품(각 {n_drawn}개): ')
+            + sep.join(dict.fromkeys(goods(g) for g in daily['drawn'])) + L('.', '。', '。', '.')]
+    for t in rest:
+        out += ['', f"### {N(t['name'])}", '',
+                L('| Goods | Price | Stock |', '| 商品 | 價格 | 庫存 |', '| 商品 | 価格 | 在庫 |', '| 상품 | 가격 | 재고 |'), '| --- | ---: | ---: |']
+        for g in t['fixed']:
+            out.append(f"| {goods(g)} | {price(g)} | {stock(g['stock'])} |")
+    fixed = {g['goods'][0]['item']: g for t in it['tabs'] for g in t['fixed']}
+    oil, cab, milk = find('Seed Oil'), find('Cabbage [A]'), find('Bottled Milk [A]')
+    assert fixed[oil]['goods'][0]['count'] == 15 and fixed[cab]['price'] == 200 and fixed[milk]['price'] == 150
+    out += ['', L(f'{wiki} gives {I(oil)} as ×10, where the tables give ×15, and the prices of {I(cab)} and {I(milk)} as 150 and 300, where the tables give 200 and 150[^4].',
+                  f'{wiki}記{I(oil)}為 ×10，資料表為 ×15；{I(cab)}與{I(milk)}的價格該維基記為 150 與 300，資料表為 200 與 150[^4]。',
+                  f'{wiki}は{I(oil)}を×10とするが、データテーブルでは×15である。{I(cab)}と{I(milk)}の価格も、同Wikiは150と300、データテーブルは200と150である[^4]。',
+                  f'{wiki}는 {josa(I(oil), OBJ)} ×10으로 적지만 데이터 테이블은 ×15이다. {josa(I(cab), AND)} {I(milk)}의 가격도 이 위키는 150과 300, 데이터 테이블은 200과 150이다[^4].')]
+
+    # Quota Exchange
+    out += ['', f'## {quota}', '',
+            L(f'The {quota} has three tabs, each with its own quota. The goods below are always on sale, with no stock limit; goods with a stock limit are sold for one version only.',
+              f'{quota}有三個分頁，各用一種配額。下列商品常駐販售、不限數量；有庫存上限的商品只在一個版本內販售。',
+              f'{quota}にはタブが3つあり、それぞれ別の配給を使う。下の商品は常に販売され、数量制限がない。在庫上限のある商品は1つのバージョンの間だけ売られる。',
+              f'{quota}에는 탭이 3개 있고 각각 다른 징표를 쓴다. 아래 상품은 항상 판매되며 수량 제한이 없다. 재고 상한이 있는 상품은 한 버전 동안만 판매된다.')]
+    for q in R['quota']:
+        out += ['', f"### {N(q['name'])}", '',
+                L(f'| Goods | Price ({I(q["money"])}) |', f'| 商品 | 價格（{I(q["money"])}） |', f'| 商品 | 価格（{I(q["money"])}） |', f'| 상품 | 가격({I(q["money"])}) |'), '| --- | ---: |']
+        for g in q['goods']:
+            out.append(f"| {goods(g)} | {g['price']:,} |")
+    notes = [('Stock Redistribution', 'Stock_Redistribution'), ('Credits', 'Credits'), ('Acquisition Center', 'Acquisition_Center'), ('Innkeeping', 'Innkeeping')]
+    out += ['']
+    for k, (name, page) in enumerate(notes, 1):
+        out.append(f"[^{k}]: [{L(f'Endfield Talos Wiki, {name}', f'Endfield Talos Wiki 的 {name} 頁', f'Endfield Talos Wiki、{name}', f'Endfield Talos Wiki, {name}')}](https://endfield.wiki.gg/wiki/{page})")
+    write('systems', 'shops', lang, out)
+
+
 if __name__ == '__main__':
     for lang in LANGS:
         names(lang)
@@ -2457,4 +2674,5 @@ if __name__ == '__main__':
         archery(lang)
         collectibles(lang)
         monument(lang)
-    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting, trial-of-swordmancy, archery-range, collectibles, umbral-monument written in', ', '.join(LANGS))
+        shops(lang)
+    print('names, weapons, dijiang, recipes, enemies, sanity, materials, authority-level, trust, etchspace-salvage, innkeeping, path-of-glory, crafting, trial-of-swordmancy, archery-range, collectibles, umbral-monument, shops written in', ', '.join(LANGS))

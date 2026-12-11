@@ -140,6 +140,18 @@ def page_texts(rel):
                     out += [(m['name'], 'inline')] if m['kind'] != 'agony' else []  # an Agony stage is shown under its Normal name
                     out += [(x, 'inline') for x in m['mechanics']]
                     out += [(m['unlock']['text'], 'inline')] if m['unlock'] else []
+    if rel == 'systems/shops.md':
+        def names_in(o):
+            if isinstance(o, dict):
+                if 'en' in o and 'zh-TW' in o:
+                    yield o
+                else:
+                    for v in o.values():
+                        yield from names_in(v)
+            elif isinstance(o, list):
+                for v in o:
+                    yield from names_in(v)
+        out += [(n, 'inline') for n in names_in(json.load(open(os.path.join(ROOT, 'records', 'shops.json'), encoding='utf8')))]
     if rel in ('systems/trial-of-swordmancy.md', 'systems/archery-range.md'):
         trials = json.load(open(os.path.join(ROOT, 'records', 'trials.json'), encoding='utf8'))
         page = rel[len('systems/'):-len('.md')]

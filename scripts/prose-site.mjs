@@ -55,6 +55,19 @@ export default {
 			}
 			return lines(texts, lang);
 		}
+		if (bare === 'systems/shops/') {
+			// Every name in the record is the game's: shops, tabs, areas, terminals, goods, unlock texts.
+			const names = [];
+			const walk = (o) => {
+				if (Array.isArray(o)) o.forEach(walk);
+				else if (o && typeof o === 'object') {
+					if ('en' in o && 'zh-TW' in o) names.push(o);
+					else Object.values(o).forEach(walk);
+				}
+			};
+			walk(json('records/shops.json'));
+			return lines(names, lang);
+		}
 		if (bare === 'systems/trial-of-swordmancy/' || bare === 'systems/archery-range/') {
 			const t = json('records/trials.json');
 			const a = t.archery;
