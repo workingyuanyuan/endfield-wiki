@@ -78,8 +78,9 @@ export default {
 			names.push(...c.tabs.filter((t) => t.id === 19).map((t) => t.name), c.terms.Crafting);
 			return lines(names, lang);
 		}
-		if (bare === 'systems/shops/') {
-			// Every name in the record is the game's: shops, tabs, areas, terminals, goods, unlock texts.
+		if (bare === 'systems/shops/' || bare === 'systems/dijiang/') {
+			// Every name in the record is the game's: shops, tabs, areas, terminals, goods, unlock texts;
+			// cabins, items, terms and level texts of Dijiang.
 			const names = [];
 			const walk = (o) => {
 				if (Array.isArray(o)) o.forEach(walk);
@@ -88,7 +89,7 @@ export default {
 					else Object.values(o).forEach(walk);
 				}
 			};
-			walk(json('records/shops.json'));
+			walk(json(bare === 'systems/shops/' ? 'records/shops.json' : 'records/dijiang.json'));
 			return lines(names, lang);
 		}
 		if (bare === 'systems/trial-of-swordmancy/' || bare === 'systems/archery-range/') {

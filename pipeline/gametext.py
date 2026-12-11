@@ -140,7 +140,7 @@ def page_texts(rel):
                     out += [(m['name'], 'inline')] if m['kind'] != 'agony' else []  # an Agony stage is shown under its Normal name
                     out += [(x, 'inline') for x in m['mechanics']]
                     out += [(m['unlock']['text'], 'inline')] if m['unlock'] else []
-    if rel in ('systems/shops.md', 'systems/enemies.md'):
+    if rel in ('systems/shops.md', 'systems/enemies.md', 'systems/dijiang.md'):
         def names_in(o):
             if isinstance(o, dict):
                 if 'en' in o and 'zh-TW' in o:
@@ -151,8 +151,10 @@ def page_texts(rel):
             elif isinstance(o, list):
                 for v in o:
                     yield from names_in(v)
-        if rel == 'systems/shops.md':
-            out += [(n, 'inline') for n in names_in(json.load(open(os.path.join(ROOT, 'records', 'shops.json'), encoding='utf8')))]
+        if rel in ('systems/shops.md', 'systems/dijiang.md'):
+            # Every name in these records is the game's, and the page shows each.
+            rec = 'shops.json' if rel == 'systems/shops.md' else 'dijiang.json'
+            out += [(n, 'inline') for n in names_in(json.load(open(os.path.join(ROOT, 'records', rec), encoding='utf8')))]
         else:
             # Enemy, area and drop names, and the Fine F&M recipes that use a drop.
             rec = json.load(open(os.path.join(ROOT, 'records', 'enemies.json'), encoding='utf8'))

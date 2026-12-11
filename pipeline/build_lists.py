@@ -240,6 +240,126 @@ def recipes(lang):
     write('aic', 'recipes', lang, out)
 
 
+DIJIANG = load('dijiang.json')
+# Endfield Talos Wiki, OMV Dijiang (revision of 2026-10-23, read 2026-12-11): the costs, MFG Loads, slots,
+# credits and times agree with the tables; its yields per seed differ for four materials.
+DIJIANG_WIKI = 'https://endfield.wiki.gg/wiki/OMV_Dijiang'
+WIKI_THREE = ['Pink Bolete', 'Red Bolete', 'Kalkonyx', 'Auronyx']
+
+
+def hms(sec):
+    return f'{sec // 3600}:{sec % 3600 // 60:02}:{sec % 60:02}'
+
+
+def dijiang_numbers(lang):
+    """The sections on levels, costs, MFG Plans and Growth Plans of the Dijiang page."""
+    L = chooser(lang)
+    D = DIJIANG
+    sep = bp.sep_of(lang)
+    I = lambda i: inline(D['items'][i][lang])  # noqa: E731
+    T = lambda en: inline(D['terms'][en][lang])  # noqa: E731
+    R = lambda k: inline(D['terms']['rooms'][k][lang])  # noqa: E731
+    N = lambda d: inline(d[lang])  # noqa: E731
+    nx, mfg, grow, rec = R('control'), R('manufacturing'), R('growth'), R('reception')
+    load_, mplan, gplan, cx = T('MFG Load'), T('MFG Plan'), T('Growth Plan'), T('Clue Exchange')
+    by_en = {v['en']: k for k, v in D['items'].items()}
+
+    def cost(c):
+        return sep.join(f"{I(x['item'])} ×{x['count']:,}" for x in c) or '—'
+
+    def lv(n):
+        return f'Lv.{n}'
+    built = lambda room: L(f'{room} can be built', f'可建造{room}', f'{room}を建設可能', f'{room} 건설 가능')  # noqa: E731
+    out = [L('## Levels and upgrade costs', '## 等級與升級費用', '## レベルと強化費用', '## 레벨과 업그레이드 비용'), '',
+           L(f"Dijiang has room for {D['cabins']['manufacturing']} {mfg}s and {D['cabins']['growth']} {grow}. The {nx}'s level caps the other cabins' levels. Each row's cost is what building the cabin (Lv.1) or upgrading it to that level takes.",
+             f"帝江號可建 {D['cabins']['manufacturing']} 座{mfg}與 {D['cabins']['growth']} 座{grow}。{nx}的等級決定其他艙室的等級上限。每列的費用是建造（Lv.1）或升到該等級所需。",
+             f"{J('Dijiang')}には{mfg}を{D['cabins']['manufacturing']}つ、{grow}を{D['cabins']['growth']}つ建てられる。{nx}のレベルが他の{J('Cabin')}のレベル上限を決める。各行の費用は、建設（Lv.1）またはそのレベルへの強化に必要な量である。",
+             f"{K('Dijiang')}에는 {josa(mfg, OBJ)} {D['cabins']['manufacturing']}개, {josa(grow, OBJ)} {D['cabins']['growth']}개 지을 수 있다. {nx}의 레벨이 다른 {K('Cabin')}의 레벨 상한을 정한다. 각 행의 비용은 건설(Lv.1) 또는 그 레벨로 업그레이드하는 데 필요한 양이다."), '',
+           f'### {nx}', '',
+           L('| Level | Operators | Cost | Opens |', '| 等級 | 進駐幹員 | 費用 | 開放 |', '| レベル | オペレーター | 費用 | 解放 |', '| 레벨 | 오퍼레이터 | 비용 | 개방 |'),
+           '| --- | --- | --- | --- |']
+    for n in D['nexus']:
+        parts = []
+        if n['area']:
+            a = N(n['area'])
+            parts.append(a if n['build'] or n['level'] == 1 else L(f'{a} (room for a second {mfg})', f'{a}（可再建一座{mfg}）', f'{a}（2つ目の{mfg}を建設可能）', f'{a}(두 번째 {mfg} 건설 가능)'))
+        if n['build']:
+            parts.append(built(R(n['build'])))
+        if n['opens']:
+            parts.append(N(n['opens']))
+        out.append(f"| {lv(n['level'])} | {n['operators']} | {cost(n['cost'])} | {L('; ', '；', '；', '; ').join(parts)} |")
+    head = L(f'| Level | {nx} | Operators |', f'| 等級 | {nx} | 進駐幹員 |', f'| レベル | {nx} | オペレーター |', f'| 레벨 | {nx} | 오퍼레이터 |')
+    first = lambda r: f"| {lv(r['level'])} | {lv(r['nexus'])} | {r['operators']} |"  # noqa: E731
+    mitem = {m['id']: m for m in D['mfg']}
+    out += ['', f'### {mfg}', '', head + L(f' {load_} | New {mplan}s | Cost |', f' {load_} | 新增{mplan} | 費用 |', f' {load_} | 新しい{mplan} | 費用 |', f' {load_} | 새 {mplan} | 비용 |'),
+            '| --- | --- | --- | --- | --- | --- |']
+    for r in D['rooms']['manufacturing']:
+        out.append(f"{first(r)} {r['load']} | {sep.join(I(mitem[p]['item']) for p in r['plans'])} | {cost(r['cost'])} |")
+    out += ['', f'### {grow}', '', head + L(' Growth slots | Cost |', ' 培養位 | 費用 |', ' 培養枠 | 費用 |', ' 육성 칸 | 비용 |'), '| --- | --- | --- | --- | --- |']
+    for r in D['rooms']['growth']:
+        out.append(f"{first(r)} {r['slots']} | {cost(r['cost'])} |")
+    r0 = D['rooms']['reception'][0]
+    out += ['', f'### {rec}', '',
+            L(f"The {rec}'s clue function opens through the main story once the {nx} is at {lv(r0['nexus'])}. A {cx} gives the base credits, plus credits for each friend who joins, counted up to the limit.",
+              f"{rec}的線索功能在{nx}達到 {lv(r0['nexus'])} 後隨主線開放。每次{cx}給予基礎信用，另依加入的好友人數加給信用，人數計到上限為止。",
+              f"{rec}の{J('Clues')}機能は、{nx}が{lv(r0['nexus'])}になった後、メインストーリーの進行で解放される。{cx}1回ごとに基本の{J('Credits')}と、参加したフレンドの人数に応じた{J('Credits')}が得られ、人数は上限まで数えられる。",
+              f"{rec}의 {K('Clues')} 기능은 {josa(nx, SUBJ)} {lv(r0['nexus'])}에 도달한 뒤 메인 스토리 진행으로 열린다. {cx} 1회마다 기본 {josa(K('Credits'), AND)} 참가한 친구 수에 따른 {josa(K('Credits'), OBJ)} 받으며, 인원은 상한까지 센다."), '',
+            head + L(' Base credits | Credits per friend | Friends counted | Cost |', ' 基礎信用 | 每名好友加給 | 計入好友上限 | 費用 |', f" 基本{J('Credits')} | フレンド1人あたり | 数えるフレンドの上限 | 費用 |", f" 기본 {K('Credits')} | 친구 1명당 | 세는 친구 상한 | 비용 |"),
+            '| --- | --- | --- | --- | --- | --- | --- |']
+    for r in D['rooms']['reception']:
+        out.append(f"{first(r)} {r['base']} | {r['perFriend']} | {r['friends']} | {cost(r['cost'])} |")
+    # Everything to the top level, both MFG Cabins counted.
+    tot = Counter()
+    for n in D['nexus']:
+        for c in n['cost']:
+            tot[c['item']] += c['count']
+    for k, rows in D['rooms'].items():
+        for r in rows:
+            for c in r['cost']:
+                tot[c['item']] += c['count'] * D['cabins'].get(k, 1)
+    order = [c['item'] for c in D['nexus'][-1]['cost']]
+    assert set(tot) == set(order), tot
+    total = cost([{'item': i, 'count': tot[i]} for i in order])
+    out += ['', L(f"Taking the {nx} to {lv(len(D['nexus']))} and every cabin to its top level, both {mfg}s included, takes {total}.",
+                  f"把{nx}升到 {lv(len(D['nexus']))}、所有艙室升到最高等級（兩座{mfg}都算），共需{total}。",
+                  f"{nx}を{lv(len(D['nexus']))}に、すべての{J('Cabin')}を最高レベルにするには（{mfg}2つ分を含む）、合計で{total}が必要である。",
+                  f"{josa(nx, OBJ)} {lv(len(D['nexus']))}로, 모든 {josa(K('Cabin'), OBJ)} 최고 레벨로 올리는 데({mfg} 2개 포함) 필요한 양은 모두 {total}이다."), '']
+    # MFG Plans.
+    kind = {'operator': T('Operator EXP'), 'weapon': T('Weapon EXP')}
+    time_h = L('Time at 100% efficiency (h:mm:ss)', '效能 100% 時所需時間（時:分:秒）', '効率100%での所要時間（時:分:秒）', '효율 100%일 때 소요 시간(시:분:초)')
+    out += [L(f'## {mplan}s', f'## {mplan}', f'## {mplan}', f'## {mplan}'), '',
+            L(f"Each item takes part of the cabin's {load_}, so a full queue holds {load_} ÷ the item's load. Base skills that raise efficiency shorten the times.",
+              f"每個物品占用艙室的一部分{load_}，排滿時可排的數量是{load_}除以物品的載荷。提高效能的後勤技能會縮短時間。",
+              f"各アイテムは{J('Cabin')}の{load_}の一部を使うため、満杯で予約できる数は{load_}÷アイテムの容量になる。効率を上げる{J('Base Skill')}で時間は短くなる。",
+              f"각 아이템은 {K('Cabin')}의 {load_} 일부를 차지하므로, 가득 채울 때 예약할 수 있는 수는 {load_} ÷ 아이템의 용량이다. 효율을 올리는 {josa(K('Base Skill'), SUBJ)} 시간을 줄인다."), '',
+            L(f'| Item | Kind | {load_} | {time_h} | {mfg} level |', f'| 物品 | 類別 | {load_} | {time_h} | {mfg}等級 |', f'| アイテム | 種類 | {load_} | {time_h} | {mfg}のレベル |', f'| 아이템 | 종류 | {load_} | {time_h} | {mfg} 레벨 |'),
+            '| --- | --- | --- | --- | --- |']
+    for m in sorted(D['mfg'], key=lambda m: (m['kind'] != 'operator', m['level'], m['seconds'])):
+        out.append(f"| {I(m['item'])} | {kind[m['kind']]} | {m['load']} | {hms(m['seconds'])} | {lv(m['level'])} |")
+    # Growth Plans.
+    seeds = {g['seeds'] for g in D['grow']}
+    assert seeds == {3}, seeds
+    three = [by_en[n] for n in WIKI_THREE]
+    assert all(next(g for g in D['grow'] if g['item'] == i)['count'] == 1 for i in three)
+    n3 = [I(i) for i in three]
+    names3 = ', '.join(n3[:-1]) + ' and ' + n3[-1] if lang == EN else sep.join(n3)
+    out += ['', L(f'## {gplan}s', f'## {gplan}', f'## {gplan}', f'## {gplan}'), '',
+            L(f"A {gplan} grows a material from its seed. Extracting 1 of a material gives 3 seeds and uses the material up.",
+              f"{gplan}以基核培養出材料。從 1 個材料提取可得 3 個基核，提取會消耗該材料。",
+              f"{gplan}は基核から素材を培養する。素材1個から基核を3個抽出でき、抽出した素材はなくなる。",
+              f"{josa(gplan, TOPIC)} 재배 코어에서 재료를 육성한다. 재료 1개에서 재배 코어 3개를 추출하며, 추출한 재료는 소모된다."), '',
+            L(f'| Material | Kind | Seed | Yield per seed | {time_h} | {grow} level |', f'| 材料 | 類別 | 基核 | 每個基核產出 | {time_h} | {grow}等級 |',
+              f'| 素材 | 種類 | 基核 | 基核1個あたりの収穫 | {time_h} | {grow}のレベル |', f'| 재료 | 종류 | 재배 코어 | 재배 코어 1개당 수확 | {time_h} | {grow} 레벨 |'),
+            '| --- | --- | --- | --- | --- | --- |']
+    for g in D['grow']:
+        out.append(f"| {I(g['item'])} | {N(D['terms']['kinds'][g['kind']])} | {I(g['seed'])} | {g['count']} | {hms(g['seconds'])} | {lv(g['level'])} |")
+    out += ['', L(f'The English fan wiki gives a yield of 3 per seed for {names3}; the game tables give 1[^1].',
+                  f'英文玩家維基寫{names3}每個基核產出 3 個；遊戲資料表是 1 個[^1]。',
+                  f'英語のファンWikiは{names3}の収穫を基核1個あたり3個としているが、ゲームのデータテーブルでは1個である[^1]。',
+                  f'영어 팬 위키는 {names3}의 수확을 재배 코어 1개당 3개로 적지만, 게임 데이터 테이블에서는 1개다[^1].'), '']
+    return out
+
+
 KIND_LABEL = {
     'mood-regen-all': {EN: 'Mood recovery of all operators', ZH: '所有幹員心情恢復', JA: f"全{J('Operators')}の{J('Mood')}回復", KO: f"모든 {K('Operators')}의 {K('Mood')} 회복"},
     'mood-drop-room': {EN: 'Slower mood drop in the room', ZH: '艙室內幹員心情消耗降低', JA: f"{J('Cabin')}内の{J('Mood')}消耗の軽減", KO: f"{K('Cabin')} 내 {K('Mood')} 소모 감소"},
@@ -263,10 +383,11 @@ def dijiang(lang):
     cab_j, cab_k, mood_j, mood_k = J('Cabin'), K('Cabin'), J('Mood'), K('Mood')
     asg_j, asg_k, bs_j, bs_k = J('Assign'), K('Assign'), J('Base Skill'), K('Base Skill')
     clue_j, clue_k = J('Clues'), K('Clues')
-    desc = L("Dijiang, the base ship of Arknights: Endfield: its rooms, operator assignments, mood, and base skills by room.",
-             '《明日方舟：終末地》的基地飛船帝江號：艙室、幹員進駐、心情，以及各艙室的後勤技能。',
-             f"{GAME[JA]}の拠点となる船、{dj}の{cab_j}、オペレーターの{asg_j}、{mood_j}、{cab_j}ごとの{bs_j}。",
-             f"{GAME[KO]}의 기지 함선 {dk}: {cab_k}, 오퍼레이터 {asg_k}, {mood_k}, {cab_k}별 {bs_k}.")
+    mp, gp = (DIJIANG['terms'][t] for t in ('MFG Plan', 'Growth Plan'))
+    desc = L(f"Dijiang, the base ship of Arknights: Endfield: rooms, upgrade costs, {mp[EN]}s, {gp[EN]}s and base skills.",
+             f'《明日方舟：終末地》的基地飛船帝江號：艙室、升級費用、{mp[ZH]}與{gp[ZH]}，以及後勤技能。',
+             f"{GAME[JA]}の拠点となる船、{dj}の{cab_j}、強化費用、{mp[JA]}と{gp[JA]}、{bs_j}。",
+             f"{GAME[KO]}의 기지 함선 {dk}: {cab_k}, 업그레이드 비용, {mp[KO]}과 {gp[KO]}, {bs_k}.")
     caveat = L("An assigned operator loses mood over time; at zero mood they leave to rest in the Central Ring and give no effect until their mood is full again. Base skills unlock at promotions, so an operator below Promotion I has none.",
                '進駐的幹員會隨時間消耗心情；心情耗盡時會前往中央環廳休息，在心情恢復滿之前不提供進駐效果。後勤技能隨精英化解鎖，未精英化的幹員沒有後勤技能。',
                f"{asg_j}されたオペレーターは時間とともに{mood_j}を消耗する。{mood_j}が0になると{J('Central Ring')}で休み、{mood_j}が満タンに戻るまで効果を出さない。{bs_j}は昇進で解放されるため、{J('Promotion I')}未満のオペレーターには{bs_j}がない。",
@@ -274,9 +395,10 @@ def dijiang(lang):
     sources = [(L('In-game tutorials on Dijiang, WikiTutorialPageTable (game data 1.7)', '遊戲內教學「帝江號」，WikiTutorialPageTable（遊戲資料 1.7）',
                   f"ゲーム内チュートリアル「{dj}」、WikiTutorialPageTable（ゲームデータ 1.7）", f"게임 내 튜토리얼 「{dk}」, WikiTutorialPageTable(게임 데이터 1.7)"),
                 bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'),
-               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; tutorials and base skills from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；教學與後勤技能出自遊戲資料 1.7',
-                                      f"{GAME[JA]}グローバル版、バージョン1.7。チュートリアルと{bs_j}はゲームデータ 1.7 による", f"{GAME[KO]} 글로벌 서비스, 1.7 버전. 튜토리얼과 {bs_k}은 게임 데이터 1.7 기준"),
+               (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
+               (L('Endfield Talos Wiki, OMV Dijiang', 'Endfield Talos Wiki 的 OMV Dijiang 頁', 'Endfield Talos Wiki、OMV Dijiang', 'Endfield Talos Wiki, OMV Dijiang'), DIJIANG_WIKI)]
+    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; tutorials, cabin levels, plans and base skills from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；教學、艙室等級、方案與後勤技能出自遊戲資料 1.7',
+                                      f"{GAME[JA]}グローバル版、バージョン1.7。チュートリアル、{cab_j}のレベル、計画、{bs_j}はゲームデータ 1.7 による", f"{GAME[KO]} 글로벌 서비스, 1.7 버전. 튜토리얼, {cab_k} 레벨, 계획, {bs_k}은 게임 데이터 1.7 기준"),
                 caveat, TODAY, sources)
     ops = bp.BASE['operators']
     n_ops = len(ops)
@@ -334,6 +456,7 @@ def dijiang(lang):
               '- 信用來自線索收集、情報交流、對好友艙室的生產助力，以及幫好友完成運送委託。',
               f"- {J('Credits')}は、{clue_j}の収集、{J('Clue Exchange')}、フレンドの{cab_j}での{J('Production Assist')}、フレンドのための配送依頼で得られる。",
               f"- {josa(K('Credits'), TOPIC)} {clue_k} 수집, {K('Clue Exchange')}, 친구 {cab_k}에서의 {K('Production Assist')}, 친구를 위한 운송 의뢰로 얻는다."), '',
+            ] + dijiang_numbers(lang) + [
             L('## Base skills by room', '## 各艙室的後勤技能', f'## {cab_j}ごとの{bs_j}', f'## {cab_k}별 {bs_k}'), '',
             L("Each base skill has two levels, unlocked at promotions; the second replaces the first. A clue skill does not stack with another of the same kind.",
               "每個後勤技能有兩級，隨精英化解鎖；第二級取代第一級。提升線索機率的技能，同類不疊加。",
@@ -365,6 +488,7 @@ def dijiang(lang):
                 L('| Effect | Operator | Skill | First level | Second level |', '| 效果 | 幹員 | 技能 | 第一級 | 第二級 |', '| 効果 | オペレーター | スキル | 1段階目 | 2段階目 |', '| 효과 | 오퍼레이터 | 스킬 | 1단계 | 2단계 |'),
                 '| --- | --- | --- | --- | --- |']
         out += [r for _, r in sorted(rows)]
+    out += ['', L('[^1]: [Endfield Talos Wiki, OMV Dijiang](', '[^1]: [Endfield Talos Wiki 的 OMV Dijiang 頁](', '[^1]: [Endfield Talos Wiki、OMV Dijiang](', '[^1]: [Endfield Talos Wiki, OMV Dijiang](') + DIJIANG_WIKI + ')']
     write('systems', 'dijiang', lang, out)
 
 

@@ -1,7 +1,7 @@
 ---
 title: "Dijiang"
-description: "Dijiang, the base ship of Arknights: Endfield: its rooms, operator assignments, mood, and base skills by room."
-appliesTo: "Arknights: Endfield, global service, Version 1.7; tutorials and base skills from game data 1.7"
+description: "Dijiang, the base ship of Arknights: Endfield: rooms, upgrade costs, MFG Plans, Growth Plans and base skills."
+appliesTo: "Arknights: Endfield, global service, Version 1.7; tutorials, cabin levels, plans and base skills from game data 1.7"
 caveat: "An assigned operator loses mood over time; at zero mood they leave to rest in the Central Ring and give no effect until their mood is full again. Base skills unlock at promotions, so an operator below Promotion I has none."
 lastVerified: 2026-11-26
 effectiveDate: 2026-11-26
@@ -14,6 +14,8 @@ sources:
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
   - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
     url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "Endfield Talos Wiki, OMV Dijiang"
+    url: https://endfield.wiki.gg/wiki/OMV_Dijiang
 ---
 
 ## Rooms
@@ -33,6 +35,90 @@ Operators assigned to Dijiang's rooms make progression materials, grow plants, f
 - Each room can hold two shifts of operators, A and B. Shifts can be switched by hand or rotated on a schedule.
 - Leveling up the Control Nexus opens more space for new rooms and raises the level cap of some rooms. An upgraded room holds more operators and unlocks more production. Building and upgrading take Aerospace Materials, gathered regularly from Recycling Stations across Talos-II.
 - Credits come from clue collection, Clue Exchange, Production Assists in friends' rooms and delivery jobs for friends.
+
+## Levels and upgrade costs
+
+Dijiang has room for 2 MFG Cabins and 1 Growth Chamber. The Control Nexus's level caps the other cabins' levels. Each row's cost is what building the cabin (Lv.1) or upgrading it to that level takes.
+
+### Control Nexus
+
+| Level | Operators | Cost | Opens |
+| --- | --- | --- | --- |
+| Lv.1 | 1 | — | Multi-Purpose Section 1; MFG Cabin can be built |
+| Lv.2 | 2 | Aerospace Material I ×8, Algorithm Expansion Chip ×1, T-Creds ×1,000 | Growth Chamber can be built; Manufacturing Cabin Lv.2 upgrade available |
+| Lv.3 | 3 | Aerospace Material I ×16, Algorithm Expansion Chip ×1, T-Creds ×3,000 | Multi-Purpose Section 2 (room for a second MFG Cabin); Growth Chamber Lv.2 upgrade available |
+| Lv.4 | 3 | Aerospace Material I ×24, Aerospace Material II ×12, Algorithm Expansion Chip ×1, T-Creds ×10,000 | Manufacturing Cabin Lv.3 and Reception Room Lv.2 upgrades available |
+| Lv.5 | 3 | Aerospace Material I ×32, Aerospace Material II ×64, Algorithm Expansion Chip ×1, T-Creds ×20,000 | Growth Chamber Lv.3 and Reception Room Lv.3 upgrades available |
+
+### MFG Cabin
+
+| Level | Control Nexus | Operators | MFG Load | New MFG Plans | Cost |
+| --- | --- | --- | --- | --- | --- |
+| Lv.1 | Lv.1 | 1 | 120 | Elementary Combat Record, Arms Inspector | Aerospace Material I ×3 |
+| Lv.2 | Lv.2 | 2 | 240 | Intermediate Combat Record, Elementary Cognitive Carrier, Arms INSP Kit | Aerospace Material I ×6, T-Creds ×1,500 |
+| Lv.3 | Lv.4 | 3 | 480 | Advanced Combat Record, Advanced Cognitive Carrier, Arms INSP Set | Aerospace Material I ×12, Aerospace Material II ×6, T-Creds ×5,000 |
+
+### Growth Chamber
+
+| Level | Control Nexus | Operators | Growth slots | Cost |
+| --- | --- | --- | --- | --- |
+| Lv.1 | Lv.2 | 1 | 3 | Aerospace Material I ×3 |
+| Lv.2 | Lv.3 | 2 | 6 | Aerospace Material I ×8, T-Creds ×2,000 |
+| Lv.3 | Lv.5 | 3 | 9 | Aerospace Material I ×16, Aerospace Material II ×16, T-Creds ×6,400 |
+
+### Reception Room
+
+The Reception Room's clue function opens through the main story once the Control Nexus is at Lv.3. A Clue Exchange gives the base credits, plus credits for each friend who joins, counted up to the limit.
+
+| Level | Control Nexus | Operators | Base credits | Credits per friend | Friends counted | Cost |
+| --- | --- | --- | --- | --- | --- | --- |
+| Lv.1 | Lv.3 | 1 | 200 | 15 | 10 | — |
+| Lv.2 | Lv.4 | 2 | 300 | 15 | 15 | Aerospace Material I ×8, T-Creds ×2,000 |
+| Lv.3 | Lv.5 | 3 | 400 | 15 | 20 | Aerospace Material I ×16, Aerospace Material II ×16, T-Creds ×6,400 |
+
+Taking the Control Nexus to Lv.5 and every cabin to its top level, both MFG Cabins included, takes Aerospace Material I ×173, Aerospace Material II ×120, Algorithm Expansion Chip ×4, T-Creds ×63,800.
+
+## MFG Plans
+
+Each item takes part of the cabin's MFG Load, so a full queue holds MFG Load ÷ the item's load. Base skills that raise efficiency shorten the times.
+
+| Item | Kind | MFG Load | Time at 100% efficiency (h:mm:ss) | MFG Cabin level |
+| --- | --- | --- | --- | --- |
+| Elementary Combat Record | Operator EXP | 1 | 0:15:20 | Lv.1 |
+| Intermediate Combat Record | Operator EXP | 2 | 1:10:00 | Lv.2 |
+| Elementary Cognitive Carrier | Operator EXP | 5 | 2:55:00 | Lv.2 |
+| Advanced Combat Record | Operator EXP | 12 | 9:46:40 | Lv.3 |
+| Advanced Cognitive Carrier | Operator EXP | 30 | 24:26:40 | Lv.3 |
+| Arms Inspector | Weapon EXP | 1 | 0:15:20 | Lv.1 |
+| Arms INSP Kit | Weapon EXP | 2 | 1:10:00 | Lv.2 |
+| Arms INSP Set | Weapon EXP | 12 | 9:46:40 | Lv.3 |
+
+## Growth Plans
+
+A Growth Plan grows a material from its seed. Extracting 1 of a material gives 3 seeds and uses the material up.
+
+| Material | Kind | Seed | Yield per seed | Time at 100% efficiency (h:mm:ss) | Growth Chamber level |
+| --- | --- | --- | --- | --- | --- |
+| Pink Bolete | Fungi | Pink Bolete Mycelia | 1 | 17:21:40 | Lv.1 |
+| Red Bolete | Fungi | Red Bolete Mycelia | 1 | 27:46:40 | Lv.2 |
+| Ruby Bolete | Fungi | Ruby Bolete Mycelia | 1 | 61:06:40 | Lv.3 |
+| Bloodcap | Fungi | Bloodcap Mycelia | 1 | 125:00:00 | Lv.3 |
+| Cosmagaric | Fungi | Cosmagaric Mycelia | 1 | 125:00:00 | Lv.3 |
+| Talos Cap | Fungi | Talos Cap Mycelia | 1 | 125:00:00 | Lv.3 |
+| Kalkodendra | Vitros | Kalkodendra Tuber | 3 | 17:21:40 | Lv.1 |
+| Chrysodendra | Vitros | Chrysodendra Tuber | 3 | 27:46:40 | Lv.2 |
+| Vitrodendra | Vitros | Vitrodendra Tuber | 3 | 61:06:40 | Lv.3 |
+| Blighted Jadeleaf | Vitros | Blighted Jadeleaf Tuber | 3 | 125:00:00 | Lv.3 |
+| False Aggela | Vitros | False Aggela Tuber | 3 | 125:00:00 | Lv.3 |
+| Crimson Spearleaf | Vitros | Crimson Spearleaf Tuber | 3 | 125:00:00 | Lv.3 |
+| Kalkonyx | Ore | Kalkonyx Seed | 1 | 17:21:40 | Lv.1 |
+| Auronyx | Ore | Auronyx Seed | 1 | 27:46:40 | Lv.2 |
+| Umbronyx | Ore | Umbronyx Seed | 1 | 61:06:40 | Lv.3 |
+| Igneosite | Ore | Igneosite Seed | 1 | 125:00:00 | Lv.3 |
+| Wulingstone | Ore | Wulingstone Seed | 1 | 125:00:00 | Lv.3 |
+| Protocolith | Ore | Protocolith Seed | 1 | 125:00:00 | Lv.3 |
+
+The English fan wiki gives a yield of 3 per seed for Pink Bolete, Red Bolete, Kalkonyx and Auronyx; the game tables give 1[^1].
 
 ## Base skills by room
 
@@ -125,3 +211,5 @@ Each base skill has two levels, unlocked at promotions; the second replaces the 
 | Slower mood drop in the room | [Liino](/operators/liino/) | Idol Passion | −14%, Promotion I | −18%, Promotion III |
 | Slower mood drop in the room | [Rossi](/operators/rossi/) | Clan Etiquette | −14%, Promotion I | −18%, Promotion III |
 | Slower mood drop in the room | [Si](/operators/si/) | Ink Spirit Aide | −14%, Promotion II | −18%, Promotion IV |
+
+[^1]: [Endfield Talos Wiki, OMV Dijiang](https://endfield.wiki.gg/wiki/OMV_Dijiang)
