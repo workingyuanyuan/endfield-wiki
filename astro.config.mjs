@@ -8,6 +8,7 @@ import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
+import { anchorLabel } from './src/lib/anchor-label.mjs';
 
 /** Page slugs in a folder of the English pages, without its index, in file-name order. */
 const slugsIn = (dir) =>
@@ -114,5 +115,7 @@ export default defineConfig({
 				}),
 			],
 		}),
+		// After Starlight: moves the heading anchor's hidden label to aria-label.
+		anchorLabel(),
 	],
 });
