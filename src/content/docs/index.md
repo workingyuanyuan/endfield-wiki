@@ -37,7 +37,7 @@ sources:
 | [Operators](/operators/) | Profile, how to obtain, skills, skill values, talents, potentials, stats and promotion materials |
 | [Operator files](/story/) | Each operator's files, voice lines and chats |
 | [Main missions](/missions/) | The steps, dialogue and radio of each main mission: [Prologue](/missions/prologue/), [Chapter I](/missions/chapter-1/), [Chapter II](/missions/chapter-2/) |
-| [Systems](/systems/) | Headhunting rates and pity, Arsenal and Essences, servers and time, platforms, combat mechanics and the damage formula, operator progression, weapons and their recommended operators, gear sets, enemy resistances, the Dijiang base, names in three scripts |
+| [Systems](/systems/) | Headhunting rates and pity, Arsenal and Essences, servers and time, platforms, combat mechanics and the damage formula, operator progression, weapons and their recommended operators, gear sets, enemy resistances and drops, the Dijiang base, names in three scripts |
 | [AIC](/aic/) | Power, production and logistics, recipes, Regional Development, arrays and Exclusion Zone Rebuilding |
 | [Versions](/versions/) | Every version: number, title, update date, new operators and content, banners |
 | [Community guides](/community/) | Bilibili creators' advice by operator: potentials, weapons and gear, teams and rotations |

@@ -385,6 +385,7 @@ def enemies(lang):
         else:
             rows[key] = dict(e, areas=list(e['areas']))
     ens = sorted(rows.values(), key=lambda e: e['name'][EN].lower())
+    D = lambda i: inline(rec['drops'][i]['name'][lang])  # noqa: E731
     n = len(ens)
     none = [e for e in ens if not any(e['resist'].values())]
     high = sorted([(v, k, e) for e in ens for k, v in e['resist'].items() if v >= 30], key=lambda x: (-x[0], ELEMENTS.index(x[1]), x[2]['name'][EN]))
@@ -422,16 +423,18 @@ def enemies(lang):
     def regions(e):
         rs = sorted({r for r in map(region, e['areas']) if r})
         return L(' and ', '、', '、', ', ').join(terms[r][lang] for r in rs) or '—'
-    titles = {EN: 'Enemy resistances', ZH: '敵人抗性', CN: '敌人抗性', JA: '敵の耐性', KO: '적 저항'}
-    desc = L(f'Physical, Heat, Electric, Cryo and Nature resistances of all {n} enemies in Arknights: Endfield, by region.',
-             f'《明日方舟：終末地》{n} 種敵人的物理、灼熱、電磁、寒冷、自然抗性與分布地區。',
-             f"{GAME[JA]}の敵{n}種の{'・'.join(elem[k] for k in ELEMENTS)}耐性と分布地域。",
-             f"{GAME[KO]} 적 {n}종의 {'·'.join(elem[k] for k in ELEMENTS)} 저항과 분포 지역.")
+    titles = {EN: 'Enemies', ZH: '敵人', CN: '敌人', JA: '敵', KO: '적'}
+    desc = L(f'Resistances, drops and regions of all {n} enemies in Arknights: Endfield.',
+             f'《明日方舟：終末地》{n} 種敵人的抗性、掉落物與分布地區。',
+             f"{GAME[JA]}の敵{n}種の耐性・ドロップ・分布地域。",
+             f"{GAME[KO]} 적 {n}종의 저항·드롭·분포 지역.")
     caveat = L("Resistances are those of each enemy's base form, met in the open world. Some stage versions of an enemy have other resistances, for example 15 in every element.",
                '抗性是各敵人基本型態（在野外遇到的型態）的數值。部分關卡中的同名敵人抗性不同，例如五種屬性皆為 15。',
                '耐性は各敵の基本形態（フィールドで出会う形態）のものである。ステージに出る同名の敵には、全属性15など別の耐性を持つものがある。',
                '저항은 각 적의 기본 형태(필드에서 만나는 형태) 기준이다. 스테이지에 나오는 같은 이름의 적 중에는 모든 속성 15처럼 저항이 다른 경우가 있다.')
-    sources = [(bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])]
+    seed_page = (L('Endfield Talos Wiki, Powdered Grass Seed', 'Endfield Talos Wiki 的 Powdered Grass Seed 頁', 'Endfield Talos Wiki、Powdered Grass Seed', 'Endfield Talos Wiki, Powdered Grass Seed'),
+                 'https://endfield.wiki.gg/wiki/Powdered_Grass_Seed')
+    sources = [(bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]), seed_page]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, game data 1.7', '《明日方舟：終末地》國際版，遊戲資料 1.7',
                                       f"{GAME[JA]}グローバル版、ゲームデータ 1.7", f"{GAME[KO]} 글로벌 서비스, 게임 데이터 1.7"),
                 caveat, TODAY, sources)
@@ -449,6 +452,7 @@ def enemies(lang):
         if e['name'][EN] not in seen_hi:
             seen_hi.append(e['name'][EN])
             out.append('| ' + ' | '.join([e['name'][lang]] + [f"{grade(e['resist'][x])} ({e['resist'][x]})" for x in ELEMENTS]) + ' |')
+    out += [''] + enemy_drops(lang, ens)
     order = [classes[c][lang] for c in ('0', '3', '1', '4', '2')]
     out += ['', L('## All enemies', '## 所有敵人', f"## すべての{J('Enemies')}", f"## 모든 {K('Enemies')}"), '',
             L("Classes are the game's own: Common, Advanced, Elite, Alpha, Boss.",
@@ -468,14 +472,68 @@ def enemies(lang):
         rows = groups[key]
         label = regions(rows[0]) if key[0] == 'False' else L('Other areas', '其他地點', 'その他の場所', '기타 장소')
         out += [f"### {label}", '',
-                '| ' + ' | '.join([L('Enemy', '敵人', J('Enemies'), K('Enemies')), L('Class', '類型', 'クラス', '분류')] + [elem[k] for k in ELEMENTS] + [L('Where found', '分布', '分布', '분포')]) + ' |',
-                '| ' + ' | '.join(['---'] * 8) + ' |']
+                '| ' + ' | '.join([L('Enemy', '敵人', J('Enemies'), K('Enemies')), L('Class', '類型', 'クラス', '분류')] + [elem[k] for k in ELEMENTS] + [L('Drop', '掉落物', 'ドロップ', '드롭'), L('Where found', '分布', '分布', '분포')]) + ' |',
+                '| ' + ' | '.join(['---'] * 9) + ' |']
         for e in rows:
             nm = L(e['name'][EN], f"{e['name'][ZH]}（{e['name'][EN]}）", f"{e['name'][JA]}（{e['name'][EN]}）", f"{e['name'][KO]}({e['name'][EN]})")
-            out.append('| ' + ' | '.join([nm, classes[e['class']][lang]] + [f"{grade(e['resist'][k])} ({e['resist'][k]})" for k in ELEMENTS] + [where(e)]) + ' |')
+            out.append('| ' + ' | '.join([nm, classes[e['class']][lang]] + [f"{grade(e['resist'][k])} ({e['resist'][k]})" for k in ELEMENTS] + [D(e['drop']) if e['drop'] else '—', where(e)]) + ' |')
         out.append('')
-    out.pop()
+    out.append(f'[^1]: [{seed_page[0]}]({seed_page[1]})')
     write('systems', 'enemies', lang, out)
+
+
+def enemy_drops(lang, ens):
+    """The Drops section of the enemies page: each drop, the enemies that drop it and what it is
+    for, Fine F&M crafting (with the recipes that use it) or Pack and Deliver."""
+    L = chooser(lang)
+    rec = load('enemies.json')
+    sep = bp.sep_of(lang)
+    sep_names = L('; ', '、', '、', '; ')  # some names hold a comma: Nefarith, "Bonekrusher"
+    D = lambda i: inline(rec['drops'][i]['name'][lang])  # noqa: E731
+    fine = next(t for t in CRAFT['tabs'] if t['id'] == 19)['name']
+    uses = {}
+    for r in CRAFT['recipes']:
+        for g in r['ingredients']:
+            if g['item'] in rec['drops']:
+                assert r['tab'] == 19, r['id']
+                uses.setdefault(g['item'], []).append(r['item'])
+    by = {}
+    for e in sorted([e for e in ens if e['drop']] + rec['others'], key=lambda e: e['name'][EN].lower()):
+        by.setdefault(e['drop'], []).append(e['name'][lang])
+    assert set(by) == set(rec['drops'])
+    for i, d in rec['drops'].items():
+        assert d['deliver'] == (i not in uses), i
+    none = [e['name'][lang] for e in ens if not e['drop']]
+    n_fine = len(uses)
+    n_del = len(rec['drops']) - n_fine
+    cr = link(lang, CRAFT['terms']['Crafting'][lang], 'systems/crafting')
+    rd = link(lang, L('Regional Development', '地區建設', '地域建設', '지역 건설'), 'aic/regional-development')
+    ff, pd = inline(fine[lang]), inline(rec['terms']['deliver'][lang])
+    out = [L('## Drops', '## 掉落物', '## ドロップ', '## 드롭'), '',
+           L(f'Each enemy drops one kind of item when defeated, or none. {n_fine} drops are ingredients for {ff} in {cr}; the other {n_del} are goods for {pd} at a Depot Node ({rd}). '
+             f'These enemies drop nothing: {sep_names.join(none)}.',
+             f'每種敵人被擊倒時掉落一種物品，或不掉落。其中 {n_fine} 種掉落物是{cr}中{ff}的材料，另外 {n_del} 種是倉儲節點{pd}的貨物（{rd}）。'
+             f'以下敵人不掉落物品：{sep_names.join(none)}。',
+             f'敵は倒すと1種類のアイテムを落とすか、何も落とさない。{n_fine}種は{cr}の{ff}の素材、残り{n_del}種は保管ボックスの{pd}の品物である（{rd}）。'
+             f'次の敵は何も落とさない：{sep_names.join(none)}。',
+             f'적은 처치하면 아이템 1종을 떨어뜨리거나 아무것도 떨어뜨리지 않는다. {n_fine}종은 {cr}의 {ff} 재료이고, 나머지 {n_del}종은 저장고 노드의 {pd} 물품이다({rd}). '
+             f'다음 적은 아무것도 떨어뜨리지 않는다: {sep_names.join(none)}.'), '',
+           '| ' + ' | '.join([L('Drop', '掉落物', 'ドロップ', '드롭'), L('Dropped by', '掉落的敵人', '落とす敵', '떨어뜨리는 적'), L('Used for', '用途', '用途', '용도')]) + ' |',
+           '| --- | --- | --- |']
+    for i in sorted(rec['drops'], key=lambda i: (rec['drops'][i]['deliver'], rec['drops'][i]['name'][EN].lower())):
+        use = pd if i not in uses else f"{ff}: {sep.join(inline(CRAFT['names'][x][lang]) for x in uses[i])}" if lang in (EN, KO) else f"{ff}：{sep.join(inline(CRAFT['names'][x][lang]) for x in uses[i])}"
+        out.append(f"| {D(i)} | {sep_names.join(by[i])} | {use} |")
+    # The English fan wiki's Powdered Grass Seed page also lists Bonekrusher Ballista, whose
+    # entries in WikiEnemyDropTable and RewardTable (reward_mon_hvybow_*) give Haze-Soaked Ballista only.
+    item = {d['name'][EN]: d['name'][lang] for d in rec['drops'].values()}
+    bal = next(e for e in ens if e['name'][EN] == 'Bonekrusher Ballista')
+    assert rec['drops'][bal['drop']]['name'][EN] == 'Haze-Soaked Ballista'
+    b, seed, hb = bal['name'][lang], inline(item['Powdered Grass Seed']), inline(item['Haze-Soaked Ballista'])
+    out += ['', L(f'The English fan wiki also lists {b} as dropping {seed}; in the game tables it drops {hb} only[^1].',
+                  f'英文玩家維基也把{b}列為{seed}的掉落來源；遊戲資料表中它只掉落{hb}[^1]。',
+                  f'英語のファンWikiは{b}も{seed}を落とすとしているが、ゲームのデータテーブルでは{hb}しか落とさない[^1]。',
+                  f'영어 팬 위키는 {josa(b, OBJ)} {seed}의 드롭 출처로도 적지만, 게임 데이터 테이블에서는 {hb}만 떨어뜨린다[^1].')]
+    return out
 
 
 SANITY = load('sanity.json')

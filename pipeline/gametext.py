@@ -140,7 +140,7 @@ def page_texts(rel):
                     out += [(m['name'], 'inline')] if m['kind'] != 'agony' else []  # an Agony stage is shown under its Normal name
                     out += [(x, 'inline') for x in m['mechanics']]
                     out += [(m['unlock']['text'], 'inline')] if m['unlock'] else []
-    if rel == 'systems/shops.md':
+    if rel in ('systems/shops.md', 'systems/enemies.md'):
         def names_in(o):
             if isinstance(o, dict):
                 if 'en' in o and 'zh-TW' in o:
@@ -151,7 +151,20 @@ def page_texts(rel):
             elif isinstance(o, list):
                 for v in o:
                     yield from names_in(v)
-        out += [(n, 'inline') for n in names_in(json.load(open(os.path.join(ROOT, 'records', 'shops.json'), encoding='utf8')))]
+        if rel == 'systems/shops.md':
+            out += [(n, 'inline') for n in names_in(json.load(open(os.path.join(ROOT, 'records', 'shops.json'), encoding='utf8')))]
+        else:
+            # Enemy, area and drop names, and the Fine F&M recipes that use a drop.
+            rec = json.load(open(os.path.join(ROOT, 'records', 'enemies.json'), encoding='utf8'))
+            craft = json.load(open(os.path.join(ROOT, 'records', 'crafting.json'), encoding='utf8'))
+            used = {r['item'] for r in craft['recipes'] if any(g['item'] in rec['drops'] for g in r['ingredients'])}
+            # An Energy Alluvium point is shown by the part of its name after the dot.
+            point = lambda n: {k: re.split(r'\s*[·・]\s*', v.split(': ', 1)[-1], maxsplit=1)[-1] for k, v in n.items()}  # noqa: E731
+            areas = [point(v) if 'energy_point' in k else v for k, v in rec['areas'].items()]
+            out += [(n, 'inline') for n in names_in({k: v for k, v in rec.items() if k not in ('areas', 'terms')})]
+            out += [(rec['terms'][k], 'inline') for k in ('map01', 'map02', 'deliver')]  # the resistances are shown without the word + [(n, 'inline') for n in areas]
+            out += [(craft['names'][i], 'inline') for i in sorted(used)]
+            out += [(t['name'], 'inline') for t in craft['tabs'] if t['id'] == 19] + [(craft['terms']['Crafting'], 'inline')]
     if rel in ('systems/trial-of-swordmancy.md', 'systems/archery-range.md'):
         trials = json.load(open(os.path.join(ROOT, 'records', 'trials.json'), encoding='utf8'))
         page = rel[len('systems/'):-len('.md')]

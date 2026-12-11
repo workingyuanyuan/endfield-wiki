@@ -55,6 +55,29 @@ export default {
 			}
 			return lines(texts, lang);
 		}
+		if (bare === 'systems/enemies/') {
+			// Enemy, area and drop names, and the Fine F&M recipes that use a drop: all the game's.
+			const rec = json('records/enemies.json');
+			const c = json('records/crafting.json');
+			const names = [];
+			const walk = (o) => {
+				if (Array.isArray(o)) o.forEach(walk);
+				else if (o && typeof o === 'object') {
+					if ('en' in o && 'zh-TW' in o) names.push(o);
+					else Object.values(o).forEach(walk);
+				}
+			};
+			walk({ ...rec, areas: {}, terms: {} });
+			names.push(rec.terms.map01, rec.terms.map02, rec.terms.deliver); // the resistances are shown without the word
+			// An Energy Alluvium point is shown by the part of its name after the dot.
+			for (const [k, v] of Object.entries(rec.areas)) {
+				const point = (t) => (t.includes(': ') ? t.slice(t.indexOf(': ') + 2) : t).replace(/^[^·・]*?\s*[·・]\s*/, '');
+				names.push(k.includes('energy_point') ? Object.fromEntries(Object.entries(v).map(([l, t]) => [l, point(t)])) : v);
+			}
+			for (const r of c.recipes) if (r.ingredients.some((g) => g.item in rec.drops)) names.push(c.names[r.item]);
+			names.push(...c.tabs.filter((t) => t.id === 19).map((t) => t.name), c.terms.Crafting);
+			return lines(names, lang);
+		}
 		if (bare === 'systems/shops/') {
 			// Every name in the record is the game's: shops, tabs, areas, terminals, goods, unlock texts.
 			const names = [];

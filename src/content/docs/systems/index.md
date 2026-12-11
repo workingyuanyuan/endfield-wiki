@@ -30,7 +30,7 @@ sources:
 | [Materials list](/systems/materials/) | Every progression and rare material with its use and sources, Mastery and Promotion IV materials of each operator, weapon Tuning |
 | [Weapons list](/systems/weapons/) | All 86 weapons by type and rarity, with Essence stats, the operators the game recommends them for, and names in three scripts |
 | [Gear sets](/systems/gear/) | The 24 gear sets and their 3-piece effects |
-| [Enemy resistances](/systems/enemies/) | Physical, Heat, Electric, Cryo and Nature resistances of every enemy, its class and where it lives |
+| [Enemies](/systems/enemies/) | Physical, Heat, Electric, Cryo and Nature resistances of every enemy, its class, its drop and where it lives |
 | [Dijiang](/systems/dijiang/) | The base ship: rooms, operator assignments, mood and shifts, and which operators' base skills suit each room |
 | [Trust and Gifts](/systems/trust/) | Trust levels and what they unlock, gift rules and the daily limit, the hobbies and gift preference of every operator |
 | [Etchspace Salvage](/systems/etchspace-salvage/) | Derangement and extraction in the Valley's Aberrants, the six zones and their drops, Research and Focus Commissions, Operation Metrics rewards |

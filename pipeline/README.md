@@ -24,7 +24,7 @@ uv run --with opencc-python-reimplemented pipeline/names_voc.py     # names whos
 python3 -I pipeline/build_records.py   # facts part of records/operators/ from the cached game data
 python3 -I pipeline/wf_extract.py cache/third/wf/<lang>-<slug>.html [...]   # a cached game-data page to JSON
 python3 -I pipeline/wf_misc.py         # terms, tutorials, facilities, weapons, gear sets from the cache
-python3 -I pipeline/ed_extract.py      # recommended weapons, base skills, Essence stats, recipes, enemies from cache/third/ed/<commit>/
+python3 -I pipeline/ed_extract.py      # recommended weapons, base skills, Essence stats, recipes, enemies and their drops from cache/third/ed/<commit>/
 python3 -I pipeline/ed_sanity.py       # records/sanity.json: Sanity, Protocol Spaces, Exploration Levels, Severe Energy Alluvium sites
 python3 -I pipeline/ed_materials.py    # records/materials.json: progression and rare materials, their sources and uses, Mastery and Tuning costs
 python3 -I pipeline/ed_authority.py    # records/authority.json: Authority Levels and their rewards, the Operational Manual, Exploration Level rules
