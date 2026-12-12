@@ -1,6 +1,6 @@
 ---
 title: "Weapons list"
-description: "Arknights: Endfield has 86 weapons in Version 1.7; their base ATK at level 90 reaches 510."
+description: "Arknights: Endfield has 86 weapons in Version 1.7."
 appliesTo: "Arknights: Endfield, global service, Version 1.7; list from game data 1.7"
 caveat: "Operator headhunting gives no weapons. Each pull gives Arsenal Tickets, which are spent on Arsenal Issues; 6-star weapons come from Arsenal Issues and the Arsenal Exchange."
 lastVerified: 2026-12-12
@@ -35,7 +35,7 @@ An operator uses one weapon type. Each 4- to 6-star weapon has three Essence sta
 
 ## Weapon levels and Base ATK
 
-Every weapon reaches level 90 with the same weapon EXP and T-Creds, whatever its rarity; Tuning at levels 20, 40, 60 and 80 costs materials on top ([Materials list](/systems/materials/)).
+Every weapon reaches level 90 with the same weapon EXP and T-Creds, whatever its rarity; Tuning at levels 20, 40, 60 and 80 costs materials and T-Creds on top ([Materials list](/systems/materials/)).
 
 | Level | Weapon EXP from level 1 | T-Creds from level 1 |
 | --- | --- | --- |

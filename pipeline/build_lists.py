@@ -112,12 +112,10 @@ def weapons(lang):
     L = chooser(lang)
     total = len(WEAPONS)
     titles = {EN: 'Weapons list', ZH: '武器列表', CN: '武器列表', JA: '武器一覧', KO: '무기 목록'}
-    top = max(WLV['atk'][w['id']]['level90'] for w in WEAPONS)
-    atk_d = WLV['terms']['Base ATK'][lang]
-    desc = L(f'Arknights: Endfield has {total} weapons in Version 1.7; their base ATK at level 90 reaches {top}.',
-             f'《明日方舟：終末地》1.7 版共有 {total} 把武器，90 級{atk_d}最高 {top}。',
-             f"{GAME[JA]}のバージョン1.7の武器は{total}種。レベル90の{atk_d}は最高{top}。",
-             f"{GAME[KO]} 1.7 버전의 무기는 {total}종이며, 90레벨 {atk_d}은 최고 {top}이다.")
+    desc = L(f'Arknights: Endfield has {total} weapons in Version 1.7.',
+             f'《明日方舟：終末地》1.7 版共有 {total} 把武器。',
+             f"{GAME[JA]}のバージョン1.7の武器は{total}種。",
+             f"{GAME[KO]} 1.7 버전의 무기는 {total}종이다.")
     fans = {}
     for slug, rec in bp.RECOMMEND['operators'].items():
         for wid in rec['weapons']:
@@ -167,10 +165,10 @@ def weapons(lang):
     a3, a4, a5 = (next(iter(at90[r])) for r in (3, 4, 5))
     lo6, hi6 = min(at90[6]), max(at90[6])
     out += ['', L(f'## Weapon levels and {atk_t}', f'## 武器等級與{atk_t}', f'## 武器のレベルと{atk_t}', f'## 무기 레벨과 {atk_t}'), '',
-            L(f'Every weapon reaches level 90 with the same weapon EXP and {gold}, whatever its rarity; {tuning} at levels 20, 40, 60 and 80 costs materials on top ({ml}).',
-              f'每把武器升到 90 級所需的武器經驗與{gold}都相同，與稀有度無關；在 20、40、60、80 級{tuning}另需材料（{ml}）。',
-              f"武器を90レベルまで上げるのに必要な武器EXPと{gold}は、{J('Rarity')}にかかわらずすべての武器で同じである。レベル20、40、60、80での{tuning}には別に素材が必要である（{ml}）。",
-              f"무기를 90레벨까지 올리는 데 필요한 무기 경험치와 {josa(gold, SUBJ)} {K('Rarity')}와 관계없이 모든 무기에서 같다. 20, 40, 60, 80레벨의 {tuning}에는 따로 재료가 필요하다({ml})."), '',
+            L(f'Every weapon reaches level 90 with the same weapon EXP and {gold}, whatever its rarity; {tuning} at levels 20, 40, 60 and 80 costs materials and {gold} on top ({ml}).',
+              f'每把武器升到 90 級所需的武器經驗與{gold}都相同，與稀有度無關；在 20、40、60、80 級{tuning}另需材料與{gold}（{ml}）。',
+              f"武器を90レベルまで上げるのに必要な武器EXPと{gold}は、{J('Rarity')}にかかわらずすべての武器で同じである。レベル20、40、60、80での{tuning}には別に素材と{gold}が必要である（{ml}）。",
+              f"무기를 90레벨까지 올리는 데 필요한 무기 경험치와 {josa(gold, SUBJ)} {K('Rarity')}와 관계없이 모든 무기에서 같다. 20, 40, 60, 80레벨의 {tuning}에는 따로 재료와 {josa(gold, SUBJ)} 필요하다({ml})."), '',
             L(f'| Level | {wexp} from level 1 | {gold} from level 1 |', f'| 等級 | 從 1 級起的{wexp} | 從 1 級起的{gold} |',
               f'| レベル | レベル1からの{wexp} | レベル1からの{gold} |', f'| 레벨 | 1레벨부터의 {wexp} | 1레벨부터의 {gold} |'), '| --- | --- | --- |']
     for r in WLV['levels']:
