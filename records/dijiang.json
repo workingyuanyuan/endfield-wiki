@@ -1,0 +1,1024 @@
+{
+ "cabins": {
+  "manufacturing": 2,
+  "growth": 1
+ },
+ "nexus": [
+  {
+   "level": 1,
+   "operators": 1,
+   "cost": [],
+   "build": "manufacturing",
+   "area": {
+    "en": "Multi-Purpose Section 1",
+    "zh-TW": "多功能區段1",
+    "zh-CN": "多功能区段1",
+    "ja": "多機能エリア1",
+    "ko": "다기능 구역 1"
+   },
+   "areaId": "construction_area_1",
+   "opens": null
+  },
+  {
+   "level": 2,
+   "operators": 2,
+   "cost": [
+    {
+     "item": "item_spaceship_cmpt_1",
+     "count": 8
+    },
+    {
+     "item": "item_spaceship_key_1",
+     "count": 1
+    },
+    {
+     "item": "item_gold",
+     "count": 1000
+    }
+   ],
+   "build": "growth",
+   "area": null,
+   "areaId": null,
+   "opens": {
+    "en": "Manufacturing Cabin Lv.2 upgrade available",
+    "zh-TW": "製造艙可升至2級",
+    "zh-CN": "制造舱可升至2级",
+    "ja": "製造室Lv.2にレベルアップ可能",
+    "ko": "제조실 2레벨로 업그레이드 가능"
+   }
+  },
+  {
+   "level": 3,
+   "operators": 3,
+   "cost": [
+    {
+     "item": "item_spaceship_cmpt_1",
+     "count": 16
+    },
+    {
+     "item": "item_spaceship_key_1",
+     "count": 1
+    },
+    {
+     "item": "item_gold",
+     "count": 3000
+    }
+   ],
+   "build": null,
+   "area": {
+    "en": "Multi-Purpose Section 2",
+    "zh-TW": "多功能區段2",
+    "zh-CN": "多功能区段2",
+    "ja": "多機能エリア2",
+    "ko": "다기능 구역 2"
+   },
+   "areaId": "construction_area_2",
+   "opens": {
+    "en": "Growth Chamber Lv.2 upgrade available",
+    "zh-TW": "培養艙可升至2級",
+    "zh-CN": "培养舱可升至2级",
+    "ja": "培養室Lv.2にレベルアップ可能",
+    "ko": "재배실 2레벨로 업그레이드 가능"
+   }
+  },
+  {
+   "level": 4,
+   "operators": 3,
+   "cost": [
+    {
+     "item": "item_spaceship_cmpt_1",
+     "count": 24
+    },
+    {
+     "item": "item_spaceship_cmpt_2",
+     "count": 12
+    },
+    {
+     "item": "item_spaceship_key_1",
+     "count": 1
+    },
+    {
+     "item": "item_gold",
+     "count": 10000
+    }
+   ],
+   "build": null,
+   "area": null,
+   "areaId": null,
+   "opens": {
+    "en": "Manufacturing Cabin Lv.3 and Reception Room Lv.2 upgrades available",
+    "zh-TW": "製造艙可升至3級，會客室可升至2級",
+    "zh-CN": "制造舱可升至3级，会客室可升至2级",
+    "ja": "製造室をLv.3に、応接室をLv.2にレベルアップ可能",
+    "ko": "제조실 3레벨, 응접실 2레벨로 업그레이드 가능"
+   }
+  },
+  {
+   "level": 5,
+   "operators": 3,
+   "cost": [
+    {
+     "item": "item_spaceship_cmpt_1",
+     "count": 32
+    },
+    {
+     "item": "item_spaceship_cmpt_2",
+     "count": 64
+    },
+    {
+     "item": "item_spaceship_key_1",
+     "count": 1
+    },
+    {
+     "item": "item_gold",
+     "count": 20000
+    }
+   ],
+   "build": null,
+   "area": null,
+   "areaId": null,
+   "opens": {
+    "en": "Growth Chamber Lv.3 and Reception Room Lv.3 upgrades available",
+    "zh-TW": "培養艙可升至3級，會客室可升至3級",
+    "zh-CN": "培养舱可升至3级，会客室可升至3级",
+    "ja": "培養室をLv.3に、応接室をLv.3にレベルアップ可能",
+    "ko": "재배실 3레벨, 응접실 3레벨로 업그레이드 가능"
+   }
+  }
+ ],
+ "rooms": {
+  "manufacturing": [
+   {
+    "level": 1,
+    "nexus": 1,
+    "operators": 1,
+    "cost": [
+     {
+      "item": "item_spaceship_cmpt_1",
+      "count": 3
+     }
+    ],
+    "load": 120,
+    "plans": [
+     "mfg_exp_1_1",
+     "mfg_weapon_exp_1"
+    ]
+   },
+   {
+    "level": 2,
+    "nexus": 2,
+    "operators": 2,
+    "cost": [
+     {
+      "item": "item_spaceship_cmpt_1",
+      "count": 6
+     },
+     {
+      "item": "item_gold",
+      "count": 1500
+     }
+    ],
+    "load": 240,
+    "plans": [
+     "mfg_exp_1_2",
+     "mfg_exp_2_1",
+     "mfg_weapon_exp_2"
+    ]
+   },
+   {
+    "level": 3,
+    "nexus": 4,
+    "operators": 3,
+    "cost": [
+     {
+      "item": "item_spaceship_cmpt_1",
+      "count": 12
+     },
+     {
+      "item": "item_spaceship_cmpt_2",
+      "count": 6
+     },
+     {
+      "item": "item_gold",
+      "count": 5000
+     }
+    ],
+    "load": 480,
+    "plans": [
+     "mfg_exp_1_3",
+     "mfg_exp_2_2",
+     "mfg_weapon_exp_3"
+    ]
+   }
+  ],
+  "growth": [
+   {
+    "level": 1,
+    "nexus": 2,
+    "operators": 1,
+    "cost": [
+     {
+      "item": "item_spaceship_cmpt_1",
+      "count": 3
+     }
+    ],
+    "slots": 3,
+    "plans": [
+     "growcabin_plant_mushroom_1_1",
+     "growcabin_plant_crylplant_1_1",
+     "growcabin_plant_spcstone_1_1"
+    ]
+   },
+   {
+    "level": 2,
+    "nexus": 3,
+    "operators": 2,
+    "cost": [
+     {
+      "item": "item_spaceship_cmpt_1",
+      "count": 8
+     },
+     {
+      "item": "item_gold",
+      "count": 2000
+     }
+    ],
+    "slots": 6,
+    "plans": [
+     "growcabin_plant_mushroom_1_2",
+     "growcabin_plant_crylplant_1_2",
+     "growcabin_plant_spcstone_1_2"
+    ]
+   },
+   {
+    "level": 3,
+    "nexus": 5,
+    "operators": 3,
+    "cost": [
+     {
+      "item": "item_spaceship_cmpt_1",
+      "count": 16
+     },
+     {
+      "item": "item_spaceship_cmpt_2",
+      "count": 16
+     },
+     {
+      "item": "item_gold",
+      "count": 6400
+     }
+    ],
+    "slots": 9,
+    "plans": [
+     "growcabin_plant_mushroom_1_3",
+     "growcabin_plant_crylplant_1_3",
+     "growcabin_plant_spcstone_1_3",
+     "growcabin_plant_mushroom_2_1",
+     "growcabin_plant_crylplant_2_1",
+     "growcabin_plant_spcstone_2_1",
+     "growcabin_plant_mushroom_2_2",
+     "growcabin_plant_mushroom_2_3",
+     "growcabin_plant_crylplant_2_2",
+     "growcabin_plant_crylplant_2_3",
+     "growcabin_plant_spcstone_2_2",
+     "growcabin_plant_spcstone_2_3"
+    ]
+   }
+  ],
+  "reception": [
+   {
+    "level": 1,
+    "nexus": 3,
+    "operators": 1,
+    "cost": [],
+    "base": 200,
+    "perFriend": 15,
+    "friends": 10,
+    "story": true
+   },
+   {
+    "level": 2,
+    "nexus": 4,
+    "operators": 2,
+    "cost": [
+     {
+      "item": "item_spaceship_cmpt_1",
+      "count": 8
+     },
+     {
+      "item": "item_gold",
+      "count": 2000
+     }
+    ],
+    "base": 300,
+    "perFriend": 15,
+    "friends": 15
+   },
+   {
+    "level": 3,
+    "nexus": 5,
+    "operators": 3,
+    "cost": [
+     {
+      "item": "item_spaceship_cmpt_1",
+      "count": 16
+     },
+     {
+      "item": "item_spaceship_cmpt_2",
+      "count": 16
+     },
+     {
+      "item": "item_gold",
+      "count": 6400
+     }
+    ],
+    "base": 400,
+    "perFriend": 15,
+    "friends": 20
+   }
+  ]
+ },
+ "mfg": [
+  {
+   "id": "mfg_weapon_exp_3",
+   "item": "item_weapon_expcard_high",
+   "load": 12,
+   "seconds": 35200,
+   "level": 3,
+   "kind": "weapon"
+  },
+  {
+   "id": "mfg_weapon_exp_2",
+   "item": "item_weapon_expcard_mid",
+   "load": 2,
+   "seconds": 4200,
+   "level": 2,
+   "kind": "weapon"
+  },
+  {
+   "id": "mfg_weapon_exp_1",
+   "item": "item_weapon_expcard_low",
+   "load": 1,
+   "seconds": 920,
+   "level": 1,
+   "kind": "weapon"
+  },
+  {
+   "id": "mfg_exp_2_2",
+   "item": "item_expcard_stage2_high",
+   "load": 30,
+   "seconds": 88000,
+   "level": 3,
+   "kind": "operator"
+  },
+  {
+   "id": "mfg_exp_1_3",
+   "item": "item_expcard_stage1_high",
+   "load": 12,
+   "seconds": 35200,
+   "level": 3,
+   "kind": "operator"
+  },
+  {
+   "id": "mfg_exp_2_1",
+   "item": "item_expcard_stage2_low",
+   "load": 5,
+   "seconds": 10500,
+   "level": 2,
+   "kind": "operator"
+  },
+  {
+   "id": "mfg_exp_1_2",
+   "item": "item_expcard_stage1_mid",
+   "load": 2,
+   "seconds": 4200,
+   "level": 2,
+   "kind": "operator"
+  },
+  {
+   "id": "mfg_exp_1_1",
+   "item": "item_expcard_stage1_low",
+   "load": 1,
+   "seconds": 920,
+   "level": 1,
+   "kind": "operator"
+  }
+ ],
+ "grow": [
+  {
+   "id": "growcabin_plant_mushroom_1_1",
+   "item": "item_plant_mushroom_1_1",
+   "seed": "item_plant_mushroom_seed_1_1",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 62500,
+   "level": 1,
+   "kind": "fungus"
+  },
+  {
+   "id": "growcabin_plant_mushroom_1_2",
+   "item": "item_plant_mushroom_1_2",
+   "seed": "item_plant_mushroom_seed_1_2",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 100000,
+   "level": 2,
+   "kind": "fungus"
+  },
+  {
+   "id": "growcabin_plant_mushroom_1_3",
+   "item": "item_plant_mushroom_1_3",
+   "seed": "item_plant_mushroom_seed_1_3",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 220000,
+   "level": 3,
+   "kind": "fungus"
+  },
+  {
+   "id": "growcabin_plant_mushroom_2_1",
+   "item": "item_plant_mushroom_2_1",
+   "seed": "item_plant_mushroom_seed_2_1",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 450000,
+   "level": 3,
+   "kind": "fungus"
+  },
+  {
+   "id": "growcabin_plant_mushroom_2_2",
+   "item": "item_plant_mushroom_2_2",
+   "seed": "item_plant_mushroom_seed_2_2",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 450000,
+   "level": 3,
+   "kind": "fungus"
+  },
+  {
+   "id": "growcabin_plant_mushroom_2_3",
+   "item": "item_plant_mushroom_2_3",
+   "seed": "item_plant_mushroom_seed_2_3",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 450000,
+   "level": 3,
+   "kind": "fungus"
+  },
+  {
+   "id": "growcabin_plant_crylplant_1_1",
+   "item": "item_plant_crylplant_1_1",
+   "seed": "item_plant_crylplant_seed_1_1",
+   "count": 3,
+   "seeds": 3,
+   "seconds": 62500,
+   "level": 1,
+   "kind": "plant"
+  },
+  {
+   "id": "growcabin_plant_crylplant_1_2",
+   "item": "item_plant_crylplant_1_2",
+   "seed": "item_plant_crylplant_seed_1_2",
+   "count": 3,
+   "seeds": 3,
+   "seconds": 100000,
+   "level": 2,
+   "kind": "plant"
+  },
+  {
+   "id": "growcabin_plant_crylplant_1_3",
+   "item": "item_plant_crylplant_1_3",
+   "seed": "item_plant_crylplant_seed_1_3",
+   "count": 3,
+   "seeds": 3,
+   "seconds": 220000,
+   "level": 3,
+   "kind": "plant"
+  },
+  {
+   "id": "growcabin_plant_crylplant_2_1",
+   "item": "item_plant_crylplant_2_1",
+   "seed": "item_plant_crylplant_seed_2_1",
+   "count": 3,
+   "seeds": 3,
+   "seconds": 450000,
+   "level": 3,
+   "kind": "plant"
+  },
+  {
+   "id": "growcabin_plant_crylplant_2_2",
+   "item": "item_plant_crylplant_2_2",
+   "seed": "item_plant_crylplant_seed_2_2",
+   "count": 3,
+   "seeds": 3,
+   "seconds": 450000,
+   "level": 3,
+   "kind": "plant"
+  },
+  {
+   "id": "growcabin_plant_crylplant_2_3",
+   "item": "item_plant_crylplant_2_3",
+   "seed": "item_plant_crylplant_seed_2_3",
+   "count": 3,
+   "seeds": 3,
+   "seconds": 450000,
+   "level": 3,
+   "kind": "plant"
+  },
+  {
+   "id": "growcabin_plant_spcstone_1_1",
+   "item": "item_plant_spcstone_1_1",
+   "seed": "item_plant_spcstone_seed_1_1",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 62500,
+   "level": 1,
+   "kind": "mineral"
+  },
+  {
+   "id": "growcabin_plant_spcstone_1_2",
+   "item": "item_plant_spcstone_1_2",
+   "seed": "item_plant_spcstone_seed_1_2",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 100000,
+   "level": 2,
+   "kind": "mineral"
+  },
+  {
+   "id": "growcabin_plant_spcstone_1_3",
+   "item": "item_plant_spcstone_1_3",
+   "seed": "item_plant_spcstone_seed_1_3",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 220000,
+   "level": 3,
+   "kind": "mineral"
+  },
+  {
+   "id": "growcabin_plant_spcstone_2_1",
+   "item": "item_plant_spcstone_2_1",
+   "seed": "item_plant_spcstone_seed_2_1",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 450000,
+   "level": 3,
+   "kind": "mineral"
+  },
+  {
+   "id": "growcabin_plant_spcstone_2_2",
+   "item": "item_plant_spcstone_2_2",
+   "seed": "item_plant_spcstone_seed_2_2",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 450000,
+   "level": 3,
+   "kind": "mineral"
+  },
+  {
+   "id": "growcabin_plant_spcstone_2_3",
+   "item": "item_plant_spcstone_2_3",
+   "seed": "item_plant_spcstone_seed_2_3",
+   "count": 1,
+   "seeds": 3,
+   "seconds": 450000,
+   "level": 3,
+   "kind": "mineral"
+  }
+ ],
+ "items": {
+  "item_expcard_stage1_high": {
+   "en": "Advanced Combat Record",
+   "zh-TW": "高級作戰紀錄",
+   "zh-CN": "高级作战记录",
+   "ja": "上級作戦記録",
+   "ko": "고급 작전 기록"
+  },
+  "item_expcard_stage1_low": {
+   "en": "Elementary Combat Record",
+   "zh-TW": "初級作戰紀錄",
+   "zh-CN": "初级作战记录",
+   "ja": "初級作戦記録",
+   "ko": "초급 작전 기록"
+  },
+  "item_expcard_stage1_mid": {
+   "en": "Intermediate Combat Record",
+   "zh-TW": "中級作戰紀錄",
+   "zh-CN": "中级作战记录",
+   "ja": "中級作戦記録",
+   "ko": "중급 작전 기록"
+  },
+  "item_expcard_stage2_high": {
+   "en": "Advanced Cognitive Carrier",
+   "zh-TW": "高級認知載體",
+   "zh-CN": "高级认知载体",
+   "ja": "上級認識媒体",
+   "ko": "고급 인지 매개체"
+  },
+  "item_expcard_stage2_low": {
+   "en": "Elementary Cognitive Carrier",
+   "zh-TW": "初級認知載體",
+   "zh-CN": "初级认知载体",
+   "ja": "初級認識媒体",
+   "ko": "초급 인지 매개체"
+  },
+  "item_gold": {
+   "en": "T-Creds",
+   "zh-TW": "折金票",
+   "zh-CN": "折金票",
+   "ja": "折金券",
+   "ko": "탈로시안 화폐"
+  },
+  "item_plant_crylplant_1_1": {
+   "en": "Kalkodendra",
+   "zh-TW": "晶化多齒葉",
+   "zh-CN": "晶化多齿叶",
+   "ja": "結晶鋭葉",
+   "ko": "칼코덴드라"
+  },
+  "item_plant_crylplant_1_2": {
+   "en": "Chrysodendra",
+   "zh-TW": "純晶多齒葉",
+   "zh-CN": "纯晶多齿叶",
+   "ja": "純晶鋭葉",
+   "ko": "크리소덴드라"
+  },
+  "item_plant_crylplant_1_3": {
+   "en": "Vitrodendra",
+   "zh-TW": "至晶多齒葉",
+   "zh-CN": "至晶多齿叶",
+   "ja": "至晶鋭葉",
+   "ko": "비트로덴드라"
+  },
+  "item_plant_crylplant_2_1": {
+   "en": "Blighted Jadeleaf",
+   "zh-TW": "受蝕玉化葉",
+   "zh-CN": "受蚀玉化叶",
+   "ja": "侵蝕玉化葉",
+   "ko": "침식된 옥 잎"
+  },
+  "item_plant_crylplant_2_2": {
+   "en": "False Aggela",
+   "zh-TW": "岩天使葉",
+   "zh-CN": "岩天使叶",
+   "ja": "岩アンゲロス葉",
+   "ko": "바위아겔로스 잎"
+  },
+  "item_plant_crylplant_2_3": {
+   "en": "Crimson Spearleaf",
+   "zh-TW": "紅矛葉",
+   "zh-CN": "红矛叶",
+   "ja": "赤槍葉",
+   "ko": "붉은 창 잎"
+  },
+  "item_plant_crylplant_seed_1_1": {
+   "en": "Kalkodendra Tuber",
+   "zh-TW": "晶化多齒葉根莖",
+   "zh-CN": "晶化多齿叶根茎",
+   "ja": "結晶鋭葉の茎",
+   "ko": "칼코덴드라 줄기"
+  },
+  "item_plant_crylplant_seed_1_2": {
+   "en": "Chrysodendra Tuber",
+   "zh-TW": "純晶多齒葉根莖",
+   "zh-CN": "纯晶多齿叶根茎",
+   "ja": "純晶鋭葉の茎",
+   "ko": "크리소덴드라 줄기"
+  },
+  "item_plant_crylplant_seed_1_3": {
+   "en": "Vitrodendra Tuber",
+   "zh-TW": "至晶多齒葉根莖",
+   "zh-CN": "至晶多齿叶根茎",
+   "ja": "至晶鋭葉の茎",
+   "ko": "비트로덴드라 줄기"
+  },
+  "item_plant_crylplant_seed_2_1": {
+   "en": "Blighted Jadeleaf Tuber",
+   "zh-TW": "受蝕玉化葉根莖",
+   "zh-CN": "受蚀玉化叶根茎",
+   "ja": "侵蝕玉化葉の茎",
+   "ko": "침식된 옥 잎 줄기"
+  },
+  "item_plant_crylplant_seed_2_2": {
+   "en": "False Aggela Tuber",
+   "zh-TW": "岩天使葉根莖",
+   "zh-CN": "岩天使叶根茎",
+   "ja": "岩アンゲロス葉の茎",
+   "ko": "바위아겔로스 잎 줄기"
+  },
+  "item_plant_crylplant_seed_2_3": {
+   "en": "Crimson Spearleaf Tuber",
+   "zh-TW": "紅矛葉根莖",
+   "zh-CN": "红矛叶根茎",
+   "ja": "赤槍葉の茎",
+   "ko": "붉은 창 잎 줄기"
+  },
+  "item_plant_mushroom_1_1": {
+   "en": "Pink Bolete",
+   "zh-TW": "輕紅柱狀菌",
+   "zh-CN": "轻红柱状菌",
+   "ja": "薄紅茸",
+   "ko": "연한 붉은 기둥 버섯"
+  },
+  "item_plant_mushroom_1_2": {
+   "en": "Red Bolete",
+   "zh-TW": "中紅柱狀菌",
+   "zh-CN": "中红柱状菌",
+   "ja": "紅色茸",
+   "ko": "보통 붉은 기둥 버섯"
+  },
+  "item_plant_mushroom_1_3": {
+   "en": "Ruby Bolete",
+   "zh-TW": "重紅柱狀菌",
+   "zh-CN": "重红柱状菌",
+   "ja": "深紅茸",
+   "ko": "진한 붉은 기둥 버섯"
+  },
+  "item_plant_mushroom_2_1": {
+   "en": "Bloodcap",
+   "zh-TW": "血菌",
+   "zh-CN": "血菌",
+   "ja": "血潮茸",
+   "ko": "피버섯"
+  },
+  "item_plant_mushroom_2_2": {
+   "en": "Cosmagaric",
+   "zh-TW": "星門菌",
+   "zh-CN": "星门菌",
+   "ja": "星門茸",
+   "ko": "스타게이트 버섯"
+  },
+  "item_plant_mushroom_2_3": {
+   "en": "Talos Cap",
+   "zh-TW": "塔羅斯菌",
+   "zh-CN": "塔罗斯菌",
+   "ja": "タロス茸",
+   "ko": "탈로스 버섯"
+  },
+  "item_plant_mushroom_seed_1_1": {
+   "en": "Pink Bolete Mycelia",
+   "zh-TW": "輕紅柱狀菌塊",
+   "zh-CN": "轻红柱状菌块",
+   "ja": "薄紅菌床",
+   "ko": "연한 붉은 기둥 버섯 조각"
+  },
+  "item_plant_mushroom_seed_1_2": {
+   "en": "Red Bolete Mycelia",
+   "zh-TW": "中紅柱狀菌塊",
+   "zh-CN": "中红柱状菌块",
+   "ja": "紅色菌床",
+   "ko": "보통 붉은 기둥 버섯 조각"
+  },
+  "item_plant_mushroom_seed_1_3": {
+   "en": "Ruby Bolete Mycelia",
+   "zh-TW": "重紅柱狀菌塊",
+   "zh-CN": "重红柱状菌块",
+   "ja": "深紅菌床",
+   "ko": "진한 붉은 기둥 버섯 조각"
+  },
+  "item_plant_mushroom_seed_2_1": {
+   "en": "Bloodcap Mycelia",
+   "zh-TW": "血菌塊",
+   "zh-CN": "血菌块",
+   "ja": "血潮菌床",
+   "ko": "피버섯 조각"
+  },
+  "item_plant_mushroom_seed_2_2": {
+   "en": "Cosmagaric Mycelia",
+   "zh-TW": "星門菌塊",
+   "zh-CN": "星门菌块",
+   "ja": "星門菌床",
+   "ko": "스타게이트 버섯 조각"
+  },
+  "item_plant_mushroom_seed_2_3": {
+   "en": "Talos Cap Mycelia",
+   "zh-TW": "塔羅斯菌塊",
+   "zh-CN": "塔罗斯菌块",
+   "ja": "タロス菌床",
+   "ko": "탈로스 버섯 조각"
+  },
+  "item_plant_spcstone_1_1": {
+   "en": "Kalkonyx",
+   "zh-TW": "輕黯石",
+   "zh-CN": "轻黯石",
+   "ja": "軽闇石",
+   "ko": "연한 흑암석"
+  },
+  "item_plant_spcstone_1_2": {
+   "en": "Auronyx",
+   "zh-TW": "中黯石",
+   "zh-CN": "中黯石",
+   "ja": "中闇石",
+   "ko": "일반 흑암석"
+  },
+  "item_plant_spcstone_1_3": {
+   "en": "Umbronyx",
+   "zh-TW": "重黯石",
+   "zh-CN": "重黯石",
+   "ja": "重闇石",
+   "ko": "진한 흑암석"
+  },
+  "item_plant_spcstone_2_1": {
+   "en": "Igneosite",
+   "zh-TW": "燎石",
+   "zh-CN": "燎石",
+   "ja": "燎石",
+   "ko": "화염석"
+  },
+  "item_plant_spcstone_2_2": {
+   "en": "Wulingstone",
+   "zh-TW": "武陵石",
+   "zh-CN": "武陵石",
+   "ja": "武陵石",
+   "ko": "무릉석"
+  },
+  "item_plant_spcstone_2_3": {
+   "en": "Protocolith",
+   "zh-TW": "協議紋石",
+   "zh-CN": "协议纹石",
+   "ja": "協約紋石",
+   "ko": "프로토콜 문양석"
+  },
+  "item_plant_spcstone_seed_1_1": {
+   "en": "Kalkonyx Seed",
+   "zh-TW": "輕黯石子簇",
+   "zh-CN": "轻黯石子簇",
+   "ja": "純軽闇石塊",
+   "ko": "연한 흑암석 덩이"
+  },
+  "item_plant_spcstone_seed_1_2": {
+   "en": "Auronyx Seed",
+   "zh-TW": "中黯石子簇",
+   "zh-CN": "中黯石子簇",
+   "ja": "純中闇石塊",
+   "ko": "일반 흑암석 덩이"
+  },
+  "item_plant_spcstone_seed_1_3": {
+   "en": "Umbronyx Seed",
+   "zh-TW": "重黯石子簇",
+   "zh-CN": "重黯石子簇",
+   "ja": "純重闇石塊",
+   "ko": "진한 흑암석 덩이"
+  },
+  "item_plant_spcstone_seed_2_1": {
+   "en": "Igneosite Seed",
+   "zh-TW": "燎石子簇",
+   "zh-CN": "燎石子簇",
+   "ja": "純燎石塊",
+   "ko": "화염석 덩이"
+  },
+  "item_plant_spcstone_seed_2_2": {
+   "en": "Wulingstone Seed",
+   "zh-TW": "武陵石子簇",
+   "zh-CN": "武陵石子簇",
+   "ja": "純武陵石塊",
+   "ko": "무릉석 덩이"
+  },
+  "item_plant_spcstone_seed_2_3": {
+   "en": "Protocolith Seed",
+   "zh-TW": "協議紋石子簇",
+   "zh-CN": "协议纹石子簇",
+   "ja": "協約紋石塊",
+   "ko": "프로토콜 문양석 덩이"
+  },
+  "item_spaceship_cmpt_1": {
+   "en": "Aerospace Material I",
+   "zh-TW": "基礎航太建材",
+   "zh-CN": "基础航天建材",
+   "ja": "基礎宇宙建材",
+   "ko": "기초 우주 건축 재료"
+  },
+  "item_spaceship_cmpt_2": {
+   "en": "Aerospace Material II",
+   "zh-TW": "高級航太建材",
+   "zh-CN": "高级航天建材",
+   "ja": "高級宇宙建材",
+   "ko": "고급 우주 건축 재료"
+  },
+  "item_spaceship_key_1": {
+   "en": "Algorithm Expansion Chip",
+   "zh-TW": "擴容演算晶片",
+   "zh-CN": "扩容演算芯片",
+   "ja": "拡張演算チップ",
+   "ko": "확장 연산 칩"
+  },
+  "item_weapon_expcard_high": {
+   "en": "Arms INSP Set",
+   "zh-TW": "武器檢查套組",
+   "zh-CN": "武器检查套组",
+   "ja": "武器検査ボックス",
+   "ko": "무기 점검 세트"
+  },
+  "item_weapon_expcard_low": {
+   "en": "Arms Inspector",
+   "zh-TW": "武器檢查單元",
+   "zh-CN": "武器检查单元",
+   "ja": "武器検査ユニット",
+   "ko": "무기 점검 유닛"
+  },
+  "item_weapon_expcard_mid": {
+   "en": "Arms INSP Kit",
+   "zh-TW": "武器檢查裝置",
+   "zh-CN": "武器检查装置",
+   "ja": "武器検査セット",
+   "ko": "무기 점검 장치"
+  }
+ },
+ "terms": {
+  "MFG Load": {
+   "en": "MFG Load",
+   "zh-TW": "生產載荷",
+   "zh-CN": "生产载荷",
+   "ja": "製造容量",
+   "ko": "생산 용량"
+  },
+  "MFG Plan": {
+   "en": "MFG Plan",
+   "zh-TW": "製造方案",
+   "zh-CN": "制造方案",
+   "ja": "製造計画",
+   "ko": "제작 계획"
+  },
+  "Growth Plan": {
+   "en": "Growth Plan",
+   "zh-TW": "培養方案",
+   "zh-CN": "培养方案",
+   "ja": "培養計画",
+   "ko": "육성 계획"
+  },
+  "Clue Exchange": {
+   "en": "Clue Exchange",
+   "zh-TW": "情報交流",
+   "zh-CN": "情报交流",
+   "ja": "情報共有",
+   "ko": "정보 교류"
+  },
+  "Operator EXP": {
+   "en": "Operator EXP",
+   "zh-TW": "幹員經驗材料",
+   "zh-CN": "干员经验素材",
+   "ja": "経験値素材",
+   "ko": "오퍼레이터 경험치 재료"
+  },
+  "Weapon EXP": {
+   "en": "Weapon EXP",
+   "zh-TW": "武器經驗材料",
+   "zh-CN": "武器经验素材",
+   "ja": "武器強化素材",
+   "ko": "무기 경험치 재료"
+  },
+  "kinds": {
+   "fungus": {
+    "en": "Fungi",
+    "zh-TW": "菌類",
+    "zh-CN": "菌类",
+    "ja": "菌類",
+    "ko": "버섯"
+   },
+   "plant": {
+    "en": "Vitros",
+    "zh-TW": "晶植",
+    "zh-CN": "晶植",
+    "ja": "晶植",
+    "ko": "결정화 식물"
+   },
+   "mineral": {
+    "en": "Ore",
+    "zh-TW": "礦物",
+    "zh-CN": "矿物",
+    "ja": "鉱物",
+    "ko": "광물"
+   }
+  },
+  "rooms": {
+   "control": {
+    "en": "Control Nexus",
+    "zh-TW": "總控中樞",
+    "zh-CN": "总控中枢",
+    "ja": "指揮中枢",
+    "ko": "핵심 제어 중추"
+   },
+   "reception": {
+    "en": "Reception Room",
+    "zh-TW": "會客室",
+    "zh-CN": "会客室",
+    "ja": "応接室",
+    "ko": "응접실"
+   },
+   "manufacturing": {
+    "en": "MFG Cabin",
+    "zh-TW": "製造艙",
+    "zh-CN": "制造舱",
+    "ja": "製造室",
+    "ko": "제조실"
+   },
+   "growth": {
+    "en": "Growth Chamber",
+    "zh-TW": "培養艙",
+    "zh-CN": "培养舱",
+    "ja": "培養室",
+    "ko": "재배실"
+   }
+  }
+ }
+}

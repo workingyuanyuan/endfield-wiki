@@ -1,0 +1,941 @@
+{
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+ "levels": [
+  {
+   "level": 1,
+   "trust": 0,
+   "name": {
+    "en": "Friendly",
+    "zh-TW": "友好",
+    "zh-CN": "友好",
+    "ja": "友好",
+    "ko": "친밀함"
+   }
+  },
+  {
+   "level": 2,
+   "trust": 300,
+   "name": {
+    "en": "Close",
+    "zh-TW": "親近",
+    "zh-CN": "亲近",
+    "ja": "親密",
+    "ko": "친근함"
+   }
+  },
+  {
+   "level": 3,
+   "trust": 1500,
+   "name": {
+    "en": "Trusting",
+    "zh-TW": "信任",
+    "zh-CN": "信任",
+    "ja": "信頼",
+    "ko": "신뢰함"
+   }
+  }
+ ],
+ "maxTrust": 1500,
+ "attribute": [
+  {
+   "elite": 1,
+   "trust": 60
+  },
+  {
+   "elite": 2,
+   "trust": 150
+  },
+  {
+   "elite": 3,
+   "trust": 300
+  },
+  {
+   "elite": 4,
+   "trust": 300
+  }
+ ],
+ "gift": {
+  "point": 20,
+  "other": 2.0,
+  "tiers": [
+   {
+    "upTo": 60,
+    "ratio": 1.0
+   },
+   {
+    "upTo": 90,
+    "ratio": 0.5
+   },
+   {
+    "upTo": 105,
+    "ratio": 0.25
+   }
+  ]
+ },
+ "innkeeping": [
+  1,
+  3,
+  3,
+  5,
+  5,
+  8
+ ],
+ "gifts": [
+  {
+   "id": "item_gift_tundra_3",
+   "name": {
+    "en": "Surfing Festival Ticket",
+    "zh-TW": "衝浪大賽門票",
+    "zh-CN": "冲浪大赛门票",
+    "ja": "サーフィン大会のチケット",
+    "ko": "서핑대회 입장권"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_exercise",
+    "tag_hobby_art"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "id": "item_gift_tundra_4",
+   "name": {
+    "en": "Breeze of Kjersch",
+    "zh-TW": "耶爾什微風",
+    "zh-CN": "耶尔什微风",
+    "ja": "イェルシェのそよ風",
+    "ko": "옐시의 산들바람"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_creativity",
+    "tag_hobby_fashion"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "id": "item_gift_tundra_5",
+   "name": {
+    "en": "Tidestone Specimen",
+    "zh-TW": "浪潮海石",
+    "zh-CN": "浪潮海石",
+    "ja": "潮汐晶石",
+    "ko": "물결석"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_nature",
+    "tag_hobby_culture"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "id": "item_gift_tundra_7",
+   "name": {
+    "en": "Frontiers Watch",
+    "zh-TW": "《前沿瞭望》",
+    "zh-CN": "《前沿瞭望》",
+    "ja": "『Frontiers』",
+    "ko": "<전선의 조망>"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_tech",
+    "tag_hobby_charity"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "id": "item_gift_tundra_1",
+   "name": {
+    "en": "Aurylene Camera",
+    "zh-TW": "醚質相機",
+    "zh-CN": "醚质相机",
+    "ja": "オーリレンカメラ",
+    "ko": "오리렌 카메라"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_tech",
+    "tag_hobby_nature"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "id": "item_gift_tundra_2",
+   "name": {
+    "en": "Cosmic Gate Puzzle",
+    "zh-TW": "星門鎖",
+    "zh-CN": "星门锁",
+    "ja": "星門パズル",
+    "ko": "스타게이트 자물쇠"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_knowledge",
+    "tag_hobby_culture"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "id": "item_gift_tundra_6",
+   "name": {
+    "en": "Simonch Shawl",
+    "zh-TW": "塞夢珂披巾",
+    "zh-CN": "塞梦珂披巾",
+    "ja": "シモンクのショール",
+    "ko": "사이몬크 머플러"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_art",
+    "tag_hobby_life"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "id": "item_gift_jinlong_1",
+   "name": {
+    "en": "Eureka Teabox",
+    "zh-TW": "岳研茶盒",
+    "zh-CN": "岳研茶盒",
+    "ja": "岳研茶詰合せ",
+    "ko": "악연 찻잎 세트"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_culture"
+   ],
+   "preference": "tag_giftperfer_wuling_1"
+  },
+  {
+   "id": "item_gift_jinlong_2",
+   "name": {
+    "en": "Yinglung Dumbbells",
+    "zh-TW": "應龍啞鈴",
+    "zh-CN": "应龙哑铃",
+    "ja": "応龍ダンベル",
+    "ko": "응룡의 아령"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_exercise",
+    "tag_hobby_nature"
+   ],
+   "preference": "tag_giftperfer_wuling_1"
+  },
+  {
+   "id": "item_gift_jinlong_3",
+   "name": {
+    "en": "Woven Aggelos",
+    "zh-TW": "草編天使",
+    "zh-CN": "草编天使",
+    "ja": "草で編んだアンゲロス",
+    "ko": "짚으로 엮은 아겔로스"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_creativity",
+    "tag_hobby_knowledge"
+   ],
+   "preference": "tag_giftperfer_wuling_2"
+  },
+  {
+   "id": "item_gift_jinlong_4",
+   "name": {
+    "en": "Scrimshaw of the Pack",
+    "zh-TW": "狼群骨雕",
+    "zh-CN": "狼群骨雕",
+    "ja": "骨の彫刻",
+    "ko": "울프팀의 뼈 조각상"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_exercise",
+    "tag_hobby_life"
+   ],
+   "preference": "tag_giftperfer_wuling_2"
+  },
+  {
+   "id": "item_gift_jinlong_5",
+   "name": {
+    "en": "Chubby Lung: Fangxing Memorabilia",
+    "zh-TW": "龍泡泡·方興紀念",
+    "zh-CN": "龙泡泡·方兴纪念",
+    "ja": "龍泡泡・方興記念",
+    "ko": "드래곤 버블 · 방흥 에디션"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_culture",
+    "tag_hobby_charity"
+   ],
+   "preference": "tag_giftperfer_wuling_3"
+  },
+  {
+   "id": "item_gift_jinlong_6",
+   "name": {
+    "en": "Fin-n-Chips",
+    "zh-TW": "炸鱗薯條",
+    "zh-CN": "炸鳞薯条",
+    "ja": "鱗獣アンドチップス",
+    "ko": "린수 앤 칩스"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_culture"
+   ],
+   "preference": "tag_giftperfer_wuling_4"
+  },
+  {
+   "id": "item_gift_jinlong_7",
+   "name": {
+    "en": "Bizarro Cupcake",
+    "zh-TW": "怪味杯子蛋糕",
+    "zh-CN": "怪味纸杯蛋糕",
+    "ja": "複雑な味のカップケーキ",
+    "ko": "기묘한 컵케이크"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_creativity",
+    "tag_hobby_fashion"
+   ],
+   "preference": "tag_giftperfer_wuling_4"
+  },
+  {
+   "id": "item_gift_jinlong_8",
+   "name": {
+    "en": "Fowlbeast Paper Kite",
+    "zh-TW": "羽獸剪紙風箏",
+    "zh-CN": "羽兽剪纸风筝",
+    "ja": "羽獣の切り紙凧",
+    "ko": "파울비스트 종이 연"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_charity",
+    "tag_hobby_nature"
+   ],
+   "preference": "tag_giftperfer_wuling_5"
+  },
+  {
+   "id": "item_gift_jinlong_9",
+   "name": {
+    "en": "Der Schwingende Gentleman Classical Album",
+    "zh-TW": "《搖擺紳士古典特輯》",
+    "zh-CN": "《摇摆绅士古典特辑》",
+    "ja": "『スウィングジェントルのクラシックアルバム』",
+    "ko": "<스윙 젠틀맨 고전 특집>"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_art",
+    "tag_hobby_culture"
+   ],
+   "preference": "tag_giftperfer_wuling_5"
+  },
+  {
+   "id": "item_gift_jinlong_10",
+   "name": {
+    "en": "Myrkwood Berry Preserve",
+    "zh-TW": "黑森林漿果醬",
+    "zh-CN": "黑森林浆果酱",
+    "ja": "「黒き森」のベリージャム",
+    "ko": "검은 숲의 베리잼"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_nature"
+   ],
+   "preference": "tag_giftperfer_wuling_6"
+  },
+  {
+   "id": "item_gift_jinlong_11",
+   "name": {
+    "en": "Miracle Cake",
+    "zh-TW": "奇蹟蛋糕",
+    "zh-CN": "奇迹蛋糕",
+    "ja": "ミラクルケーキ",
+    "ko": "기적의 케이크"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_charity",
+    "tag_hobby_art"
+   ],
+   "preference": "tag_giftperfer_wuling_6"
+  },
+  {
+   "id": "item_gift_jinlong_12",
+   "name": {
+    "en": "Yuanyuan Manor Jigsaw",
+    "zh-TW": "緣緣莊拼圖",
+    "zh-CN": "缘缘庄拼图",
+    "ja": "縁縁荘のパズル",
+    "ko": "인연 마을 퍼즐"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_fashion",
+    "tag_hobby_knowledge"
+   ],
+   "preference": "tag_giftperfer_wuling_7"
+  },
+  {
+   "id": "item_gift_jinlong_13",
+   "name": {
+    "en": "Wooden Sword",
+    "zh-TW": "木雕劍",
+    "zh-CN": "木雕剑",
+    "ja": "木彫りの剣",
+    "ko": "장식용 목검"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_nature"
+   ],
+   "preference": "tag_giftperfer_wuling_7"
+  },
+  {
+   "id": "item_gift_jinlong_14",
+   "name": {
+    "en": "WOW-FFLE: Fusion Event",
+    "zh-TW": "風味蜜餅·聯名款",
+    "zh-CN": "风味蜜饼·联名款",
+    "ja": "はちみつワッフル・コラボ限定味",
+    "ko": "벌꿀 와플 · 콜라보 한정판"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_creativity",
+    "tag_hobby_life"
+   ],
+   "preference": "tag_giftperfer_wuling_8"
+  },
+  {
+   "id": "item_gift_jinlong_15",
+   "name": {
+    "en": "The Unicity",
+    "zh-TW": "《團結號》",
+    "zh-CN": "《团结号》",
+    "ja": "『ユニシティ号』",
+    "ko": "<유니티>"
+   },
+   "rarity": 5,
+   "hobbies": [
+    "tag_hobby_exercise",
+    "tag_hobby_tech"
+   ],
+   "preference": "tag_giftperfer_wuling_8"
+  }
+ ],
+ "operators": [
+  {
+   "slug": "akekuri",
+   "hobbies": [
+    "tag_hobby_charity",
+    "tag_hobby_exercise"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "slug": "alesh",
+   "hobbies": [
+    "tag_hobby_culture",
+    "tag_hobby_exercise"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "slug": "antal",
+   "hobbies": [
+    "tag_hobby_knowledge",
+    "tag_hobby_creativity"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "slug": "arcane",
+   "hobbies": [
+    "tag_hobby_nature",
+    "tag_hobby_charity"
+   ],
+   "preference": "tag_giftperfer_wuling_5"
+  },
+  {
+   "slug": "arclight",
+   "hobbies": [
+    "tag_hobby_nature",
+    "tag_hobby_exercise"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "slug": "ardelia",
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_nature"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "slug": "argent-flow",
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_nature"
+   ],
+   "preference": "tag_giftperfer_wuling_7"
+  },
+  {
+   "slug": "avywenna",
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_fashion"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "slug": "camille",
+   "hobbies": [
+    "tag_hobby_creativity",
+    "tag_hobby_tech"
+   ],
+   "preference": "tag_giftperfer_wuling_4"
+  },
+  {
+   "slug": "catcher",
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_exercise"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "slug": "chen-qianyu",
+   "hobbies": [
+    "tag_hobby_culture",
+    "tag_hobby_charity"
+   ],
+   "preference": "tag_giftperfer_wuling_1"
+  },
+  {
+   "slug": "da-pan",
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_charity"
+   ],
+   "preference": "tag_giftperfer_wuling_1"
+  },
+  {
+   "slug": "ember",
+   "hobbies": [
+    "tag_hobby_exercise",
+    "tag_hobby_tech"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "slug": "estella",
+   "hobbies": [
+    "tag_hobby_art",
+    "tag_hobby_knowledge"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "slug": "fluorite",
+   "hobbies": [
+    "tag_hobby_nature",
+    "tag_hobby_creativity"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "slug": "gilberta",
+   "hobbies": [
+    "tag_hobby_fashion",
+    "tag_hobby_culture"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "slug": "kay",
+   "hobbies": [
+    "tag_hobby_nature",
+    "tag_hobby_life"
+   ],
+   "preference": "tag_giftperfer_wuling_8"
+  },
+  {
+   "slug": "laevatain",
+   "hobbies": [
+    "tag_hobby_creativity",
+    "tag_hobby_life"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "slug": "last-rite",
+   "hobbies": [
+    "tag_hobby_knowledge",
+    "tag_hobby_charity"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "slug": "lifeng",
+   "hobbies": [
+    "tag_hobby_exercise",
+    "tag_hobby_nature"
+   ],
+   "preference": "tag_giftperfer_wuling_1"
+  },
+  {
+   "slug": "liino",
+   "hobbies": [
+    "tag_hobby_creativity",
+    "tag_hobby_art"
+   ],
+   "preference": "tag_giftperfer_wuling_5"
+  },
+  {
+   "slug": "mi-fu",
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_exercise"
+   ],
+   "preference": "tag_giftperfer_wuling_4"
+  },
+  {
+   "slug": "perlica",
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_creativity"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "slug": "pogranichnik",
+   "hobbies": [
+    "tag_hobby_culture",
+    "tag_hobby_knowledge"
+   ],
+   "preference": "tag_giftperfer_wuling_1"
+  },
+  {
+   "slug": "purrchena",
+   "hobbies": [
+    "tag_hobby_art",
+    "tag_hobby_charity"
+   ],
+   "preference": "tag_giftperfer_wuling_6"
+  },
+  {
+   "slug": "rossi",
+   "hobbies": [
+    "tag_hobby_nature",
+    "tag_hobby_exercise"
+   ],
+   "preference": "tag_giftperfer_wuling_2"
+  },
+  {
+   "slug": "si",
+   "hobbies": [
+    "tag_hobby_tech",
+    "tag_hobby_fashion"
+   ],
+   "preference": "tag_giftperfer_wuling_7"
+  },
+  {
+   "slug": "snowshine",
+   "hobbies": [
+    "tag_hobby_exercise",
+    "tag_hobby_charity"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "slug": "tangtang",
+   "hobbies": [
+    "tag_hobby_nature",
+    "tag_hobby_creativity"
+   ],
+   "preference": "tag_giftperfer_wuling_2"
+  },
+  {
+   "slug": "typhoeus",
+   "hobbies": [
+    "tag_hobby_life",
+    "tag_hobby_nature"
+   ],
+   "preference": "tag_giftperfer_wuling_6"
+  },
+  {
+   "slug": "wulfgard",
+   "hobbies": [
+    "tag_hobby_nature",
+    "tag_hobby_creativity"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "slug": "xaihi",
+   "hobbies": [
+    "tag_hobby_tech",
+    "tag_hobby_knowledge"
+   ],
+   "preference": "tag_giftperfer_tundra_2"
+  },
+  {
+   "slug": "yvonne",
+   "hobbies": [
+    "tag_hobby_fashion",
+    "tag_hobby_tech"
+   ],
+   "preference": "tag_giftperfer_tundra_1"
+  },
+  {
+   "slug": "zhuang-fangyi",
+   "hobbies": [
+    "tag_hobby_charity",
+    "tag_hobby_culture"
+   ],
+   "preference": "tag_giftperfer_wuling_3"
+  }
+ ],
+ "groups": {
+  "tag_group_hobby": {
+   "en": "Hobbies",
+   "zh-TW": "愛好",
+   "zh-CN": "爱好",
+   "ja": "趣味",
+   "ko": "취미"
+  },
+  "tag_group_giftperfer": {
+   "en": "Preferences",
+   "zh-TW": "偏好",
+   "zh-CN": "偏好",
+   "ja": "好きなもの",
+   "ko": "선호"
+  }
+ },
+ "tags": {
+  "tag_giftperfer_tundra_1": {
+   "en": "Valley Protocol's Choice",
+   "zh-TW": "谷地·協議嚴選",
+   "zh-CN": "谷地·协议严选",
+   "ja": "谷地・協約厳選",
+   "ko": "협곡 · 프로토콜 엄선"
+  },
+  "tag_giftperfer_tundra_2": {
+   "en": "Valley Industry's Choice",
+   "zh-TW": "谷地·工業嚴選",
+   "zh-CN": "谷地·工业严选",
+   "ja": "谷地・工業厳選",
+   "ko": "협곡 · 공업 엄선"
+  },
+  "tag_giftperfer_wuling_1": {
+   "en": "Wuling Runners' Choice",
+   "zh-TW": "武陵·跑者嚴選",
+   "zh-CN": "武陵·跑者严选",
+   "ja": "武陵・ランナー厳選",
+   "ko": "무릉 · 러너 엄선"
+  },
+  "tag_giftperfer_wuling_2": {
+   "en": "Wuling Merchants' Choice",
+   "zh-TW": "武陵·遊商嚴選",
+   "zh-CN": "武陵·游商严选",
+   "ja": "武陵・行商人厳選",
+   "ko": "무릉 · 유랑 상인 엄선"
+  },
+  "tag_giftperfer_wuling_3": {
+   "en": "Wuling Tianshi Bureau's Choice",
+   "zh-TW": "武陵·天師府嚴選",
+   "zh-CN": "武陵·天师府严选",
+   "ja": "武陵・天師府厳選",
+   "ko": "무릉 · 천사부 엄선"
+  },
+  "tag_giftperfer_wuling_4": {
+   "en": "Wuling Swordmancers' Choice",
+   "zh-TW": "武陵·選劍局嚴選",
+   "zh-CN": "武陵·选剑局严选",
+   "ja": "武陵・選剣局厳選",
+   "ko": "무릉 · 선검국 엄선"
+  },
+  "tag_giftperfer_wuling_5": {
+   "en": "Wuling Explorer's Choice",
+   "zh-TW": "武陵·探索者嚴選",
+   "zh-CN": "武陵·探索者严选",
+   "ja": "武陵・探索者厳選",
+   "ko": "무릉 · 탐험가 엄선"
+  },
+  "tag_giftperfer_wuling_6": {
+   "en": "Wuling Traveler's Choice",
+   "zh-TW": "武陵·差旅嚴選",
+   "zh-CN": "武陵·差旅严选",
+   "ja": "武陵・出張旅行厳選",
+   "ko": "무릉 · 출장 엄선"
+  },
+  "tag_giftperfer_wuling_7": {
+   "en": "Wuling Crafter's Choice",
+   "zh-TW": "武陵·匠造嚴選",
+   "zh-CN": "武陵·匠造严选",
+   "ja": "武陵・職人厳選",
+   "ko": "무릉 · 장인 엄선"
+  },
+  "tag_giftperfer_wuling_8": {
+   "en": "Wuling Sightseeker's Choice",
+   "zh-TW": "武陵·風物嚴選",
+   "zh-CN": "武陵·风物严选",
+   "ja": "武陵・風物厳選",
+   "ko": "무릉 · 풍물 엄선"
+  },
+  "tag_hobby_art": {
+   "en": "Fine Arts",
+   "zh-TW": "藝術",
+   "zh-CN": "艺术",
+   "ja": "芸術",
+   "ko": "예술"
+  },
+  "tag_hobby_charity": {
+   "en": "Charity",
+   "zh-TW": "公益",
+   "zh-CN": "公益",
+   "ja": "社会貢献",
+   "ko": "공익"
+  },
+  "tag_hobby_creativity": {
+   "en": "Creative",
+   "zh-TW": "創意",
+   "zh-CN": "创意",
+   "ja": "創造性",
+   "ko": "창의"
+  },
+  "tag_hobby_culture": {
+   "en": "Culture",
+   "zh-TW": "文化",
+   "zh-CN": "文化",
+   "ja": "文化",
+   "ko": "문화"
+  },
+  "tag_hobby_exercise": {
+   "en": "Sports",
+   "zh-TW": "運動",
+   "zh-CN": "运动",
+   "ja": "運動",
+   "ko": "운동"
+  },
+  "tag_hobby_fashion": {
+   "en": "Fashion",
+   "zh-TW": "時尚",
+   "zh-CN": "时尚",
+   "ja": "ファッション",
+   "ko": "패션"
+  },
+  "tag_hobby_knowledge": {
+   "en": "Mind Honing",
+   "zh-TW": "益智",
+   "zh-CN": "益智",
+   "ja": "頭脳",
+   "ko": "지능 훈련"
+  },
+  "tag_hobby_life": {
+   "en": "Lifestyle",
+   "zh-TW": "生活",
+   "zh-CN": "生活",
+   "ja": "生活",
+   "ko": "생활"
+  },
+  "tag_hobby_nature": {
+   "en": "Nature",
+   "zh-TW": "自然",
+   "zh-CN": "自然",
+   "ja": "自然",
+   "ko": "자연"
+  },
+  "tag_hobby_tech": {
+   "en": "Technology",
+   "zh-TW": "科技",
+   "zh-CN": "科技",
+   "ja": "科学技術",
+   "ko": "과학기술"
+  }
+ },
+ "terms": {
+  "Trust": {
+   "en": "Trust",
+   "zh-TW": "信賴值",
+   "zh-CN": "信赖度",
+   "ja": "信頼度",
+   "ko": "신뢰도"
+  },
+  "Attribute Increase": {
+   "en": "Attribute Increase",
+   "zh-TW": "能力值提升",
+   "zh-CN": "能力值提升",
+   "ja": "ステータス強化",
+   "ko": "능력치 증가"
+  },
+  "Ability Matrix": {
+   "en": "Ability Matrix",
+   "zh-TW": "天賦陣列",
+   "zh-CN": "天赋阵列",
+   "ja": "素質・配属スキル",
+   "ko": "재능 배열"
+  },
+  "Stock Redistribution": {
+   "en": "Stock Redistribution",
+   "zh-TW": "物資調度",
+   "zh-CN": "物资调度",
+   "ja": "商品取引",
+   "ko": "물자 관리"
+  },
+  "Gift": {
+   "en": "Gift",
+   "zh-TW": "禮物",
+   "zh-CN": "礼物",
+   "ja": "プレゼント",
+   "ko": "선물"
+  },
+  "Operator Gifts": {
+   "en": "Operator Gifts",
+   "zh-TW": "幹員禮物",
+   "zh-CN": "干员礼物",
+   "ja": "プレゼント",
+   "ko": "오퍼레이터 선물"
+  },
+  "Control Nexus": {
+   "en": "Control Nexus",
+   "zh-TW": "總控中樞",
+   "zh-CN": "总控中枢",
+   "ja": "指揮中枢",
+   "ko": "핵심 제어 중추"
+  },
+  "Innkeeping": {
+   "en": "Innkeeping",
+   "zh-TW": "客棧經營",
+   "zh-CN": "客栈经营",
+   "ja": "宿屋営業",
+   "ko": "객잔 운영"
+  },
+  "Popular": {
+   "en": "Popular",
+   "zh-TW": "流行品",
+   "zh-CN": "流行品",
+   "ja": "トレンド",
+   "ko": "유행품"
+  },
+  "Dijiang": {
+   "en": "Dijiang",
+   "zh-TW": "帝江號",
+   "zh-CN": "帝江号",
+   "ja": "帝江号",
+   "ko": "제강호"
+  }
+ }
+}

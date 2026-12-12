@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "명일방주: 엔드필드 플레이어 공략: Bilibili, NGA 공략 47건이 오퍼레이터 33명과 주제 2개에 준 조언."
+description: "명일방주: 엔드필드 플레이어 공략: Bilibili, NGA 공략 51건이 오퍼레이터 33명과 주제 3개에 준 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "1.0 버전, 1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 중국 서버; 让你爱上学习, 叫我棉被, 终末协约攻略组, bluemushoom, 流曳, 爱画画的暮雨, 春风满马, 大毛猴猴, Butterfly_Core의 공략 47건(Bilibili, NGA, 2026-01-20~2026-11-28 게시, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09 확인)"
-lastVerified: 2026-12-09
+appliesTo: "1.0 버전, 1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 중국 서버; 让你爱上学习, 叫我棉被, 终末协约攻略组, bluemushoom, 流曳, 爱画画的暮雨, 春风满马, 大毛猴猴, Butterfly_Core, YZ-月咒의 공략 51건(Bilibili, NGA, 2026-01-20~2026-12-09 게시, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10 확인)"
+lastVerified: 2026-12-10
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-07-16)"
@@ -130,6 +130,16 @@ sources:
     url: https://www.youtube.com/watch?v=uflwb0IkPq4
   - title: "【终末地】武陵滑索+拉矿+基建 1期视频全解决！滑索毕业作业+基建蓝图 一条龙全图收菜！ (Bilibili, 叫我棉被, 终末协约攻略组, 2026-02-06)"
     url: https://www.bilibili.com/video/BV1eBFkz4EJ5/
+  - title: "【终末地】暴君武装影拓丰碑原理攻略，如何用魂游思维解决问题 (Bilibili, 大毛猴猴, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1uv1CzMEp8/
+  - title: "影拓丰碑暴君武装满级镀层攻略：三位一体 (Bilibili, 让你爱上学习, 2026-12-03)"
+    url: https://www.bilibili.com/video/BV1tLkyzFEqR/
+  - title: "影拓豐碑暴君武裝滿級鍍層攻略：三位一體 (YouTube, 让你爱上学习, 2026-12-04)"
+    url: https://www.youtube.com/watch?v=97dIiWvtoQ4
+  - title: "【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说 (Bilibili, 大毛猴猴, 2026-12-03)"
+    url: https://www.bilibili.com/video/BV1QTkyzeEN3/
+  - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略 (Bilibili, YZ-月咒, 2026-12-09)"
+    url: https://www.bilibili.com/video/BV19VCezCEDc/
 ---
 
 ## 오퍼레이터
@@ -172,6 +182,7 @@ sources:
 
 - [초보자 공략](/ko/community/beginner/)
 - [통합 공업 공략](/ko/community/aic/)
+- [보스전 공략](/ko/community/bosses/)
 
 ## 출처
 
@@ -224,3 +235,7 @@ sources:
 | 叫我棉被, 终末协约攻略组 | [【终末地】0基础入坑攻略！第一期：全面了解终末地 卡池氪金+战斗系统+养成系统](https://www.bilibili.com/video/BV1WbkjBdEdB/)([YouTube](https://www.youtube.com/watch?v=0vLYtvmjL5E)) | 2026-01-20 | 중국 서버 | 1.0 버전 | [초보자 공략](/ko/community/beginner/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】0基础入坑攻略！第二期：基建系统+蓝图作业](https://www.bilibili.com/video/BV1odzLBqEvE/)([YouTube](https://www.youtube.com/watch?v=uflwb0IkPq4)) | 2026-01-21 | 중국 서버 | 1.0 버전 | [통합 공업 공략](/ko/community/aic/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】武陵滑索+拉矿+基建 1期视频全解决！滑索毕业作业+基建蓝图 一条龙全图收菜！](https://www.bilibili.com/video/BV1eBFkz4EJ5/) | 2026-02-06 | 중국 서버 | 1.0 버전 | [통합 공업 공략](/ko/community/aic/) |
+| 大毛猴猴 | [【终末地】暴君武装影拓丰碑原理攻略，如何用魂游思维解决问题](https://www.bilibili.com/video/BV1uv1CzMEp8/) | 2026-12-02 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
+| 让你爱上学习 | [影拓丰碑暴君武装满级镀层攻略：三位一体](https://www.bilibili.com/video/BV1tLkyzFEqR/)([YouTube](https://www.youtube.com/watch?v=97dIiWvtoQ4)) | 2026-12-03 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
+| 大毛猴猴 | [【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说](https://www.bilibili.com/video/BV1QTkyzeEN3/) | 2026-12-03 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
+| YZ-月咒 | [【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略](https://www.bilibili.com/video/BV19VCezCEDc/) | 2026-12-09 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |

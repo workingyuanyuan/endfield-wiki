@@ -177,6 +177,14 @@ def main():
         for x in ins + outs:
             recipes['items'].setdefault(x['id'], names(items_t[x['id']]['name']))
         recipes['recipes'].append({'id': rid, 'machine': r['machineId'], 'inputs': ins, 'outputs': outs, 'seconds': r['progressRound']})
+    # A canister full of a gas has the empty canister's name in the game; the gas tells them apart,
+    # as in ed_craft.py and Endfield Talos Wiki: "Cuprium Canister (Inergen)", "赤銅耐壓罐（惰氣）".
+    for k, j in table('FullGasJarTable').items():
+        if k not in recipes['items']:
+            continue
+        jar, gas = recipes['items'][k], names(items_t[j['gasId']]['name'])
+        assert jar == names(items_t[j['emptyJarId']]['name']), k
+        recipes['items'][k] = {lang: f'{jar[lang]} ({gas[lang]})' if lang in ('en', 'ko') else f'{jar[lang]}（{gas[lang]}）' for lang in TEXT}
 
     # Enemies of the in-game encyclopedia (WikiEntryTable entries wiki_<template id>): class,
     # where they are found, and the resistances of the base enemy (enemy id = template id).
@@ -186,7 +194,13 @@ def main():
     resist_keys = {'physical': 'physicalResistance', 'heat': 'fireResistance', 'electric': 'pulseResistance',
                    'cryo': 'crystResistance', 'nature': 'naturalResistance'}
     enemies = {'source': SOURCE, 'classes': {k: names(v['name']) for k, v in table('DisplayEnemyTypeTable').items()},
-               'areas': {}, 'enemies': []}
+               'areas': {}, 'enemies': [], 'drops': {}}
+    # What the encyclopedia entry of an enemy says it drops (WikiEnemyDropTable): one item or none.
+    # The item's own text names the same enemies, and says whether it is for Fine F&M crafting or
+    # for Pack and Deliver. Its obtainWayIds are not used: they list fewer enemies, and for Tender
+    # Moss and Slug Sprig point at the wrong one (Gloomwald's Rage, Woodcraft Wanderer).
+    drop_t = table('WikiEnemyDropTable')
+    deliver = term('Pack and Deliver')
     for tid, d in table('EnemyTemplateDisplayInfoTable').items():
         if tid not in wiki:
             continue
@@ -196,17 +210,31 @@ def main():
         areas = [x for x in d['distributionIds'] if x in dist_t]
         for x in areas:
             enemies['areas'].setdefault(x, names(dist_t[x]['areaName']))
+        drop = drop_t[tid]['dropItemIds']
+        assert len(drop) <= 1, tid
+        for i in drop:
+            desc = text(items_t[i]['desc'], 'en')
+            assert desc.startswith('Gatherable from ') and (deliver['en'] in desc) != ('Fine F&M' in desc), i
+            enemies['drops'][i] = {'name': names(items_t[i]['name']), 'rarity': items_t[i]['rarity'], 'deliver': deliver['en'] in desc}
         enemies['enemies'].append({'id': tid, 'name': names(d['name']), 'class': str(d['displayType']),
                                    'resist': {k: int(a[f]) if a[f] == int(a[f]) else a[f] for k, f in resist_keys.items()},
-                                   'areas': areas})
+                                   'areas': areas, 'drop': drop[0] if drop else None})
     assert len(enemies['enemies']) == len(wiki), (len(enemies['enemies']), len(wiki))
+    # Named enemies outside the encyclopedia that drop an item: Wild Tuskbeast (Fillet, whose
+    # text names it).
+    disp = table('EnemyTemplateDisplayInfoTable')
+    enemies['others'] = [{'id': tid, 'name': names(disp[tid]['name']), 'drop': v['dropItemIds'][0]} for tid, v in drop_t.items()
+                         if tid not in wiki and v['dropItemIds'] and tid in disp and text(disp[tid]['name'], 'en')]
+    assert all(o['drop'] in enemies['drops'] for o in enemies['others'])
     # The game shows a resistance as a grade: the grade with the smallest damage-taken scalar that
     # is not below 1 - resistance / 100 (checked on the official wiki, 2026-11-22: 0 is D,
     # 20, 30, 35 and 40 are C, 50 and 60 are B).
     enemies['grades'] = sorted(({'grade': v['name'] and names(v['name'])['en'], 'taken': v['damageTakenScalar']}
                                 for v in table('EnemyDamageTakenLevelTable').values()), key=lambda g: g['taken'])
     enemies['terms'] = {k: term(en) for k, en in (('physical', 'Physical Resistance'), ('heat', 'Heat Resistance'), ('electric', 'Electric Resistance'),
-                                                   ('cryo', 'Cryo Resistance'), ('nature', 'Nature Resistance'), ('map01', 'Valley IV'), ('map02', 'Wuling'))}
+                                                   ('cryo', 'Cryo Resistance'), ('nature', 'Nature Resistance'), ('map01', 'Valley IV'), ('map02', 'Wuling'),
+                                                   ('deliver', 'Pack and Deliver'))}
+    enemies['drops'] = dict(sorted(enemies['drops'].items()))
 
     # Gear pieces (ItemTable item_equip_*), with the set each belongs to (EquipSuitTable), for the
     # community claims that name single pieces; the gear page itself lists sets only.

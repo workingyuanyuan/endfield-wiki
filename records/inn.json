@@ -1,0 +1,6124 @@
+{
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+ "inn": {
+  "session": 60,
+  "regenSeconds": 360,
+  "regenAmount": 1,
+  "playSeconds": 300,
+  "hotTip": 10,
+  "tagLevel": 3,
+  "blazeLevel": 3,
+  "currency": "item_inn_gold",
+  "autoFeed": 2000,
+  "start": {
+   "addServingCounterSize": 4,
+   "addFoodTraySize": 1,
+   "addKitchenNum": 1,
+   "addKitchenCharNum": 1,
+   "addKitchenQueueSize": 2
+  }
+ },
+ "categories": {
+  "cuisine": {
+   "name": {
+    "en": "Side",
+    "zh-TW": "菜餚",
+    "zh-CN": "菜肴",
+    "ja": "副食",
+    "ko": "사이드"
+   },
+   "sort": 2
+  },
+  "drink": {
+   "name": {
+    "en": "Drink",
+    "zh-TW": "飲品",
+    "zh-CN": "饮品",
+    "ja": "飲み物",
+    "ko": "음료"
+   },
+   "sort": 5
+  },
+  "pastry": {
+   "name": {
+    "en": "Dessert",
+    "zh-TW": "甜品",
+    "zh-CN": "甜品",
+    "ja": "デザート",
+    "ko": "디저트"
+   },
+   "sort": 3
+  },
+  "staple": {
+   "name": {
+    "en": "Entree",
+    "zh-TW": "主食",
+    "zh-CN": "主食",
+    "ja": "主食",
+    "ko": "메인"
+   },
+   "sort": 1
+  },
+  "soup": {
+   "name": {
+    "en": "Soup",
+    "zh-TW": "湯羹",
+    "zh-CN": "汤羹",
+    "ja": "スープ",
+    "ko": "수프"
+   },
+   "sort": 4
+  }
+ },
+ "tags": {
+  "aesthetic": {
+   "name": {
+    "en": "Lovely",
+    "zh-TW": "美觀",
+    "zh-CN": "美观",
+    "ja": "美",
+    "ko": "아름다움"
+   },
+   "sort": 10,
+   "flavor": false
+  },
+  "fruityScent": {
+   "name": {
+    "en": "Fruity",
+    "zh-TW": "果香",
+    "zh-CN": "果香",
+    "ja": "果実の香り",
+    "ko": "과일향"
+   },
+   "sort": 15,
+   "flavor": false
+  },
+  "vegetarian": {
+   "name": {
+    "en": "Veggy",
+    "zh-TW": "素食",
+    "zh-CN": "素食",
+    "ja": "素食",
+    "ko": "채소류"
+   },
+   "sort": 7,
+   "flavor": false
+  },
+  "wineScent": {
+   "name": {
+    "en": "Kohlic",
+    "zh-TW": "酒香",
+    "zh-CN": "酒香",
+    "ja": "酒の香り",
+    "ko": "술향"
+   },
+   "sort": 13,
+   "flavor": false
+  },
+  "meat": {
+   "name": {
+    "en": "Meaty",
+    "zh-TW": "肉食",
+    "zh-CN": "肉食",
+    "ja": "肉食",
+    "ko": "육류"
+   },
+   "sort": 6,
+   "flavor": false
+  },
+  "salty": {
+   "name": {
+    "en": "Salty",
+    "zh-TW": "鹹",
+    "zh-CN": "咸",
+    "ja": "塩",
+    "ko": "짠맛"
+   },
+   "sort": 2,
+   "flavor": true
+  },
+  "milkyScent": {
+   "name": {
+    "en": "Milky",
+    "zh-TW": "奶香",
+    "zh-CN": "奶香",
+    "ja": "獣乳の香り",
+    "ko": "우유향"
+   },
+   "sort": 14,
+   "flavor": false
+  },
+  "teaScent": {
+   "name": {
+    "en": "Tea",
+    "zh-TW": "茶香",
+    "zh-CN": "茶香",
+    "ja": "茶の香り",
+    "ko": "차향"
+   },
+   "sort": 12,
+   "flavor": false
+  },
+  "nourishing": {
+   "name": {
+    "en": "Rich",
+    "zh-TW": "滋補",
+    "zh-CN": "滋补",
+    "ja": "栄養",
+    "ko": "보양식"
+   },
+   "sort": 9,
+   "flavor": false
+  },
+  "precious": {
+   "name": {
+    "en": "Classy",
+    "zh-TW": "雅致",
+    "zh-CN": "雅致",
+    "ja": "上品",
+    "ko": "정갈함"
+   },
+   "sort": 11,
+   "flavor": false
+  },
+  "spicy": {
+   "name": {
+    "en": "Spicy",
+    "zh-TW": "辣",
+    "zh-CN": "辣",
+    "ja": "辛",
+    "ko": "매운맛"
+   },
+   "sort": 3,
+   "flavor": true
+  },
+  "rare": {
+   "name": {
+    "en": "Choice",
+    "zh-TW": "珍饈",
+    "zh-CN": "珍馐",
+    "ja": "極上",
+    "ko": "진수성찬"
+   },
+   "sort": 16,
+   "flavor": false
+  },
+  "sweet": {
+   "name": {
+    "en": "Sweet",
+    "zh-TW": "甜",
+    "zh-CN": "甜",
+    "ja": "甘",
+    "ko": "단맛"
+   },
+   "sort": 4,
+   "flavor": true
+  },
+  "seafood": {
+   "name": {
+    "en": "Finny",
+    "zh-TW": "水產",
+    "zh-CN": "水产",
+    "ja": "水産",
+    "ko": "해산물류"
+   },
+   "sort": 8,
+   "flavor": false
+  },
+  "sour": {
+   "name": {
+    "en": "Sour",
+    "zh-TW": "酸",
+    "zh-CN": "酸",
+    "ja": "酸",
+    "ko": "신맛"
+   },
+   "sort": 5,
+   "flavor": true
+  },
+  "umami": {
+   "name": {
+    "en": "Savory",
+    "zh-TW": "鮮",
+    "zh-CN": "鲜",
+    "ja": "旨",
+    "ko": "감칠맛"
+   },
+   "sort": 1,
+   "flavor": true
+  }
+ },
+ "levels": [
+  {
+   "level": 1,
+   "exp": 0,
+   "stars": 0,
+   "tables": 2,
+   "patrons": 200,
+   "refill": 0,
+   "dishes": [
+    2,
+    2
+   ],
+   "drinks": [
+    1,
+    2
+   ],
+   "dishTypes": 2,
+   "categories": [
+    "staple",
+    "cuisine"
+   ],
+   "tip": 10,
+   "choice": 2,
+   "gourmands": 0,
+   "role": null,
+   "opens": null,
+   "unlocks": []
+  },
+  {
+   "level": 2,
+   "exp": 100,
+   "stars": 0,
+   "tables": 4,
+   "patrons": 400,
+   "refill": 100,
+   "dishes": [
+    3,
+    4
+   ],
+   "drinks": [
+    2,
+    4
+   ],
+   "dishTypes": 2,
+   "categories": [
+    "staple",
+    "cuisine",
+    "pastry"
+   ],
+   "tip": 15,
+   "choice": 4,
+   "gourmands": 2,
+   "role": {
+    "en": "Collect",
+    "zh-TW": "結帳",
+    "zh-CN": "结账",
+    "ja": "会計",
+    "ko": "계산"
+   },
+   "opens": {
+    "en": "Unlocked: Themes, Gourmands, and Trends",
+    "zh-TW": "主題經營、老饕客人、流行趨勢已解鎖",
+    "zh-CN": "主题经营、老饕客人、流行趋势已解锁",
+    "ja": "「テーマ営業」「食通の客」「トレンド傾向」が解放されました",
+    "ko": "테마 운영, 미식가 손님, 유행의 추세가 잠금 해제되었습니다."
+   },
+   "unlocks": [
+    {
+     "en": "Ranch: Pond for raising Rainbow Fins",
+     "zh-TW": "可以解鎖鱗塘，養殖七彩鱗",
+     "zh-CN": "可以解锁鳞塘，养殖七彩鳞",
+     "ja": "養鱗池を解放し、七色鱗獣を養殖できる",
+     "ko": "린수 양식장을 잠금 해제하여 무지개 린수를 사육할 수 있습니다."
+    },
+    {
+     "en": "\"Job Rusher\" Shop: Higher quality seeds and feed",
+     "zh-TW": "可以在「手不停」處購買更高級的作物種子和飼料等物品",
+     "zh-CN": "可以在手不停处购买更高级的作物种子和饲料等物品",
+     "ja": "コマメからより高級な作物の種や飼料を購入できる",
+     "ko": "열일이에게서 고급 작물 씨앗과 사료 등을 구매할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "exp": 1300,
+   "stars": 10,
+   "tables": 6,
+   "patrons": 600,
+   "refill": 100,
+   "dishes": [
+    4,
+    6
+   ],
+   "drinks": [
+    3,
+    6
+   ],
+   "dishTypes": 2,
+   "categories": [
+    "staple",
+    "cuisine",
+    "pastry",
+    "soup"
+   ],
+   "tip": 20,
+   "choice": 6,
+   "gourmands": 2,
+   "role": {
+    "en": "Serve Drinks",
+    "zh-TW": "上飲品",
+    "zh-CN": "上饮品",
+    "ja": "飲料提供",
+    "ko": "음료 서빙"
+   },
+   "opens": {
+    "en": "Unlocked: Full Blaze and Tags (for drinks and dishes)",
+    "zh-TW": "滿堂彩、菜品飲品特性已解鎖",
+    "zh-CN": "满堂彩、菜品饮品特性已解锁",
+    "ja": "「大繁盛」と料理・飲み物の特徴が解放されました",
+    "ko": "피크타임, 요리와 음료 특성이 잠금 해제되었습니다."
+   },
+   "unlocks": [
+    {
+     "en": "Auto-Farmer Lv.3: Adds [Refine Crop] & [Green Touch]",
+     "zh-TW": "可將自動農植機升至3級，解鎖作物優質培育功能、田塊相接特性",
+     "zh-CN": "可将自动农植机升至3级，解锁作物优质培育功能、田块相接特性",
+     "ja": "自動農業マシンLv.3で高品質作物の栽培と畑の隣接特性が解放される",
+     "ko": "농업 자동화 설비를 3레벨로 업그레이드하면, 고급 재배 기능과 논배미 상호 연결 특성이 잠금 해제됩니다."
+    },
+    {
+     "en": "Ranch: Can use better feed to yield quality products",
+     "zh-TW": "可以在牧場餵食更高級的飼料，獲得優質產物",
+     "zh-CN": "可以在牧场喂食更高级的饲料，获得优质产物",
+     "ja": "牧場でより高級な飼料を与え、高品質の生産品を入手できる",
+     "ko": "목장의 동물에게 고급 사료를 먹이면 고급 생산품을 획득할 수 있습니다."
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "exp": 3500,
+   "stars": 25,
+   "tables": 6,
+   "patrons": 1000,
+   "refill": 500,
+   "dishes": [
+    6,
+    8
+   ],
+   "drinks": [
+    3,
+    8
+   ],
+   "dishTypes": 3,
+   "categories": [
+    "staple",
+    "cuisine",
+    "pastry",
+    "soup"
+   ],
+   "tip": 25,
+   "choice": 8,
+   "gourmands": 3,
+   "role": {
+    "en": "Serve Dishes",
+    "zh-TW": "上菜品",
+    "zh-CN": "上菜品",
+    "ja": "料理提供",
+    "ko": "요리 서빙"
+   },
+   "opens": null,
+   "unlocks": [
+    {
+     "en": "Auto-Farmer Lv.4: Expands storage capacity",
+     "zh-TW": "可將自動農植機升至4級，擴大容量",
+     "zh-CN": "可将自动农植机升至4级，扩大容量",
+     "ja": "自動農業マシンをLv.4にすると、容量が増加する",
+     "ko": "농업 자동화 설비를 4레벨로 업그레이드하면 용량이 증가합니다."
+    }
+   ]
+  }
+ ],
+ "renovations": [
+  {
+   "id": "inn_upgrade_new_kitchen_1",
+   "name": {
+    "en": "More Stoves I",
+    "zh-TW": "廚房擴建I",
+    "zh-CN": "厨房扩间I",
+    "ja": "キッチン拡張Ⅰ",
+    "ko": "주방 확장 I"
+   },
+   "cost": 150,
+   "level": 2,
+   "after": null,
+   "add": {
+    "addKitchenNum": 1
+   },
+   "change": {
+    "addKitchenNum": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "inn_upgrade_counter_slot_1",
+   "name": {
+    "en": "Larger Counter I",
+    "zh-TW": "出餐台擴建I",
+    "zh-CN": "出餐台扩建I",
+    "ja": "配膳台拡張Ⅰ",
+    "ko": "픽업 테이블 확장 I"
+   },
+   "cost": 300,
+   "level": 2,
+   "after": null,
+   "add": {
+    "addServingCounterSize": 2
+   },
+   "change": {
+    "addServingCounterSize": [
+     4,
+     6
+    ]
+   }
+  },
+  {
+   "id": "inn_upgrade_food_tray_1",
+   "name": {
+    "en": "Bigger Trays I",
+    "zh-TW": "托盤升級I",
+    "zh-CN": "托盘升级I",
+    "ja": "トレー強化Ⅰ",
+    "ko": "쟁반 업그레이드 I"
+   },
+   "cost": 600,
+   "level": 2,
+   "after": null,
+   "add": {
+    "addFoodTraySize": 1
+   },
+   "change": {
+    "addFoodTraySize": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "inn_upgrade_kitchen_cook_1",
+   "name": {
+    "en": "Kitchen Expansion",
+    "zh-TW": "廚房總裝修",
+    "zh-CN": "厨房总装修",
+    "ja": "キッチン改装",
+    "ko": "주방 전체 리모델링"
+   },
+   "cost": 1000,
+   "level": 3,
+   "after": null,
+   "add": {
+    "addKitchenCharNum": 1,
+    "addKitchenQueueSize": 1
+   },
+   "change": {
+    "addKitchenCharNum": [
+     1,
+     2
+    ],
+    "addKitchenQueueSize": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "inn_upgrade_food_tray_2",
+   "name": {
+    "en": "Bigger Trays II",
+    "zh-TW": "托盤升級II",
+    "zh-CN": "托盘升级II",
+    "ja": "トレー強化Ⅱ",
+    "ko": "쟁반 업그레이드 II"
+   },
+   "cost": 2000,
+   "level": 3,
+   "after": "inn_upgrade_food_tray_1",
+   "add": {
+    "addFoodTraySize": 3
+   },
+   "change": {
+    "addFoodTraySize": [
+     2,
+     5
+    ]
+   }
+  },
+  {
+   "id": "inn_upgrade_new_kitchen_2",
+   "name": {
+    "en": "More Stoves II",
+    "zh-TW": "廚房擴建II",
+    "zh-CN": "厨房扩间II",
+    "ja": "キッチン拡張Ⅱ",
+    "ko": "주방 확장 II"
+   },
+   "cost": 5000,
+   "level": 4,
+   "after": "inn_upgrade_new_kitchen_1",
+   "add": {
+    "addKitchenNum": 1
+   },
+   "change": {
+    "addKitchenNum": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "id": "inn_upgrade_counter_slot_2",
+   "name": {
+    "en": "Larger Counter II",
+    "zh-TW": "出餐台擴建II",
+    "zh-CN": "出餐台扩建II",
+    "ja": "配膳台拡張Ⅱ",
+    "ko": "픽업 테이블 확장 II"
+   },
+   "cost": 5000,
+   "level": 4,
+   "after": "inn_upgrade_counter_slot_1",
+   "add": {
+    "addServingCounterSize": 2
+   },
+   "change": {
+    "addServingCounterSize": [
+     6,
+     8
+    ]
+   }
+  }
+ ],
+ "themes": [
+  {
+   "id": "inn_topic_1",
+   "name": {
+    "en": "Cereal Galore",
+    "zh-TW": "五穀盈門",
+    "zh-CN": "五谷盈门",
+    "ja": "五穀豊穣",
+    "ko": "오곡과 풍년"
+   },
+   "level": 2,
+   "type": 1,
+   "menu": {
+    "en": "≥ 2 [Entree] dishes",
+    "zh-TW": "至少有2道[主食]類菜品",
+    "zh-CN": "至少有2道[主食]类菜品",
+    "ja": "「主食」を2品以上用意する",
+    "ko": "메뉴에 [메인] 유형의 요리 2개 이상 포함"
+   },
+   "effect": {
+    "en": "Preference: [Entrees]. Such dishes get more tips.",
+    "zh-TW": "客人更傾向主食類菜品，出售時可獲得更多賞錢。",
+    "zh-CN": "客人更倾向主食类菜品，出售时可获得更多赏钱。",
+    "ja": "客が主食を注文する確率がアップし、販売した際に獲得できるチップが増加する。",
+    "ko": "손님은 메인 유형의 요리를 더 선호하며, 해당 요리를 판매하면 더 많은 팁을 받을 수 있습니다."
+   },
+   "bonus": {
+    "en": "Sell 8 [Entree] dishes",
+    "zh-TW": "出售8道[主食]類菜品",
+    "zh-CN": "出售8道 [主食]类菜品",
+    "ja": "「主食」を8品販売する",
+    "ko": "[메인] 유형의 요리 8개 판매"
+   },
+   "hot": [
+    "staple"
+   ],
+   "scores": [
+    2500,
+    5000,
+    7500,
+    9000,
+    16000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_6",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_corp_mushroom_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_7",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_plant_sp_4",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_2",
+   "name": {
+    "en": "Sweet & Salty",
+    "zh-TW": "糖鹽相配",
+    "zh-CN": "糖盐相配",
+    "ja": "甘さと塩気の妙",
+    "ko": "단짠단짠의 정석"
+   },
+   "level": 2,
+   "type": 1,
+   "menu": {
+    "en": "≥ 1 [Dessert] dish and ≥ 1 [Side] dish",
+    "zh-TW": "至少有1道[甜品]類和1道[菜餚]類菜品",
+    "zh-CN": "至少有1道[甜品]类菜品和1道[菜肴]类菜品",
+    "ja": "「デザート」と「副食」を1品以上ずつ用意する",
+    "ko": "메뉴에 [디저트] 유형의 요리와 [사이드] 유형의 요리 각각 1개 이상 포함"
+   },
+   "effect": {
+    "en": "Gourmands will appear. Refer to their requests and serve the correct dish.",
+    "zh-TW": "會出現老饕，需要根據客人的要求自行選擇適合的菜品。",
+    "zh-CN": "会出现老饕，需要根据客人的要求自行选择合适的菜品。",
+    "ja": "食通が登場し、その要望に合った料理を選ぶ必要がある。",
+    "ko": "미식가가 등장하며, 손님의 요구 사항에 맞는 요리를 직접 선택해야 합니다."
+   },
+   "bonus": {
+    "en": "Successfully serve 1 Gourmand",
+    "zh-TW": "成功接待1次老饕",
+    "zh-CN": "成功接待1次老饕",
+    "ja": "食通のもてなしに1回成功する",
+    "ko": "미식가 응대 1회 성공"
+   },
+   "hot": [
+    "cuisine",
+    "pastry"
+   ],
+   "scores": [
+    4500,
+    9000,
+    13500,
+    18000,
+    24000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_11",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_corp_sugarcane_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_21",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_milk_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_4",
+   "name": {
+    "en": "Drinking Social",
+    "zh-TW": "席間小酌",
+    "zh-CN": "席间小酌",
+    "ja": "宴に一献",
+    "ko": "반주 한 잔"
+   },
+   "level": 2,
+   "type": 1,
+   "menu": {
+    "en": "≥ 2 drinks",
+    "zh-TW": "至少有2種飲品",
+    "zh-CN": "至少有2种饮品",
+    "ja": "飲み物を2種類以上用意する",
+    "ko": "음료 2종 이상"
+   },
+   "effect": {
+    "en": "All patrons will order drinks. Patron preference: [Sides]. Such dishes get more tips.",
+    "zh-TW": "所有客人必點飲品。客人更傾向菜餚類菜品，出售時可獲得更多賞錢。",
+    "zh-CN": "所有客人必点饮品。客人更倾向菜肴类菜品，出售时可获得更多赏钱。",
+    "ja": "すべての客が必ず飲み物を注文する。客が副食を注文する確率がアップし、販売した際に獲得できるチップが増加する。",
+    "ko": "모든 손님이 반드시 음료를 주문합니다. 또한 손님은 사이드 유형의 요리를 더 선호하며, 해당 메뉴를 판매하면 더 많은 팁을 받을 수 있습니다."
+   },
+   "bonus": {
+    "en": "Sell 10 drinks",
+    "zh-TW": "出售10份飲品",
+    "zh-CN": "出售10份饮品",
+    "ja": "飲み物を10杯販売する",
+    "ko": "음료 10개 판매"
+   },
+   "hot": [
+    "cuisine",
+    "drink"
+   ],
+   "scores": [
+    4500,
+    9000,
+    13500,
+    18000,
+    24000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_9",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_corp_whitegourd_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_18",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 60
+     }
+    ],
+    [
+     {
+      "id": "item_corp_cabbage_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_3",
+   "name": {
+    "en": "Appetizing Start",
+    "zh-TW": "醒神開胃",
+    "zh-CN": "醒神开胃",
+    "ja": "食欲目覚める",
+    "ko": "에피타이저"
+   },
+   "level": 3,
+   "type": 1,
+   "menu": {
+    "en": "≥ 1 [Sour] or [Spicy] dish",
+    "zh-TW": "至少有1道帶有[酸]或[辣]特性的菜品",
+    "zh-CN": "至少有1道带有[酸]或[辣]特性的菜品",
+    "ja": "「酸」または「辛」の特徴を持つ料理を1品以上用意する",
+    "ko": "[신맛] 또는 [매운맛] 특성 요리 1개 이상 포함"
+   },
+   "effect": {
+    "en": "Stove Fire heats up faster. Full Blaze can be activated more quickly.",
+    "zh-TW": "灶火升溫更快，可更快開啟滿堂彩。",
+    "zh-CN": "灶火升温更快，可更快开启满堂彩。",
+    "ja": "「賑わい」の上昇が速くなり、より早く「大繁盛」を開始できる。",
+    "ko": "화력이 더 빠르게 증가하여 피크타임을 더 빨리 발동할 수 있습니다."
+   },
+   "bonus": {
+    "en": "Activate 1 Full Blaze",
+    "zh-TW": "開啟1次滿堂彩",
+    "zh-CN": "开启1次满堂彩",
+    "ja": "「大繁盛」を1回開始する",
+    "ko": "피크타임 1회 발동"
+   },
+   "hot": [
+    "sour",
+    "spicy"
+   ],
+   "scores": [
+    12000,
+    24000,
+    36000,
+    48000,
+    60000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_16",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_corp_cabbage_2",
+      "count": 50
+     },
+     {
+      "id": "item_ranch_fishmeat_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_17",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_meat_2",
+      "count": 50
+     },
+     {
+      "id": "item_corp_mushroom_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_6",
+   "name": {
+    "en": "Cereal & Flour",
+    "zh-TW": "穀山麵海",
+    "zh-CN": "谷山面海",
+    "ja": "穀物の山、麺の海",
+    "ko": "산해진미"
+   },
+   "level": 3,
+   "type": 1,
+   "menu": {
+    "en": "≥ 2 dishes made with Flour",
+    "zh-TW": "至少有2道原料中含有麵粉的菜品",
+    "zh-CN": "至少有2道原料中含有面粉的菜品",
+    "ja": "灰麦粉を含む料理を2品以上用意する",
+    "ko": "메뉴에 밀가루을(를) 사용한 요리 2개 이상 포함"
+   },
+   "effect": {
+    "en": "Patrons dine more quickly, prefer [Entrees], and tip more for such dishes.",
+    "zh-TW": "客人用餐時間大幅縮短，更傾向主食類菜品，出售時可獲得更多賞錢。",
+    "zh-CN": "客人用餐时间大幅缩短，更倾向主食类菜品，出售时可获得更多赏钱。",
+    "ja": "客の食事にかかる時間が大幅に短縮される。主食を注文する確率がアップし、販売した際に獲得できるチップが増加する。",
+    "ko": "손님의 식사 시간이 크게 단축됩니다. 또한 손님은 메인 유형의 음식을 더 선호하며, 해당 요리를 판매하면 더 많은 팁을 받을 수 있습니다."
+   },
+   "bonus": {
+    "en": "Achieve a Streak of 12 patrons served",
+    "zh-TW": "連續成功接待12位客人",
+    "zh-CN": "连续成功接待12位客人",
+    "ja": "客12名へのおもてなしに連続で成功する",
+    "ko": "손님 12명 연속으로 응대 성공"
+   },
+   "hot": [
+    "staple"
+   ],
+   "scores": [
+    12000,
+    24000,
+    36000,
+    48000,
+    60000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_14",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_fishmeat_2",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_12",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_corp_bean_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_7",
+   "name": {
+    "en": "Warming Flow",
+    "zh-TW": "舌上清流",
+    "zh-CN": "舌上清流",
+    "ja": "舌上の清流",
+    "ko": "혀끝을 감도는 청량감"
+   },
+   "level": 3,
+   "type": 1,
+   "menu": {
+    "en": "≥ 1 [Soup] dish",
+    "zh-TW": "至少有1道[湯羹]類菜品",
+    "zh-CN": "至少有1道[汤羹]类菜品",
+    "ja": "「スープ」を1品以上用意する",
+    "ko": "메뉴에 [수프] 유형의 요리 1개 이상 포함"
+   },
+   "effect": {
+    "en": "Preference: [Soups]. Such dishes get more tips.",
+    "zh-TW": "客人更傾向湯羹類菜品，出售時可獲得更多賞錢。",
+    "zh-CN": "客人更倾向汤羹类菜品，出售时可获得更多赏钱。",
+    "ja": "客がスープを注文する確率がアップし、販売した際に獲得できるチップが増加する。",
+    "ko": "손님은 수프 유형의 요리를 더 선호하며, 해당 요리를 판매하면 더 많은 팁을 받을 수 있습니다."
+   },
+   "bonus": {
+    "en": "Sell 10 [Soup] dishes",
+    "zh-TW": "出售10道[湯羹]類菜品",
+    "zh-CN": "出售10道[汤羹]类菜品",
+    "ja": "「スープ」を10品販売する",
+    "ko": "[수프] 유형의 요리 10개 판매"
+   },
+   "hot": [
+    "soup",
+    "drink"
+   ],
+   "scores": [
+    12000,
+    24000,
+    36000,
+    48000,
+    60000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_15",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_Ingredient_oil_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_38",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_corp_strawberry_2",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_5",
+   "name": {
+    "en": "Cozily Sweet",
+    "zh-TW": "蜜意在心",
+    "zh-CN": "蜜意在心",
+    "ja": "心に蜜の味",
+    "ko": "내 마음속 달콤함"
+   },
+   "level": 3,
+   "type": 1,
+   "menu": {
+    "en": "≥ 2 [Dessert] dishes",
+    "zh-TW": "至少有2道[甜品]",
+    "zh-CN": "至少有2道[甜品]类菜品",
+    "ja": "「デザート」を2品以上用意する",
+    "ko": "메뉴에 [디저트] 유형의 요리 2개 이상 포함"
+   },
+   "effect": {
+    "en": "Preference: [Sweet] dishes and [Desserts]. Such dishes get more tips.",
+    "zh-TW": "客人更傾向帶有[甜]特性的菜品和甜品。出售時可獲得更多賞錢。",
+    "zh-CN": "客人更倾向带有[甜]特性的菜品和甜品类的菜品。出售时可获得更多赏钱。",
+    "ja": "客が「甘」の特徴を持つ料理やデザートを注文する確率がアップし、販売した際に獲得できるチップが増加する。",
+    "ko": "손님은 [단맛] 특성이 있는 요리와 디저트류 메뉴를 더 선호합니다. 해당 요리를 판매하면 더 많은 팁을 받을 수 있습니다."
+   },
+   "bonus": {
+    "en": "Sell 10 [Sweet] dishes",
+    "zh-TW": "出售10道帶有[甜]特性的菜品",
+    "zh-CN": "出售10道带有[甜]特性的菜品",
+    "ja": "「甘」の特徴を持つ料理を10品販売する",
+    "ko": "[단맛] 특성 요리 10개 판매"
+   },
+   "hot": [
+    "pastry",
+    "sweet",
+    "milkyScent"
+   ],
+   "scores": [
+    12000,
+    24000,
+    36000,
+    48000,
+    60000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_20",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_milk_2",
+      "count": 50
+     },
+     {
+      "id": "item_corp_strawberry_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_22",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 100
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_egg_2",
+      "count": 50
+     },
+     {
+      "id": "item_Ingredient_oil_1",
+      "count": 50
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_10",
+   "name": {
+    "en": "Truly Wholesome",
+    "zh-TW": "養身心",
+    "zh-CN": "养身心",
+    "ja": "心身を養う",
+    "ko": "심신의 건강"
+   },
+   "level": 4,
+   "type": 1,
+   "menu": {
+    "en": "≥ 2 [Veggy] or [Rich] dishes",
+    "zh-TW": "至少有2道帶有[素食]或[滋補]特性的菜品",
+    "zh-CN": "至少有2道带有[素食]或[滋补]特性的菜品",
+    "ja": "「素食」または「栄養」の特徴を持つ料理を2品以上用意する",
+    "ko": "[채소류] 또는 [보양식] 특성 요리 2개 이상 포함"
+   },
+   "effect": {
+    "en": "Stove Fire heats up faster. Full Blaze can be activated more quickly. Preference: [Veggy] and [Rich].",
+    "zh-TW": "灶火升溫更快，可更快開啟「滿堂彩」。客人更傾向帶有[素食]、[滋補]特性的菜品。",
+    "zh-CN": "灶火升温更快，可更快开启“满堂彩”。客人更倾向带有[素食]、[滋补]特性的菜品。",
+    "ja": "「賑わい」の上昇が速くなり、より早く「大繁盛」を開始できる。客が「素食」または「栄養」の特徴を持つ料理を注文する確率もアップする。",
+    "ko": "화력이 더 빠르게 증가하여 '피크타임'을 더 빨리 발동할 수 있습니다. 손님은 [채소류], [보양식] 특성이 있는 요리를 더 선호합니다."
+   },
+   "bonus": {
+    "en": "Activate 2 Full Blazes",
+    "zh-TW": "開啟2次滿堂彩",
+    "zh-CN": "开启2次满堂彩",
+    "ja": "「大繁盛」を2回開始する",
+    "ko": "피크타임 2회 발동"
+   },
+   "hot": [
+    "vegetarian",
+    "nourishing"
+   ],
+   "scores": [
+    15000,
+    30000,
+    60000,
+    85000,
+    120000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_30",
+      "count": 1
+     },
+     {
+      "id": "item_ranch_meat_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_fishmeat_2",
+      "count": 30
+     },
+     {
+      "id": "item_corp_mushroom_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_42",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_milk_2",
+      "count": 30
+     },
+     {
+      "id": "item_corp_strawberry_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 250
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_9",
+   "name": {
+    "en": "Ocean & Land",
+    "zh-TW": "海陸宴",
+    "zh-CN": "海陆宴",
+    "ja": "海陸の宴",
+    "ko": "육해공 뷔페"
+   },
+   "level": 4,
+   "type": 1,
+   "menu": {
+    "en": "≥ 1 [Meaty] dish and ≥ 1 [Finny] dish",
+    "zh-TW": "至少有1道帶有[肉食]特性的菜品和1道帶有[水產]特性的菜品",
+    "zh-CN": "至少有1道带有[肉食]特性的菜品和1道带有[水产]特性的菜品",
+    "ja": "「肉食」の特徴を持つ料理と「水産」の特徴を持つ料理をそれぞれ1品以上用意する",
+    "ko": "메뉴에 [육류] 특성의 요리와 [해산물류] 특성 요리 각각 1개 이상 포함"
+   },
+   "effect": {
+    "en": "Tip bonus from [Choice] dishes is increased. Serving [Choice] dishes earns higher revenue.",
+    "zh-TW": "珍饈賞錢加成提升，出售珍饈菜品可獲得更高收益。",
+    "zh-CN": "珍馐赏钱加成提升，出售珍馐菜品可获得更高收益。",
+    "ja": "チップボーナス・極上が増加し、極上料理を販売した際に得られる収益が増加する。",
+    "ko": "진수성찬 팁 보너스가 증가하여 진수성찬 요리를 판매하면 더 많은 수익을 얻을 수 있습니다."
+   },
+   "bonus": {
+    "en": "Sell 6 [Choice] dishes",
+    "zh-TW": "出售6道珍饈菜品",
+    "zh-CN": "出售6道珍馐菜品",
+    "ja": "極上料理を6品販売する",
+    "ko": "진수성찬 6개 판매"
+   },
+   "hot": [
+    "meat",
+    "seafood"
+   ],
+   "scores": [
+    15000,
+    30000,
+    60000,
+    85000,
+    120000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_29",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_meat_2",
+      "count": 30
+     },
+     {
+      "id": "item_corp_cabbage_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_26",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_Ingredient_spices_1",
+      "count": 10
+     },
+     {
+      "id": "item_ranch_meat_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 250
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_8",
+   "name": {
+    "en": "School of Fins",
+    "zh-TW": "群鱗會",
+    "zh-CN": "群鳞会",
+    "ja": "鱗獣の宴",
+    "ko": "린수 모임"
+   },
+   "level": 4,
+   "type": 1,
+   "menu": {
+    "en": "≥ 3 dishes made with Fin Fillet or Fin Fillet [A]",
+    "zh-TW": "至少有3道原料中帶有鱗肉或優質鱗肉的菜品",
+    "zh-CN": "至少有3道原料中带有鳞肉或优质鳞肉的菜品",
+    "ja": "鱗獣の肉または高品質鱗獣の肉を含む料理を3品以上用意する",
+    "ko": "메뉴에 린수 고기 또는 고급 린수 고기을(를) 사용한 요리 3개 이상 포함"
+   },
+   "effect": {
+    "en": "Full Blaze gives stronger boosts. While active, the speed up effects for these actions are stronger: Dining and Ordering (by patrons), Cooking (by Kitchen Chefs), and Moving (by Si and the Endministrator).",
+    "zh-TW": "「滿堂彩」提升效果增強。期間客人點餐用餐、廚房烹飪菜品、祀和管理員移動的加速效果提升。",
+    "zh-CN": "“满堂彩”提升效果增强。期间客人点餐用餐、厨房烹饪菜品、祀和管理员移动的加速效果提升。",
+    "ja": "「大繁盛」の加速効果が強化され、客の注文・食事速度、キッチンの調理速度、スーと管理人の移動に対する加速効果がアップする。",
+    "ko": "'피크타임'의 효과가 강화됩니다. 피크타임 동안 손님의 주문과 식사, 주방의 조리, 사와 관리자의 이동 등의 가속 효과가 증가합니다."
+   },
+   "bonus": {
+    "en": "Achieve a Streak of 18 patrons served",
+    "zh-TW": "連續成功接待18位客人",
+    "zh-CN": "连续成功接待18位客人",
+    "ja": "客18名へのおもてなしに連続で成功する",
+    "ko": "손님 18명 연속으로 응대 성공"
+   },
+   "hot": [
+    "umami"
+   ],
+   "scores": [
+    15000,
+    30000,
+    60000,
+    85000,
+    120000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_25",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_fishmeat_2",
+      "count": 30
+     },
+     {
+      "id": "item_corp_cabbage_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_31",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_Ingredient_spices_1",
+      "count": 10
+     },
+     {
+      "id": "item_ranch_fishmeat_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 250
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_12",
+   "name": {
+    "en": "Tea Break",
+    "zh-TW": "暇時茶點",
+    "zh-CN": "暇时茶点",
+    "ja": "憩いの茶菓",
+    "ko": "티타임"
+   },
+   "level": 4,
+   "type": 1,
+   "menu": {
+    "en": "≥ 2 [Soup] dishes and ≥ 2 [Dessert] dishes",
+    "zh-TW": "至少有2道[湯羹]類菜品和2道[甜品]",
+    "zh-CN": "至少有2道[汤羹]类菜品和2道[甜品]类菜品",
+    "ja": "「スープ」と「デザート」を2品以上ずつ用意する",
+    "ko": "메뉴에 [수프] 유형의 요리와 [디저트] 유형의 요리 각각 2개 이상 포함"
+   },
+   "effect": {
+    "en": "More gourmands will appear. Preference: [Soups] and [Desserts]. Patrons are more likely to order drinks.",
+    "zh-TW": "會出現更多的老饕。客人更傾向湯羹類和甜品類，且點飲品的機率提升。",
+    "zh-CN": "会出现更多数量的老饕。客人更倾向汤羹类和甜品类菜品，且点饮品的概率提升。",
+    "ja": "登場する食通の数が増加する。客がスープやデザートを注文する確率がアップし、飲み物を注文する確率もアップする。",
+    "ko": "미식가가 더 많이 등장합니다. 또한 손님은 수프 유형과 디저트 유형의 요리를 더 선호하며, 음료를 주문할 확률이 증가합니다."
+   },
+   "bonus": {
+    "en": "Perfectly serve Gourmand 4 times",
+    "zh-TW": "完美接待4次老饕",
+    "zh-CN": "完美接待4次老饕",
+    "ja": "食通を4回完璧にもてなす",
+    "ko": "미식가 완벽한 응대 4회 성공"
+   },
+   "hot": [
+    "soup",
+    "pastry",
+    "teaScent",
+    "fruityScent"
+   ],
+   "scores": [
+    15000,
+    30000,
+    60000,
+    85000,
+    120000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_43",
+      "count": 1
+     },
+     {
+      "id": "item_ranch_egg_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_milk_2",
+      "count": 30
+     },
+     {
+      "id": "item_corp_strawberry_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_32",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_corp_mushroom_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 250
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_13",
+   "name": {
+    "en": "Soup & Entree",
+    "zh-TW": "一湯一飯",
+    "zh-CN": "一汤一饭",
+    "ja": "一汁一飯",
+    "ko": "국! 밥!"
+   },
+   "level": 4,
+   "type": 1,
+   "menu": {
+    "en": "≥ 2 [Entree] dishes and ≥ 2 [Soup] dishes",
+    "zh-TW": "至少有2道[主食]類菜品和2道[湯羹]類菜品",
+    "zh-CN": "至少有2道[主食]类和2道[汤羹]类菜品",
+    "ja": "「主食」と「スープ」を2品以上ずつ用意する",
+    "ko": "메뉴에 [메인] 유형의 요리와 [수프] 유형의 요리 각각 2개 이상 포함"
+   },
+   "effect": {
+    "en": "Patrons order and dine more quickly. Preference: [Entrees] and [Soups].",
+    "zh-TW": "客人點餐和用餐時間大幅縮短。客人更傾向主食和湯羹類菜品。",
+    "zh-CN": "客人点餐和用餐时间大幅缩短。客人更倾向主食和汤羹类菜品。",
+    "ja": "客の注文と食事にかかる時間が大幅に短縮される。また、主食やスープを注文する確率がアップする。",
+    "ko": "손님의 주문 및 식사 시간이 크게 단축됩니다. 또한 손님은 메인과 수프 유형의 요리를 더 선호합니다."
+   },
+   "bonus": {
+    "en": "Sell 20 [Entree] or [Soup] dishes",
+    "zh-TW": "出售20道[主食]類或[湯羹]類的菜品",
+    "zh-CN": "出售20道 [主食]类或[汤羹]类的菜品",
+    "ja": "「主食」または「スープ」を20品販売する",
+    "ko": "[메인] 유형 또는 [수프] 유형의 요리 20개 판매"
+   },
+   "hot": [
+    "staple",
+    "soup"
+   ],
+   "scores": [
+    15000,
+    30000,
+    60000,
+    85000,
+    120000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_36",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_corp_mushroom_2",
+      "count": 30
+     },
+     {
+      "id": "item_ranch_milk_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_37",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_egg_2",
+      "count": 30
+     },
+     {
+      "id": "item_ranch_fishmeat_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 250
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_11",
+   "name": {
+    "en": "Luxurious Banquet",
+    "zh-TW": "八方美饌",
+    "zh-CN": "八方美馔",
+    "ja": "各地の逸品",
+    "ko": "팔방미식"
+   },
+   "level": 4,
+   "type": 1,
+   "menu": {
+    "en": "≥ 2 [Classy] or [Lovely] dishes",
+    "zh-TW": "至少有2道帶有[雅致]或[美觀]特性的菜品",
+    "zh-CN": "至少有2道带有[雅致]或[美观]特性的菜品",
+    "ja": "「上品」または「美」の特徴を持つ料理を合計2品以上用意する",
+    "ko": "메뉴에 [정갈함] 또는 [아름다움] 특성 요리 2개 이상 포함"
+   },
+   "effect": {
+    "en": "Preference: [Classy] and [Lovely]. Such dishes get more tips.",
+    "zh-TW": "客人更傾向帶有[雅致]和[美觀]特性的菜品。出售時可獲得更多賞錢。",
+    "zh-CN": "客人更倾向带有[雅致]和[美观]特性的菜品。出售时可获得更多赏钱。",
+    "ja": "客が「上品」または「美」の特徴を持つ料理を注文する確率がアップし、販売した際に獲得できるチップが増加する。",
+    "ko": "손님은 [정갈함]과 [아름다움] 특성이 있는 요리를 더 선호합니다. 해당 요리를 판매하면 더 많은 팁을 받을 수 있습니다."
+   },
+   "bonus": {
+    "en": "Reach a Total Revenue of 3500",
+    "zh-TW": "總營業額達到3500",
+    "zh-CN": "总营业额达到3500",
+    "ja": "総営業収入を3500以上にする",
+    "ko": "총매출 3,500 달성"
+   },
+   "hot": [
+    "precious",
+    "aesthetic"
+   ],
+   "scores": [
+    15000,
+    30000,
+    60000,
+    85000,
+    120000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_41",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_egg_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_39",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_Ingredient_spices_1",
+      "count": 10
+     },
+     {
+      "id": "item_corp_cabbage_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 250
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_14",
+   "name": {
+    "en": "Fully Flavored",
+    "zh-TW": "五味俱全",
+    "zh-CN": "五味俱全",
+    "ja": "五味具足",
+    "ko": "다섯 가지 맛의 조화"
+   },
+   "level": 4,
+   "type": 1,
+   "menu": {
+    "en": "≥ 1 dish of each of the following tags: [Sour], [Sweet], [Spicy], [Salty], and [Savory]",
+    "zh-TW": "帶有[酸]、[甜]、[辣]、[鹹]、[鮮]特性的菜品，每種至少有1道",
+    "zh-CN": "带有[酸]、[甜]、[辣]、[咸]、[鲜]特性的菜品，每种至少有1道",
+    "ja": "「酸」「甘」「辛」「塩」「旨」の各特徴を持つ料理を、それぞれ1品以上用意する",
+    "ko": "[신맛], [단맛], [매운맛], [짠맛], [감칠맛] 특성의 요리 각각 1개 이상 포함"
+   },
+   "effect": {
+    "en": "Preference: [Sour], [Sweet], [Salty], [Spicy], and [Savory] dishes. Such dishes get more tips.",
+    "zh-TW": "客人更傾向帶有[酸]、[甜]、[鹹]、[辣]、[鮮]特性的菜品。出售時可獲得更多賞錢。",
+    "zh-CN": "客人更倾向带有[酸]、[甜]、[咸]、[辣]、[鲜]特性的菜品。出售时可获得更多赏钱。",
+    "ja": "客が「酸」「甘」「塩」「辛」「旨」の特徴を持つ料理を注文する確率がアップし、販売した際に獲得できるチップが増加する。",
+    "ko": "손님은 [신맛], [단맛], [짠맛], [매운맛], [감칠맛] 특성이 있는 요리를 더 선호합니다. 해당 요리를 판매하면 더 많은 팁을 받을 수 있습니다."
+   },
+   "bonus": {
+    "en": "Sell 25 dishes with any of these tags: [Sour], [Sweet], [Salty], [Spicy], and [Savory].",
+    "zh-TW": "出售25道帶有[酸]、[甜]、[鹹]、[辣]、[鮮]任意特性的菜品",
+    "zh-CN": "出售25道带有[酸]、[甜]、[咸]、[辣]、[鲜]任意特性的菜品",
+    "ja": "「酸」「甘」「塩」「辛」「旨」のいずれかの特性を持つ料理を25品販売する",
+    "ko": "[신맛], [단맛], [짠맛], [매운맛], [감칠맛] 중 임의의 특성이 있는 요리 25개 판매"
+   },
+   "hot": [
+    "umami",
+    "salty",
+    "spicy",
+    "sweet",
+    "sour"
+   ],
+   "scores": [
+    15000,
+    30000,
+    60000,
+    85000,
+    120000
+   ],
+   "stars": [
+    [
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_28",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_meat_2",
+      "count": 30
+     },
+     {
+      "id": "item_corp_mushroom_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_inn_recipe_23",
+      "count": 1
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 150
+     }
+    ],
+    [
+     {
+      "id": "item_ranch_meat_2",
+      "count": 30
+     },
+     {
+      "id": "item_inn_gold",
+      "count": 250
+     }
+    ]
+   ]
+  },
+  {
+   "id": "inn_topic_15",
+   "name": {
+    "en": "Gourmand Feast",
+    "zh-TW": "食有老饕",
+    "zh-CN": "食有老饕",
+    "ja": "食通来訪",
+    "ko": "미식가 납시오"
+   },
+   "level": 4,
+   "type": 2,
+   "menu": {
+    "en": "≥ 8 dishes and ≥ 6 drinks ≥ 1 dish for each of these types: [Entree], [Side], [Dessert], and [Soup]",
+    "zh-TW": "至少需要8道菜品和6種飲品 且[主食]類、[菜餚]類、[甜品]類、[湯羹]類菜品，每種至少有1道",
+    "zh-CN": "至少需要8道菜品和6种饮品 且[主食]类、[菜肴]类、[甜品]类、[汤羹]类菜品，每种至少有1道",
+    "ja": "料理を8品以上、飲み物を6種類以上用意する 「主食」、「副食」、「デザート」、「スープ」を、それぞれ1品以上用意する",
+    "ko": "메뉴에 요리 8개 이상과 음료 6종 이상 포함. 그리고 [메인], [사이드], [디저트], [수프], 각 유형별로 1개 이상 포함"
+   },
+   "effect": null,
+   "bonus": null,
+   "hot": [],
+   "scores": [
+    15000,
+    30000,
+    60000,
+    85000,
+    120000
+   ],
+   "stars": []
+  }
+ ],
+ "effects": {
+  "addFoodTraySize": {
+   "en": "Tray Size",
+   "zh-TW": "托盤容量",
+   "zh-CN": "托盘容量",
+   "ja": "トレー容量",
+   "ko": "쟁반 용량"
+  },
+  "addKitchenNum": {
+   "en": "Kitchens",
+   "zh-TW": "廚房數量",
+   "zh-CN": "厨房数量",
+   "ja": "キッチン数",
+   "ko": "주방 수량"
+  },
+  "addKitchenQueueSize": {
+   "en": "Queue per Kitchen",
+   "zh-TW": "單廚房烹飪隊列",
+   "zh-CN": "单厨房烹饪队列",
+   "ja": "1キッチンの調理待ち枠",
+   "ko": "단일 조리 대기열 최대치"
+  },
+  "addKitchenCharNum": {
+   "en": "Max Chefs per Kitchen",
+   "zh-TW": "單廚房人員",
+   "zh-CN": "单厨房人员",
+   "ja": "1キッチンあたりの人数",
+   "ko": "단일 주방 인원"
+  },
+  "addServingCounterSize": {
+   "en": "Counter Slots",
+   "zh-TW": "出餐台欄位",
+   "zh-CN": "出餐台栏位",
+   "ja": "配膳台スペース",
+   "ko": "픽업 테이블 슬롯"
+  }
+ },
+ "dishes": [
+  {
+   "id": "item_inn_dish_1",
+   "category": "staple",
+   "tags": [],
+   "price": 12,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_ranch_meat_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 2
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "item_inn_dish_2",
+   "category": "staple",
+   "tags": [],
+   "price": 12,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_ranch_egg_1",
+     "count": 1
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 3
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "item_inn_dish_3",
+   "category": "cuisine",
+   "tags": [],
+   "price": 12,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_corp_tomato_1",
+     "count": 1
+    },
+    {
+     "id": "item_ranch_egg_1",
+     "count": 2
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "item_inn_dish_4",
+   "category": "cuisine",
+   "tags": [],
+   "price": 12,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_plant_sp_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_potato_1",
+     "count": 2
+    }
+   ],
+   "level": 1
+  },
+  {
+   "id": "item_inn_dish_5",
+   "category": "staple",
+   "tags": [],
+   "price": 28,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_plant_sp_4",
+     "count": 3
+    },
+    {
+     "id": "item_corp_cabbage_1",
+     "count": 1
+    },
+    {
+     "id": "item_ranch_egg_1",
+     "count": 2
+    }
+   ],
+   "level": 2
+  },
+  {
+   "id": "item_inn_dish_6",
+   "category": "staple",
+   "tags": [],
+   "price": 32,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_corp_mushroom_1",
+     "count": 1
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 4
+    },
+    {
+     "id": "item_ranch_meat_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_1",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_7",
+   "category": "staple",
+   "tags": [],
+   "price": 36,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_plant_sp_4",
+     "count": 3
+    },
+    {
+     "id": "item_corp_cabbage_1",
+     "count": 1
+    },
+    {
+     "id": "item_corp_mushroom_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_1",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_8",
+   "category": "cuisine",
+   "tags": [],
+   "price": 28,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_ranch_fishmeat_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_starch_1",
+     "count": 5
+    }
+   ],
+   "level": 2
+  },
+  {
+   "id": "item_inn_dish_9",
+   "category": "cuisine",
+   "tags": [],
+   "price": 32,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_corp_whitegourd_1",
+     "count": 2
+    },
+    {
+     "id": "item_corp_tomato_1",
+     "count": 4
+    }
+   ],
+   "theme": "inn_topic_4",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_10",
+   "category": "pastry",
+   "tags": [],
+   "price": 30,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_plant_sp_4",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_starch_1",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 2
+    }
+   ],
+   "level": 2
+  },
+  {
+   "id": "item_inn_dish_11",
+   "category": "pastry",
+   "tags": [],
+   "price": 32,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_corp_sugarcane_1",
+     "count": 2
+    },
+    {
+     "id": "item_ranch_milk_1",
+     "count": 1
+    },
+    {
+     "id": "item_ranch_egg_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_2",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_12",
+   "category": "staple",
+   "tags": [
+    "spicy"
+   ],
+   "price": 60,
+   "seconds": 25,
+   "ingredients": [
+    {
+     "id": "item_corp_bean_1",
+     "count": 4
+    },
+    {
+     "id": "item_Ingredient_paprika_1",
+     "count": 1
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 6
+    }
+   ],
+   "theme": "inn_topic_6",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_13",
+   "category": "staple",
+   "tags": [
+    "salty"
+   ],
+   "price": 50,
+   "seconds": 25,
+   "ingredients": [
+    {
+     "id": "item_ranch_meat_2",
+     "count": 1
+    },
+    {
+     "id": "item_plant_sp_4",
+     "count": 2
+    },
+    {
+     "id": "item_plant_sp_2",
+     "count": 4
+    }
+   ],
+   "level": 3
+  },
+  {
+   "id": "item_inn_dish_14",
+   "category": "staple",
+   "tags": [
+    "umami"
+   ],
+   "price": 55,
+   "seconds": 25,
+   "ingredients": [
+    {
+     "id": "item_ranch_fishmeat_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_mushroom_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 6
+    }
+   ],
+   "theme": "inn_topic_6",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_15",
+   "category": "cuisine",
+   "tags": [
+    "salty"
+   ],
+   "price": 55,
+   "seconds": 25,
+   "ingredients": [
+    {
+     "id": "item_Ingredient_oil_1",
+     "count": 3
+    },
+    {
+     "id": "item_corp_potato_1",
+     "count": 5
+    },
+    {
+     "id": "item_corp_tomato_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_7",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_16",
+   "category": "cuisine",
+   "tags": [
+    "sour"
+   ],
+   "price": 55,
+   "seconds": 25,
+   "ingredients": [
+    {
+     "id": "item_corp_cabbage_2",
+     "count": 1
+    },
+    {
+     "id": "item_ranch_fishmeat_1",
+     "count": 2
+    },
+    {
+     "id": "item_corp_cabbage_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_3",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_17",
+   "category": "cuisine",
+   "tags": [
+    "spicy"
+   ],
+   "price": 60,
+   "seconds": 25,
+   "ingredients": [
+    {
+     "id": "item_ranch_meat_2",
+     "count": 2
+    },
+    {
+     "id": "item_corp_mushroom_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_paprika_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_3",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_18",
+   "category": "cuisine",
+   "tags": [
+    "sweet"
+   ],
+   "price": 36,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_corp_cabbage_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_starch_1",
+     "count": 3
+    },
+    {
+     "id": "item_ranch_meat_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_4",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_19",
+   "category": "pastry",
+   "tags": [
+    "sweet"
+   ],
+   "price": 50,
+   "seconds": 25,
+   "ingredients": [
+    {
+     "id": "item_plant_sp_4",
+     "count": 4
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 2
+    },
+    {
+     "id": "item_corp_bean_1",
+     "count": 2
+    }
+   ],
+   "level": 3
+  },
+  {
+   "id": "item_inn_dish_20",
+   "category": "pastry",
+   "tags": [
+    "sour"
+   ],
+   "price": 55,
+   "seconds": 25,
+   "ingredients": [
+    {
+     "id": "item_ranch_milk_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_strawberry_1",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_starch_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_5",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_21",
+   "category": "pastry",
+   "tags": [
+    "salty"
+   ],
+   "price": 36,
+   "seconds": 15,
+   "ingredients": [
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 3
+    },
+    {
+     "id": "item_ranch_egg_1",
+     "count": 3
+    },
+    {
+     "id": "item_ranch_milk_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_2",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_22",
+   "category": "pastry",
+   "tags": [
+    "sweet"
+   ],
+   "price": 60,
+   "seconds": 25,
+   "ingredients": [
+    {
+     "id": "item_ranch_egg_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_bean_1",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_oil_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_5",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_23",
+   "category": "staple",
+   "tags": [
+    "salty",
+    "spicy"
+   ],
+   "price": 100,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_meat_2",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_oil_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 4
+    },
+    {
+     "id": "item_Ingredient_paprika_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_14",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_24",
+   "category": "staple",
+   "tags": [
+    "sweet",
+    "aesthetic"
+   ],
+   "price": 80,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_corp_strawberry_2",
+     "count": 1
+    },
+    {
+     "id": "item_plant_sp_4",
+     "count": 3
+    },
+    {
+     "id": "item_corp_bean_1",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 2
+    }
+   ],
+   "level": 4
+  },
+  {
+   "id": "item_inn_dish_25",
+   "category": "staple",
+   "tags": [
+    "sour",
+    "umami"
+   ],
+   "price": 85,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_fishmeat_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_cabbage_2",
+     "count": 1
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 6
+    },
+    {
+     "id": "item_corp_tomato_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_8",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_26",
+   "category": "staple",
+   "tags": [
+    "meat",
+    "aesthetic"
+   ],
+   "price": 125,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_corp_cabbage_2",
+     "count": 1
+    },
+    {
+     "id": "item_ranch_meat_2",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_spices_1",
+     "count": 1
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_9",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_27",
+   "category": "cuisine",
+   "tags": [
+    "sour",
+    "vegetarian"
+   ],
+   "price": 80,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_corp_cabbage_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_mushroom_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_strawberry_1",
+     "count": 3
+    },
+    {
+     "id": "item_corp_tomato_1",
+     "count": 1
+    }
+   ],
+   "level": 4
+  },
+  {
+   "id": "item_inn_dish_28",
+   "category": "cuisine",
+   "tags": [
+    "spicy",
+    "salty"
+   ],
+   "price": 85,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_meat_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_mushroom_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_whitegourd_1",
+     "count": 3
+    },
+    {
+     "id": "item_corp_potato_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_14",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_29",
+   "category": "cuisine",
+   "tags": [
+    "sweet",
+    "meat"
+   ],
+   "price": 85,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_meat_2",
+     "count": 2
+    },
+    {
+     "id": "item_corp_cabbage_2",
+     "count": 1
+    },
+    {
+     "id": "item_Ingredient_oil_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_9",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_30",
+   "category": "cuisine",
+   "tags": [
+    "umami",
+    "nourishing"
+   ],
+   "price": 110,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_meat_2",
+     "count": 2
+    },
+    {
+     "id": "item_ranch_fishmeat_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_mushroom_2",
+     "count": 1
+    },
+    {
+     "id": "item_ranch_fishmeat_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_10",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_31",
+   "category": "cuisine",
+   "tags": [
+    "precious",
+    "seafood"
+   ],
+   "price": 115,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_fishmeat_2",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_spices_1",
+     "count": 1
+    },
+    {
+     "id": "item_corp_tomato_1",
+     "count": 4
+    }
+   ],
+   "theme": "inn_topic_8",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_32",
+   "category": "soup",
+   "tags": [
+    "vegetarian",
+    "precious"
+   ],
+   "price": 110,
+   "seconds": 40,
+   "ingredients": [
+    {
+     "id": "item_corp_mushroom_2",
+     "count": 3
+    },
+    {
+     "id": "item_corp_bean_1",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_12",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_33",
+   "category": "soup",
+   "tags": [
+    "sour",
+    "seafood"
+   ],
+   "price": 90,
+   "seconds": 40,
+   "ingredients": [
+    {
+     "id": "item_ranch_fishmeat_2",
+     "count": 2
+    },
+    {
+     "id": "item_corp_cabbage_2",
+     "count": 1
+    },
+    {
+     "id": "item_Ingredient_oil_1",
+     "count": 2
+    },
+    {
+     "id": "item_corp_tomato_1",
+     "count": 3
+    }
+   ],
+   "level": 4
+  },
+  {
+   "id": "item_inn_dish_34",
+   "category": "soup",
+   "tags": [
+    "spicy",
+    "sour"
+   ],
+   "price": 60,
+   "seconds": 40,
+   "ingredients": [
+    {
+     "id": "item_corp_mushroom_2",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_starch_1",
+     "count": 4
+    },
+    {
+     "id": "item_plant_sp_2",
+     "count": 2
+    }
+   ],
+   "level": 3
+  },
+  {
+   "id": "item_inn_dish_35",
+   "category": "soup",
+   "tags": [
+    "umami",
+    "nourishing"
+   ],
+   "price": 90,
+   "seconds": 40,
+   "ingredients": [
+    {
+     "id": "item_corp_cabbage_2",
+     "count": 2
+    },
+    {
+     "id": "item_ranch_meat_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_whitegourd_1",
+     "count": 3
+    }
+   ],
+   "level": 4
+  },
+  {
+   "id": "item_inn_dish_36",
+   "category": "soup",
+   "tags": [
+    "salty",
+    "vegetarian"
+   ],
+   "price": 100,
+   "seconds": 40,
+   "ingredients": [
+    {
+     "id": "item_corp_mushroom_2",
+     "count": 1
+    },
+    {
+     "id": "item_ranch_milk_2",
+     "count": 2
+    },
+    {
+     "id": "item_corp_bean_1",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_13",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_37",
+   "category": "soup",
+   "tags": [
+    "umami",
+    "seafood"
+   ],
+   "price": 105,
+   "seconds": 40,
+   "ingredients": [
+    {
+     "id": "item_ranch_egg_2",
+     "count": 2
+    },
+    {
+     "id": "item_ranch_fishmeat_2",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_oil_1",
+     "count": 4
+    }
+   ],
+   "theme": "inn_topic_13",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_38",
+   "category": "soup",
+   "tags": [
+    "sweet",
+    "nourishing"
+   ],
+   "price": 70,
+   "seconds": 40,
+   "ingredients": [
+    {
+     "id": "item_corp_strawberry_2",
+     "count": 2
+    },
+    {
+     "id": "item_corp_bean_1",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_7",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_39",
+   "category": "soup",
+   "tags": [
+    "aesthetic",
+    "precious"
+   ],
+   "price": 120,
+   "seconds": 40,
+   "ingredients": [
+    {
+     "id": "item_Ingredient_spices_1",
+     "count": 1
+    },
+    {
+     "id": "item_corp_cabbage_2",
+     "count": 2
+    },
+    {
+     "id": "item_corp_bean_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_starch_1",
+     "count": 2
+    }
+   ],
+   "theme": "inn_topic_11",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_40",
+   "category": "pastry",
+   "tags": [
+    "salty",
+    "meat"
+   ],
+   "price": 80,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_meat_2",
+     "count": 2
+    },
+    {
+     "id": "item_ranch_egg_2",
+     "count": 1
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 2
+    }
+   ],
+   "level": 4
+  },
+  {
+   "id": "item_inn_dish_41",
+   "category": "pastry",
+   "tags": [
+    "salty",
+    "precious"
+   ],
+   "price": 90,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_egg_2",
+     "count": 2
+    },
+    {
+     "id": "item_corp_whitegourd_1",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 3
+    },
+    {
+     "id": "item_Ingredient_flour_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_11",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_42",
+   "category": "pastry",
+   "tags": [
+    "sweet",
+    "nourishing"
+   ],
+   "price": 100,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_milk_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_strawberry_2",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 3
+    },
+    {
+     "id": "item_corp_potato_1",
+     "count": 3
+    }
+   ],
+   "theme": "inn_topic_10",
+   "star": 4
+  },
+  {
+   "id": "item_inn_dish_43",
+   "category": "pastry",
+   "tags": [
+    "sour",
+    "aesthetic"
+   ],
+   "price": 125,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_egg_2",
+     "count": 2
+    },
+    {
+     "id": "item_ranch_milk_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_strawberry_2",
+     "count": 2
+    },
+    {
+     "id": "item_Ingredient_starch_1",
+     "count": 6
+    }
+   ],
+   "theme": "inn_topic_12",
+   "star": 2
+  },
+  {
+   "id": "item_inn_dish_44",
+   "category": "cuisine",
+   "tags": [
+    "umami",
+    "sweet"
+   ],
+   "price": 90,
+   "seconds": 35,
+   "ingredients": [
+    {
+     "id": "item_ranch_egg_2",
+     "count": 1
+    },
+    {
+     "id": "item_corp_mushroom_2",
+     "count": 1
+    },
+    {
+     "id": "item_Ingredient_sugar_1",
+     "count": 3
+    },
+    {
+     "id": "item_corp_bean_1",
+     "count": 3
+    }
+   ],
+   "mission": true
+  }
+ ],
+ "drinks": [
+  {
+   "id": "item_inn_drink_water",
+   "tags": [],
+   "price": 1,
+   "level": 1,
+   "free": true
+  },
+  {
+   "id": "item_inn_drink_1",
+   "tags": [],
+   "price": 10,
+   "level": 1,
+   "free": false
+  },
+  {
+   "id": "item_inn_drink_2",
+   "tags": [],
+   "price": 10,
+   "level": 1,
+   "free": false
+  },
+  {
+   "id": "item_inn_drink_3",
+   "tags": [],
+   "price": 20,
+   "level": 2,
+   "free": false
+  },
+  {
+   "id": "item_inn_drink_4",
+   "tags": [],
+   "price": 20,
+   "level": 2,
+   "free": false
+  },
+  {
+   "id": "item_inn_drink_5",
+   "tags": [
+    "teaScent"
+   ],
+   "price": 35,
+   "level": 3,
+   "free": false
+  },
+  {
+   "id": "item_inn_drink_6",
+   "tags": [
+    "wineScent"
+   ],
+   "price": 35,
+   "level": 3,
+   "free": false
+  },
+  {
+   "id": "item_inn_drink_7",
+   "tags": [
+    "milkyScent"
+   ],
+   "price": 35,
+   "level": 3,
+   "free": false
+  },
+  {
+   "id": "item_inn_drink_10",
+   "tags": [
+    "fruityScent"
+   ],
+   "price": 60,
+   "level": 4,
+   "free": false
+  },
+  {
+   "id": "item_inn_drink_8",
+   "tags": [
+    "wineScent"
+   ],
+   "price": 60,
+   "level": 4,
+   "free": false
+  },
+  {
+   "id": "item_inn_drink_9",
+   "tags": [
+    "teaScent"
+   ],
+   "price": 60,
+   "level": 4,
+   "free": false
+  }
+ ],
+ "bonuses": {
+  "inn_management_category_staple_speed_up_skill_1": {
+   "kind": "speed",
+   "level": 1,
+   "value": 10,
+   "hobby": "tag_hobby_exercise",
+   "target": "staple",
+   "source": {
+    "en": "Sports",
+    "zh-TW": "運動",
+    "zh-CN": "运动",
+    "ja": "運動",
+    "ko": "운동"
+   }
+  },
+  "inn_management_category_staple_speed_up_skill_2": {
+   "kind": "speed",
+   "level": 1,
+   "value": 10,
+   "hobby": "tag_hobby_charity",
+   "target": "staple",
+   "source": {
+    "en": "Charity",
+    "zh-TW": "公益",
+    "zh-CN": "公益",
+    "ja": "社会貢献",
+    "ko": "공익"
+   }
+  },
+  "inn_management_category_cuisine_speed_up_skill_1": {
+   "kind": "speed",
+   "level": 1,
+   "value": 10,
+   "hobby": "tag_hobby_life",
+   "target": "cuisine",
+   "source": {
+    "en": "Lifestyle",
+    "zh-TW": "生活",
+    "zh-CN": "生活",
+    "ja": "生活",
+    "ko": "생활"
+   }
+  },
+  "inn_management_category_cuisine_speed_up_skill_2": {
+   "kind": "speed",
+   "level": 1,
+   "value": 10,
+   "hobby": "tag_hobby_art",
+   "target": "cuisine",
+   "source": {
+    "en": "Fine Arts",
+    "zh-TW": "藝術",
+    "zh-CN": "艺术",
+    "ja": "芸術",
+    "ko": "예술"
+   }
+  },
+  "inn_management_category_soup_speed_up_skill_1": {
+   "kind": "speed",
+   "level": 1,
+   "value": 10,
+   "hobby": "tag_hobby_nature",
+   "target": "soup",
+   "source": {
+    "en": "Nature",
+    "zh-TW": "自然",
+    "zh-CN": "自然",
+    "ja": "自然",
+    "ko": "자연"
+   }
+  },
+  "inn_management_category_soup_speed_up_skill_2": {
+   "kind": "speed",
+   "level": 1,
+   "value": 10,
+   "hobby": "tag_hobby_culture",
+   "target": "soup",
+   "source": {
+    "en": "Culture",
+    "zh-TW": "文化",
+    "zh-CN": "文化",
+    "ja": "文化",
+    "ko": "문화"
+   }
+  },
+  "inn_management_category_pastry_speed_up_skill_1": {
+   "kind": "speed",
+   "level": 1,
+   "value": 10,
+   "hobby": "tag_hobby_fashion",
+   "target": "pastry",
+   "source": {
+    "en": "Fashion",
+    "zh-TW": "時尚",
+    "zh-CN": "时尚",
+    "ja": "ファッション",
+    "ko": "패션"
+   }
+  },
+  "inn_management_category_pastry_speed_up_skill_2": {
+   "kind": "speed",
+   "level": 1,
+   "value": 10,
+   "hobby": "tag_hobby_tech",
+   "target": "pastry",
+   "source": {
+    "en": "Technology",
+    "zh-TW": "科技",
+    "zh-CN": "科技",
+    "ja": "科学技術",
+    "ko": "과학기술"
+   }
+  },
+  "inn_management_rare_rate_bonus_skill_1": {
+   "kind": "choice",
+   "level": 1,
+   "value": 5,
+   "hobby": "tag_hobby_creativity",
+   "target": "rare",
+   "source": {
+    "en": "Creative",
+    "zh-TW": "創意",
+    "zh-CN": "创意",
+    "ja": "創造性",
+    "ko": "창의"
+   }
+  },
+  "inn_management_rare_rate_bonus_skill_2": {
+   "kind": "choice",
+   "level": 1,
+   "value": 5,
+   "hobby": "tag_hobby_knowledge",
+   "target": "rare",
+   "source": {
+    "en": "Mind Honing",
+    "zh-TW": "益智",
+    "zh-CN": "益智",
+    "ja": "頭脳",
+    "ko": "지능 훈련"
+   }
+  },
+  "inn_management_affix_salty_bonus_skill_1": {
+   "kind": "element",
+   "level": 3,
+   "value": 5,
+   "element": "Physical",
+   "tag": "salty",
+   "source": {
+    "en": "Physical",
+    "zh-TW": "物理",
+    "zh-CN": "物理",
+    "ja": "物理",
+    "ko": "물리"
+   }
+  },
+  "inn_management_affix_sour_bonus_skill_1": {
+   "kind": "element",
+   "level": 3,
+   "value": 5,
+   "element": "Natural",
+   "tag": "sour",
+   "source": {
+    "en": "Nature",
+    "zh-TW": "自然",
+    "zh-CN": "自然",
+    "ja": "自然",
+    "ko": "자연"
+   }
+  },
+  "inn_management_affix_spicy_bonus_skill_1": {
+   "kind": "element",
+   "level": 3,
+   "value": 5,
+   "element": "Fire",
+   "tag": "spicy",
+   "source": {
+    "en": "Heat",
+    "zh-TW": "灼熱",
+    "zh-CN": "灼热",
+    "ja": "灼熱",
+    "ko": "열기"
+   }
+  },
+  "inn_management_affix_umami_bonus_skill_1": {
+   "kind": "element",
+   "level": 3,
+   "value": 5,
+   "element": "Cryst",
+   "tag": "umami",
+   "source": {
+    "en": "Cryo",
+    "zh-TW": "寒冷",
+    "zh-CN": "寒冷",
+    "ja": "寒冷",
+    "ko": "냉기"
+   }
+  },
+  "inn_management_affix_sweet_bonus_skill_1": {
+   "kind": "element",
+   "level": 3,
+   "value": 5,
+   "element": "Pulse",
+   "tag": "sweet",
+   "source": {
+    "en": "Electric",
+    "zh-TW": "電磁",
+    "zh-CN": "电磁",
+    "ja": "電磁",
+    "ko": "전기"
+   }
+  }
+ },
+ "operators": [
+  {
+   "slug": "xaihi",
+   "bonuses": [
+    "inn_management_category_pastry_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_2",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "endministrator",
+   "bonuses": [
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "perlica",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_sweet_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "chen-qianyu",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_category_soup_speed_up_skill_2",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "purrchena",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_category_cuisine_speed_up_skill_2",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "wulfgard",
+   "bonuses": [
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_spicy_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "estella",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_2",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "arclight",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_sweet_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "ember",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_pastry_speed_up_skill_2",
+    "inn_management_affix_spicy_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "rossi",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "avywenna",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_category_pastry_speed_up_skill_1",
+    "inn_management_affix_sweet_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "da-pan",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "camille",
+   "bonuses": [
+    "inn_management_category_pastry_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_spicy_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "gilberta",
+   "bonuses": [
+    "inn_management_category_soup_speed_up_skill_2",
+    "inn_management_category_pastry_speed_up_skill_1",
+    "inn_management_affix_sour_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "arcane",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_sour_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "snowshine",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "lifeng",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "laevatain",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_spicy_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "akekuri",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_affix_spicy_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "fluorite",
+   "bonuses": [
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_sour_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "yvonne",
+   "bonuses": [
+    "inn_management_category_pastry_speed_up_skill_1",
+    "inn_management_category_pastry_speed_up_skill_2",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "catcher",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "antal",
+   "bonuses": [
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_rare_rate_bonus_skill_2",
+    "inn_management_affix_sweet_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "alesh",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_2",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "ardelia",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_sour_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "last-rite",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_2",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "tangtang",
+   "bonuses": [
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "pogranichnik",
+   "bonuses": [
+    "inn_management_category_soup_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_2",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "zhuang-fangyi",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_category_soup_speed_up_skill_2",
+    "inn_management_affix_sweet_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "mi-fu",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "kay",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_sour_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "typhoeus",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_sour_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "liino",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_sweet_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "argent-flow",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_sweet_bonus_skill_1"
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "exp": 300,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 25
+    },
+    {
+     "id": "item_inn_gold",
+     "count": 100
+    },
+    {
+     "id": "item_gold",
+     "count": 2000
+    }
+   ]
+  },
+  {
+   "exp": 800,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 25
+    },
+    {
+     "id": "item_inn_gold",
+     "count": 200
+    },
+    {
+     "id": "item_gold",
+     "count": 4000
+    }
+   ]
+  },
+  {
+   "exp": 1500,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 25
+    },
+    {
+     "id": "item_inn_gold",
+     "count": 300
+    },
+    {
+     "id": "item_gold",
+     "count": 6000
+    }
+   ]
+  },
+  {
+   "exp": 2200,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 25
+    },
+    {
+     "id": "item_inn_gold",
+     "count": 400
+    },
+    {
+     "id": "item_gold",
+     "count": 8000
+    }
+   ]
+  },
+  {
+   "exp": 3000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 25
+    },
+    {
+     "id": "item_inn_gold",
+     "count": 500
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "exp": 4000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 25
+    },
+    {
+     "id": "item_inn_gold",
+     "count": 600
+    },
+    {
+     "id": "item_gold",
+     "count": 12000
+    }
+   ]
+  }
+ ],
+ "tasks": [
+  {
+   "text": {
+    "en": "Sell 5 different dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售5種不同的菜品（不含試營運）",
+    "zh-CN": "累计出售5种不同的菜品（不含试营业）",
+    "ja": "異なる料理を累計5品販売する（プレオープンを除く）",
+    "ko": "서로 다른 요리 누적 5종 판매(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 1
+  },
+  {
+   "text": {
+    "en": "In 1 session, reach a Highest Streak ≥ 5 (includes Trial Runs)",
+    "zh-TW": "單次經營最大成功連續上餐數達5（含試營運）",
+    "zh-CN": "单次经营最大成功连续上餐数达5（含试营业）",
+    "ja": "1回の営業で最大連続配膳数が5に達する（プレオープンを含む）",
+    "ko": "1회의 운영에서 최대 연속 서빙 성공 횟수 5회 달성(시범 운영 포함)"
+   },
+   "exp": 100,
+   "group": 1
+  },
+  {
+   "text": {
+    "en": "Sell 10 Entree dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售10道主食類的菜品（不含試營運）",
+    "zh-CN": "累计出售10道主食类的菜品（不含试营业）",
+    "ja": "主食を累計10品販売する（プレオープンを除く）",
+    "ko": "메인 유형의 음식 누적 판매량 10개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 1
+  },
+  {
+   "text": {
+    "en": "Sell 10 Side dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售10道菜餚類的菜品（不含試營運）",
+    "zh-CN": "累计出售10道菜肴类的菜品（不含试营业）",
+    "ja": "副食を累計10品販売する（プレオープンを除く）",
+    "ko": "사이드 유형의 요리 누적 판매량 10개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 1
+  },
+  {
+   "text": {
+    "en": "Sell 5 drinks (excludes Trial Runs)",
+    "zh-TW": "累計出售5份飲品（不含試營運）",
+    "zh-CN": "累计出售5份饮品（不含试营业）",
+    "ja": "飲み物を累計5杯販売する（プレオープンを除く）",
+    "ko": "음료 누적 판매량 5개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 1
+  },
+  {
+   "text": {
+    "en": "Successfully serve 10 patrons (excludes Trial Runs)",
+    "zh-TW": "累計成功接待10位客人（不含試營運）",
+    "zh-CN": "累计成功接待10位客人（不含试营业）",
+    "ja": "累計10名の客へのもてなしに成功する（プレオープンを除く）",
+    "ko": "성공적으로 응대한 손님 수 누적 10명 달성(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 1
+  },
+  {
+   "text": {
+    "en": "Sell 3 different drinks (excludes Trial Runs)",
+    "zh-TW": "累計出售3種不同類型的飲品（不含試營運）",
+    "zh-CN": "累计出售3种不同类型的饮品（不含试营业）",
+    "ja": "飲み物を累計3種類販売する（プレオープンを除く）",
+    "ko": "서로 다른 유형의 음료 누적 3종 판매(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "In 1 theme, achieve 5 Session Stars (excludes Trial Runs)",
+    "zh-TW": "累計在1個主題中達到5星經營評星（不含試營運）",
+    "zh-CN": "累计在1个主题中达到5星经营评星（不含试营业）",
+    "ja": "1つのテーマで営業格付けを★5にする（プレオープンを除く）",
+    "ko": "테마 1개에서 운영 성급 누적 5성 달성(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "In 1 session, reach a revenue of ≥ 800 (includes Trial Runs)",
+    "zh-TW": "單次經營最高營業額達800（含試營運）",
+    "zh-CN": "单次经营最高营业额达800（含试营业）",
+    "ja": "1回の営業で最高営業収入800を達成する（プレオープンを含む）",
+    "ko": "1회의 운영에서 최고 매출액 800 달성(시범 운영 포함)"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "In 1 theme, achieve 5★ (includes Trial Runs)",
+    "zh-TW": "單次主題經營最高評星達5星（含試營運）",
+    "zh-CN": "单次主题经营最高评星达5星（含试营业）",
+    "ja": "1回のテーマ営業で★5を達成する（プレオープンを含む）",
+    "ko": "1회의 테마 운영에서 최고 성급 5성 달성(시범 운영 포함)"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "Cook 5 Choice dishes (excludes Trial Runs)",
+    "zh-TW": "累計製作5道珍饈菜品（不含試營運）",
+    "zh-CN": "累计制作5道珍馐菜品（不含试营业）",
+    "ja": "極上料理を累計5品調理する（プレオープンを除く）",
+    "ko": "진수성찬 누적 5개 조리(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "Sell 20 Dessert dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售20道甜品類的菜品（不含試營運）",
+    "zh-CN": "累计出售20道甜品类的菜品（不含试营业）",
+    "ja": "デザートを累計20品販売する（プレオープンを除く）",
+    "ko": "디저트 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "Sell 20 drinks (excludes Trial Runs)",
+    "zh-TW": "累計出售20份飲品（不含試營運）",
+    "zh-CN": "累计出售20份饮品（不含试营业）",
+    "ja": "飲み物を累計20杯販売する（プレオープンを除く）",
+    "ko": "음료 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "Successfully serve 50 patrons (excludes Trial Runs)",
+    "zh-TW": "累計成功接待50位客人（不含試營運）",
+    "zh-CN": "累计成功接待50位客人（不含试营业）",
+    "ja": "累計50名の客へのもてなしに成功する（プレオープンを除く）",
+    "ko": "성공적으로 응대한 손님 수 누적 50명 달성(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "Acquire 8 recipes",
+    "zh-TW": "累計獲得8種食譜",
+    "zh-CN": "累计获取8种食谱",
+    "ja": "レシピを累計8種類入手する",
+    "ko": "요리법 누적 8종 획득"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "Complete 2 renovations",
+    "zh-TW": "累計完成2個客棧擴建工程",
+    "zh-CN": "累计完成2个客栈扩建项目",
+    "ja": "宿屋拡張項目を2つ完了する",
+    "ko": "객잔 확장 항목 누적 2개 완료"
+   },
+   "exp": 100,
+   "group": 2
+  },
+  {
+   "text": {
+    "en": "Sell 15 different dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售15種不同的菜品（不含試營運）",
+    "zh-CN": "累计出售15种不同的菜品（不含试营业）",
+    "ja": "異なる料理を累計15品販売する（プレオープンを除く）",
+    "ko": "서로 다른 요리 누적 15종 판매(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "In 3 different themes, achieve 5 Session Stars (excludes Trial Runs)",
+    "zh-TW": "累計在3個不同主題中達到5星經營評星（不含試營運）",
+    "zh-CN": "累计在3个不同主题中达到5星经营评星（不含试营业）",
+    "ja": "3つのテーマで営業格付けを★5にする（プレオープンを除く）",
+    "ko": "서로 다른 테마 3개에서 운영 성급 누적 5성 달성(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "In 1 session, reach a Highest Streak ≥ 30 (includes Trial Runs)",
+    "zh-TW": "單次經營最大成功連續上餐數達30（含試營運）",
+    "zh-CN": "单次经营最大成功连续上餐数达30（含试营业）",
+    "ja": "1回の営業で最大連続配膳数が30に達する（プレオープンを含む）",
+    "ko": "1회의 운영에서 최대 연속 서빙 성공 횟수 30회 달성(시범 운영 포함)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Cook 25 Choice dishes (excludes Trial Runs)",
+    "zh-TW": "累計製作25道珍饈菜品（不含試營運）",
+    "zh-CN": "累计制作25道珍馐菜品（不含试营业）",
+    "ja": "極上料理を累計25品調理する（プレオープンを除く）",
+    "ko": "진수성찬 누적 25개 조리(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Activate 3 Full Blazes (includes Trial Runs)",
+    "zh-TW": "累計開啟3次滿堂彩（含試營運）",
+    "zh-CN": "累计开启3次满堂彩（含试营业）",
+    "ja": "「大繁盛」を累計3回開始する（プレオープンを含む）",
+    "ko": "피크타임 누적 3회 발동(시범 운영 포함)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Sell 20 [Savory] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售20道帶有[鮮]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售20道带有[鲜]特性的菜品（不含试营业）",
+    "ja": "「旨」の特徴を持つ料理を累計20品販売する（プレオープンを除く）",
+    "ko": "[감칠맛] 특성 요리 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Sell 20 [Salty] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售20道帶有[鹹]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售20道带有[咸]特性的菜品（不含试营业）",
+    "ja": "「塩」の特徴を持つ料理を累計20品販売する（プレオープンを除く）",
+    "ko": "[짠맛] 특성 요리 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Sell 20 [Spicy] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售20道帶有[辣]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售20道带有[辣]特性的菜品（不含试营业）",
+    "ja": "「辛」の特徴を持つ料理を累計20品販売する（プレオープンを除く）",
+    "ko": "[매운맛] 특성 요리 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Sell 20 [Sweet] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售20道帶有[甜]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售20道带有[甜]特性的菜品（不含试营业）",
+    "ja": "「甘」の特徴を持つ料理を累計20品販売する（プレオープンを除く）",
+    "ko": "[단맛] 특성 요리 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Sell 20 [Sour] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售20道帶有[酸]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售20道带有[酸]特性的菜品（不含试营业）",
+    "ja": "「酸」の特徴を持つ料理を累計20品販売する（プレオープンを除く）",
+    "ko": "[신맛] 특성 요리 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Sell 20 [Tea] drinks (excludes Trial Runs)",
+    "zh-TW": "累計出售20份帶有[茶香]特性的飲品（不含試營運）",
+    "zh-CN": "累计出售20份带有[茶香]特性的饮品（不含试营业）",
+    "ja": "「茶の香り」の特徴を持つ飲み物を累計20杯販売する（プレオープンを除く）",
+    "ko": "[차향] 특성 음료 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Sell 20 [Kohlic] drinks (excludes Trial Runs)",
+    "zh-TW": "累計出售20份帶有[酒香]特性的飲品（不含試營運）",
+    "zh-CN": "累计出售20份带有[酒香]特性的饮品（不含试营业）",
+    "ja": "「酒の香り」の特徴を持つ飲み物を累計20杯販売する（プレオープンを除く）",
+    "ko": "[술향] 특성 음료 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Sell 20 [Milky] drinks (excludes Trial Runs)",
+    "zh-TW": "累計出售20份帶有[奶香]特性的飲品（不含試營運）",
+    "zh-CN": "累计出售20份带有[奶香]特性的饮品（不含试营业）",
+    "ja": "「獣乳の香り」の特徴を持つ飲み物を累計20杯販売する（プレオープンを除く）",
+    "ko": "[우유향] 특성 음료 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Successfully serve 20 Gourmands (includes Trial Runs)",
+    "zh-TW": "累計成功接待20次老饕（含試營運）",
+    "zh-CN": "累计成功接待20次老饕（含试营业）",
+    "ja": "食通へのもてなしに累計20回成功する（プレオープンを含む）",
+    "ko": "미식가 응대 성공 횟수 누적 20회 달성(시범 운영 포함)"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Total Inn Stars ≥ 20",
+    "zh-TW": "客棧總評星數達20",
+    "zh-CN": "客栈总评星数达20",
+    "ja": "総格付け★数：20",
+    "ko": "객잔 총성급 수 20 도달"
+   },
+   "exp": 100,
+   "group": 3
+  },
+  {
+   "text": {
+    "en": "Sell 8 different drinks (excludes Trial Runs)",
+    "zh-TW": "累計出售8種不同類型的飲品（不含試營運）",
+    "zh-CN": "累计出售8种不同类型的饮品（不含试营业）",
+    "ja": "飲み物を累計8種類販売する（プレオープンを除く）",
+    "ko": "서로 다른 유형의 음료 누적 8종 판매(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "In 1 session, reach a revenue of ≥ 4000 (includes Trial Runs)",
+    "zh-TW": "單次經營最高營業額達4000（含試營運）",
+    "zh-CN": "单次经营最高营业额达4000（含试营业）",
+    "ja": "1回の営業で最高営業収入4,000を達成する（プレオープンを含む）",
+    "ko": "1회의 운영에서 최고 매출액 4,000 달성(시범 운영 포함)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Activate 10 Full Blazes (includes Trial Runs)",
+    "zh-TW": "累計開啟10次滿堂彩（含試營運）",
+    "zh-CN": "累计开启10次满堂彩（含试营业）",
+    "ja": "「大繁盛」を累計10回開始する（プレオープンを含む）",
+    "ko": "피크타임 누적 10회 발동(시범 운영 포함)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Sell 50 [Classy] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售50道帶有[雅致]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售50道带有[雅致]特性的菜品（不含试营业）",
+    "ja": "「上品」の特徴を持つ料理を累計50品販売する（プレオープンを除く）",
+    "ko": "[정갈함] 특성 요리 누적 판매량 50개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Sell 50 [Veggy] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售50道帶有[素食]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售50道带有[素食]特性的菜品（不含试营业）",
+    "ja": "「素食」の特徴を持つ料理を累計50品販売する（プレオープンを除く）",
+    "ko": "[채소류] 특성 요리 누적 판매량 50개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Sell 50 [Finny] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售50道帶有[水產]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售50道带有[水产]特性的菜品（不含试营业）",
+    "ja": "「水産」の特徴を持つ料理を累計50品販売する（プレオープンを除く）",
+    "ko": "[해산물류] 특성 요리 누적 판매량 50개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Sell 50 [Rich] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售50道帶有[滋補]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售50道带有[滋补]特性的菜品（不含试营业）",
+    "ja": "「栄養」の特徴を持つ料理を累計50品販売する（プレオープンを除く）",
+    "ko": "[보양식] 특성 요리 누적 판매량 50개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Sell 50 [Lovely] dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售50道帶有[美觀]特性的菜品（不含試營運）",
+    "zh-CN": "累计出售50道带有[美观]特性的菜品（不含试营业）",
+    "ja": "「美」の特徴を持つ料理を累計50品販売する（プレオープンを除く）",
+    "ko": "[아름다움] 특성 요리 누적 판매량 50개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Sell 50 Soup dishes (excludes Trial Runs)",
+    "zh-TW": "累計出售50道湯羹類的菜品（不含試營運）",
+    "zh-CN": "累计出售50道汤羹类的菜品（不含试营业）",
+    "ja": "スープを累計50品販売する（プレオープンを除く）",
+    "ko": "수프 누적 판매량 50개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Sell 20 [Fruity] drinks (excludes Trial Runs)",
+    "zh-TW": "累計出售20份帶有[果香]特性的飲品（不含試營運）",
+    "zh-CN": "累计出售20份带有[果香]特性的饮品（不含试营业）",
+    "ja": "「果実の香り」の特徴を持つ飲み物を累計20杯販売する（プレオープンを除く）",
+    "ko": "[과일향] 특성 음료 누적 판매량 20개(시범 운영 제외)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Perfectly serve 30 Gourmands (includes Trial Runs)",
+    "zh-TW": "累計完美接待30次老饕（含試營運）",
+    "zh-CN": "累计完美接待30次老饕（含试营业）",
+    "ja": "食通を累計30回完璧にもてなす（プレオープンを含む）",
+    "ko": "미식가 완벽한 응대 성공 횟수 누적 30회 달성(시범 운영 포함)"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Total Inn Stars ≥ 60",
+    "zh-TW": "客棧總評星數達60",
+    "zh-CN": "客栈总评星数达60",
+    "ja": "総格付け★数：60",
+    "ko": "객잔 총성급 수 60 도달"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Acquire 35 recipes",
+    "zh-TW": "累計獲得35種食譜",
+    "zh-CN": "累计获取35种食谱",
+    "ja": "レシピを累計35種類入手する",
+    "ko": "요리법 누적 35종 획득"
+   },
+   "exp": 100,
+   "group": 4
+  },
+  {
+   "text": {
+    "en": "Complete 6 renovations",
+    "zh-TW": "累計完成6個客棧擴建工程",
+    "zh-CN": "累计完成6个客栈扩建项目",
+    "ja": "宿屋拡張項目を6つ完了する",
+    "ko": "객잔 확장 항목 누적 6개 완료"
+   },
+   "exp": 100,
+   "group": 4
+  }
+ ],
+ "pens": [
+  {
+   "group": 1,
+   "cost": 1,
+   "level": 1
+  },
+  {
+   "group": 1,
+   "cost": 100,
+   "level": 1
+  },
+  {
+   "group": 1,
+   "cost": 300,
+   "level": 2
+  },
+  {
+   "group": 1,
+   "cost": 500,
+   "level": 2
+  },
+  {
+   "group": 1,
+   "cost": 800,
+   "level": 3
+  },
+  {
+   "group": 1,
+   "cost": 1500,
+   "level": 3
+  },
+  {
+   "group": 2,
+   "cost": 200,
+   "level": 2
+  },
+  {
+   "group": 2,
+   "cost": 1000,
+   "level": 3
+  }
+ ],
+ "penNames": {
+  "1": {
+   "en": "Pen",
+   "zh-TW": "獸欄",
+   "zh-CN": "兽栏",
+   "ja": "畜舎",
+   "ko": "우리"
+  },
+  "2": {
+   "en": "Pond",
+   "zh-TW": "鱗塘",
+   "zh-CN": "鳞塘",
+   "ja": "養鱗池",
+   "ko": "린수 양식장"
+  }
+ },
+ "beasts": [
+  {
+   "name": {
+    "en": "Meaty Slug",
+    "zh-TW": "肉用源石蟲",
+    "zh-CN": "肉用源石虫",
+    "ja": "肉用オリジムシ",
+    "ko": "고기용 원석충"
+   },
+   "group": 1,
+   "normal": "item_ranch_meat_1",
+   "normalRate": 10,
+   "normalMax": 480,
+   "quality": "item_ranch_meat_2",
+   "qualityRate": 5,
+   "qualityMax": 240
+  },
+  {
+   "name": {
+    "en": "Burdenbeast",
+    "zh-TW": "馱獸",
+    "zh-CN": "驮兽",
+    "ja": "駄獣",
+    "ko": "버든비스트"
+   },
+   "group": 1,
+   "normal": "item_ranch_milk_1",
+   "normalRate": 10,
+   "normalMax": 480,
+   "quality": "item_ranch_milk_2",
+   "qualityRate": 5,
+   "qualityMax": 240
+  },
+  {
+   "name": {
+    "en": "Sable-Chest",
+    "zh-TW": "雉羽獸",
+    "zh-CN": "雉羽兽",
+    "ja": "雉羽獣",
+    "ko": "페전트 파울비스트"
+   },
+   "group": 1,
+   "normal": "item_ranch_egg_1",
+   "normalRate": 10,
+   "normalMax": 480,
+   "quality": "item_ranch_egg_2",
+   "qualityRate": 5,
+   "qualityMax": 240
+  },
+  {
+   "name": {
+    "en": "Rainbow Fin",
+    "zh-TW": "七彩鱗",
+    "zh-CN": "七彩鳞",
+    "ja": "七色鱗獣",
+    "ko": "무지개 린수"
+   },
+   "group": 2,
+   "normal": "item_ranch_fishmeat_1",
+   "normalRate": 10,
+   "normalMax": 480,
+   "quality": "item_ranch_fishmeat_2",
+   "qualityRate": 5,
+   "qualityMax": 240
+  }
+ ],
+ "feeds": [
+  {
+   "id": "item_ranch_fodder_1",
+   "satiety": 24,
+   "happiness": 0
+  },
+  {
+   "id": "item_ranch_fodder_2",
+   "satiety": 24,
+   "happiness": 24
+  }
+ ],
+ "farms": [
+  {
+   "place": "Agricultural Test Site",
+   "currency": "item_domain_jinlong_coupon",
+   "levels": [
+    {
+     "level": 1,
+     "levelUpCost": 500,
+     "unlockInnLevel": 0,
+     "depotCapacity": 6,
+     "autoReclaim": true,
+     "autoHarvest": true,
+     "enableMutation": false,
+     "enableNeighborIncrease": false
+    },
+    {
+     "level": 2,
+     "levelUpCost": 2000,
+     "unlockInnLevel": 0,
+     "depotCapacity": 12,
+     "autoReclaim": true,
+     "autoHarvest": true,
+     "enableMutation": false,
+     "enableNeighborIncrease": false
+    },
+    {
+     "level": 3,
+     "levelUpCost": 10000,
+     "unlockInnLevel": 0,
+     "depotCapacity": 18,
+     "autoReclaim": true,
+     "autoHarvest": true,
+     "enableMutation": false,
+     "enableNeighborIncrease": false
+    },
+    {
+     "level": 4,
+     "levelUpCost": 50000,
+     "unlockInnLevel": 0,
+     "depotCapacity": 24,
+     "autoReclaim": true,
+     "autoHarvest": true,
+     "enableMutation": false,
+     "enableNeighborIncrease": false
+    }
+   ]
+  },
+  {
+   "place": "Si's Painting",
+   "currency": "item_inn_gold",
+   "levels": [
+    {
+     "level": 1,
+     "levelUpCost": 10,
+     "unlockInnLevel": 1,
+     "depotCapacity": 6,
+     "autoReclaim": true,
+     "autoHarvest": true,
+     "enableMutation": false,
+     "enableNeighborIncrease": false
+    },
+    {
+     "level": 2,
+     "levelUpCost": 50,
+     "unlockInnLevel": 2,
+     "depotCapacity": 12,
+     "autoReclaim": true,
+     "autoHarvest": true,
+     "enableMutation": false,
+     "enableNeighborIncrease": false
+    },
+    {
+     "level": 3,
+     "levelUpCost": 800,
+     "unlockInnLevel": 3,
+     "depotCapacity": 18,
+     "autoReclaim": true,
+     "autoHarvest": true,
+     "enableMutation": true,
+     "enableNeighborIncrease": true
+    },
+    {
+     "level": 4,
+     "levelUpCost": 1500,
+     "unlockInnLevel": 4,
+     "depotCapacity": 24,
+     "autoReclaim": true,
+     "autoHarvest": true,
+     "enableMutation": true,
+     "enableNeighborIncrease": true
+    }
+   ]
+  }
+ ],
+ "slotLimit": 50,
+ "plots": [
+  {
+   "id": "soil_sp_1",
+   "name": {
+    "en": "Reed Rye Plot",
+    "zh-TW": "灰蘆麥田塊",
+    "zh-CN": "灰芦麦田块",
+    "ja": "灰麦畑",
+    "ko": "회보리 논배미"
+   },
+   "growSeconds": 43200,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_plant_sp_1",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "id": "soil_sp_2",
+   "name": {
+    "en": "Tartpepper Plot",
+    "zh-TW": "苦葉椒田塊",
+    "zh-CN": "苦叶椒田块",
+    "ja": "苦葉椒畑",
+    "ko": "쓴맛 나는 고추 논배미"
+   },
+   "growSeconds": 43200,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_plant_sp_2",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "id": "soil_sp_3",
+   "name": {
+    "en": "Redjade Ginseng Plot",
+    "zh-TW": "瓊葉蔘田塊",
+    "zh-CN": "琼叶参田块",
+    "ja": "玉葉人参畑",
+    "ko": "홍옥 인삼 논배미"
+   },
+   "growSeconds": 43200,
+   "waterings": 3,
+   "yield": [
+    {
+     "id": "item_plant_sp_3",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "id": "soil_sp_4",
+   "name": {
+    "en": "Amber Rice Plot",
+    "zh-TW": "金石稻田塊",
+    "zh-CN": "金石稻田块",
+    "ja": "金石稲畑",
+    "ko": "금석벼 논배미"
+   },
+   "growSeconds": 43200,
+   "waterings": 3,
+   "yield": [
+    {
+     "id": "item_plant_sp_4",
+     "count": 6
+    }
+   ]
+  },
+  {
+   "id": "soil_corp_bean_1",
+   "name": {
+    "en": "Ballpea Plot",
+    "zh-TW": "球豆田塊",
+    "zh-CN": "球豆田块",
+    "ja": "丸豆畑",
+    "ko": "둥근 콩 논배미"
+   },
+   "growSeconds": 28800,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_corp_bean_1",
+     "count": 30
+    },
+    {
+     "id": "item_byproduct_bean_1",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "id": "soil_corp_cabbage_1",
+   "name": {
+    "en": "Cabbage Plot",
+    "zh-TW": "青菜田塊",
+    "zh-CN": "青菜田块",
+    "ja": "青野菜畑",
+    "ko": "청경채 논배미"
+   },
+   "growSeconds": 28800,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_corp_cabbage_1",
+     "count": 30
+    }
+   ],
+   "refined": [
+    {
+     "id": "item_corp_cabbage_1",
+     "count": 30
+    },
+    {
+     "id": "item_corp_cabbage_2",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "soil_corp_canolaflower_1",
+   "name": {
+    "en": "Oilseed Bloom Plot",
+    "zh-TW": "籽油花田塊",
+    "zh-CN": "籽油花田块",
+    "ja": "アブラ花畑",
+    "ko": "유채꽃 논배미"
+   },
+   "growSeconds": 28800,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_corp_canolaflower_1",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "soil_corp_mushroom_1",
+   "name": {
+    "en": "Relishroom Plot",
+    "zh-TW": "多味菇田塊",
+    "zh-CN": "多味菇田块",
+    "ja": "百味キノコ畑",
+    "ko": "다미버섯 논배미"
+   },
+   "growSeconds": 28800,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_corp_mushroom_1",
+     "count": 30
+    }
+   ],
+   "refined": [
+    {
+     "id": "item_corp_mushroom_1",
+     "count": 30
+    },
+    {
+     "id": "item_corp_mushroom_2",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "soil_corp_potato_1",
+   "name": {
+    "en": "Pingtuber Plot",
+    "zh-TW": "平薯田塊",
+    "zh-CN": "平薯田块",
+    "ja": "ひらいも畑",
+    "ko": "납작 감자 논배미"
+   },
+   "growSeconds": 28800,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_corp_potato_1",
+     "count": 30
+    },
+    {
+     "id": "item_byproduct_potato_1",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "id": "soil_corp_strawberry_1",
+   "name": {
+    "en": "Sourberry Plot",
+    "zh-TW": "青葉莓田塊",
+    "zh-CN": "青叶莓田块",
+    "ja": "サワーベリー畑",
+    "ko": "푸른잎베리 논배미"
+   },
+   "growSeconds": 28800,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_corp_strawberry_1",
+     "count": 30
+    }
+   ],
+   "refined": [
+    {
+     "id": "item_corp_strawberry_1",
+     "count": 30
+    },
+    {
+     "id": "item_corp_strawberry_2",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "soil_corp_sugarcane_1",
+   "name": {
+    "en": "Crunchcane Plot",
+    "zh-TW": "脆蔗田塊",
+    "zh-CN": "脆蔗田块",
+    "ja": "シャキキビ畑",
+    "ko": "사탕수수 논배미"
+   },
+   "growSeconds": 28800,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_corp_sugarcane_1",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "soil_corp_tomato_1",
+   "name": {
+    "en": "Matoberry Plot",
+    "zh-TW": "茄果田塊",
+    "zh-CN": "茄果田块",
+    "ja": "トマベリー畑",
+    "ko": "토마토 논배미"
+   },
+   "growSeconds": 28800,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_corp_tomato_1",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "soil_corp_whitegourd_1",
+   "name": {
+    "en": "Whitemelon Plot",
+    "zh-TW": "白瓜田塊",
+    "zh-CN": "白瓜田块",
+    "ja": "白瓜畑",
+    "ko": "월과 논배미"
+   },
+   "growSeconds": 28800,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_corp_whitegourd_1",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "soil_grass_1",
+   "name": {
+    "en": "Jincao Plot",
+    "zh-TW": "錦草田塊",
+    "zh-CN": "锦草田块",
+    "ja": "錦草畑",
+    "ko": "금초 논배미"
+   },
+   "growSeconds": 3600,
+   "waterings": 2,
+   "yield": [
+    {
+     "id": "item_plant_grass_1",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "soil_grass_2",
+   "name": {
+    "en": "Yazhen Plot",
+    "zh-TW": "芽針田塊",
+    "zh-CN": "芽针田块",
+    "ja": "芽針畑",
+    "ko": "야침 논배미"
+   },
+   "growSeconds": 3600,
+   "waterings": 2,
+   "yield": [
+    {
+     "id": "item_plant_grass_2",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "soil_moss_1",
+   "name": {
+    "en": "Buckflower Plot",
+    "zh-TW": "蕎花田塊",
+    "zh-CN": "荞花田块",
+    "ja": "蕎花畑",
+    "ko": "메밀꽃 논배미"
+   },
+   "growSeconds": 3600,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_plant_moss_1",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "soil_moss_2",
+   "name": {
+    "en": "Citrome Plot",
+    "zh-TW": "柑實田塊",
+    "zh-CN": "柑实田块",
+    "ja": "シトローム畑",
+    "ko": "시트론 논배미"
+   },
+   "growSeconds": 3600,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_plant_moss_2",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "soil_bbflower_1",
+   "name": {
+    "en": "Aketine Plot",
+    "zh-TW": "酮化灌木田塊",
+    "zh-CN": "酮化灌木田块",
+    "ja": "アケトン樹木畑",
+    "ko": "아케톤 논배미"
+   },
+   "growSeconds": 300,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_plant_bbflower_1",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "soil_moss_3",
+   "name": {
+    "en": "Sandleaf Plot",
+    "zh-TW": "砂葉田塊",
+    "zh-CN": "砂叶田块",
+    "ja": "サンドリーフ畑",
+    "ko": "샌드리프 논배미"
+   },
+   "growSeconds": 300,
+   "waterings": 1,
+   "yield": [
+    {
+     "id": "item_plant_moss_3",
+     "count": 20
+    }
+   ]
+  }
+ ],
+ "fertilizers": [
+  {
+   "id": "item_muck_feces_1",
+   "faster": 1
+  },
+  {
+   "id": "item_muck_inn_1",
+   "faster": 12
+  },
+  {
+   "id": "item_muck_xiranite_1",
+   "more": 1
+  },
+  {
+   "id": "item_muck_inn_4",
+   "faster": 12,
+   "more": 3
+  }
+ ],
+ "increase": {
+  "0": 0,
+  "1": 1,
+  "2": 2,
+  "3": 2
+ },
+ "terms": {
+  "A Day to Remember": {
+   "en": "A Day to Remember",
+   "zh-TW": "紀念日",
+   "zh-CN": "纪念日",
+   "ja": "記念日",
+   "ko": "기념일"
+  },
+  "Innkeeping EXP": {
+   "en": "Innkeeping EXP",
+   "zh-TW": "客棧經營經驗",
+   "zh-CN": "客栈经营经验",
+   "ja": "宿屋営業経験",
+   "ko": "객잔 운영 경험치"
+  },
+  "Choice": {
+   "en": "Choice",
+   "zh-TW": "珍饈",
+   "zh-CN": "珍馐",
+   "ja": "極上",
+   "ko": "진수성찬"
+  },
+  "Plot": {
+   "en": "Plot",
+   "zh-TW": "田塊",
+   "zh-CN": "田块",
+   "ja": "畑",
+   "ko": "논배미"
+  },
+  "Kitchen": {
+   "en": "Kitchen",
+   "zh-TW": "廚房",
+   "zh-CN": "厨房",
+   "ja": "キッチン",
+   "ko": "주방"
+  },
+  "Innkeeping": {
+   "en": "Innkeeping",
+   "zh-TW": "客棧經營",
+   "zh-CN": "客栈经营",
+   "ja": "宿屋営業",
+   "ko": "객잔 운영"
+  },
+  "Yuanyuan Manor Inn": {
+   "en": "Yuanyuan Manor Inn",
+   "zh-TW": "緣緣莊客棧",
+   "zh-CN": "缘缘庄客栈",
+   "ja": "宿屋・縁縁荘",
+   "ko": "인연 마을 객잔"
+  },
+  "Si's Painting": {
+   "en": "Si's Painting",
+   "zh-TW": "祀的畫",
+   "zh-CN": "祀的画",
+   "ja": "スーの絵",
+   "ko": "사의 그림"
+  },
+  "Wuling": {
+   "en": "Wuling",
+   "zh-TW": "武陵地區",
+   "zh-CN": "武陵地区",
+   "ja": "武陵地域",
+   "ko": "무릉 지역"
+  },
+  "Inn Rating": {
+   "en": "Inn Rating",
+   "zh-TW": "客棧評級",
+   "zh-CN": "客栈评级",
+   "ja": "宿屋評価",
+   "ko": "객잔 평가 등급"
+  },
+  "Spirit Money": {
+   "en": "Spirit Money",
+   "zh-TW": "煙火錢",
+   "zh-CN": "烟火钱",
+   "ja": "活気銭",
+   "ko": "연화전"
+  },
+  "Gourmand": {
+   "en": "Gourmand",
+   "zh-TW": "老饕",
+   "zh-CN": "老饕",
+   "ja": "食通",
+   "ko": "미식가"
+  },
+  "Ranch": {
+   "en": "Ranch",
+   "zh-TW": "牧場",
+   "zh-CN": "牧场",
+   "ja": "牧場",
+   "ko": "목장"
+  },
+  "Auto-Farmer": {
+   "en": "Auto-Farmer",
+   "zh-TW": "自動農植機",
+   "zh-CN": "自动农植机",
+   "ja": "自動農業マシン",
+   "ko": "농업 자동화 설비"
+  },
+  "Agricultural Test Site": {
+   "en": "Agricultural Test Site",
+   "zh-TW": "實驗作物測試區",
+   "zh-CN": "实验作物试点区",
+   "ja": "実験栽培試行区",
+   "ko": "실험 작물 시범 구역"
+  },
+  "Trial Run": {
+   "en": "Trial Run",
+   "zh-TW": "試營運",
+   "zh-CN": "试营业",
+   "ja": "プレオープン",
+   "ko": "시범 운영"
+  },
+  "Refine Crop": {
+   "en": "Refine Crop",
+   "zh-TW": "作物優質化",
+   "zh-CN": "作物优质化",
+   "ja": "高品質作物",
+   "ko": "작물 고급화"
+  },
+  "Green Touch": {
+   "en": "Green Touch",
+   "zh-TW": "相接增產",
+   "zh-CN": "相接增产",
+   "ja": "隣接増産",
+   "ko": "증산 효과"
+  },
+  "A Painting Open for Business": {
+   "en": "A Painting Open for Business",
+   "zh-TW": "開畫大吉",
+   "zh-CN": "开画大吉",
+   "ja": "画中で商売繁盛",
+   "ko": "그림 개업"
+  },
+  "Paint with Fresh Ink": {
+   "en": "Paint with Fresh Ink",
+   "zh-TW": "著新墨",
+   "zh-CN": "着新墨",
+   "ja": "新たなる墨",
+   "ko": "새로운 먹빛을 더하리라"
+  },
+  "Wuling Stock Bill": {
+   "en": "Wuling Stock Bill",
+   "zh-TW": "武陵調度券",
+   "zh-CN": "武陵调度券",
+   "ja": "武陵取引券",
+   "ko": "무릉 관리권"
+  },
+  "Theme": {
+   "en": "Theme",
+   "zh-TW": "主題經營",
+   "zh-CN": "主题经营",
+   "ja": "テーマ営業",
+   "ko": "테마 운영"
+  },
+  "Satiety": {
+   "en": "Satiety",
+   "zh-TW": "飽食度",
+   "zh-CN": "饱食值",
+   "ja": "満腹度",
+   "ko": "포만도"
+  },
+  "Happiness": {
+   "en": "Happiness",
+   "zh-TW": "歡欣度",
+   "zh-CN": "欢欣度",
+   "ja": "気分値",
+   "ko": "행복도"
+  },
+  "Inn Stars": {
+   "en": "Inn Stars",
+   "zh-TW": "客棧總評星數",
+   "zh-CN": "客栈总评星数",
+   "ja": "総格付け★数",
+   "ko": "객잔 총성급 수"
+  },
+  "Patrons": {
+   "en": "patrons",
+   "zh-TW": "客源",
+   "zh-CN": "客源",
+   "ja": "見込み客",
+   "ko": "손님 유입"
+  },
+  "Full Blaze": {
+   "en": "Full Blaze",
+   "zh-TW": "滿堂彩",
+   "zh-CN": "满堂彩",
+   "ja": "大繁盛",
+   "ko": "피크타임"
+  },
+  "Job Rusher": {
+   "en": "Job Rusher",
+   "zh-TW": "手不停",
+   "zh-CN": "手不停",
+   "ja": "コマメ",
+   "ko": "열일이"
+  }
+ },
+ "wikigg": {
+  "yieldPer": "hour",
+  "themes": 14,
+  "stars": 70,
+  "differ": {
+   "price": {
+    "item_inn_dish_36": 90
+   },
+   "ingredient": {
+    "item_inn_dish_25": [
+     "item_corp_tomato_1",
+     "item_Ingredient_flour_1"
+    ]
+   }
+  }
+ },
+ "items": {
+  "item_Ingredient_flour_1": {
+   "en": "Flour",
+   "zh-TW": "麵粉",
+   "zh-CN": "面粉",
+   "ja": "灰麦粉",
+   "ko": "밀가루"
+  },
+  "item_Ingredient_oil_1": {
+   "en": "Seed Oil",
+   "zh-TW": "菜籽油",
+   "zh-CN": "菜籽油",
+   "ja": "アブラ花オイル",
+   "ko": "유채기름"
+  },
+  "item_Ingredient_paprika_1": {
+   "en": "Ground Pepper",
+   "zh-TW": "辣椒粉",
+   "zh-CN": "辣椒粉",
+   "ja": "チリパウダー",
+   "ko": "고춧가루"
+  },
+  "item_Ingredient_spices_1": {
+   "en": "Spice Mix 130",
+   "zh-TW": "一百三十香",
+   "zh-CN": "一百三十香",
+   "ja": "百三十味",
+   "ko": "백삼십향"
+  },
+  "item_Ingredient_starch_1": {
+   "en": "Starch",
+   "zh-TW": "澱粉",
+   "zh-CN": "淀粉",
+   "ja": "デンプン",
+   "ko": "전분"
+  },
+  "item_Ingredient_sugar_1": {
+   "en": "Sugar",
+   "zh-TW": "砂糖",
+   "zh-CN": "砂糖",
+   "ja": "砂糖",
+   "ko": "설탕"
+  },
+  "item_byproduct_bean_1": {
+   "en": "Ballpea Pod",
+   "zh-TW": "球豆殼",
+   "zh-CN": "球豆壳",
+   "ja": "丸豆の殻",
+   "ko": "둥근 콩 껍질"
+  },
+  "item_byproduct_potato_1": {
+   "en": "Pingtuber Leaf",
+   "zh-TW": "平薯葉",
+   "zh-CN": "平薯叶",
+   "ja": "ひらいもの葉",
+   "ko": "납작 감자 잎"
+  },
+  "item_corp_bean_1": {
+   "en": "Ballpea",
+   "zh-TW": "球豆",
+   "zh-CN": "球豆",
+   "ja": "丸豆",
+   "ko": "둥근 콩"
+  },
+  "item_corp_cabbage_1": {
+   "en": "Cabbage",
+   "zh-TW": "青菜",
+   "zh-CN": "青菜",
+   "ja": "青野菜",
+   "ko": "청경채"
+  },
+  "item_corp_cabbage_2": {
+   "en": "Cabbage [A]",
+   "zh-TW": "優質青菜",
+   "zh-CN": "优质青菜",
+   "ja": "高品質青野菜",
+   "ko": "고급 청경채"
+  },
+  "item_corp_canolaflower_1": {
+   "en": "Oilseed Bloom",
+   "zh-TW": "籽油花",
+   "zh-CN": "籽油花",
+   "ja": "アブラ花",
+   "ko": "유채꽃"
+  },
+  "item_corp_mushroom_1": {
+   "en": "Relishroom",
+   "zh-TW": "多味菇",
+   "zh-CN": "多味菇",
+   "ja": "百味キノコ",
+   "ko": "다미버섯"
+  },
+  "item_corp_mushroom_2": {
+   "en": "Relishroom [A]",
+   "zh-TW": "優質多味菇",
+   "zh-CN": "优质多味菇",
+   "ja": "高品質百味キノコ",
+   "ko": "고급 다미버섯"
+  },
+  "item_corp_potato_1": {
+   "en": "Pingtuber",
+   "zh-TW": "平薯",
+   "zh-CN": "平薯",
+   "ja": "ひらいも",
+   "ko": "납작 감자"
+  },
+  "item_corp_strawberry_1": {
+   "en": "Sourberry",
+   "zh-TW": "青葉莓",
+   "zh-CN": "青叶莓",
+   "ja": "サワーベリー",
+   "ko": "푸른잎베리"
+  },
+  "item_corp_strawberry_2": {
+   "en": "Sourberry [A]",
+   "zh-TW": "優質青葉莓",
+   "zh-CN": "优质青叶莓",
+   "ja": "高品質サワーベリー",
+   "ko": "고급 푸른잎베리"
+  },
+  "item_corp_sugarcane_1": {
+   "en": "Crunchcane",
+   "zh-TW": "脆蔗",
+   "zh-CN": "脆蔗",
+   "ja": "シャキキビ",
+   "ko": "사탕수수"
+  },
+  "item_corp_tomato_1": {
+   "en": "Matoberry",
+   "zh-TW": "茄果",
+   "zh-CN": "茄果",
+   "ja": "トマベリー",
+   "ko": "토마토"
+  },
+  "item_corp_whitegourd_1": {
+   "en": "Whitemelon",
+   "zh-TW": "白瓜",
+   "zh-CN": "白瓜",
+   "ja": "白瓜",
+   "ko": "월과"
+  },
+  "item_diamond": {
+   "en": "Oroberyl",
+   "zh-TW": "嵌晶玉",
+   "zh-CN": "嵌晶玉",
+   "ja": "赤晶玉",
+   "ko": "오로베릴"
+  },
+  "item_domain_jinlong_coupon": {
+   "en": "Wuling Stock Bill",
+   "zh-TW": "武陵調度券",
+   "zh-CN": "武陵调度券",
+   "ja": "武陵取引券",
+   "ko": "무릉 관리권"
+  },
+  "item_gold": {
+   "en": "T-Creds",
+   "zh-TW": "折金票",
+   "zh-CN": "折金票",
+   "ja": "折金券",
+   "ko": "탈로시안 화폐"
+  },
+  "item_inn_dish_1": {
+   "en": "Meat Baozi",
+   "zh-TW": "肉包子",
+   "zh-CN": "肉包子",
+   "ja": "肉まん",
+   "ko": "고기찐빵"
+  },
+  "item_inn_dish_10": {
+   "en": "Sticky Rice Cake",
+   "zh-TW": "糯米涼糕",
+   "zh-CN": "糯米凉糕",
+   "ja": "もち米リャンガオ",
+   "ko": "찹쌀떡"
+  },
+  "item_inn_dish_11": {
+   "en": "Steamed Flan",
+   "zh-TW": "鮮奶蒸蛋",
+   "zh-CN": "鲜奶炖蛋",
+   "ja": "卵のミルク蒸し",
+   "ko": "달걀푸딩"
+  },
+  "item_inn_dish_12": {
+   "en": "Pea-Topped Noodles",
+   "zh-TW": "豌雜拌麵",
+   "zh-CN": "豌杂拌面",
+   "ja": "丸豆まぜ麺",
+   "ko": "콩 비빔면"
+  },
+  "item_inn_dish_13": {
+   "en": "Meaty Pilaf",
+   "zh-TW": "手抓飯",
+   "zh-CN": "手抓饭",
+   "ja": "肉入り炊き込みご飯",
+   "ko": "필라프"
+  },
+  "item_inn_dish_14": {
+   "en": "Fin Dumpling",
+   "zh-TW": "鱗肉水餃",
+   "zh-CN": "鳞肉水饺",
+   "ja": "鱗獣肉の水餃子",
+   "ko": "린수 만두"
+  },
+  "item_inn_dish_15": {
+   "en": "Tuber Fries",
+   "zh-TW": "炸薯條",
+   "zh-CN": "炸薯条",
+   "ja": "ひらいもフライ",
+   "ko": "감자튀김"
+  },
+  "item_inn_dish_16": {
+   "en": "Fin & Pickled Greens",
+   "zh-TW": "酸菜鱗肉",
+   "zh-CN": "酸菜鳞肉",
+   "ja": "鱗獣肉の漬物煮",
+   "ko": "절임채소 린수탕"
+  },
+  "item_inn_dish_17": {
+   "en": "Roasted Kebab",
+   "zh-TW": "烤肉串",
+   "zh-CN": "烤肉串",
+   "ja": "肉の串焼き",
+   "ko": "꼬치구이"
+  },
+  "item_inn_dish_18": {
+   "en": "Fin-Savory Shreds",
+   "zh-TW": "鱗香肉絲",
+   "zh-CN": "鳞香肉丝",
+   "ja": "細切り肉の鱗獣風味炒め",
+   "ko": "린향육슬"
+  },
+  "item_inn_dish_19": {
+   "en": "Beanpaste Tangyuan",
+   "zh-TW": "豆沙湯圓",
+   "zh-CN": "豆沙汤圆",
+   "ja": "こしあんの白玉団子",
+   "ko": "팥앙금 찹쌀경단"
+  },
+  "item_inn_dish_2": {
+   "en": "Hand-Kneaded Noodle",
+   "zh-TW": "手擀素麵",
+   "zh-CN": "手擀素面",
+   "ja": "手打ち麺",
+   "ko": "채소 손칼국수"
+  },
+  "item_inn_dish_20": {
+   "en": "Sourberry Pudding",
+   "zh-TW": "酸莓布丁",
+   "zh-CN": "酸莓布丁",
+   "ja": "サワーベリープリン",
+   "ko": "새콤한 베리푸딩"
+  },
+  "item_inn_dish_21": {
+   "en": "Salted Cheese Crackers",
+   "zh-TW": "鹹酪脆餅",
+   "zh-CN": "咸酪脆饼",
+   "ja": "ソルトチーズクッキー",
+   "ko": "치즈 크래커"
+  },
+  "item_inn_dish_22": {
+   "en": "Sweetbeans on Snow",
+   "zh-TW": "雪綿豆沙",
+   "zh-CN": "雪绵豆沙",
+   "ja": "雪綿あんこ",
+   "ko": "팥앙금 머랭 튀김"
+  },
+  "item_inn_dish_23": {
+   "en": "Chaoshou & Numbing Sauce",
+   "zh-TW": "老麻抄手",
+   "zh-CN": "老麻抄手",
+   "ja": "シビ辛ワンタン",
+   "ko": "마라맛 훈툰"
+  },
+  "item_inn_dish_24": {
+   "en": "Eight Treasure Rice",
+   "zh-TW": "八寶飯",
+   "zh-CN": "八宝饭",
+   "ja": "八宝飯",
+   "ko": "팔보 찹쌀밥"
+  },
+  "item_inn_dish_25": {
+   "en": "Roll of Fin-Supreme",
+   "zh-TW": "至臻鱗肉捲",
+   "zh-CN": "至臻鳞肉卷",
+   "ja": "プレミアム鱗獣フライロール",
+   "ko": "최고급 린수말이"
+  },
+  "item_inn_dish_26": {
+   "en": "Boundary Lung Roll",
+   "zh-TW": "界龍肉捲",
+   "zh-CN": "界龙肉卷",
+   "ja": "界龍ロール",
+   "ko": "계룡 고기말이"
+  },
+  "item_inn_dish_27": {
+   "en": "Berry Fruity Toss",
+   "zh-TW": "果味沙拉",
+   "zh-CN": "果味沙拉",
+   "ja": "フルーツサラダ",
+   "ko": "과일 샐러드"
+  },
+  "item_inn_dish_28": {
+   "en": "Mala Xiang Guo",
+   "zh-TW": "麻辣香鍋",
+   "zh-CN": "麻辣香锅",
+   "ja": "汁なし火鍋",
+   "ko": "마라샹궈"
+  },
+  "item_inn_dish_29": {
+   "en": "Clay Jar Meat",
+   "zh-TW": "罈子肉",
+   "zh-CN": "坛子肉",
+   "ja": "壺入り角煮",
+   "ko": "뚝배기 고기 조림"
+  },
+  "item_inn_dish_3": {
+   "en": "Mato & Egg",
+   "zh-TW": "番茄炒蛋",
+   "zh-CN": "番茄炒蛋",
+   "ja": "トマトと卵の炒め物",
+   "ko": "토마토 달걀볶음"
+  },
+  "item_inn_dish_30": {
+   "en": "Immortal Galore of Fortune",
+   "zh-TW": "福壽全",
+   "zh-CN": "福寿全",
+   "ja": "山海の贅沢煮",
+   "ko": "불도장"
+  },
+  "item_inn_dish_31": {
+   "en": "Sweet & Sour Fingot",
+   "zh-TW": "糖醋寶鱗",
+   "zh-CN": "糖醋宝鳞",
+   "ja": "あんかけ宝鱗",
+   "ko": "탕수 린수"
+  },
+  "item_inn_dish_32": {
+   "en": "\"Snowshroom & Lotus\" Soup",
+   "zh-TW": "「銀耳蓮子」羹",
+   "zh-CN": "“银耳莲子”羹",
+   "ja": "「白きくらげ」風スープ",
+   "ko": "'흰목이버섯 연밥' 수프"
+  },
+  "item_inn_dish_33": {
+   "en": "Fin-Mato Soup",
+   "zh-TW": "茄果鱗肉湯",
+   "zh-CN": "茄果鳞肉汤",
+   "ja": "トマベリーと鱗獣肉のスープ",
+   "ko": "토마토 린수탕"
+  },
+  "item_inn_dish_34": {
+   "en": "Hot & Sour Soup",
+   "zh-TW": "酸辣湯",
+   "zh-CN": "酸辣汤",
+   "ja": "サンラータン",
+   "ko": "산라탕"
+  },
+  "item_inn_dish_35": {
+   "en": "Melon & Meatball Soup",
+   "zh-TW": "白瓜肉丸湯",
+   "zh-CN": "白瓜肉丸汤",
+   "ja": "白瓜肉団子スープ",
+   "ko": "월과 고기완자탕"
+  },
+  "item_inn_dish_36": {
+   "en": "Cream of Shroom",
+   "zh-TW": "奶油蘑菇湯",
+   "zh-CN": "奶油蘑菇汤",
+   "ja": "クリームキノコスープ",
+   "ko": "버섯 크림수프"
+  },
+  "item_inn_dish_37": {
+   "en": "White Fin Broth",
+   "zh-TW": "白鱗高湯",
+   "zh-CN": "白鳞高汤",
+   "ja": "白鱗獣だしスープ",
+   "ko": "맑은 린수탕"
+  },
+  "item_inn_dish_38": {
+   "en": "Berry-Sweet Sip",
+   "zh-TW": "莓果甜湯",
+   "zh-CN": "莓果甜汤",
+   "ja": "ベリーのデザートスープ",
+   "ko": "달콤한 베리 화채"
+  },
+  "item_inn_dish_39": {
+   "en": "Tofu Bouquet Soup",
+   "zh-TW": "簇錦豆腐羹",
+   "zh-CN": "簇锦豆腐羹",
+   "ja": "錦花豆腐スープ",
+   "ko": "비단결 두부탕"
+  },
+  "item_inn_dish_4": {
+   "en": "Shredded Tuber & Pepper",
+   "zh-TW": "紅椒馬鈴薯絲",
+   "zh-CN": "红椒土豆丝",
+   "ja": "ジャガイモの辛炒め",
+   "ko": "홍고추 감자채"
+  },
+  "item_inn_dish_40": {
+   "en": "Goldfloss Chiffon",
+   "zh-TW": "金絲小貝",
+   "zh-CN": "金丝小贝",
+   "ja": "金糸ケーキ",
+   "ko": "황금실 미니 케이크"
+  },
+  "item_inn_dish_41": {
+   "en": "Snow-Veiled Mooncake",
+   "zh-TW": "雪紗蛋黃月餅",
+   "zh-CN": "雪纱蛋黄月饼",
+   "ja": "雪月の月餅",
+   "ko": "눈꽃 노른자 월병"
+  },
+  "item_inn_dish_42": {
+   "en": "Pearly Fruit Punch",
+   "zh-TW": "千果珍珠圓",
+   "zh-CN": "千果珍珠圆",
+   "ja": "パールフルーツポンチ",
+   "ko": "과일 버블티"
+  },
+  "item_inn_dish_43": {
+   "en": "Redbloom Cheesecake",
+   "zh-TW": "紅蕊乳酪蛋糕",
+   "zh-CN": "红蕊奶酪蛋糕",
+   "ja": "紅花のチーズケーキ",
+   "ko": "붉은 꽃술 치즈케이크"
+  },
+  "item_inn_dish_44": {
+   "en": "\"Spoon Swimmer\"",
+   "zh-TW": "「勺裡游」",
+   "zh-CN": "“勺里游”",
+   "ja": "「シャクナガシ」",
+   "ko": "'한입의 유람'"
+  },
+  "item_inn_dish_5": {
+   "en": "Yuanyuan Veggy Rice",
+   "zh-TW": "緣緣菜飯",
+   "zh-CN": "缘缘菜饭",
+   "ja": "縁縁炊き込みご飯",
+   "ko": "인연 마을 나물비빔밥"
+  },
+  "item_inn_dish_6": {
+   "en": "Shroom Dumpling",
+   "zh-TW": "菌菇蒸餃",
+   "zh-CN": "菌菇蒸饺",
+   "ja": "キノコの蒸し餃子",
+   "ko": "버섯 만두"
+  },
+  "item_inn_dish_7": {
+   "en": "Tonic Congee & Greens",
+   "zh-TW": "青菜養生粥",
+   "zh-CN": "青菜养生粥",
+   "ja": "青野菜のお粥",
+   "ko": "청경채 보양죽"
+  },
+  "item_inn_dish_8": {
+   "en": "Skilleted Fin",
+   "zh-TW": "香煎鱗肉",
+   "zh-CN": "香煎鳞肉",
+   "ja": "鱗獣肉の香ばし焼き",
+   "ko": "노릇한 린수 구이"
+  },
+  "item_inn_dish_9": {
+   "en": "Melon in Sauce",
+   "zh-TW": "茄汁白瓜",
+   "zh-CN": "茄汁白瓜",
+   "ja": "白瓜のトマベリー煮",
+   "ko": "토마토 월과 조림"
+  },
+  "item_inn_drink_1": {
+   "en": "Bowl of Tea",
+   "zh-TW": "大碗碎茶",
+   "zh-CN": "大碗碎茶",
+   "ja": "どんぶり碎茶",
+   "ko": "말차"
+  },
+  "item_inn_drink_10": {
+   "en": "Bottled Duskberry Juice",
+   "zh-TW": "瓶裝霞莓飲",
+   "zh-CN": "瓶装霞莓饮",
+   "ja": "瓶入りダスクベリーネクター",
+   "ko": "병에 담긴 노을베리 음료"
+  },
+  "item_inn_drink_2": {
+   "en": "Bottled Milk",
+   "zh-TW": "瓶裝獸奶",
+   "zh-CN": "瓶装兽奶",
+   "ja": "瓶入り獣乳",
+   "ko": "병에 담긴 우유"
+  },
+  "item_inn_drink_3": {
+   "en": "Corn Juice",
+   "zh-TW": "玉米汁",
+   "zh-CN": "玉米汁",
+   "ja": "コーンジュース",
+   "ko": "옥수수 주스"
+  },
+  "item_inn_drink_4": {
+   "en": "Bottled Canejuice",
+   "zh-TW": "瓶裝脆蔗汁",
+   "zh-CN": "瓶装脆蔗汁",
+   "ja": "瓶入りシャキキビジュース",
+   "ko": "병에 담긴 사탕수수 주스"
+  },
+  "item_inn_drink_5": {
+   "en": "Pear Blossom Tea",
+   "zh-TW": "梨花香茶",
+   "zh-CN": "梨花香茶",
+   "ja": "梨花茶",
+   "ko": "배꽃 향차"
+  },
+  "item_inn_drink_6": {
+   "en": "Seeker's Kohl",
+   "zh-TW": "遊人酒",
+   "zh-CN": "游人酒",
+   "ja": "吟遊酒",
+   "ko": "방랑주"
+  },
+  "item_inn_drink_7": {
+   "en": "Bottled Milk [A]",
+   "zh-TW": "瓶裝優質獸奶",
+   "zh-CN": "瓶装优质兽奶",
+   "ja": "瓶入り高品質獣乳",
+   "ko": "병에 담긴 고급 우유"
+  },
+  "item_inn_drink_8": {
+   "en": "Vintage Grapedew",
+   "zh-TW": "陳釀葡萄露",
+   "zh-CN": "陈酿葡萄露",
+   "ja": "熟成ぶどうの雫",
+   "ko": "숙성 포도 음료"
+  },
+  "item_inn_drink_9": {
+   "en": "Pre-Tide Lungjing",
+   "zh-TW": "潮前龍井",
+   "zh-CN": "潮前龙井",
+   "ja": "潮前ロンジン茶",
+   "ko": "조전용정"
+  },
+  "item_inn_drink_water": {
+   "en": "Potable Water",
+   "zh-TW": "直飲水",
+   "zh-CN": "直饮水",
+   "ja": "飲料水",
+   "ko": "식수"
+  },
+  "item_inn_gold": {
+   "en": "Spirit Money",
+   "zh-TW": "煙火錢",
+   "zh-CN": "烟火钱",
+   "ja": "活気銭",
+   "ko": "연화전"
+  },
+  "item_inn_recipe_11": {
+   "en": "Recipe: Steamed Flan",
+   "zh-TW": "鮮奶蒸蛋食譜",
+   "zh-CN": "鲜奶炖蛋食谱",
+   "ja": "卵のミルク蒸しのレシピ",
+   "ko": "달걀푸딩 요리법"
+  },
+  "item_inn_recipe_12": {
+   "en": "Recipe: Pea-Topped Noodles",
+   "zh-TW": "豌雜拌麵食譜",
+   "zh-CN": "豌杂拌面食谱",
+   "ja": "丸豆まぜ麺のレシピ",
+   "ko": "콩 비빔면 요리법"
+  },
+  "item_inn_recipe_14": {
+   "en": "Recipe: Fin Dumpling",
+   "zh-TW": "鱗肉水餃食譜",
+   "zh-CN": "鳞肉水饺食谱",
+   "ja": "鱗獣肉の水餃子のレシピ",
+   "ko": "린수 만두 요리법"
+  },
+  "item_inn_recipe_15": {
+   "en": "Recipe: Tuber Fries",
+   "zh-TW": "炸薯條食譜",
+   "zh-CN": "炸薯条食谱",
+   "ja": "ひらいもフライのレシピ",
+   "ko": "감자튀김 요리법"
+  },
+  "item_inn_recipe_16": {
+   "en": "Recipe: Fin & Pickled Greens",
+   "zh-TW": "酸菜鱗肉食譜",
+   "zh-CN": "酸菜鳞肉食谱",
+   "ja": "鱗獣肉の漬物煮のレシピ",
+   "ko": "절임채소 린수탕 요리법"
+  },
+  "item_inn_recipe_17": {
+   "en": "Recipe: Roasted Kebab",
+   "zh-TW": "烤肉串食譜",
+   "zh-CN": "烤肉串食谱",
+   "ja": "肉の串焼きのレシピ",
+   "ko": "꼬치구이 요리법"
+  },
+  "item_inn_recipe_18": {
+   "en": "Recipe: Fin-Savory Shreds",
+   "zh-TW": "鱗香肉絲食譜",
+   "zh-CN": "鳞香肉丝食谱",
+   "ja": "細切り肉の鱗獣風味炒めのレシピ",
+   "ko": "린향육슬 요리법"
+  },
+  "item_inn_recipe_20": {
+   "en": "Recipe: Sourberry Pudding",
+   "zh-TW": "酸莓布丁食譜",
+   "zh-CN": "酸莓布丁食谱",
+   "ja": "サワーベリープリンのレシピ",
+   "ko": "새콤한 베리푸딩 요리법"
+  },
+  "item_inn_recipe_21": {
+   "en": "Recipe: Salted Cheese Crackers",
+   "zh-TW": "鹹酪脆餅食譜",
+   "zh-CN": "咸酪脆饼食谱",
+   "ja": "ソルトチーズクッキーのレシピ",
+   "ko": "치즈 크래커 요리법"
+  },
+  "item_inn_recipe_22": {
+   "en": "Recipe: Sweetbeans on Snow",
+   "zh-TW": "雪綿豆沙食譜",
+   "zh-CN": "雪绵豆沙食谱",
+   "ja": "雪綿あんこのレシピ",
+   "ko": "팥앙금 머랭 튀김 요리법"
+  },
+  "item_inn_recipe_23": {
+   "en": "Recipe: Chaoshou & Numbing Sauce",
+   "zh-TW": "老麻抄手食譜",
+   "zh-CN": "老麻抄手食谱",
+   "ja": "シビ辛ワンタンのレシピ",
+   "ko": "마라맛 훈툰 요리법"
+  },
+  "item_inn_recipe_25": {
+   "en": "Recipe: Roll of Fin-Supreme",
+   "zh-TW": "至臻鱗肉捲食譜",
+   "zh-CN": "至臻鳞肉卷食谱",
+   "ja": "プレミアム鱗獣フライロールのレシピ",
+   "ko": "최고급 린수말이 요리법"
+  },
+  "item_inn_recipe_26": {
+   "en": "Recipe: Boundary Lung Roll",
+   "zh-TW": "界龍肉捲食譜",
+   "zh-CN": "界龙肉卷食谱",
+   "ja": "界龍ロールのレシピ",
+   "ko": "계룡 고기말이 요리법"
+  },
+  "item_inn_recipe_28": {
+   "en": "Recipe: Mala Xiang Guo",
+   "zh-TW": "麻辣香鍋食譜",
+   "zh-CN": "麻辣香锅食谱",
+   "ja": "汁なし火鍋のレシピ",
+   "ko": "마라샹궈 요리법"
+  },
+  "item_inn_recipe_29": {
+   "en": "Recipe: Clay Jar Meat",
+   "zh-TW": "罈子肉食譜",
+   "zh-CN": "坛子肉食谱",
+   "ja": "壺入り角煮のレシピ",
+   "ko": "뚝배기 고기 조림 요리법"
+  },
+  "item_inn_recipe_30": {
+   "en": "Recipe: Immortal Galore of Fortune",
+   "zh-TW": "福壽全食譜",
+   "zh-CN": "福寿全食谱",
+   "ja": "山海の贅沢煮のレシピ",
+   "ko": "불도장 요리법"
+  },
+  "item_inn_recipe_31": {
+   "en": "Recipe: Sweet & Sour Fingot",
+   "zh-TW": "糖醋寶鱗食譜",
+   "zh-CN": "糖醋宝鳞食谱",
+   "ja": "あんかけ宝鱗のレシピ",
+   "ko": "탕수 린수 요리법"
+  },
+  "item_inn_recipe_32": {
+   "en": "Recipe: \"Snowshroom & Lotus\" Soup",
+   "zh-TW": "「銀耳蓮子」羹食譜",
+   "zh-CN": "“银耳莲子”羹食谱",
+   "ja": "「白きくらげ」風スープのレシピ",
+   "ko": "'흰목이버섯 연밥' 수프 요리법"
+  },
+  "item_inn_recipe_36": {
+   "en": "Recipe: Cream of Shroom",
+   "zh-TW": "奶油蘑菇湯食譜",
+   "zh-CN": "奶油蘑菇汤食谱",
+   "ja": "クリームキノコスープのレシピ",
+   "ko": "버섯 크림수프 요리법"
+  },
+  "item_inn_recipe_37": {
+   "en": "Recipe: White Fin Broth",
+   "zh-TW": "白鱗高湯食譜",
+   "zh-CN": "白鳞高汤食谱",
+   "ja": "白鱗獣だしスープのレシピ",
+   "ko": "맑은 린수탕 요리법"
+  },
+  "item_inn_recipe_38": {
+   "en": "Recipe: Berry-Sweet Sip",
+   "zh-TW": "莓果甜湯食譜",
+   "zh-CN": "莓果甜汤食谱",
+   "ja": "ベリーのデザートスープのレシピ",
+   "ko": "달콤한 베리 화채 요리법"
+  },
+  "item_inn_recipe_39": {
+   "en": "Recipe: Tofu Bouquet Soup",
+   "zh-TW": "簇錦豆腐羹食譜",
+   "zh-CN": "簇锦豆腐羹食谱",
+   "ja": "錦花豆腐スープのレシピ",
+   "ko": "비단결 두부탕 요리법"
+  },
+  "item_inn_recipe_41": {
+   "en": "Recipe: Snow-Veiled Mooncake",
+   "zh-TW": "雪紗蛋黃月餅食譜",
+   "zh-CN": "雪纱蛋黄月饼食谱",
+   "ja": "雪月の月餅のレシピ",
+   "ko": "눈꽃 노른자 월병 요리법"
+  },
+  "item_inn_recipe_42": {
+   "en": "Recipe: Pearly Fruit Punch",
+   "zh-TW": "千果珍珠圓食譜",
+   "zh-CN": "千果珍珠圆食谱",
+   "ja": "パールフルーツポンチのレシピ",
+   "ko": "과일 버블티 요리법"
+  },
+  "item_inn_recipe_43": {
+   "en": "Recipe: Redbloom Cheesecake",
+   "zh-TW": "紅蕊乳酪蛋糕食譜",
+   "zh-CN": "红蕊奶酪蛋糕食谱",
+   "ja": "紅花のチーズケーキのレシピ",
+   "ko": "붉은 꽃술 치즈케이크 요리법"
+  },
+  "item_inn_recipe_6": {
+   "en": "Recipe: Shroom Dumpling",
+   "zh-TW": "菌菇蒸餃食譜",
+   "zh-CN": "菌菇蒸饺食谱",
+   "ja": "キノコの蒸し餃子のレシピ",
+   "ko": "버섯 만두 요리법"
+  },
+  "item_inn_recipe_7": {
+   "en": "Recipe: Tonic Congee & Greens",
+   "zh-TW": "青菜養生粥食譜",
+   "zh-CN": "青菜养生粥食谱",
+   "ja": "青野菜のお粥のレシピ",
+   "ko": "청경채 보양죽 요리법"
+  },
+  "item_inn_recipe_9": {
+   "en": "Recipe: Melon in Sauce",
+   "zh-TW": "茄汁白瓜食譜",
+   "zh-CN": "茄汁白瓜食谱",
+   "ja": "白瓜のトマベリー煮のレシピ",
+   "ko": "토마토 월과 조림 요리법"
+  },
+  "item_muck_feces_1": {
+   "en": "Burdo-Muck",
+   "zh-TW": "馱獸糞便",
+   "zh-CN": "驮兽粪便",
+   "ja": "駄獣のフン",
+   "ko": "버든비스트의 배설물"
+  },
+  "item_muck_inn_1": {
+   "en": "Bumper-Speed",
+   "zh-TW": "增速膨地啪",
+   "zh-CN": "增速膨地啪",
+   "ja": "効率化ポンポン肥料",
+   "ko": "가속 팽지박"
+  },
+  "item_muck_inn_4": {
+   "en": "Bumper-Supreme",
+   "zh-TW": "臻品膨地啪",
+   "zh-CN": "臻品膨地啪",
+   "ja": "特撰ポンポン肥料",
+   "ko": "진품 팽지박"
+  },
+  "item_muck_xiranite_1": {
+   "en": "Bumper-Rich",
+   "zh-TW": "膨地啪",
+   "zh-CN": "膨地啪",
+   "ja": "ポンポン肥料",
+   "ko": "팽지박"
+  },
+  "item_plant_bbflower_1": {
+   "en": "Aketine",
+   "zh-TW": "酮化灌木",
+   "zh-CN": "酮化灌木",
+   "ja": "アケトン樹木",
+   "ko": "아케톤"
+  },
+  "item_plant_grass_1": {
+   "en": "Jincao",
+   "zh-TW": "錦草",
+   "zh-CN": "锦草",
+   "ja": "錦草",
+   "ko": "금초"
+  },
+  "item_plant_grass_2": {
+   "en": "Yazhen",
+   "zh-TW": "芽針",
+   "zh-CN": "芽针",
+   "ja": "芽針",
+   "ko": "야침"
+  },
+  "item_plant_grass_spc_1": {
+   "en": "Fluffed Jincao",
+   "zh-TW": "蓬茸錦草",
+   "zh-CN": "蓬茸锦草",
+   "ja": "毛羽錦草",
+   "ko": "우거진 금초"
+  },
+  "item_plant_grass_spc_2": {
+   "en": "Thorny Yazhen",
+   "zh-TW": "荊刺芽針",
+   "zh-CN": "荆刺芽针",
+   "ja": "茨芽針",
+   "ko": "가시 야침"
+  },
+  "item_plant_moss_1": {
+   "en": "Buckflower",
+   "zh-TW": "蕎花",
+   "zh-CN": "荞花",
+   "ja": "蕎花",
+   "ko": "메밀꽃"
+  },
+  "item_plant_moss_2": {
+   "en": "Citrome",
+   "zh-TW": "柑實",
+   "zh-CN": "柑实",
+   "ja": "シトローム",
+   "ko": "시트론"
+  },
+  "item_plant_moss_3": {
+   "en": "Sandleaf",
+   "zh-TW": "砂葉",
+   "zh-CN": "砂叶",
+   "ja": "サンドリーフ",
+   "ko": "샌드리프"
+  },
+  "item_plant_moss_spc_1": {
+   "en": "Firebuckle",
+   "zh-TW": "映火蕎花",
+   "zh-CN": "映火荞花",
+   "ja": "火映蕎花",
+   "ko": "화염 메밀꽃"
+  },
+  "item_plant_moss_spc_2": {
+   "en": "Umbraline",
+   "zh-TW": "黯銀柑實",
+   "zh-CN": "黯银柑实",
+   "ja": "黒銀シトローム",
+   "ko": "다크 시트론"
+  },
+  "item_plant_sp_1": {
+   "en": "Reed Rye",
+   "zh-TW": "灰蘆麥",
+   "zh-CN": "灰芦麦",
+   "ja": "灰麦",
+   "ko": "회보리"
+  },
+  "item_plant_sp_2": {
+   "en": "Tartpepper",
+   "zh-TW": "苦葉椒",
+   "zh-CN": "苦叶椒",
+   "ja": "苦葉椒",
+   "ko": "쓴맛 나는 고추"
+  },
+  "item_plant_sp_3": {
+   "en": "Redjade Ginseng",
+   "zh-TW": "瓊葉蔘",
+   "zh-CN": "琼叶参",
+   "ja": "玉葉人参",
+   "ko": "홍옥 인삼"
+  },
+  "item_plant_sp_4": {
+   "en": "Amber Rice",
+   "zh-TW": "金石稻",
+   "zh-CN": "金石稻",
+   "ja": "金石稲",
+   "ko": "금석벼"
+  },
+  "item_ranch_egg_1": {
+   "en": "Egg",
+   "zh-TW": "禽蛋",
+   "zh-CN": "禽蛋",
+   "ja": "卵",
+   "ko": "알"
+  },
+  "item_ranch_egg_2": {
+   "en": "Egg [A]",
+   "zh-TW": "優質禽蛋",
+   "zh-CN": "优质禽蛋",
+   "ja": "高品質な卵",
+   "ko": "고급 알"
+  },
+  "item_ranch_fishmeat_1": {
+   "en": "Fin Fillet",
+   "zh-TW": "鱗肉",
+   "zh-CN": "鳞肉",
+   "ja": "鱗獣の肉",
+   "ko": "린수 고기"
+  },
+  "item_ranch_fishmeat_2": {
+   "en": "Fin Fillet [A]",
+   "zh-TW": "優質鱗肉",
+   "zh-CN": "优质鳞肉",
+   "ja": "高品質鱗獣の肉",
+   "ko": "고급 린수 고기"
+  },
+  "item_ranch_fodder_1": {
+   "en": "Yummy Feed",
+   "zh-TW": "飽食飼料",
+   "zh-CN": "饱食饲料",
+   "ja": "満腹飼料",
+   "ko": "포만 사료"
+  },
+  "item_ranch_fodder_2": {
+   "en": "Double-Yummy Feed",
+   "zh-TW": "雙效飽食飼料",
+   "zh-CN": "双效饱食饲料",
+   "ja": "複合満腹飼料",
+   "ko": "복합 포만 사료"
+  },
+  "item_ranch_meat_1": {
+   "en": "Meat",
+   "zh-TW": "肉塊",
+   "zh-CN": "肉块",
+   "ja": "肉",
+   "ko": "고깃덩이"
+  },
+  "item_ranch_meat_2": {
+   "en": "Meat [A]",
+   "zh-TW": "優質肉塊",
+   "zh-CN": "优质肉块",
+   "ja": "高品質肉",
+   "ko": "고급 고깃덩이"
+  },
+  "item_ranch_milk_1": {
+   "en": "Milk",
+   "zh-TW": "獸奶",
+   "zh-CN": "兽奶",
+   "ja": "獣乳",
+   "ko": "우유"
+  },
+  "item_ranch_milk_2": {
+   "en": "Milk [A]",
+   "zh-TW": "優質獸奶",
+   "zh-CN": "优质兽奶",
+   "ja": "高品質獣乳",
+   "ko": "고급 우유"
+  }
+ }
+}

@@ -1,0 +1,1116 @@
+{
+ "id": "e7m4",
+ "name": {
+  "en": "Surging From a Withered Spring",
+  "zh-TW": "舊泉涸處新潮生",
+  "zh-CN": "旧泉涸处新潮生",
+  "ja": "泉涸れて潮生ず",
+  "ko": "고갈된 터전의 새로운 물결"
+ },
+ "description": {
+  "en": "Accompany Tangtang to the Ancestral Spring and confront Ruan Yi.",
+  "zh-TW": "陪同湯湯前往祖泉，直面阮一。",
+  "zh-CN": "陪同汤汤前往祖泉，直面阮一。",
+  "ja": "タンタンと一緒に祖泉に向かい、ルアン・イーと真っ向勝負をしよう。",
+  "ko": "탕탕을 따라 선조의 샘으로 이동하여 원일과 만나야 한다."
+ },
+ "parts": [
+  "e7m4"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 7,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "The Long Feud",
+   "zh-TW": "鬩牆",
+   "zh-CN": "阋墙",
+   "ja": "永き因縁",
+   "ko": "내부 분열"
+  }
+ },
+ "prev": {
+  "id": "e7m3",
+  "name": {
+   "en": "The Flow Splits Course",
+   "zh-TW": "分道揚鑣",
+   "zh-CN": "分道扬镳",
+   "ja": "別離の時",
+   "ko": "각자의 길"
+  }
+ },
+ "next": {
+  "id": "c27m1",
+  "name": {
+   "en": "A River Restless in Still Winds",
+   "zh-TW": "風平水不靜",
+   "zh-CN": "风平水不静",
+   "ja": "凪ぐ風、騒ぐ波",
+   "ko": "잠잠한 바람, 요동치는 물결"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e7m4_q#1",
+    "e7m4_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Tangtang",
+     "zh-TW": "與湯湯交談",
+     "zh-CN": "与汤汤交谈",
+     "ja": "タンタンと話す",
+     "ko": "탕탕과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m4_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat Ruan Yi",
+     "zh-TW": "擊敗阮一",
+     "zh-CN": "击败阮一",
+     "ja": "ルアン・イーを倒す",
+     "ko": "원일을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m4_q#4",
+    "e7m4_q#5",
+    "e7m4_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Tangtang",
+     "zh-TW": "與湯湯交談",
+     "zh-CN": "与汤汤交谈",
+     "ja": "タンタンと話す",
+     "ko": "탕탕과 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition",
+      "script chain"
+     ],
+     "items": [
+      {
+       "id": "dlg_e7m4_5",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e7m4_5_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Ruan Yi's quest for vengeance, the conflicts between Qingbo and Wuling... Are they truly just aftershocks of that past disaster?",
+          "zh-TW": "阮一的復仇，清波寨和武陵的矛盾，都只是過去那場災難的餘波嗎……",
+          "zh-CN": "阮一的复仇，清波寨和武陵的矛盾，都只是过去那场灾难的余波吗……",
+          "ja": "ルアンの復讐も、清波砦と武陵が揉めてたのも……全部、災害ってやつのせいだったのかな。",
+          "ko": "그러니까, 원일 씨의 복수부터 청파채와 무릉의 갈등까지... 전부 다 과거에 있었던 그 재앙 때문인 거지...?"
+         }
+        },
+        {
+         "key": "dlg_e7m4_5_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Endmin, are you still thinking about Ruan Yi?",
+          "zh-TW": "管理員，你還在想阮一的事情嗎？",
+          "zh-CN": "管理员，你还在想阮一的事情吗？",
+          "ja": "管理人、何かルアンさんのことで気がかりなことが……？",
+          "ko": "관리자, 아직도 원일 씨의 사건에 대해 생각하고 있는 거야?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e7m4_5_2_001",
+           "text": {
+            "en": "He was just acting on blind impulses.",
+            "zh-TW": "只是盲目的衝動。",
+            "zh-CN": "只是盲目的冲动。",
+            "ja": "ただの、衝動的な行動だったのかな……",
+            "ko": "그냥 맹목적인 충동이라고 생각해."
+           },
+           "lines": [
+            {
+             "key": "dlg_e7m4_5_018",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "It's not for me to judge how vengeance can blind a person... It wasn't me who lost family or friends.",
+              "zh-TW": "我不會去說「冤冤相報何時了」這樣的話……畢竟我不是當事人。",
+              "zh-CN": "我不会去说“冤冤相报何时了”这样的话……毕竟我不是当事人。",
+              "ja": "「憎しみからは何も生まれない」――当事者以外が口にできることではありませんが……",
+              "ko": "'복수는 또 다른 복수를 낳는다' 같은 말은 하지 않을게, 어쨌든 난 제삼자일 뿐이니까..."
+             }
+            },
+            {
+             "key": "dlg_e7m4_5_021",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Ruan Yi's impulsiveness killed him and fractured the Stockade.",
+              "zh-TW": "衝動最終葬送了阮一的性命，還讓清波寨四分五裂。",
+              "zh-CN": "冲动最终葬送了阮一的性命，还让清波寨四分五裂。",
+              "ja": "結局、ルアンさんは命を落とし、清波砦は引き裂かれて混乱に陥った……",
+              "ko": "하지만 그 충동이 원일 씨 본인의 목숨을 앗아간 건 물론, 청파채를 분열시킨 것도 맞아."
+             }
+            },
+            {
+             "key": "dlg_e7m4_5_022",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "His actions hurt too many people, especially those who trusted and loved him.",
+              "zh-TW": "他傷害了太多信任他和愛戴他的人。",
+              "zh-CN": "他伤害了太多信任他和爱戴他的人。",
+              "ja": "信じ、慕ってくれていた多くの人たちを傷つけてしまった……",
+              "ko": "원일 씨는 자기를 믿던 사람들과 자기를 사랑하던 사람, 그 모두한테 상처를 줬어."
+             }
+            },
+            {
+             "key": "dlg_e7m4_5_023",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "There are times when protecting a loved one is more difficult, and far more noble, than unleashing destruction in a moment of rage.",
+              "zh-TW": "有時候，保護自己所愛的，比一時衝動去破壞點什麼要更困難，也更崇高。",
+              "zh-CN": "有时候，保护自己所爱的，比一时冲动去破坏点什么要更困难，也更崇高。",
+              "ja": "大切な人を守ることは……一瞬の衝動で壊すことよりずっと難しく、価値のあることです。",
+              "ko": "때로는... 사랑하는 사람들을 지키는 일이 순간의 충동으로 무언가를 파괴하는 일보다 훨씬 더 힘들고 고귀할 때가 있거든."
+             }
+            },
+            {
+             "key": "dlg_e7m4_5_024",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "But Nefarith was more than happy to manipulate his rage. She took over Qingbo Stockade without getting personally involved.",
+              "zh-TW": "但是，聶菲斯應該很樂於利用他的衝動，她甚至不需要親自動手就能控制清波寨。",
+              "zh-CN": "但是，聂菲斯应该很乐于利用他的冲动，她甚至不需要亲自动手就能控制清波寨。",
+              "ja": "ネファリスにとってはこの衝動が好都合だったのでしょう……自分の手を汚さずに、清波砦を操ることができたのですから。",
+              "ko": "네파리스는 그런 충동의 마음을 능숙하게 이용했을 거야. 그런 방식이라면 직접 손을 대지 않고도 청파채를 지배할 수 있게 되니까."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e7m4_5_2_002",
+           "text": {
+            "en": "A poor soul struggling with his hatred.",
+            "zh-TW": "可憐之人的掙扎。",
+            "zh-CN": "可怜之人的挣扎。",
+            "ja": "哀しい足掻きだ……",
+            "ko": "불쌍한 사람의 처절한 몸부림이라고 생각해."
+           },
+           "lines": [
+            {
+             "key": "dlg_e7m4_5_019",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Ten years ago... The disaster coincided with the Polar Expedition. It was also the time when you last awakened, Endmin.",
+              "zh-TW": "十年前……是極點遠征的時間，也是管理員你上一次甦醒的時間。",
+              "zh-CN": "十年前……是极点远征的时间，也是管理员你上一次苏醒的时间。",
+              "ja": "10年前……極地遠征が行われ、管理人が以前、目覚めた時期でもあります。",
+              "ko": "십 년 전... 극점 원정이 있었던 시기지, 이전에 네가 깨어났던 순간이기도 하고."
+             }
+            },
+            {
+             "key": "dlg_e7m4_5_025",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "I knew very well how difficult things were for the entire Civilization Band...",
+              "zh-TW": "我很清楚，對於整個文明環帶而言，那是一段怎樣艱苦的時期……",
+              "zh-CN": "我很清楚，对于整个文明环带而言，那是一段怎样艰苦的时期……",
+              "ja": "当時、文明地帯がどれほど苦しい状況にあったか……私も覚えています。",
+              "ko": "그 시절이 문명 밴드 전체에게 얼마나 험난하고 가혹한 시기였는지... 난 누구보다 잘 알고 있어."
+             }
+            },
+            {
+             "key": "dlg_e7m4_5_026",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Disaster pushed people to desperation. Plenty of tragedies like Ruan Yi's were reported throughout the Band.",
+              "zh-TW": "災難把人們逼到了絕境，阮一這樣的悲劇，曾經在文明環帶比比皆是。",
+              "zh-CN": "灾难把人们逼到了绝境，阮一这样的悲剧，曾经在文明环带比比皆是。",
+              "ja": "災害によって人々は絶望の淵に追いやられ、今回のような悲劇も、決して珍しいものではありませんでした。",
+              "ko": "재앙은 사람들을 궁지로 몰아넣었고... 원일 씨가 겪었던 이런 비극도... 문명 밴드 곳곳에서 일어났었지."
+             }
+            },
+            {
+             "key": "dlg_e7m4_5_027",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "But Ruan Yi chose to pursue vengeance — and ended up hurting even more people. I cannot sympathize with his actions.",
+              "zh-TW": "但阮一為了自己的仇恨，傷害了更多的人，我也無法同情他。",
+              "zh-CN": "但阮一为了自己的仇恨，伤害了更多的人，我也无法同情他。",
+              "ja": "しかし、憎しみに囚われて多くの人を傷つけたルアンさんに……同情することは、私にはできません。",
+              "ko": "하지만 원일 씨는 자기의 복수를 위해 수많은 사람에게 피해를 줬어, 이건 어떻게 해도 합리화되지 않아."
+             }
+            },
+            {
+             "key": "dlg_e7m4_5_028",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "The future we are fighting so hard for ... must not be built on a never-ending cycle of violence.",
+              "zh-TW": "我們一直為之奮鬥的未來……不該建立在循環往復的暴力之上。",
+              "zh-CN": "我们一直为之奋斗的未来……不该建立在循环往复的暴力之上。",
+              "ja": "私たちが目指す未来……それは、憎しみや争いの上に築かれるべきではありませんから。",
+              "ko": "우리가 추구하는 미래는... 되풀이되는 폭력 위에 세워져서는 안 돼."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e7m4_5_2_003",
+           "text": {
+            "en": "I'm just angry at him for hurting Tangtang.",
+            "zh-TW": "我只會因為他傷害了湯湯而生氣。",
+            "zh-CN": "我只会因为他伤害了汤汤而生气。",
+            "ja": "タンタンを傷つけたことだけは許せない。",
+            "ko": "탕탕을 다치게 했다는 게 너무 화가 나..."
+           },
+           "lines": [
+            {
+             "key": "dlg_e7m4_5_020",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Tangtang may be in greater pain than she seems...",
+              "zh-TW": "湯湯……也許比她此刻表現的還要煎熬。",
+              "zh-CN": "汤汤……也许比她此刻表现的还要煎熬。",
+              "ja": "タンタン……きっと私たちの想像以上に苦しい思いをしているはずです……",
+              "ko": "탕탕은... 어쩌면 겉으로 보이는 것보다 훨씬 더 힘들거야."
+             }
+            },
+            {
+             "key": "dlg_e7m4_5_029",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Please take good care of her, Endmin.",
+              "zh-TW": "管理員，多照顧照顧她吧。",
+              "zh-CN": "管理员，多照顾照顾她吧。",
+              "ja": "管理人、どうか側で支えてあげてください。",
+              "ko": "관리자, 우리가 곁에 있어 주자."
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "key": "dlg_e7m4_5_016",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Ruan Yi's fall made things worse for her, and for Qingbo Stockade as well.",
+          "zh-TW": "無論如何，阮一的死只會讓清波寨的境遇變得更糟。",
+          "zh-CN": "无论如何，阮一的死只会让清波寨的境遇变得更糟。",
+          "ja": "ルアンさんが亡くなったことで、清波砦の状況は……これまで以上に、もっと厳しいものになるでしょう。",
+          "ko": "어쨌든, 원일 씨의 죽음은 청파채의 상황을 더 악화시킬 뿐이니까."
+         }
+        },
+        {
+         "key": "dlg_e7m4_5_017",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "...And we got Nefarith and Ardashir to deal with.",
+          "zh-TW": "……還有聶菲斯和阿達希爾。",
+          "zh-CN": "……还有聂菲斯和阿达希尔。",
+          "ja": "……ネファリスと、アルダシルもいるし……",
+          "ko": "...네파리스랑 아다시르도 아직 있잖아."
+         }
+        },
+        {
+         "key": "dlg_e7m4_5_015",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "What the hell are they trying to achieve?",
+          "zh-TW": "他們的目的到底是什麼？",
+          "zh-CN": "他们的目的到底是什么？",
+          "ja": "あの2人……何考えてんだろ。",
+          "ko": "대체 무슨 목적을 갖고 있는 걸까?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e7m4_5_1_001",
+           "text": {
+            "en": "I have a feeling...",
+            "zh-TW": "我有一種預感……",
+            "zh-CN": "我有一种预感……",
+            "ja": "何となく……",
+            "ko": "왠지 모를 예감이 들어..."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e7m4_5_1_002",
+           "text": {
+            "en": "We might see them again soon.",
+            "zh-TW": "很快就會再見到他們。",
+            "zh-CN": "很快就会再见到他们。",
+            "ja": "またすぐ会うことになる気がする。",
+            "ko": "곧 다시 만나게 될 거야."
+           },
+           "lines": []
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "radio_e7m4_5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e7m4_5_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I wonder how Tangtang is doing...",
+          "zh-TW": "不知道湯湯現在怎麼樣了……",
+          "zh-CN": "不知道汤汤现在怎么样了……",
+          "ja": "タンタン、大丈夫かな……",
+          "ko": "탕탕 말이야, 이젠 좀 괜찮을까?"
+         }
+        },
+        {
+         "key": "radio_e7m4_5_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Give her some time. She has a lot to deal with right now...",
+          "zh-TW": "多給她一點時間吧。這麼多事突然壓在她身上……",
+          "zh-CN": "多给她一些时间吧。这么多事突然压在她身上……",
+          "ja": "少し時間が必要だと思うわ。これだけのことを、一度に背負わなければならないなんて……",
+          "ko": "시간을 조금 더 주는 게 좋을 것 같아. 한꺼번에 수많은 일이 쏟아졌으니까..."
+         }
+        },
+        {
+         "key": "radio_e7m4_5_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Ruan Yi's passing... The future of Qingbo Stockade... Their relations with Wuling ... and us.",
+          "zh-TW": "阮一的死，清波寨的未來，和武陵的關係……還有我們。",
+          "zh-CN": "阮一的死，清波寨的未来，和武陵的关系……还有我们。",
+          "ja": "ルアンさんの死、清波砦の未来、武陵との関係……それから、私たちとのことも。",
+          "ko": "원일 씨의 죽음, 청파채의 미래, 무릉과의 관계... 그리고 우리까지."
+         }
+        },
+        {
+         "key": "radio_e7m4_5_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Endmin, I'm a little worried about her. Maybe we should visit.",
+          "zh-TW": "管理員，去看一眼吧，我總感覺心裡打鼓。",
+          "zh-CN": "管理员，去看一眼吧，我总感觉心里打鼓。",
+          "ja": "管理人、あのさ……様子見に行かない……？　ちょっと、嫌な予感して……",
+          "ko": "관리자, 그래도 한번 가보자. 왠지 좀 걱정돼서..."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e7m4_q#6",
+    "e7m4_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the Ancestral Spring and find Tangtang",
+     "zh-TW": "返回祖泉，尋找湯湯",
+     "zh-CN": "返回祖泉，寻找汤汤",
+     "ja": "祖泉に戻ってタンタンを捜す",
+     "ko": "선조의 샘으로 돌아가서 탕탕을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m4_q#9",
+    "e7m4_q#10",
+    "e7m4_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Tangtang",
+     "zh-TW": "與湯湯交談",
+     "zh-CN": "与汤汤交谈",
+     "ja": "タンタンと話す",
+     "ko": "탕탕과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e7m4_q#12",
+    "e7m4_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Inform Mi Fu of Tangtang's situation",
+     "zh-TW": "告知弭弗湯湯的情況",
+     "zh-CN": "告知弭弗汤汤的情况",
+     "ja": "ミ・フにタンタンの状況を伝える",
+     "ko": "미브에게 탕탕의 상황을 알리기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e7m4_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_4_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Why make such a stupid mistake, Bro?",
+        "zh-TW": "……為什麼要做傻事，哥？",
+        "zh-CN": "……为什么要犯傻，哥？",
+        "ja": "……なんでだよ、こんなバカなこと……兄貴！",
+        "ko": "...왜 이렇게 무모한 짓을 하는 거야, 오빠?"
+       }
+      },
+      {
+       "key": "radio_e7m4_4_002",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "It's my final ... struggle.",
+        "zh-TW": "最後……一搏。",
+        "zh-CN": "最后……一搏。",
+        "ja": "最後の……賭けだ。",
+        "ko": "마지막... 기회야."
+       }
+      },
+      {
+       "key": "radio_e7m4_4_003",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "Wuling ... must pay.",
+        "zh-TW": "武陵……付出代價。",
+        "zh-CN": "武陵……付出代价。",
+        "ja": "武陵に……代償を払わせる。",
+        "ko": "무릉은... 대가를 치러야 돼."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e7m4_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_7_001",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "You're back for more?",
+        "zh-TW": "你們還敢來？",
+        "zh-CN": "你们还敢来？",
+        "ja": "まだやるのか？",
+        "ko": "다시 여기에 발을 들이다니..."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e7m4_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_9_001",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "...Hrruuggh... Hrruuggh... Rain... The rain...",
+        "zh-TW": "……呼……呼……雨……下雨……",
+        "zh-CN": "……呼……呼……雨……下雨……",
+        "ja": "……ふぅ……ふぅ……雨が……降って……",
+        "ko": "...후욱... 후욱... 비... 비가 오는군..."
+       }
+      },
+      {
+       "key": "radio_e7m4_9_002",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "Hrugghh... BEGONE!",
+        "zh-TW": "呼……滾開！",
+        "zh-CN": "呼……滚开！",
+        "ja": "……消えろ！",
+        "ko": "후욱... 저리 비켜라!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m4_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_6_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Tangtang...? She's not here anymore...",
+        "zh-TW": "湯湯……她走了……？",
+        "zh-CN": "汤汤……她走了……？",
+        "ja": "タンタン……いない……？",
+        "ko": "설마... 그냥 혼자 가버린 건가?"
+       }
+      },
+      {
+       "key": "radio_e7m4_6_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m4_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_8_001",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "You cannot stop me!",
+        "zh-TW": "你們不能阻止我！",
+        "zh-CN": "你们没法阻止我！",
+        "ja": "俺は止められない！",
+        "ko": "너희는 날 막을 수 없다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e7m4_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_10_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Our attacks barely scratch him! What's with that body of his?!",
+        "zh-TW": "攻擊很難奏效，他這副身體到底怎麼回事！",
+        "zh-CN": "攻击很难奏效，他这副身体到底怎么回事！",
+        "ja": "効いてない……体、どうなってんの？",
+        "ko": "공격이 안 통해! 저 몸은... 도대체 정체가 뭐야!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e7m4_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_14_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Look for a gap in his defenses!",
+        "zh-TW": "一定有防禦薄弱的地方！",
+        "zh-CN": "一定有防御薄弱的地方！",
+        "ja": "必ず弱点があるはずです！",
+        "ko": "분명 약점이 있을 거야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m4_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_12_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Purify those branches with Xiranite! Protect the Ancestral Spring!",
+        "zh-TW": "用息壤淨化那些枯枝，不能讓他繼續汙染祖泉！",
+        "zh-CN": "用息壤净化那些枯枝，不能让他继续污染祖泉！",
+        "ja": "祖泉が穢されてしまいます！　木を浄化してください！",
+        "ko": "식양으로 저 마른 가지들을 정화해 보자! 선조의 샘이 오염되게 둬선 안 돼!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m4_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_15_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Use the Xiranite energy! Make him buckle!",
+        "zh-TW": "用息壤能量！逼他露出破綻！",
+        "zh-CN": "用息壤能量！逼他露出破绽！",
+        "ja": "息壌使えば、隙作れるかも！",
+        "ko": "식양 에너지를 사용하자! 이걸로 빈틈을 만들어 내는 거야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e7m4_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_16_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "He's exposed! Now's the chance!",
+        "zh-TW": "有破綻，趁現在！",
+        "zh-CN": "有破绽，趁现在！",
+        "ja": "チャンス！　今だよ！",
+        "ko": "빈틈 발견! 지금이야!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e7m4_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_11_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Aim everything at his weak spot!",
+        "zh-TW": "集中攻擊他的弱點！",
+        "zh-CN": "集中攻击他的弱点！",
+        "ja": "弱点を狙って一気に攻めましょう！",
+        "ko": "약점을 집중적으로 공격해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m4_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_17_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Try using the Xiranite energy! Bet it'll do the trick!",
+        "zh-TW": "試試這些息壤能量？肯定能派上用場！",
+        "zh-CN": "试试这些息壤能量？肯定能派上用场！",
+        "ja": "息壌の力、使おう！　絶対いけるはず！",
+        "ko": "식양 에너지를 써 볼까? 도움이 될지도 몰라!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m4_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_18_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "It worked!",
+        "zh-TW": "息壤奏效了！",
+        "zh-CN": "息壤奏效了！",
+        "ja": "息壌、効いた！",
+        "ko": "식양이 효과가 있는 것 같아!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m4_19",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_19_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We did it! Let's see what he's got left!",
+        "zh-TW": "成功了！看他這下還有什麼花招！",
+        "zh-CN": "成了！看他这下还有什么花招！",
+        "ja": "よーっし！　次は何するのかな？",
+        "ko": "됐다! 이제 더 뭘 할 수 있는지 보자고!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e7m4_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e7m4_20_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The Xiranite energy got him pinned!",
+        "zh-TW": "那些息壤能量壓制了他！",
+        "zh-CN": "那些息壤能量压制了他！",
+        "ja": "息壌で、動き鈍くなってる！",
+        "ko": "식양 에너지가 원일 씨의 신체를 억제하고 있어!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e7m4_1",
+  "dlg_e7m4_2",
+  "dlg_e7m4_3",
+  "dlg_e7m4_4",
+  "dlg_e7m4_6"
+ ],
+ "notPlayed": [
+  "dlg_e7m4_7",
+  "dlg_e7m4_8"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e7m4.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e7m4"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

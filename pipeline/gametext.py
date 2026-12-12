@@ -100,6 +100,85 @@ def page_texts(rel):
         out += [(lv['text'], 'inline') for sk in base['operators'].get(m.group(1), []) for lv in sk['levels']]
     if rel == 'systems/gear.md':
         out += [(s['effect'], 'inline') for s in json.load(open(os.path.join(ROOT, 'records', 'gear-sets.json'), encoding='utf8'))]
+    if rel == 'systems/innkeeping.md':
+        inn = json.load(open(os.path.join(ROOT, 'records', 'inn.json'), encoding='utf8'))
+        out += [(lv['opens'], 'inline') for lv in inn['levels'] if lv['opens']]
+        out += [(u, 'inline') for lv in inn['levels'] for u in lv['unlocks']]
+        out += [(t[k], 'inline') for t in inn['themes'] for k in ('menu', 'effect', 'bonus') if t[k]]
+        out += [(t['text'], 'inline') for t in inn['tasks']]
+    if rel == 'systems/path-of-glory.md':
+        glory = json.load(open(os.path.join(ROOT, 'records', 'glory.json'), encoding='utf8'))
+        out += [(m['name'], 'inline') for m in glory['medals']]
+        out += [(c, 'inline') for m in glory['medals'] for lv in m['levels'] for c in lv['conditions']]
+        out += [(c, 'inline') for m in glory['medals'] for c in m.get('trim', [])]
+        out += [(c['name'], 'inline') for c in glory['categories']]
+        out += [(g['name'], 'inline') for c in glory['categories'] for g in c['groups'] if g['name']]
+    if rel == 'systems/crafting.md':
+        craft = json.load(open(os.path.join(ROOT, 'records', 'crafting.json'), encoding='utf8'))
+        out += [(t, 'inline') for t in craft['terms'].values()]
+        out += [(t['name'], 'inline') for t in craft['tabs']]
+        out += [(t, 'inline') for t in craft['names'].values()]
+        for u in craft['usables']:
+            out += [(u['name'], 'inline'), (u['effect'], 'inline')] + ([(u['equip'], 'inline')] if 'equip' in u else [])
+            out += [(s['name'], 'inline') for s in u['sources'] if 'name' in s]
+        out += [(d[k], 'inline') for d in craft['devices'] for k in ('name', 'type', 'effect')]
+        out += [(r['unlock']['hint'], 'inline') for r in craft['recipes'] if r['unlock'].get('hint')]
+    if rel == 'systems/collectibles.md':
+        col = json.load(open(os.path.join(ROOT, 'records', 'collectibles.json'), encoding='utf8'))
+        out += [(r['name'], 'inline') for r in col['regions']] + [(a['name'], 'inline') for r in col['regions'] for a in r['areas']]
+        out += [(k['name'], 'inline') for k in col['kinds']] + [(col['supply']['name'], 'inline')]
+        out += [(m['name'], 'inline') for m in col['medals']]
+    if rel == 'systems/umbral-monument.md':
+        mon = json.load(open(os.path.join(ROOT, 'records', 'monument.json'), encoding='utf8'))
+        glory = json.load(open(os.path.join(ROOT, 'records', 'glory.json'), encoding='utf8'))
+        out += [(t, 'inline') for t in mon['terms'].values()] + [(mon['unlock'], 'inline')] + [(t, 'inline') for t in mon['names'].values()]
+        for se in mon['series']:
+            out.append((se['name'], 'inline'))
+            out += [(m['name'], 'inline') for g in glory['medals'] if any(f'"{se["name"]["en"]}"' in c['en'] for lv in g['levels'] for c in lv['conditions']) for m in [g]]
+            for st in se['stages']:
+                for m in st['modes']:
+                    out += [(m['name'], 'inline')] if m['kind'] != 'agony' else []  # an Agony stage is shown under its Normal name
+                    out += [(x, 'inline') for x in m['mechanics']]
+                    out += [(m['unlock']['text'], 'inline')] if m['unlock'] else []
+    if rel in ('systems/shops.md', 'systems/enemies.md', 'systems/dijiang.md'):
+        def names_in(o):
+            if isinstance(o, dict):
+                if 'en' in o and 'zh-TW' in o:
+                    yield o
+                else:
+                    for v in o.values():
+                        yield from names_in(v)
+            elif isinstance(o, list):
+                for v in o:
+                    yield from names_in(v)
+        if rel in ('systems/shops.md', 'systems/dijiang.md'):
+            # Every name in these records is the game's, and the page shows each.
+            rec = 'shops.json' if rel == 'systems/shops.md' else 'dijiang.json'
+            out += [(n, 'inline') for n in names_in(json.load(open(os.path.join(ROOT, 'records', rec), encoding='utf8')))]
+        else:
+            # Enemy, area and drop names, and the Fine F&M recipes that use a drop.
+            rec = json.load(open(os.path.join(ROOT, 'records', 'enemies.json'), encoding='utf8'))
+            craft = json.load(open(os.path.join(ROOT, 'records', 'crafting.json'), encoding='utf8'))
+            used = {r['item'] for r in craft['recipes'] if any(g['item'] in rec['drops'] for g in r['ingredients'])}
+            # An Energy Alluvium point is shown by the part of its name after the dot.
+            point = lambda n: {k: re.split(r'\s*[·・]\s*', v.split(': ', 1)[-1], maxsplit=1)[-1] for k, v in n.items()}  # noqa: E731
+            areas = [point(v) if 'energy_point' in k else v for k, v in rec['areas'].items()]
+            out += [(n, 'inline') for n in names_in({k: v for k, v in rec.items() if k not in ('areas', 'terms')})]
+            out += [(rec['terms'][k], 'inline') for k in ('map01', 'map02', 'deliver')]  # the resistances are shown without the word + [(n, 'inline') for n in areas]
+            out += [(craft['names'][i], 'inline') for i in sorted(used)]
+            out += [(t['name'], 'inline') for t in craft['tabs'] if t['id'] == 19] + [(craft['terms']['Crafting'], 'inline')]
+    if rel in ('systems/trial-of-swordmancy.md', 'systems/archery-range.md'):
+        trials = json.load(open(os.path.join(ROOT, 'records', 'trials.json'), encoding='utf8'))
+        page = rel[len('systems/'):-len('.md')]
+        out += [(trials['terms'][t], 'inline') for t in trials['page_terms'][page]]
+        out += [(trials['names'][k], 'inline') for k in trials['page_names'][page]]
+        if page == 'trial-of-swordmancy':
+            return out
+        a = trials['archery']
+        out += [(lv['how'], 'inline') for lv in a['levels']]
+        out += [(c[k], 'inline') for c in a['chips'] for k in ('name', 'effect')]
+        out += [(s[k], 'inline') for s in a['stages'] for k in ('name', 'desc')]
+        out += [(d['name'], 'inline') for d in a['daily']] + [(g, 'inline') for g in a['groups'].values()]
     return out
 
 

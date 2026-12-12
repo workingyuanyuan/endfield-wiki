@@ -65,6 +65,10 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: Sketches of Lost Heirlooms Version Update Notes
     url: https://endfield.gryphline.com/en-us/news/0758
+  - title: "NGA forum thread on the 300-pull operator of choice"
+    url: https://bbs.nga.cn/read.php?tid=47737341
+  - title: "In-game text of the headhunting screen, TextTable (game data 1.7)"
+    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
   - title: Endfield Talos Wiki, Headhunting (rates, 65 and 80 pulls, 50% rate-up share, beginner banner)
     url: https://endfield.wiki.gg/wiki/Headhunting
 ---
@@ -77,7 +81,7 @@ Every pull has a 0.8% base rate for a 6-star operator, and a 6-star is guarantee
 
 | Type | Runs | What it offers | Pulls with |
 | --- | --- | --- | --- |
-| Basic Headhunting | Permanent | The basic roster, no rate-up | Basic HH Permit |
+| Basic Headhunting | Permanent | The basic roster, no rate-up. After 300 pulls, one operator of choice can be designated, once only[^1] | Basic HH Permit |
 | Chartered Headhunting (rate-up banner) | One banner at a time, about 16 to 35 days each from Scars of the Forge to Rejuvenation | One rate-up 6-star operator; eight 6-star operators in the pool | The banner's own HH Permit, Chartered HH Permit, Oroberyl |
 | RE-Factor Headhunting (rerun banner) | Numbered by name (#1, #2); since Version 1.5 | A former rate-up operator again; six 6-star operators in the pool | Chartered HH Permit, Oroberyl |
 | Special Headhunting | Fest of Brilliance, Version 1.2 | No rate-up; four 6-star operators and a free pick of one of them at 120 pulls | Shimmering Moment HH Permit, Chartered HH Permit, Oroberyl |
@@ -188,3 +192,5 @@ Fest of Brilliance ran from 2026-05-14 12:00 to the Version 1.3 update maintenan
 | 4-star | 20 |
 
 Chartered, RE-Factor and Special Headhunting give these amounts, and operators from events, purchases and selectors give the same. Arsenal Tickets are spent on weapons in [Arsenal Issues](/systems/arsenal/).
+
+[^1]: [NGA forum thread on the 300-pull operator of choice](https://bbs.nga.cn/read.php?tid=47737341)

@@ -1,0 +1,5673 @@
+{
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+ "categories": [
+  {
+   "id": "achv_type_quest",
+   "name": {
+    "en": "Chapter",
+    "zh-TW": "章節獎章",
+    "zh-CN": "章节奖章",
+    "ja": "物語褒章",
+    "ko": "이야기 훈장"
+   },
+   "groups": [
+    {
+     "id": "achv_group_quest_main",
+     "name": {
+      "en": "Main Mission",
+      "zh-TW": "主線任務獎章",
+      "zh-CN": "主线任务奖章",
+      "ja": "メイン任務褒章",
+      "ko": "메인 임무 훈장"
+     }
+    },
+    {
+     "id": "achv_group_quest_side",
+     "name": {
+      "en": "Exploration Mission",
+      "zh-TW": "探索任務獎章",
+      "zh-CN": "探索任务奖章",
+      "ja": "探索任務褒章",
+      "ko": "탐색 임무 훈장"
+     }
+    }
+   ],
+   "hidden": false,
+   "count": 36
+  },
+  {
+   "id": "achv_type_battle",
+   "name": {
+    "en": "Technical",
+    "zh-TW": "技藝獎章",
+    "zh-CN": "技艺奖章",
+    "ja": "戦闘褒章",
+    "ko": "아츠 훈장"
+   },
+   "groups": [
+    {
+     "id": "achv_group_bat_skill",
+     "name": {
+      "en": "Combat Technique",
+      "zh-TW": "戰鬥技巧獎章",
+      "zh-CN": "战斗技巧奖章",
+      "ja": "戦闘技術褒章",
+      "ko": "전투 기술 훈장"
+     }
+    },
+    {
+     "id": "achv_group_bat_dung",
+     "name": {
+      "en": "Protocol Space",
+      "zh-TW": "協議空間獎章",
+      "zh-CN": "协议空间奖章",
+      "ja": "協約空間褒章",
+      "ko": "프로토콜 공간 훈장"
+     }
+    }
+   ],
+   "hidden": false,
+   "count": 39
+  },
+  {
+   "id": "achv_type_adventure",
+   "name": {
+    "en": "Regional",
+    "zh-TW": "地區獎章",
+    "zh-CN": "地区奖章",
+    "ja": "探索褒章",
+    "ko": "지역 훈장"
+   },
+   "groups": [
+    {
+     "id": "achv_group_adv_tundra",
+     "name": {
+      "en": "Valley",
+      "zh-TW": "谷地地區獎章",
+      "zh-CN": "谷地地区奖章",
+      "ja": "谷地褒章",
+      "ko": "협곡 지역 훈장"
+     }
+    },
+    {
+     "id": "achv_group_adv_wuling",
+     "name": {
+      "en": "Wuling",
+      "zh-TW": "武陵地區獎章",
+      "zh-CN": "武陵地区奖章",
+      "ja": "武陵褒章",
+      "ko": "무릉 지역 훈장"
+     }
+    }
+   ],
+   "hidden": false,
+   "count": 38
+  },
+  {
+   "id": "achv_type_growth",
+   "name": {
+    "en": "Progression",
+    "zh-TW": "錘鍊獎章",
+    "zh-CN": "锤炼奖章",
+    "ja": "成長褒章",
+    "ko": "단련 훈장"
+   },
+   "groups": [
+    {
+     "id": "achv_group_growth_default",
+     "name": null
+    }
+   ],
+   "hidden": false,
+   "count": 8
+  },
+  {
+   "id": "achv_type_factory",
+   "name": {
+    "en": "Construction",
+    "zh-TW": "建設獎章",
+    "zh-CN": "建设奖章",
+    "ja": "建設褒章",
+    "ko": "건설 훈장"
+   },
+   "groups": [
+    {
+     "id": "achv_group_fac_factory",
+     "name": {
+      "en": "AIC Factory",
+      "zh-TW": "集成工業獎章",
+      "zh-CN": "集成工业奖章",
+      "ja": "集成工業褒章",
+      "ko": "통합 공업 훈장"
+     }
+    },
+    {
+     "id": "achv_group_fac_spaceship",
+     "name": {
+      "en": "Dijiang",
+      "zh-TW": "帝江號獎章",
+      "zh-CN": "帝江号奖章",
+      "ja": "帝江号褒章",
+      "ko": "제강호 훈장"
+     }
+    }
+   ],
+   "hidden": false,
+   "count": 28
+  },
+  {
+   "id": "achv_type_social",
+   "name": {
+    "en": "Social",
+    "zh-TW": "社交獎章",
+    "zh-CN": "社交奖章",
+    "ja": "絆の褒章",
+    "ko": "소셜 훈장"
+   },
+   "groups": [
+    {
+     "id": "achv_group_social_default",
+     "name": null
+    }
+   ],
+   "hidden": false,
+   "count": 4
+  },
+  {
+   "id": "achv_type_event",
+   "name": {
+    "en": "Event",
+    "zh-TW": "活動獎章",
+    "zh-CN": "活动奖章",
+    "ja": "特殊褒章",
+    "ko": "이벤트 훈장"
+   },
+   "groups": [
+    {
+     "id": "achv_group_event_default",
+     "name": null
+    }
+   ],
+   "hidden": false,
+   "count": 18
+  },
+  {
+   "id": "achv_type_hide",
+   "name": {
+    "en": "Wondrous",
+    "zh-TW": "奇想獎章",
+    "zh-CN": "奇想奖章",
+    "ja": "極秘褒章",
+    "ko": "스페셜 훈장"
+   },
+   "groups": [
+    {
+     "id": "achv_group_hide_default",
+     "name": null
+    }
+   ],
+   "hidden": true,
+   "count": 19
+  }
+ ],
+ "medals": [
+  {
+   "id": "achv_quest_e0m2",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 1,
+   "name": {
+    "en": "\"Awaken\"",
+    "zh-TW": "「甦醒」",
+    "zh-CN": "“苏醒”",
+    "ja": "「復活」",
+    "ko": "'각성'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Prologue - Process: Awakening]",
+       "zh-TW": "完成主線任務「序章 - 進度·復甦」",
+       "zh-CN": "完成主线任务「序章 - 进程·复苏」",
+       "ja": "メイン任務：序章「プロセス・復活」を完了する",
+       "ko": "메인 임무 [프롤로그 - 프로세스 · 복구] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e1m2",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 2,
+   "name": {
+    "en": "\"Core ex Machina\"",
+    "zh-TW": "「核心降落」",
+    "zh-CN": "“核心降落”",
+    "ja": "「核心設置」",
+    "ko": "'코어 낙하'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Summon the fruit of a great technological endeavor",
+       "zh-TW": "降下一座科技的結晶",
+       "zh-CN": "降下一座科技的结晶",
+       "ja": "技術の結晶を設置する",
+       "ko": "과학기술의 정수"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e1m8",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 3,
+   "name": {
+    "en": "\"The Fist Misses\"",
+    "zh-TW": "「重拳落空」",
+    "zh-CN": "“重拳落空”",
+    "ja": "「拳、落つ」",
+    "ko": "'빗나간 주먹'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅰ Process Ⅰ: Fort Showdown]",
+       "zh-TW": "完成主線任務「第一章 - 進度I - 要塞決戰」",
+       "zh-CN": "完成主线任务「第一章 - 进程Ⅰ - 要塞决战」",
+       "ja": "メイン任務：第一章-プロセスⅠ「要塞決戦」を完了する",
+       "ko": "메인 임무 [1장 - 프로세스 I - 요새 결전] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e2m1",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 4,
+   "name": {
+    "en": "\"The Refugees Strike Back?!\"",
+    "zh-TW": "「易守『難』攻？」",
+    "zh-CN": "“易守‘难’攻？”",
+    "ja": "「難攻不落？」",
+    "ko": "'지키는 건 쉬워도, 공격하긴 어렵다?'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Witness an attack in progress",
+       "zh-TW": "見證一場襲擊的發生",
+       "zh-CN": "见证一场袭击的发生",
+       "ja": "襲撃を目撃する",
+       "ko": "습격의 순간"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e2m8",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 5,
+   "name": {
+    "en": "\"Shards of the Crushed Star\"",
+    "zh-TW": "「碾碎星辰的殘片」",
+    "zh-CN": "“碾碎星辰的残片”",
+    "ja": "「砕かれし星辰の残片」",
+    "ko": "'부서진 별빛의 파편'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅰ Process Ⅲ: Cradle of the Ages]",
+       "zh-TW": "完成主線任務「第一章 - 進度III - 世代搖籃」",
+       "zh-CN": "完成主线任务「第一章 - 进程Ⅲ - 世代摇篮」",
+       "ja": "メイン任務：第一章-プロセスⅢ「時代揺籠」を完了する",
+       "ko": "메인 임무 [1장 - 프로세스 III - 세대의 요람] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e3m5",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 6,
+   "name": {
+    "en": "\"Rift Sealing\"",
+    "zh-TW": "「關閉裂隙」",
+    "zh-CN": "“关闭裂隙”",
+    "ja": "「裂け目、封ず」",
+    "ko": "'균열 봉쇄'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅰ Process Ⅳ: Undying Cinders]",
+       "zh-TW": "完成主線任務「第一章 - 進度IV - 未熄火種」",
+       "zh-CN": "完成主线任务「第一章 - 进程Ⅳ -未熄火种」",
+       "ja": "メイン任務：第一章-プロセスⅣ「消えぬ火種」を完了する",
+       "ko": "메인 임무 [1장 - 프로세스 IV - 꺼지지 않는 불씨] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e4m1",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 7,
+   "name": {
+    "en": "\"Returning Signs of Ill Omen\"",
+    "zh-TW": "「回歸的噩兆」",
+    "zh-CN": "“回归的噩兆”",
+    "ja": "「氷山の一角」",
+    "ko": "'돌아온 재앙'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Intermission: Conference of the Four]",
+       "zh-TW": "完成主線任務「間章 - 四方會議」",
+       "zh-CN": "完成主线任务「间章 - 四方会议」",
+       "ja": "メイン任務：間章「四方会議」を完了する",
+       "ko": "메인 임무 [중간장 - 사방 회의] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e6m1",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 8,
+   "name": {
+    "en": "\"First Visit to Wuling\"",
+    "zh-TW": "「初至武陵城」",
+    "zh-CN": "“初至武陵城”",
+    "ja": "「初めての武陵城」",
+    "ko": "'무릉성을 향한 첫 번째 발걸음'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Reach an all-new city",
+       "zh-TW": "到達一座全新的城市",
+       "zh-CN": "到达一座全新的城市",
+       "ja": "新たな街へ到達する",
+       "ko": "새로운 도시를 향한 발걸음"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e7m4",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 9,
+   "name": {
+    "en": "\"Drowning in Water\"",
+    "zh-TW": "「溺水」",
+    "zh-CN": "“溺水”",
+    "ja": "「溺水」",
+    "ko": "'숨 막히는 물살'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅱ Process Ⅲ: Surging From a Withered Spring]",
+       "zh-TW": "完成主線任務「第二章 - 進度III - 舊泉涸處新潮生」",
+       "zh-CN": "完成主线任务「第二章 - 进程Ⅲ - 旧泉涸处新潮生」",
+       "ja": "メイン任務：第二章-プロセスⅢ「泉涸れて潮生ず」を完了する",
+       "ko": "메인 임무 [2장 - 프로세스 III - 고갈된 터전의 새로운 물결] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e8m4",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 10,
+   "name": {
+    "en": "\"The Final Lord I Served\"",
+    "zh-TW": "「我最後侍奉的王」",
+    "zh-CN": "“我最后侍奉的王”",
+    "ja": "「僕が最後に仕えた王」",
+    "ko": "'마지막으로 섬긴 왕'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Part ways with Ardashir at a certain key location",
+       "zh-TW": "在某處要地，與阿達希爾分道揚鑣",
+       "zh-CN": "在某处要地，与阿达希尔分道扬镳",
+       "ja": "とある重要な場所で、アルダシルと別の道を歩み始める",
+       "ko": "어느 요충지에서 아다시르와 각자의 길을 가기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e9m3",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 11,
+   "name": {
+    "en": "\"Conqueror's Fall\"",
+    "zh-TW": "「征服者之死」",
+    "zh-CN": "“征服者之死”",
+    "ja": "「征服者の死」",
+    "ko": "'정복자의 최후'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅱ Process Ⅴ: The Breach]",
+       "zh-TW": "完成主線任務「第二章 - 進度V - 破陣」",
+       "zh-CN": "完成主线任务「第二章 - 进程Ⅴ - 破阵」",
+       "ja": "メイン任務：第二章-プロセスⅤ「破陣」を完了する",
+       "ko": "메인 임무 [2장 - 프로세스 V - 배열 파괴] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e10m3",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 12,
+   "name": {
+    "en": "\"Gently Down the Stream\"",
+    "zh-TW": "「輕舟已過」",
+    "zh-CN": "“轻舟已过”",
+    "ja": "「風波を越えて」",
+    "ko": "'고생 끝에 얻은 평온'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅱ Process Ⅵ: Kindred Souls Who Share a Vision]",
+       "zh-TW": "完成主線任務「第二章 - 進度VI - 志同道合」",
+       "zh-CN": "完成主线任务「第二章 - 进程Ⅵ - 志同道合」",
+       "ja": "メイン任務：第二章プロセスⅥ「同じ道征く者」を完了する",
+       "ko": "메인 임무 [2장 - 프로세스 Ⅵ - 같은 방향을 바라보며] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e11m1",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 13,
+   "name": {
+    "en": "\"A Seal Lifted\"",
+    "zh-TW": "「啟封」",
+    "zh-CN": "“启封”",
+    "ja": "「開封」",
+    "ko": "'봉인 해제'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅱ Process Ⅶ: Bravely Breach the Hostile Winds]",
+       "zh-TW": "完成主線任務「第二章 - 進度VII - 長風破浪」",
+       "zh-CN": "完成主线任务「第二章 - 进程Ⅶ - 长风破浪」",
+       "ja": "メイン任務：第二章-プロセスⅦ「荒波を越えて」を完了する",
+       "ko": "메인 임무 [2장 - 프로세스 VII - 파도를 가르는 거센 바람] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e11m3",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 14,
+   "name": {
+    "en": "\"A Dialog of Swords\"",
+    "zh-TW": "「談劍」",
+    "zh-CN": "“谈剑”",
+    "ja": "「談剣」",
+    "ko": "'검을 논하리라'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Bid farewell to an instructor of Tanjian Hall",
+       "zh-TW": "在談劍堂，與某位師長分別",
+       "zh-CN": "在谈剑堂，与某位师长分别",
+       "ja": "談剣堂で先生と別れを告げる",
+       "ko": "담검당에서 어느 스승과 작별하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e11m4",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 15,
+   "name": {
+    "en": "\"Connection to the Past\"",
+    "zh-TW": "「連接過去」",
+    "zh-CN": "“连接过去”",
+    "ja": "「過去へ繋ぐ」",
+    "ko": "'과거와 이어지다'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Span the chasm with a Xiranite bridge",
+       "zh-TW": "以息壤橋梁跨越天塹",
+       "zh-CN": "以息壤桥梁跨越天堑",
+       "ja": "息壌橋で天険を越える",
+       "ko": "식양 다리를 통해 경계를 넘어가기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e11m5",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 16,
+   "name": {
+    "en": "\"Child of Hope\"",
+    "zh-TW": "「希望的孩子」",
+    "zh-CN": "“希望的孩子”",
+    "ja": "「希望の子」",
+    "ko": "'희망의 아이'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅱ Process Ⅶ: Warily Returns the Wandering Vigile]",
+       "zh-TW": "完成主線任務「第二章 - 進度VII - 異鄉歸人」",
+       "zh-CN": "完成主线任务「第二章 - 进程Ⅶ - 异乡归人」",
+       "ja": "メイン任務：第二章-プロセスⅦ「帰り来る者たち」を完了する",
+       "ko": "메인 임무 [2장 - 프로세스 VII - 타향에서 돌아온 자] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e11m7",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 17,
+   "name": {
+    "en": "\"Thus Ends the Weeping Gash\"",
+    "zh-TW": "「裂傷於此終結」",
+    "zh-CN": "“裂伤于此终结”",
+    "ja": "「裂け目の終焉」",
+    "ko": "'상처의 끝'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅱ Process Ⅶ: Homecoming]",
+       "zh-TW": "完成主線任務「第二章 - 進度VII - 『歸途』」",
+       "zh-CN": "完成主线任务「第二章 - 进程Ⅶ - “归途”」",
+       "ja": "メイン任務：第二章-プロセスⅦ「帰路」を完了する",
+       "ko": "메인 임무 [2장 - 프로세스 VII - '귀로'] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e12m1",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 18,
+   "name": {
+    "en": "\"Enter the Painted World\"",
+    "zh-TW": "「入丹青」",
+    "zh-CN": "“入丹青”",
+    "ja": "「丹青に入る」",
+    "ko": "'단청 속으로 스며들리라'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅱ Process Ⅷ: Enter the Painted World]",
+       "zh-TW": "完成主線任務「第二章 - 進度VIII - 入丹青」",
+       "zh-CN": "完成主线任务「第二章 - 进程Ⅷ - 入丹青」",
+       "ja": "メイン任務：第二章-プロセスⅧ「丹青に入る」を完了する",
+       "ko": "메인 임무 [2장 - 프로세스 VIII - 단청 속으로 스며들리라] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e12m4",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 19,
+   "name": {
+    "en": "\"See Through the Self\"",
+    "zh-TW": "「洞我執」",
+    "zh-CN": "“洞我执”",
+    "ja": "「我執を観る」",
+    "ko": "'집착의 본질을 깨달으리라'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅱ Process Ⅷ: See Through the Self]",
+       "zh-TW": "完成主線任務「第二章 - 進度VIII - 洞我執」",
+       "zh-CN": "完成主线任务「第二章 - 进程Ⅷ - 洞我执」",
+       "ja": "メイン任務：第二章-プロセスⅧ「我執を観る」を完了する",
+       "ko": "메인 임무 [2장 - 프로세스 VIII - 집착의 본질을 깨달으리라] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_e12m5",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_main",
+   "order": 20,
+   "name": {
+    "en": "\"Paint with Fresh Ink\"",
+    "zh-TW": "「著新墨」",
+    "zh-CN": "“着新墨”",
+    "ja": "「新たなる墨」",
+    "ko": "'새로운 먹빛을 더하리라'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete main mission [Chapter Ⅱ Process Ⅷ: Paint with Fresh Ink]",
+       "zh-TW": "完成主線任務「第二章 - 進度VIII - 著新墨」",
+       "zh-CN": "完成主线任务「第二章 - 进程Ⅷ - 着新墨」",
+       "ja": "メイン任務：第二章-プロセスⅧ「新たなる墨」を完了する",
+       "ko": "메인 임무 [2장 - 프로세스 VIII - 새로운 먹빛을 더하리라] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_side_mission_count",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 1,
+   "name": {
+    "en": "True Altruist",
+    "zh-TW": "助人為樂獎章",
+    "zh-CN": "助人为乐奖章",
+    "ja": "人助け勲章",
+    "ko": "남을 돕는 즐거움 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Complete 30 exploration missions",
+       "zh-TW": "完成共計30項探索任務",
+       "zh-CN": "完成共计30项探索任务",
+       "ja": "探索任務を30件完了する",
+       "ko": "탐색 임무 30개 완료"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete 40 exploration missions",
+       "zh-TW": "完成共計40項探索任務",
+       "zh-CN": "完成共计40项探索任务",
+       "ja": "探索任務を40件完了する",
+       "ko": "탐색 임무 40개 완료"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete 50 exploration missions",
+       "zh-TW": "完成共計50項探索任務",
+       "zh-CN": "完成共计50项探索任务",
+       "ja": "探索任務を50件完了する",
+       "ko": "탐색 임무 50개 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_wolfgd",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 2,
+   "name": {
+    "en": "\"Lone Wolf\"",
+    "zh-TW": "「離群之狼」",
+    "zh-CN": "“离群之狼”",
+    "ja": "「離群の狼」",
+    "ko": "'무리를 떠난 늑대'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [Lone Wolf]",
+       "zh-TW": "完成支線任務「離群之狼」",
+       "zh-CN": "完成支线任务「离群之狼」",
+       "ja": "サブ任務「離群の狼」を完了する",
+       "ko": "서브 임무 [무리를 떠난 늑대] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_aglina",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 3,
+   "name": {
+    "en": "\"Letter From a Messenger\"",
+    "zh-TW": "「信使的信」",
+    "zh-CN": "“信使的信”",
+    "ja": "「トランスポーターからの手紙」",
+    "ko": "'전달자의 편지'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [Letter From a Messenger]",
+       "zh-TW": "完成支線任務「信使的信」",
+       "zh-CN": "完成支线任务「信使的信」",
+       "ja": "サブ任務「トランスポーターからの手紙」を完了する",
+       "ko": "서브 임무 [전달자의 편지] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_yvonne",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 4,
+   "name": {
+    "en": "\"Love, Scream & The Prototype\"",
+    "zh-TW": "「愛，吶喊和原型機」",
+    "zh-CN": "“爱，呐喊和原型机”",
+    "ja": "「ラブ、スクリーム&試作モデル」",
+    "ko": "'러브, 스크림 & 프로토타입'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [Love, Scream & The Prototype]",
+       "zh-TW": "完成支線任務「愛，吶喊和原型機」",
+       "zh-CN": "完成支线任务「爱，呐喊和原型机」",
+       "ja": "サブ任務「ラブ、スクリーム&試作モデル」を完了する",
+       "ko": "서브 임무 [러브, 스크림 & 프로토타입] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_laevat",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 5,
+   "name": {
+    "en": "\"Let Fire Consume the Ashen Past\"",
+    "zh-TW": "「燃盡記憶之灰」",
+    "zh-CN": "“燃尽记忆之灰”",
+    "ja": "「灰となれ、記憶の残骸よ」",
+    "ko": "'기억을 태운 재'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [Let Fire Consume the Ashen Past]",
+       "zh-TW": "完成支線任務「燃盡記憶之灰」",
+       "zh-CN": "完成支线任务「燃尽记忆之灰」",
+       "ja": "サブ任務「灰となれ、記憶の残骸よ」を完了する",
+       "ko": "서브 임무 [기억을 태운 재] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_wulfa",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 6,
+   "name": {
+    "en": "\"The Red Knight\"",
+    "zh-TW": "「紅騎士」",
+    "zh-CN": "“红骑士”",
+    "ja": "「赤騎士」",
+    "ko": "'적기사'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [The Red Knight]",
+       "zh-TW": "完成支線任務「紅騎士」",
+       "zh-CN": "完成支线任务「红骑士」",
+       "ja": "サブ任務「赤騎士」を完了する",
+       "ko": "서브 임무 [적기사] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_mifu",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 7,
+   "name": {
+    "en": "\"A Fistful of Reflections\"",
+    "zh-TW": "「以拳問心」",
+    "zh-CN": "“以拳问心”",
+    "ja": "「心映す一拳」",
+    "ko": "'주먹, 부딪히는 마음'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [A Fistful of Reflections]",
+       "zh-TW": "完成支線任務「以拳問心」",
+       "zh-CN": "完成支线任务「以拳问心」",
+       "ja": "サブ任務「心映す一拳」を完了する",
+       "ko": "서브 임무 [주먹, 부딪히는 마음] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_camille",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 8,
+   "name": {
+    "en": "\"Danse Macabre\"",
+    "zh-TW": "「亡者之舞」",
+    "zh-CN": "“亡者之舞”",
+    "ja": "「死の舞踏」",
+    "ko": "'망자의 춤'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [Danse Macabre]",
+       "zh-TW": "完成支線任務「亡者之舞」",
+       "zh-CN": "完成支线任务「亡者之舞」",
+       "ja": "サブ任務「死の舞踏」を完了する",
+       "ko": "서브 임무 [망자의 춤] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_liino",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 9,
+   "name": {
+    "en": "\"Like a Star Streaking Through the Boundaries\"",
+    "zh-TW": "「如同流星飛越邊界」",
+    "zh-CN": "“如同流星飞越边界”",
+    "ja": "「Like a Shooting Star」",
+    "ko": "'경계를 넘어가는 유성'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [Like a Star Streaking Through the Boundaries]",
+       "zh-TW": "完成支線任務「如同流星飛越邊界」",
+       "zh-CN": "完成支线任务「如同流星飞越边界」",
+       "ja": "サブ任務「Like a Shooting Star」を完了する",
+       "ko": "서브 임무 [경계를 넘어가는 유성] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_typhoea",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 10,
+   "name": {
+    "en": "\"A Winter Dream Fogged Deep in the Woods\"",
+    "zh-TW": "「霧隱冬夢深林中」",
+    "zh-CN": "“雾隐冬梦深林中”",
+    "ja": "「冬の夢は霧の中に」",
+    "ko": "'안개에 잠긴 겨울꿈의 숲'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [A Winter Dream Fogged Deep in the Woods]",
+       "zh-TW": "完成支線任務「霧隱冬夢深林中」",
+       "zh-CN": "完成支线任务「雾隐冬梦深林中」",
+       "ja": "サブ任務「冬の夢は霧の中に」を完了する",
+       "ko": "서브 임무 [안개에 잠긴 겨울꿈의 숲] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_gm02m22",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 11,
+   "name": {
+    "en": "\"Fate Beneath the Snow\"",
+    "zh-TW": "「雪下的命運」",
+    "zh-CN": "“雪下的命运”",
+    "ja": "「雪に埋もれた運命」",
+    "ko": "'눈 속에 잠든 운명'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Complete side missions [Illumination of Fate] and [Endeavor of a Lifetime]",
+       "zh-TW": "完成支線任務「命運的明示」、「終其一生」",
+       "zh-CN": "完成支线任务「命运的明示」「终其一生」",
+       "ja": "サブ任務「運命の啓示」「命の果てに」を完了する",
+       "ko": "서브 임무 [운명의 계시], [생의 마지막까지] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_gm02m27",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 12,
+   "name": {
+    "en": "\"Let Suiming Light the Way\"",
+    "zh-TW": "「願遂心明」",
+    "zh-CN": "“愿遂心明”",
+    "ja": "「遂げし願い、心明ける」",
+    "ko": "'마음이 바라는 대로'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [Bell of Recollection]",
+       "zh-TW": "完成支線任務「鐘鳴人歸」",
+       "zh-CN": "完成支线任务「钟鸣人归」",
+       "ja": "サブ任務「鐘鳴りて人帰る」を完了する",
+       "ko": "서브 임무 [귀환의 종소리] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_minghe",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 13,
+   "name": {
+    "en": "\"Back to the Rustics\"",
+    "zh-TW": "「歸野」",
+    "zh-CN": "“归野”",
+    "ja": "「帰野」",
+    "ko": "'야생으로'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [Back to the Rustics]",
+       "zh-TW": "完成支線任務「歸野」",
+       "zh-CN": "完成支线任务「归野」",
+       "ja": "サブ任務「帰野」を完了する",
+       "ko": "서브 임무 [야생으로] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_sm2l10m3",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 14,
+   "name": {
+    "en": "\"A Day to Remember\"",
+    "zh-TW": "「紀念日」",
+    "zh-CN": "“纪念日”",
+    "ja": "「記念日」",
+    "ko": "'기념일'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [A Day to Remember]",
+       "zh-TW": "完成支線任務「紀念日」",
+       "zh-CN": "完成支线任务「纪念日」",
+       "ja": "サブ任務「記念日」を完了する",
+       "ko": "서브 임무 [기념일] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_sweetpie",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 15,
+   "name": {
+    "en": "\"I Dream of Honey Waffles\"",
+    "zh-TW": "「蜜餅是我的祈願」",
+    "zh-CN": "“蜜饼是我的祈愿”",
+    "ja": "「はちみつワッフルにお願い」",
+    "ko": "'내 소원은 벌꿀 와플'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [I Dream of Honey Waffles]",
+       "zh-TW": "完成支線任務「蜜餅是我的祈願」",
+       "zh-CN": "完成支线任务「蜜饼是我的祈愿」",
+       "ja": "サブ任務「はちみつワッフルにお願い」を完了する",
+       "ko": "서브 임무 [내 소원은 벌꿀 와플] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_quest_sm2l11m1",
+   "category": "achv_type_quest",
+   "group": "achv_group_quest_side",
+   "order": 16,
+   "name": {
+    "en": "\"A Good Marriage Needs Good Kohl\"",
+    "zh-TW": "「醉後方知好姻緣」",
+    "zh-CN": "“醉后方知好姻缘”",
+    "ja": "「飲みニケーション」",
+    "ko": "'취한 뒤에야 좋은 인연을 알았네'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete side mission [The Day After]",
+       "zh-TW": "完成支線任務「醉後派對」",
+       "zh-CN": "完成支线任务「醉后派对」",
+       "ja": "サブ任務「おつかれパーティー」を完了する",
+       "ko": "서브 임무 [취기가 지나고] 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_comboskill",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 1,
+   "name": {
+    "en": "Combined Arms",
+    "zh-TW": "攜手對敵獎章",
+    "zh-CN": "携手对敌奖章",
+    "ja": "連携出撃勲章",
+    "ko": "협력 공격 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Perform 500 combos during combat",
+       "zh-TW": "於戰鬥中累計施放500次連攜技",
+       "zh-CN": "于战斗中累计施放500次连携技",
+       "ja": "戦闘中に連携技を500回使用する",
+       "ko": "전투 중 연계 스킬을 누적 500회 사용"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Perform 1000 combos during combat",
+       "zh-TW": "於戰鬥中累計施放1000次連攜技",
+       "zh-CN": "于战斗中累计施放1000次连携技",
+       "ja": "戦闘中に連携技を1,000回使用する",
+       "ko": "전투 중 연계 스킬을 누적 1,000회 사용"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Perform 2000 combos during combat",
+       "zh-TW": "於戰鬥中累計施放2000次連攜技",
+       "zh-CN": "于战斗中累计施放2000次连携技",
+       "ja": "戦闘中に連携技を2,000回使用する",
+       "ko": "전투 중 연계 스킬을 누적 2,000회 사용"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_physical_AS",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 2,
+   "name": {
+    "en": "Arts and Flow",
+    "zh-TW": "技藝流轉獎章",
+    "zh-CN": "技艺流转奖章",
+    "ja": "アーツ流転勲章",
+    "ko": "숙련된 연계 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Apply 50 Arts Reactions during combat",
+       "zh-TW": "於戰鬥中累計施加50次法術異常",
+       "zh-CN": "于战斗中累计施加50次法术异常",
+       "ja": "戦闘中にアーツ異常を50回発動する",
+       "ko": "전투 중 아츠 이상 효과 누적 50회 부여"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Apply 300 Arts Reactions during combat",
+       "zh-TW": "於戰鬥中累計施加300次法術異常",
+       "zh-CN": "于战斗中累计施加300次法术异常",
+       "ja": "戦闘中にアーツ異常を300回発動する",
+       "ko": "전투 중 아츠 이상 효과 누적 300회 부여"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Apply 500 Arts Reactions during combat",
+       "zh-TW": "於戰鬥中累計施加500次法術異常",
+       "zh-CN": "于战斗中累计施加500次法术异常",
+       "ja": "戦闘中にアーツ異常を500回発動する",
+       "ko": "전투 중 아츠 이상 효과 누적 500회 부여"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_magical_AS",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 3,
+   "name": {
+    "en": "Superb Physicals",
+    "zh-TW": "勁力展露獎章",
+    "zh-CN": "劲力展露奖章",
+    "ja": "武力顕現勲章",
+    "ko": "압도적인 힘으로 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Apply 50 Physical Statuses during combat",
+       "zh-TW": "於戰鬥中累計施加50次物理異常",
+       "zh-CN": "于战斗中累计施加50次物理异常",
+       "ja": "戦闘中に物理異常を50回発動する",
+       "ko": "전투 중 물리 이상 효과 누적 50회 부여"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Apply 300 Physical Statuses during combat",
+       "zh-TW": "於戰鬥中累計施加300次物理異常",
+       "zh-CN": "于战斗中累计施加300次物理异常",
+       "ja": "戦闘中に物理異常を300回発動する",
+       "ko": "전투 중 물리 이상 효과 누적 300회 부여"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Apply 500 Physical Statuses during combat",
+       "zh-TW": "於戰鬥中累計施加500次物理異常",
+       "zh-CN": "于战斗中累计施加500次物理异常",
+       "ja": "戦闘中に物理異常を500回発動する",
+       "ko": "전투 중 물리 이상 효과 누적 500회 부여"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_rodin",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 4,
+   "name": {
+    "en": "\"Crushed the Bony Fist\"",
+    "zh-TW": "「碾碎拳骨」",
+    "zh-CN": "“碾碎拳骨”",
+    "ja": "「骨拳粉砕」",
+    "ko": "'뼈 분쇄 주먹'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete Crisis Pandemonium: Rhodagn",
+       "zh-TW": "通關「危境狂影·羅丹」",
+       "zh-CN": "通关“危境狂影·罗丹”",
+       "ja": "「危機狂影・ロダン」をクリアする",
+       "ko": "'위험한 그림자 · 로댄' 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete \"Crisis Pandemonium: Rhodagn\" in 120s",
+     "zh-TW": "在120秒內通關「危境狂影·羅丹」",
+     "zh-CN": "在120秒内通关“危境狂影·罗丹”",
+     "ja": "120秒以内に「危機狂影・ロダン」をクリアする",
+     "ko": "120초 내에 '위험한 그림자 · 로댄' 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_agtrinit",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 5,
+   "name": {
+    "en": "\"Broken Remains of Astarron\"",
+    "zh-TW": "「星體的殘肢」",
+    "zh-CN": "“星体的残肢”",
+    "ja": "「アスタロンの残骸」",
+    "ko": "'별체의 잔해'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete \"Crisis Calamity: Triaggelos\"",
+       "zh-TW": "通關「危境禍影·三位一體」",
+       "zh-CN": "通关“危境祸影·三位一体”",
+       "ja": "「危機禍影・トリアンゲロス」をクリアする",
+       "ko": "'위험한 재앙 · 트리아겔로스' 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete \"Crisis Calamity: Triaggelos\" in 240s",
+     "zh-TW": "在240秒內通關「危境禍影·三位一體」",
+     "zh-CN": "在240秒内通关“危境祸影·三位一体”",
+     "ja": "240秒以内に「危機禍影・トリアンゲロス」をクリアする",
+     "ko": "240초 내에 '위험한 재앙 · 트리아겔로스' 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_palesent",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 6,
+   "name": {
+    "en": "\"Collapse of Her Pale Image\"",
+    "zh-TW": "「蒼白的潰滅」",
+    "zh-CN": "“苍白的溃灭”",
+    "ja": "「白亜・潰滅」",
+    "ko": "'창백한 궤멸'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete \"Crisis Calamity: Marble Aggelomoirai\"",
+       "zh-TW": "通關「危境禍影·白堊界衛」",
+       "zh-CN": "通关“危境祸影·白垩界卫”",
+       "ja": "「危機禍影・白亜・アンゲロミラ」をクリアする",
+       "ko": "'위험한 재앙 · 마블 아겔로미레' 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete \"Crisis Calamity: Marble Aggelomoirai\" in 240s",
+     "zh-TW": "在240秒內通關「危境禍影·白堊界衛」",
+     "zh-CN": "在240秒内通关“危境祸影·白垩界卫”",
+     "ja": "240秒以内に「危機禍影・白亜・アンゲロミラ」をクリアする",
+     "ko": "240초 내에 '위험한 재앙 · 마블 아겔로미레' 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_charged",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 7,
+   "name": {
+    "en": "Master Interceptor",
+    "zh-TW": "熟練截擊獎章",
+    "zh-CN": "熟练截击奖章",
+    "ja": "中断技能勲章",
+    "ko": "숙련된 요격 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Interrupt the enemies' charging states 30 times during combat",
+       "zh-TW": "於戰鬥中累計打斷30次敵人的蓄力狀態",
+       "zh-CN": "于战斗中累计打断30次敌人的蓄力状态",
+       "ja": "戦闘中に敵のチャージ状態を30回中断する",
+       "ko": "전투 중 적의 차지 상태를 누적 30회 끊기"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Interrupt the enemies' charging states 50 times during combat",
+       "zh-TW": "於戰鬥中累計打斷50次敵人的蓄力狀態",
+       "zh-CN": "于战斗中累计打断50次敌人的蓄力状态",
+       "ja": "戦闘中に敵のチャージ状態を50回中断する",
+       "ko": "전투 중 적의 차지 상태를 누적 50회 끊기"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Interrupt the enemies' charging states 100 times during combat",
+       "zh-TW": "於戰鬥中累計打斷100次敵人的蓄力狀態",
+       "zh-CN": "于战斗中累计打断100次敌人的蓄力状态",
+       "ja": "戦闘中に敵のチャージ状態を100回中断する",
+       "ko": "전투 중 적의 차지 상태를 누적 100회 끊기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_eny_cannot_move",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 8,
+   "name": {
+    "en": "Ultimate Immobilizer",
+    "zh-TW": "多維禁錮獎章",
+    "zh-CN": "多维禁锢奖章",
+    "ja": "行動牽制勲章",
+    "ko": "다차원 구속 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Immobilize the same enemy continuously for 20s during combat",
+       "zh-TW": "於戰鬥中讓同一個敵人連續20秒無法行動",
+       "zh-CN": "于战斗中让同一个敌人连续20秒无法行动",
+       "ja": "戦闘中に同じ敵を20秒連続で行動不能にする",
+       "ko": "전투 중 같은 적을 20초 동안 행동 불가 상태로 만들기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_eny_ace",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 9,
+   "name": {
+    "en": "Total Obliterator",
+    "zh-TW": "全面抹除獎章",
+    "zh-CN": "全面抹消奖章",
+    "ja": "全体殲滅勲章",
+    "ko": "전면 삭제 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Defeat at least 5 enemies with a single damaging hit",
+       "zh-TW": "單次傷害同時擊敗至少5個敵人",
+       "zh-CN": "单次伤害同时击败至少5个敌人",
+       "ja": "1回の攻撃で同時に敵を5体以上倒す",
+       "ko": "한 번의 공격으로 동시에 5명 이상의 적 처치"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_eny_building_kill",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 10,
+   "name": {
+    "en": "Smart Annihilation",
+    "zh-TW": "智慧化殲滅獎章",
+    "zh-CN": "智能歼灭奖章",
+    "ja": "自動殲滅勲章",
+    "ko": "전략적 섬멸 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Defeat 10 enemies with combat facilities",
+       "zh-TW": "使用作戰設備累計擊敗10個敵人",
+       "zh-CN": "使用作战设备累计击败10个敌人",
+       "ja": "戦闘設備を使用して敵を10体倒す",
+       "ko": "작전 설비로 적 누적 10명 처치"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Defeat 100 enemies with combat facilities",
+       "zh-TW": "使用作戰設備累計擊敗100個敵人",
+       "zh-CN": "使用作战设备累计击败100个敌人",
+       "ja": "戦闘設備を使用して敵を100体倒す",
+       "ko": "작전 설비로 적 누적 100명 처치"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Defeat 500 enemies with combat facilities",
+       "zh-TW": "使用作戰設備累計擊敗500個敵人",
+       "zh-CN": "使用作战设备累计击败500个敌人",
+       "ja": "戦闘設備を使用して敵を500体倒す",
+       "ko": "작전 설비로 적 누적 500명 처치"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_ruanyi",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 11,
+   "name": {
+    "en": "\"Thus Withers the Branch of Fury\"",
+    "zh-TW": "「枯枝忿怒，復歸凋零」",
+    "zh-CN": "“枯枝忿怒，复归凋零”",
+    "ja": "「怒れる枝、再び朽ちる」",
+    "ko": "'끝내 저물어 버린 마른 가지의 분노'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete \"Crisis Calamity: Ruan Yi\"",
+       "zh-TW": "通關「危境禍影·阮一」",
+       "zh-CN": "通关“危境祸影·阮一”",
+       "ja": "「危機禍影・ルアン・イー」をクリアする",
+       "ko": "'위험한 재앙 · 원일' 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete \"Crisis Calamity: Ruan Yi\" in 200s",
+     "zh-TW": "在200秒內通關「危境禍影·阮一」",
+     "zh-CN": "在200秒内通关“危境祸影·阮一”",
+     "ja": "200秒以内に「危機禍影・ルアン・イー」をクリアする",
+     "ko": "200초 내에 '위험한 재앙 · 원일' 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_rescue_from_geyunweng",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 12,
+   "name": {
+    "en": "\"NO MORE KIDNAPPING!\"",
+    "zh-TW": "「禁止綁票！」",
+    "zh-CN": "“禁止绑票！”",
+    "ja": "「誘拐禁止！」",
+    "ko": "'못 데려간다!'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Rescue a teammate trapped by Nimbus Razor 1 time",
+       "zh-TW": "於戰鬥中解救1次被割雲翁禁錮的隊友",
+       "zh-CN": "于战斗中解救1次被割云翁禁锢的队友",
+       "ja": "戦闘中、切雲老に拘束された味方オペレーターを1回解放する。",
+       "ko": "전투 중 할운옹에게 구속된 팀원을 1회 구출하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_frozen",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 13,
+   "name": {
+    "en": "\"Entropic Reduction\"",
+    "zh-TW": "「熵減」",
+    "zh-CN": "“熵减”",
+    "ja": "「エントロピー減少」",
+    "ko": "'엔트로피 감소'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Have any operators becoming Solidified during battle 10 times",
+       "zh-TW": "戰鬥中任意幹員被凍結10次",
+       "zh-CN": "于战斗中任意干员被冻结10次",
+       "ja": "戦闘中、任意のオペレーターが10回凍結される",
+       "ko": "전투 중 임의의 오퍼레이터가 10회 동결되기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_nefarp",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 14,
+   "name": {
+    "en": "\"Conqueror's Grief\"",
+    "zh-TW": "「征服者的遺恨」",
+    "zh-CN": "“征服者的遗恨”",
+    "ja": "「征服を望みし者の怨嗟」",
+    "ko": "'정복자의 미련'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete \"Crisis Calamity: Nefarith\"",
+       "zh-TW": "通關「危境禍影·聶菲斯」",
+       "zh-CN": "通关“危境祸影·聂菲斯”",
+       "ja": "「危機禍影・ネファリス」をクリアする",
+       "ko": "'위험한 재앙 · 네파리스' 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete \"Crisis Calamity: Nefarith\" in 200s",
+     "zh-TW": "在200秒內通關「危境禍影·聶菲斯」",
+     "zh-CN": "在200秒内通关“危境祸影·聂菲斯”",
+     "ja": "200秒以内に「危機禍影・ネファリス」をクリアする",
+     "ko": "200초 내에 '위험한 재앙 · 네파리스' 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_hsbear",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 15,
+   "name": {
+    "en": "\"Silencing the Drum\"",
+    "zh-TW": "「偃旗息鼓」",
+    "zh-CN": "“偃旗息鼓”",
+    "ja": "「停戦」",
+    "ko": "'전투 중지'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Defeat the Skydrummer",
+       "zh-TW": "擊敗天鼓",
+       "zh-CN": "击败天鼓",
+       "ja": "天鼓を倒す",
+       "ko": "천고를 처치하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_charged_hsbear",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 16,
+   "name": {
+    "en": "\"Interceptor of Thunder\"",
+    "zh-TW": "「截雷」",
+    "zh-CN": "“截雷”",
+    "ja": "「雷断」",
+    "ko": "'뇌격 차단'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Interrupt the Skydrummer's roaring shockwave during combat",
+       "zh-TW": "於戰鬥中打斷天鼓的咆哮聲波",
+       "zh-CN": "于战斗中打断天鼓的咆哮声波",
+       "ja": "戦闘中、天鼓の咆哮による音波を中断させる",
+       "ko": "전투에서 천고의 포효 음파를 끊기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_ethillu",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 17,
+   "name": {
+    "en": "\"Unstable Æthillu\"",
+    "zh-TW": "「不穩定表象」",
+    "zh-CN": "“不稳定表象”",
+    "ja": "「不安定なイーサルー」",
+    "ko": "'불안정한 잔영'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "During battle, defeat an \"Æthillu\" within 2s of its revival",
+       "zh-TW": "於戰鬥中，在「表象」重生後的2秒內將其擊敗",
+       "zh-CN": "于战斗中，在“表象”重生后的2秒内将其击败",
+       "ja": "戦闘中、「イーサルー」が復活してから2秒以内に倒す",
+       "ko": "전투 중 '잔영'이 부활한 뒤 2초 내에 처치"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_jzmking",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 18,
+   "name": {
+    "en": "\"Mega-Beast Subdued\"",
+    "zh-TW": "「獸王降伏」",
+    "zh-CN": "“兽王降伏”",
+    "ja": "「獣王の降伏」",
+    "ko": "'비스트의 왕 제압'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Defeat the Craghowler",
+       "zh-TW": "擊敗巨山犼獸",
+       "zh-CN": "击败巨山犼兽",
+       "ja": "大山吼獣を倒す",
+       "ko": "거대한 록하울러를 처치하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_dodge_jzogre",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 19,
+   "name": {
+    "en": "\"Gale Weaver\"",
+    "zh-TW": "「穿風以行」",
+    "zh-CN": "“穿风以行”",
+    "ja": "「風を裂いて進む者」",
+    "ko": "'바람을 가르며'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "The controlled operator suffers zero DMG and performs at least 5 perfect dodges against the spinning attack of the Armored Manglerbeast",
+       "zh-TW": "在披甲裂獸的九連旋轉攻擊中，主控幹員極限閃避5次以上攻擊，且在此攻擊全程中未受到傷害",
+       "zh-CN": "在披甲裂兽的九连旋转攻击中，主控干员极限闪避5次以上攻击，且在此攻击全程中未受到伤害",
+       "ja": "鎧裂獣の九連旋回攻撃中、操作中のオペレーターがその攻撃に対してジャスト回避を5回以上成功させ、かつその間ダメージを受けない",
+       "ko": "무장 맹글러가 9연속 회전 공격을 할 때, 메인 컨트롤 오퍼레이터가 5회 이상 극한 회피하고 전체 공격 과정에서 피해 입지 않기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_klbear",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 20,
+   "name": {
+    "en": "\"Blitzcrash's Silent Passing\"",
+    "zh-TW": "「雷噪止息」",
+    "zh-CN": "“雷噪止息”",
+    "ja": "「噪雷の弔い」",
+    "ko": "'진뢰가 잦아든 자리'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Defeat the Blitzcrash Blightshade",
+       "zh-TW": "擊敗蝕影噪雷",
+       "zh-CN": "击败蚀影噪雷",
+       "ja": "噪雷の蝕影を倒す",
+       "ko": "그림자에 물든 진뢰를 처치하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_fdcentur",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 21,
+   "name": {
+    "en": "\"A Torch Extinguished\"",
+    "zh-TW": "「熄滅火炬」",
+    "zh-CN": "“熄灭火炬”",
+    "ja": "「炬火消ゆ」",
+    "ko": "'꺼져버린 불씨'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete \"Crisis Calamity: Alleikhreos, Chiliarch\"",
+       "zh-TW": "通關「危境禍影·阿萊克琉斯，千夫長」",
+       "zh-CN": "通关“危境祸影·阿莱克琉斯，千夫长”",
+       "ja": "「危機禍影・千人隊長アレイクレウス」をクリアする",
+       "ko": "'위험한 재앙·알레이크레오스, 천부장' 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete \"Crisis Calamity: Alleikhreos, Chiliarch\" in 200s",
+     "zh-TW": "在200秒內通關「危境禍影·阿萊克琉斯，千夫長」",
+     "zh-CN": "在200秒内通关“危境祸影·阿莱克琉斯，千夫长”",
+     "ja": "200秒以内に「危機禍影・千人隊長アレイクレウス」をクリアする",
+     "ko": "200초 내에 '위험한 재앙 · 알레이크레오스, 천부장' 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_bigtree",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 22,
+   "name": {
+    "en": "\"Gloomwald's Silence\"",
+    "zh-TW": "「幽林於此沉寂」",
+    "zh-CN": "“幽林于此沉寂”",
+    "ja": "「樹海を静めし者」",
+    "ko": "'깊은 숲, 이곳에 잠들다'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Defeat Gloomwald's Rage",
+       "zh-TW": "擊敗幽林之怒",
+       "zh-CN": "击败幽林之怒",
+       "ja": "樹海の怒を倒す",
+       "ko": "깊은 숲의 분노를 처치하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_smalltree",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 23,
+   "name": {
+    "en": "\"Completely Uprooted\"",
+    "zh-TW": "「根莖刨除」",
+    "zh-CN": "“根茎刨除”",
+    "ja": "「根こそぎ」",
+    "ko": "'뿌리 제거'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Force burrowing Woodcraft Wanderers to resurface",
+       "zh-TW": "逼出潛入地下的徘徊樹傀",
+       "zh-CN": "逼出潜入地下的徘徊树傀",
+       "ja": "地下に潜む巡回ゴーレムをおびき出す",
+       "ko": "땅속에 숨은 배회 나무 골렘을 즉시 끌어내기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_jsspsi_reverse_color",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 24,
+   "name": {
+    "en": "\"Art of Blanks\"",
+    "zh-TW": "「留白」",
+    "zh-CN": "“留白”",
+    "ja": "「余白」",
+    "ko": "'여백'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Let Si unleash her Painting ATK during the black-and-white state of Inkwashed Realm, and do not let the controlled operator take any DMG from the Painting ATK.",
+       "zh-TW": "祀在天地同墨的黑白狀態下施放了繪畫攻擊，且在繪畫攻擊中主控幹員沒有受到傷害。",
+       "zh-CN": "祀在天地同墨的黑白状态下施放了绘画攻击，且在绘画攻击中主控干员没有受到伤害。",
+       "ja": "スーは天地墨画のモノクロ状態で絵による攻撃を発動し、操作中のオペレーターはその攻撃によるダメージを受けない",
+       "ko": "천지가 먹빛으로 물든 상태에서 사가 그림 공격을 사용할 때, 메인 컨트롤 오퍼레이터가 그 공격으로 인한 피해를 받지 않기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_defeat_jsspsi",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 25,
+   "name": {
+    "en": "\"Insight of Rejuvenation\"",
+    "zh-TW": "「便知萬物新」",
+    "zh-CN": "“便知万物新”",
+    "ja": "「かくて知る、万象一新」",
+    "ko": "'만물이 새로움을 알리리라'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete \"Crisis Calamity: Si\"",
+       "zh-TW": "通關「危境禍影·祀」",
+       "zh-CN": "通关“危境祸影·祀”",
+       "ja": "「危機禍影・スー」をクリアする",
+       "ko": "'위험한 재앙 · 사' 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete \"Crisis Calamity: Si\" in 200s",
+     "zh-TW": "在200秒內通關「危境禍影·祀」",
+     "zh-CN": "在200秒内通关“危境祸影·祀”",
+     "ja": "200秒以内に「危機禍影・スー」をクリアする",
+     "ko": "200초 내에 '위험한 재앙 · 사' 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_mushro_blowoff",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_skill",
+   "order": 26,
+   "name": {
+    "en": "\"Fungal Bounciness\"",
+    "zh-TW": "「蘑菇的彈性」",
+    "zh-CN": "“蘑菇的弹性”",
+    "ja": "「キノコの弾力」",
+    "ko": "'버섯의 탄성'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Let the controlled operator get lifted ≥ 4 times from 1 round of the Shroomkrusher Sporeknuckles' continuous quake attack",
+       "zh-TW": "在碾菇破城者的1輪連續震地攻擊中，主控幹員被擊飛4次及以上",
+       "zh-CN": "在碾菇破城者的1轮连续震地攻击中，主控干员被击飞4次及以上",
+       "ja": "キノコクラッシャーの攻城者による一連の地響き攻撃で、操作中のオペレーターが4回以上吹き飛ばされる",
+       "ko": "머쉬룸 크러셔 파괴자의 지속적인 지면 강타 공격 한 차례에 메인 컨트롤 오퍼레이터가 공중에 뜨기(4회 이상)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_dung_resource",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 1,
+   "name": {
+    "en": "Material Gathering",
+    "zh-TW": "材料收集獎章",
+    "zh-CN": "材料收集奖章",
+    "ja": "素材収集勲章",
+    "ko": "재료 수집 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete these Protocol Spaces: Operator EXP - Manifested Nightmares; T-Creds - Blessing of Oros; Promotions - Tacit Maelstrom; Skill Up - Mirage of the Tower; Weapon EXP - Gunsmith's Mound; Weapon Tune - Forge Trials Lv.5.",
+       "zh-TW": "通關以下協議空間 「協議空間·幹員經驗」的「噩夢昭顯之地」 「協議空間·錢幣收集」的「金幣之祝」 「協議空間·幹員進階」的「心照亂海」 「協議空間·技能提升」的「高塔幻景」 「協議空間·武器經驗」的「銃匠們的埋骨塚」 「協議空間·武器進階」的「錘鍛檢定Lv.5」",
+       "zh-CN": "通关以下协议空间 “协议空间·干员经验”的“噩梦昭显之地” “协议空间·钱币收集”的“金币之祝” “协议空间·干员进阶”的“心照乱海” “协议空间·技能提升”的“高塔幻景” “协议空间·武器经验”的“铳匠们的埋骨冢” “协议空间·武器进阶”的“锤锻检定Lv5”",
+       "ja": "以下の協約空間をクリアする 「協約空間・経験値」の「悪夢顕現」 「協約空間・通貨」の「金貨祝福」 「協約空間・昇進素材」の「印象乱海」 「協約空間・スキル強化」の「高塔幻影」 「協約空間・武器経験値」の「銃匠墓場」 「協約空間・武器突破」の「鍛造検定Lv.5」",
+       "ko": "해당하는 프로토콜 공간을 완료 '프로토콜 공간 · 오퍼레이터 경험치'의 '악몽 구현의 대지' '프로토콜 공간 · 화폐 수집'의 '금전의 축복' '프로토콜 공간 · 오퍼레이터 돌파'의 '마음으로 본 혼돈' '프로토콜 공간 · 스킬 업그레이드'의 '고탑의 환영' '프로토콜 공간 · 무기 경험치'의 '총기 장인들의 매장지' '프로토콜 공간 · 무기 돌파'의 '단조 검증 Lv5'"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_dung_ss",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 2,
+   "name": {
+    "en": "Advanced Progression",
+    "zh-TW": "高階培養獎章",
+    "zh-CN": "高阶培养奖章",
+    "ja": "上級育成強化勲章",
+    "ko": "고급 육성 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete all Protocol Space: Advanced Progression",
+       "zh-TW": "通關所有「協議空間·高階培養」",
+       "zh-CN": "通关所有“协议空间·高阶培养”",
+       "ja": "すべての「協約空間・上級育成強化」をクリアする",
+       "ko": "모든 '프로토콜 공간 · 고급 육성' 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_enemyspawner",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 3,
+   "name": {
+    "en": "Alluvium Dredger",
+    "zh-TW": "淤積清理獎章",
+    "zh-CN": "淤积清理奖章",
+    "ja": "超域排除勲章",
+    "ko": "응집점 청소 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Reach Exploration Level 7, then complete 5 different Severe Energy Alluvium sites",
+       "zh-TW": "探索等級達到7級後，通關5個不同的重度能量淤積點",
+       "zh-CN": "探索等级达到7级后，通关5个不同的重度能量淤积点",
+       "ja": "探索レベル7に到達したあと、異なる重度超域活性点を5個クリアする",
+       "ko": "탐색 레벨 7에 도달한 후, 서로 다른 고위 에너지 응집점 5개 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_dung_char",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 4,
+   "name": {
+    "en": "Operator Guide",
+    "zh-TW": "幹員教學獎章",
+    "zh-CN": "干员教学奖章",
+    "ja": "オペレーター訓練勲章",
+    "ko": "오퍼레이터 가이드 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Complete any 5 Operator Guide stages",
+       "zh-TW": "通關任意5個幹員教學",
+       "zh-CN": "通关任意5个干员教学",
+       "ja": "オペレーター訓練を5個クリアする",
+       "ko": "임의의 오퍼레이터 가이드 5개 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_hard_2",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 5,
+   "name": {
+    "en": "\"Those Forsaken by the Land\"",
+    "zh-TW": "「大地的棄子」",
+    "zh-CN": "“大地的弃子”",
+    "ja": "「大地に見捨てられし者」",
+    "ko": "'대지에게 버림받은 존재'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Umbral Monument], complete all \"Those Forsaken by the Land\" stages on Normal mode",
+       "zh-TW": "在「影拓豐碑」中，通關普通模式「大地的棄子」的所有關卡",
+       "zh-CN": "在「影拓丰碑」中，通关普通模式“大地的弃子”的所有关卡",
+       "ja": "「映像の記念碑」で「大地に見捨てられし者」の全ステージをノーマルモードでクリアする",
+       "ko": "[그림자 이정표]에서 '대지에게 버림받은 존재'의 모든 스테이지를 일반 모드로 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Umbral Monument], complete all \"Those Forsaken by the Land\" stages on Agony mode",
+     "zh-TW": "在「影拓豐碑」中，通關苦難模式「大地的棄子」的所有關卡",
+     "zh-CN": "在「影拓丰碑」中，通关苦难模式“大地的弃子”的所有关卡",
+     "ja": "「映像の記念碑」で「大地に見捨てられし者」の全ステージをハードモードでクリアする",
+     "ko": "[그림자 이정표]에서 '대지에게 버림받은 존재'의 모든 스테이지를 고난 모드로 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_hard_1",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 6,
+   "name": {
+    "en": "\"Inorganic Construct\"",
+    "zh-TW": "「無機造物」",
+    "zh-CN": "“无机造物”",
+    "ja": "「無機的造物」",
+    "ko": "'무기물'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Umbral Monument], complete all \"Inorganic Construct\" stages on Normal mode",
+       "zh-TW": "在「影拓豐碑」中，通關普通模式「無機造物」的所有關卡",
+       "zh-CN": "在「影拓丰碑」中，通关普通模式“无机造物”的所有关卡",
+       "ja": "「映像の記念碑」で「無機的造物」の全ステージをノーマルモードでクリアする",
+       "ko": "[그림자 이정표]에서 '무기물'의 모든 스테이지를 일반 모드로 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Umbral Monument], complete all \"Inorganic Construct\" stages on Agony mode",
+     "zh-TW": "在「影拓豐碑」中，通關苦難模式「無機造物」的所有關卡",
+     "zh-CN": "在「影拓丰碑」中，通关苦难模式“无机造物”的所有关卡",
+     "ja": "「映像の記念碑」で「無機的造物」の全ステージをハードモードでクリアする",
+     "ko": "[그림자 이정표]에서 '무기물'의 모든 스테이지를 고난 모드로 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_hard_3",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 7,
+   "name": {
+    "en": "\"Searing Scars\"",
+    "zh-TW": "「灼痛疤痕」",
+    "zh-CN": "“灼痛疤痕”",
+    "ja": "「灼ける傷跡」",
+    "ko": "'작열의 흉터'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Umbral Monument], complete all \"Searing Scars\" stages on Normal mode",
+       "zh-TW": "在「影拓豐碑」中，通關普通模式「灼痛疤痕」的所有關卡",
+       "zh-CN": "在「影拓丰碑」中，通关普通模式“灼痛疤痕”的所有关卡",
+       "ja": "「映像の記念碑」で「灼ける傷跡」の全ステージをノーマルモードでクリアする",
+       "ko": "[그림자 이정표]에서 '작열의 흉터'의 모든 스테이지를 일반 모드로 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Umbral Monument], complete all \"Searing Scars\" stages on Agony mode",
+     "zh-TW": "在「影拓豐碑」中，通關苦難模式「灼痛疤痕」的所有關卡",
+     "zh-CN": "在「影拓丰碑」中，通关苦难模式“灼痛疤痕”的所有关卡",
+     "ja": "「映像の記念碑」で「灼ける傷跡」の全ステージをハードモードでクリアする",
+     "ko": "[그림자 이정표]에서 '작열의 흉터'의 모든 스테이지를 고난 모드로 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_hard_4",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 8,
+   "name": {
+    "en": "\"Turbidity Manifest\"",
+    "zh-TW": "「濁流具現」",
+    "zh-CN": "“浊流具现”",
+    "ja": "「濁流具現」",
+    "ko": "'탁류 구현'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Umbral Monument], complete all \"Turbidity Manifest\" stages on Normal mode",
+       "zh-TW": "在「影拓豐碑」中，通關普通模式「濁流具現」的所有關卡",
+       "zh-CN": "在「影拓丰碑」中，通关普通模式“浊流具现”的所有关卡",
+       "ja": "「映像の記念碑」で「濁流具現」の全ステージをノーマルモードでクリアする",
+       "ko": "[그림자 이정표]에서 '탁류 구현'의 모든 스테이지를 일반 모드로 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Umbral Monument], complete all \"Turbidity Manifest\" stages on Agony mode",
+     "zh-TW": "在「影拓豐碑」中，通關苦難模式「濁流具現」的所有關卡",
+     "zh-CN": "在「影拓丰碑」中，通关苦难模式“浊流具现”的所有关卡",
+     "ja": "「映像の記念碑」で「濁流具現」の全ステージをハードモードでクリアする",
+     "ko": "[그림자 이정표]에서 '탁류 구현'의 모든 스테이지를 고난 모드로 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_hard_5",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 9,
+   "name": {
+    "en": "\"Contention of Deathly Silences\"",
+    "zh-TW": "「死寂爭鳴」",
+    "zh-CN": "“死寂争鸣”",
+    "ja": "「死の争鳴」",
+    "ko": "'적막 속의 외침'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Umbral Monument], complete all \"Contention of Deathly Silences\" stages on Normal mode",
+       "zh-TW": "在「影拓豐碑」中，通關普通模式「死寂爭鳴」的所有關卡",
+       "zh-CN": "在「影拓丰碑」中，通关普通模式“死寂争鸣”的所有关卡",
+       "ja": "「映像の記念碑」で「死の争鳴」の全ステージをノーマルモードでクリアする",
+       "ko": "[그림자 이정표]에서 '적막 속의 외침'의 모든 스테이지를 일반 모드로 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Umbral Monument], complete all \"Contention of Deathly Silences\" stages on Agony mode",
+     "zh-TW": "在「影拓豐碑」中，通關苦難模式「死寂爭鳴」的所有關卡",
+     "zh-CN": "在「影拓丰碑」中，通关苦难模式“死寂争鸣”的所有关卡",
+     "ja": "「映像の記念碑」で「死の争鳴」の全ステージをハードモードでクリアする",
+     "ko": "[그림자 이정표]에서 '적막 속의 외침'의 모든 스테이지를 고난 모드로 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_hard_6",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 10,
+   "name": {
+    "en": "\"Howlers of the Crag\"",
+    "zh-TW": "「山中見犼」",
+    "zh-CN": "“山中见犼”",
+    "ja": "「山の獣吼」",
+    "ko": "'산을 울리는 외침'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Umbral Monument], complete all \"Howlers of the Crag\" stages in Normal Mode",
+       "zh-TW": "在「影拓豐碑」中，通關普通模式「山中見犼」的所有關卡",
+       "zh-CN": "在「影拓丰碑」中，通关普通模式“山中见犼”的所有关卡",
+       "ja": "「映像の記念碑」で「山の獣吼」の全ステージをノーマルモードでクリアする",
+       "ko": "[그림자 이정표]에서 '산을 울리는 외침'의 모든 스테이지를 일반 모드로 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Umbral Monument], complete all \"Howlers of the Crag\" stages on Agony Mode",
+     "zh-TW": "在「影拓豐碑」中，通關苦難模式「山中見犼」的所有關卡",
+     "zh-CN": "在「影拓丰碑」中，通关苦难模式“山中见犼”的所有关卡",
+     "ja": "「映像の記念碑」で「山の獣吼」の全ステージをハードモードでクリアする",
+     "ko": "[그림자 이정표]에서 '산을 울리는 외침'의 모든 스테이지를 고난 모드로 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_hard_7",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 11,
+   "name": {
+    "en": "\"Marked by Dark Shadows\"",
+    "zh-TW": "「幽影刻形」",
+    "zh-CN": "“幽影刻形”",
+    "ja": "「刻まれた影」",
+    "ko": "'그림자 형상 각인'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Umbral Monument], complete all \"Marked by Dark Shadows\" stages on Normal mode",
+       "zh-TW": "在「影拓豐碑」中，通關普通模式「幽影刻形」的所有關卡",
+       "zh-CN": "在「影拓丰碑」中，通关普通模式“幽影刻形”的所有关卡",
+       "ja": "「映像の記念碑」で「刻まれた影」の全ステージをノーマルモードでクリアする",
+       "ko": "[그림자 이정표]에서 '그림자 형상 각인'의 모든 스테이지를 일반 모드로 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Umbral Monument], complete all \"Marked by Dark Shadows\" stages on Agony mode",
+     "zh-TW": "在「影拓豐碑」中，通關苦難模式「幽影刻形」的所有關卡",
+     "zh-CN": "在「影拓丰碑」中，通关苦难模式“幽影刻形”的所有关卡",
+     "ja": "「映像の記念碑」で「刻まれた影」の全ステージをハードモードでクリアする",
+     "ko": "[그림자 이정표]에서 '그림자 형상 각인'의 모든 스테이지를 고난 모드로 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_hard_8",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 12,
+   "name": {
+    "en": "\"Murmurs of the Deep Forest\"",
+    "zh-TW": "「深林囈語」",
+    "zh-CN": "“深林呓语”",
+    "ja": "「深き森の囁き」",
+    "ko": "'깊은 숲의 잠꼬대'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Umbral Monument], complete all \"Murmurs of the Deep Forest\" stages on Normal mode",
+       "zh-TW": "在「影拓豐碑」中，通關普通模式「深林囈語」的所有關卡",
+       "zh-CN": "在「影拓丰碑」中，通关普通模式“深林呓语”的所有关卡",
+       "ja": "「映像の記念碑」で「深き森の囁き」の全ステージをノーマルモードでクリアする",
+       "ko": "[그림자 이정표]에서 '깊은 숲의 잠꼬대'의 모든 스테이지를 일반 모드로 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Umbral Monument], complete all \"Murmurs of the Deep Forest\" stages on Agony mode",
+     "zh-TW": "在「影拓豐碑」中，通關苦難模式「深林囈語」的所有關卡",
+     "zh-CN": "在「影拓丰碑」中，通关苦难模式“深林呓语”的所有关卡",
+     "ja": "「映像の記念碑」で「深き森の囁き」の全ステージをハードモードでクリアする",
+     "ko": "[그림자 이정표]에서 '깊은 숲의 잠꼬대'의 모든 스테이지를 고난 모드로 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_bat_hard_9",
+   "category": "achv_type_battle",
+   "group": "achv_group_bat_dung",
+   "order": 13,
+   "name": {
+    "en": "\"Despotic Brutality\"",
+    "zh-TW": "「殘暴者的凶行」",
+    "zh-CN": "“残暴者的凶行”",
+    "ja": "「暴君の凶行」",
+    "ko": "'잔혹한 자의 악행'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Umbral Monument], complete all \"Despot Weaponized\" Difficulty Ⅲ stages",
+       "zh-TW": "在「影拓豐碑」中，通關「暴君武裝」的所有難度III關卡",
+       "zh-CN": "在「影拓丰碑」中，通关“暴君武装”的所有难度Ⅲ关卡",
+       "ja": "「映像の記念碑」で「暴君の武装」の全ステージを難易度Ⅲでクリアする",
+       "ko": "[그림자 이정표]에서 '무장한 폭군' 난도 III의 모든 스테이지를 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Umbral Monument], complete all \"Despot Weaponized\" Difficulty Ⅵ stages",
+     "zh-TW": "在「影拓豐碑」中，通關「暴君武裝」的所有難度VI關卡",
+     "zh-CN": "在「影拓丰碑」中，通关“暴君武装”的所有难度Ⅵ关卡",
+     "ja": "「映像の記念碑」で「暴君の武装」の全ステージを難易度Ⅵでクリアする",
+     "ko": "[그림자 이정표]에서 '무장한 폭군' 난도 VI의 모든 스테이지를 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_tundra_campfire",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_tundra",
+   "order": 1,
+   "name": {
+    "en": "Valley Anchorer",
+    "zh-TW": "錨定谷地獎章",
+    "zh-CN": "锚定谷地奖章",
+    "ja": "谷地定着勲章",
+    "ko": "협곡 정착자 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Valley IV, unlock 14 TP Points",
+       "zh-TW": "於四號谷地解鎖14個協議傳送點",
+       "zh-CN": "于四号谷地解锁14个协议传送点",
+       "ja": "四号谷地で協約転送ポイントを14カ所解放する",
+       "ko": "4번 협곡에서 프로토콜 전송 지점 14개 잠금 해제"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Valley IV, unlock 28 TP Points",
+       "zh-TW": "於四號谷地解鎖28個協議傳送點",
+       "zh-CN": "于四号谷地解锁28个协议传送点",
+       "ja": "四号谷地で協約転送ポイントを28カ所解放する",
+       "ko": "4번 협곡에서 프로토콜 전송 지점 28개 잠금 해제"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_tundra_ether",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_tundra",
+   "order": 2,
+   "name": {
+    "en": "\"Reunited Fragments\"",
+    "zh-TW": "「碎片的再會」",
+    "zh-CN": "“碎片的再会”",
+    "ja": "「欠片の再会」",
+    "ko": "'조각과의 재회'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Valley IV, gather 80 Aurylenes",
+       "zh-TW": "於四號谷地收集80個醚質",
+       "zh-CN": "于四号谷地收集80个醚质",
+       "ja": "四号谷地でオーリレンを80個集める",
+       "ko": "4번 협곡에서 오리렌 80개 수집"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Valley IV, gather 120 Aurylenes",
+       "zh-TW": "於四號谷地收集120個醚質",
+       "zh-CN": "于四号谷地收集120个醚质",
+       "ja": "四号谷地でオーリレンを120個集める",
+       "ko": "4번 협곡에서 오리렌 120개 수집"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "In Valley IV, gather 166 Aurylenes",
+       "zh-TW": "於四號谷地收集166個醚質",
+       "zh-CN": "于四号谷地收集166个醚质",
+       "ja": "四号谷地でオーリレンを166個集める",
+       "ko": "4번 협곡에서 오리렌 166개 수집"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_tundra_box",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_tundra",
+   "order": 3,
+   "name": {
+    "en": "Valley Crate Master",
+    "zh-TW": "谷地儲藏家獎章",
+    "zh-CN": "谷地储藏家奖章",
+    "ja": "谷地資源コレクター勲章",
+    "ko": "협곡 수집가 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Valley IV, open 120 crates",
+       "zh-TW": "於四號谷地開啟120個儲藏箱",
+       "zh-CN": "于四号谷地开启120个储藏箱",
+       "ja": "四号谷地で資源箱を120個開ける",
+       "ko": "4번 협곡에서 보물 상자 120개 개방"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Valley IV, open 180 crates",
+       "zh-TW": "於四號谷地開啟180個儲藏箱",
+       "zh-CN": "于四号谷地开启180个储藏箱",
+       "ja": "四号谷地で資源箱を180個開ける",
+       "ko": "4번 협곡에서 보물 상자 180개 개방"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "In Valley IV, open 288 crates",
+       "zh-TW": "於四號谷地開啟288個儲藏箱",
+       "zh-CN": "于四号谷地开启288个储藏箱",
+       "ja": "四号谷地で資源箱を288個開ける",
+       "ko": "4번 협곡에서 보물 상자 288개 개방"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_tundra_fixablerobot",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_tundra",
+   "order": 4,
+   "name": {
+    "en": "\"DELTA Savior\"",
+    "zh-TW": "「Delta救星」",
+    "zh-CN": "“Delta救星”",
+    "ja": "「Deltaを救う者」",
+    "ko": "'델타의 구세주'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Valley IV, repair 25 Delta Robots",
+       "zh-TW": "於四號谷地修復25個Delta機器人",
+       "zh-CN": "于四号谷地修复25个Delta机器人",
+       "ja": "四号谷地でDeltaロボットを25体修理する",
+       "ko": "4번 협곡의 델타 로봇 25대 수리"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Valley IV, repair 35 Delta Robots",
+       "zh-TW": "於四號谷地修復35個Delta機器人",
+       "zh-CN": "于四号谷地修复35个Delta机器人",
+       "ja": "四号谷地でDeltaロボットを35体修理する",
+       "ko": "4번 협곡의 델타 로봇 35대 수리"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "In Valley IV, repair 43 Delta robots",
+       "zh-TW": "於四號谷地修復43個Delta機器人",
+       "zh-CN": "于四号谷地修复43个Delta机器人",
+       "ja": "四号谷地でDeltaロボットを43体修理する",
+       "ko": "4번 협곡의 델타 로봇 43대 수리"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_tundra_running",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_tundra",
+   "order": 5,
+   "name": {
+    "en": "\"Shoulder to Shoulder Delivery\"",
+    "zh-TW": "「比肩傳送」",
+    "zh-CN": "“比肩传送”",
+    "ja": "「谷地疾走」",
+    "ko": "'동행 전송'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Valley IV, win Athletic Race 4 times",
+       "zh-TW": "於四號谷地贏下4場賽跑挑戰",
+       "zh-CN": "于四号谷地赢下4场赛跑挑战",
+       "ja": "四号谷地でレースに4回勝利する",
+       "ko": "4번 협곡의 달리기 도전에서 4회 우승"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_tundra_documents",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_tundra",
+   "order": 6,
+   "name": {
+    "en": "Valley Investigator",
+    "zh-TW": "谷地調查者獎章",
+    "zh-CN": "谷地调查者奖章",
+    "ja": "谷地調査勲章",
+    "ko": "협곡 조사원 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Valley IV, gather 4 Investigation Reports (IR)",
+       "zh-TW": "於四號谷地收集4份調查報告",
+       "zh-CN": "于四号谷地收集4份调查报告",
+       "ja": "四号谷地で調査報告を4件集める",
+       "ko": "4번 협곡에서 조사 보고서 4개 수집"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "In Valley IV, gather 6 Investigation Reports (IR)",
+       "zh-TW": "於四號谷地收集6份調查報告",
+       "zh-CN": "于四号谷地收集6份调查报告",
+       "ja": "四号谷地で調査報告を6件集める",
+       "ko": "4번 협곡에서 조사 보고서 6개 수집"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_campfire_1",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 1,
+   "name": {
+    "en": "Anchored to Wuling Ⅰ",
+    "zh-TW": "錨定武陵獎章·I",
+    "zh-CN": "锚定武陵奖章·Ⅰ",
+    "ja": "武陵定着勲章Ⅰ",
+    "ko": "무릉 정착자 훈장 I"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Unlock 19 TP Points in Jingyu Valley and Wuling City",
+       "zh-TW": "於景玉谷和武陵城解鎖19個協議傳送點",
+       "zh-CN": "于景玉谷和武陵城解锁19个协议传送点",
+       "ja": "景玉谷と武陵城で協約転送ポイントを合計19カ所解放する",
+       "ko": "경옥 골짜기와 무릉성에서 프로토콜 전송 지점 19개 잠금 해제"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_ether_1",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 2,
+   "name": {
+    "en": "\"Re-Congregated Fragments\" Ⅰ",
+    "zh-TW": "「碎片的重聚」·I",
+    "zh-CN": "“碎片的重聚”·Ⅰ",
+    "ja": "「欠片の再集結」Ⅰ",
+    "ko": "'조각의 재집결' I"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Gather 74 Aurylenes in Jingyu Valley and Wuling City",
+       "zh-TW": "於景玉谷和武陵城收集74個醚質",
+       "zh-CN": "于景玉谷和武陵城收集74个醚质",
+       "ja": "景玉谷と武陵城でオーリレンを合計74個集める",
+       "ko": "경옥 골짜기와 무릉성에서 오리렌 74개 수집"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Gather 81 Aurylenes in Jingyu Valley and Wuling City",
+     "zh-TW": "於景玉谷和武陵城收集81個醚質",
+     "zh-CN": "于景玉谷和武陵城收集81个醚质",
+     "ja": "景玉谷と武陵城でオーリレンを合計81個集める",
+     "ko": "경옥 골짜기와 무릉성에서 오리렌 81개 수집"
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_box_1",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 3,
+   "name": {
+    "en": "Wuling Crate Master Ⅰ",
+    "zh-TW": "武陵儲藏家獎章·I",
+    "zh-CN": "武陵储藏家奖章·Ⅰ",
+    "ja": "武陵資源勲章Ⅰ",
+    "ko": "무릉 수집가 훈장 I"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Open 227 storage crates in Jingyu Valley and Wuling City",
+       "zh-TW": "於景玉谷和武陵城開啟227個儲藏箱",
+       "zh-CN": "于景玉谷和武陵城开启227个储藏箱",
+       "ja": "景玉谷と武陵城で資源箱を合計227個開ける",
+       "ko": "경옥 골짜기와 무릉성에서 보물 상자 227개 개방"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Open 242 storage crates in Jingyu Valley and Wuling City",
+     "zh-TW": "於景玉谷和武陵城開啟242個儲藏箱",
+     "zh-CN": "于景玉谷和武陵城开启242个储藏箱",
+     "ja": "景玉谷と武陵城で資源箱を合計242個開ける",
+     "ko": "경옥 골짜기와 무릉성에서 보물 상자 242개 열기"
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_documents_1",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 4,
+   "name": {
+    "en": "Wuling Investigator Ⅰ",
+    "zh-TW": "武陵調查者獎章·I",
+    "zh-CN": "武陵调查者奖章·Ⅰ",
+    "ja": "武陵調査勲章Ⅰ",
+    "ko": "무릉 조사원 훈장 I"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Gather 2 investigation reports in Jingyu Valley and Wuling City",
+       "zh-TW": "於景玉谷和武陵城收集2份調查報告",
+       "zh-CN": "于景玉谷和武陵城收集2份调查报告",
+       "ja": "景玉谷と武陵城で調査報告を合計2件集める",
+       "ko": "경옥 골짜기와 무릉성에서 조사 보고서 2개 수집"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_floor_1",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 5,
+   "name": {
+    "en": "\"Fowlbeast Water Prancer\"",
+    "zh-TW": "「羽獸三抄水」",
+    "zh-CN": "“羽兽三抄水”",
+    "ja": "「パタパタ羽獣」",
+    "ko": "'재빠르게 세 번 뛰어넘는 파울비스트'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Complete 8 pressure plate challenges in Jingyu Valley and Wuling City",
+       "zh-TW": "啟動景玉谷和武陵城的8組壓力板",
+       "zh-CN": "激活景玉谷和武陵城的8组压力板",
+       "ja": "景玉谷と武陵城の感圧板を8カ所有効にする",
+       "ko": "경옥 골짜기와 무릉성의 압력판 8세트 활성화"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_frog_1",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 6,
+   "name": {
+    "en": "\"Swat the Lanky and Pass the Bug\"",
+    "zh-TW": "「擊股傳蟲」",
+    "zh-CN": "“击股传虫”",
+    "ja": "「長脚獣配達」",
+    "ko": "'재빠르고 날렵한 랭키비스트'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Complete 6 glowbug passing challenges in Jingyu Valley and Wuling City",
+       "zh-TW": "完成景玉谷和武陵城的6次螢火蟲傳遞",
+       "zh-CN": "完成景玉谷和武陵城的6次萤火虫传递",
+       "ja": "景玉谷と武陵城の長脚獣配達を6回クリアする",
+       "ko": "경옥 골짜기와 무릉성의 반딧불 6번 전달"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_clean",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 7,
+   "name": {
+    "en": "\"Purger of the Turbid\"",
+    "zh-TW": "「滌蕩濁流」",
+    "zh-CN": "“涤荡浊流”",
+    "ja": "「濁流浄化」",
+    "ko": "'탁류 정화'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Eliminate every Blight mass in Qingbo Stockade",
+       "zh-TW": "消除清波寨的所有侵蝕",
+       "zh-CN": "消除清波寨的所有侵蚀",
+       "ja": "清波砦の侵蝕をすべて取り除く",
+       "ko": "청파채의 모든 침식을 제거"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_campfire_2",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 8,
+   "name": {
+    "en": "Anchored to Wuling Ⅱ",
+    "zh-TW": "錨定武陵獎章·II",
+    "zh-CN": "锚定武陵奖章·Ⅱ",
+    "ja": "武陵定着勲章Ⅱ",
+    "ko": "무릉 정착자 훈장 II"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Qingbo Stockade, Marker Stone, Marker Stone Interiors, and Test Area, unlock 19 TP Points",
+       "zh-TW": "於清波寨、首墩、首墩內部和實驗園區解鎖19個協議傳送點",
+       "zh-CN": "于清波寨、首墩、首墩内部和试验园区解锁19个协议传送点",
+       "ja": "清波砦、首礎、首礎内部と実験区域で協約転送ポイントを19個解放する",
+       "ko": "청파채, 수돈, 수돈 내부와 실험 구역에서 프로토콜 전송 지점 19개 잠금 해제"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_ether_2",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 9,
+   "name": {
+    "en": "\"Re-Congregated Fragments\" Ⅱ",
+    "zh-TW": "「碎片的重聚」·II",
+    "zh-CN": "“碎片的重聚”·Ⅱ",
+    "ja": "「欠片の再集結」Ⅱ",
+    "ko": "'조각의 재집결' II"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Qingbo Stockade, Marker Stone, Marker Stone Interiors, and Test Area, gather 59 Aurylenes",
+       "zh-TW": "於清波寨、首墩、首墩內部和實驗園區收集59個醚質",
+       "zh-CN": "于清波寨、首墩、首墩内部和试验园区收集59个醚质",
+       "ja": "清波砦、首礎、首礎内部と実験区域でオーリレンを59個集める",
+       "ko": "청파채, 수돈, 수돈 내부와 실험 구역에서 오리렌 59개 수집"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_box_2",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 10,
+   "name": {
+    "en": "Wuling Crate Master Ⅱ",
+    "zh-TW": "武陵儲藏家獎章·II",
+    "zh-CN": "武陵储藏家奖章·Ⅱ",
+    "ja": "武陵資源勲章Ⅱ",
+    "ko": "무릉 수집가 훈장 II"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Qingbo Stockade, Marker Stone, Marker Stone Interiors, and Test Area, open 121 storage crates",
+       "zh-TW": "於清波寨、首墩、首墩內部和實驗園區開啟121個儲藏箱",
+       "zh-CN": "于清波寨、首墩、首墩内部和试验园区开启121个储藏箱",
+       "ja": "清波砦、首礎、首礎内部と実験区域で資源箱を121個開ける",
+       "ko": "청파채, 수돈, 수돈 내부와 실험 구역에서 보물 상자 121개 개방"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_floor_2",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 11,
+   "name": {
+    "en": "\"Fowlbeast Water Prancer Ⅱ\"",
+    "zh-TW": "「羽獸三抄水·其之二」",
+    "zh-CN": "“羽兽三抄水·其之二”",
+    "ja": "「パタパタ羽獣・その2」",
+    "ko": "'재빠르게 세 번 뛰어넘는 파울비스트(2)'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Qingbo Stockade, Marker Stone, Marker Stone Interiors, and Test Area, activate 6 sets of pressure plates",
+       "zh-TW": "啟動清波寨、首墩、首墩內部和實驗園區的6組壓力板",
+       "zh-CN": "激活清波寨、首墩、首墩内部和试验园区的6组压力板",
+       "ja": "清波砦、首礎、首礎内部と実験区域で感圧板を6カ所有効にする",
+       "ko": "청파채, 수돈, 수돈 내부와 실험 구역의 압력판 6세트 활성화"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_frog_2",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 12,
+   "name": {
+    "en": "\"Swat the Lanky and Pass the Bug Ⅱ\"",
+    "zh-TW": "「擊股傳蟲·其之二」",
+    "zh-CN": "“击股传虫·其之二”",
+    "ja": "「長脚獣配達・その2」",
+    "ko": "'재빠르고 날렵한 랭키비스트(2)'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Qingbo Stockade, Marker Stone, Marker Stone Interiors, and Test Area, complete 3 glowbug passing puzzles",
+       "zh-TW": "完成清波寨、首墩、首墩內部和實驗園區的3次螢火蟲傳遞",
+       "zh-CN": "完成清波寨、首墩、首墩内部和试验园区的3次萤火虫传递",
+       "ja": "清波砦、首礎、首礎内部と実験区域で長脚獣配達を3回クリアする",
+       "ko": "청파채, 수돈, 수돈 내부와 실험 구역의 반딧불 전달 3번 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_watergun_1",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 13,
+   "name": {
+    "en": "\"Track Sprayer\"",
+    "zh-TW": "「軌道激流」",
+    "zh-CN": "“轨道激流”",
+    "ja": "「軌道激流」",
+    "ko": "'궤도 격류'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Restore 8 Xiranflow Track Systems in Wuling City",
+       "zh-TW": "復位武陵城的8組息壤導流軌道系統",
+       "zh-CN": "复位武陵城的8组息壤导流轨道系统",
+       "ja": "武陵城の息壌導流軌道システムを8カ所復帰させる",
+       "ko": "무릉성의 식양 유도 궤도 시스템 8세트 복구"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_hyper_clean",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 14,
+   "name": {
+    "en": "Superactive Blight Eliminator",
+    "zh-TW": "超活躍消除獎章",
+    "zh-CN": "过活跃消除奖章",
+    "ja": "過剰活性化除去勲章",
+    "ko": "과활성 침식 제거 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Eliminate every Superactive Blight mass in Sword Vault Dale",
+       "zh-TW": "消除藏劍谷所有的超活躍侵蝕",
+       "zh-CN": "消除藏剑谷所有的过活跃侵蚀",
+       "ja": "蔵剣谷の過剰活性化侵蝕をすべて取り除く",
+       "ko": "장검 골짜기의 모든 과활성 침식 제거"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_campfire_3",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 15,
+   "name": {
+    "en": "Anchored to Wuling Ⅲ",
+    "zh-TW": "錨定武陵獎章·III",
+    "zh-CN": "锚定武陵奖章·Ⅲ",
+    "ja": "武陵定着勲章Ⅲ",
+    "ko": "무릉 정착자 훈장 III"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Sword Vault Dale, Yinglung Pass, and North Wuling Exclusion Zone, unlock 22 TP Points",
+       "zh-TW": "於藏劍谷、應龍關和北部禁區解鎖22個協議傳送點",
+       "zh-CN": "于藏剑谷、应龙关和北部禁区解锁22个协议传送点",
+       "ja": "蔵剣谷、応龍関と北部封鎖区域で協約転送ポイントを22カ所解放する",
+       "ko": "장검 골짜기와 응룡 관문 및 북쪽 금지 구역에서 프로토콜 전송 지점 누적 22개 잠금 해제"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_ether_3",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 16,
+   "name": {
+    "en": "Re-Congregated Fragments Ⅲ",
+    "zh-TW": "「碎片的重聚」·III",
+    "zh-CN": "“碎片的重聚”·Ⅲ",
+    "ja": "「欠片の再集結」Ⅲ",
+    "ko": "'조각의 재집결' III"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Sword Vault Dale, Yinglung Pass, and North Wuling Exclusion Zone, gather 59 Aurylenes",
+       "zh-TW": "於藏劍谷、應龍關和北部禁區收集59個醚質",
+       "zh-CN": "于藏剑谷、应龙关和北部禁区收集59个醚质",
+       "ja": "蔵剣谷、応龍関と北部封鎖区域でオーリレンを59個集める",
+       "ko": "장검 골짜기와 응룡 관문 및 북쪽 금지 구역에서 오리렌 59개 수집"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_box_3",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 17,
+   "name": {
+    "en": "Wuling Crate Master Ⅲ",
+    "zh-TW": "武陵儲藏家獎章·III",
+    "zh-CN": "武陵储藏家奖章·Ⅲ",
+    "ja": "武陵資源勲章Ⅲ",
+    "ko": "무릉 수집가 훈장 III"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Sword Vault Dale, Yinglung Pass, and North Wuling Exclusion Zone, open 151 crates",
+       "zh-TW": "於藏劍谷、應龍關和北部禁區開啟151個儲藏箱",
+       "zh-CN": "于藏剑谷、应龙关和北部禁区开启151个储藏箱",
+       "ja": "蔵剣谷、応龍関と北部封鎖区域で資源箱を151個開ける",
+       "ko": "장검 골짜기와 응룡 관문 및 북쪽 금지 구역에서 보물 상자 151개 열기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_find_difference",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 18,
+   "name": {
+    "en": "Kaleidographer",
+    "zh-TW": "印記辨識獎章",
+    "zh-CN": "印记辨识奖章",
+    "ja": "図形識別勲章",
+    "ko": "인장 식별 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Yinglung Pass and North Wuling Exclusion Zone, solve 8 Kaleidograph puzzles",
+       "zh-TW": "於應龍關和北部禁區解開8個百相儀",
+       "zh-CN": "于应龙关和北部禁区解开8个百相仪",
+       "ja": "応龍関と北部封鎖区域でカレイドグラフを8個解除する",
+       "ko": "응룡 관문과 북쪽 금지 구역에서 백상의 8대 활성화"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_balloon",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 19,
+   "name": {
+    "en": "Aero-Salvager",
+    "zh-TW": "浮空回收獎章",
+    "zh-CN": "浮空回收奖章",
+    "ja": "空中回収勲章",
+    "ko": "부유 회수 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Yinglung Pass and North Wuling Exclusion Zone, complete aero-salvaging 26 times.",
+       "zh-TW": "於應龍關和北部禁區完成26次浮空回收",
+       "zh-CN": "于应龙关和北部禁区完成26次浮空回收",
+       "ja": "応龍関と北部封鎖区域で空中回収を26回行う",
+       "ko": "응룡 관문과 북쪽 금지 구역에서 부유 회수 26회 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_blackhole_clean",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 20,
+   "name": {
+    "en": "Rift Neutralizer",
+    "zh-TW": "裂隙縫合獎章",
+    "zh-CN": "裂隙缝合奖章",
+    "ja": "裂け目消滅勲章",
+    "ko": "균열 봉합 훈장"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "In North Wuling Exclusion Zone, completely neutralize 5 rifts",
+       "zh-TW": "於北部禁區消滅5個裂隙",
+       "zh-CN": "于北部禁区消灭5个裂隙",
+       "ja": "北部封鎖区域で裂け目を5つ消滅させる",
+       "ko": "북쪽 금지 구역에서 균열 5개 봉인"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_arrow",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 21,
+   "name": {
+    "en": "\"Guidance From Amma\"",
+    "zh-TW": "「安瑪的指引」",
+    "zh-CN": "“安玛的指引”",
+    "ja": "「アンマーの導き」",
+    "ko": "'암마의 인도'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Use Typhoeus's arrows and shatter all runes in the Snowy Forest",
+       "zh-TW": "使用提弗洛斯的弓箭，擊破雪松林所有的符文",
+       "zh-CN": "使用提弗洛斯的弓箭，击破雪松林所有的符文",
+       "ja": "ティフォロスの弓矢を使って雪松林のルーンをすべて破壊する",
+       "ko": "티프로스의 활로 눈 덮인 소나무 숲의 모든 룬을 파괴하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_minimap_1",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 22,
+   "name": {
+    "en": "Suiming Crate Master",
+    "zh-TW": "遂明儲藏家獎章",
+    "zh-CN": "遂明储藏家奖章",
+    "ja": "遂明資源勲章",
+    "ko": "수명 수집가 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Suiming, open 28 crates",
+       "zh-TW": "於遂明開啟28個儲藏箱",
+       "zh-CN": "于遂明开启28个储藏箱",
+       "ja": "遂明で資源箱を28個開ける",
+       "ko": "수명에서 보물 상자 28개 개방"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_bugball",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 23,
+   "name": {
+    "en": "\"A Goal Truly Slugged\"",
+    "zh-TW": "「蟲球滿貫」",
+    "zh-CN": "“虫球满贯”",
+    "ja": "「オリジムシシュートマスター」",
+    "ko": "'벌레 그랜드슬램'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Kick 18 Originium Slugs into the Suiming Pit",
+       "zh-TW": "將18隻源石蟲踢入遂明大坑內",
+       "zh-CN": "将18只源石虫踢入遂明大坑内",
+       "ja": "18匹のオリジムシを遂明の大穴に入れる",
+       "ko": "원석충 18마리를 수명의 큰 구덩이에 차 넣기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_campfire_4",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 24,
+   "name": {
+    "en": "Anchored to Wuling Ⅳ",
+    "zh-TW": "錨定武陵獎章·IV",
+    "zh-CN": "锚定武陵奖章·Ⅳ",
+    "ja": "武陵定着勲章Ⅳ",
+    "ko": "무릉 정착자 훈장 IV"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In Snowy Forest and Si's Painting, unlock 18 TP Points",
+       "zh-TW": "於雪松林和祀的畫解鎖18個協議傳送點",
+       "zh-CN": "于雪松林和祀的画解锁18个协议传送点",
+       "ja": "雪松林とスーの絵で協約転送ポイントを18カ所解放する",
+       "ko": "눈 덮인 소나무 숲과 사의 그림에서 프로토콜 전송 지점 18개를 잠금 해제"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_ether_4",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 25,
+   "name": {
+    "en": "\"Re-Congregated Fragments\" Ⅳ",
+    "zh-TW": "「碎片的重聚」 IV",
+    "zh-CN": "“碎片的重聚”·Ⅳ",
+    "ja": "「欠片の再集結」Ⅳ",
+    "ko": "'조각의 재집결' IV"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Snowy Forest and Si's Painting, gather 41 Aurylenes",
+       "zh-TW": "於雪松林和祀的畫收集41個醚質",
+       "zh-CN": "于雪松林和祀的画收集41个醚质",
+       "ja": "雪松林とスーの絵でオーリレンを41個集める",
+       "ko": "눈 덮인 소나무 숲과 사의 그림에서 오리렌 41개를 수집"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_box_4",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 26,
+   "name": {
+    "en": "Outworldly Crate Master",
+    "zh-TW": "異境儲藏家獎章",
+    "zh-CN": "异境储藏家奖章",
+    "ja": "異境資源勲章",
+    "ko": "이계 수집가 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Snowy Forest and Si's Painting, open 140 crates",
+       "zh-TW": "於雪松林和祀的畫開啟140個儲藏箱",
+       "zh-CN": "于雪松林和祀的画开启140个储藏箱",
+       "ja": "雪松林とスーの絵で資源箱を140個開ける",
+       "ko": "눈 덮인 소나무 숲과 사의 그림에서 보물 상자를 140개 개방"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_password",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 27,
+   "name": {
+    "en": "\"Brilliant Dabs and Strokes\"",
+    "zh-TW": "「妙筆連珠」",
+    "zh-CN": "“妙笔连珠”",
+    "ja": "「灯を結ぶ妙筆」",
+    "ko": "'붓끝에서 피어나리라'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Si's Painting, solve 11 Stone Lantern puzzles",
+       "zh-TW": "於祀的畫中解開11個燈柱機關",
+       "zh-CN": "于祀的画中解开11个灯柱机关",
+       "ja": "スーの絵で灯柱のからくりを11個解除する",
+       "ko": "사의 그림에서 등불 기둥 장치를 11개 해제"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_paint",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 28,
+   "name": {
+    "en": "\"Painting Mender\"",
+    "zh-TW": "「補畫匠」",
+    "zh-CN": "“补画匠”",
+    "ja": "「絵巻修復師」",
+    "ko": "'그림 덧칠 장인'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Si's Painting, restore 16 Old Works of Si",
+       "zh-TW": "於祀的畫中還原16幅祀的舊作",
+       "zh-CN": "于祀的画中还原16副祀的旧作",
+       "ja": "スーの絵でスーの旧作を16点修復する",
+       "ko": "사의 그림에서 초기 작품 16개 복원"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_campfire_5",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 29,
+   "name": {
+    "en": "Anchored to Wuling Ⅴ",
+    "zh-TW": "錨定武陵獎章·V",
+    "zh-CN": "锚定武陵奖章·Ⅴ",
+    "ja": "武陵定着勲章Ⅴ",
+    "ko": "무릉 정착자 훈장 V"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In the Old Dam, unlock 7 TP Points",
+       "zh-TW": "於舊水壩解鎖7個協議傳送點",
+       "zh-CN": "于旧水坝解锁7个协议传送点",
+       "ja": "廃ダムで協約転送ポイントを7カ所解放する",
+       "ko": "옛 댐에서 프로토콜 전송 지점 7개 잠금 해제"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_ether_5",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 30,
+   "name": {
+    "en": "\"Re-Congregated Fragments\" Ⅴ",
+    "zh-TW": "「碎片的重聚」·V",
+    "zh-CN": "“碎片的重聚”·Ⅴ",
+    "ja": "「欠片の再集結」Ⅴ",
+    "ko": "'조각의 재집결' V"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In the Old Dam, gather 17 Aurylenes",
+       "zh-TW": "於舊水壩收集17個醚質",
+       "zh-CN": "于旧水坝收集17个醚质",
+       "ja": "廃ダムでオーリレンを17個集める",
+       "ko": "옛 댐에서 오리렌 17개 수집"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_box_5",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 31,
+   "name": {
+    "en": "Shroom World Crate Master",
+    "zh-TW": "蘑境儲藏家獎章",
+    "zh-CN": "蘑境储藏家奖章",
+    "ja": "キノ庫資源勲章",
+    "ko": "버섯 동산 수집가 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In the Old Dam, open 47 crates",
+       "zh-TW": "於舊水壩開啟47個儲藏箱",
+       "zh-CN": "于旧水坝开启47个储藏箱",
+       "ja": "廃ダムで資源箱を47個開ける",
+       "ko": "옛 댐에서 보물 상자 47개 개방"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_adv_wuling_sweetpie",
+   "category": "achv_type_adventure",
+   "group": "achv_group_adv_wuling",
+   "order": 32,
+   "name": {
+    "en": "Dam Treader",
+    "zh-TW": "水壩行者獎章",
+    "zh-CN": "水坝行者奖章",
+    "ja": "ダムの探索者勲章",
+    "ko": "댐 여행자 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In the Old Dam, use Waffle Strike or operator attacks to interact with special shrooms (including: Power-Feeding Mushrooms, Rainbow Mushrooms, Mushroom Vines, and Delulu Walls) 20 times",
+       "zh-TW": "於舊水壩，使用蜜餅撞擊或幹員攻擊，與供能蘑菇、彩虹菇、蘑菇藤或幻覺牆共計互動20次。",
+       "zh-CN": "于旧水坝，使用蜜饼撞击或干员攻击，与供能蘑菇、彩虹菇、蘑菇藤或幻觉墙共计互动20次。",
+       "ja": "廃ダムでワッフルをぶつけるか、オペレーターの攻撃で食いしんぼうキノコ、虹キノコ、キノコ蔓、幻覚の壁に20回当たる",
+       "ko": "옛 댐에서 벌꿀 와플을 던져서 맞히거나 오퍼레이터로 공격해 에너지 공급 버섯, 무지개 버섯, 버섯 덩굴 또는 환각의 벽과 총 20회 상호작용"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_growth_char_count_1",
+   "category": "achv_type_growth",
+   "group": "achv_group_growth_default",
+   "order": 1,
+   "name": {
+    "en": "Operator Contact",
+    "zh-TW": "幹員聯絡獎章",
+    "zh-CN": "干员联络奖章",
+    "ja": "雇用人脈勲章",
+    "ko": "오퍼레이터 호출 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Acquire 5 operators",
+       "zh-TW": "累計獲得5名幹員",
+       "zh-CN": "累计获得5名干员",
+       "ja": "オペレーターを5人獲得する",
+       "ko": "오퍼레이터 누적 5명 획득"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Acquire 10 operators",
+       "zh-TW": "累計獲得10名幹員",
+       "zh-CN": "累计获得10名干员",
+       "ja": "オペレーターを10人獲得する",
+       "ko": "오퍼레이터 누적 10명 획득"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Acquire 20 operators",
+       "zh-TW": "累計獲得20名幹員",
+       "zh-CN": "累计获得20名干员",
+       "ja": "オペレーターを20人獲得する",
+       "ko": "오퍼레이터 누적 20명 획득"
+      }
+     ]
+    }
+   ],
+   "finality": true
+  },
+  {
+   "id": "achv_growth_char_skill_level_1",
+   "category": "achv_type_growth",
+   "group": "achv_group_growth_default",
+   "order": 2,
+   "name": {
+    "en": "Skill Master",
+    "zh-TW": "技能提升獎章",
+    "zh-CN": "技能提升奖章",
+    "ja": "技能向上勲章",
+    "ko": "스킬 업그레이드 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Upgrade 5 operator skills to Mastery 3",
+       "zh-TW": "累計提升5個幹員技能至專精等級3級",
+       "zh-CN": "累计提升5个干员技能至专精等级3级",
+       "ja": "オペレーターのスキルを5個特化段階3にする",
+       "ko": "오퍼레이터 스킬 5개를 마스터리 3레벨까지 업그레이드"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Upgrade 10 operator skills to Mastery 3",
+       "zh-TW": "累計提升10個幹員技能至專精等級3級",
+       "zh-CN": "累计提升10个干员技能至专精等级3级",
+       "ja": "オペレーターのスキルを10個特化段階3にする",
+       "ko": "오퍼레이터 스킬 10개를 마스터리 3레벨까지 업그레이드"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Upgrade 20 operator skills to Mastery 3",
+       "zh-TW": "累計提升20個幹員技能至專精等級3級",
+       "zh-CN": "累计提升20个干员技能至专精等级3级",
+       "ja": "オペレーターのスキルを20個特化段階3にする",
+       "ko": "오퍼레이터 스킬 20개를 마스터리 3레벨까지 업그레이드"
+      }
+     ]
+    }
+   ],
+   "finality": true
+  },
+  {
+   "id": "achv_growth_char_potential_1",
+   "category": "achv_type_growth",
+   "group": "achv_group_growth_default",
+   "order": 3,
+   "name": {
+    "en": "Potential Unleashed",
+    "zh-TW": "潛能解放獎章",
+    "zh-CN": "潜能解放奖章",
+    "ja": "潜在解放勲章",
+    "ko": "잠재 능력 해방 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Raise 1 operator to full potential",
+       "zh-TW": "累計為1名幹員解鎖全部潛能",
+       "zh-CN": "累计为1名干员解锁全部潜能",
+       "ja": "潜在をすべて解放したオペレーターを1人育成する",
+       "ko": "오퍼레이터 1명의 모든 잠재 능력을 잠금 해제"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Raise 10 operators to full potential",
+       "zh-TW": "累計為10名幹員解鎖全部潛能",
+       "zh-CN": "累计为10名干员解锁全部潜能",
+       "ja": "潜在をすべて解放したオペレーターを10人育成する",
+       "ko": "오퍼레이터 10명의 모든 잠재 능력을 잠금 해제"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Raise 15 operators to full potential",
+       "zh-TW": "累計為15名幹員解鎖全部潛能",
+       "zh-CN": "累计为15名干员解锁全部潜能",
+       "ja": "潜在をすべて解放したオペレーターを15人育成する",
+       "ko": "오퍼레이터 15명의 모든 잠재 능력을 잠금 해제"
+      }
+     ]
+    }
+   ],
+   "finality": true
+  },
+  {
+   "id": "achv_growth_wpn_count_1",
+   "category": "achv_type_growth",
+   "group": "achv_group_growth_default",
+   "order": 4,
+   "name": {
+    "en": "Arsenal Collection",
+    "zh-TW": "武庫完備獎章",
+    "zh-CN": "武库完备奖章",
+    "ja": "武庫完備勲章",
+    "ko": "무기고 완비 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Acquire 10 different weapons",
+       "zh-TW": "累計獲得10件不同的武器",
+       "zh-CN": "累计获得10件不同的武器",
+       "ja": "異なる武器を10個獲得する",
+       "ko": "서로 다른 무기 10종 누적 획득"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Acquire 20 different weapons",
+       "zh-TW": "累計獲得20件不同的武器",
+       "zh-CN": "累计获得20件不同的武器",
+       "ja": "異なる武器を20個獲得する",
+       "ko": "서로 다른 무기 20종 누적 획득"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Acquire 40 different weapons",
+       "zh-TW": "累計獲得40件不同的武器",
+       "zh-CN": "累计获得40件不同的武器",
+       "ja": "異なる武器を40個獲得する",
+       "ko": "서로 다른 무기 40종 누적 획득"
+      }
+     ]
+    }
+   ],
+   "finality": true
+  },
+  {
+   "id": "achv_growth_wpn_skill_level",
+   "category": "achv_type_growth",
+   "group": "achv_group_growth_default",
+   "order": 5,
+   "name": {
+    "en": "Ultimate Weapon",
+    "zh-TW": "終極武器獎章",
+    "zh-CN": "终极武器奖章",
+    "ja": "究極武器勲章",
+    "ko": "궁극의 무기 훈장"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Upgrade 1 weapon to a total skill rank of 18",
+       "zh-TW": "將1件武器的技能RANK等級之和升級到18",
+       "zh-CN": "将1件武器的技能RANK等级之和升级到18",
+       "ja": "武器1個のスキル合計レベルを18にする",
+       "ko": "무기 1개의 모든 스킬 RANK의 총합이 18에 도달"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Upgrade 1 weapon to a total skill rank of 25",
+     "zh-TW": "將1件武器的技能RANK等級之和升級到25",
+     "zh-CN": "将1件武器的技能RANK等级之和升级到25",
+     "ja": "武器1個のスキル合計レベルを25にする",
+     "ko": "무기 1개의 모든 스킬 RANK의 총합이 25에 도달"
+    }
+   ]
+  },
+  {
+   "id": "achv_growth_equip_enhance",
+   "category": "achv_type_growth",
+   "group": "achv_group_growth_default",
+   "order": 6,
+   "name": {
+    "en": "Perfect Gearing",
+    "zh-TW": "完美裝備獎章",
+    "zh-CN": "完美装备奖章",
+    "ja": "完璧装備勲章",
+    "ko": "완벽한 장비 훈장"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Upgrade all stats of 1 piece of gear to Fully Artificed",
+       "zh-TW": "將1件裝備的所有屬性升級到滿精鍛狀態",
+       "zh-CN": "将1件装备的所有属性升级到满精锻状态",
+       "ja": "1個の装備のすべての効果を最大まで精密加工する",
+       "ko": "장비 1개의 모든 속성을 정밀 단조 최대치까지 업그레이드"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_growth_world_level",
+   "category": "achv_type_growth",
+   "group": "achv_group_growth_default",
+   "order": 7,
+   "name": {
+    "en": "Deep Explorer",
+    "zh-TW": "深度探索獎章",
+    "zh-CN": "深度探索奖章",
+    "ja": "熟練探索勲章",
+    "ko": "심도 탐색 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Reach Exploration Level 2",
+       "zh-TW": "探索等級達到2級",
+       "zh-CN": "探索等级达到2级",
+       "ja": "探索レベルを2にする",
+       "ko": "탐색 레벨 2 도달"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Reach Exploration Level 4",
+       "zh-TW": "探索等級達到4級",
+       "zh-CN": "探索等级达到4级",
+       "ja": "探索レベルを4にする",
+       "ko": "탐색 레벨 4 도달"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Reach Exploration Level 7",
+       "zh-TW": "探索等級達到7級",
+       "zh-CN": "探索等级达到7级",
+       "ja": "探索レベルを7にする",
+       "ko": "탐색 레벨 7 도달"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_growth_adventure_level",
+   "category": "achv_type_growth",
+   "group": "achv_group_growth_default",
+   "order": 8,
+   "name": {
+    "en": "Hardened Veteran",
+    "zh-TW": "千錘百鍊獎章",
+    "zh-CN": "千锤百炼奖章",
+    "ja": "千磨百錬勲章",
+    "ko": "무수한 단련 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Reach Authority Level 20",
+       "zh-TW": "管理員權限等階達到20級",
+       "zh-CN": "管理员权限等阶达到20级",
+       "ja": "管理人の行動レベルを20にする",
+       "ko": "관리자의 권한 등급 20레벨 도달"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Reach Authority Level 40",
+       "zh-TW": "管理員權限等階達到40級",
+       "zh-CN": "管理员权限等阶达到40级",
+       "ja": "管理人の行動レベルを40にする",
+       "ko": "관리자의 권한 등급 40레벨 도달"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Reach Authority Level 60",
+       "zh-TW": "管理員權限等階達到60級",
+       "zh-CN": "管理员权限等阶达到60级",
+       "ja": "管理人の行動レベルを60にする",
+       "ko": "관리자의 권한 등급 60레벨 도달"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_techtree_tundra",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 1,
+   "name": {
+    "en": "Valley Factory Pioneer",
+    "zh-TW": "谷地工業先驅獎章",
+    "zh-CN": "谷地工业先驱奖章",
+    "ja": "谷地工業開拓勲章",
+    "ko": "협곡 공업 선구자 훈장"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Research every technology in the Basic AIC Plan",
+       "zh-TW": "完成基礎工業計劃的所有技術研究",
+       "zh-CN": "完成基础工业计划的所有技术研究",
+       "ja": "基礎工業計画のすべての技術研究を完了する",
+       "ko": "기초 공업 계획의 모든 기술 연구를 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_settlement_tundra",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 2,
+   "name": {
+    "en": "Valley Outpost Builder",
+    "zh-TW": "谷地據點開拓獎章",
+    "zh-CN": "谷地据点开拓奖章",
+    "ja": "谷地拠点開拓勲章",
+    "ko": "협곡 거점 개척자 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Add all Valley IV outposts into the Endfield support program",
+       "zh-TW": "將四號谷地的所有據點納入支援計劃",
+       "zh-CN": "将四号谷地的所有据点纳入支援计划",
+       "ja": "四号谷地のすべての拠点を支援計画に追加する",
+       "ko": "4번 협곡의 모든 거점을 지원 계획에 포함"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Raise all Valley IV outposts to the highest level",
+     "zh-TW": "將四號谷地的所有據點等級提升到最高級",
+     "zh-CN": "将四号谷地的所有据点等级提升到最高级",
+     "ja": "四号谷地のすべての拠点を最高レベルにする",
+     "ko": "4번 협곡의 모든 거점 레벨을 최대치까지 업그레이드"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_coupon_tundra",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 3,
+   "name": {
+    "en": "Valley Stock Redistributor",
+    "zh-TW": "谷地調度專家獎章",
+    "zh-CN": "谷地调度专家奖章",
+    "ja": "谷地取引専門家勲章",
+    "ko": "협곡 관리 전문가 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Earn 20,000,000 Valley Stock Bills",
+       "zh-TW": "累計獲得20,000,000張谷地調度券",
+       "zh-CN": "累计获得20,000,000张谷地调度券",
+       "ja": "谷地取引券を20,000,000枚獲得する",
+       "ko": "협곡 관리권 20,000,000장 누적 획득"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Earn 40,000,000 Valley Stock Bills",
+       "zh-TW": "累計獲得40,000,000張谷地調度券",
+       "zh-CN": "累计获得40,000,000张谷地调度券",
+       "ja": "谷地取引券を40,000,000枚獲得する",
+       "ko": "협곡 관리권 40,000,000장 누적 획득"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Earn 80,000,000 Valley Stock Bills",
+       "zh-TW": "累計獲得80,000,000張谷地調度券",
+       "zh-CN": "累计获得80,000,000张谷地调度券",
+       "ja": "谷地取引券を80,000,000枚獲得する",
+       "ko": "협곡 관리권 80,000,000장 누적 획득"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_techtree_jinlong_1",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 4,
+   "name": {
+    "en": "Wuling Factory Pioneer Ⅰ",
+    "zh-TW": "武陵工業先驅獎章·I",
+    "zh-CN": "武陵工业先驱奖章·Ⅰ",
+    "ja": "武陵工業開拓勲章Ⅰ",
+    "ko": "무릉 공업 선구자 훈장 I"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Research every technology in Wuling AIC I",
+       "zh-TW": "完成武陵工業一期的所有技術研究",
+       "zh-CN": "完成武陵工业一期的所有技术研究",
+       "ja": "武陵工業Ⅰのすべての技術研究を完了する",
+       "ko": "무릉 공업 I의 모든 기술 연구를 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_coupon_wuling_1",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 5,
+   "name": {
+    "en": "Wuling Stock Redistributor",
+    "zh-TW": "武陵調度專家獎章",
+    "zh-CN": "武陵调度专家奖章",
+    "ja": "武陵取引専門家勲章",
+    "ko": "무릉 관리 전문가 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Earn 2,000,000 Wuling Stock Bills",
+       "zh-TW": "累計獲得2,000,000張武陵調度券",
+       "zh-CN": "累计获得2,000,000张武陵调度券",
+       "ja": "武陵取引券を2,000,000枚獲得する",
+       "ko": "무릉 관리권 2,000,000장 누적 획득"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_recycle_station",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 6,
+   "name": {
+    "en": "Resource Recycler",
+    "zh-TW": "資源回收獎章",
+    "zh-CN": "资源回收奖章",
+    "ja": "資源回収勲章",
+    "ko": "자원 회수 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Gather resources from Recycling Stations 50 times",
+       "zh-TW": "在資源回收站累計回收50次資源",
+       "zh-CN": "在资源回收站累计回收50次资源",
+       "ja": "資源回収所を50回利用する",
+       "ko": "재활용센터의 자원 50회 누적 회수"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_domain_shop",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 7,
+   "name": {
+    "en": "Steady Sales",
+    "zh-TW": "穩定出售獎章",
+    "zh-CN": "稳定出售奖章",
+    "ja": "定期取引勲章",
+    "ko": "안정적인 판매 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Sell supplies at Stock Redistribution 15 times",
+       "zh-TW": "在物資調度累計進行15次物資出售",
+       "zh-CN": "在物资调度累计进行15次物资出售",
+       "ja": "商品取引で物資を15回販売する",
+       "ko": "물자 관리에서 물자 15회 누적 판매"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In 1 selling action of Elastic Goods, achieve a selling price that is at least 500% better than the average holding price.",
+     "zh-TW": "在1次物資出售中，對應貨物的賣出收益率大於等於500%",
+     "zh-CN": "在1次物资出售中，对应货物的卖出收益率大于等于500%",
+     "ja": "1回の商品取引で、対象商品販売の利益率が500%以上になる",
+     "ko": "물자를 1회 판매할 때, 해당 화물의 판매 수익률이 500% 혹은 그 이상 달성"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_domain_depot",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 8,
+   "name": {
+    "en": "Goods Delivery",
+    "zh-TW": "貨物運送獎章",
+    "zh-CN": "货物运送奖章",
+    "ja": "荷物配達勲章",
+    "ko": "화물 운송 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete Goods Delivery 20 times",
+       "zh-TW": "累計完成20次貨物運送",
+       "zh-CN": "累计完成20次货物运送",
+       "ja": "荷物配達を20回完了する",
+       "ko": "화물 운송 누적 20회 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Pack and deliver 20 Factory Goods (Super Fragile) packages without reducing Goods Integrity.",
+     "zh-TW": "在不損失貨物完整度的情況下，累計完成20次精密製品貨箱（極易損）的運送",
+     "zh-CN": "在不损失货物完整度的情况下，累计完成20次精密制品货箱（极易损）的运送",
+     "ja": "荷物耐久値を削らない状態で、精密部品（ワレモノ注意）の配達を20回完了する",
+     "ko": "화물 완전성를 손실하지 않은 상태로, 정밀 제품 화물 상자(매우 파손되기 쉬움) 운송을 누적 20회 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_kite_station",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 9,
+   "name": {
+    "en": "Environment Monitor",
+    "zh-TW": "環境監測獎章",
+    "zh-CN": "环境监测奖章",
+    "ja": "環境観測勲章",
+    "ko": "환경 관측 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete environment monitoring 5 times",
+       "zh-TW": "累計完成5次環境監測委託",
+       "zh-CN": "累计完成5次环境监测委托",
+       "ja": "環境観測の依頼を5回完了する",
+       "ko": "환경 관측 의뢰 누적 5회 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete Ecology Overview Progress of the Wuling Outskirts Monitoring Terminal",
+     "zh-TW": "完成武陵城郊監測終端的生態總錄進度",
+     "zh-CN": "完成武陵城郊监测终端的生态总录进度",
+     "ja": "武陵郊外観測端末の生態記録を完了する",
+     "ko": "무릉성 교외 관측 단말기의 생태 백과 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_blackbox_1",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 10,
+   "name": {
+    "en": "Factory Simulation",
+    "zh-TW": "模擬空間獎章",
+    "zh-CN": "模拟空间奖章",
+    "ja": "模擬空間勲章",
+    "ko": "시뮬레이션 공간 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Manually start and complete 5 simulations",
+       "zh-TW": "累計手動完成5個模擬空間",
+       "zh-CN": "累计手动完成5个模拟空间",
+       "ja": "模擬空間を計5項目手動で完了する",
+       "ko": "수동으로 시뮬레이션 공간 5개 누적 완료"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Manually start and complete 10 simulations",
+       "zh-TW": "累計手動完成10個模擬空間",
+       "zh-CN": "累计手动完成10个模拟空间",
+       "ja": "模擬空間を計10項目手動で完了する",
+       "ko": "수동으로 시뮬레이션 공간 10개 누적 완료"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Manually start and complete 20 simulations",
+       "zh-TW": "累計手動完成20個模擬空間",
+       "zh-CN": "累计手动完成20个模拟空间",
+       "ja": "模擬空間を計20項目手動で完了する",
+       "ko": "수동으로 시뮬레이션 공간 20개 누적 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_techtree_jinlong_2",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 10,
+   "name": {
+    "en": "Wuling Factory Pioneer Ⅱ",
+    "zh-TW": "武陵工業先驅獎章·II",
+    "zh-CN": "武陵工业先驱奖章·Ⅱ",
+    "ja": "武陵工業開拓勲章Ⅱ",
+    "ko": "무릉 공업 선구자 훈장 II"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Research 25 technologies in the Wuling AIC Plan",
+       "zh-TW": "完成武陵工業計劃的25個技術研究",
+       "zh-CN": "完成武陵工业计划的25个技术研究",
+       "ja": "武陵工業計画の技術研究を25項目完了する",
+       "ko": "무릉 공업 계획의 25가지 기술 연구 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_coupon_wuling_2",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 11,
+   "name": {
+    "en": "Wuling Stock Redistributor Ⅱ",
+    "zh-TW": "武陵調度專家獎章·II",
+    "zh-CN": "武陵调度专家奖章·Ⅱ",
+    "ja": "武陵取引専門家勲章Ⅱ",
+    "ko": "무릉 관리 전문가 훈장 II"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Earn 10,000,000 Wuling Stock Bills",
+       "zh-TW": "累計獲得10,000,000張武陵調度券",
+       "zh-CN": "累计获得10,000,000张武陵调度券",
+       "ja": "武陵取引券を10,000,000枚獲得する",
+       "ko": "무릉 관리권 10,000,000장 누적 획득"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_settlement_wuling_1",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 12,
+   "name": {
+    "en": "Wuling Outpost Builder Ⅰ",
+    "zh-TW": "武陵據點開拓獎章·I",
+    "zh-CN": "武陵据点开拓奖章·Ⅰ",
+    "ja": "武陵拠点開拓勲章Ⅰ",
+    "ko": "무릉 거점 개척자 훈장 I"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Add Sky King Flats Construction Site and Cardiac Remediation Station into the Endfield support program",
+       "zh-TW": "將天王坪援助點和心臟修繕站納入支援計劃",
+       "zh-CN": "将天王坪援建点和心脏修缮站纳入支援计划",
+       "ja": "天王原建設支援拠点と心臓修復施設を支援計画に追加する",
+       "ko": "천왕 평지 건설 지원소와 심장 수복실을 지원 계획에 포함"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Raise Sky King Flats Construction Site and Cardiac Remediation Station to the highest level",
+     "zh-TW": "將天王坪援助點和心臟修繕站的等級提升到最高級",
+     "zh-CN": "将天王坪援建点和心脏修缮站的等级提升到最高级",
+     "ja": "天王原建設支援拠点と心臓修復施設を最高レベルにする",
+     "ko": "천왕 평지 건설 지원소와 심장 수복실의 레벨을 최고 레벨로 업그레이드"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_techtree_jinlong_3",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 13,
+   "name": {
+    "en": "Wuling Factory Pioneer Ⅲ",
+    "zh-TW": "武陵工業先驅獎章·III",
+    "zh-CN": "武陵工业先驱奖章·Ⅲ",
+    "ja": "武陵工業開拓勲章Ⅲ",
+    "ko": "무릉 공업 선구자 훈장 III"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Research 34 technologies in the Wuling AIC Plan",
+       "zh-TW": "完成武陵工業計劃的34個技術研究",
+       "zh-CN": "完成武陵工业计划的34个技术研究",
+       "ja": "武陵工業計画の技術研究を34項目完了する",
+       "ko": "무릉 공업 계획의 34가지 기술 연구 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_coupon_wuling_3",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 14,
+   "name": {
+    "en": "Wuling Stock Redistributor Ⅲ",
+    "zh-TW": "武陵調度專家獎章·III",
+    "zh-CN": "武陵调度专家奖章·Ⅲ",
+    "ja": "武陵取引専門家勲章Ⅲ",
+    "ko": "무릉 관리 전문가 훈장 III"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Earn 25,000,000 Wuling Stock Bills",
+       "zh-TW": "累計獲得25,000,000張武陵調度券",
+       "zh-CN": "累计获得25,000,000张武陵调度券",
+       "ja": "武陵取引券を25,000,000枚獲得する",
+       "ko": "무릉 관리권 25,000,000장 누적 획득"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_simulation_training",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 15,
+   "name": {
+    "en": "\"Zenith of the Trials\"",
+    "zh-TW": "「演武巔峰」",
+    "zh-CN": "“演武巅峰”",
+    "ja": "「演武頂点」",
+    "ko": "'연무의 정점'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Complete 1 Trial with a total of 10 Battle Points",
+       "zh-TW": "完成1次戰力點之和為10的演算",
+       "zh-CN": "完成1次战力点之和为10的演算",
+       "ja": "戦力ポイントが10の演算を1回クリアする",
+       "ko": "전투력 포인트 합계가 10인 연산 1회 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete 1 Trial with 1 instance of Data Overflow and 10 Battle Points",
+     "zh-TW": "在資料過載1次時完成戰力點之和為10的演算",
+     "zh-CN": "在数据溢出1次时完成战力点之和为10的演算",
+     "ja": "オーバーフローを1回発生させた状態で、戦力ポイントが10の演算をクリアする",
+     "ko": "데이터 오버플로가 1회 발생할 때 전력 포인트 합계 10의 시뮬레이션 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_coupon_wuling_4",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 16,
+   "name": {
+    "en": "Wuling Stock Redistributor Ⅳ",
+    "zh-TW": "武陵調度專家獎章·IV",
+    "zh-CN": "武陵调度专家奖章·Ⅳ",
+    "ja": "武陵取引専門家勲章Ⅳ",
+    "ko": "무릉 관리 전문가 훈장 IV"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Earn 80,000,000 Wuling Stock Bills",
+       "zh-TW": "累計獲得80,000,000張武陵調度券",
+       "zh-CN": "累计获得80,000,000张武陵调度券",
+       "ja": "武陵取引券を80,000,000枚獲得する",
+       "ko": "무릉 관리권 80,000,000장 누적 획득"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_techtree_jinlong_4",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 17,
+   "name": {
+    "en": "Wuling Factory Pioneer Ⅳ",
+    "zh-TW": "武陵工業先驅獎章·IV",
+    "zh-CN": "武陵工业先驱奖章·Ⅳ",
+    "ja": "武陵工業開拓勲章Ⅳ",
+    "ko": "무릉 공업 선구자 훈장 IV"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Research 47 technologies in the Wuling AIC Plan",
+       "zh-TW": "完成武陵工業計劃的47個技術研究",
+       "zh-CN": "完成武陵工业计划的47个技术研究",
+       "ja": "武陵工業計画の技術研究を47項目完了する",
+       "ko": "무릉 공업 계획의 47가지 기술 연구 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_coupon_wuling_5",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 18,
+   "name": {
+    "en": "Wuling Stock Redistributor Ⅴ",
+    "zh-TW": "武陵調度專家獎章·V",
+    "zh-CN": "武陵调度专家奖章·Ⅴ",
+    "ja": "武陵取引専門家勲章Ⅴ",
+    "ko": "무릉 관리 전문가 훈장 · V"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Earn 100,000,000 Wuling Stock Bills",
+       "zh-TW": "累計獲得100,000,000張武陵調度券",
+       "zh-CN": "累计获得100,000,000张武陵调度券",
+       "ja": "武陵取引券を100,000,000枚獲得する",
+       "ko": "무릉 관리권 100,000,000장 누적 획득"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_settlement_wuling_2",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 19,
+   "name": {
+    "en": "Wuling Outpost Builder Ⅱ",
+    "zh-TW": "武陵據點開拓獎章·II",
+    "zh-CN": "武陵据点开拓奖章·Ⅱ",
+    "ja": "武陵拠点開拓勲章Ⅱ",
+    "ko": "무릉 거점 개척자 훈장 II"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Add all Wuling outposts into the support program",
+       "zh-TW": "將武陵的所有據點納入支援計劃",
+       "zh-CN": "将武陵的所有据点纳入支援计划",
+       "ja": "武陵のすべての拠点を支援計画に追加する",
+       "ko": "무릉의 모든 거점을 지원 계획에 포함"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Raise all Wuling outposts to the highest level",
+     "zh-TW": "將武陵的所有據點等級提升到最高級",
+     "zh-CN": "将武陵的所有据点等级提升到最高级",
+     "ja": "武陵のすべての拠点を最高レベルにする",
+     "ko": "무릉의 모든 거점 레벨을 최대치까지 업그레이드"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_blackbox_2",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 20,
+   "name": {
+    "en": "Factory Simulation Ⅱ",
+    "zh-TW": "模擬空間獎章·II",
+    "zh-CN": "模拟空间奖章·Ⅱ",
+    "ja": "模擬空間勲章Ⅱ",
+    "ko": "시뮬레이션 공간 훈장 II"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Manually start and complete 30 simulations",
+       "zh-TW": "累計手動完成30個模擬空間",
+       "zh-CN": "累计手动完成30个模拟空间",
+       "ja": "模擬空間を計30項目手動で完了する",
+       "ko": "수동으로 시뮬레이션 공간 30개 누적 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_typhoea_archery",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 21,
+   "name": {
+    "en": "\"Archer's Epiphany\"",
+    "zh-TW": "「心生弓矢」",
+    "zh-CN": "“心生弓矢”",
+    "ja": "「心に弓矢あり」",
+    "ko": "'화살을 품으리라'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In [Typhoeus's Archery Range], complete all basic training stages, and complete \"Daily Exercise 04\" once",
+       "zh-TW": "在「提弗洛斯的靶場」中，通關所有基礎教學，且通關1次日常訓練04",
+       "zh-CN": "在「提弗洛斯的靶场」中，通关所有基础教学，且通关1次日常训练04",
+       "ja": "「ティフォロスの射場」ですべての基礎訓練を完了し、日常訓練・04を1回クリアする",
+       "ko": "[티프로스의 활터]에서 모든 기초 훈련을 완료하고, 일상 훈련 04를 1회 완료"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "In [Typhoeus's Archery Range], complete all \"Advanced Training\" and complete \"Daily Exercise 04\" with 3★",
+     "zh-TW": "在「提弗洛斯的靶場」中，通關所有進階訓練，且三星通關日常訓練04",
+     "zh-CN": "在「提弗洛斯的靶场」中，通关所有进阶训练，且三星通关日常训练04",
+     "ja": "「ティフォロスの射場」で、すべての上級訓練をクリアし、日常訓練・04を★3でクリアする",
+     "ko": "[티프로스의 활터]에서 모든 고급 훈련을 완료하고, 일상 훈련 04를 3성으로 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_inn_management",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 22,
+   "name": {
+    "en": "Happy Gourmand",
+    "zh-TW": "老饕悅服獎章",
+    "zh-CN": "老饕悦服奖章",
+    "ja": "食通も唸る勲章",
+    "ko": "미식가의 인정 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Achieve 5 Session Stars in 5 different themes (excludes Trial Runs)",
+       "zh-TW": "累計在5個不同主題中達到5星經營評星（不含試營運）",
+       "zh-CN": "累计在5个不同主题中达到5星经营评星（不含试营业）",
+       "ja": "5つのテーマで営業格付けを★5にする（プレオープンを除く）",
+       "ko": "서로 다른 테마 5개에서 운영 성급 누적 5성 달성(시범 운영 제외)"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Acquire 40 recipes",
+     "zh-TW": "累計獲得40個食譜",
+     "zh-CN": "累计获取40个食谱",
+     "ja": "レシピを累計40個入手する",
+     "ko": "요리법 누적 40개 획득"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_wonder_build",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 23,
+   "name": {
+    "en": "\"Our Lives Rebuilt\"",
+    "zh-TW": "「重塑我們的生活」",
+    "zh-CN": "“重塑我们的生活”",
+    "ja": "「暮らしを新たに」",
+    "ko": "'다시 빚어낸 삶'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In Wuling, progress Exclusion Zone Rebuilding to Phase 4 (Routine Maintenance)",
+       "zh-TW": "將武陵地區的重建禁區進度推進至階段4（持續維護階段）",
+       "zh-CN": "将武陵地区的重建禁区进度推进至阶段4（持续维护阶段）",
+       "ja": "武陵の封鎖区域再建の進捗を段階4にする（長期運営段階）",
+       "ko": "무릉 지역의 금지 구역 재건 단계 4(지속 유지 단계) 도달"
+      }
+     ]
+    }
+   ],
+   "trim": [
+    {
+     "en": "Complete 5 Routine Maintenance supplies",
+     "zh-TW": "完成5次持續維護",
+     "zh-CN": "完成5次持续维护",
+     "ja": "長期運営を5回完了する",
+     "ko": "지속 유지 5회 완료"
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_techtree_jinlong_5",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_factory",
+   "order": 24,
+   "name": {
+    "en": "Wuling Factory Pioneer Ⅴ",
+    "zh-TW": "武陵工業先驅獎章·V",
+    "zh-CN": "武陵工业先驱奖章·Ⅴ",
+    "ja": "武陵工業開拓勲章Ⅴ",
+    "ko": "무릉 공업 선구자 훈장 V"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Research 50 technologies in the Wuling AIC Plan",
+       "zh-TW": "完成武陵工業計劃的50個技術研究",
+       "zh-CN": "完成武陵工业计划的50个技术研究",
+       "ja": "武陵工業計画の技術研究を50項目完了する",
+       "ko": "무릉 공업 계획의 50가지 기술 연구를 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_spaceship_level_1",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_spaceship",
+   "order": 1,
+   "name": {
+    "en": "Nexus Upgrader",
+    "zh-TW": "總控升級獎章",
+    "zh-CN": "总控升级奖章",
+    "ja": "指揮中枢レベルアップ勲章",
+    "ko": "핵심 제어 업그레이드 훈장"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Upgrade the Control Nexus of Dijiang to Level 5",
+       "zh-TW": "將帝江號總控中樞提升至5級",
+       "zh-CN": "将帝江号总控中枢提升至5级",
+       "ja": "帝江号指揮中枢をLv.5にする",
+       "ko": "제강호의 핵심 제어 중추를 5레벨까지 업그레이드"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_spaceship_gift",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_spaceship",
+   "order": 2,
+   "name": {
+    "en": "Friendly Giveaway",
+    "zh-TW": "親切贈禮獎章",
+    "zh-CN": "亲切赠礼奖章",
+    "ja": "誠心誠意勲章",
+    "ko": "진심을 담은 선물 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Offer 300 gifts that your operators prefer",
+       "zh-TW": "累計贈送300個幹員偏好的禮物",
+       "zh-CN": "累计赠送300个干员偏好的礼物",
+       "ja": "オペレーターに好きなプレゼントを300個渡す",
+       "ko": "오퍼레이터가 선호하는 선물 300개 누적 증정"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Offer 500 gifts that your operators prefer",
+       "zh-TW": "累計贈送500個幹員偏好的禮物",
+       "zh-CN": "累计赠送500个干员偏好的礼物",
+       "ja": "オペレーターに好きなプレゼントを500個渡す",
+       "ko": "오퍼레이터가 선호하는 선물 500개 누적 증정"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Offer 1000 gifts that your operators prefer",
+       "zh-TW": "累計贈送1000個幹員偏好的禮物",
+       "zh-CN": "累计赠送1000个干员偏好的礼物",
+       "ja": "オペレーターに好きなプレゼントを1,000個渡す",
+       "ko": "오퍼레이터가 선호하는 선물 1,000개 누적 증정"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_fac_spaceship_fever_point",
+   "category": "achv_type_factory",
+   "group": "achv_group_fac_spaceship",
+   "order": 3,
+   "name": {
+    "en": "Immense Trust",
+    "zh-TW": "深厚情誼獎章",
+    "zh-CN": "深情厚谊奖章",
+    "ja": "一蓮托生勲章",
+    "ko": "굳건한 유대 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Raise the trust of 5 operators to 100%",
+       "zh-TW": "累計將5名幹員信賴值提升至100%",
+       "zh-CN": "累计将5名干员信赖度提升至100%",
+       "ja": "5人のオペレーターを信頼度100%にする",
+       "ko": "오퍼레이터 5명의 신뢰도를 100%까지 올리기"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Raise the trust of 10 operators to 100%",
+       "zh-TW": "累計將10名幹員信賴值提升至100%",
+       "zh-CN": "累计将10名干员信赖度提升至100%",
+       "ja": "10人のオペレーターを信頼度100%にする",
+       "ko": "오퍼레이터 10명의 신뢰도를 100%까지 올리기"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Raise the trust of 20 operators to 100%",
+       "zh-TW": "累計將20名幹員信賴值提升至100%",
+       "zh-CN": "累计将20名干员信赖度提升至100%",
+       "ja": "20人のオペレーターを信頼度100%にする",
+       "ko": "오퍼레이터 20명의 신뢰도를 100%까지 올리기"
+      }
+     ]
+    }
+   ],
+   "finality": true
+  },
+  {
+   "id": "achv_social_building",
+   "category": "achv_type_social",
+   "group": "achv_group_social_default",
+   "order": 1,
+   "name": {
+    "en": "Can't Do Without It",
+    "zh-TW": "依依不捨獎章",
+    "zh-CN": "依依难舍奖章",
+    "ja": "かけがえのない存在勲章",
+    "ko": "헤어지기 아쉬운 마음 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Shared facility receives 50 repairs",
+       "zh-TW": "共享設備累計受維護50次",
+       "zh-CN": "共享设备累计受维护50次",
+       "ja": "共有設備が50回整備される",
+       "ko": "공용 설비 유지보수 누적 50회"
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Shared facility receives 200 repairs",
+       "zh-TW": "共享設備累計受維護200次",
+       "zh-CN": "共享设备累计受维护200次",
+       "ja": "共有設備が200回整備される",
+       "ko": "공용 설비 유지보수 누적 200회"
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Shared facility receives 500 repairs",
+       "zh-TW": "共享設備累計受維護500次",
+       "zh-CN": "共享设备累计受维护500次",
+       "ja": "共有設備が500回整備される",
+       "ko": "공용 설비 유지보수 누적 500회"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_social_spaceship_help",
+   "category": "achv_type_social",
+   "group": "achv_group_social_default",
+   "order": 1,
+   "name": {
+    "en": "Generous Helper",
+    "zh-TW": "慷慨助力獎章",
+    "zh-CN": "慷慨助力奖章",
+    "ja": "支援勲章",
+    "ko": "아낌없는 지원 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Give 50 production assists to your friends",
+       "zh-TW": "累計為好友提供生產助力50次",
+       "zh-CN": "累计为好友提供生产助力50次",
+       "ja": "フレンドに生産サポートを計50回行う",
+       "ko": "친구에게 생산 지원 누적 50회 주기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_social_spaceship_be_helped",
+   "category": "achv_type_social",
+   "group": "achv_group_social_default",
+   "order": 2,
+   "name": {
+    "en": "Assist Recipient",
+    "zh-TW": "收穫助力獎章",
+    "zh-CN": "收获助力奖章",
+    "ja": "支えられし者勲章",
+    "ko": "수확 지원 훈장"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Receive 100 production assists from your friends",
+       "zh-TW": "累計獲得好友提供的生產助力100次",
+       "zh-CN": "累计获得好友提供的生产助力100次",
+       "ja": "フレンドからの生産サポートを計100回受ける",
+       "ko": "친구에게 생산 지원 누적 100회 받기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_social_spaceship_info_exchange",
+   "category": "achv_type_social",
+   "group": "achv_group_social_default",
+   "order": 3,
+   "name": {
+    "en": "Clue Exchanger",
+    "zh-TW": "情報交流獎章",
+    "zh-CN": "情报交流奖章",
+    "ja": "情報共有勲章",
+    "ko": "정보 교류 훈장"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Take part in a total of 50 clue exchanges.",
+       "zh-TW": "累計參與50次情報交流",
+       "zh-CN": "累计参与50次情报交流",
+       "ja": "情報共有会に計50回参加する",
+       "ko": "정보 교류 누적 50회"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_cave",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 1,
+   "name": {
+    "en": "\"Auditors Trapped\"",
+    "zh-TW": "「正在抓捕驗收人員」",
+    "zh-CN": "“正在抓捕验收人员”",
+    "ja": "「落とし穴チェック係」",
+    "ko": "'누가 이거 검수했니?'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Break all weak surfaces of the Origin Lodespring",
+       "zh-TW": "踩碎礦脈源區所有的脆弱地面。",
+       "zh-CN": "踩碎矿脉源区所有的脆弱地面",
+       "ja": "鉱山エリアの脆い地面をすべて崩す",
+       "ko": "광맥 구역의 모든 취약한 지면을 밟기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_fly",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 2,
+   "name": {
+    "en": "\"Unconventional Movement\"",
+    "zh-TW": "「非正常移動」",
+    "zh-CN": "“非正常移动”",
+    "ja": "「異常移動」",
+    "ko": "'위상 일탈'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Travel 10000 meters using ziplines, bounce pads, and ropes",
+       "zh-TW": "使用滑索架、彈射器和繩索累計移動10000m。",
+       "zh-CN": "使用滑索架、弹射器和绳索累计移动10000米",
+       "ja": "ジップライン、発射装置、ロープで合計10,000m移動する",
+       "ko": "집라인 후크, 점프 패드 및 로프로 누적 10,000미터 이동"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_slime",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 3,
+   "name": {
+    "en": "\"Battle of the Four Emperors\"",
+    "zh-TW": "「四皇會戰」",
+    "zh-CN": "“四皇会战”",
+    "ja": "「四皇会戦」",
+    "ko": "'사황 결전'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Kick 4 Originium Slugs till they fall",
+       "zh-TW": "踢落4個源石蟲。",
+       "zh-CN": "踢落4个源石虫",
+       "ja": "オリジムシを4体蹴り落とす",
+       "ko": "원석충 4마리를 걷어차기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_rebellious",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 4,
+   "name": {
+    "en": "\"We Built the Southern Bastion\"",
+    "zh-TW": "「人造南牆」",
+    "zh-CN": "“人造南墙”",
+    "ja": "「人造の厚壁」",
+    "ko": "'인공적으로 만들어진 남쪽 방벽'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Use the defensive parry to intercept the Axe Armorbeast's ramming assault",
+       "zh-TW": "使用防禦反擊技能終止斧甲獸的連續衝撞。",
+       "zh-CN": "使用防御反击技能终止斧甲兽的连续冲撞",
+       "ja": "防御反撃スキルで斧甲獣の突進連撃を止める",
+       "ko": "방어 반격 스킬을 사용하여 엑스 아머비스트의 연속 공격을 끊기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_jump_hit",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 5,
+   "name": {
+    "en": "\"Protocol ε 20.00m\"",
+    "zh-TW": "「協議ε·20.00m」",
+    "zh-CN": "“协议ε·20.00m”",
+    "ja": "「協約ε·20.00m」",
+    "ko": "'프로토콜ε · 20.00m'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Fall from a height of at least 20 meters and hit an enemy",
+       "zh-TW": "從20m及以上高空下落並命中敵人。",
+       "zh-CN": "从20米及以上高空下落并命中敌人",
+       "ja": "20m以上の高さから落下して敵に命中する",
+       "ko": "20미터 이상에서 낙하 공격을 사용하여 적을 명중"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_waterwheel_top",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 6,
+   "name": {
+    "en": "\"Water Flows from the Sky\"",
+    "zh-TW": "「水自天流」",
+    "zh-CN": "“水自天流”",
+    "ja": "「水は天より流る」",
+    "ko": "'물은 하늘로부터 스스로 흘러내린다'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Reach the top of the Qingbo Stockade waterwheel",
+       "zh-TW": "抵達清波寨大水車頂端。",
+       "zh-CN": "抵达清波寨大水车顶端",
+       "ja": "清波砦にある大きな水車の頂上に到着する",
+       "ko": "청파채 대형 물레방아 꼭대기에 도달"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_ruanyi",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 7,
+   "name": {
+    "en": "\"Traveler of the Deathly Realms\"",
+    "zh-TW": "「死域遊身」",
+    "zh-CN": "“死域游身”",
+    "ja": "「死地彷徨う者」",
+    "ko": "'죽음의 영역을 넘나드는 자'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "While Ruan Yi is Infuriated, keep his Withering Touch active for at least 60s",
+       "zh-TW": "在阮一進入激怒狀態後，使其「枯朽之觸」存在至少60秒。",
+       "zh-CN": "在阮一进入激怒状态后，使其“枯朽之触”存在至少60秒",
+       "ja": "ルアン・イーが激怒状態に入ったあと、「枯木の蝕」を60秒以上持続させる",
+       "ko": "원일이 격노 상태에 진입한 후, 원일의 '부식의 손길'이 최소 60초 이상 지속되도록 하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_root",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 8,
+   "name": {
+    "en": "\"Dwelling Upon Wilted Glory\"",
+    "zh-TW": "「寓於枯榮」",
+    "zh-CN": "“寓于枯荣”",
+    "ja": "「栄枯の中に在り」",
+    "ko": "'시들고 피는 순환'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Explore the base of Type-C Tianshi Pillar",
+       "zh-TW": "探尋丙型天師樁的根部",
+       "zh-CN": "探寻丙型天师桩的根部",
+       "ja": "丙型天師杭の根元を調べる",
+       "ko": "C형 천사장의 뿌리를 탐색"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_paralyze",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 9,
+   "name": {
+    "en": "\"Fully Revealed\"",
+    "zh-TW": "「全位顯現」",
+    "zh-CN": "“全位显现”",
+    "ja": "「全方位顕現」",
+    "ko": "'숨겨진 힘의 발현'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Let [Nefarith, \"Conqueror\"] hold the place in stasis and lock your controlled operator in mid-air",
+       "zh-TW": "在聶菲斯，「征服者」靜止住周遭時，主控幹員被定在半空",
+       "zh-CN": "在「聂菲斯，“征服者”」静止住周遭时，主控干员被定在半空",
+       "ja": "「征服者」ネファリスが周囲を静止させたとき、操作中のオペレーターは空中で停止する",
+       "ko": "['정복자' 네파리스]가 주변의 시간을 정지시켰을 때, 메인 컨트롤 오퍼레이터가 공중에 갇히기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_open_treasure",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 10,
+   "name": {
+    "en": "\"Beastie's Tribute\"",
+    "zh-TW": "「小獸的贈禮」",
+    "zh-CN": "“小兽的赠礼”",
+    "ja": "「獣の贈り物」",
+    "ko": "'작은 야수의 선물'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "Find Smartie's \"tribute\"",
+       "zh-TW": "找到小機靈的「贈禮」",
+       "zh-CN": "找到小机灵的“赠礼”",
+       "ja": "スマーティの「プレゼント」を見つける",
+       "ko": "똘똘이의 '선물'을 찾기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_banana",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 11,
+   "name": {
+    "en": "\"Arms Race?\"",
+    "zh-TW": "「道具賽？」",
+    "zh-CN": "“道具赛？”",
+    "ja": "「アイテムバトル？」",
+    "ko": "'아이템전?'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Let the controlled operator slip on banana peels 1 time",
+       "zh-TW": "主控幹員被香蕉皮絆倒1次",
+       "zh-CN": "主控干员被香蕉皮绊倒1次",
+       "ja": "操作中のオペレータをバナナで転ばせる",
+       "ko": "메인 컨트롤 오퍼레이터가 바나나 껍질에 1회 미끄러지기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_no_parry",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 12,
+   "name": {
+    "en": "\"Maker's Domination\"",
+    "zh-TW": "「造主的盛勢」",
+    "zh-CN": "“造主的盛势”",
+    "ja": "「造主の覇気」",
+    "ko": "'창조주의 위세'"
+   },
+   "levels": [
+    {
+     "level": 3,
+     "conditions": [
+      {
+       "en": "Complete \"Crisis Calamity: Alleikhreos, Chiliarch\" without using Foundite Weapons",
+       "zh-TW": "在不使用造裔武器的情況下，通關「危境禍影·阿萊克琉斯，千夫長」",
+       "zh-CN": "在不使用造裔武器的情况下，通关“危境祸影·阿莱克琉斯，千夫长”",
+       "ja": "造裔武器を使わずに「危機禍影・千人隊長アレイクレウス」をクリアする",
+       "ko": "파운다이트 무기를 사용하지 않고, '위험한 재앙 · 알레이크레오스, 천부장' 완료"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_aether_lock_clean",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 13,
+   "name": {
+    "en": "\"Blade Hanging by a Thread\"",
+    "zh-TW": "「懸頂之劍」",
+    "zh-CN": "“悬顶之剑”",
+    "ja": "「頭上の剣」",
+    "ko": "'단두대의 칼날'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "In North Wuling Exclusion Zone, clear 5 energy alluvium build-ups",
+       "zh-TW": "清理北部禁區中的5個淤積能量體",
+       "zh-CN": "清理北部禁区中的5个淤积能量体",
+       "ja": "北部封鎖区域でエネルギー体を5つ除去する",
+       "ko": "북쪽 금지 구역의 응집된 에너지체 5개 제거"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_cave_v1d5",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 14,
+   "name": {
+    "en": "\"Giant Ice Hammer\"",
+    "zh-TW": "「巨型冰錘」",
+    "zh-CN": "“巨型冰锤”",
+    "ja": "「巨大氷柱」",
+    "ko": "'초대형 얼음 망치'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Reach the underground cave of Little Grotto, Snowy Forest",
+       "zh-TW": "抵達雪松林小岩穴的地下山洞",
+       "zh-CN": "抵达雪松林小岩穴的地下山洞",
+       "ja": "雪松林の小さな岩窟の地下に進む",
+       "ko": "눈 덮인 소나무 숲의 작은 암석 동굴의 지하 동굴에 도착"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_spaceship_v1d6",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 15,
+   "name": {
+    "en": "\"A View of the Southern Peak\"",
+    "zh-TW": "「得見南山」",
+    "zh-CN": "“得见南山”",
+    "ja": "「一望千頃」",
+    "ko": "'남산을 마주하다'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Reach the Vantage Islet",
+       "zh-TW": "到達觀景浮島",
+       "zh-CN": "到达观景浮岛",
+       "ja": "展望の浮島に到着する",
+       "ko": "관경부유도에 도착"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_accidental_injury",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 16,
+   "name": {
+    "en": "\"Involuntary Karma Recipient\"",
+    "zh-TW": "「非自願渡劫」",
+    "zh-CN": "“非自愿渡劫”",
+    "ja": "「望まぬ雷害」",
+    "ko": "'얼떨결에 겪은 시련'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "When fighting Simmer's Purge, Thunder Cloud can unleash Thunderbolts that inflict Stun.",
+       "zh-TW": "與解燥戰鬥時，被雷雨雲的雷電命中陷入暈眩",
+       "zh-CN": "与解燥战斗时，被雷雨云的雷电命中陷入眩晕",
+       "ja": "解燥との戦闘中、雷雨雲の雷に命中してスタン状態になる",
+       "ko": "해조와의 전투에서 천둥비구름의 번개에 맞고 기절하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_three_dragon",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 17,
+   "name": {
+    "en": "\"Most Dashing Lung\"",
+    "zh-TW": "「最帥氣的龍」",
+    "zh-CN": "“最帅气的龙”",
+    "ja": "「天下第一の龍」",
+    "ko": "'가장 멋진 용'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "Find all the minimalist Lung-shaped Ink Spirits",
+       "zh-TW": "找齊所有線條簡單的龍形墨魎",
+       "zh-CN": "找齐所有线条简单的龙形墨魉",
+       "ja": "龍の形をした線画墨魎をすべて集める",
+       "ko": "단순한 선으로 그려진 용 모양 묵량을 모두 찾기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_mushbug_attract",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 18,
+   "name": {
+    "en": "\"Come, Slither Out of the Pipes\"",
+    "zh-TW": "「來吧，從管道出來」",
+    "zh-CN": "“来吧，从管道出来”",
+    "ja": "「さあ、パイプから出ておいで」",
+    "ko": "'자, 파이프에서 나와'"
+   },
+   "levels": [
+    {
+     "level": 2,
+     "conditions": [
+      {
+       "en": "When the Shroomkrusher Nidwyrm is hiding, use honey waffles to lure it out of the ground",
+       "zh-TW": "碾菇虯獸處於潛伏狀態時，利用蜜餅使其破土而出",
+       "zh-CN": "碾菇虬兽处于潜伏状态时，利用蜜饼使其破土而出",
+       "ja": "はちみつワッフルで、地中に潜伏しているキノコクラッシャーの蛟獣をおびき出す",
+       "ko": "머쉬룸 크러셔 니드웜이 잠복 상태일 때 벌꿀 와플로 유인해 땅 밖으로 나오게 하기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "achv_hide_secretbase_v1d7",
+   "category": "achv_type_hide",
+   "group": "achv_group_hide_default",
+   "order": 19,
+   "name": {
+    "en": "\"Professional Safe House\"",
+    "zh-TW": "「專業安全屋」",
+    "zh-CN": "“专业安全屋”",
+    "ja": "「万全のセーフハウス」",
+    "ko": "'전문가급 안전 가옥'"
+   },
+   "levels": [
+    {
+     "level": 1,
+     "conditions": [
+      {
+       "en": "In the Old Dam, reach the Secret Base",
+       "zh-TW": "於舊水壩到達秘密基地",
+       "zh-CN": "于旧水坝到达秘密基地",
+       "ja": "廃ダムの秘密基地に入る",
+       "ko": "옛 댐에서 비밀 기지에 도달"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "Path of Glory": {
+   "en": "Path of Glory",
+   "zh-TW": "光榮之路",
+   "zh-CN": "光荣之路",
+   "ja": "勲章",
+   "ko": "영광의 길"
+  },
+  "Verification of Finality": {
+   "en": "Verification of Finality",
+   "zh-TW": "蝕刻章止境認證",
+   "zh-CN": "蚀刻章止境认证",
+   "ja": "勲章特別認証",
+   "ko": "식각 훈장의 극한 인증"
+  },
+  "Profile": {
+   "en": "Profile",
+   "zh-TW": "個人名片",
+   "zh-CN": "个人名片",
+   "ja": "個人情報",
+   "ko": "개인 명함"
+  },
+  "Engraved Medal": {
+   "en": "engraved medal",
+   "zh-TW": "蝕刻章",
+   "zh-CN": "蚀刻章",
+   "ja": "勲章",
+   "ko": "식각 훈장"
+  },
+  "Reforge": {
+   "en": "Reforge",
+   "zh-TW": "重鍛",
+   "zh-CN": "重锻",
+   "ja": "改鋳",
+   "ko": "재단련"
+  },
+  "Trim": {
+   "en": "Trim",
+   "zh-TW": "鍍層",
+   "zh-CN": "镀层",
+   "ja": "加工",
+   "ko": "코팅"
+  }
+ }
+}

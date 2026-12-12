@@ -1,0 +1,2668 @@
+{
+ "id": "e5m2",
+ "name": {
+  "en": "Stumbling Into Qingbo Stockade",
+  "zh-TW": "誤入清波寨",
+  "zh-CN": "误入清波寨",
+  "ja": "迷い込んだ清波砦",
+  "ko": "청파채 난입"
+ },
+ "description": {
+  "en": "After falling into the limestone cave, the group is separated. Faced with a young girl named Tangtang, you decide to discuss what to do next with Chen Qianyu.",
+  "zh-TW": "墜入溶洞後眾人失散。面對名叫湯湯的少女，管理員和陳千語決定商量一下該怎麼辦。",
+  "zh-CN": "坠入溶洞后众人失散。面对名叫汤汤的少女，管理员和陈千语决定商量一下该怎么办。",
+  "ja": "滝壺に落ち、ペリカとはぐれてしまった。タンタンという少女を目の前に……チェン・センユーと今後の動きについて相談しよう。",
+  "ko": "동굴로 추락하며 각자가 모두 흩어져 버린다. 이때, 자기를 탕탕이라고 소개하는 한 소녀와 만나게 된다. 이제부터 어떻게 해야할지 진천우와 상의해야 한다."
+ },
+ "parts": [
+  "e5m2"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 5,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "Lost in the Marsh",
+   "zh-TW": "迷津",
+   "zh-CN": "迷津",
+   "ja": "迷津",
+   "ko": "안개의 나루"
+  }
+ },
+ "prev": {
+  "id": "e5m1",
+  "name": {
+   "en": "Arrival at Wuling",
+   "zh-TW": "初探武陵",
+   "zh-CN": "初探武陵",
+   "ja": "武陵到着",
+   "ko": "무릉 첫 방문"
+  }
+ },
+ "next": {
+  "id": "e5m3",
+  "name": {
+   "en": "Destination Wuling",
+   "zh-TW": "前往武陵城",
+   "zh-CN": "前往武陵城",
+   "ja": "武陵城へと",
+   "ko": "무릉성으로 이동하기"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e5m2_q#5",
+    "e5m2_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Leave the limestone cave and go to Qingbo Stockade",
+     "zh-TW": "離開溶洞，前往清波寨",
+     "zh-CN": "离开溶洞，前往清波寨",
+     "ja": "洞窟を出て清波砦に向かう",
+     "ko": "동굴을 떠나, 청파채로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m2_9",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m2_9_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "The Supreme Chief has to do grunt work?",
+          "zh-TW": "大當家還需要親自幹活？",
+          "zh-CN": "大当家还需要亲自干活？",
+          "ja": "大親分が直々に動くなんて、珍しいね？",
+          "ko": "근데 대당가가 됐는데도 직접 일해야 하는 거야?"
+         }
+        },
+        {
+         "key": "radio_e5m2_9_003",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "So what? Work's a badge of honor!",
+          "zh-TW": "幹活怎麼了？幹活光榮！",
+          "zh-CN": "干活咋了？干活光荣！",
+          "ja": "働いて何がわりーんだよ！　こっちは誇り持ってやってんだ！",
+          "ko": "일하는 게 어때서? 일이란 건 명예로운 거야!"
+         }
+        },
+        {
+         "key": "radio_e5m2_9_005",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Hey Chen, you seem close with this white-haired Liberi. Pulled some tricks on her?",
+          "zh-TW": "欸，陳千語，那個白毛黎博利跟你很熟？哪裡騙來的？",
+          "zh-CN": "欸，陈千语，那个白毛黎博利和你很熟？哪儿骗来的？",
+          "ja": "おい、チェン・センユー！　あのお上品なリーベリと仲良さそーじゃねーか。ずいぶんうまく騙してんだな？",
+          "ko": "그건 그렇고... 진천우, 저 하얀 머리 리베리랑 친해? 어떻게 꼬드긴 거야?"
+         }
+        },
+        {
+         "key": "radio_e5m2_9_006",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "......",
+          "zh-TW": "……",
+          "zh-CN": "……",
+          "ja": "……",
+          "ko": "......"
+         }
+        },
+        {
+         "key": "radio_e5m2_9_008",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Well, excuse you! We're just two like-minded souls, alright?",
+          "zh-TW": "什麼叫「騙」！我們這是意氣相投，惺惺相惜！",
+          "zh-CN": "什么叫“骗”！我们这是意气相投，惺惺相惜！",
+          "ja": "「騙した」って……あたしたち、普通に仲いいだけ！",
+          "ko": "꼬드겼다니! 우린 서로 마음이 잘 통하는 사이라고!"
+         }
+        },
+        {
+         "key": "radio_e5m2_9_007",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Oho, our dopey lung got lucky!",
+          "zh-TW": "嘖嘖，傻龍有傻福！",
+          "zh-CN": "啧啧，傻龙有傻福！",
+          "ja": "チッ……アホ龍のくせに、運だけは良いってヤツか！",
+          "ko": "쯧쯧, 바보도 바보 나름의 복이 있다더니!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m2_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Continue heading to Qingbo Stockade",
+     "zh-TW": "繼續前往清波寨",
+     "zh-CN": "继续前往清波寨",
+     "ja": "引き続き清波砦に向かう",
+     "ko": "계속 청파채로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the Stockade resident",
+     "zh-TW": "與寨民交談",
+     "zh-CN": "与寨民交谈",
+     "ja": "砦の人と話す",
+     "ko": "청파채 주민과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#9",
+    "e5m2_q#32"
+   ],
+   "objectives": [
+    {
+     "en": "Clean out the Aggeloi in the way",
+     "zh-TW": "清理攔路的天使",
+     "zh-CN": "清理拦路的天使",
+     "ja": "道を塞ぐアンゲロスを倒す",
+     "ko": "길을 막고 있는 아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Pour water into mechanism to activate Xiranite bridge",
+     "zh-TW": "將清水傾倒入機關中，連通息壤橋",
+     "zh-CN": "将清水倾倒入机关中，连通息壤桥",
+     "ja": "仕掛けに水を放ち息壌橋を繋ぐ",
+     "ko": "청정수를 장치에 부어 넣고, 식양 다리를 연결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Fill the Ferrium Bottles with clean water by the lake",
+     "zh-TW": "使用藍鐵瓶前往湖邊盛裝清水",
+     "zh-CN": "使用蓝铁瓶前往湖边盛装清水",
+     "ja": "青鉄製ボトルを使って湖から水を充填する",
+     "ko": "호숫가로 이동하여 페리움 병을 사용해 청정수를 담기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m2_10d5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m2_10d5_001",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "Got water? Hurry and pour it in that mechanism!",
+          "zh-TW": "你們取到水了？快倒進機關裡！",
+          "zh-CN": "你们取到水了？快倒进机关里！",
+          "ja": "水汲んできたのか？　じゃあ、それに入れろ！",
+          "ko": "물 떠왔어? 얼른 장치에 넣어봐!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m2_q#33"
+   ],
+   "objectives": [
+    {
+     "en": "Pour water into mechanism to activate Xiranite bridge",
+     "zh-TW": "將清水傾倒入機關中，連通息壤橋",
+     "zh-CN": "将清水倾倒入机关中，连通息壤桥",
+     "ja": "仕掛けに水を放ち息壌橋を繋ぐ",
+     "ko": "청정수를 장치에 부어 넣고, 식양 다리를 연결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#15",
+    "e5m2_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Continue heading to Qingbo Stockade",
+     "zh-TW": "繼續前往清波寨",
+     "zh-CN": "继续前往清波寨",
+     "ja": "引き続き清波砦に向かう",
+     "ko": "계속 청파채로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m2_11d5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m2_11d5_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "People need help. Let's head in.",
+          "zh-TW": "救人要緊，去寨子裡吧。",
+          "zh-CN": "救人要紧，去寨子里吧。",
+          "ja": "まずは救助を優先しなければ……砦に行きましょう。",
+          "ko": "사람을 구하는 게 먼저예요, 어서 안으로 들어가죠."
+         }
+        },
+        {
+         "key": "radio_e5m2_11d5_002",
+         "speaker": {
+          "en": "Ruan Yi",
+          "zh-TW": "阮一",
+          "zh-CN": "阮一",
+          "ja": "ルアン・イー",
+          "ko": "원일"
+         },
+         "text": {
+          "en": "If you need us to do anything, just say the word.",
+          "zh-TW": "有任何需要我們配合的地方，告訴我。",
+          "zh-CN": "有任何需要我们配合的地方，告诉我。",
+          "ja": "出来ることがあれば、俺に声をかけてくれ。",
+          "ko": "도움이 필요하면 말해라."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m2_q#17",
+    "e5m2_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Help Qingbo Stockade",
+     "zh-TW": "幫助清波寨",
+     "zh-CN": "助力清波寨",
+     "ja": "清波砦に協力する",
+     "ko": "청파채를 돕기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Rescue the trapped Stockade residents",
+     "zh-TW": "援救被困的逃難寨民",
+     "zh-CN": "援救被困的逃难寨民",
+     "ja": "身動きが取れなくなっている仲間を救出する",
+     "ko": "갇혀있는 피난 중인 청파채 주민을 구조하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e5m2_14d2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e5m2_14d2_001",
+         "speaker": {
+          "en": "Tangtang",
+          "zh-TW": "湯湯",
+          "zh-CN": "汤汤",
+          "ja": "タンタン",
+          "ko": "탕탕"
+         },
+         "text": {
+          "en": "There they are!",
+          "zh-TW": "看到他們了！",
+          "zh-CN": "看到他们了！",
+          "ja": "いた！　あそこだ！",
+          "ko": "저기 사람들이 있어!"
+         }
+        },
+        {
+         "key": "radio_e5m2_14d2_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Take out the Aggeloi first.",
+          "zh-TW": "先解決天使。",
+          "zh-CN": "先解决天使。",
+          "ja": "先にアンゲロスを片付けてしまいましょう。",
+          "ko": "아겔로스부터 처리하자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e5m2_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Clean out the Aggeloi in the way",
+     "zh-TW": "清理攔路的天使",
+     "zh-CN": "清理拦路的天使",
+     "ja": "道を塞ぐアンゲロスを倒す",
+     "ko": "길을 막고 있는 아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#34"
+   ],
+   "objectives": [
+    {
+     "en": "Open sluice gate to adjust the water level",
+     "zh-TW": "打開排水閘調整水位",
+     "zh-CN": "打开排水闸调整水位",
+     "ja": "排水レバーで水位を調整する",
+     "ko": "배수문을 열어서 수위를 조절하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Rescue the trapped Stockade residents",
+     "zh-TW": "援救被困的逃難寨民",
+     "zh-CN": "援救被困的逃难寨民",
+     "ja": "身動きが取れなくなっている仲間を救出する",
+     "ko": "갇혀있는 피난 중인 청파채 주민을 구조하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Fill the Ferrium Bottles with clean water by the lake",
+     "zh-TW": "使用藍鐵瓶前往湖邊盛裝清水",
+     "zh-CN": "使用蓝铁瓶前往湖边盛装清水",
+     "ja": "青鉄製ボトルを使って湖から水を充填する",
+     "ko": "호숫가로 이동하여 페리움 병을 사용해 청정수를 담기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#23"
+   ],
+   "objectives": [
+    {
+     "en": "Pour water into Fluid Tank to activate the waterwheels",
+     "zh-TW": "將清水傾倒入儲液罐中，啟動水車",
+     "zh-CN": "将清水倾倒入储液罐中，启动水车",
+     "ja": "液体貯蔵タンクに水を放ち水車を動かす",
+     "ko": "청정수를 액체 저장 탱크에 부어 넣고, 물레방아를 작동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e5m2_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Progress down the trail",
+     "zh-TW": "沿著小路前進",
+     "zh-CN": "沿着小路前进",
+     "ja": "道に沿って進む",
+     "ko": "작은 길을 따라가기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e5m2_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_1_5_001",
+         "text": {
+          "en": "Have you seen Perlica?",
+          "zh-TW": "你見到佩麗卡了嗎？",
+          "zh-CN": "你见到佩丽卡了吗？",
+          "ja": "ペリカを見た？",
+          "ko": "펠리카 못 봤어?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_1_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "No ... I only found you after I woke up.",
+        "zh-TW": "還沒……我醒來後只找到了你。",
+        "zh-CN": "还没……我醒来后只找到了你。",
+        "ja": "ううん……気付いたとき、管理人しかいなくてさ……",
+        "ko": "아직... 정신 차린 후로, 너 말고는 아무도 못 봤어."
+       }
+      },
+      {
+       "key": "dlg_e5m2_1_013",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I'm sure Perlica's fine... She's tough and skilled.",
+        "zh-TW": "……沒問題的，以佩麗卡的能耐，她一定還安全。",
+        "zh-CN": "……没事的，以佩丽卡的能耐，她一定还安全。",
+        "ja": "……心配いらないって！　ペリカなら、きっと大丈夫だよ。",
+        "ko": "...걱정하지 마. 펠리카라면 분명 무사할 거야."
+       }
+      },
+      {
+       "key": "dlg_e5m2_1_017",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Anyway, if this really is Qingbo Stockade's turf, we better play it safe.",
+        "zh-TW": "如果這真的是清波寨的領地，我們最好別貿然行動。",
+        "zh-CN": "如果这儿真是清波寨的领地，我们最好别贸然行动。",
+        "ja": "それに、ほんとに清波砦の「ナワバリ」なら、うかつに動けないし……",
+        "ko": "여기가 정말 청파채의 영역이라면 함부로 움직이지 않는 게 좋겠어."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_1_2_001",
+         "text": {
+          "en": "This Tangtang seems like a pain in the neck.",
+          "zh-TW": "這個叫湯湯的有點難纏。",
+          "zh-CN": "这个叫汤汤的有点难缠。",
+          "ja": "タンタンがちょっと厄介かもしれない。",
+          "ko": "탕탕이라는 사람, 상대하기 까다롭네."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e5m2_1_2_002",
+         "text": {
+          "en": "We need to find a way to slip away from that \"Chief\".",
+          "zh-TW": "得想辦法擺脫那個「大當家」。",
+          "zh-CN": "得想办法摆脱那个“大当家”。",
+          "ja": "なんとかして「大親分」を振り切らないと……",
+          "ko": "저 '대당가'라는 사람을 따돌릴 방법부터 생각해야겠어."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_1_014",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Yeah. I first met her when I was practicing swordmancy outside Wuling City.",
+        "zh-TW": "她啊，她是我以前在武陵城外練劍散心的時候認識的。",
+        "zh-CN": "她啊，她是我以前在武陵城外练剑散心的时候认识的。",
+        "ja": "タンタンかあ……武陵城の外で稽古してたときに会ったんだよね。",
+        "ko": "탕탕은 내가 예전에 무릉성 밖에서 검술을 연마할 때 알게 된 사람이야."
+       }
+      },
+      {
+       "key": "dlg_e5m2_1_015",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "She kept butting in, throwing advice everywhere. One thing led to another, and we became sparring partners.",
+        "zh-TW": "那時她非要來干擾我，還在那邊亂指點。一來二去，我們就成了比武的對手。",
+        "zh-CN": "那会儿她非要来干扰我，还在那儿瞎指点。一来二去，我们就成了比武的对手。",
+        "ja": "なんか、あたしの周りうろちょろして、いろいろ言ってきて……そしたらいつの間にか、練習相手になっててさ。",
+        "ko": "계속 이것저것 훈수 두면서 참견하길래 몇 번 붙어봤거든? 근데 꽤 잘 맞아서 나중엔 자주 같이 대련하곤 했지."
+       }
+      },
+      {
+       "key": "dlg_e5m2_1_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "She's not a bad person, just ... a bit money-minded. Can't blame her, though — her people have it tough.",
+        "zh-TW": "湯湯本性不壞，就是有點貪財。畢竟寨民的日子一直都不算好。",
+        "zh-CN": "汤汤本性不坏，就是有点贪财。毕竟寨民的日子一直都不算好。",
+        "ja": "根は悪い子じゃないんだけど……ちょっと、お金が好きっていうか……砦の暮らし、大変だったのかなあ。",
+        "ko": "본성은 나쁘지 않아. 그냥 돈을 좀 밝힐 뿐이지. 그것도 애초에 청파채 사람들 삶이 넉넉하지 않아서 그럴 수밖에 없었달까?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_1_6_001",
+         "text": {
+          "en": "She said you were dragged out by your tail...",
+          "zh-TW": "還有，剛才她說你是被趕走……",
+          "zh-CN": "还有，刚才她说你是被赶走……",
+          "ja": "あと、君が追い出されたって話……",
+          "ko": "네가 쫓겨났다고 한 건..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_1_018",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ah! That? Well, I didn't really get dragged out... It's more like me failing the trials...",
+        "zh-TW": "那、那個啊，其實不算是被趕走的……是我自己沒有通過……",
+        "zh-CN": "那、那个啊，其实算不上是被赶走的……是我自己没能通过……",
+        "ja": "え、えーっと……追い出されたっていうか、あたしが……",
+        "ko": "그, 그게... 쫓겨난 게 아니라... 내가 통과를 못한 거야..."
+       }
+      },
+      {
+       "key": "dlg_e5m2_1_019",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Aiyo. Let's just leave talking about ME for another day. Our top priority is to look for Perly!",
+        "zh-TW": "哎呀，之後有空再說我，當務之急是找人！",
+        "zh-CN": "哎呀，之后有空再说我，当务之急是找人！",
+        "ja": "うーん……あたしのことよりもさ、今はペリカ、捜さなきゃ！",
+        "ko": "크흠, 이건 나중에 시간 있을 때 얘기해 줄게. 일단 펠리카부터 찾자!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_1_3_001",
+         "text": {
+          "en": "Finding Perlica is our top priority for now.",
+          "zh-TW": "目前找到佩麗卡才是最重要的。",
+          "zh-CN": "目前找到佩丽卡才是最重要的。",
+          "ja": "うん。ペリカを探すのが最優先だ。",
+          "ko": "응, 펠리카를 찾는 게 가장 중요해."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e5m2_1_3_002",
+         "text": {
+          "en": "Maybe we just force our way through...",
+          "zh-TW": "不如硬闖過去……",
+          "zh-CN": "不如硬闯过去……",
+          "ja": "ここから無理やり逃げ出すとか……",
+          "ko": "저 사람... 그냥 힘으로 밀어붙일까..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_1_009",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "If she's made it to the top, her people are bound to be nearby.",
+        "zh-TW": "她既然已經當上大當家了，附近少不了有她的同夥。",
+        "zh-CN": "她既然已经当上大当家了，附近少不了她的同伙。",
+        "ja": "タンタン、「大親分」だって言ってたよね。なら、仲間も近くにいっぱいいそうかなって。",
+        "ko": "대당가의 자리까지 올랐다면 분명 근처에 자기 동료들이 있을 거야."
+       }
+      },
+      {
+       "key": "dlg_e5m2_1_016",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wooo, I got an idea...",
+        "zh-TW": "嗯……我有個辦法。",
+        "zh-CN": "嗯……我有个办法。",
+        "ja": "うーん……あ、そうだ！",
+        "ko": "음... 나한테 좋은 생각이 있어!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_1_4_001",
+         "text": {
+          "en": "What is it?",
+          "zh-TW": "你有什麼主意？",
+          "zh-CN": "你有什么主意？",
+          "ja": "何かある？",
+          "ko": "무슨 생각?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_1_011",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We play along — and flip the script.",
+        "zh-TW": "將計就計。",
+        "zh-CN": "将计就计。",
+        "ja": "……「逆手に取る」ってやつだよ！",
+        "ko": "탕탕의 계획을 역이용하는 거야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e5m2_9",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m2_9_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "See that? Our Stockade's right up ahead past this part.",
+        "zh-TW": "吶，看見那沒有，走過這段就是我們寨子了。",
+        "zh-CN": "喏，看见那儿没，走过这段就是我们寨子了。",
+        "ja": "あれ。見えるだろ。あの先が俺様たちの砦だ！",
+        "ko": "저기 보이지? 조금만 더 가면 청파채야."
+       }
+      },
+      {
+       "key": "dlg_e5m2_9_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "You could've rolled straight into Wuling City from there. Too bad the way was cut off lately.",
+        "zh-TW": "本來從那就能去武陵城——可惜最近路斷了。",
+        "zh-CN": "本来从那儿就能去武陵城——可惜最近路断了。",
+        "ja": "武陵城までの道もあったんだよ。今はなくなって通れないけどな！",
+        "ko": "원래는 저쪽 길을 통해서 바로 무릉성까지 갈 수 있었는데... 이젠 안 돼, 길이 끊겼거든."
+       }
+      },
+      {
+       "key": "dlg_e5m2_9_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "When did that happen...?",
+        "zh-TW": "……什麼時候的事情？",
+        "zh-CN": "……什么时候的事情？",
+        "ja": "……それは、いつ頃の話？",
+        "ko": "...언제부터 이렇게 된 거야?"
+       }
+      },
+      {
+       "key": "dlg_e5m2_9_005",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Uh, couple of weeks back?",
+        "zh-TW": "大概幾週前？",
+        "zh-CN": "大概几周前？",
+        "ja": "あー……何週間か前か？",
+        "ko": "아마 몇 주 전쯤?"
+       }
+      },
+      {
+       "key": "dlg_e5m2_9_006",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "Two weeks.",
+        "zh-TW": "兩週前。",
+        "zh-CN": "两周前。",
+        "ja": "2週間前だ。",
+        "ko": "2주 전."
+       }
+      },
+      {
+       "key": "dlg_e5m2_9_007",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Whatever, the way's blocked for now. C'mon, follow me!",
+        "zh-TW": "反正現在是沒辦法走啦，跟我來！",
+        "zh-CN": "反正现在是没法儿走啦，跟我来！",
+        "ja": "通れねーんだからどーでもいいだろ。こっちだ、ついてこい！",
+        "ko": "어쨌든 지금은 못 지나가. 자, 따라와!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e5m2_10",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m2_10_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Da Jiang! How'd you get so banged up!?",
+        "zh-TW": "大槳！？你怎麼傷這麼重！",
+        "zh-CN": "大桨！？你怎么伤这么重！",
+        "ja": "ダージャン！？　おい、ケガ……どうした！",
+        "ko": "장? 뭐야, 너 왜 이렇게 심하게 다쳤어?"
+       }
+      },
+      {
+       "key": "dlg_e5m2_10_002",
+       "speaker": {
+        "en": "Da Jiang",
+        "zh-TW": "大槳",
+        "zh-CN": "大桨",
+        "ja": "ダージャン",
+        "ko": "대장"
+       },
+       "text": {
+        "en": "*Cough* Argh... Chief... Those splatters...",
+        "zh-TW": "咳咳……大當家……水花子……",
+        "zh-CN": "咳咳……大当家……水花子……",
+        "ja": "ゴホッ、ゴホッ……お頭……水飛沫が……！",
+        "ko": "쿨럭쿨럭... 대당가... 수화자가..."
+       }
+      },
+      {
+       "key": "dlg_e5m2_10_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Shhh, save your strength! Let's get you treated first.",
+        "zh-TW": "先不要說話！你需要緊急治療。",
+        "zh-CN": "先不要说话！你需要紧急治疗。",
+        "ja": "喋らないで。すぐに手当てをしないと……",
+        "ko": "일단 가만히 계세요! 지금 당장 치료해야겠어요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_10_1_001",
+         "text": {
+          "en": "We'll handle the enemy.",
+          "zh-TW": "敵人交給我們。",
+          "zh-CN": "敌人交给我们。",
+          "ja": "敵のことは任せて。",
+          "ko": "적은 저희한테 맡겨주세요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_10_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, time to put them down!",
+        "zh-TW": "管理員，我們上。",
+        "zh-CN": "管理员，我们上。",
+        "ja": "管理人、あたしたちの出番だよ。",
+        "ko": "관리자, 가자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e5m2_11",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m2_11_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_11_1_001",
+         "text": {
+          "en": "...Still nothing.",
+          "zh-TW": "……還是沒有。",
+          "zh-CN": "……还是没有。",
+          "ja": "……やっぱりない。",
+          "ko": "...역시 아무것도 없어."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e5m2_11_1_002",
+         "text": {
+          "en": "I only saw traces of Aggeloi around here.",
+          "zh-TW": "這附近只有天使的痕跡。",
+          "zh-CN": "这附近只有天使的痕迹。",
+          "ja": "この辺りには、アンゲロスの痕跡しかない。",
+          "ko": "이 근처엔 아겔로스의 흔적밖에 없어."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_11_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Seems like we're thinking the same thing.",
+        "zh-TW": "嗯，看來我們在想同一件事。",
+        "zh-CN": "嗯，看来我们在想同一件事。",
+        "ja": "ええ……同じことを考えていました。",
+        "ko": "아무래도 나랑 같은 생각인 것 같네."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_11_2_001",
+         "text": {
+          "en": "We didn't see any Landbreakers on our way here.",
+          "zh-TW": "我們一路都沒有發現裂地者的蹤影。",
+          "zh-CN": "我们一路都没有发现裂地者的踪影。",
+          "ja": "道中、ランドブレーカーの痕跡は一切見かけなかった。",
+          "ko": "오면서 랜드브레이커의 흔적이 하나도 없었어."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e5m2_11_2_002",
+         "text": {
+          "en": "Nefarith has never been the low-key type.",
+          "zh-TW": "聶菲斯可不是這種低調的性格。",
+          "zh-CN": "聂菲斯可不是这种低调的性格。",
+          "ja": "ネファリスがそんなに大人しくしていると思えない。",
+          "ko": "네파리스의 성격을 생각해 보면... 뭔가 이상해."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_11_014",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Not a single denstack or camp.",
+        "zh-TW": "沒有巢雕，沒有營地。",
+        "zh-CN": "没有巢雕，没有营地。",
+        "ja": "巣彫もなければ、拠点も見当たらない……",
+        "ko": "지옥의 용광로도, 캠프도... 아무것도 없어."
+       }
+      },
+      {
+       "key": "dlg_e5m2_11_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Compared to Valley IV, it's way too peaceful here...",
+        "zh-TW": "相比四號谷地，這裡顯得太平靜了……",
+        "zh-CN": "相比四号谷地，这儿显得太平静了……",
+        "ja": "四号谷地のときと比べると、あまりにも「静か」すぎます。",
+        "ko": "4번 협곡 때에 비하면... 여긴 너무 조용해."
+       }
+      },
+      {
+       "key": "dlg_e5m2_11_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You mean ... there's danger lurking behind Qingbo Stockade?",
+        "zh-TW": "你是說，清波寨背後潛藏著危險？",
+        "zh-CN": "你是说，清波寨背后潜藏着危险？",
+        "ja": "つまり……清波砦、これから危なくなるかもってこと？",
+        "ko": "그러니까... 청파채가 위험한 상황일 수도 있다는 거야?"
+       }
+      },
+      {
+       "key": "dlg_e5m2_11_009",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hey, Liberi, you really got skills! Knew you'd be useful!",
+        "zh-TW": "喂，黎博利，你還真有一手！我就知道你能派上用場！",
+        "zh-CN": "喂，黎博利，你还真有一手！我就知道你能派上用场！",
+        "ja": "おい、リーベリ。お前、やるな！　使えるヤツだと思ってたぜ！",
+        "ko": "어이, 리베리, 제법인데? 역시 쓸모가 있을 줄 알았다니까!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_11_010",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I told Da Jiang to get some rest. I'll handle the bridge repairs.",
+        "zh-TW": "我讓大槳先去休息了，修橋我來就行。",
+        "zh-CN": "我让大桨先去歇着了，修桥我来就行。",
+        "ja": "ダージャンは休ませた。橋は俺様が直してやる。",
+        "ko": "장한테는 좀 쉬고 있으라고 했어, 다리는 내가 직접 고치면 돼."
+       }
+      },
+      {
+       "key": "dlg_e5m2_11_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Perhaps we can lend a hand too.",
+        "zh-TW": "或許我們也能幫上忙。",
+        "zh-CN": "或许我们也能帮上忙。",
+        "ja": "私たちも手伝うわ。",
+        "ko": "우리가 도와줄 일은 없어?"
+       }
+      },
+      {
+       "key": "dlg_e5m2_11_015",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Nice! I'm sure that we just need to ... pour some clean water into that mechanism there, then the bridge moves... Think we can use lake water?",
+        "zh-TW": "那……我記得把清水放進那邊機關裡，橋就能動……用湖水行不行啊？",
+        "zh-CN": "那……我记得把清水放进那边机关里，桥就能动……用湖水行不行呀？",
+        "ja": "あー……あっちに水入れたら、橋動くんだったか……湖の水でもいけんのか？",
+        "ko": "그럼... 내 기억에 저쪽 장치에 청정수를 넣으면 다리가 작동했던 것 같거든? 호수 물로도 가능할지는 모르겠지만..."
+       }
+      },
+      {
+       "key": "dlg_e5m2_11_016",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Here, take these Ferrium Bottles and fill them up with water.",
+        "zh-TW": "拿著，這裡有幾個藍鐵瓶，可以用來裝水。",
+        "zh-CN": "拿着，这儿有几个蓝铁瓶，可以用来装水。",
+        "ja": "これ。青鉄のボトルだ。水汲んで来い！",
+        "ko": "어쨌든... 자! 여기 페리움 병이 몇 개 있으니까, 물을 좀 담아와."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e5m2_12",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m2_12_009",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Tch... Freaking splatters!",
+        "zh-TW": "可惡，該死的水花子……！",
+        "zh-CN": "可恶，该死的水花子……！",
+        "ja": "チッ……クソ水飛沫が……！",
+        "ko": "하, 나쁜 수화자 녀석들...!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_12_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Why are there so many Aggeloi here?",
+        "zh-TW": "怎麼會有這麼多天使？",
+        "zh-CN": "怎么会有这么多天使？",
+        "ja": "どうして、こんなにアンゲロスが……？",
+        "ko": "아겔로스가 이렇게 많다니..."
+       }
+      },
+      {
+       "key": "dlg_e5m2_12_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, I'll go help her!",
+        "zh-TW": "管理員，我去幫她！",
+        "zh-CN": "管理员，我去帮她！",
+        "ja": "管理人！　あたし、行ってくる！",
+        "ko": "관리자, 나도 도우러 갈게!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_12_008",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "The Stockade's in a mess and it's easy to get lost. I'll show you the way.",
+        "zh-TW": "寨內很亂，容易走錯。我帶路。",
+        "zh-CN": "寨内很乱，容易走错。我带路。",
+        "ja": "砦は複雑で入り組んでいる。俺が先に行こう。",
+        "ko": "청파채 안쪽은 복잡해서 길을 잃기 쉬우니, 내가 안내하겠다."
+       }
+      },
+      {
+       "key": "dlg_e5m2_12_010",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "Thank you in advance, everyone.",
+        "zh-TW": "有勞各位了。",
+        "zh-CN": "有劳各位了。",
+        "ja": "付き合わせて悪い。",
+        "ko": "부탁 좀 하지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e5m2_13",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m2_13_003",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "Big Bro! I'm here!",
+        "zh-TW": "阮哥！我在這！",
+        "zh-CN": "阮哥！我在这儿！",
+        "ja": "あ、ルアンの兄貴！　こっちだ！",
+        "ko": "원일 형님! 여기예요, 여기!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_13_1_001",
+         "text": {
+          "en": "Are you alright?",
+          "zh-TW": "你還好嗎？",
+          "zh-CN": "你还好吗？",
+          "ja": "大丈夫？",
+          "ko": "괜찮으세요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_13_002",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "The food's safe, so yeah, I'm fine!",
+        "zh-TW": "食物都保住了，還能不好嗎！",
+        "zh-CN": "食物都保住了，还能不好吗！",
+        "ja": "ああ、それにメシは無事守ったんだ。文句はねえだろ！",
+        "ko": "당연히 괜찮지! 식량도 지켜냈다고!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_13_005",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Didn't I tell you to lay off the fin-hunting lately?",
+        "zh-TW": "不是叫你最近不要出來捕鱗嗎？",
+        "zh-CN": "不是叫你最近不要出来捕鳞吗？",
+        "ja": "おい、鱗獣釣りはしばらくすんなって言っただろ！",
+        "ko": "내가 당분간 린수 잡으러 나가지 말라고 했잖아."
+       }
+      },
+      {
+       "key": "dlg_e5m2_13_007",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "Our food supplies are runnin' low. I'm Fin of the Waves after all — gotta do somethin' for the fam!",
+        "zh-TW": "寨裡糧倉見底，我堂堂「浪裡鱗」，總得做點什麼！",
+        "zh-CN": "寨里粮仓见底，我堂堂“浪里鳞”，总得做点什么！",
+        "ja": "砦の食料庫はもうスッカラカンなんだよ……この「浪里鱗」、黙って見てるわけにはいかねえ。",
+        "ko": "먹을 게 없어서 다들 힘들어하는데, '물 만난 린수'라 불리는 내가 가만히 있을 순 없잖아..."
+       }
+      },
+      {
+       "key": "dlg_e5m2_13_016",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "Plus, this water flows from our Ancestral Spring. I can't pretend it doesn't exist.",
+        "zh-TW": "再說，這水連著祖泉，哪能說不要就不要。",
+        "zh-CN": "再说，这水连着祖泉，哪能说不要就不要。",
+        "ja": "それに、この水は「祖泉」と繋がってんだ。簡単に手放せるもんじゃねえ。",
+        "ko": "게다가, 이건 선조의 샘과 이어져 있는 물이야. 모른 척할 순 없다고."
+       }
+      },
+      {
+       "key": "dlg_e5m2_13_010",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "You're hurt, try not to talk so much. Leave this to us.",
+        "zh-TW": "受傷了少說話。這裡交給我們。",
+        "zh-CN": "受伤了少说话。这里交给我们。",
+        "ja": "怪我をしているんだ、大人しくしておけ。あとはこっちに任せろ。",
+        "ko": "상처가 깊어, 여긴 우리가 맡을 테니 좀 쉬고 있어라."
+       }
+      },
+      {
+       "key": "dlg_e5m2_13_011",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "Big Bro, think them Wuling City clowns are behind all this...?",
+        "zh-TW": "阮哥！你說會不會是武陵城的那幫孫子……",
+        "zh-CN": "阮哥！你说会不会是武陵城的那帮孙子……",
+        "ja": "ルアンの兄貴！　これ、まさか……武陵城の連中が……",
+        "ko": "원일 형님! 설마 이것도 무릉성 녀석들의 짓인가요?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_13_2_001",
+         "text": {
+          "en": "These don't look like their work.",
+          "zh-TW": "這些東西不像是武陵城搞得出來的。",
+          "zh-CN": "这些东西不像是武陵城搞得出来的。",
+          "ja": "武陵城がこんなことするのかな。",
+          "ko": "무릉성에서 할 수 있을 만한 행동은 아닌 것 같은데요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_13_012",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "Uh-uh, don't say that too soon! Everyone here's been ruined by those Wuling City fools, so I'm skeptical!",
+        "zh-TW": "誰知道呢！寨子裡誰沒被武陵城那幫孫子害慘過，都說不準！",
+        "zh-CN": "谁知道呢！寨子里谁没被武陵城那帮孙子害惨过，都说不准！",
+        "ja": "どうだかな。城の奴らには散々痛い目見せられてるんだ。何があってもおかしくねえよ。",
+        "ko": "누가 알아? 우리 마을에는 무릉성 녀석들한테 안 당해 본 사람이 없다고!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_13_014",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "Stonefang, go with Younger Dame and help look after the others.",
+        "zh-TW": "石牙，先跟著二姑娘回去，幫忙照顧其他兄弟姐妹。",
+        "zh-CN": "石牙，先跟着二姑娘回去，帮忙照顾其他弟兄姐妹。",
+        "ja": "シーヤ、お前はお頭と先に戻って、他の連中の面倒を見てほしい。",
+        "ko": "석아, 넌 우선 꼬마 아씨를 데리고 돌아가서 다른 형제들을 좀 챙겨줘."
+       }
+      },
+      {
+       "key": "dlg_e5m2_13_015",
+       "speaker": {
+        "en": "Stonefang",
+        "zh-TW": "石牙",
+        "zh-CN": "石牙",
+        "ja": "シーヤ",
+        "ko": "석아"
+       },
+       "text": {
+        "en": "Okay, Big Bro.",
+        "zh-TW": "行，阮哥，聽你的。",
+        "zh-CN": "成，阮哥，听你的。",
+        "ja": "ああ。わかったよ。",
+        "ko": "네, 형님. 그렇게 할게요."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e5m2_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_12_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Looks like life at Qingbo Stockade is tough too...",
+        "zh-TW": "看來清波寨的日子也不好過……",
+        "zh-CN": "看来清波寨的日子也不好过……",
+        "ja": "清波砦も、厳しい状況のようですね……",
+        "ko": "청파채 사람들의 생활도 쉽진 않은가 보네..."
+       }
+      },
+      {
+       "key": "radio_e5m2_12_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Wuling may have stunning scenery, but that doesn't change how harsh this land really is.",
+        "zh-TW": "無論武陵的山水如何秀美，這片土地終究還是會吃人的。",
+        "zh-CN": "无论武陵的山水如何秀美，这片土地终究还是会吃人的。",
+        "ja": "武陵の景色がどれほど美しかったとしても、この地は人々を呑み込んでしまう……",
+        "ko": "이렇게 아름다운 풍경 속에서도... 삶을 위한 사투는 끊이지 않는 것 같아."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e5m2_14",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m2_14_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Don't worry, you're safe now.",
+        "zh-TW": "別害怕，已經沒事了。",
+        "zh-CN": "别害怕，已经没事了。",
+        "ja": "もう大丈夫だよ。落ち着いて……",
+        "ko": "무서워하지 마세요, 이제 괜찮아요."
+       }
+      },
+      {
+       "key": "dlg_e5m2_14_003",
+       "speaker": {
+        "en": "Qingwu",
+        "zh-TW": "青蕪",
+        "zh-CN": "青芜",
+        "ja": "チンウー",
+        "ko": "청초"
+       },
+       "text": {
+        "en": "Ah, your clothes ... are you from the city?",
+        "zh-TW": "啊，看衣服，你……是城裡來的人？",
+        "zh-CN": "啊，看衣服，你……是城里来的人？",
+        "ja": "あら？　その服……もしかしてあんた、武陵城の人？",
+        "ko": "그 옷은... 혹시 성에서 온 거야?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e5m2_14_1_001",
+         "text": {
+          "en": "We recently joined Qingbo Stockade.",
+          "zh-TW": "我們不久前投奔了清波寨。",
+          "zh-CN": "我们不久前投奔了清波寨。",
+          "ja": "ちょっと前に、清波砦に入ったんだ。",
+          "ko": "얼마 전에 청파채에 들어온 신입이에요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e5m2_14_1_002",
+         "text": {
+          "en": "Name's Darkmask, I'm new.",
+          "zh-TW": "在下黑面煞，剛剛加入。",
+          "zh-CN": "在下黑面煞，刚刚加入。",
+          "ja": "黒夜叉だ。最近仲間になった。",
+          "ko": "안녕하세요, 검은 가면이라고 해요. 신입이죠."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e5m2_14_012",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "From the city? You don't look like the others around here either... Are you new as well?",
+        "zh-TW": "城裡來的？你看起來也和其他寨民不太一樣……難道你也是新加入的？",
+        "zh-CN": "城里来的？你看着也和其他寨民不太一样……难道你也是新加入的？",
+        "ja": "「武陵城の人」……って、そっちもなんか砦の人と違う感じするかも。入ったばっかりとか？",
+        "ko": "성에서 왔냐고요? 근데 그쪽도 다른 사람들이랑은 좀 달라 보이는데... 설마 당신도 새로 들어온 신입인가요?"
+       }
+      },
+      {
+       "key": "dlg_e5m2_14_011",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Don't be silly. Qing's been with us for years since she left Wuling City!",
+        "zh-TW": "別亂說，阿青離開武陵城投奔我們都好多年了！",
+        "zh-CN": "别瞎说，阿青离开武陵城投奔我们可都好多年了！",
+        "ja": "バカか！　チンウーは何年もずっと俺様たちの仲間だ。",
+        "ko": "무슨 소릴 하는 거야, 청초는 무릉성을 떠나서 우리 쪽에 들어온 지가 벌써 몇 년이나 됐다고!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_14_005",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Qing, you made a really clever move! How'd you figure out to bring everyone here for shelter?",
+        "zh-TW": "阿青，多虧你機靈。怎麼想到帶著大家躲在這種地方？",
+        "zh-CN": "阿青，多亏你机灵。怎么想到带着大家躲在这种地方？",
+        "ja": "チンウー、助かったぜ！　やるじゃねーか、こんなとこ隠れるとはな！",
+        "ko": "근데 어떻게 여기에 숨을 생각을 한 거야? 정말 똑똑하다니까!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_14_007",
+       "speaker": {
+        "en": "Qingwu",
+        "zh-TW": "青蕪",
+        "zh-CN": "青芜",
+        "ja": "チンウー",
+        "ko": "청초"
+       },
+       "text": {
+        "en": "Heheh. I learned about emergency survival tactics at the Tianshi Bureau...",
+        "zh-TW": "嘿嘿，之前有在天師府學過緊急避難的辦法……",
+        "zh-CN": "嘿嘿，之前有在天师府学过紧急避险的办法……",
+        "ja": "天師府で、緊急時の避難方法を習ったことがあるの。",
+        "ko": "헤헤, 전에 천사부에 있을 때 긴급 대피 요령을 좀 배웠거든..."
+       }
+      },
+      {
+       "key": "dlg_e5m2_14_008",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "That's our Delicate Bead, never fails to impress!",
+        "zh-TW": "不愧是我們的「玲瓏子」！",
+        "zh-CN": "不愧是我们的“玲珑子”！",
+        "ja": "さすが清波の天才、「玲瓏子」だぜ！",
+        "ko": "역시 우리 '똑순이'답네!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_14_009",
+       "speaker": {
+        "en": "Qingwu",
+        "zh-TW": "青蕪",
+        "zh-CN": "青芜",
+        "ja": "チンウー",
+        "ko": "청초"
+       },
+       "text": {
+        "en": "P-Please, Chief, no more embarrassing nicknames! I'll take everyone back now.",
+        "zh-TW": "大、大當家，別再說這種羞人的稱號啦！我先帶著大家回去。",
+        "zh-CN": "大、大当家，别再说这种羞人的称号啦！我先带着大家回去。",
+        "ja": "お、お頭！　そんな恥ずかしい呼び方止めてよ！　まったく……あたし、皆を連れて先に戻ってるからね。",
+        "ko": "대, 대당가... 쑥스럽게... 그런 별명은 인제 그만 불러! 일단 내가 사람들을 데리고 먼저 돌아갈게."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e5m2_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_13_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I've heard of Wuling people joining Qingbo Stockade, but it's rare to actually run into one.",
+        "zh-TW": "加入清波寨的武陵人啊……有倒是有，不過親眼見到還是蠻稀奇的。",
+        "zh-CN": "加入清波寨的武陵人啊……有倒是有，不过亲眼见到还是挺稀奇的。",
+        "ja": "武陵城から清波、入ったってことかな……ゼロってわけじゃないけど、結構珍しいかも。",
+        "ko": "청파채에 합류한 무릉 사람도 있다고 듣긴 했는데, 실제로 보는 건 거의 처음이네."
+       }
+      },
+      {
+       "key": "radio_e5m2_13_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Everyone walks their own road, shaped by their own past. It is nothing unusual.",
+        "zh-TW": "人各有志，都有自己的過往，沒什麼奇怪的。",
+        "zh-CN": "人各有志，都有自己的过往，没什么奇怪的。",
+        "ja": "人はそれぞれ違う事情、志、そして過去を背負っているもの……不思議なことではないわ。",
+        "ko": "사람에겐 각자의 사연이 있는 법이니까."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e5m2_15",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e5m2_15_002",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "Thank you. Ugh, my fists were totally useless against those splatters!",
+        "zh-TW": "謝謝你們，唉，這些水花子，我的拳腳功夫根本用不上！",
+        "zh-CN": "谢谢你们，嗐，这些水花子，我的拳脚功夫根本用不上！",
+        "ja": "助かったよ。水飛沫相手じゃ俺の拳も通用しなくてな。",
+        "ko": "다들 고마워! 저 수화자 녀석들한테는 내 무술이 전혀 통하질 않더라고!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_15_008",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "How are things here?",
+        "zh-TW": "你這邊情況怎麼樣？",
+        "zh-CN": "你这边情况怎么样？",
+        "ja": "そっちの状況はどうだ？",
+        "ko": "이쪽 상황은?"
+       }
+      },
+      {
+       "key": "dlg_e5m2_15_011",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "I got all gates shut tight, just like you told me. Those splatters and freaks shouldn't be getting through.",
+        "zh-TW": "按你說的，我把內寨的門關好了，水花子和那些怪人應該進不去了。",
+        "zh-CN": "按你说的，我把内寨的门关好了，水花子和那些怪人应该进不去了。",
+        "ja": "言われた通り、門は閉めておいた。水飛沫も、妙な連中も、入ってこれないはずだ。",
+        "ko": "말씀하신 대로 내채 문은 닫아놨어요. 수화자들이나 정체불명의 녀석들도 이제 못 들어올 거예요."
+       }
+      },
+      {
+       "key": "dlg_e5m2_15_012",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Freaks?",
+        "zh-TW": "怪人？",
+        "zh-CN": "怪人？",
+        "ja": "妙な連中？",
+        "ko": "정체불명의 녀석들?"
+       }
+      },
+      {
+       "key": "dlg_e5m2_15_014",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Possibly the Landbreakers...",
+        "zh-TW": "也許是裂地者……",
+        "zh-CN": "也许是裂地者……",
+        "ja": "おそらく、ランドブレーカーのこと……",
+        "ko": "랜드브레이커일지도 모르겠네..."
+       }
+      },
+      {
+       "key": "dlg_e5m2_15_015",
+       "speaker": {
+        "en": "Ruan Yi",
+        "zh-TW": "阮一",
+        "zh-CN": "阮一",
+        "ja": "ルアン・イー",
+        "ko": "원일"
+       },
+       "text": {
+        "en": "Leave the outside to us. You go find somewhere safe.",
+        "zh-TW": "外面先交給我們，你找個安全的地方。",
+        "zh-CN": "外面先交给我们，你找个安全的地方。",
+        "ja": "外は俺たちに任せろ。お前は安全な場所に避難するんだ。",
+        "ko": "밖은 우리한테 맡기고, 넌 안전한 곳으로 피해."
+       }
+      },
+      {
+       "key": "dlg_e5m2_15_013",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "No problem!",
+        "zh-TW": "好！",
+        "zh-CN": "好！",
+        "ja": "ああ。",
+        "ko": "예!"
+       }
+      },
+      {
+       "key": "dlg_e5m2_15_016",
+       "speaker": {
+        "en": "He Lao",
+        "zh-TW": "河佬",
+        "zh-CN": "河佬",
+        "ja": "フーラオ",
+        "ko": "하로"
+       },
+       "text": {
+        "en": "Hey, sword girl! You totally crushed those splatters. I'm Mountain Guardian, let's have a spar when you got the time!",
+        "zh-TW": "耍劍的姑娘，看你對付水花子有一手，有空我「鎮山石」可得跟你討教討教！",
+        "zh-CN": "耍剑的姑娘，看你对付水花子有一手，有空我“镇山石”可得跟你讨教讨教！",
+        "ja": "水飛沫相手に、なかなかの剣さばきだったな。今度、この「鎮山石」にも稽古をつけてくれよ。",
+        "ko": "거기 검객 아가씨, 수화자들 상대하는 솜씨가 보통이 아니던데? 언제 시간 나면 이 청파채 '진산석'이 한 수 배워야겠어."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e5m2_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_14_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Looks like no major clashes have happened between the residents and the Landbreakers.",
+        "zh-TW": "看來裂地者還沒有和寨民發生大規模衝突。",
+        "zh-CN": "看来裂地者还没有和寨民发生大规模冲突。",
+        "ja": "ランドブレーカーと清波砦との間で、まだ大きな争いはないようだけれど……",
+        "ko": "마을 사람들과 랜드브레이커가 아직 충돌하진 않은 모양이야."
+       }
+      },
+      {
+       "key": "radio_e5m2_14_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "This doesn't feel like how Nefarith would do things.",
+        "zh-TW": "不像聶菲斯的做派啊……",
+        "zh-CN": "不像聂菲斯的做派呀……",
+        "ja": "なんか、いつものネファリスと違う感じするね……",
+        "ko": "네파리스 답지 않은데..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e5m2_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, that was some solid acting!",
+        "zh-TW": "管理員，演技不錯！",
+        "zh-CN": "管理员，演技不错！",
+        "ja": "管理人、お芝居……うまいね？",
+        "ko": "관리자, 연기가 훌륭하던데?"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e5m2_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_2_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Darkmask, Green Scales, watch your step. This route's real slick and risky.",
+        "zh-TW": "黑面煞，小青龍，腳上長點眼睛，這邊路滑，危險得很。",
+        "zh-CN": "黑面煞，小青龙，脚上长点眼睛，这边路滑，危险得很。",
+        "ja": "おい！　黒夜叉に青小龍！　足元ちゃんと見とけよ。すっ転んで落ちても知らねー。",
+        "ko": "검은 가면, 꼬마 청룡, 발밑 조심해. 여긴 길이 엄청 미끄러워서 넘어지면 끝이야."
+       }
+      },
+      {
+       "key": "radio_e5m2_2_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Darkmask...? Green Scales...?",
+        "zh-TW": "「黑面煞」？「小青龍」？",
+        "zh-CN": "“黑面煞”？“小青龙”？",
+        "ja": "「黒夜叉」？　「青小龍」……？",
+        "ko": "검은 가면, 꼬마 청룡?"
+       }
+      },
+      {
+       "key": "radio_e5m2_2_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "What? Every Stockader has a nickname! Rule's rule!",
+        "zh-TW": "你懂什麼，加入清波寨的，都得有江湖綽號！",
+        "zh-CN": "你懂啥，加入清波寨的，都得有江湖绰号！",
+        "ja": "わかんねーヤツだな。清波砦に入るなら、あだ名いるだろ！",
+        "ko": "잘 들어, 청파채에 들어오려면 강호에서 쓸 별명 하나쯤은 있어야 해!"
+       }
+      },
+      {
+       "key": "radio_e5m2_2_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "You ain't gonna holler your baby names before those Tianshi and nosy watchguards, are you?",
+        "zh-TW": "不然呢，當著巡衛和天師的面，你們要互相叫本名嗎？",
+        "zh-CN": "不然呢，当着巡卫和天师的面，你们要互相喊本名吗？",
+        "ja": "巡衛員とか天師の前で、本名で呼び合う気かよ？",
+        "ko": "순찰대원이랑 천사 앞에서 본명으로 통성명하기 싫으면 말이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m2_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_5_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "These splatters just keep coming! Is there no end to them?",
+        "zh-TW": "這幫水花子怎麼沒完沒了！殺不完一樣！",
+        "zh-CN": "这帮水花子怎么没完没了！杀不完一样！",
+        "ja": "ったく、この水飛沫……次から次へと……クソうぜーな。",
+        "ko": "진짜... 이 수화자 녀석들은 끝도 없네. 아무리 잡아도 줄지를 않아."
+       }
+      },
+      {
+       "key": "radio_e5m2_5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Splatters...? Sounds like a fitting name for these Aggeloi.",
+        "zh-TW": "「水花子」……形容這些天使確實很貼切。",
+        "zh-CN": "“水花子”……形容这些天使确实挺贴切。",
+        "ja": "「水飛沫」……アンゲロスのことっぽいね。なんか、しっくりくるなあ……",
+        "ko": "'수화자'라... 이 아겔로스들이랑 딱 맞는 이름이긴 하네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m2_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_7_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Who sent you here?",
+        "zh-TW": "誰派你來的？",
+        "zh-CN": "谁派你来的？",
+        "ja": "誰の差し金だ？",
+        "ko": "어떤 녀석이 보냈지?"
+       }
+      },
+      {
+       "key": "radio_e5m2_7_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I'm simply trying to find my friends, not looking to start any fights.",
+        "zh-TW": "我只是在找人，無意與你們發生衝突。",
+        "zh-CN": "我只是在找人，无意与你们发生冲突。",
+        "ja": "私は人を探しているだけです。戦うつもりはありません。",
+        "ko": "전 사람을 찾고 있을 뿐이지, 충돌을 일으키려는 게 아니에요."
+       }
+      },
+      {
+       "key": "radio_e5m2_7_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Ha, bro!",
+        "zh-TW": "哥？",
+        "zh-CN": "哥？",
+        "ja": "兄貴？",
+        "ko": "오빠?"
+       }
+      },
+      {
+       "key": "radio_e5m2_7_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, it's Perlica!",
+        "zh-TW": "管理員，是佩麗卡的聲音！",
+        "zh-CN": "管理员，是佩丽卡的声音！",
+        "ja": "管理人、今の……ペリカの声だ！",
+        "ko": "펠리카 목소리야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m2_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_8_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The rain has stopped...",
+        "zh-TW": "雨停了……",
+        "zh-CN": "雨停了……",
+        "ja": "雨、止んだね……",
+        "ko": "비가 그쳤네..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m2_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_10_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Hm? Who's that over there?",
+        "zh-TW": "嗯？那個人影是……",
+        "zh-CN": "嗯？那个人影是……",
+        "ja": "あ？　あれは……",
+        "ko": "응? 저 사람은..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m2_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_11_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Chief, why are you frowning like that?",
+        "zh-TW": "大當家，怎麼眉頭皺這麼緊？",
+        "zh-CN": "大当家，怎么眉头皱这么紧？",
+        "ja": "大親分、眉間のしわ……なんか、すごいけど。",
+        "ko": "대당가, 표정이 왜 그렇게 심각해?"
+       }
+      },
+      {
+       "key": "radio_e5m2_11_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Wha? What're you talking about?",
+        "zh-TW": "亂說什麼呢？",
+        "zh-CN": "瞎说什么呢？",
+        "ja": "うるせーな！",
+        "ko": "심각하긴 무슨...!"
+       }
+      },
+      {
+       "key": "radio_e5m2_11_003",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I'm ... I'm just a little worried. Really, just a little!",
+        "zh-TW": "我只是……有點擔心，就一點點！",
+        "zh-CN": "我只是……有点担心，就一点点！",
+        "ja": "ちょっと……気になるだけだ。ほんとにちょっとだけな！",
+        "ko": "그냥... 조금 걱정되는 것뿐이야! 정말 조금!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m2_14d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_14d5_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "What? What are they trying to say? Open ... the sluice?",
+        "zh-TW": "這是什麼手勢？把閘……打開？",
+        "zh-CN": "这是什么手势？把闸……打开？",
+        "ja": "あ？　手……合図か？　開けろ……？",
+        "ko": "저 손짓은 무슨 뜻일까? 수문을... 열라고?"
+       }
+      },
+      {
+       "key": "radio_e5m2_14d5_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Looks like we need to get the bamboo rafts floating.",
+        "zh-TW": "似乎得把竹筏浮起來才行。",
+        "zh-CN": "似乎得把竹筏浮起来才行。",
+        "ja": "いかだを浮かせないと、動かないみたいね。",
+        "ko": "뗏목을 띄워야 할 것 같아."
+       }
+      },
+      {
+       "key": "radio_e5m2_14d5_004",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Uh... All that ducking probably shut their brains off. Guess they forgot they'd be trapped too...",
+        "zh-TW": "咳，大概是光顧著躲「水花子」，沒想過放了水會把自己也困住……",
+        "zh-CN": "咳，估计是光顾着躲“水花子”，没想过放了水会把自己也困住……",
+        "ja": "チッ……水飛沫から逃げよーって水抜いて、んで水入れ忘れて動けなくなったんだろ。",
+        "ko": "크흠... 아마 수화자를 피하느라 정신이 없어서 물을 방류하면 자기들도 갇힐 거란 생각은 못 했나 봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m2_16d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_16d5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Water's risen! We can now get the injured out!",
+        "zh-TW": "水位上來了！可以讓傷員撤離了！",
+        "zh-CN": "水位上来了！可以让伤员撤离了！",
+        "ja": "水、入った！　これで助けにいけるね！",
+        "ko": "수위가 올라왔어! 어서 부상자들을 대피시키자!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e5m2_16d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_16d7_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "I'll take you to the first waterwheelie to have a look.",
+        "zh-TW": "先帶你們去第一個水車那看看。",
+        "zh-CN": "先带你们去第一个水车那儿瞧瞧。",
+        "ja": "おい、水車のとこに連れてってやる！　行くぞ！",
+        "ko": "우선 첫 번째 물레방아를 보여줄게."
+       }
+      },
+      {
+       "key": "radio_e5m2_16d7_002",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "See? It's just over there.",
+        "zh-TW": "吶，就是那邊。",
+        "zh-CN": "喏，就是那边。",
+        "ja": "ほら、あれだ……！",
+        "ko": "자, 바로 저기야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e5m2_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_17_001",
+       "speaker": {
+        "en": "Tangtang",
+        "zh-TW": "湯湯",
+        "zh-CN": "汤汤",
+        "ja": "タンタン",
+        "ko": "탕탕"
+       },
+       "text": {
+        "en": "Darkmask, you got a way to fix this drawbridge, yeah?",
+        "zh-TW": "黑面煞，這個吊橋你們肯定也有辦法，對吧？",
+        "zh-CN": "黑面煞，这个吊桥你们肯定也有办法，对吧？",
+        "ja": "黒夜叉！　お前ならあの橋、なんとかできんじゃねーの？",
+        "ko": "검은 가면, 너희라면 이 다리를 해결할 방법이 있는 거지?"
+       }
+      },
+      {
+       "key": "radio_e5m2_17_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It seems to be powered by the waterwheels next to it.",
+        "zh-TW": "看上去是被旁邊的小水車驅動的……",
+        "zh-CN": "看上去是被旁边的小水车驱动的……",
+        "ja": "ええと……横にある水車で動かすものみたいだけれど……",
+        "ko": "옆에 있는 작은 물레방아로 작동하는 것 같네..."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e5m2_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e5m2_16_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hold on, Perlica! Is this Fluid Tank...!?",
+        "zh-TW": "等一下，佩麗卡！這個儲液罐……！？",
+        "zh-CN": "等下，佩丽卡！这个储液罐……！？",
+        "ja": "あ、ペリカ！　このタンク……",
+        "ko": "잠깐, 펠리카! 이 액체 저장 탱크는...!?"
+       }
+      },
+      {
+       "key": "radio_e5m2_16_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...Yes, it's a product from Endfield...",
+        "zh-TW": "……是終末地的產品。",
+        "zh-CN": "……是终末地的产品。",
+        "ja": "……エンドフィールド製ね。",
+        "ko": "...엔드필드에서 만든 거야."
+       }
+      },
+      {
+       "key": "radio_e5m2_16_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We had some trading partnerships with Wuling, and it seems the people here may have ... \"borrowed\" the tank from them.",
+        "zh-TW": "終末地和武陵有過一些貿易合作，可能是被他們……「借」來了。",
+        "zh-CN": "终末地和武陵有过一些贸易合作，可能是被他们……“借”来了。",
+        "ja": "エンドフィールドと武陵は取引をしていたことがあるから……そのときに「借りてきた」のかもしれないわね。",
+        "ko": "전에 무릉이랑 무역 협력을 했던 적이 있거든. 아마 그때 전달된 물품을... 살짝 '빌려'온 것 같아."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e5m2_3",
+  "dlg_e5m2_16",
+  "dlg_e5m2_20"
+ ],
+ "notPlayed": [
+  "dlg_e5m2_2",
+  "dlg_e5m2_3d5",
+  "dlg_e5m2_4",
+  "dlg_e5m2_8"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e5m2.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e5m2"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

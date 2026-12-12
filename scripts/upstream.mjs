@@ -43,9 +43,15 @@ const OPERATORS = 'https://endfield.gryphline.com/en-us/operator';
 const WARFARIN = 'https://warfarin.wiki/en';
 const REPO = 'rmxlinux/EndfieldData';
 // The scripts that read the game data tables, and the one that holds the commit they read.
-const TABLE_READERS = ['pipeline/ed_extract.py', 'pipeline/names_jako.py', 'pipeline/build_lists.py'];
+const TABLE_READERS = ['pipeline/ed_extract.py', 'pipeline/names_jako.py', 'pipeline/build_lists.py', 'pipeline/ed_sanity.py',
+	'pipeline/ed_materials.py', 'pipeline/ed_authority.py', 'pipeline/ed_trust.py', 'pipeline/ed_etchspace.py',
+	'pipeline/ed_inn.py', 'pipeline/ed_glory.py', 'pipeline/ed_craft.py',
+	'pipeline/ed_trials.py', 'pipeline/ed_collectibles.py', 'pipeline/ed_monument.py', 'pipeline/ed_shops.py',
+	'pipeline/ed_dijiang.py', 'pipeline/ed_weapon_levels.py'];
 const PINNING = ['pipeline/ed_extract.py', 'pipeline/names_jako.py'];
 const TABLE_NAME = /\b[A-Z][A-Za-z0-9]*Table(?:_[A-Z]{2})?\b/g;
+// Tables read through table('<name>') whose names do not end in Table (DungeonConst, SpaceshipConst).
+const TABLE_CALL = /\btable\('([A-Za-z][A-Za-z0-9_]*)'\)/g;
 const TEXT_TABLE = /^I18nTextTable_/;
 const GAME_DATA_URL = /https:\/\/github\.com\/rmxlinux\/EndfieldData\/(?:tree|blob)\/([0-9a-f]{40})/g;
 
@@ -297,7 +303,11 @@ async function main() {
 			const commit = readFileSync(join(ROOT, file), 'utf8').match(/^COMMIT = '([0-9a-f]{40})'/m)?.[1];
 			if (commit !== pinned) throw new Error(`${file}: COMMIT ${commit ?? 'missing'} is not the commit the pages cite, ${pinned.slice(0, 7)}`);
 		}
-		const names = [...new Set(TABLE_READERS.flatMap((file) => readFileSync(join(ROOT, file), 'utf8').match(TABLE_NAME) ?? []))].sort();
+		const names = [...new Set(TABLE_READERS.flatMap((file) => {
+			// Files of Json/GameplayConfig/ are not tables of TableCfg/ and are not watched.
+			const code = readFileSync(join(ROOT, file), 'utf8').replace(/GameplayConfig\/[A-Za-z]+\.json/g, '');
+			return [...(code.match(TABLE_NAME) ?? []), ...[...code.matchAll(TABLE_CALL)].map((m) => m[1])];
+		}))].sort();
 		if (names.length < 15) throw new Error(`only ${names.length} table names found in the pipeline scripts`);
 		const head = (await github('commits/HEAD'))?.sha;
 		if (!head) throw new Error(`${REPO}: no newest commit`);

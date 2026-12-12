@@ -1,0 +1,1114 @@
+{
+ "id": "e3m3",
+ "name": {
+  "en": "Scaldings of Utjug",
+  "zh-TW": "烙鐵灼痕",
+  "zh-CN": "烙铁灼痕",
+  "ja": "「烙鉄」の灼痕",
+  "ko": "인두의 상흔"
+ },
+ "description": {
+  "en": "You decide to help Crowe find the missing apprentices, who were tasked with retrieving equipment related to the Utjug Order. Follow Crowe's guide and begin the search within the Originium Power Plant.",
+  "zh-TW": "管理員一行人決定幫助克勞找到失散的學徒——他們負責外出回收「烙鐵指令」相關設備。根據克勞的提示，在源石發電站內展開搜救。",
+  "zh-CN": "管理员一行人决定帮助克劳找到失散的学徒——他们负责外出回收“烙铁指令”相关设备。根据克劳的提示，在源石发电站内展开搜救。",
+  "ja": "クロウに頼まれ、連絡の取れなくなっている工業団員たちを捜すことになった。彼らは「烙鉄指令」の関連機器を回収しに向かったらしい。クロウの情報を頼りに源石発電所を捜索しよう。",
+  "ko": "관리자 일행은 크로를 도와 '인두 지령' 관련 설비를 회수하러 밖으로 나간 학생들을 찾기로 한다. 크로의 안내에 따라, 오리지늄 발전소 내부에서 수색 및 구조 작업을 진행해야 한다."
+ },
+ "parts": [
+  "e3m3"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 4,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Smoking Embers",
+   "zh-TW": "餘火狼煙",
+   "zh-CN": "余火狼烟",
+   "ja": "燻る残り火",
+   "ko": "잔불과 전쟁의 연기"
+  }
+ },
+ "prev": {
+  "id": "e3m2",
+  "name": {
+   "en": "Counterstrike Brewing",
+   "zh-TW": "醞釀反擊",
+   "zh-CN": "酝酿反击",
+   "ja": "反撃の準備",
+   "ko": "반격의 준비"
+  }
+ },
+ "next": {
+  "id": "e3m4",
+  "name": {
+   "en": "Frontline Rush",
+   "zh-TW": "前線奔襲",
+   "zh-CN": "前线奔袭",
+   "ja": "いざ前線へ",
+   "ko": "전선 돌파"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e3m3_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Crowe to the monitoring room",
+     "zh-TW": "跟隨克勞前往控制室",
+     "zh-CN": "跟随克劳前往监控室",
+     "ja": "クロウについて監視室に向かう",
+     "ko": "크로를 따라 관제실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m3_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Open the rolling gate and go to the lab",
+     "zh-TW": "開啟捲簾門，前往實驗室",
+     "zh-CN": "开启卷帘门，前往实验室",
+     "ja": "ゲートを開けて実験室に向かう",
+     "ko": "철제 문을 열고, 실험실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m3_q#12",
+    "e3m3_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the lab",
+     "zh-TW": "前往實驗室",
+     "zh-CN": "前往实验室",
+     "ja": "実験室に向かう",
+     "ko": "실험실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m3_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers blocking your way",
+     "zh-TW": "擊敗攔路的裂地者",
+     "zh-CN": "击败拦路的裂地者",
+     "ja": "道を塞ぐランドブレーカーを倒す",
+     "ko": "길을 막는 랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m3_q#16",
+    "e3m3_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Search for the missing UWST crew mates",
+     "zh-TW": "搜救失散的工團成員",
+     "zh-CN": "搜救失散的工团成员",
+     "ja": "工業団員を見つけて救出する",
+     "ko": "흩어진 공단 직원을 구조하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m3_q#22",
+    "e3m3_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way into the lab",
+     "zh-TW": "找到進入實驗室的方法",
+     "zh-CN": "找到进入实验室的方法",
+     "ja": "実験室に入る方法を探す",
+     "ko": "실험실에 들어갈 수 있는 방법을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m3_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers blocking your way",
+     "zh-TW": "擊敗攔路的裂地者",
+     "zh-CN": "击败拦路的裂地者",
+     "ja": "道を塞ぐランドブレーカーを倒す",
+     "ko": "길을 막는 랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m3_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Scan the place to look for the signal emitter",
+     "zh-TW": "使用掃描尋找發訊器",
+     "zh-CN": "使用扫描寻找发信器",
+     "ja": "スキャンして通信機を探す",
+     "ko": "스캔을 이용하여 발신기를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e3m3_q#14",
+    "e3m3_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Give the signal emitter and keycard to Crowe",
+     "zh-TW": "將發訊器和鑰匙卡交給克勞",
+     "zh-CN": "将发信器和钥匙卡交给克劳",
+     "ja": "通信機と権限キーをクロウに渡す",
+     "ko": "발신기와 권한 키 카드를 크로에게 가져다주기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e3m3_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e3m3_4_001",
+       "speaker": {
+        "en": "Dean",
+        "zh-TW": "鄧恩",
+        "zh-CN": "邓恩",
+        "ja": "ダン",
+        "ko": "딘"
+       },
+       "text": {
+        "en": "You just wrecked those breakers... Seriously, who are you?",
+        "zh-TW": "你們打敗了那些裂地者……你們是？",
+        "zh-CN": "你们击败了那些裂地者……你们是？",
+        "ja": "ランドブレーカーをこんなにあっさり倒すなんて……お前たちは？",
+        "ko": "저 랜드브레이커들을 쓰러뜨린 건가요? 당신들은...?"
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Chill, buddy. We're allies. Crowe told us to come here!",
+        "zh-TW": "別怕，自己人，是克勞讓我們來的！",
+        "zh-CN": "别怕，自己人，是克劳让我们来的！",
+        "ja": "あたしたち、味方だよ！　クロウって人に頼まれて来たんだ。",
+        "ko": "무서워하실 필요 없어요, 같은 편이거든요! 크로 씨의 부탁을 받고 왔어요!"
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_003",
+       "speaker": {
+        "en": "Dean",
+        "zh-TW": "鄧恩",
+        "zh-CN": "邓恩",
+        "ja": "ダン",
+        "ko": "딘"
+       },
+       "text": {
+        "en": "Professor Crowe...? Did he have any instructions for me?",
+        "zh-TW": "克勞老師……他有吩咐什麼嗎？",
+        "zh-CN": "克劳老师……他有吩咐什么吗？",
+        "ja": "クロウ先生……先生は、何か言ってたか？",
+        "ko": "크로 선생님... 선생님이 뭘 부탁하신 건가요?"
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Are you tasked with recovering the keycard? We've been told to rendezvous with you.",
+        "zh-TW": "你是負責回收權限鑰匙卡的嗎？我們來接應你。",
+        "zh-CN": "你是负责回收权限钥匙卡的吗？我们来接应你。",
+        "ja": "あなたが権限キーの回収を任された方ですね。助けに行くようにと言われて、ここに来たんですよ。",
+        "ko": "권한 키 카드를 찾으러 오신 거죠? 저희가 도와드리러 온 거예요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_005",
+       "speaker": {
+        "en": "Dean",
+        "zh-TW": "鄧恩",
+        "zh-CN": "邓恩",
+        "ja": "ダン",
+        "ko": "딘"
+       },
+       "text": {
+        "en": "The authorization keycard... Yeah. I have it with me.",
+        "zh-TW": "權限鑰匙卡……嗯，在我這裡。",
+        "zh-CN": "权限钥匙卡……嗯，在我这里。",
+        "ja": "権限キー……ああ、ここにある。",
+        "ko": "권한 키 카드... 네, 저한테 있어요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Is this it...? Why is there blood on it? Where did you find this?",
+        "zh-TW": "就是這個嗎……上面為什麼會有血跡？你從哪裡找到它的？",
+        "zh-CN": "就是这个吗……上面为什么会有血迹？你从哪里找到它的？",
+        "ja": "これは……権限キーに血の跡が……どこで見つけたのですか？",
+        "ko": "이거군요... 근데 왜 피가 묻어 있는 건가요? 어디서 찾으신 거죠?"
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_007",
+       "speaker": {
+        "en": "Dean",
+        "zh-TW": "鄧恩",
+        "zh-CN": "邓恩",
+        "ja": "ダン",
+        "ko": "딘"
+       },
+       "text": {
+        "en": "I got it from... Ugh. I don't think you need to know this. It no longer matters.",
+        "zh-TW": "我是從……你們別問了，現在說這些也沒有意義。",
+        "zh-CN": "我是从……你们别问了，现在说这些也没有意义。",
+        "ja": "その話は……したくない。そんなの、どうでもいい話だろう。",
+        "ko": "그건... 아니에요, 지금 말해봤자 의미가 없으니까요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_008",
+       "speaker": {
+        "en": "Dean",
+        "zh-TW": "鄧恩",
+        "zh-CN": "邓恩",
+        "ja": "ダン",
+        "ko": "딘"
+       },
+       "text": {
+        "en": "My only wish is to complete Professor Crowe's task for me, and ... make those breakers pay for what they've done.",
+        "zh-TW": "我只想幫克勞老師完成要做的事，然後……讓這幫裂地者血債血償。",
+        "zh-CN": "我只想帮克劳老师完成要做的事，然后……让这帮裂地者血债血偿。",
+        "ja": "俺はクロウ先生の志に沿いたいだけだ。それから……ランドブレーカーの野郎共には、血で代償を払わせる……",
+        "ko": "전 그냥 크로 선생님께서 맡겨주신 일을 잘 끝내고 싶을 뿐이에요. 그리고... 그 망할 랜드브레이커 녀석들한테 반드시 대가를 치르게 하겠어요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_009",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...I understand.",
+        "zh-TW": "……我知道了。",
+        "zh-CN": "……我知道了。",
+        "ja": "……わかりました。",
+        "ko": "...이해해요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Leave the mission to us and avoid doing anything rash. Professor Crowe needs your help.",
+        "zh-TW": "接下來的任務交給我們，別做衝動的事，克勞先生還需要你。",
+        "zh-CN": "接下来的任务交给我们，别做冲动的事，克劳先生还需要你。",
+        "ja": "あとは私たちがなんとかします。クロウさんはあなたを必要としていますから……",
+        "ko": "이 임무는 이제부터 저희한테 맡겨주세요. 너무 무리하지 마시고요, 크로 씨한테는 아직 당신이 필요해요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_011",
+       "speaker": {
+        "en": "Dean",
+        "zh-TW": "鄧恩",
+        "zh-CN": "邓恩",
+        "ja": "ダン",
+        "ko": "딘"
+       },
+       "text": {
+        "en": "Don't worry. I know what I'm supposed to do.",
+        "zh-TW": "放心吧，我知道自己該怎麼做。",
+        "zh-CN": "放心吧，我知道自己该怎么做。",
+        "ja": "心配しなくていい。やらなきゃいけないことくらい、わかってる……",
+        "ko": "걱정하지 마세요, 지금 제가 뭘 해야 할지는 저 자신이 가장 잘 알고 있으니까요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_012",
+       "speaker": {
+        "en": "Dean",
+        "zh-TW": "鄧恩",
+        "zh-CN": "邓恩",
+        "ja": "ダン",
+        "ko": "딘"
+       },
+       "text": {
+        "en": "Professor Crowe still needs the signal emitter. It's kept at the Professor and the Site Director's lab. You'll reach the lab by going through this place. I believe Clavell is already trying to retrieve it.",
+        "zh-TW": "克勞老師還需要發訊器。它一直放在站長和老師的實驗室裡，從這裡穿過去就是。克萊維爾已經去回收了。",
+        "zh-CN": "克劳老师还需要发信器。它一直放在站长和老师的实验室里，从这里穿过去就是。克莱维尔已经去回收了。",
+        "ja": "クロウ先生は通信機も探していただろう。主任と先生の実験室――この先すぐの場所にあるはずだ。クレヴィルが先に向かってるよ。",
+        "ko": "이제 크로 선생님께 필요한 건 발신기겠네요. 발신기는 소장님이랑 선생님이 계신 실험실에 있는데, 바로 이쪽이에요. 클레빌이 이미 찾으러 갔고요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_013",
+       "speaker": {
+        "en": "Dean",
+        "zh-TW": "鄧恩",
+        "zh-CN": "邓恩",
+        "ja": "ダン",
+        "ko": "딘"
+       },
+       "text": {
+        "en": "But ... with so many breakers around, he's probably trapped somewhere.",
+        "zh-TW": "只是……這麼多裂地者，他大概也被困住了。",
+        "zh-CN": "只是……这么多裂地者，估计他也被困住了。",
+        "ja": "ただ……相当な数のランドブレーカーがいる。クレヴィルも足止めされてるかもしれない……",
+        "ko": "하지만... 랜드브레이커가 너무 많아서, 아마 클레빌도 거기서 움직이질 못하고 있을 거예요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_4_014",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "He might have run into danger. We must hurry up.",
+        "zh-TW": "他隨時可能會遇到危險，我們得把握時間。",
+        "zh-CN": "他随时可能会遇到危险，我们得抓紧时间。",
+        "ja": "急ぎましょう。万が一のことがあるかもしれません。",
+        "ko": "더 위험한 상황을 맞닥뜨리게 될지도 모르겠네요, 빨리 움직이죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e3m3_11",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e3m3_11_001",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "The UWST actually has measures in place to handle various contingencies. All of our resource extraction sites, like Valley IV, are furnished with a set of Arts Unit for issuing special orders.",
+        "zh-TW": "工團對意外情況並非毫無準備，像四號谷地這樣的資源產地，都會配備一套施術單元，用來傳送特殊指令。",
+        "zh-CN": "工团对意外情况并非毫无准备，像四号谷地这样的资源产地，都会配置一套施术单元，用来发送特殊指令。",
+        "ja": "予期せぬ事態に対して、工業団が無策なわけなかろう。四号谷地のように資源がある場所には、特殊な指令を発するアーツユニット一式が支給されとるんじゃ。",
+        "ko": "공단이 이런 예상치 못한 상황에 대해 아무런 대비를 하지 않은 건 아니네. 4번 협곡 같은 자원 생산지에는 모두 특별한 아츠 유닛을 배치해 뒀지. 특수 지령을 내릴 때 사용하기 위해서 말이야."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_002",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "We call this the Utjug Order.",
+        "zh-TW": "我們稱之為「烙鐵指令」。",
+        "zh-CN": "我们称之为“烙铁指令”。",
+        "ja": "わしらは「烙鉄指令」と呼んでおる。",
+        "ko": "우린 그걸 '인두 지령'이라고 부른다네."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_021",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Utjug? Now that's an interesting name.",
+        "zh-TW": "「烙鐵」？好特別的名字。",
+        "zh-CN": "“烙铁”？好特别的名字。",
+        "ja": "「烙鉄」？　なんか……変わった名前だね？",
+        "ko": "'인두'? 엄청 특별한 이름이네요."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_022",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "Just an extreme measure to \"stop the bleeding\"...",
+        "zh-TW": "不過是殘忍的「止血」手段罷了……",
+        "zh-CN": "不过是残忍的“止血”手段罢了……",
+        "ja": "ただのひでえ「止血措置」のことだがな……",
+        "ko": "그냥... 조금은 비인간적인 '지혈' 수단 중 하나일 뿐이지."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_003",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "The Utjug Order is not something to trifle with. Any area that issues the Utjug would be considered \"under destructive military assault\". All UWST military facilities will then begin to deploy military resources to the source of the Utjug signal.",
+        "zh-TW": "「烙鐵指令」的意義重大，無論何時傳送指令，都會被視作遭受毀滅性軍事打擊。工團各個軍事基地會立刻向訊號傳送源頭投放軍事資源。",
+        "zh-CN": "“烙铁指令”的意义重大，无论何时发送指令，都会被视作遭受毁灭性军事打击。工团各个军事基地会立刻向发信源进行军事资源投放。",
+        "ja": "「烙鉄指令」は特別な意味を持っておる。ひとたび発信されれば、その場所は壊滅的な攻撃を受けたものとされ――工業団の各軍事拠点は即座に戦力を投入する。",
+        "ko": "'인두 지령'은 상당히 중요한 의미가 있네. 이 지령이 내려지는 순간, 파괴적인 군사 공격을 받고 있다고 간주하지. 그럼 공단의 각 군사 기지는 그 즉시 지령 발신지로 군사 자원을 투입하게 되고 말이야."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "That sounds awesome! Why didn't we send it out in the beginning?",
+        "zh-TW": "這麼厲害？那為什麼一開始沒打算使用它呢？",
+        "zh-CN": "这么厉害？那为什么一开始没打算使用它呢？",
+        "ja": "でもさ、そんなすごいやつ、なんで最初から使わなかったの？",
+        "ko": "그 정도라고요? 그럼, 왜 처음부터 그걸 사용하지 않았던 건가요?"
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_007",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "Because the strategic measure was not meant for dealing with Landbreakers... Activating it requires more than just a special signal emitter. You'll also need two authorization keycards — each held by one of the highest ranking commanders.",
+        "zh-TW": "這種戰略手段根本不是用來對付裂地者的……除了特殊的發訊器，兩枚權限鑰匙卡也會交由兩名指揮權限最高的成員保管。",
+        "zh-CN": "这种战略手段根本不是用来对付裂地者的……除了特殊的发信器，两枚权限钥匙卡也会交由两名指挥权限最高的成员保管。",
+        "ja": "そもそも、これはランドブレーカーに使うもんじゃねえ……それに通信機とは別に、2枚の権限キーが必要だ。どれも最高ランクの指揮権限を持ってる奴が管理しとる。",
+        "ko": "애초에 이건 랜드브레이커를 상대하기 위한 수단이 아니기 때문이야... 이 지령을 내리기 위해서는 특수한 발신기 말고도, 최고 지휘 권한을 가진 두 사람이 보관하는 두 개의 권한 키 카드가 필요하다네."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_008",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "We've never considered using this, ever since we blew up that giant Aggelos at the Origin Lodespring. Now that we're considering using the Utjug Order ... the only high ranking commander left ... is me.",
+        "zh-TW": "自從礦脈源區的那隻巨型天使被炸碎後，我們從未考慮過使用它。如今，當我們想傳送「烙鐵指令」時……嗯，這裡的指揮官已經只剩下我一人了。",
+        "zh-CN": "自从矿脉源区的那只巨型天使被炸碎后，我们从未考虑过使用它。如今，当我们想发送“烙铁指令”时……嗯，这里的指挥官已经只剩下我一人了。",
+        "ja": "鉱山エリアの巨大アンゲロスを爆破してから、使うことなぞないもんだと思っとった。それに、いざ「烙鉄指令」を出そうとも……ここにいる指揮官は、わし一人じゃ。",
+        "ko": "광맥 구역의 거대 아겔로스가 폭파된 이후로는 한 번도 이 지령을 쓰겠다고 생각해 본 적이 없어. 지금에 와서야 '인두 지령'을 내리려고 보니... 여기에 남은 지휘관은 나 하나뿐이더군."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_011",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "I've sent several crew mates to recover the signal emitter and the other keycard, but none of them returned. We also lost contact with them.",
+        "zh-TW": "我派了一些人去回收發訊器和另一枚權限鑰匙卡，但他們都沒有回來，也失去了聯絡。",
+        "zh-CN": "我派了一些人去回收发信器和另一枚权限钥匙卡，但他们都没有回来，也失去了联络。",
+        "ja": "通信機ともう1枚の権限キーを回収せねばと人を出したが、誰一人戻ってこん。連絡も途絶えておる。",
+        "ko": "발신기와 나머지 하나의 권한 키 카드를 찾아오기 위해 사람을 보냈지만, 돌아온 사람은 아무도 없었네. 연락조차 끊겨버렸지."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_012",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "They might have recovered the items, but maybe they're trapped outside, or could no longer make it back. I hope you can help us find our people, no matter what happened to them.",
+        "zh-TW": "他們可能找到了，只是還沒回來，又或者已經回不來了。無論如何，我想拜託你們找到他們。",
+        "zh-CN": "他们可能找到了，只是还没回来，又或者已经回不来了。不论如何，我想拜托你们找到他们。",
+        "ja": "見つけて戻る途中か、そもそも戻ることが叶わんのか……何にせよ、仲間を探してもらいたいんじゃ。",
+        "ko": "어쩌면 물건을 찾아서 돌아오는 중이거나, 이제는 영영 돌아올 수 없게 된 걸지도 모르겠군. 진실이 어떻든, 자네들이 이들을 찾아줬으면 하네."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "......",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e3m3_11_1_001",
+         "text": {
+          "en": "I will return here with the thing and your people.",
+          "zh-TW": "我會把東西和他們一起帶回來的。",
+          "zh-CN": "我会把东西和他们一起带回来的。",
+          "ja": "物も人も、連れて帰るよ。",
+          "ko": "물건도, 사람들도 모두 데려올게요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e3m3_11_014",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "Great! I knew you would agree to my request!",
+        "zh-TW": "我就知道您會答應我的請求！",
+        "zh-CN": "我就知道您会答应我的请求！",
+        "ja": "……お前なら、そう言ってくれると信じとったよ。",
+        "ko": "관리자, 자네라면 그렇게 말할 줄 알았어!"
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_015",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "One more thing. The power plant steam pipes have been damaged. The leaking steam might have blocked many passages.",
+        "zh-TW": "發電站裡的傳輸管道受到了不同程度的破壞，蒸汽噴湧而出，阻斷了很多路。",
+        "zh-CN": "发电站里的传输管道受到了不同程度的破坏，蒸汽喷涌而出，阻断了很多通路。",
+        "ja": "しかし今……壊された輸送パイプから蒸気が吹き出して、通路が塞がれておる。",
+        "ko": "지금 발전소 내부는 손상된 파이프에서 뿜어져 나오는 증기 때문에 대부분의 통로를 사용할 수 없는 상태라네."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_017",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "The transport belt for the material feed has also been blocked by steam... These monitoring screens show the potential locations of my crew.",
+        "zh-TW": "進料用的傳送帶也被蒸汽阻隔了……監視器上是他們可能會在的位置。",
+        "zh-CN": "入料用的传送带也被蒸汽阻隔了……监控器上是他们可能会在的位置。",
+        "ja": "素材を運ぶベルトコンベアも蒸気で使えん。今モニターに映っておるのが、あいつらがいそうな場所だが……",
+        "ko": "재료 공급에 사용되는 컨베이어 벨트도 증기 때문에 사용할 수 없는 상태야... 감시 카메라에 보이는 장소들 정도가 사람이 있을 만한 곳의 전부라네."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_019",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That fuel tank might help us avoid the steam...",
+        "zh-TW": "那些燃料箱或許能幫我們躲過蒸汽……",
+        "zh-CN": "那些燃料箱或许能帮我们躲过蒸汽……",
+        "ja": "あの燃料箱を使えば、蒸気を避けて進めるかもしれない……",
+        "ko": "저 연료 상자들을 이용하면 증기를 피할 수 있을지도 몰라요..."
+       }
+      },
+      {
+       "key": "dlg_e3m3_11_020",
+       "speaker": {
+        "en": "Crowe",
+        "zh-TW": "克勞",
+        "zh-CN": "克劳",
+        "ja": "クロウ",
+        "ko": "크로"
+       },
+       "text": {
+        "en": "I may have to stay to check on the Prototype. It will need to perform a crucial function later on.",
+        "zh-TW": "我需要留下來檢查原型機的狀況，等一下它會派上大用場。",
+        "zh-CN": "我需要留下来检查原型机的情况，等会儿它会派上大用场。",
+        "ja": "わしはここに残る。試作モデルの状態を見ておかねばならん……この後の、大役のためにもな。",
+        "ko": "그럼 난 여기서 프로토타입의 상태를 점검해 보겠네. 이게 곧 큰일을 맡게 될 테니까 말이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m3_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m3_1_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Screw this... If I'm going down, I gotta take a few of them down with me!",
+        "zh-TW": "媽的……就算是死，我也要多帶上幾個墊背的！",
+        "zh-CN": "妈的……就算是死，我也得多带上几个垫背的！",
+        "ja": "クソが……死ぬときはお前らを道連れにしてやるからな！",
+        "ko": "젠장... 죽을 땐 죽더라도, 너희들은 내가 끌고 가주마!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e3m3_1d8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m3_1d8_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This is the place that Dean talked about. Clavell might be trapped nearby.",
+        "zh-TW": "鄧恩說的地點就是這，那位克萊維爾很可能還被困在附近。",
+        "zh-CN": "邓恩说的地点就是这儿，那位克莱维尔很可能还被困在附近。",
+        "ja": "ダンさんが言っていた場所はここですね。クレヴィルさんも近くにいるかもしれません。",
+        "ko": "딘 씨가 말씀하셨던 장소가 바로 여기야. 이 근처에 클레빌 씨가 있을 가능성이 높아."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e3m3_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m3_8_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The door is locked ... from the inside.",
+        "zh-TW": "門被鎖住了……從內部上的鎖。",
+        "zh-CN": "门被锁住了……从内部上的锁。",
+        "ja": "ロックがかかっている……それも、内側から。",
+        "ko": "문이 잠겨 있어... 안쪽에서 잠근 것 같아."
+       }
+      },
+      {
+       "key": "radio_e3m3_8_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Could it be the UWST crew mate we're looking for?",
+        "zh-TW": "會是我們要找的那位工團成員嗎？",
+        "zh-CN": "会是我们要找的那位工团成员吗？",
+        "ja": "あたしたちが探してる工業団の人がやったのかな。",
+        "ko": "우리가 찾는 그 공단 직원이 잠근 걸까?"
+       }
+      },
+      {
+       "key": "radio_e3m3_8_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It's possible. Check the surroundings. Perhaps there's another way in.",
+        "zh-TW": "有可能。觀察一下四周，看看有沒有別的方法能進去。",
+        "zh-CN": "有可能。观察下四周，看看有没有别的方法能进去。",
+        "ja": "可能性はある……中に入る方法がないか、少し調べてみましょう。",
+        "ko": "아마도. 일단 주변을 살펴보자, 들어갈 수 있는 다른 길이 있을지도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m3_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m3_4_014",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We've got rid of the LB in the lab.",
+        "zh-TW": "實驗室裡的裂地者已經被我們清理掉了。",
+        "zh-CN": "实验室里的裂地者已经被我们清理掉了。",
+        "ja": "実験室のランドブレーカー、やっつけといたよ！",
+        "ko": "실험실 안에 있던 랜드브레이커는 저희가 모두 처리했어요."
+       }
+      },
+      {
+       "key": "radio_e3m3_4_015",
+       "speaker": {
+        "en": "Clavell",
+        "zh-TW": "克萊維爾",
+        "zh-CN": "克莱维尔",
+        "ja": "クレヴィル",
+        "ko": "클레빌"
+       },
+       "text": {
+        "en": "Great... Site Director Daniels isn't here. I was really worried. Anyway, thank you. I'll just head back to the control room.",
+        "zh-TW": "太好了……丹尼爾斯站長不在這裡，我很擔心他。等一下我會自己回控制室。",
+        "zh-CN": "太好了……丹尼尔斯站长不在这里，我很担心他。等一下我会自己回操作间。",
+        "ja": "よかったです……！　僕は、ダニエルズ主任のことが気がかりで……作業場には後で自分で戻ります。",
+        "ko": "휴, 정말 다행이에요... 근데 다니엘스 소장님은 어디에 계신 건지, 너무 걱정되네요. 전 이따가 알아서 제어실로 돌아갈게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m3_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m3_7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Is this what we're looking for? I was expecting a device of such importance to look more ... distinctive.",
+        "zh-TW": "是這個嗎？我還以為這麼重要的裝置會製作得更特殊一點。",
+        "zh-CN": "是这个吗？我还以为这么重要的装置会制作得更特殊一点。",
+        "ja": "あ、これかな。なんか……もっと「大事」って感じの見た目なのかと思ってたよ。",
+        "ko": "설마... 이건가? 그렇게 중요한 장치라면 좀 더 특수하게 제작됐을 거라 생각했는데."
+       }
+      },
+      {
+       "key": "radio_e3m3_7_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "In certain scenarios, a conspicuously \"important\" appearance might be a design failure.",
+        "zh-TW": "某些情況下，重要的裝置能被一眼看出「重要」，其實是一種失敗的設計。",
+        "zh-CN": "某些情况下，重要的装置能被一眼看出“重要”，其实是一种失败的设计。",
+        "ja": "重要な装置が一目でわかってしまったら、その設計は失敗だと思うけれど……",
+        "ko": "어떤 경우에는 중요한 장치가 '중요'하게 보이지 않는 게 옳은 설계이기도 하거든."
+       }
+      },
+      {
+       "key": "radio_e3m3_7_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We should head back quickly. Mr. Crowe is still waiting for us.",
+        "zh-TW": "我們快回去吧，克勞先生還在等著我們。",
+        "zh-CN": "我们快回去吧，克劳先生还在等着我们。",
+        "ja": "とにかく、早く戻りましょう。クロウさんが待っているから。",
+        "ko": "얼른 돌아가자, 크로 씨가 우릴 기다리고 있을 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m3_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m3_9_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, we must retrieve the signal emitter first. Let's take a look around.",
+        "zh-TW": "管理員，我們需要把發訊器帶回去，再找找看吧。",
+        "zh-CN": "管理员，我们需要把发信器带回去，再找找看吧。",
+        "ja": "管理人、通信機がまだ見つかっていません。もう少し探してみましょう。",
+        "ko": "관리자, 우린 발신기를 찾아야 해. 다시 한번 찾아보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m3_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m3_10_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Why won't this transport belt move? We won't be able to avoid the steam like this.",
+        "zh-TW": "這傳送帶怎麼不動？這樣可沒辦法幫我們躲過蒸汽。",
+        "zh-CN": "这传送带怎么不动？这样可没法帮我们躲过蒸汽。",
+        "ja": "ベルトコンベア、動いてないね。これで、蒸気避けて進みたいけど……",
+        "ko": "저 컨베이어 벨트는 왜 안 움직이는 거지? 이 상태라면 증기를 피할 수가 없는데..."
+       }
+      },
+      {
+       "key": "radio_e3m3_10_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "There must be a switch nearby... Let's look for it.",
+        "zh-TW": "附近一定有開關，我們找找看吧。",
+        "zh-CN": "附近肯定有开关，我们找找看吧。",
+        "ja": "うーん……近くにスイッチあるんじゃないかなあ。探してみようよ。",
+        "ko": "근처에 스위치가 있을 거야, 한 번 찾아보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e3m3_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e3m3_11_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Great. The transport belt is moving!",
+        "zh-TW": "好了，傳送帶動起來了！",
+        "zh-CN": "好了，传送带动起来了！",
+        "ja": "よーっし！　動いた！",
+        "ko": "됐다, 컨베이어 벨트가 움직이기 시작했어!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e3m3_5",
+  "dlg_e3m3_8"
+ ],
+ "notPlayed": [
+  "dlg_e3m3_9",
+  "dlg_e3m3_12",
+  "dlg_e3m3_13",
+  "dlg_e3m3_14",
+  "dlg_e3m3_15",
+  "dlg_e3m3_16",
+  "dlg_e3m3_17",
+  "dlg_e3m3_18"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e3m3.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e3m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

@@ -1,0 +1,838 @@
+{
+ "id": "e11m8",
+ "name": {
+  "en": "Stubbornly Lingers the Setting Sun",
+  "zh-TW": "餘暉未卻",
+  "zh-CN": "余晖未却",
+  "ja": "薄明、なお消えず",
+  "ko": "지지 않는 노을"
+ },
+ "description": {
+  "en": "After leaving the Wuling Very Large Rift, everyone waits at the Sentry Base next to the Celestial Column for the Endmin team to return.",
+  "zh-TW": "離開武陵甚大裂隙，眾人在天柱旁的前哨站等待管理員一行人的歸來。",
+  "zh-CN": "离开武陵甚大裂隙，众人在天柱旁的前哨站等待管理员一行人的归来。",
+  "ja": "武陵の巨大な裂け目を離れた。天柱のそばにある前進拠点で帰りを待ってくれていた皆に状況を説明しよう。",
+  "ko": "무릉 대균열을 떠난 사람들이 천주 옆 전초기지에서 관리자 일행이 돌아오기를 기다린다."
+ },
+ "parts": [
+  "e11m8"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 11,
+  "num": {
+   "en": "Process VII",
+   "zh-TW": "進度VII",
+   "zh-CN": "进程VII",
+   "ja": "プロセスⅦ",
+   "ko": "프로세스 VII"
+  },
+  "name": {
+   "en": "Ruins in the Miasma",
+   "zh-TW": "墟煙",
+   "zh-CN": "墟烟",
+   "ja": "墟の煙",
+   "ko": "폐허의 연기"
+  }
+ },
+ "prev": {
+  "id": "e11m7",
+  "name": {
+   "en": "\"Homecoming\"",
+   "zh-TW": "「歸途」",
+   "zh-CN": "“归途”",
+   "ja": "「帰路」",
+   "ko": "'귀로'"
+  }
+ },
+ "next": {
+  "id": "e12m1",
+  "name": {
+   "en": "Enter the Painted World",
+   "zh-TW": "入丹青",
+   "zh-CN": "入丹青",
+   "ja": "丹青に入る",
+   "ko": "단청 속으로 스며들리라"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e11m8_q#0"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the Sentry Base next to the Celestial Column",
+     "zh-TW": "回到天柱旁的前哨站",
+     "zh-CN": "回到天柱旁的前哨站",
+     "ja": "天柱のそばにある前進拠点に戻る",
+     "ko": "천주 옆에 있는 전초기지로 돌아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m8_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica",
+     "zh-TW": "與佩麗卡交談",
+     "zh-CN": "与佩丽卡交谈",
+     "ja": "ペリカと話す",
+     "ko": "펠리카와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m8_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Zhuang Fangyi",
+     "zh-TW": "與莊方宜交談",
+     "zh-CN": "与庄方宜交谈",
+     "ja": "ゾアン・ファンイと話す",
+     "ko": "장방이와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e11m8_4",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e11m8_4_001",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "I wonder how Tianshi Zhuang is doing...",
+          "zh-TW": "不知道莊天師那邊情況如何……",
+          "zh-CN": "不知道庄天师那边情况如何……",
+          "ja": "ゾアン天師のところは、どうなっているだろう……",
+          "ko": "장 천사님 쪽 상황은 괜찮을까..."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e11m8_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Tanjian Hall and find Arcane and Chen",
+     "zh-TW": "前往談劍堂，尋找訣和陳千語",
+     "zh-CN": "前往谈剑堂，寻找诀和陈千语",
+     "ja": "談剣堂に行ってオクギとチェン・センユーを探す",
+     "ko": "담검당으로 이동하여 진천우와 결을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e11m8_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Return to Dijiang and talk to M3",
+     "zh-TW": "返回帝江號，與M3交談",
+     "zh-CN": "返回帝江号，与M3交谈",
+     "ja": "帝江号に戻ってM3と話す",
+     "ko": "제강호로 돌아가서 M3와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e11m8_6",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e11m8_6_001",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Time to return to Dijiang. \"Exiles\" and the Foundation... M3 definitely knows something.",
+          "zh-TW": "該回帝江號了。「被放逐者」、基石……M3一定知道一些什麼。",
+          "zh-CN": "该回帝江号了。“被放逐者”，基石……M3一定知道一些什么。",
+          "ja": "「追放された者」に「礎石」……M3なら何か知っているかもしれない。帝江号に戻ろう。",
+          "ko": "제강호로 돌아가야겠어. '추방자', 파운데이션... M3라면 뭔가 알고 있을 거야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e11m8_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Lifeng",
+     "zh-TW": "與黎風交談",
+     "zh-CN": "与黎风交谈",
+     "ja": "リーフォンと話す",
+     "ko": "여풍과 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e11m8_6",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e11m8_6_001",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "Endmin, I heard all about it, how you plugged the Very Large Rift!",
+          "zh-TW": "管理員，我都聽說了，你們封住甚大裂隙的過程！",
+          "zh-CN": "管理员，我都听说了，你们封住甚大裂隙的过程！",
+          "ja": "管理人！　僕、聞きました。裂け目を封じたときのこと……！",
+          "ko": "관리자님! 대균열을 닫으셨던 일, 다 전해 들었어요!"
+         }
+        },
+        {
+         "key": "dlg_e11m8_6_002",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "Oh, I really wish I were on your team... But...",
+          "zh-TW": "真希望我也能參與其中……不過……",
+          "zh-CN": "真希望我也能参与其中……不过……",
+          "ja": "僕も一緒に行きたかったです。でも……",
+          "ko": "저도 같이 있었으면 좋았을 텐데... 아쉽네요..."
+         }
+        },
+        {
+         "key": "dlg_e11m8_6_003",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "The Tianshi here needed my help too. It doesn't matter what my job is. I'll always do my best.",
+          "zh-TW": "這裡的天師們也需要我的幫助。無論是什麼樣的工作，我都想做到最好。",
+          "zh-CN": "这里的天师们也需要我的帮助。无论是什么样的工作，我都想做到最好。",
+          "ja": "今は、天師の皆さんが助けを求めていますから。どんな仕事でも、一生懸命頑張ります！",
+          "ko": "그래도 여기서 천사분들을 돕는 것도 제 일이니까요. 어떤 일을 받든, 제가 할 수 있는 최선을 다하고 싶어요."
+         }
+        },
+        {
+         "key": "dlg_e11m8_6_004",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "No matter what, we finally came home!",
+          "zh-TW": "無論如何，我們都回來了！",
+          "zh-CN": "无论如何，我们都回来了！",
+          "ja": "とにかく……僕たち、帰ってこれたんですよね！",
+          "ko": "아무튼, 모두 무사히 돌아오셔서 정말 다행이에요!"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e11m8_6_1_001",
+           "text": {
+            "en": "Your hard work is just as indispensable.",
+            "zh-TW": "你們的努力也是不可或缺的。",
+            "zh-CN": "你们的努力也是不可或缺的。",
+            "ja": "君たちが頑張ってくれたからだ。",
+            "ko": "여러분이 안 계셨다면 여기까지 올 수 없었을 거예요."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e11m8_6_1_002",
+           "text": {
+            "en": "Indeed. We've done it.",
+            "zh-TW": "是啊，我們做到了。",
+            "zh-CN": "是啊，我们做到了。",
+            "ja": "うん、皆で勝ち取ったんだ。",
+            "ko": "맞아요, 저희가 해냈죠!"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e11m8_6_005",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "Yeah... I saw a few stern and stiff-necked grown-ups crying. The sight made our victory feel authentic...",
+          "zh-TW": "嗯……看著那些平常嚴厲的長輩痛哭流涕，我才開始對勝利有一些真實感……",
+          "zh-CN": "嗯……看着那些平日里严厉的长辈痛哭流涕，我才开始对胜利有一些实感……",
+          "ja": "はい……僕、先輩たちが泣いているのを見て……ようやく「勝ったんだ」って思いました。",
+          "ko": "평소에는 전혀 흐트러진 모습을 보여주지 않던 어른들까지 통곡하시는 걸 보니까, 그제야 실감이 나더라고요."
+         }
+        },
+        {
+         "key": "dlg_e11m8_6_008",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "I'll look for Mom and Dad's belongings and preserve their memories. Then I'll move forward into a better tomorrow, just like everyone else here.",
+          "zh-TW": "我會去尋找爸爸媽媽的遺物，好好保存起來，然後像今天的每一位前輩一樣，走向明天。",
+          "zh-CN": "我会去寻找爸爸妈妈的遗物，好好保存起来，然后像今天的每一位前辈一样，走向明天。",
+          "ja": "僕は、両親が遺したものを探します。それを胸に……先輩たちみたいに、明日に向かっていきます。",
+          "ko": "전 꼭 부모님의 유품을 찾아낼 거예요! 그리고 다른 선배님들처럼 내일을 향해 나아가는 거죠."
+         }
+        },
+        {
+         "key": "dlg_e11m8_6_009",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "I'll find a place in the Wuling of the Future, Endmin!",
+          "zh-TW": "我會在未來的武陵中找到自己的位置的，管理員！",
+          "zh-CN": "我会在未来的武陵中找到自己的位置的，管理员！",
+          "ja": "管理人。僕、必ず……未来の武陵に、自分の居場所を見つけます！",
+          "ko": "앞으로의 무릉에서 제 자리를 꼭 찾아내고 싶어요."
+         }
+        },
+        {
+         "key": "dlg_e11m8_6_007",
+         "speaker": {
+          "en": "Lifeng",
+          "zh-TW": "黎風",
+          "zh-CN": "黎风",
+          "ja": "リーフォン",
+          "ko": "여풍"
+         },
+         "text": {
+          "en": "When that day comes, I'll have plenty to learn from you!",
+          "zh-TW": "到時候，還請多多指教！",
+          "zh-CN": "到时候，还请多多指教！",
+          "ja": "そのときは、ご指導よろしくお願いします！",
+          "ko": "그때가 오면... 잘 부탁드릴게요!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e11m8_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Da Pan",
+     "zh-TW": "與大潘交談",
+     "zh-CN": "与大潘交谈",
+     "ja": "ダパンと話す",
+     "ko": "판과 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e11m8_7",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e11m8_7_001",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "Just a nudge in that direction. Right there! Oh, hi, Endmin.",
+          "zh-TW": "設備往那邊挪挪，對，就那裡！欸？管理員。",
+          "zh-CN": "设备往那边挪挪，对，就那里！欸？管理员。",
+          "ja": "それはそっちだ！　おう、バッチリだぜ！……なんでェ、管理人じゃねェか。",
+          "ko": "설비는 저쪽으로 옮겨주게. 그래, 거기! 음? 관리자?"
+         }
+        },
+        {
+         "key": "dlg_e11m8_7_002",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "Hmm? Why look at me like that? Well, yes. This old panda's eyes teared up a little. It's only natural.",
+          "zh-TW": "嗯？幹嘛這麼看著我？哦……嘿嘿，剛才是掉了點眼淚，人之常情嘛。",
+          "zh-CN": "嗯？干嘛这么看着我？哦……嘿嘿，刚才是掉了点眼泪，人之常情嘛。",
+          "ja": "おうおう、そんな顔してよう……ちっと目から水がなァ。人情ってやつかねェ……",
+          "ko": "음? 왜 그렇게 빤히 쳐다보나? 아... 하하, 아까 눈물 찔끔 흘린 것 때문에 그러나? 살다 보면 그럴 수도 있지, 뭐."
+         }
+        },
+        {
+         "key": "dlg_e11m8_7_003",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "The Zone might look like a mess, but come on, give it a few years and it will come back to life! I should make my move early.",
+          "zh-TW": "別看禁區現在這副樣子，用不了幾年，總會好起來的！這不得趁現在就搶占先機。",
+          "zh-CN": "别看禁区现在这副样子，用不了几年，总会好起来的！这不得趁现在就抢占先机。",
+          "ja": "今はこんなんでも……数年もすりゃあ、ここは必ず元気になる。ならよ、先手を打っとかねェとな！",
+          "ko": "금지 구역이 지금은 이렇지만, 금방 좋아질 걸세! 이럴 때일수록 남들보다 먼저 움직여서 기회를 잡아야지!"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e11m8_7_1_001",
+           "text": {
+            "en": "Already speculating and stonking?",
+            "zh-TW": "你怎麼已經開始盤算了？",
+            "zh-CN": "你怎么还盘算上了？",
+            "ja": "もう、そんなことまで……",
+            "ko": "벌써 계획이 다 있으시군요?"
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e11m8_7_1_002",
+           "text": {
+            "en": "Expanding your LA-ME-DA hotpot empire?",
+            "zh-TW": "「辣麼大」要擴大商業版圖了？",
+            "zh-CN": "“辣么大”要扩大商业版图了？",
+            "ja": "「辣么大（ラーマーダ）」の事業拡大を狙っているんだね。",
+            "ko": "'라머따'를 확장하시려고요?"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e11m8_7_004",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "Of course! I gotta get a hotpot branch started. Someone should pick up my special skills!",
+          "zh-TW": "那可不，我那火鍋店得在這開一家分店吧？手藝也得傳下去啊！",
+          "zh-CN": "那可不，我那火锅店得在这儿开一家分店吧？手艺也得传下去啊！",
+          "ja": "おうよ！　そろそろ火鍋屋も支店を出す頃合いだったしよう。技術だって伝えて行かなきゃなんねェ。",
+          "ko": "당연하지. 여기다가 분점을 하나 내면 딱 좋지 않겠어? 내 손맛을 널리 퍼트릴 수 있을 거라고!"
+         }
+        },
+        {
+         "key": "dlg_e11m8_7_010",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "I'm also thinking about a brewery. Gotta make my own osmanthus kohl.",
+          "zh-TW": "我打算再弄個酒鋪，研究研究那桂花釀。",
+          "zh-CN": "我打算再支个酒铺，研究研究那桂花酿。",
+          "ja": "……酒場も出そうと思ってんだ。キンモクセイ酒でも、研究してやるかァ……",
+          "ko": "술집도 하나 차려볼 생각이야. 계화주를 한번 제대로 연구해 보고 싶거든."
+         }
+        },
+        {
+         "key": "dlg_e11m8_7_005",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "I should probably hire storytellers for my establishment! Oh yeah, they can spin a tale about ... The Lord of the Rift: Return of the Endmin!",
+          "zh-TW": "我還得僱幾個先生，在店裡加段評書，對！就講這管理員……什麼來著？生擒那裂隙王！",
+          "zh-CN": "我还得雇几个先生，在店里加段评书，对！就讲这管理员……什么来着？生擒那裂隙王！",
+          "ja": "あとは、講談師もだ。管理人が、なんだったかねェ……あれよ、裂け目の王を、生け捕りにしたってやつよ！",
+          "ko": "그리고, 이야기꾼도 좀 고용해야지! 그래, 관리자의 무용담을 풀면 딱 좋겠군! 어디 보자, '관리자가 균열의 왕을 생포한 이야기', 어떤가?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e11m8_7_2_001",
+           "text": {
+            "en": "Return of the Endmin?",
+            "zh-TW": "生擒？",
+            "zh-CN": "生擒？",
+            "ja": "生け捕り？",
+            "ko": "생포?"
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e11m8_7_2_002",
+           "text": {
+            "en": "The Lord of the Rift?",
+            "zh-TW": "裂隙王？",
+            "zh-CN": "裂隙王？",
+            "ja": "裂け目の王？",
+            "ko": "균열의 왕?"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e11m8_7_006",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "Adjusted for more excitement!",
+          "zh-TW": "適當改編！",
+          "zh-CN": "适当改编！",
+          "ja": "ちっと、味付けしただけでェ！",
+          "ko": "적당히 각색하는 거지!"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e11m8_7_3_001",
+           "text": {
+            "en": "You really have a mind for business.",
+            "zh-TW": "你想得還真周到。",
+            "zh-CN": "你想得还挺周到。",
+            "ja": "そんなことまで……",
+            "ko": "계획이 상당하신데요?"
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e11m8_7_3_002",
+           "text": {
+            "en": "Well, I'm glad to see you so happy about this.",
+            "zh-TW": "看你這麼有精神，我就放心多了。",
+            "zh-CN": "看你这么有精神，我就放心多了。",
+            "ja": "元気そうで、安心した。",
+            "ko": "기운이 넘치시는 걸 보니 마음이 놓이네요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e11m8_7_007",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "Haiz. What else could I do? I left the place as a Tianshi. But Da Pan has returned ... as a CHEF!",
+          "zh-TW": "那還能怎麼樣呢？離開這裡的時候，我是天師，回來的時候，我是……廚子！",
+          "zh-CN": "嗐，那还能怎么样呢？离开这里的时候，我是天师，回来的时候，我是……厨子！",
+          "ja": "仕方ねェだろ？　オレぁここを出たときは天師だったのによう、今は……しがない料理人だ。",
+          "ko": "뭐 별수 있겠나, 떠날 땐 천사였지만 돌아올 땐 요리사였듯이, 세상일이란 게 알 수가 없거든."
+         }
+        },
+        {
+         "key": "dlg_e11m8_7_008",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "If I'm doing this, I gotta do it well. The Wok-Hey is super important! With wok magic, the rebuilding of Wuling... NO! It's the EXPANSION of Wuling!",
+          "zh-TW": "在其位謀其事嘛，煙火氣可是很重要的！有了煙火氣，武陵就算回到……不對，現在更大了！",
+          "zh-CN": "在其位谋其事嘛，烟火气可是很重要的！有了烟火气，武陵就算回到……不对，现在更大了！",
+          "ja": "今の仕事を全うしねェとな……かまどに火がつきゃあ、武陵だって元通り……いや、それ以上だ！",
+          "ko": "내가 할 수 있는 일에 최선을 다할 뿐이네! 사람 사는 냄새가 나야 무릉도 예전처럼... 아니, 예전보다 훨씬 더 시끌벅적해지지 않겠나?"
+         }
+        },
+        {
+         "key": "dlg_e11m8_7_011",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "Haha, yes. Wuling will be getting two city districts. This will change the entire game. There'll be tourists everywhere...",
+          "zh-TW": "……嗯？這麼說，武陵有兩個城區了？這可不得了，到時候肯定全是遊客……",
+          "zh-CN": "……嗯？这么说，武陵有两个城区了？这可不得了，到时候肯定全是游客……",
+          "ja": "……ってことはだ。武陵にも街が2つできるってことかァ……？　こりゃあ大変だ！　観光客で溢れかえっちまうぜ……",
+          "ko": "...음? 그러고 보니, 무릉에 도시가 두 개나 생겼군. 나중에 관광객들로 붐빌 모습이 정말 기대되는걸."
+         }
+        },
+        {
+         "key": "dlg_e11m8_7_009",
+         "speaker": {
+          "en": "Da Pan",
+          "zh-TW": "大潘",
+          "zh-CN": "大潘",
+          "ja": "ダパン",
+          "ko": "판"
+         },
+         "text": {
+          "en": "Just do your thing, Endmin! I got some important biz to handle!",
+          "zh-TW": "您先忙，我也得忙去囉！",
+          "zh-CN": "您先忙，我也得忙活去咯！",
+          "ja": "おっと、引き止めて悪かったな。オレは仕事に戻るぜ。",
+          "ko": "그럼, 나중에 또 얘기하자고. 나도 이제 일을 보러 가야 해서 말이야!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e11m8_4",
+     "kind": "dialog",
+     "cutscenes": 1,
+     "lines": [
+      {
+       "key": "dlg_e11m8_4_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Endmin? Ah... I am informing everyone in Wuling about our latest situation at the Exclusion Zone.",
+        "zh-TW": "管理員？嗯……我在向武陵全體通報禁區的情況。",
+        "zh-CN": "管理员？嗯……我在向武陵全体通报禁区的情况。",
+        "ja": "管理人。ちょうど今、武陵全体に向け封鎖区域の状況を報告しておりました。",
+        "ko": "관리자님? 음... 전 무릉 전체에 금지 구역의 상황을 알리고 있던 중이었어요."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e11m8_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m8_2_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Li is probably at Tanjian Hall... That place holds many regrets for her...",
+        "zh-TW": "談劍堂……李織煙在那裡還有不少遺憾……",
+        "zh-CN": "谈剑堂……李织烟在那里还有不少遗憾……",
+        "ja": "談剣堂か……リ・チーエンは、やっぱりあの場所に心残りがあるんだ……",
+        "ko": "담검당이라면... 지연 씨한테는 아픈 기억이 남은 곳일 텐데..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m8_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m8_1_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Perlica seems to have something on her mind...",
+        "zh-TW": "佩麗卡剛才，像是有什麼心事……",
+        "zh-CN": "佩丽卡刚才，像是有什么心事……",
+        "ja": "さっき、ペリカは何か考えているみたいだった……",
+        "ko": "펠리카... 뭔가 신경 쓰이는 게 있는 것 같았어..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e11m8_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e11m8_3_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "There they are...",
+        "zh-TW": "她們這是在……",
+        "zh-CN": "她们这是在……",
+        "ja": "2人は何を……",
+        "ko": "저 둘은 뭘 하고 있는 거지..."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e11m8_1",
+  "dlg_e11m8_3",
+  "dlg_e11m8_9",
+  "dlg_e11m8_10",
+  "dlg_e11m8_15",
+  "dlg_e11m8_16"
+ ],
+ "notPlayed": [
+  "dlg_e11m8_11",
+  "dlg_e11m8_12",
+  "dlg_e11m8_997",
+  "dlg_e11m8_998",
+  "dlg_e11m8_999"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e11m8.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e11m8"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

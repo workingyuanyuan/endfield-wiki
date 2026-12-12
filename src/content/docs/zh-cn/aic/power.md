@@ -51,9 +51,9 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/5200
   - title: 「丹青渡」版本更新说明
     url: https://endfield.gryphline.com/en-us/news/9560
-  - title: "燃料表 FactoryFuelItemTable（游戏数据 1.7）：高容量武陵电池"
+  - title: "燃料表 FactoryFuelItemTable（游戏数据 1.7）：高容武陵电池"
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFuelItemTable.json
-  - title: "配方表 FactoryMachineCraftTable（游戏数据 1.7）：高容量武陵电池"
+  - title: "配方表 FactoryMachineCraftTable（游戏数据 1.7）：高容武陵电池"
     url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryMachineCraftTable.json
 ---
 
@@ -107,11 +107,11 @@ sources:
 | 高容谷地电池 | 40 秒 | 1100 | 90 |
 | 低容武陵电池 | 40 秒 | 1600 | 90 |
 | 中容武陵电池 | 40 秒 | 3200 | 90 |
-| 高容量武陵电池 | 40 秒 | 6400 | 90 |
+| 高容武陵电池 | 40 秒 | 6400 | 90 |
 
 ## 电池配方
 
-六种电池都在封装机（用电 20）制造，每个配方 10 秒产出 1 个电池。高容量武陵电池随游戏数据 1.7 加入。
+六种电池都在封装机（用电 20）制造，每个配方 10 秒产出 1 个电池。高容武陵电池随游戏数据 1.7 加入。
 
 | 电池 | 原料 | 时间 | 产出 |
 | --- | --- | --- | --- |
@@ -120,7 +120,7 @@ sources:
 | 高容谷地电池 | 钢制零件 ×10、致密源石粉末 ×15 | 10 秒 | 1 |
 | 低容武陵电池 | 息壤 ×5、致密源石粉末 ×15 | 10 秒 | 1 |
 | 中容武陵电池 | 壤晶 ×5、致密源石粉末 ×20 | 10 秒 | 1 |
-| 高容量武陵电池 | 衡息壤 ×5、致密源石粉末 ×20 | 10 秒 | 1 |
+| 高容武陵电池 | 衡息壤 ×5、致密源石粉末 ×20 | 10 秒 | 1 |
 
 ### 武陵电池的原料
 

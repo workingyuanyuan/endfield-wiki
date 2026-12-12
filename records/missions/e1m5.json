@@ -1,0 +1,2406 @@
+{
+ "id": "e1m5",
+ "name": {
+  "en": "Secure Sanctuary",
+  "zh-TW": "庇護之所",
+  "zh-CN": "庇护之所",
+  "ja": "守る場所",
+  "ko": "보호의 장소"
+ },
+ "description": {
+  "en": "To save the workers caught in the attack, you must enter the Valley Fort. Head to the Valley Pass and find a way to push deeper.",
+  "zh-TW": "為了解救遇襲的工人們，必須進入谷地要塞。前往谷地通道，尋找深入推進的方法。",
+  "zh-CN": "为了解救遇袭的工人们，必须进入谷地要塞。前往谷地通道，寻找深入推进的方法。",
+  "ja": "襲撃された作業員たちを救出するためには、谷地要塞に入る必要がある。谷地通路に向かい、奥へ進む手段を探そう。",
+  "ko": "습격당한 작업자들을 구하기 위해서는 협곡 요새에 들어가야 한다. 협곡길로 이동하여 협곡 요새에 깊이 진입할 방법을 찾아야 한다."
+ },
+ "parts": [
+  "e1m5"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 1,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "The Broken Lands",
+   "zh-TW": "碎裂大地",
+   "zh-CN": "碎裂大地",
+   "ja": "砕かれし大地",
+   "ko": "파괴된 대지"
+  }
+ },
+ "prev": {
+  "id": "e1m4",
+  "name": {
+   "en": "Westward into the Vale",
+   "zh-TW": "西行入谷",
+   "zh-CN": "西行入谷",
+   "ja": "西の谷地へ",
+   "ko": "협곡 진입"
+  }
+ },
+ "next": {
+  "id": "e1m6",
+  "name": {
+   "en": "Building an Outpost",
+   "zh-TW": "建立據點",
+   "zh-CN": "建立据点",
+   "ja": "拠点建設",
+   "ko": "거점 건설"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e1m5_q#1",
+    "e1m5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Valley Pass",
+     "zh-TW": "進入谷地通道",
+     "zh-CN": "进入谷地通道",
+     "ja": "谷地通路に入る",
+     "ko": "협곡길로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Look around for another path",
+     "zh-TW": "觀察四周，尋找其他路徑",
+     "zh-CN": "观察四周，寻找其他路径",
+     "ja": "周囲を調べて他の道を探す",
+     "ko": "주위를 관찰하여 다른 경로를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m5_q#4",
+    "e1m5_q#4d5"
+   ],
+   "objectives": [
+    {
+     "en": "Progress down the trail",
+     "zh-TW": "沿著小路前進",
+     "zh-CN": "沿着小路前进",
+     "ja": "小道に沿って進む",
+     "ko": "작은 길을 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m5_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續深入",
+     "zh-CN": "继续深入",
+     "ja": "先に進む",
+     "ko": "계속 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m5_q#6",
+    "e1m5_q#6d5"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers",
+     "zh-TW": "擊敗裂地者",
+     "zh-CN": "击败裂地者",
+     "ja": "ランドブレーカーを倒す",
+     "ko": "랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m5_q#7",
+    "e1m5_q#7d5"
+   ],
+   "objectives": [
+    {
+     "en": "Catch up to the fleeing person",
+     "zh-TW": "追上逃離的人",
+     "zh-CN": "追上逃离的人",
+     "ja": "逃げた相手を追いかける",
+     "ko": "도망가는 사람을 쫓기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m5_q#8",
+    "e1m5_q#8d9"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers",
+     "zh-TW": "擊敗裂地者",
+     "zh-CN": "击败裂地者",
+     "ja": "ランドブレーカーを倒す",
+     "ko": "랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m5_q#9",
+    "e1m5_q#9d5"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Karja to the shelter",
+     "zh-TW": "跟隨卡賈前往避難所",
+     "zh-CN": "跟随卡贾前往避难所",
+     "ja": "カーチャについて避難所に向かう",
+     "ko": "카자를 따라 대피소로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m5_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Give Ginny some medical attention",
+     "zh-TW": "救治小女孩阿吉",
+     "zh-CN": "救治小女孩阿吉",
+     "ja": "ジニーを救う",
+     "ko": "지니를 치료하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m5_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Soth",
+     "zh-TW": "與索斯交談",
+     "zh-CN": "与索斯交谈",
+     "ja": "ソスと話す",
+     "ko": "소스와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m5_6",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m5_6_001",
+         "speaker": {
+          "en": "Soth",
+          "zh-TW": "索斯",
+          "zh-CN": "索斯",
+          "ja": "ソス",
+          "ko": "소스"
+         },
+         "text": {
+          "en": "Apologies ... I ... I didn't mean to be so harsh towards you Endfielders. Thank you for saving Ginny's life. I'll do whatever I can to help you out.",
+          "zh-TW": "那個……之前太激動了，實在是不好意思。感謝終末地的各位救了阿吉。你們要是有什麼需要，我一定盡力幫忙。",
+          "zh-CN": "那个……之前太激动了，实在是不好意思。感谢终末地的各位救了阿吉。你们要是有什么需要，我一定尽力帮忙。",
+          "ja": "あの……さっきは頭に血が上って、すまなかった。ジニーを助けてくれて、エンドフィールドには感謝しかない……もし何か必要なことがあれば、必ず力になると約束するよ。",
+          "ko": "그... 아까는 좀 흥분을 한 것 같구먼. 정말 면목이 없네. 엔드필드의 사람들 모두 지니를 구해줘서 정말 고맙네. 필요한 것이 있다면 내가 최선을 다해 돕도록 하지."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e1m5_6_1_001",
+           "text": {
+            "en": "What did those breakers do to you?",
+            "zh-TW": "那些裂地者都做了什麼？",
+            "zh-CN": "那些裂地者都做了什么？",
+            "ja": "ランドブレーカーは、ここで何をしたの？",
+            "ko": "아까 그 랜드브레이커는 뭘 하고 있던 거죠?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e1m5_6_030",
+             "speaker": {
+              "en": "Soth",
+              "zh-TW": "索斯",
+              "zh-CN": "索斯",
+              "ja": "ソス",
+              "ko": "소스"
+             },
+             "text": {
+              "en": "When that Ankhor fell not too far from us, those breaker scum started showing up all over the Valley Fort. Them woosters didn't even have time to sound their alarms!",
+              "zh-TW": "錨點砸到附近之後，裂地者就突然在谷地要塞周圍出現了，工團甚至沒來得及拉警報！",
+              "zh-CN": "锚点砸到附近之后，裂地者就突然在谷地要塞周围出现了，工团甚至没来得及拉警报！",
+              "ja": "アンカーが落ちてきた後、ランドブレーカーが急に谷地要塞の周辺に現れたんだ。工業団は、警報を鳴らす時間さえなかった……",
+              "ko": "근처에 앵커가 떨어지더니, 랜드브레이커가 갑자기 협곡 요새 주변에서 나타나기 시작했네. 공단이 경보를 울릴 새도 없이 말이야."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_031",
+             "speaker": {
+              "en": "Wulfgard",
+              "zh-TW": "狼衛",
+              "zh-CN": "狼卫",
+              "ja": "ウルフガード",
+              "ko": "울프가드"
+             },
+             "text": {
+              "en": "They must have planned this attack ahead of time.",
+              "zh-TW": "這一定是規劃好的襲擊。",
+              "zh-CN": "这一定是规划好的袭击。",
+              "ja": "かなり計画的な犯行だな。",
+              "ko": "계획된 습격이라고 봐도 되겠군."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_032",
+             "speaker": {
+              "en": "Soth",
+              "zh-TW": "索斯",
+              "zh-CN": "索斯",
+              "ja": "ソス",
+              "ko": "소스"
+             },
+             "text": {
+              "en": "They've taken over the entire Valley Fort. Ugh. I can't even imagine what happened to the crew mates inside that place.",
+              "zh-TW": "他們現在已經霸占了整個谷地要塞。唉，我都不敢想裡面的人現在怎麼樣了。",
+              "zh-CN": "他们现在已经霸占了整个谷地要塞。唉，我都不敢想里头的人现在怎么样了。",
+              "ja": "今、谷地要塞は完全に占拠されている。取り残されている人がどうなっているか……考えただけでも……",
+              "ko": "협곡 요새 전체가 점령되는 데는 긴 시간이 걸리지 않았다네. 하, 안에 있던 사람들은 어떻게 됐을지 상상조차 할 수가 없어."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e1m5_6_1_002",
+           "text": {
+            "en": "How did you get here?",
+            "zh-TW": "你們是怎麼到這裡的？",
+            "zh-CN": "你们是怎么到这里的？",
+            "ja": "君たちは、どうやってここに？",
+            "ko": "여러분은 어떻게 여기까지 오신 거죠?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e1m5_6_033",
+             "speaker": {
+              "en": "Soth",
+              "zh-TW": "索斯",
+              "zh-CN": "索斯",
+              "ja": "ソス",
+              "ko": "소스"
+             },
+             "text": {
+              "en": "The woosters built an auto meat-packing plant nearby. I used to work there.",
+              "zh-TW": "附近有個工團的自動肉品工廠，我之前在那裡工作。",
+              "zh-CN": "附近有个工团的自动肉联厂，我之前在那里干活。",
+              "ja": "近くに工業団の自動精肉工場がある。わしはそこで働いていたが……",
+              "ko": "근처에 공단의 자동화 육류 가공 공장이 있네, 내가 거기서 일했거든."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_034",
+             "speaker": {
+              "en": "Soth",
+              "zh-TW": "索斯",
+              "zh-CN": "索斯",
+              "ja": "ソス",
+              "ko": "소스"
+             },
+             "text": {
+              "en": "Some time ago, the plant was suddenly destroyed by a Blight disaster. I left, spent a long while on the road, and finally reached the nearest wooster territory.",
+              "zh-TW": "前一陣子，工廠突然被侵蝕災害毀了。我逃了很久才找到離那裡最近的工團屬地。",
+              "zh-CN": "前一阵，厂子突然被侵蚀灾害毁了。我逃了很久才找到离那里最近的工团属地。",
+              "ja": "突然侵蝕にやられたんだ。それで、ここに……工業団が管轄している場所まで、なんとか逃げ出してきた。",
+              "ko": "그러다 얼마 전, 공장이 침식 재해로 무너져 버렸지. 난 한참을 도망쳤고, 겨우 그곳에서 가장 가까운 다른 구역으로 빠져나올 수 있었네."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_042",
+             "speaker": {
+              "en": "Soth",
+              "zh-TW": "索斯",
+              "zh-CN": "索斯",
+              "ja": "ソス",
+              "ko": "소스"
+             },
+             "text": {
+              "en": "We got people from other places as well, there's... Ah, forget it. Everyone of us is the same now.",
+              "zh-TW": "這裡還有幾個其他來路的人……算了，反正現在大家都一樣。",
+              "zh-CN": "这里还有几个其他来路的人……算了，反正现在大家都一样。",
+              "ja": "皆、様々な場所から集まってきているが……同じような境遇だよ。",
+              "ko": "하지만 랜드브레이커가 거기까지 밀고 들어오더군, 그래서 여기까지 도망쳐 오게 됐지. 여기에는 다른 곳에서 온 사람도 있지만... 그건 중요한 게 아니네, 어찌 됐든 지금은 다들 같은 처지니까."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e1m5_6_1_003",
+           "text": {
+            "en": "You can't live in a cave forever.",
+            "zh-TW": "洞裡還是不宜久住。",
+            "zh-CN": "洞里还是不宜久住。",
+            "ja": "洞窟の中でずっと暮らすのは無理だと思う。",
+            "ko": "동굴 안에서 사는 게 쉽지만은 않을 것 같아요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e1m5_6_035",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "The state of hygiene and sanitation here won't help the sick get better. You'll also have trouble getting more food and water.",
+              "zh-TW": "這裡的衛生狀態不利於病人恢復，也很難補充食物和水。",
+              "zh-CN": "这里的卫生状态不利于病人恢复，也很难补充食物和水。",
+              "ja": "ここは衛生状態もよくありません。病人にも適していませんし……食べ物や水も手に入りにくいはずです。",
+              "ko": "이곳의 위생 상태는 환자를 회복시키기에는 적합하지 않아요. 음식과 물을 얻기도 힘들고요."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_036",
+             "speaker": {
+              "en": "Soth",
+              "zh-TW": "索斯",
+              "zh-CN": "索斯",
+              "ja": "ソス",
+              "ko": "소스"
+             },
+             "text": {
+              "en": "I know, but ... we don't have any other options. Everyone's exhausted. There's no way we can deal with that mob of breakers out there.",
+              "zh-TW": "我知道，可是……沒有更好的辦法。大家都累透了，也對付不了那麼多裂地者。",
+              "zh-CN": "我知道，可……没有更好的办法。大家都累透了，也对付不了那么多裂地者。",
+              "ja": "わかってはいるが……打つ手がない。皆、限界なんだ。ランドブレーカーを相手にするなど、無謀な話だ……",
+              "ko": "알고 있네, 하지만... 더 좋은 방법이 없지 않나. 다들 지친 상태야, 그 많은 랜드브레이커를 모두 물리칠 수도 없을 걸세."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_016",
+             "speaker": {
+              "en": "Soth",
+              "zh-TW": "索斯",
+              "zh-CN": "索斯",
+              "ja": "ソス",
+              "ko": "소스"
+             },
+             "text": {
+              "en": "Can ... can you stay and protect us...? I know it's too much to ask, but...",
+              "zh-TW": "你們能留下來保護我們嗎……？這個要求可能有點過分，但……",
+              "zh-CN": "你们能留下来保护我们吗……？这个要求可能有些过分，但……",
+              "ja": "どうか……ここに残って……わしらを守ってはくれないだろうか……？　こんな頼みは度が過ぎているとわかっている……だが……",
+              "ko": "우리를 좀 보호해 주면 안 되겠나...? 무리한 부탁이라는 건 알지만..."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_017",
+             "speaker": {
+              "en": "Wulfgard",
+              "zh-TW": "狼衛",
+              "zh-CN": "狼卫",
+              "ja": "ウルフガード",
+              "ko": "울프가드"
+             },
+             "text": {
+              "en": "We're on an important mission. We can't stop here.",
+              "zh-TW": "我們有更重要的任務，留下來一定是不現實的。",
+              "zh-CN": "我们有更重要的任务，留下来肯定不现实。",
+              "ja": "俺たちは他にも任務がある。ここに残るのは無理だ。",
+              "ko": "우리한텐 더 중요한 임무가 있어, 여기에 남는다는 건 불가능해."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_018",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "But we can't just leave these people behind.",
+              "zh-TW": "也不能就這樣丟下人家不管吧？",
+              "zh-CN": "也不能就这样丢下人家不管吧？",
+              "ja": "でもさ、うーん……このまま放ってはおけないよ。",
+              "ko": "근데 이 사람들의 처지를 모른 척할 수도 없잖아?"
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_037",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "......",
+              "zh-TW": "……",
+              "zh-CN": "……",
+              "ja": "……",
+              "ko": "......"
+             }
+            },
+            {
+             "option": [
+              {
+               "key": "option_dlg_e1m5_6_2_001",
+               "text": {
+                "en": "I have a feeling you got an idea.",
+                "zh-TW": "有什麼想法就說吧。",
+                "zh-CN": "有什么想法就说吧。",
+                "ja": "何か考えがある？",
+                "ko": "좋은 생각이 있으면 말해봐."
+               },
+               "lines": []
+              },
+              {
+               "key": "option_dlg_e1m5_6_2_002",
+               "text": {
+                "en": "What is it, Perlica?",
+                "zh-TW": "怎麼了，佩麗卡？",
+                "zh-CN": "怎么了，佩丽卡？",
+                "ja": "ペリカ、どうしたの？",
+                "ko": "왜 그래, 펠리카?"
+               },
+               "lines": []
+              }
+             ]
+            },
+            {
+             "key": "dlg_e1m5_6_038",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Endmin, I have a plan, but...",
+              "zh-TW": "管理員，我想到一個方案。不過……",
+              "zh-CN": "管理员，我想到一个方案。不过……",
+              "ja": "管理人、1つ案があります。けれど……",
+              "ko": "관리자, 방금 떠오른 계획이 있어. 하지만..."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_039",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "We don't have enough information about this attack. Deploying more Protocol facilities without this knowledge can increase the risk of our mission ... or even jeopardize the entire operation...",
+              "zh-TW": "我們還不清楚襲擊的全貌，貿然部署更多的協議設備，可能會增加行動的風險，甚至適得其反……",
+              "zh-CN": "我们还不清楚袭击的全貌，贸然部署更多的协议设备，可能会增加行动的风险，甚至适得其反……",
+              "ja": "襲撃の全容を把握していない今、協約設備を増やすことはリスクを高めることになりかねません。もしかしたら、裏目に出ることも……",
+              "ko": "우린 아직 이 습격의 모든 정황을 아는 게 아니야. 이런 상황에서 무턱대고 더 많은 프로토콜 설비를 설치한다면 우리의 작전이 더 위험해지는 건 물론, 결과가 더 나빠질 수도 있어..."
+             }
+            },
+            {
+             "option": [
+              {
+               "key": "option_dlg_e1m5_6_3_001",
+               "text": {
+                "en": "What would I've done in the past?",
+                "zh-TW": "過去的我會怎麼做？",
+                "zh-CN": "过去的我会怎么做？",
+                "ja": "昔の自分なら、どうしていたかな。",
+                "ko": "과거의 나라면 어떻게 했을까?"
+               },
+               "lines": []
+              },
+              {
+               "key": "option_dlg_e1m5_6_3_002",
+               "text": {
+                "en": "What's the usual Endfield approach?",
+                "zh-TW": "終末地以往會怎麼做？",
+                "zh-CN": "终末地以往会怎么做？",
+                "ja": "エンドフィールドなら、どうするの？",
+                "ko": "지금까지 엔드필드는 어떻게 해왔어?"
+               },
+               "lines": []
+              }
+             ]
+            },
+            {
+             "key": "dlg_e1m5_6_040",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "We would shoulder the risk.",
+              "zh-TW": "我們會承擔這個風險。",
+              "zh-CN": "我们会承担这个风险。",
+              "ja": "――恐れることなく、そのリスクを背負っていました。",
+              "ko": "위험을 감수하겠다는 선택을 했을 거야."
+             }
+            },
+            {
+             "option": [
+              {
+               "key": "option_dlg_e1m5_6_4_001",
+               "text": {
+                "en": "That's right.",
+                "zh-TW": "那就對了。",
+                "zh-CN": "那就对了。",
+                "ja": "うん、そうだと思ったよ。",
+                "ko": "그럼 답이 나왔네."
+               },
+               "lines": []
+              },
+              {
+               "key": "option_dlg_e1m5_6_4_002",
+               "text": {
+                "en": "Sounds like my type of approach.",
+                "zh-TW": "正合我意。",
+                "zh-CN": "正合我意。",
+                "ja": "同じ意見だ。",
+                "ko": "나도 그러고 싶어."
+               },
+               "lines": []
+              }
+             ]
+            },
+            {
+             "key": "dlg_e1m5_6_026",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "I understand. Now, Mr. Soth, is there an empty plot of land nearby that can accommodate everyone?",
+              "zh-TW": "我明白了。索斯先生，附近有能容下所有人的空地嗎？",
+              "zh-CN": "我明白了。索斯先生，附近有能容下所有人的空地吗？",
+              "ja": "……わかりました。ソスさん、この付近にここにいる全員が避難できるような場所はありますか？",
+              "ko": "알겠어. 소스 씨, 근처에 모든 사람을 수용할 수 있는 장소가 있나요?"
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_041",
+             "speaker": {
+              "en": "Soth",
+              "zh-TW": "索斯",
+              "zh-CN": "索斯",
+              "ja": "ソス",
+              "ko": "소스"
+             },
+             "text": {
+              "en": "Heading up through this cave tunnel will take us to a wooster container park. In fact, we actually wanted to pitch our camp there.",
+              "zh-TW": "從山洞這邊上去，倒是有一處工團的集散貨場。我們本來打算在那裡紮營。",
+              "zh-CN": "从山洞这边上去，倒是有一处工团的集散货场。我们本来打算在那里扎营。",
+              "ja": "洞窟を上った先に、工業団の物資集積場がある。そこを居住地にする予定だったんだが……",
+              "ko": "동굴에서 멀지 않은 곳에 공단의 화물 집하장이 있네. 원래는 거기서 지낼 생각이었지."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_027",
+             "speaker": {
+              "en": "Soth",
+              "zh-TW": "索斯",
+              "zh-CN": "索斯",
+              "ja": "ソス",
+              "ko": "소스"
+             },
+             "text": {
+              "en": "But it's now completely infested by the breakers. Those blighted scum ain't human... Don't risk your life for this!",
+              "zh-TW": "但那裡已經到處都是裂地者了，那些傢伙根本就沒有人性……你們千萬不能去啊。",
+              "zh-CN": "但那里已经到处都是裂地者了，那些家伙根本就没有人性……你们千万不能去啊。",
+              "ja": "今、ランドブレーカーが溢れている……あいつらは人の心なんか持っていない。行っては駄目だ！",
+              "ko": "하지만 거긴 지금 랜드브레이커로 가득해, 인간성이라고는 찾아볼 수도 없는 녀석들이라네... 절대 그쪽으로는 발도 들이지 말게."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_028",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "There's no need to worry about us. Please lead the way.",
+              "zh-TW": "不用擔心，請為我們帶路吧。",
+              "zh-CN": "不用担心，请为我们带路吧。",
+              "ja": "大丈夫です。案内してください。",
+              "ko": "걱정하지 않으셔도 돼요. 길을 안내해 주세요."
+             }
+            },
+            {
+             "key": "dlg_e1m5_6_029",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Yeah! Time to make your place breaker-free!",
+              "zh-TW": "這就幫那裡做個大！掃！除！",
+              "zh-CN": "这就给那里做个大！扫！除！",
+              "ja": "お、ついに大掃除の時間……ってわけだね？",
+              "ko": "대청소를 하러 가볼까?"
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m5_0d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m5_0d5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "*Cough* This haze ... seems really dark and depressing. And what's that large thing way over there?",
+        "zh-TW": "這些煙霧……給人的感覺很壓抑。遠處那個大東西是什麼？",
+        "zh-CN": "这些烟雾……给人的感觉很压抑。远处那个大东西是什么？",
+        "ja": "この煙……嫌な感じする。ん？　あの遠くに見える大きいやつ……何だろ？",
+        "ko": "이 연기들... 너무 답답해. 저기 멀리 있는 거대한 물체는 뭐지?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_0d5_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "...A denstack.",
+        "zh-TW": "……巢雕。",
+        "zh-CN": "……巢雕。",
+        "ja": "……巣彫だ。",
+        "ko": "...지옥의 용광로."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m5_0d5_1_001",
+         "text": {
+          "en": "What's a denstack?",
+          "zh-TW": "巢雕是什麼？",
+          "zh-CN": "巢雕是什么？",
+          "ja": "「巣彫」って？",
+          "ko": "지옥의 용광로가 뭔데?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m5_0d5_1_002",
+         "text": {
+          "en": "You recognize that thing?",
+          "zh-TW": "你認識那東西？",
+          "zh-CN": "你认识那东西？",
+          "ja": "知っているの？",
+          "ko": "저게 뭔지 알아?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m5_0d5_003",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Denstacks are structures that mark Bonekrusher territories. The other Landbreaker clans also know them well.",
+        "zh-TW": "巢雕是碾骨氏族的象徵性建築，在其他裂地者氏族裡也很有名氣。",
+        "zh-CN": "巢雕是碾骨氏族的标志性建筑，在其他裂地者氏族里也很有名气。",
+        "ja": "巣彫は「ボーンクラッシャー」の象徴だ。ランドブレーカーなら皆知ってる。",
+        "ko": "지옥의 용광로는 본 크러셔 집단의 상징적인 건축물이야, 다른 랜드브레이커 집단들도 모두 알 정도지."
+       }
+      },
+      {
+       "key": "dlg_e1m5_0d5_004",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Bonekrusher chiefs also use these territorial furnaces as symbols of their power. They would burn everything they can't pillage and leave their brutal mark upon the land.",
+        "zh-TW": "各級頭目都把它作為身分象徵，它也是區分領地的圖騰。碾骨氏族會燒盡自己掠奪不走的東西，傲慢地留下痕跡。",
+        "zh-CN": "各级头目都把它作为身份象征，它也是区分领地的图腾。碾骨氏族会烧尽自己掠夺不走的东西，傲慢地留下痕迹。",
+        "ja": "……いわばステイタスだ。縄張りを示す役割も果たしてる。ボーンクラッシャーは奪い尽くして、残ったものは燃やして、傷跡にする。",
+        "ko": "각 계급의 수장들은 이 용광로를 신분의 상징으로 여기는데, 영토를 구별하는 토템 역할을 하기도 하지. 본 크러셔 집단은 약탈하고 남은 물건들을 전부 불태우고 자랑스럽게 흔적을 남기거든."
+       }
+      },
+      {
+       "key": "dlg_e1m5_0d5_005",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Denstacks can consume almost everything. Bonekrushers would use the haze to herald their invasion. Their rampage through the frontiers always leaves a trail of smoking ruins.",
+        "zh-TW": "巢雕幾乎什麼都能燒，碾骨氏族會藉火焰和煙霧來宣告自己的臨時統治。當他們在開拓區橫行時，大部隊行進路線上總是點綴著一串燃盡的廢墟。",
+        "zh-CN": "巢雕几乎什么都能烧，碾骨氏族会借火焰和烟雾来宣告自己的临时统治。当他们在开拓区横行时，大部队行进路线上总是点缀着一串燃尽的废墟。",
+        "ja": "巣彫に燃やせないものなんて、ほとんどない。だから、火と煙は支配を宣言してるのと同じだ。あいつらが通った道には、焼け焦げた廃墟だけが大量に残る……",
+        "ko": "지옥의 용광로는 모든 걸 태워버려, 그 불이랑 연기는 본 크러셔 집단이 점령하고 있음을 의미하지. 개척 지역에서 이 녀석들이 지나간 자리에 남는 건 불타버린 폐허뿐이었어."
+       }
+      },
+      {
+       "key": "dlg_e1m5_0d5_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ugh... This haze better not be poisonous... It's not, right?",
+        "zh-TW": "這煙霧可別有毒吧？",
+        "zh-CN": "这烟雾可别有毒吧？",
+        "ja": "あのさ……この煙、毒……ないよね？",
+        "ko": "이 연기, 독이 있는 건 아니겠지?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_0d5_007",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "It's aerosolized Blight materials released by the denstack. It messes with Originium devices. The Bonekrushers use it to hide their advances. It's part smokescreen, part weapon.",
+        "zh-TW": "巢雕能散布霧狀侵蝕物質，遏制源石裝置運作。這些霧是碾骨氏族的偽裝，也是武器。",
+        "zh-CN": "巢雕能散布雾状侵蚀物质，遏制源石装置运行。这些雾是碾骨氏族的伪装，也是武器。",
+        "ja": "巣彫の煙には侵蝕物質が含まれてて、源石装置の動きを抑える働きがある。あとは、姿を隠すのにも、武器としても使われてる。",
+        "ko": "지옥의 용광로는 침식을 연기처럼 퍼뜨려 오리지늄 장치의 작동을 억제하지, 이 연기가 바로 본 크러셔 집단의 은폐 수단이자, 무기야."
+       }
+      },
+      {
+       "key": "dlg_e1m5_0d5_008",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "But haze this dense and concentrated ... it can definitely pose serious risks to the human body. Æther energy is already uncontrollable. Looks like the Bonekrushers are getting more aggressive with their tactics.",
+        "zh-TW": "不過這樣的濃度……甚至會對人體產生顯著的危害。超域能量本身就極不可控，碾骨氏族比過去更加激進了。",
+        "zh-CN": "不过这样的浓度……甚至会对人体产生显著的危害。超域能量本身就极不可控，碾骨氏族比过去更加激进了。",
+        "ja": "でも、これだけ濃い煙だと……身体にも影響があるかもしれない。超域エネルギーみたいな扱いにくいものをわざわざ使うのも、手段を選ばなくなってる証拠だ。",
+        "ko": "하지만 이 정도의 농도라면... 인체에 심각한 피해를 줄 수도 있어. 안 그래도 제어하기 어려운 초자연 에너지를 건드리다니, 본 크러셔 집단도 이제는 막 나가는군."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m5_0d5_2_003",
+         "text": {
+          "en": "Blight? Æther energy?",
+          "zh-TW": "侵蝕？超域能量？",
+          "zh-CN": "侵蚀？超域能量？",
+          "ja": "侵蝕？超域エネルギー？",
+          "ko": "침식? 초자연 에너지?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m5_0d5_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Blight is a form of hazard caused by the Æther. Their relationship is like lava to a volcano.",
+        "zh-TW": "侵蝕是一種由超域引起的危險災害，它們之間的關係就像岩漿和火山。",
+        "zh-CN": "侵蚀是一种由超域引起的危险灾害，它们之间的关系就像岩浆和火山。",
+        "ja": "侵蝕は超域が原因となって起こる災害です。超域がマグマだとすれば、侵蝕はそれが噴き出した火山のようなもの……",
+        "ko": "침식은 초자연으로 인해 발생한 일종의 재해야, 마그마와 화산 같은 관계지."
+       }
+      },
+      {
+       "key": "dlg_e1m5_0d5_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "What Wulfgard said is true. Blight is extremely destructive. It is also very hazardous to both people and Originium equipment.",
+        "zh-TW": "如狼衛所說，它會造成許多破壞性影響，對人和源石設備都十分危險。",
+        "zh-CN": "如狼卫所说，它会造成许多破坏性影响，对人和源石设备都十分危险。",
+        "ja": "ウルフガードの言う通り、人にも源石設備にも、壊滅的な影響を与える可能性がある……",
+        "ko": "울프가드가 말한 것처럼 침식은 수많은 파괴적인 영향을 초래해. 사람이든, 오리지늄 설비든... 상관없이 말이야."
+       }
+      },
+      {
+       "key": "dlg_e1m5_0d5_009",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "So what's the plan? Push through or find another way around?",
+        "zh-TW": "有辦法穿過去或者繞道嗎？",
+        "zh-CN": "有办法穿过去或者绕道吗？",
+        "ja": "思い切って通り抜けちゃうの、どう？　それか、他の道は……",
+        "ko": "이 길을 통과하거나 멀리 돌아서 갈 방법은 없을까?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_0d5_010",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "We still don't know what's going on inside. I say we look for other options.",
+        "zh-TW": "暫時不清楚裡面的狀態，我們最好找找其他機會。",
+        "zh-CN": "暂时不清楚里面的状态，我们最好找找其他机会。",
+        "ja": "中の様子が全くわからないんだ。他の手段を探すべきだな。",
+        "ko": "이 안쪽이 어떤 상황인지 당장은 알 방법이 없어, 다른 방법을 찾아보는 게 좋을 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m5_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m5_1_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The enemy probably has more than one search party. I got a bad feeling about this.",
+        "zh-TW": "敵人的搜索隊伍應該不止一支，形勢很嚴峻。",
+        "zh-CN": "敌人的搜索队伍应该不止一支，形势很严峻。",
+        "ja": "多分、別のとこでも同じ感じで探してるよね？　ちょっと、厳しいね……",
+        "ko": "수색팀이 한 팀만 있는 건 아닐 거야, 상황이 좀 심각하네."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m5_1_1_001",
+         "text": {
+          "en": "Where should we go next?",
+          "zh-TW": "接下來怎麼走？",
+          "zh-CN": "接下来怎么走？",
+          "ja": "次はどっちに行けばいい？",
+          "ko": "이제 어디로 가지?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m5_1_005",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Over there.",
+        "zh-TW": "那邊。",
+        "zh-CN": "那边。",
+        "ja": "あっちだ。",
+        "ko": "저쪽이야."
+       }
+      },
+      {
+       "key": "dlg_e1m5_1_007",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Not an LB? Quick! After him!",
+        "zh-TW": "真的有人？快，跟上他！",
+        "zh-CN": "真的有人？快，跟上他！",
+        "ja": "ほんとに人、いた！……って、待って！",
+        "ko": "진짜 사람이 있는데? 얼른 가자, 따라잡아야 해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m5_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m5_2_001",
+       "speaker": {
+        "en": "Landbreaker {e1m5-Crazy Landbreaker B}",
+        "zh-TW": "裂地者{e1m5-瘋狂的裂地者B}",
+        "zh-CN": "裂地者{e1m5-疯狂的裂地者B}",
+        "ja": "ランドブレーカー{e1m5-狂気的なランドブレーカーB}",
+        "ko": "랜드브레이커 {e1m5 - 광기의 랜드브레이커 B}"
+       },
+       "text": {
+        "en": "Who's that...? I'll krush you!",
+        "zh-TW": "誰……找死！",
+        "zh-CN": "谁……找死！",
+        "ja": "誰だァ……？　死にてぇか？",
+        "ko": "누구야... 죽고 싶어?!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_2_002",
+       "speaker": {
+        "en": "Landbreaker Chief {e1m5-Cruel Landbreaker}",
+        "zh-TW": "裂地者頭目{e1m5-殘忍的裂地者}",
+        "zh-CN": "裂地者头目{e1m5-残忍的裂地者}",
+        "ja": "ランドブレーカーの頭目{e1m5-残忍なランドブレーカー}",
+        "ko": "랜드브레이커 두목 {e1m5 - 잔인한 랜드브레이커}"
+       },
+       "text": {
+        "en": "This stink! I smell the Pack...",
+        "zh-TW": "是狼群的臭味……",
+        "zh-CN": "是狼群的臭味……",
+        "ja": "狼群の……匂い……",
+        "ko": "울프팀의 악취..."
+       }
+      },
+      {
+       "key": "dlg_e1m5_2_003",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "You know us? The Pack says hello.",
+        "zh-TW": "哦？知道狼群？",
+        "zh-CN": "哦？知道狼群？",
+        "ja": "なんだ、狼群を知ってるのか――",
+        "ko": "오? 울프팀을 알고 있나 보지?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_2_004",
+       "speaker": {
+        "en": "Landbreaker Chief {e1m5-Cruel Landbreaker}",
+        "zh-TW": "裂地者頭目{e1m5-殘忍的裂地者}",
+        "zh-CN": "裂地者头目{e1m5-残忍的裂地者}",
+        "ja": "ランドブレーカーの頭目{e1m5-残忍なランドブレーカー}",
+        "ko": "랜드브레이커 두목 {e1m5 - 잔인한 랜드브레이커}"
+       },
+       "text": {
+        "en": "Barking pets of the civilized... You are no Landbreaker.",
+        "zh-TW": "文明人的爪牙……不配做裂地者。",
+        "zh-CN": "文明人的爪牙……不配做裂地者。",
+        "ja": "文明人の回し者め……ランドブレーカーの面汚しが……",
+        "ko": "문명인의 심복... 랜드브레이커의 자격이 없다."
+       }
+      },
+      {
+       "key": "dlg_e1m5_2_005",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Hmph. Then feel the fangs of the wolf.",
+        "zh-TW": "哼，嚐嚐狼的獠牙吧！",
+        "zh-CN": "哼，尝尝狼的獠牙吧！",
+        "ja": "フン……狼の牙の味を教えてやる。",
+        "ko": "흥, 늑대의 이빨을 맛보게 해주지!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m5_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m5_3_001",
+       "speaker": {
+        "en": "Landbreaker Chief {e1m5-Cruel Landbreaker}",
+        "zh-TW": "裂地者頭目{e1m5-殘忍的裂地者}",
+        "zh-CN": "裂地者头目{e1m5-残忍的裂地者}",
+        "ja": "ランドブレーカーの頭目{e1m5-残忍なランドブレーカー}",
+        "ko": "랜드브레이커 두목 {e1m5 - 잔인한 랜드브레이커}"
+       },
+       "text": {
+        "en": "Nef ... Nefarith ... she'll kkrruuush you all...!",
+        "zh-TW": "聶菲斯會在這裡……把你們都碾碎！",
+        "zh-CN": "聂菲斯会在这里……把你们都碾碎！",
+        "ja": "ネファリスが……お前らを粉々に潰す……！",
+        "ko": "네파리스 님이... 네놈들을 다 찢어버릴 거야!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Nefarith... I knew it.",
+        "zh-TW": "聶菲斯……果然是她。",
+        "zh-CN": "聂菲斯……果然是她。",
+        "ja": "ネファリス……やっぱりな。",
+        "ko": "네파리스... 역시 예상대로군."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m5_3_1_001",
+         "text": {
+          "en": "Who's this Nefarith?",
+          "zh-TW": "她是誰？",
+          "zh-CN": "她是谁？",
+          "ja": "ネファリス……って、誰？",
+          "ko": "그게 누구야?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m5_3_003",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "A demented lunatic.",
+        "zh-TW": "一個不折不扣的瘋子。",
+        "zh-CN": "一个不折不扣的疯子。",
+        "ja": "正真正銘、「狂ってる」ランドブレーカーだ。",
+        "ko": "완전히 미친 녀석이야."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_004",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Nefarith is notorious for her willingness to commit all sorts of madness. She has broken every single Code of every Landbreaker clan.",
+        "zh-TW": "她以不擇手段而聞名，幾乎破壞了裂地者氏族間的每一條規矩。",
+        "zh-CN": "她以不择手段而闻名，几乎破坏了裂地者氏族间的每一条规矩。",
+        "ja": "目的のためならどんな手段でも使う。ランドブレーカーの掟も……あいつには無意味だ。",
+        "ko": "수단과 방법을 가리지 않는 것으로 유명하거든, 랜드브레이커 집단 간의 규칙을 거의 다 엉망으로 만들어 버리기도 했고."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "So she is the one behind everything?",
+        "zh-TW": "所以說是這個傢伙在搞鬼？",
+        "zh-CN": "所以说是这个家伙在捣鬼？",
+        "ja": "ってことはさ。つまり、そのネファリスってやつ……黒幕？",
+        "ko": "그러니까... 그 녀석이 배후에서 장난을 치고 있다는 거야?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_030",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "The Bonekrushers were a mess constantly at war with themselves. But she managed to unite them all. This alone proves her power.",
+        "zh-TW": "能夠統合內部長期混亂的碾骨氏族，已經證明了她的實力。",
+        "zh-CN": "能够统合内部长期混乱的碾骨氏族，已经证明了她的实力。",
+        "ja": "ボーンクラッシャーはずっと内輪で揉めてたんだ。それをひとつにまとめた時点で、あいつがどんなヤツかはわかるだろ。",
+        "ko": "오랫동안 이어져 왔던 내부의 혼란을 잠재우고 본 크러셔 집단을 하나로 뭉쳤다는 거, 그거 하나만으로도 실력은 증명된 셈이야."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_031",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "The sudden appearance of Nefarith is a mystery. But it is obvious that she has her own special skills ... and intellect.",
+        "zh-TW": "她的突然出現至今都是個謎，但顯然，聶菲斯確實有獨到的手段……和頭腦。",
+        "zh-CN": "她的突然出现至今都是个谜，但显然，聂菲斯确实有独到的手段……和头脑。",
+        "ja": "突然表に出てきた理由はわからない。でも、ネファリスには……あいつにしかできないやり方と、それを遂行する頭がある。",
+        "ko": "네파리스가 어디서 그렇게 갑자기 나타난 건지는 아직 아무도 몰라, 하지만 수단과 두뇌가 범상치 않다는 건 확실해."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m5_3_2_001",
+         "text": {
+          "en": "Could the local residents be...",
+          "zh-TW": "附近的居民難道已經……",
+          "zh-CN": "附近的居民难道已经……",
+          "ja": "もしかして、この辺の人はもう……",
+          "ko": "근처의 주민들이 설마..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m5_3_008",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Careful, Endmin. There may be Landbreaker traps around here.",
+        "zh-TW": "管理員，這附近應該還有潛藏的裂地者。",
+        "zh-CN": "管理员，这附近应该还有潜藏的裂地者。",
+        "ja": "……管理人。近くにまだランドブレーカーが隠れてるはずだ。",
+        "ko": "관리자, 이 근처에 아직 숨어있는 랜드브레이커가 있을 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_009",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Better safe than sorry — I say we use incendiary weapons to burn this area clean.",
+        "zh-TW": "為了確保安全，我建議立即用燃燒彈把周圍肅清一遍。",
+        "zh-CN": "为了确保安全，我建议立即用燃烧弹把周围肃清一遍。",
+        "ja": "まあ、念のためだ。この辺り一帯を爆弾で燃やしておいたほうがいいかもな。",
+        "ko": "안전하게 움직이려면 이 주위를 연소탄으로 다 태워버리는 게 좋겠네."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_010",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "W-WAIT! PLEASE! Please don't—",
+        "zh-TW": "啊！別——",
+        "zh-CN": "啊！别——",
+        "ja": "お……おい！　やめろよ――",
+        "ko": "어어! 안 돼요!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_011",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "I-I'm right here!",
+        "zh-TW": "別……別放火，我在這裡！",
+        "zh-CN": "别……别放火，我在这儿！",
+        "ja": "火……燃やすのは、やめてくれ！　俺、ここにいるから！",
+        "ko": "불... 불 지르지 마세요, 나, 나올게요!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_012",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "I ... I was just walking by. I dunno anything ... and I certainly didn't hear anything...",
+        "zh-TW": "我真的只是路過，其他的什麼都不知道……",
+        "zh-CN": "我真的只是路过，其他的什么都不知道……",
+        "ja": "俺、たまたま通りかかっただけなんだよ……何にも知らないんだ。ほ……本当だよ！",
+        "ko": "저, 저는 그냥 지나가는 행인이에요, 다른 건 정말 아무것도 몰라요..."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_013",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "So you've got the guts to stroll past the pipefaces, but when it's us, you run and hide?",
+        "zh-TW": "你都快跑去敵人鼻子底下了，就這麼急著躲我們嗎？",
+        "zh-CN": "你都快跑去敌人鼻子底下了，就这么急着躲我们吗？",
+        "ja": "もうすぐ、敵の目の前に飛び出してくとこだったよ。あたしたちから逃げたって、仕方ないのに。",
+        "ko": "적들의 코앞까지 가실 것 같던데요? 그렇게 저희를 피하고 싶으셨던 거예요?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_014",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "'Cos ... 'cos this one looks like ... like one of 'em...",
+        "zh-TW": "他……他好像是裂地者……",
+        "zh-CN": "他……他好像是裂地者……",
+        "ja": "あ……お前……ランドブレーカーじゃないのか……？",
+        "ko": "저... 저 사람, 랜드브레이커인 것 같아서요..."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_015",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "You got good eyes, boy.",
+        "zh-TW": "你的觀察力很敏銳。",
+        "zh-CN": "你的观察力很敏锐。",
+        "ja": "……まあ、観察力はまあまあかもな。",
+        "ko": "꽤 예리하네."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_016",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "There's no need to be afraid. He's not like the others. You'll be safe around him.",
+        "zh-TW": "別擔心，他和那些裂地者不一樣，不會傷害你的。",
+        "zh-CN": "别担心，他和那些裂地者不一样，不会伤害你的。",
+        "ja": "怖がらなくていいわ。彼は他のランドブレーカーとは違う。あなたを傷つけないと約束するから。",
+        "ko": "이 사람은 다른 랜드브레이커들과 다르니, 안심하셔도 돼요. 절대 당신을 해치지 않아요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_017",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Do you live in this area? Have you heard anything about Endfield Industries?",
+        "zh-TW": "你是生活在這一帶的居民吧？知道終末地工業嗎？",
+        "zh-CN": "你是生活在这一带的居民吧？知道终末地工业吗？",
+        "ja": "あなた、この付近の集落に住んでいるのね？　エンドフィールド工業を知っている？",
+        "ko": "당신은 이 지역에 사는 주민이신가요? 혹시 엔드필드 공업에 대해 들어보신 적 있나요?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_018",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Industries...? Factory people? You ... you're from the U-double-U? But you don't look like no wooster to me.",
+        "zh-TW": "工……工團？不，你們不像工團的人。",
+        "zh-CN": "工……工团？不，你们不像工团的人。",
+        "ja": "工……工業団か？　い、いや……工業団の人には見えないぞ……",
+        "ko": "공... 공단인가요? 아니, 여러분은 공단 사람 같지 않은데요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_019",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Relax. We're a trusted partner of the UWST.",
+        "zh-TW": "工團是我們的合作夥伴。不用害怕。",
+        "zh-CN": "工团是我们的合作伙伴。不用害怕。",
+        "ja": "工業団は私たちと協力関係にあるパートナーよ。だから、怯える必要はないわ。",
+        "ko": "공단은 저희와 파트너 관계예요. 무서워할 필요 없어요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_020",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "That ... that means you're the good guys! Thank Talos...!",
+        "zh-TW": "那、那你們是好人了？謝天謝地！",
+        "zh-CN": "那、那你们是好人了？谢天谢地！",
+        "ja": "じゃ、じゃあ、お前たちはいい人か……？　よ……よかった！",
+        "ko": "그, 그럼 당신들은 좋은 사람들이네요? 정말 다행이에요!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_032",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "My name's Karja — please, I'm begging you! You have to save my baby sis!",
+        "zh-TW": "我叫卡賈。請救救我妹妹！求你們了！",
+        "zh-CN": "我叫卡贾。请救救我妹妹！求你们了！",
+        "ja": "俺はカーチャ。お願いだ、妹を助けてくれ！　何でもするから！",
+        "ko": "저는 카자라고 해요, 제발 제 여동생 좀 구해주세요! 제발요!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_021",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Calm down, Mr. Karja... How's your sister? And what happened here?",
+        "zh-TW": "別激動，慢慢來……你妹妹怎麼了？這裡到底發生了些什麼？",
+        "zh-CN": "别激动，慢慢来……你妹妹怎么了？这里到底发生了些什么？",
+        "ja": "まずは、落ち着いて。妹は……どうしたの？　ここで、一体何が……",
+        "ko": "일단 진정하고 천천히 말해봐요... 동생분은 어떤 상황인가요? 여기서 도대체 무슨 일이 있었던 거죠?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_022",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "Those evil breakers nabbed most of our people... The rest of us had no choice but to hide.",
+        "zh-TW": "裂地者抓走了好多人，大家都躲了起來。",
+        "zh-CN": "裂地者抓走了好多人，大家都躲了起来。",
+        "ja": "……ランドブレーカーに、みんな連れ去られたんだ……残った人は、隠れるしかなくて……",
+        "ko": "랜드브레이커가 사람들을 아주 많이 잡아갔어요, 남은 사람들은 모두 숨었고요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_023",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "My baby sis is real sick. B-but we ran out of the U-double-U medication...! There's a factory across the bridge. So I-I snuck out, tried to find my way over...",
+        "zh-TW": "但我妹妹病得很嚴重，工團給的藥都用完了！我只好跑出來，想著……想著去那邊……橋那邊的工廠找找……",
+        "zh-CN": "但我妹妹病得很重，工团给的药都用完了！我只好跑出来，想着……想着去那边……桥那边的工厂找找……",
+        "ja": "妹はかなり重い病気なんだ。工業団からもらってた薬が無くなって……だから外に出て、橋の向こう側の工場にでもないかって、探しに……",
+        "ko": "하지만 제 여동생이 많이 아파요! 공단이 준 약도 다 떨어져서, 저는 어쩔 수 없이 나와서 저쪽에... 다리 저쪽에 있는 공장이라도 가보려고..."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_024",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "That path is too dangerous. You'll never make it across with your life.",
+        "zh-TW": "這段路現在十分危險，你不可能安全通過。",
+        "zh-CN": "这段路现在十分危险，你不可能安全通过。",
+        "ja": "今、この道を通るのは無理だ。無事じゃすまない。",
+        "ko": "이 길은 지금 아주 위험해, 너 혼자서 안전히 지나갈 수 있을 리가 없어."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_025",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "I know! But ... Ginny... She can't wait no longer! I ... I can't see her ... can't see her... hnggghh...",
+        "zh-TW": "我知道！但阿吉等不下去了……我不能……我不能眼睜睜地看著……",
+        "zh-CN": "我知道！但阿吉等不下去了……我不能……我不能眼睁睁地看着……",
+        "ja": "そ、そんなのわかってるよ！　でも、ジニーはもう……俺は……黙って見てるだけなんて、そんなのは……",
+        "ko": "저도 알아요! 하지만 더 이상 지체할 수 없어요... 지니... 지니가 이대로 잘못되는 걸 그냥 지켜볼 수가..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m5_3_3_001",
+         "text": {
+          "en": "We must help him.",
+          "zh-TW": "我們應該幫幫他。",
+          "zh-CN": "我们应该帮帮他。",
+          "ja": "助けてあげよう。",
+          "ko": "우리가 도와야 해."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m5_3_3_002",
+         "text": {
+          "en": "They probably know more about the local situation.",
+          "zh-TW": "他們也許知道更多情況。",
+          "zh-CN": "他们也许知道更多情况。",
+          "ja": "詳しい事情を知っているかもしれない。",
+          "ko": "어쩌면 뭔가 더 많이 알고 있을지도 몰라."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m5_3_026",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "YEAH! The Endmin's right! We gotta help these people!",
+        "zh-TW": "嗯，嗯！管理員說得對！確實要幫！",
+        "zh-CN": "嗯，嗯！管理员说得对！确实得帮！",
+        "ja": "うんうん、管理人。いいこと言うね！　助けてあげようよ。",
+        "ko": "관리자의 말이 맞아! 그들을 도와줘야 해!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_027",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Well, then, Mr. Karja, please lead the way. Let's see if we can help your sister and your people.",
+        "zh-TW": "那就請卡賈先生帶路吧，我們去看看你妹妹的病情和大家的情況。",
+        "zh-CN": "那就请卡贾先生带路吧，我们去看看你妹妹的病情和大家的情况。",
+        "ja": "じゃあ、カーチャ。案内して。妹さんの病状と……他の人の状況も確認したいから。",
+        "ko": "그럼 카자 씨, 길을 안내해 주실래요? 동생분과 다른 분들의 상황을 좀 확인해 보고 싶어요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_028",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "You'll help me?! Really? Th-that's awesome! Follow me! Our shelter is over there!",
+        "zh-TW": "太好了，太好了！避難所在那邊，跟我來！",
+        "zh-CN": "太好了，太好了！避难所在那边，跟我来！",
+        "ja": "よかった……本当によかった！　みんなはあっちに集まってる。ついてきてくれ！",
+        "ko": "감사합니다, 정말 감사합니다! 대피소는 저쪽이에요, 저를 따라오세요!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_3_029",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "I'm taking the rear. Gotta make sure we are not followed.",
+        "zh-TW": "小心被跟蹤，我殿後。",
+        "zh-CN": "小心被跟踪，我殿后。",
+        "ja": "……つけられないように注意したほうがいい。後ろは俺が見ておく。",
+        "ko": "미행이 있을 수도 있으니까, 뒤쪽은 내가 지켜보고 있지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m5_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m5_4_001",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "This is the place—",
+        "zh-TW": "我們到了——",
+        "zh-CN": "我们到了——",
+        "ja": "着いたぞ——",
+        "ko": "여기예요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_002",
+       "speaker": {
+        "en": "Old Nomad in the Shelter {Soth}",
+        "zh-TW": "年長的逃難者{索斯}",
+        "zh-CN": "年长的逃难者{索斯}",
+        "ja": "年配の流浪者{ソス}",
+        "ko": "나이 든 유랑자 {소스}"
+       },
+       "text": {
+        "en": "Karja! Why did you run off again? Your sister is sick and we got breakers crawling all over the place! Your place is by her side, dammit!",
+        "zh-TW": "卡賈，你這小子跑哪去了？你妹妹病成這樣，外面又到處都是裂地者，還亂跑？！",
+        "zh-CN": "卡贾，你小子跑哪儿去了？你妹妹病成这样，外面又到处都是裂地者，还乱跑？！",
+        "ja": "カーチャ？　どこに行ってたんだ！？　妹のことも、ランドブレーカーのこともあるっていうのに……お前は何してたんだ？",
+        "ko": "카자? 어디 갔다 오는 거야! 네 동생이 이렇게 아픈 데다가, 밖에는 온통 랜드브레이커인데, 아직도 여기저기 돌아다니다니!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_003",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "Soth... I mean, Mr. Soth...",
+        "zh-TW": "索、索斯先生……",
+        "zh-CN": "索、索斯先生……",
+        "ja": "ソ、ソスさん……",
+        "ko": "소, 소스 님..."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_004",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "Who are these people behind you? You grew some nerves Karja. You're now bringing every outsider you meet back to our place!",
+        "zh-TW": "跟著你的這些人又是誰？你怎麼什麼人都敢往回帶？",
+        "zh-CN": "跟着你的这些人又是谁？你怎么什么人都敢往回带？",
+        "ja": "後ろの人たちは？　お前はどうして誰でも連れて来るんだ……",
+        "ko": "널 따라온 저 사람들은 누구야? 왜 아무나 데리고 오는 거냐?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_005",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "No, Mr. Soth. These are the good guys. They're here to help us! They even destroyed a band of breaker scum, I swear...!",
+        "zh-TW": "他們不是壞人，他們剛才打敗了裂地者……他們是來幫忙的！",
+        "zh-CN": "他们不是坏人，他们刚才打败了裂地者……他们是来帮忙的！",
+        "ja": "この人たちは悪い人じゃないよ。さっきもランドブレーカーを倒してくれた……俺たちを助けにきてくれたんだよ！",
+        "ko": "이 사람들은 나쁜 사람들이 아니에요. 방금 랜드브레이커들을 물리쳤어요... 우리를 도우러 온 사람들이라고요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_006",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "They fought the breakers? And you brought them here? Boy! You're gonna lead the breakers to us and they'll take revenge on us!",
+        "zh-TW": "打了裂地者？你還把他們帶回來，是怕麻煩找不上門嗎？！",
+        "zh-CN": "打了裂地者？你还把他们带回来，是生怕麻烦找不上门吗？！",
+        "ja": "ランドブレーカーを倒しただって？　そんな人を連れてきて、どうするつもりなんだ！",
+        "ko": "랜드브레이커들을 물리쳤다고? 괜히 그런 사람들을 데려와서 문제가 생기면 어쩌려고 그래?!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_007",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Karja...? Is that you...?",
+        "zh-TW": "哥哥……？哥哥回來了？",
+        "zh-CN": "哥哥……？哥哥回来了？",
+        "ja": "お兄ちゃん……？　帰ってきたの？",
+        "ko": "오빠야? 오빠 돌아온 거야?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_008",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "Ginny! GINNY! I'm back! And I brought some extra hands!",
+        "zh-TW": "阿吉，阿吉！我回來了！哥哥帶著幫手回來了！",
+        "zh-CN": "阿吉，阿吉！我回来了！哥哥带着帮手回来了！",
+        "ja": "ジニー！　お兄ちゃん、帰ってきたよ！　ジニーを助けてくれる人も連れてきた！",
+        "ko": "지니, 지니야! 오빠 돌아왔어! 오빠가 너를 도와줄 사람들을 데리고 왔어!"
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_009",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...Mr. Soth, we're from Endfield Industries. Karja told us that you might need some help.",
+        "zh-TW": "……索斯先生，我們是終末地工業的人。卡賈告訴我們，這裡需要幫助。",
+        "zh-CN": "……索斯先生，我们是终末地工业的人。卡贾告诉我们，这里需要帮助。",
+        "ja": "……ソスさん、私たちはエンドフィールド工業です。カーチャから助けが必要だと聞いて、ここにきました。",
+        "ko": "...소스 씨, 저희는 엔드필드 공업에서 온 사람들이에요. 카자 씨가 저희한테 여기에 도움이 필요하다고 하시더라고요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_010",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "Endfield, you say? Hmph. I'm in charge of this place and I know you. Some of those UWST people mentioned your company. What is your purpose here?",
+        "zh-TW": "終末地工業？我是這裡管事的。我知道你們，聽幾個工團人提到過。你們是來幹什麼的？",
+        "zh-CN": "终末地工业？我是这里管事儿的。我知道你们，听几个工团人提到过。你们是来干什么的？",
+        "ja": "エンドフィールド工業だって？……わしはここの責任者だ。エンドフィールドのことは、工業団から聞いたことはあるが……お前らはどうして、何しにここに来た？",
+        "ko": "엔드필드 공업? 내가 여기 책임자일세. 자네들이 누군지는, 공단 사람들에게 들어서 알고 있네. 그래서 이곳에는 왜 온 거지?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_011",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Easy there, old man. We're really the good guys... Karja, that girl's your baby sis, right? Tell us about her illness.",
+        "zh-TW": "別緊張，別緊張，我們不是壞人……卡賈，她就是你的妹妹吧？她得了什麼病？",
+        "zh-CN": "别紧张，别紧张，我们不是坏人……卡贾，她就是你的妹妹吧？她得了什么病？",
+        "ja": "待って待って……あたしたち、悪人じゃないってば！　で、カーチャ、この子が病気の妹？　どこが悪いの？",
+        "ko": "경계하지 않으셔도 돼요. 저희는 나쁜 사람들이 아니거든요... 카자 씨, 저 아이가 여동생인가요? 무슨 병에 걸린 거죠?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_012",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "She... We didn't know when the Oripathy got to her, and we're out of meds. I ... I don't know what to do...",
+        "zh-TW": "她不知道什麼時候得了礦石病。現在手上的藥也用完了，我、我不知道該怎麼辦……",
+        "zh-CN": "她不知道什么时候得了矿石病。现在手上的药也用完了，我、我不知道该怎么办……",
+        "ja": "……鉱石病だ。いつの間にかそうなってて、薬もなくなって、お、俺は……どうしたらいいかもわかんなくて……",
+        "ko": "언제부터인가 광석병 증상이 나타나기 시작했어요. 지금은 가진 약들도 다 떨어진 상태고... 저, 정말 뭘 어떻게 해야할지..."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "How are you feeling? Can you tell me where it hurts?",
+        "zh-TW": "感覺怎麼樣？哪裡痛嗎？",
+        "zh-CN": "感觉怎么样？哪里疼吗？",
+        "ja": "具合はどう？　どこか痛いところはない？",
+        "ko": "안녕? 어디가 아픈 거야?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_014",
+       "speaker": {
+        "en": "Ginny",
+        "zh-TW": "阿吉",
+        "zh-CN": "阿吉",
+        "ja": "ジニー",
+        "ko": "지니"
+       },
+       "text": {
+        "en": "Hi, miss ... I ...",
+        "zh-TW": "姐姐……我……",
+        "zh-CN": "姐姐……我……",
+        "ja": "えっと……",
+        "ko": "언니... 저..."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_015",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "Ginny ... she told me that the rocks on her body hurt and her belly's hurting too. The pain gets even worse when she tries to eat.",
+        "zh-TW": "她……她這幾天說身上的石頭在痛，肚子也在痛，吃東西的時候痛得更厲害。",
+        "zh-CN": "她……她这几天说身上的石头在痛，肚子也在痛，吃东西的时候痛得更厉害。",
+        "ja": "妹は……ここのところずっと、身体に生えた石が痛いって、お腹も痛いって言ってて……食べるときはもっと苦しいって……",
+        "ko": "여... 여동생은 요 며칠 몸에 있는 돌이 아프다고 했어요. 배도 아프고, 음식을 먹을 때 더 아파해요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_023",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "Last night Ginny's temperature went feverish, and sparks were going off next to her. It ... it got me real scared...",
+        "zh-TW": "昨晚阿吉發了高燒，身邊有電火花劈哩啪啦直冒，我、我嚇壞了……",
+        "zh-CN": "昨晚阿吉发了高烧，身边有电火花噼里啪啦直冒，我、我吓坏了……",
+        "ja": "それに昨日からすごい熱なんだ！　身体から火花がバチバチって……俺、びっくりして……",
+        "ko": "어제저녁에는 열까지 심하게 올랐어요, 몸 주변에 스파크가 튀기까지 했고요. 너무, 너무 겁이 날 정도로..."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_016",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Her condition sounds really serious.",
+        "zh-TW": "聽起來很嚴重啊。",
+        "zh-CN": "听起来很严重啊。",
+        "ja": "そんな、ひどい症状……",
+        "ko": "엄청 심각한 상황이네요."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_017",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Hmm... surface crystal formations, visceral compression, and uncontrolled sparkling of the Arts... These are typical symptoms of Oripathy... But we still have time.",
+        "zh-TW": "嗯……很典型的礦石病症狀，體表有結晶，內臟受到壓迫，不受控的施術行為……還來得及。",
+        "zh-CN": "嗯……很典型的矿石病症状，体表有结晶，内脏受到压迫，不受控的施术行为……还来得及。",
+        "ja": "……体表の結晶化、内臓の圧迫、無意識なアーツの発動。典型的な鉱石病の症状だけれど……まだ間に合うわ。",
+        "ko": "음... 아주 전형적인 광석병 증상이야. 몸에 결정이 생기면서 내장이 압박을 받게 되지, 그러면서 아츠를 더 이상 통제할 수 없게 되고 말이야... 아직 늦진 않았어."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_018",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...How long has she been without medication?",
+        "zh-TW": "——她有多長時間沒有用藥了？",
+        "zh-CN": "——她有多长时间没有用药了？",
+        "ja": "……この子はどれくらい、薬を飲んでいないのですか？",
+        "ko": "...아이가 약 복용을 안 한 지 얼마나 됐나요?"
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_019",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "Nearly two weeks ... uggh...",
+        "zh-TW": "唉……快兩週了……",
+        "zh-CN": "唉……快两周了……",
+        "ja": "もうすぐで2週間だ……",
+        "ko": "어휴... 대충 2주 정도 지났네..."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_020",
+       "speaker": {
+        "en": "Soth",
+        "zh-TW": "索斯",
+        "zh-CN": "索斯",
+        "ja": "ソス",
+        "ko": "소스"
+       },
+       "text": {
+        "en": "We usually get our meds from the woosters. But the raider scum started attacking our place. Those of us who survived escaped to this shelter. Unfortunately, we ran out of meds ... and Ginny's health turned for the worse.",
+        "zh-TW": "我們原本都會去工團那裡領一些藥。後來，裂地者開始襲擊我們，剩下的人逃到了這裡，藥都用光了……阿吉的病情也急轉直下。",
+        "zh-CN": "我们原本都会去工团那里领一些药。后来，裂地者开始袭击我们，剩下的人逃到了这里，药都用光了……阿吉的病情也急转直下。",
+        "ja": "今までは工業団から薬を貰ってたんだ。だが、ランドブレーカーに住処を襲われ……なんとかここまで逃げ延びたが、薬は尽きてしまった。ジニーの症状は悪化する一方で……",
+        "ko": "우린 원래 공단에서 약을 받아왔었네. 하지만 랜드브레이커가 우릴 습격하기 시작한 이후로, 남은 사람들은 여기로 도망쳐올 수밖에 없었지. 약도 다 떨어지고 말이야... 지니의 상태가 급격하게 나빠진 것도 비슷한 시기였을 걸세."
+       }
+      },
+      {
+       "key": "dlg_e1m5_4_022",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Saving lives is our priority. I have a few doses of Oripathy suppressants. They should alleviate Ginny's symptoms.",
+        "zh-TW": "救人要緊，我這還有幾份礦石病抑制劑，應該能讓病症緩解一些。",
+        "zh-CN": "救人要紧，我这还有几份矿石病抑制剂，应该能让病症缓解一些。",
+        "ja": "急がないと、命に関わる……鉱石病抑制剤を持っています。これで症状は収まるはずです。",
+        "ko": "저희한테 광석병 억제제가 조금 있어요. 이걸 사용하면 증상을 치료하는 데에 분명 도움이 될 거예요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m5_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m5_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "*Sniff* ...Do you smell something burning?",
+        "zh-TW": "……你們有沒有聞到什麼東西被燒焦的味道？",
+        "zh-CN": "……你们有没有闻到什么东西被烧焦的味道？",
+        "ja": "……あのさ、なんか……焦げた匂いしない？",
+        "ko": "...어디서 타는 냄새가 나지 않아?"
+       }
+      },
+      {
+       "key": "radio_e1m5_3_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Smells like a Bonekrusher trick.",
+        "zh-TW": "是碾骨的小伎倆。",
+        "zh-CN": "是碾骨的小伎俩。",
+        "ja": "ボーンクラッシャーの小細工だ。",
+        "ko": "본 크러셔의 수작이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m5_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m5_5_001",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "This seems like the only trail. Let's take it.",
+        "zh-TW": "……只有這條小路，先前進吧。",
+        "zh-CN": "……只有这条小路，先前进吧。",
+        "ja": "……ここしか道はない。行くぞ。",
+        "ko": "...이 길밖에 없어, 일단 앞으로 가보자."
+       }
+      },
+      {
+       "key": "radio_e1m5_5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The haze is spreading, and we've had no updates from the UWST. I'm concerned the Landbreakers are planning something.",
+        "zh-TW": "迷霧重重，工團那邊也沒有消息，我很擔心裂地者會做些什麼。",
+        "zh-CN": "迷雾重重，工团那边也没有消息，我很担心裂地者会做些什么。",
+        "ja": "これだけ濃い煙の中で……工業団とは連絡が取れず、ランドブレーカーの動きも全く読めない……",
+        "ko": "연기가 너무 심해... 공단 쪽이랑도 연락이 안 되는 상황에서 랜드브레이커가 무슨 짓을 벌일지 걱정돼."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m5_5d2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m5_5d2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hey, Fiona mentioned there may be people living in this area, but we haven't seen anyone...",
+        "zh-TW": "菲奧娜不是說附近有居民生活嗎，怎麼連影子都沒有？",
+        "zh-CN": "菲奥娜不是说附近有居民生活么，怎么连影子都没见着？",
+        "ja": "ところでさ、フィオナが言ってたこの辺に住んでるっていう人たち……いないね。どこいっちゃったんだろ。",
+        "ko": "피오나가 이 근처에서 생활하는 사람들이 있다고 했는데, 왜 아무도 없지?"
+       }
+      },
+      {
+       "key": "radio_e1m5_5d2_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It certainly is suspicious.",
+        "zh-TW": "確實有點蹊蹺。",
+        "zh-CN": "确实有点蹊跷。",
+        "ja": "確かに。少し妙ね……",
+        "ko": "확실히 좀 이상해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m5_5d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m5_5d5_001",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Shh! I hear something.",
+        "zh-TW": "噓！前面有動靜！",
+        "zh-CN": "嘘！前面有动静！",
+        "ja": "静かにしろ。前に何か……",
+        "ko": "잠깐, 앞쪽에 사람이 있어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m5_6d2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m5_6d2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hey! Stop! Geez, how's he running so fast?",
+        "zh-TW": "喂！停下！這傢伙怎麼跑得那麼快！",
+        "zh-CN": "喂！停下！这家伙怎么跑得那么快！",
+        "ja": "ちょっと、待ってってば！　逃げ足、速すぎ……",
+        "ko": "이봐! 거기 멈춰! 왜 저렇게 발이 빠른 거야?"
+       }
+      },
+      {
+       "key": "radio_e1m5_6d2_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "The weak survive best by fearing and fleeing.",
+        "zh-TW": "對弱者而言，保持恐懼並遠離陌生人，是最合適的生存策略。",
+        "zh-CN": "对弱者而言，保持恐惧并远离陌生人，是最合适的生存策略。",
+        "ja": "弱いヤツが生き延びるためには、逃げるのが最善だからな。",
+        "ko": "약한 녀석들한테는 경계심을 유지하면서 낯선 사람을 멀리하는 게 가장 안전한 생존 전략일 테니까."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m5_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m5_7_001",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "The trails here can be difficult to track.",
+        "zh-TW": "這裡的道路還蠻曲折的。",
+        "zh-CN": "这里的道路还挺曲折的。",
+        "ja": "随分複雑な道だな。",
+        "ko": "길이 꽤 복잡하네."
+       }
+      },
+      {
+       "key": "radio_e1m5_7_002",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "Yeah. The path to the cave is very well hidden. The breaker scum haven't found out about our place yet.",
+        "zh-TW": "嗯，去山洞的路很隱蔽，所以裂地者一直找不到這裡。",
+        "zh-CN": "嗯，去山洞的路很隐蔽，所以裂地者一直找不到这里。",
+        "ja": "洞窟に向かう道は結構わかりにくいから、ランドブレーカーにもバレずに済んでるんだ。",
+        "ko": "동굴로 가는 길은 쉽게 발견되지 않도록 숨겨져 있어요. 그래서 랜드브레이커도 여길 찾지 못했던 거고요."
+       }
+      },
+      {
+       "key": "radio_e1m5_7_003",
+       "speaker": {
+        "en": "Karja",
+        "zh-TW": "卡賈",
+        "zh-CN": "卡贾",
+        "ja": "カーチャ",
+        "ko": "카자"
+       },
+       "text": {
+        "en": "They weren't here when I first came out. I don't know when and how they got so close...",
+        "zh-TW": "我出來的時候，他們還沒到附近。沒想到已經靠得這麼近了……",
+        "zh-CN": "我出来的时候，他们还没到附近。没想到已经靠得这么近了……",
+        "ja": "俺がここを出たとき、この辺にはほとんどいなかったのに……もうこんな近くに……",
+        "ko": "제가 나올 때까지만 해도 이 근처는 안전했는데, 이렇게 빨리 여기까지 올 줄은 생각지도 못했네요..."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e1m5_0d7",
+  "dlg_e1m5_5"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e1m5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e1m5"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

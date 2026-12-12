@@ -1,0 +1,4869 @@
+{
+ "id": "e1m3",
+ "name": {
+  "en": "Rally and Unite",
+  "zh-TW": "重整旗鼓",
+  "zh-CN": "重整旗鼓",
+  "ja": "仕切り直し",
+  "ko": "재출발"
+ },
+ "description": {
+  "en": "There may be extensive repair work at the Originium Byproduct Processing Center. Go to the Core AIC Area and use AIC facilities to prepare the necessary materials.",
+  "zh-TW": "源石副產物中心可能有大量修復工作要做。前往集成核心區域，利用集成工業系統準備材料。",
+  "zh-CN": "源石副产物中心可能有大量修复工作要做。前往集成核心区域，利用集成工业系统准备材料。",
+  "ja": "源石副産物センターでは、大規模な修理作業が必要になるかもしれない。集成工業エリアに向かい、集成工業システムで素材を用意しよう。",
+  "ko": "오리지늄 부산물 센터 관련 수많은 복구 작업이 기다리고 있다. 통합 핵심 구역에서 통합 공업 시스템을 이용하여 복구에 사용할 재료를 준비해야 한다."
+ },
+ "parts": [
+  "e1m3"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 1,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "The Broken Lands",
+   "zh-TW": "碎裂大地",
+   "zh-CN": "碎裂大地",
+   "ja": "砕かれし大地",
+   "ko": "파괴된 대지"
+  }
+ },
+ "prev": {
+  "id": "e1m2",
+  "name": {
+   "en": "Valley Reboot",
+   "zh-TW": "谷地重啟",
+   "zh-CN": "谷地重启",
+   "ja": "谷地再開",
+   "ko": "협곡 재가동"
+  }
+ },
+ "next": {
+  "id": "e1m4",
+  "name": {
+   "en": "Westward into the Vale",
+   "zh-TW": "西行入谷",
+   "zh-CN": "西行入谷",
+   "ja": "西の谷地へ",
+   "ko": "협곡 진입"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e1m3_q#51",
+    "e1m3_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Meet with Andre at the Core AIC Area",
+     "zh-TW": "前往集成核心區域與安德烈會合",
+     "zh-CN": "前往集成核心区域与安德烈会合",
+     "ja": "集成工業エリアに向かいアンドレイと合流する",
+     "ko": "통합 핵심 구역으로 이동하여 안드레와 합류하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m3_2",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "detached": 2,
+       "lines": [
+        {
+         "key": "dlg_e1m3_2_005",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Judging by how bad that gate looks, the facilities inside are probably damaged too. We must prepare some materials for carrying out emergency repairs.",
+          "zh-TW": "光看源石副產物中心大門的樣子，裡面的設備說不定也被破壞了，我們需要準備一些緊急修補材料。",
+          "zh-CN": "光看源石副产物中心大门的样子，里面的设备说不定也被破坏了，我们需要准备一些应急修补材料。",
+          "ja": "ゲートの状態を見ると……中の設備も壊れているかもしれないな。とりあえずにはなるが、修理素材を用意しておくよ。",
+          "ko": "오리지늄 부산물 센터의 대문 상태로 봐서는 내부의 설비가 다 망가졌을 가능성도 있어. 현장에서 응급으로 사용할 수 있는 수리 재료를 준비해서 가는 게 나을 거야."
+         }
+        },
+        {
+         "key": "dlg_e1m3_2_001",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "I recommend the Origocrust. It's the most common material for producing all kinds of machinery and equipment. The very nature of Originium makes it the quintessential material for industry and engineering.",
+          "zh-TW": "各類機械設備最常用到的材料就是晶體外殼，由於源石的特殊屬性，它們堪稱機械界的萬金油啊。",
+          "zh-CN": "各类机械设备最常用到的材料就是晶体外壳，由于源石的特殊属性，它们堪称机械的万金油啊。",
+          "ja": "源石の特性上、どんな機械設備にも使えるのが「結晶外殻」だ。最もよく使われる材料でもある。",
+          "ko": "각종 기계 설비에서 가장 자주 사용되는 재료는 바로 오리고 크러스트야. 오리지늄의 특별한 속성 때문에 그것들이 바로 기계의 만능열쇠라 할 수 있지."
+         }
+        },
+        {
+         "key": "dlg_e1m3_2_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Wow. If it's that useful, I'm guessing we've got a whole warehouse full of it — right?",
+          "zh-TW": "既然常用，怎麼沒多備點？",
+          "zh-CN": "既然常用，怎么没多备着点儿？",
+          "ja": "よく使われるのに、なんでもっと用意しておかなかったの？",
+          "ko": "그렇게 자주 쓴다면서, 왜 많이 준비해 놓지 않은 거죠?"
+         }
+        },
+        {
+         "key": "dlg_e1m3_2_003",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Ah, yeah... We ... uhm ... just happened to have ... used up the local stash. Nobody expected that Ankhorfall to hit right in the middle of our Base. There was so much damage that we needed to fix.",
+          "zh-TW": "這不是正好……剛才……用光了……誰也沒想到錨點會扎進基地中央啊！突然造成那麼多破壞！",
+          "zh-CN": "这不是正好……刚才……用光了……谁也没想到锚点会扎进基地中央啊！突然造成那么多破坏！",
+          "ja": "それは……全部使っちゃったから。アンカーが基地の真ん中にいきなり降ってくるなんて……あんなに壊れちゃったら、仕方ないよね。",
+          "ko": "그... 그게... 방금... 딱 다 써버렸어... 아무도 기지 중앙에 앵커가 박힐 줄은 몰랐으니까! 갑자기 그렇게 큰 피해를 볼 줄 누가 알았겠어!"
+         }
+        },
+        {
+         "key": "dlg_e1m3_2_004",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "That being said, we ... have to start from square one and do some manual mining. I'll prep various AIC facilities while you head out there and gather some Originium Ore.",
+          "zh-TW": "咳咳。總之現在需要從搜集源礦開始了，你們整理原材料的時候，我來準備集成工業系統的設備。",
+          "zh-CN": "咳咳。总之现在得从搜集源矿开始了，你们整理原材料的时候，我来准备集成工业系统的设备。",
+          "ja": "ごほん……まずは、源石鉱物を集めるところから始めよう。原材料を整理してもらう間に、おれは集成工業システムの設備を準備しておくよ。",
+          "ko": "큼큼. 아무튼 지금은 오리지늄 광물을 채굴하는 것부터 시작해야 해. 너희들이 재료를 수집하는 동안, 내가 통합 공업 시스템 설비를 준비할게."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_2_001",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "You'll see plenty of ore formations and trees in the wilderness of Talos-II.",
+          "zh-TW": "礦石和木材一類的資源在塔衛二野外隨處可見。",
+          "zh-CN": "矿石和木材一类的资源在塔卫二野外随处可见。",
+          "ja": "鉱石や木材のような資源は、タロⅡならどこにでもある。",
+          "ko": "광석과 목재 같은 자원은 탈로스 II의 야외에서 흔히 볼 수 있지."
+         }
+        },
+        {
+         "key": "radio_e1m3_2_002",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Since we lack proper gathering tools, I suppose we can ... hit them with our weapons?",
+          "zh-TW": "如果沒有更好的工具，直接攻擊它們就能採集。",
+          "zh-CN": "如果没有更好的工具，直接攻击它们就能采集。",
+          "ja": "道具がなければ、攻撃して回収するまで……",
+          "ko": "더 좋은 도구가 없으면, 그냥 공격을 해서 채집할 수도 있어."
+         }
+        },
+        {
+         "key": "radio_e1m3_2_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Nice! I guess it's time to show the Endmin my new moves!",
+          "zh-TW": "剛好讓管理員看看我新想到的劍法！",
+          "zh-CN": "正好让管理员看看我新想到的剑法！",
+          "ja": "おっ……新しく思いついた剣法、管理人に見せたかったんだ！",
+          "ko": "그럼, 관리자에게 내가 새로 생각해 낸 검술을 보여줄 기회네!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#2",
+    "e1m3_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Gather Originium Ore from nearby mining spots",
+     "zh-TW": "前往附近礦點採集源礦",
+     "zh-CN": "前往附近矿点采集源矿",
+     "ja": "近くの鉱物スポットで源石鉱物を採掘する",
+     "ko": "근처 광산 지점으로 이동하여 오리지늄 광물을 채집하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the Core AIC Area and talk to Andre",
+     "zh-TW": "返回集成核心區域，與安德烈交談",
+     "zh-CN": "返回集成核心区域，与安德烈交谈",
+     "ja": "集成工業エリアに戻りアンドレイと話す",
+     "ko": "통합 핵심 구역으로 이동하여 안드레와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m3_3",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m3_3_001",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Good! We have enough Originium Ore, Endmin! Now let's get started making Origocrusts.",
+          "zh-TW": "這個數量的源礦足夠了。管理員，我們可以開始製作晶體外殼了。",
+          "zh-CN": "这个数量的源矿足够了。管理员，我们可以开始制作晶体外壳了。",
+          "ja": "よし、源石鉱物はこれで十分だ。管理人、結晶外殻を作ってみよう！",
+          "ko": "이 정도면 충분해. 관리자, 이제 오리고 크러스트를 제작해 보자."
+         }
+        },
+        {
+         "key": "dlg_e1m3_3_002",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "I've readied the facilities! We should deploy them near the PAC to start our work.",
+          "zh-TW": "我準備好了對應的設備，把它們部署在協議核心附近，就能開工了。",
+          "zh-CN": "我准备好了对应的设备，把它们部署在协议核心附近，就能开工了。",
+          "ja": "専用の設備を用意しておいたぞ。協約核心の近くに設置すれば、製造を始められる。",
+          "ko": "설비는 다 준비됐어. 이제 프로토콜 코어 근처에 배치하기만 하면 작업을 시작할 수 있을 거야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Place a Refining Unit",
+     "zh-TW": "擺放精煉爐",
+     "zh-CN": "放置精炼炉",
+     "ja": "精錬炉を設置する",
+     "ko": "정련로를 배치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Place an Electric Pylon to power the Refining Unit",
+     "zh-TW": "擺放供電樁，為精煉爐供電",
+     "zh-CN": "放置供电桩，为精炼炉供电",
+     "ja": "送電スタンドを設置して精錬炉に電力を供給する",
+     "ko": "전력 공급기를 배치하여 정련로에 전력을 공급하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_5_001",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Construction complete. We can now activate the Refining Unit.",
+          "zh-TW": "完成準備工序後，就能打開精煉爐了。",
+          "zh-CN": "完成准备工序后，就能打开精炼炉了。",
+          "ja": "準備作業が終わったら、精錬炉のスイッチを入れて……",
+          "ko": "준비 작업이 끝나면, 정련로를 작동할 수 있어."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Check the Refining Unit control panel",
+     "zh-TW": "查看精煉爐控制面板",
+     "zh-CN": "查看精炼炉操作面板",
+     "ja": "精錬炉の詳細を確認する",
+     "ko": "정련로의 조작 패널을 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#9",
+    "e1m3_q#64"
+   ],
+   "objectives": [
+    {
+     "en": "Get the Origocrusts and put them in the Backpack.",
+     "zh-TW": "獲得晶體外殼並放入背包",
+     "zh-CN": "获取晶体外壳并放入背包",
+     "ja": "結晶外殻を入手して道具箱に入れる",
+     "ko": "오리고 크러스트를 획득하고 가방에 보관하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#16",
+    "e1m3_q#72"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Andre",
+     "zh-TW": "與安德烈交談",
+     "zh-CN": "与安德烈交谈",
+     "ja": "アンドレイと話す",
+     "ko": "안드레와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m3_4",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m3_4_001",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Endmin, you're an incredible learner! So, these are the basics of using the AIC. Keep them in mind, and they'll come in handy.",
+          "zh-TW": "管理員，學得很快嘛！這些都是集成工業系統的基礎操作方式，只要記住了，今後就會不斷派上用場。",
+          "zh-CN": "管理员，学得很快嘛！这些都是集成工业系统的基础操作方式，只要记住了，今后就会不断派上用场。",
+          "ja": "管理人、覚えが早いな！　今のは全部、集成工業システムの操作方法の基礎だ。覚えておいたら、今後ずっと役に立つからな。",
+          "ko": "관리자, 배우는 속도가 아주 빠르네! 이것들은 모두 통합 공업 시스템의 기본 조작 방법들이야. 기억해 두면 앞으로 계속 유용하게 쓰일 거야."
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_002",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Oh, hmm... Perhaps \"incredible learner\" would be the wrong way to put it. After all, it was you who... Uh... Forget it.",
+          "zh-TW": "不，不應該說「學得快」，說到底當初還是管理員……算了。",
+          "zh-CN": "不，不应该说“学得快”，说到底当初还是管理员……算了。",
+          "ja": "いや……「覚えが早い」っていうのは違うか……？　最初は管理人が……まあ、今はいいか。",
+          "ko": "아니지, 아니지. '배우는 속도가 아주 빠르다'고 하면 안 되지, 애초에 관리자가... 에이, 됐다."
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_003",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Anyway, you can start moving again once you're ready. Now that we have these materials, we can still salvage the Originium machinery ... as long as it's not completely destroyed. We better hurry...",
+          "zh-TW": "準備好之後，就可以動身了。有了這些材料，只要源石設備不是徹底報廢就能想辦法，我們最好快點……",
+          "zh-CN": "准备好之后，就可以动身了。有了这些材料，只要源石设备不是彻底报废就能想办法，我们最好赶紧……",
+          "ja": "用意ができたら、出発しよう。材料がこれだけあれば、源石設備が完全に壊れてない限りはなんとかなるはずだ……急ごう。",
+          "ko": "준비가 끝나면 바로 출발할 수 있을 거야. 이 재료들이 있다면, 오리지늄 설비가 완전히 폐기되지 않는 한 해결책을 찾아낼 수 있어. 서두르는 게 좋겠어..."
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_004",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Umm... Big Owl, besides those batteries, is there *something else* you're worried about in the processing center?",
+          "zh-TW": "……胖大鳥，是不是除了電池之外，你還有在惦記副產物中心的什麼東西啊？",
+          "zh-CN": "……胖大鸟，是不是除了电池之外，你还特别记挂副产物中心的什么东西啊？",
+          "ja": "……あのさ、毛玉じい。バッテリー以外でも、副産物センターでなんか気になるものがあるんじゃないの？",
+          "ko": "...부엉이 삼촌, 배터리 외에도 부산물 센터에 뭔가 신경 쓰이는 게 있죠?"
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_005",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Ah! Haha... Yeah, Chen... You got really sharp senses... Please direct them somewhere else next time...",
+          "zh-TW": "呃！哈哈……小千語啊，你的直覺不要總是用在這種地方……",
+          "zh-CN": "呃！哈哈……小千语啊，你的直觉不要总是用在这种地方……",
+          "ja": "うっ……へへ、センちゃん。直感は、こんなときに使うもんじゃあない！",
+          "ko": "음! 하하... 천우야, 그런 직감을 자꾸 이런 데에 낭비하지 말아 줄래..."
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_006",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "I ... actually left a set of parts and some key documents for the Prototype's upgrades. If I lose them, I won't be able to wrap up my work on the Prototype.",
+          "zh-TW": "其實有一批跟原型機升級有關的加工零件和資料放在了那裡，要是弄不見了什麼，後面可就麻煩了。",
+          "zh-CN": "其实有一批跟原型机升级有关的加工零件和资料放在了那里，要是弄丢了什么，后面可不好收拾。",
+          "ja": "実は、試作モデルの改良パーツとか、資料を置いて来ちゃって……失くなったら、困るなって。",
+          "ko": "사실은... 프로토타입 업그레이드와 관련된 가공 부품이랑 자료들을 거기에 두고 와버렸거든... 이걸 잃어버린다면 정말 큰 일이 생길 거라고."
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_007",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Important documents? Mr. Andre, you could have told us earlier. Director Qin would've... Oh.",
+          "zh-TW": "如果是重要的資料，安德烈先生完全可以在秦工程師那裡就跟我們……啊。",
+          "zh-CN": "如果是重要的资料，安德烈先生完全可以在秦工程师那儿就向我们……啊。",
+          "ja": "重要な資料なら、シン主任がいるときに話してくれていたら……あ。",
+          "ko": "그렇게 중요한 자료라면, 안드레 씨가 진 선생님을 통해 저희 쪽에 전달할 수도 있... 아!"
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_008",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Ooooh, you started the project without Director Qin's approval, didn't you?",
+          "zh-TW": "我知道了——你沒過秦主管審核就直接開工了，對吧？",
+          "zh-CN": "我明白了——你没过秦主管审批就直接开工了，对吧？",
+          "ja": "わかった！　申請せずにやってる……ってわけだね？",
+          "ko": "아, 알겠다. 이거 진 주임님한테 허가도 안 받고 바로 시작하신 거죠?"
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_009",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "No! It's not like that! It's... Ugh... Fine.",
+          "zh-TW": "不是的！……不完全是。好吧。",
+          "zh-CN": "不是的！……不完全是。好吧。",
+          "ja": "そ、そんなんじゃ……うっ……はい。そうです。",
+          "ko": "아니야! 그... 그게 아니고... 에휴, 사실 맞아."
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_011",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "The evaluation process can be a real bummer. So, I spent my own money and got someone to custom build a set of \"special equipment\"... These are actually modification parts for a large-area Arts unit. Oh dear, if Qin learns of this, she's going to have a really long talk with me...",
+          "zh-TW": "評估流程太折騰了，我自己掏腰包找外面訂做了「特種設備」，其實就是廣域施術單元的改裝零件，讓她知道又要唸我半天了……",
+          "zh-CN": "评估流程太折腾了，我自己掏腰包找外面定做了“特种设备”，其实就是广域施术单元的改装零件，让她知道又得念叨我半天……",
+          "ja": "だって、申請手続きがちょっと面倒だったし……自腹で「特殊パーツ」を発注しちゃったんだ。アーツユニットの改造パーツなんだけど。バレたらまた、怒られちゃうし……",
+          "ko": "평가 절차가 상당히 번거롭단 말이지, 그래서 그냥 내 돈으로 '특수 설비'를 주문 제작했거든. 별건 아니고, 진짜 그냥 광역 아츠 유닛의 개조 부품 하나야. 근데 이걸 들키면 또 한참을 잔소리할 거라고..."
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_010",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "But I can't just delay the progress of the Prototype project! It will be such a waste! Endmin! Supervisor Perlica! Please! You must understand!",
+          "zh-TW": "但就這樣讓原型機的進度被耽誤，實在是太可惜了！管理員！佩麗卡監督！你們、你們一定能理解吧！",
+          "zh-CN": "但就这么让原型机的进度被耽误，实在太可惜了！管理员！佩丽卡监督！你们、你们一定能理解吧！",
+          "ja": "でも、このまま試作モデルの開発が終わっちゃうなんて、もったいないよ！　管理人、ペリカ監察官！　わかってくれるよね！",
+          "ko": "이렇게 프로토타입의 제작이 멈춰버린다면 너무 아깝지 않겠어?! 너희들, 너희들은 날 이해하지?"
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_012",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "We understand. Let's move out as soon as we can, Endmin.",
+          "zh-TW": "明白了。管理員，我們儘快出發吧。",
+          "zh-CN": "明白了。管理员，我们尽快出发吧。",
+          "ja": "……わかりました。管理人、すぐに向かいましょう。",
+          "ko": "걱정하지 마세요, 무슨 뜻인지 알겠어요. 관리자, 얼른 출발하자."
+         }
+        },
+        {
+         "key": "dlg_e1m3_4_013",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Thank you so much! By the way, some operators just set up a few ziplines in this area. Use them. They'll help you get around faster.",
+          "zh-TW": "太感謝了！剛才正好有幹員在這裡設置了一些滑索，應該能幫你們省點趕路的時間。",
+          "zh-CN": "太感谢了！刚才正好有干员在这里设置了一些滑索，应该能给你们省些赶路的工夫。",
+          "ja": "助かるよ！　あと、ついさっきオペレーターがジップラインを設置してくれたんだ。移動がかなり楽になるから、試しに使ってみてくれ。",
+          "ko": "잠시만 기다려 봐! 방금 누가 집라인을 설치해 놓고 갔거든. 이걸 타면 더 빨리 갈 수 있을 거야."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#60",
+    "e1m3_q#67"
+   ],
+   "objectives": [
+    {
+     "en": "Use the ziplines for fast travel",
+     "zh-TW": "使用滑索快速移動",
+     "zh-CN": "使用滑索进行快速移动",
+     "ja": "ジップラインを使って高速移動を行う",
+     "ko": "집라인을 사용해 빠르게 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Originium Byproduct Processing Center",
+     "zh-TW": "前往源石副產物中心",
+     "zh-CN": "前往源石副产物中心",
+     "ja": "源石副産物センターに向かう",
+     "ko": "오리지늄 부산물 센터로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Fix the gate of the Originium BPPC",
+     "zh-TW": "修復源石副產物中心大門",
+     "zh-CN": "修复源石副产物中心大门",
+     "ja": "源石副産物センターのゲートを修理する",
+     "ko": "오리지늄 부산물 센터의 대문을 수리하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_10",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_10_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "These Origocrusts really saved us some trouble. We have Mr. Andre to thank for that.",
+          "zh-TW": "幸好安德烈先生讓我們準備好了晶體外殼，省了不少時間。",
+          "zh-CN": "幸好安德烈先生让我们准备好了晶体外壳，省了不少工夫。",
+          "ja": "アンドレイさんが結晶外殻を用意するように言ってくれていたから、かなり手間が省けたわ。",
+          "ko": "안드레 씨 말대로 오리고 크러스트를 미리 준비해 놓은 덕분에 고생을 덜었네."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#55",
+    "e1m3_q#68",
+    "e1m3_q#70"
+   ],
+   "objectives": [
+    {
+     "en": "Open the gate",
+     "zh-TW": "打開大門",
+     "zh-CN": "打开大门",
+     "ja": "ゲートを開ける",
+     "ko": "대문을 열기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#59",
+    "e1m3_q#13",
+    "e1m3_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Originium BPPC to investigate",
+     "zh-TW": "進入源石副產物中心調查",
+     "zh-CN": "进入源石副产物中心调查",
+     "ja": "源石副産物センターに入って調査する",
+     "ko": "오리지늄 부산물 센터를 조사하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers",
+     "zh-TW": "擊敗裂地者",
+     "zh-CN": "击败裂地者",
+     "ja": "ランドブレーカーを倒す",
+     "ko": "랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#57"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Originium BPPC to investigate",
+     "zh-TW": "進入源石副產物中心調查",
+     "zh-CN": "进入源石副产物中心调查",
+     "ja": "源石副産物センターに入って調査する",
+     "ko": "오리지늄 부산물 센터를 조사하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#58"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the trapped UWST crew mates",
+     "zh-TW": "與受困的工人交談",
+     "zh-CN": "与受困的工人交谈",
+     "ja": "隠れていた作業員と話す",
+     "ko": "갇힌 작업자와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#71"
+   ],
+   "objectives": [
+    {
+     "en": "Follow the footprints and investigate",
+     "zh-TW": "跟隨腳印深入調查",
+     "zh-CN": "跟随脚印深入调查",
+     "ja": "足跡を追って調査を進める",
+     "ko": "발자국을 조사하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#73",
+    "e1m3_q#74"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the trapped UWST crew mates",
+     "zh-TW": "與受困的工人交談",
+     "zh-CN": "与受困的工人交谈",
+     "ja": "隠れていた作業員と話す",
+     "ko": "갇힌 작업자와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#50"
+   ],
+   "objectives": [
+    {
+     "en": "Leave the Originium BPPC",
+     "zh-TW": "離開源石副產物中心",
+     "zh-CN": "离开源石副产物中心",
+     "ja": "源石副産物センターを離れる",
+     "ko": "오리지늄 부산물 센터를 떠나기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#69",
+    "e1m3_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers",
+     "zh-TW": "擊敗裂地者",
+     "zh-CN": "击败裂地者",
+     "ja": "ランドブレーカーを倒す",
+     "ko": "랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#54",
+    "e1m3_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Deliver the documents and parts to Andre",
+     "zh-TW": "將資料和零件交給安德烈",
+     "zh-CN": "将资料和零件交给安德烈",
+     "ja": "資料とパーツをアンドレイに渡す",
+     "ko": "자료와 부품을 안드레에게 제출하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m3_6",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "branch": [
+          [
+           {
+            "key": "dlg_e1m3_6_001",
+            "speaker": {
+             "en": "Perlica",
+             "zh-TW": "佩麗卡",
+             "zh-CN": "佩丽卡",
+             "ja": "ペリカ",
+             "ko": "펠리카"
+            },
+            "text": {
+             "en": "Mr. Andre, we found the things you need. We also met a few fortunate UWST crew mates who survived. They're now carrying out repairs in accordance with their contingency plans.",
+             "zh-TW": "安德烈先生，我們把你要的東西找回來了。那裡還有幾位倖存的工人，他們正在根據緊急方案準備修復工作。",
+             "zh-CN": "安德烈先生，我们把你要的东西找回来了。那里还有几位幸存的工人，他们正在根据应急预案准备修复工作。",
+             "ja": "アンドレイさん、頼まれていたものを持ってきました。それに副産物センターには作業員が残っていて、緊急対策案に従って修復作業に入るところです。",
+             "ko": "안드레 씨, 말씀하셨던 물건을 찾아왔어요. 현장에 생존한 작업자분들도 몇 분 계셨는데, 지금 응급 대책에 따라 복구 작업을 준비하고 계시고요."
+            }
+           },
+           {
+            "branch": [
+             [
+              {
+               "key": "dlg_e1m3_6_002",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "Wonderful, Endmin and Supervisor Perlica! I'll give Director Qin an update regarding the situation at the processing center.",
+                "zh-TW": "太好了，管理員，佩麗卡監督！我稍後就把那裡的情況匯總給秦主管。",
+                "zh-CN": "太好了，管理员，佩丽卡监督！我稍后就把那里的情况汇总给秦主管。",
+                "ja": "助かったよ、ペリカ監察官、管理人！　あとで状況はシン主任にも報告しておくから。",
+                "ko": "정말 잘됐어! 내가 조금 이따 그곳의 상황을 정리해서 진 주임한테 전달하도록 할게."
+               }
+              },
+              {
+               "key": "dlg_e1m3_6_003",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "Oh, by the way, you probably saw plenty of damaged facilities in the Hub area. Most of them can be fixed with Origocrusts.",
+                "zh-TW": "就像你們看到的那樣，樞紐區還有許多損壞的設備，它們大部分都可以用晶體外殼來應急修理。",
+                "zh-CN": "就像你们看到的那样，枢纽区还有许多损坏的设备，它们大都可以用晶体外壳应急修理。",
+                "ja": "中枢エリアにはまだ壊されたものが多く残されているが……結晶外殻があれば、応急処置ができる。",
+                "ko": "자네들이 보고 있는 것처럼 거점 지역에는 아직 파손된 설비들이 많아. 다행인 건 오리고 크러스트를 사용하면 응급 수리를 할 수 있다는 거지."
+               }
+              },
+              {
+               "key": "dlg_e1m3_6_004",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "And that will mean we need to gather a lot more Originium Ore. Now I don't want to dent Master Chen's legendary Hongshan blades, so I prepped a few auto-mining rigs while you carried out your mission...",
+                "zh-TW": "不過，為了替千語大俠節約幾把「絕世好劍」，各位出任務的時候，我已經準備好了自動採礦的設備……",
+                "zh-CN": "不过，为了替千语大侠节约几把“绝世好剑”，各位出任务的时候，我已经准备好了自动采矿的设备……",
+                "ja": "でも、センちゃんの天下無双の剣を無駄にしたくなかったし……皆が任務に出てるうちに、自動採掘の設備を用意しておいたんだ！",
+                "ko": "우리 천우 대협의 명검을 아끼기 위해, 너희들이 나간 사이에, 이미 광물을 자동 채굴할 수 있는 설비를 준비해 놓았어..."
+               }
+              },
+              {
+               "key": "dlg_e1m3_6_005",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "This, Endmin, is the Endfield Portable Originium Rig! Just deploy it on a mining spot and it will mine the ore automatically for you! Go ahead and try it out on a nearby mining spot!",
+                "zh-TW": "管理員，終末地的便攜式源石礦機只要部署在礦點上就會全自動運作。去附近的礦點試試吧！",
+                "zh-CN": "管理员，终末地的便携源石矿机只要部署在矿点上就会全自动运作。去附近的矿点试试吧！",
+                "ja": "管理人。エンドフィールドの携帯式採鉱機は、鉱物スポットに設置するだけで自動で動くんだ！　近くで試してみてくれ。",
+                "ko": "관리자, 엔드필드의 휴대용 오리지늄 채굴기는 광산 지점에 배치하기만 하면 자동으로 작동해. 어서 근처에 있는 광산 지점에 가서 사용해 봐!"
+               }
+              }
+             ],
+             []
+            ]
+           }
+          ],
+          [
+           {
+            "key": "dlg_e1m3_6_002",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Wonderful, Endmin and Supervisor Perlica! I'll give Director Qin an update regarding the situation at the processing center.",
+             "zh-TW": "太好了，管理員，佩麗卡監督！我稍後就把那裡的情況匯總給秦主管。",
+             "zh-CN": "太好了，管理员，佩丽卡监督！我稍后就把那里的情况汇总给秦主管。",
+             "ja": "助かったよ、ペリカ監察官、管理人！　あとで状況はシン主任にも報告しておくから。",
+             "ko": "정말 잘됐어! 내가 조금 이따 그곳의 상황을 정리해서 진 주임한테 전달하도록 할게."
+            }
+           },
+           {
+            "key": "dlg_e1m3_6_003",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Oh, by the way, you probably saw plenty of damaged facilities in the Hub area. Most of them can be fixed with Origocrusts.",
+             "zh-TW": "就像你們看到的那樣，樞紐區還有許多損壞的設備，它們大部分都可以用晶體外殼來應急修理。",
+             "zh-CN": "就像你们看到的那样，枢纽区还有许多损坏的设备，它们大都可以用晶体外壳应急修理。",
+             "ja": "中枢エリアにはまだ壊されたものが多く残されているが……結晶外殻があれば、応急処置ができる。",
+             "ko": "자네들이 보고 있는 것처럼 거점 지역에는 아직 파손된 설비들이 많아. 다행인 건 오리고 크러스트를 사용하면 응급 수리를 할 수 있다는 거지."
+            }
+           },
+           {
+            "key": "dlg_e1m3_6_004",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "And that will mean we need to gather a lot more Originium Ore. Now I don't want to dent Master Chen's legendary Hongshan blades, so I prepped a few auto-mining rigs while you carried out your mission...",
+             "zh-TW": "不過，為了替千語大俠節約幾把「絕世好劍」，各位出任務的時候，我已經準備好了自動採礦的設備……",
+             "zh-CN": "不过，为了替千语大侠节约几把“绝世好剑”，各位出任务的时候，我已经准备好了自动采矿的设备……",
+             "ja": "でも、センちゃんの天下無双の剣を無駄にしたくなかったし……皆が任務に出てるうちに、自動採掘の設備を用意しておいたんだ！",
+             "ko": "우리 천우 대협의 명검을 아끼기 위해, 너희들이 나간 사이에, 이미 광물을 자동 채굴할 수 있는 설비를 준비해 놓았어..."
+            }
+           },
+           {
+            "key": "dlg_e1m3_6_005",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "This, Endmin, is the Endfield Portable Originium Rig! Just deploy it on a mining spot and it will mine the ore automatically for you! Go ahead and try it out on a nearby mining spot!",
+             "zh-TW": "管理員，終末地的便攜式源石礦機只要部署在礦點上就會全自動運作。去附近的礦點試試吧！",
+             "zh-CN": "管理员，终末地的便携源石矿机只要部署在矿点上就会全自动运作。去附近的矿点试试吧！",
+             "ja": "管理人。エンドフィールドの携帯式採鉱機は、鉱物スポットに設置するだけで自動で動くんだ！　近くで試してみてくれ。",
+             "ko": "관리자, 엔드필드의 휴대용 오리지늄 채굴기는 광산 지점에 배치하기만 하면 자동으로 작동해. 어서 근처에 있는 광산 지점에 가서 사용해 봐!"
+            }
+           }
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_16",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_16_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "The Portable Originium Rig automatically sets aside some of the excavated ore to power itself. This self-sustaining auto-miner does not require an external source of electricity, making it the best mining solution in the wilderness.",
+          "zh-TW": "便攜式源石礦機會自動將一部分產出用於能源轉化，不需要專門供電就能獨立運作，很方便野外作業。",
+          "zh-CN": "便携源石矿机会自动将一部分产出用于能源转化，不需要专门供电就能独立运作，很方便野外作业。",
+          "ja": "携帯式採鉱機は、採取したものの一部を自動でエネルギーに変換することができる。電力も不要で単独で使用できるから、外では本当に役に立つものよ。",
+          "ko": "휴대용 오리지늄 채굴기는 일부 산물을 에너지로 전환해서 따로 전력 공급이 없어도 작동할 수 있어. 야외 작업에 딱 적합한 설비지."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Go to a nearby mining spot",
+     "zh-TW": "前往附近礦點",
+     "zh-CN": "前往附近矿点",
+     "ja": "近くの鉱物スポットに向かう",
+     "ko": "근처 광산 지점으로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_17",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_17_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "This is the place, Endmin. Let's deploy the Portable Originium Rig on this mining spot.",
+          "zh-TW": "就是這裡了，管理員，把便攜式源石礦機放在這個礦點上方。",
+          "zh-CN": "就是这里了，管理员，把便携源石矿机放在这个矿点上方。",
+          "ja": "管理人、こちらに。携帯式採鉱機を、この鉱物スポットの上に設置しましょう。",
+          "ko": "바로 여기야. 어서 휴대용 오리지늄 채굴기를 이 광산 지점에 올려봐."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Place the Portable Originium Rig",
+     "zh-TW": "擺放便攜式源石礦機",
+     "zh-CN": "放置便携源石矿机",
+     "ja": "携帯式採鉱機を設置する",
+     "ko": "휴대용 오리지늄 채굴기를 배치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "View the Portable Originium Rig control panel",
+     "zh-TW": "查看便攜式源石礦機控制面板",
+     "zh-CN": "查看便携源石矿机操作面板",
+     "ja": "携帯式採鉱機の詳細を確認する",
+     "ko": "휴대용 오리지늄 채굴기의 조작 패널을 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#43"
+   ],
+   "objectives": [
+    {
+     "en": "Deliver the documents and parts to Andre",
+     "zh-TW": "將資料和零件交給安德烈",
+     "zh-CN": "将资料和零件交给安德烈",
+     "ja": "資料とパーツをアンドレイに渡す",
+     "ko": "자료와 부품을 안드레에게 제출하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#56"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the Core AIC Area",
+     "zh-TW": "返回集成核心區域",
+     "zh-CN": "返回集成核心区域",
+     "ja": "集成工業エリアに戻る",
+     "ko": "통합 핵심 구역으로 돌아가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_19",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_19_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Endmin, we can now produce Origocrusts in batches. Just like before, we'll make them by putting Originium Ore into the Refining Unit.",
+          "zh-TW": "管理員，現在我們可以大量生產晶體外殼。和先前一樣，用精煉爐來加工。",
+          "zh-CN": "管理员，现在我们可以大批量生产晶体外壳。和先前一样，用精炼炉来加工。",
+          "ja": "管理人。結晶外殻の大量生産ができるようになりました。前にやったように、精錬炉で加工しましょう。",
+          "ko": "관리자, 지금부터 오리고 크러스트를 대량 생산할 수 있어. 전처럼 정련로로 가공하면 돼."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Produce Origocrusts with the Refining Unit and put them in the Backpack",
+     "zh-TW": "使用精煉爐生產晶體外殼並放入背包",
+     "zh-CN": "使用精炼炉生产晶体外壳并放入背包",
+     "ja": "精錬炉で結晶外殻を製造し、道具箱に入れる",
+     "ko": "정련로를 사용하여 오리고 크러스트를 생산하고 가방에 보관하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#49"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Andre",
+     "zh-TW": "與安德烈交談",
+     "zh-CN": "与安德烈交谈",
+     "ja": "アンドレイと話す",
+     "ko": "안드레와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m3_7",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "branch": [
+          [
+           {
+            "branch": [
+             [
+              {
+               "key": "dlg_e1m3_7_001",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "Fabulous! I now have everything I need to start repairing the prototype! Endmin, make sure you're here to witness its \"awakening\"! Don't miss it! Promise you'll be here to see it!",
+                "zh-TW": "對，就是這個數量！材料齊全了，原型機的維修工作就交給我。管理員，你一定要來見證它「甦醒」的時刻！一定！說好了啊！",
+                "zh-CN": "对，就是这个数！材料齐全了，原型机的维修工作就交给我。管理员，你一定要来见证它“苏醒”的时刻！一定！说好了啊！",
+                "ja": "よしよし、これだけあれば十分だ！　材料は全部揃ったよ、管理人。試作モデルの修理作業はおれに任せてくれ。でも、「目覚め」は一緒に……見届けてね。絶対！　約束だよ！",
+                "ko": "맞아! 딱 그 양이야! 재료도 다 준비됐으니, 프로토타입의 수리 작업은 나한테 맡겨. 관리자, 이 친구가 '깨어나는 모습'을 꼭 보러 와야 해! 알았지? 약속이야!"
+               }
+              },
+              {
+               "option": [
+                {
+                 "key": "option_dlg_e1m3_7_1_001",
+                 "text": {
+                  "en": "The Landbreakers seem to be hunting your Prototype.",
+                  "zh-TW": "這台原型機被裂地者盯上了。",
+                  "zh-CN": "这台原型机被裂地者盯上了。",
+                  "ja": "試作モデルはランドブレーカーに狙われているみたいだ。",
+                  "ko": "랜드브레이커가 이 프로토타입을 노리고 있어요."
+                 },
+                 "lines": []
+                },
+                {
+                 "key": "option_dlg_e1m3_7_1_002",
+                 "text": {
+                  "en": "The Landbreakers seem to be interested in the parts.",
+                  "zh-TW": "裂地者似乎想搶奪這批零件。",
+                  "zh-CN": "裂地者似乎想抢夺这批零件。",
+                  "ja": "ランドブレーカーの狙いは、このパーツだ。",
+                  "ko": "랜드브레이커가 이 부품을 뺏으려하고 있어요."
+                 },
+                 "lines": []
+                }
+               ]
+              },
+              {
+               "key": "dlg_e1m3_7_002",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "Landbreakers? Why would they want these things?",
+                "zh-TW": "裂地者？他們怎麼會盯上這些東西？",
+                "zh-CN": "裂地者？他们怎么会盯上这些东西？",
+                "ja": "えっ、ランドブレーカーが？　なんで？",
+                "ko": "랜드브레이커? 그 녀석들이 왜 이걸 노린다는 거야?"
+               }
+              },
+              {
+               "key": "dlg_e1m3_7_003",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "T11 Originium prisms are highly fragile. Same goes for the high-precision nucleic crystal sinters. If handled by untrained personnel, they can be easily damaged.",
+                "zh-TW": "別的不細說，就說這批T11型源石稜鏡和精細燒結核凝晶，落在普通人手裡，可能一碰就報廢。",
+                "zh-CN": "别的不细说，就说这批T11型源石棱镜和精细烧结核凝晶，落在普通人手里，可能一碰就报废。",
+                "ja": "他はともかく、このT11型源石プリズムと精密焼結核凝晶は、素人がちょっと触っただけで壊れちゃうのに。",
+                "ko": "다른 건 몰라도 이 T11형 오리지늄 프리즘이랑 정밀 핵 결정체 소결물 같은 경우는 일반인이 함부로 건드리기만 해도 바로 망가지거든."
+               }
+              },
+              {
+               "key": "dlg_e1m3_7_004",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "The Prototype is an experimental tech we developed for the Ætherside. To the Landbreakers, it's probably just a hunk of scrap.",
+                "zh-TW": "原型機是針對超域開發的實驗性技術，對裂地者來說，這些東西應該和廢鐵沒區別吧。",
+                "zh-CN": "原型机是针对超域开发的实验性技术，对裂地者来说，这些东西应该和废铁没区别吧。",
+                "ja": "それに、試作モデルは超域研究のために開発した実験的なもので、ランドブレーカーの役に立つとも思えないけど……",
+                "ko": "그리고 프로토타입은 초자연을 대비해서 개발한 실험적인 기술이야. 랜드브레이커한테 이런 것들은 별 의미 없는 쇳덩어리 같은 거겠지."
+               }
+              },
+              {
+               "option": [
+                {
+                 "key": "option_dlg_e1m3_7_2_001",
+                 "text": {
+                  "en": "It seems odd and rather suspicious to me.",
+                  "zh-TW": "事出反常必有妖。",
+                  "zh-CN": "事出反常必有妖。",
+                  "ja": "きっと裏になにか理由があると思う。",
+                  "ko": "너무 수상해요, 분명 이유가 있을 거예요."
+                 },
+                 "lines": []
+                }
+               ]
+              },
+              {
+               "key": "dlg_e1m3_7_005",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "Yeah... Quite odd, indeed. Maybe some Landbreakers thought \"hey, that looks expensive,\" and figured they could flip it on the black market.",
+                "zh-TW": "嗯……確實有點蹊蹺。但也可能只是裂地者覺得值錢，準備去黑市倒賣而已。",
+                "zh-CN": "嗯……确实有点蹊跷。但也可能只是裂地者觉得值钱，准备去黑市倒卖罢了。",
+                "ja": "うーん……なんか、変だけど……もしかしたら、闇市とかで高く売ろうとしてただけかも。",
+                "ko": "그렇지... 확실히 정상적인 상황은 아니야. 하지만 어쩌면 그냥 비싸보이니까 암시장에 갖다 팔려는 목적일 지도 몰라."
+               }
+              },
+              {
+               "key": "dlg_e1m3_7_006",
+               "speaker": {
+                "en": "Andre",
+                "zh-TW": "安德烈",
+                "zh-CN": "安德烈",
+                "ja": "アンドレイ",
+                "ko": "안드레"
+               },
+               "text": {
+                "en": "Anyway, since we've retrieved the crucial items, let's focus on the matter at hand. We should also update each other if we find anything new.",
+                "zh-TW": "既然東西都拿回來了，還是把注意力放在當下的事情上。如果有什麼線索，我們第一時間聯絡。",
+                "zh-CN": "既然东西都拿回来了，还是把注意力放在眼下的事情上好。如果有什么线索，咱们第一时间联系。",
+                "ja": "とにかく、回収できてよかったよ！　まずは今できることをしなくちゃね。何かわかったらすぐ連絡するよ。",
+                "ko": "아무튼 물건은 모두 찾았으니까, 일단 눈앞의 일부터 처리하는 게 좋겠어. 또 다른 단서를 찾으면 다시 연락하고."
+               }
+              }
+             ],
+             []
+            ]
+           }
+          ],
+          [
+           {
+            "key": "dlg_e1m3_7_001",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Fabulous! I now have everything I need to start repairing the prototype! Endmin, make sure you're here to witness its \"awakening\"! Don't miss it! Promise you'll be here to see it!",
+             "zh-TW": "對，就是這個數量！材料齊全了，原型機的維修工作就交給我。管理員，你一定要來見證它「甦醒」的時刻！一定！說好了啊！",
+             "zh-CN": "对，就是这个数！材料齐全了，原型机的维修工作就交给我。管理员，你一定要来见证它“苏醒”的时刻！一定！说好了啊！",
+             "ja": "よしよし、これだけあれば十分だ！　材料は全部揃ったよ、管理人。試作モデルの修理作業はおれに任せてくれ。でも、「目覚め」は一緒に……見届けてね。絶対！　約束だよ！",
+             "ko": "맞아! 딱 그 양이야! 재료도 다 준비됐으니, 프로토타입의 수리 작업은 나한테 맡겨. 관리자, 이 친구가 '깨어나는 모습'을 꼭 보러 와야 해! 알았지? 약속이야!"
+            }
+           },
+           {
+            "option": [
+             {
+              "key": "option_dlg_e1m3_7_1_001",
+              "text": {
+               "en": "The Landbreakers seem to be hunting your Prototype.",
+               "zh-TW": "這台原型機被裂地者盯上了。",
+               "zh-CN": "这台原型机被裂地者盯上了。",
+               "ja": "試作モデルはランドブレーカーに狙われているみたいだ。",
+               "ko": "랜드브레이커가 이 프로토타입을 노리고 있어요."
+              },
+              "lines": []
+             },
+             {
+              "key": "option_dlg_e1m3_7_1_002",
+              "text": {
+               "en": "The Landbreakers seem to be interested in the parts.",
+               "zh-TW": "裂地者似乎想搶奪這批零件。",
+               "zh-CN": "裂地者似乎想抢夺这批零件。",
+               "ja": "ランドブレーカーの狙いは、このパーツだ。",
+               "ko": "랜드브레이커가 이 부품을 뺏으려하고 있어요."
+              },
+              "lines": []
+             }
+            ]
+           },
+           {
+            "key": "dlg_e1m3_7_002",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Landbreakers? Why would they want these things?",
+             "zh-TW": "裂地者？他們怎麼會盯上這些東西？",
+             "zh-CN": "裂地者？他们怎么会盯上这些东西？",
+             "ja": "えっ、ランドブレーカーが？　なんで？",
+             "ko": "랜드브레이커? 그 녀석들이 왜 이걸 노린다는 거야?"
+            }
+           },
+           {
+            "key": "dlg_e1m3_7_003",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "T11 Originium prisms are highly fragile. Same goes for the high-precision nucleic crystal sinters. If handled by untrained personnel, they can be easily damaged.",
+             "zh-TW": "別的不細說，就說這批T11型源石稜鏡和精細燒結核凝晶，落在普通人手裡，可能一碰就報廢。",
+             "zh-CN": "别的不细说，就说这批T11型源石棱镜和精细烧结核凝晶，落在普通人手里，可能一碰就报废。",
+             "ja": "他はともかく、このT11型源石プリズムと精密焼結核凝晶は、素人がちょっと触っただけで壊れちゃうのに。",
+             "ko": "다른 건 몰라도 이 T11형 오리지늄 프리즘이랑 정밀 핵 결정체 소결물 같은 경우는 일반인이 함부로 건드리기만 해도 바로 망가지거든."
+            }
+           },
+           {
+            "key": "dlg_e1m3_7_004",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "The Prototype is an experimental tech we developed for the Ætherside. To the Landbreakers, it's probably just a hunk of scrap.",
+             "zh-TW": "原型機是針對超域開發的實驗性技術，對裂地者來說，這些東西應該和廢鐵沒區別吧。",
+             "zh-CN": "原型机是针对超域开发的实验性技术，对裂地者来说，这些东西应该和废铁没区别吧。",
+             "ja": "それに、試作モデルは超域研究のために開発した実験的なもので、ランドブレーカーの役に立つとも思えないけど……",
+             "ko": "그리고 프로토타입은 초자연을 대비해서 개발한 실험적인 기술이야. 랜드브레이커한테 이런 것들은 별 의미 없는 쇳덩어리 같은 거겠지."
+            }
+           },
+           {
+            "option": [
+             {
+              "key": "option_dlg_e1m3_7_2_001",
+              "text": {
+               "en": "It seems odd and rather suspicious to me.",
+               "zh-TW": "事出反常必有妖。",
+               "zh-CN": "事出反常必有妖。",
+               "ja": "きっと裏になにか理由があると思う。",
+               "ko": "너무 수상해요, 분명 이유가 있을 거예요."
+              },
+              "lines": []
+             }
+            ]
+           },
+           {
+            "key": "dlg_e1m3_7_005",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Yeah... Quite odd, indeed. Maybe some Landbreakers thought \"hey, that looks expensive,\" and figured they could flip it on the black market.",
+             "zh-TW": "嗯……確實有點蹊蹺。但也可能只是裂地者覺得值錢，準備去黑市倒賣而已。",
+             "zh-CN": "嗯……确实有点蹊跷。但也可能只是裂地者觉得值钱，准备去黑市倒卖罢了。",
+             "ja": "うーん……なんか、変だけど……もしかしたら、闇市とかで高く売ろうとしてただけかも。",
+             "ko": "그렇지... 확실히 정상적인 상황은 아니야. 하지만 어쩌면 그냥 비싸보이니까 암시장에 갖다 팔려는 목적일 지도 몰라."
+            }
+           },
+           {
+            "key": "dlg_e1m3_7_006",
+            "speaker": {
+             "en": "Andre",
+             "zh-TW": "安德烈",
+             "zh-CN": "安德烈",
+             "ja": "アンドレイ",
+             "ko": "안드레"
+            },
+            "text": {
+             "en": "Anyway, since we've retrieved the crucial items, let's focus on the matter at hand. We should also update each other if we find anything new.",
+             "zh-TW": "既然東西都拿回來了，還是把注意力放在當下的事情上。如果有什麼線索，我們第一時間聯絡。",
+             "zh-CN": "既然东西都拿回来了，还是把注意力放在眼下的事情上好。如果有什么线索，咱们第一时间联系。",
+             "ja": "とにかく、回収できてよかったよ！　まずは今できることをしなくちゃね。何かわかったらすぐ連絡するよ。",
+             "ko": "아무튼 물건은 모두 찾았으니까, 일단 눈앞의 일부터 처리하는 게 좋겠어. 또 다른 단서를 찾으면 다시 연락하고."
+            }
+           }
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#23"
+   ],
+   "objectives": [
+    {
+     "en": "Read Director Qin's message",
+     "zh-TW": "查看秦茳尺傳來的訊息",
+     "zh-CN": "查看秦茳尺发来的消息",
+     "ja": "シン・ジャンチーから届いたメッセージを確認する",
+     "ko": "진강척이 보낸 메시지를 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#34"
+   ],
+   "objectives": [
+    {
+     "en": "Use the PAC to construct a Shredding Unit",
+     "zh-TW": "使用協議核心製造粉碎機",
+     "zh-CN": "使用协议核心制造粉碎机",
+     "ja": "協約核心を使って粉砕機を製造する",
+     "ko": "프로토콜 코어를 이용하여 분쇄기를 제작하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#47"
+   ],
+   "objectives": [
+    {
+     "en": "Place a Shredding Unit near the Electric Pylon",
+     "zh-TW": "在供電樁附近擺放粉碎機",
+     "zh-CN": "在供电桩附近放置粉碎机",
+     "ja": "送電スタンド付近に粉砕機を設置する",
+     "ko": "전력 공급기 근처에 분쇄기를 배치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_21",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_21_001",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Endmin! Activate the Shredding Unit control panel to check how it's used.",
+          "zh-TW": "管理員，啟動粉碎機的控制面板，就能查看使用方法。",
+          "zh-CN": "管理员，启动粉碎机的操作面板，就能查看使用方法。",
+          "ja": "管理人。粉砕機の操作画面で使い方はチェックできるからな。",
+          "ko": "관리자, 분쇄기의 조작 패널을 활성화하면 사용법을 확인할 수 있어."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "View the Shredding Unit control panel",
+     "zh-TW": "查看粉碎機控制面板",
+     "zh-CN": "查看粉碎机操作面板",
+     "ja": "粉砕機の詳細を確認する",
+     "ko": "분쇄기의 조작 패널을 확인하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_22",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_22_001",
+         "speaker": {
+          "en": "Andre",
+          "zh-TW": "安德烈",
+          "zh-CN": "安德烈",
+          "ja": "アンドレイ",
+          "ko": "안드레"
+         },
+         "text": {
+          "en": "Simple and intuitive, right? It shares the same basic control panel as the Refining Unit. I say it's time to shred some Originium Ore to powder!",
+          "zh-TW": "很簡單吧？和精煉爐其實也差不多！現在，用粉碎機來加工源石粉末吧。",
+          "zh-CN": "很简单吧？和精炼炉其实也大差不差！现在，用粉碎机来加工源石粉末吧。",
+          "ja": "ね、簡単でしょ。精錬炉と似たようなもんだし。よし、早速粉砕機を使って源石粉末を加工しよう！",
+          "ko": "쉽지? 정련로랑 비슷하거든! 자, 분쇄기를 사용해서 오리지늄 가루를 가공해 보자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#25"
+   ],
+   "objectives": [
+    {
+     "en": "Produce Originium Powder with the Shredding Unit and place it in the Backpack",
+     "zh-TW": "使用粉碎機生產源石粉末並放入背包",
+     "zh-CN": "使用粉碎机生产源石粉末并放入背包",
+     "ja": "粉砕機で源石粉末を製造し、道具箱に入れる",
+     "ko": "분쇄기를 사용하여 오리지늄 가루를 생산하고 가방에 보관하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#61",
+    "e1m3_q#75"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Andre",
+     "zh-TW": "與安德烈交談",
+     "zh-CN": "与安德烈交谈",
+     "ja": "アンドレイと話す",
+     "ko": "안드레와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#26"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the arsenal",
+     "zh-TW": "前往軍械庫",
+     "zh-CN": "前往军械库",
+     "ja": "武器庫に向かう",
+     "ko": "무기고로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#52",
+    "e1m3_q#53"
+   ],
+   "objectives": [
+    {
+     "en": "Meet the Endfield operator",
+     "zh-TW": "與終末地幹員會合",
+     "zh-CN": "与终末地干员会合",
+     "ja": "エンドフィールドのオペレーターと合流する",
+     "ko": "엔드필드의 오퍼레이터와 합류하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m3_9",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "branch": [
+          [
+           {
+            "key": "dlg_e1m3_9_001",
+            "speaker": {
+             "en": "Maymay",
+             "zh-TW": "梅梅",
+             "zh-CN": "梅梅",
+             "ja": "メイメイ",
+             "ko": "메이메이"
+            },
+            "text": {
+             "en": "You're here! Our high payload situation hasn't changed at all!",
+             "zh-TW": "你們到了！情況沒有變化，還是和之前說的一樣。",
+             "zh-CN": "你们到了！情况没有变化，还是和之前说的一样。",
+             "ja": "お、ようやく来たね！　報告したときから、状況は変化なし。",
+             "ko": "오셨군요! 상황은 전에 말씀드린 거랑 똑같아요."
+            }
+           },
+           {
+            "key": "dlg_e1m3_9_006",
+            "speaker": {
+             "en": "Maymay",
+             "zh-TW": "梅梅",
+             "zh-CN": "梅梅",
+             "ja": "メイメイ",
+             "ko": "메이메이"
+            },
+            "text": {
+             "en": "I've prepped the explosives and marked the detonation site. Don't worry, there's no risk of sympathetic detonation. I just hope you have the Originium Powder to make the bombs!",
+             "zh-TW": "我能處理好爆炸物，也確定好了爆破點，沒有殉爆風險，就等你們的源石粉末來製作炸藥了！",
+             "zh-CN": "我能处理好爆炸物，也确定好了爆破点，没有殉爆风险，就等你们的源石粉末来制作炸药了！",
+             "ja": "爆発物のことなら任せてよ。爆破する場所も確認しといたしね。あとは、持ってきてもらった源石粉末で爆薬を作るだけ！",
+             "ko": "폭발물은 제가 책임질게요. 폭발 지점도 정해놨고, 폭발에 휘말릴 위험도 없어요. 이제 여러분이 가져온 오리지늄 가루로 폭약을 제작하기만 하면 된답니다!"
+            }
+           },
+           {
+            "branch": [
+             [
+              {
+               "key": "dlg_e1m3_9_003",
+               "speaker": {
+                "en": "Maymay",
+                "zh-TW": "梅梅",
+                "zh-CN": "梅梅",
+                "ja": "メイメイ",
+                "ko": "메이메이"
+               },
+               "text": {
+                "en": "Hohoho. Endmin, this barrel of Originium bombs is ready for use. Blasting, demolishing, and rubble-clearing work has never been easier!",
+                "zh-TW": "管理員，源石炸藥桶已經可以使用了。只要在這樣的炸藥桶附近，就可以簡單方便地進行爆破、拆除、清除障礙工作！",
+                "zh-CN": "管理员，源石炸药桶已经可以使用了。只要在这样的炸药桶附近，就可以简单方便地进行爆破、拆除、清障工作！",
+                "ja": "管理人。源石爆薬樽が使えるようになったよ。これがあれば、爆発だけじゃなくて、解体とか、邪魔なものを壊したりもできるようになるんだ。",
+                "ko": "관리자님, 오리지늄 폭약통 준비가 끝났어요! 이렇게 폭약통 근처에 가면 간단하고 편리하게 폭파, 철거, 장애물 제거 작업을 진행할 수 있어요."
+               }
+              },
+              {
+               "key": "dlg_e1m3_9_005",
+               "speaker": {
+                "en": "Maymay",
+                "zh-TW": "梅梅",
+                "zh-CN": "梅梅",
+                "ja": "メイメイ",
+                "ko": "메이메이"
+               },
+               "text": {
+                "en": "Oh, and our AIC Factory has been deployed, right? Endmin, you can totally use the Factory to make *even more* explosives! Heehee!",
+                "zh-TW": "對了，集成工業系統已經投入使用了吧？管理員也可以透過集成工業系統大量生產爆炸物！嘿嘿！",
+                "zh-CN": "对了，集成工业系统已经投入使用了吧？管理员也可以通过集成工业系统批量生产爆炸物！嘿嘿！",
+                "ja": "そういえば、集成工業システムはもう動いてるんだよね！　集成工業システムを使えば、爆発物をもっともっとたくさん作れるから、それも忘れないで！",
+                "ko": "맞다, 통합 공업 시스템도 이미 가동하기 시작한 거 맞죠? 관리자님도 통합 공업 시스템을 사용하면 대량으로 폭발물을 생산하실 수 있어요! 헤헤!"
+               }
+              },
+              {
+               "key": "dlg_e1m3_9_004",
+               "speaker": {
+                "en": "Chen Qianyu",
+                "zh-TW": "陳千語",
+                "zh-CN": "陈千语",
+                "ja": "チェン・センユー",
+                "ko": "진천우"
+               },
+               "text": {
+                "en": "She ... really likes explosives.",
+                "zh-TW": "……她好像真的很喜歡爆炸物。",
+                "zh-CN": "……她好像真的很喜欢爆炸物。",
+                "ja": "なんか、ほんと……爆発好きなんだね。",
+                "ko": "...폭발물을 엄청나게 좋아하는 것 같네."
+               }
+              }
+             ],
+             []
+            ]
+           }
+          ],
+          [
+           {
+            "key": "dlg_e1m3_9_003",
+            "speaker": {
+             "en": "Maymay",
+             "zh-TW": "梅梅",
+             "zh-CN": "梅梅",
+             "ja": "メイメイ",
+             "ko": "메이메이"
+            },
+            "text": {
+             "en": "Hohoho. Endmin, this barrel of Originium bombs is ready for use. Blasting, demolishing, and rubble-clearing work has never been easier!",
+             "zh-TW": "管理員，源石炸藥桶已經可以使用了。只要在這樣的炸藥桶附近，就可以簡單方便地進行爆破、拆除、清除障礙工作！",
+             "zh-CN": "管理员，源石炸药桶已经可以使用了。只要在这样的炸药桶附近，就可以简单方便地进行爆破、拆除、清障工作！",
+             "ja": "管理人。源石爆薬樽が使えるようになったよ。これがあれば、爆発だけじゃなくて、解体とか、邪魔なものを壊したりもできるようになるんだ。",
+             "ko": "관리자님, 오리지늄 폭약통 준비가 끝났어요! 이렇게 폭약통 근처에 가면 간단하고 편리하게 폭파, 철거, 장애물 제거 작업을 진행할 수 있어요."
+            }
+           },
+           {
+            "key": "dlg_e1m3_9_005",
+            "speaker": {
+             "en": "Maymay",
+             "zh-TW": "梅梅",
+             "zh-CN": "梅梅",
+             "ja": "メイメイ",
+             "ko": "메이메이"
+            },
+            "text": {
+             "en": "Oh, and our AIC Factory has been deployed, right? Endmin, you can totally use the Factory to make *even more* explosives! Heehee!",
+             "zh-TW": "對了，集成工業系統已經投入使用了吧？管理員也可以透過集成工業系統大量生產爆炸物！嘿嘿！",
+             "zh-CN": "对了，集成工业系统已经投入使用了吧？管理员也可以通过集成工业系统批量生产爆炸物！嘿嘿！",
+             "ja": "そういえば、集成工業システムはもう動いてるんだよね！　集成工業システムを使えば、爆発物をもっともっとたくさん作れるから、それも忘れないで！",
+             "ko": "맞다, 통합 공업 시스템도 이미 가동하기 시작한 거 맞죠? 관리자님도 통합 공업 시스템을 사용하면 대량으로 폭발물을 생산하실 수 있어요! 헤헤!"
+            }
+           },
+           {
+            "key": "dlg_e1m3_9_004",
+            "speaker": {
+             "en": "Chen Qianyu",
+             "zh-TW": "陳千語",
+             "zh-CN": "陈千语",
+             "ja": "チェン・センユー",
+             "ko": "진천우"
+            },
+            "text": {
+             "en": "She ... really likes explosives.",
+             "zh-TW": "……她好像真的很喜歡爆炸物。",
+             "zh-CN": "……她好像真的很喜欢爆炸物。",
+             "ja": "なんか、ほんと……爆発好きなんだね。",
+             "ko": "...폭발물을 엄청나게 좋아하는 것 같네."
+            }
+           }
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#28"
+   ],
+   "objectives": [
+    {
+     "en": "Blast away the rubble blocking the arsenal entrance",
+     "zh-TW": "炸開軍械庫入口的建築殘骸",
+     "zh-CN": "炸开军械库入口的建筑残骸",
+     "ja": "武器庫入口の瓦礫を爆破する",
+     "ko": "무기고 입구의 건물 잔해를 폭파하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_27",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_27_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Right on target! I give that explosion a ten out of ten!",
+          "zh-TW": "厲害啊，正中靶心，滿分爆破！",
+          "zh-CN": "厉害呀，正中靶心，满分爆破！",
+          "ja": "やった、ど真ん中！　百発百中だよ！",
+          "ko": "우와, 정확하게 맞혔어. 만점짜리 폭발인걸!"
+         }
+        },
+        {
+         "key": "radio_e1m3_27_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Chen, I remember you making quite a scene with some fireworks. Perhaps you have a ... knack for demolition work...",
+          "zh-TW": "陳，我記得你曾經也因為煙火的事情弄出不小的動靜，也許你有這方面的天賦……",
+          "zh-CN": "陈，我记得你曾经也因为烟火的事情折腾出不小的动静，也许你有这方面的天赋……",
+          "ja": "そういえば、チェンは確か…前にも花火で大騒ぎしていた記憶がある。もしかして、才能があるのかも……",
+          "ko": "천우, 너 예전에도 폭죽으로 사고 친 적 있었잖아. 이쪽으로 재능이 있는 거 아니야?"
+         }
+        },
+        {
+         "key": "radio_e1m3_27_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "SHHHH!!! Not here! Not in front of so many people, Perly! That happened way, way back!",
+          "zh-TW": "噓！別、別當這麼多人的面說！都是過去的事了！",
+          "zh-CN": "嘘！别、别当这么多人的面说！都是过去的事了！",
+          "ja": "おっと……その話は……秘密！　むかーしむかしの話なんだから。",
+          "ko": "쉿! 그, 그만! 다른 사람 앞에서 그 얘기하지 마! 다 지난 일이잖아!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#29"
+   ],
+   "objectives": [
+    {
+     "en": "Find the missing arsenal engineer",
+     "zh-TW": "尋找失聯的武庫工程師",
+     "zh-CN": "寻找失联的武库工程师",
+     "ja": "行方不明の武庫エンジニアを捜す",
+     "ko": "실종된 무기고 공학자를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#30",
+    "e1m3_q#79",
+    "e1m3_q#76",
+    "e1m3_q#31",
+    "e1m3_q#78"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the arsenal engineer",
+     "zh-TW": "與武庫工程師交談",
+     "zh-CN": "与武库工程师交谈",
+     "ja": "武庫エンジニアと話す",
+     "ko": "무기고 공학자와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m3_10",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m3_10_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Hey, you alright—?",
+          "zh-TW": "喂，你沒事——",
+          "zh-CN": "喂，你没事——",
+          "ja": "おーい、大丈夫――",
+          "ko": "저기, 괜찮으신가요..."
+         }
+        },
+        {
+         "key": "dlg_e1m3_10_002",
+         "speaker": {
+          "en": "???",
+          "zh-TW": "？？？",
+          "zh-CN": "？？？",
+          "ja": "？？？",
+          "ko": "???"
+         },
+         "text": {
+          "en": "......",
+          "zh-TW": "……",
+          "zh-CN": "……",
+          "ja": "……",
+          "ko": "......"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e1m3_10_1_001",
+           "text": {
+            "en": "Is he...?",
+            "zh-TW": "他該不會已經……",
+            "zh-CN": "他该不会已经……",
+            "ja": "まさか……もう……",
+            "ko": "설마 이미 죽은 건가..."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e1m3_10_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Breathing is stable, no external injuries detected. He's likely unconscious from the blast.",
+          "zh-TW": "呼吸正常，未見顯著創口。可能是被衝擊後昏過去了。",
+          "zh-CN": "呼吸正常，未见显著创口。可能是被冲击后昏过去了。",
+          "ja": "呼吸は正常、外傷もなし。どうやら、衝撃で気絶してしまったようですね。",
+          "ko": "호흡은 정상이야, 눈에 띄는 외상도 없고. 외부 충격으로 잠깐 기절한 걸 거야."
+         }
+        },
+        {
+         "key": "dlg_e1m3_10_005",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Work ID says Semyon... His vitals look stable. Let's wake him up. Wait, Chen — go easy on him, alright?",
+          "zh-TW": "看工作證，他的名字是謝苗。基本生命徵象正常，把他叫起來吧。等等，陳，溫柔點。",
+          "zh-CN": "看工牌，他的名字是谢苗。基本生命体征无碍，把他喊起来吧。等等，陈，温柔点。",
+          "ja": "名札は……「セミョーン」さん……バイタルサインには問題なし。起こしてみましょう……チェン、待って！　優しくね。",
+          "ko": "명찰에 세묜이라고 돼 있네. 크게 이상은 없는 거 같으니까, 우선 깨우는 게 좋을 거 같아. 잠깐만, 천우야, 살살해야 돼?"
+         }
+        },
+        {
+         "key": "dlg_e1m3_10_019",
+         "speaker": {
+          "en": "Semyon",
+          "zh-TW": "謝苗",
+          "zh-CN": "谢苗",
+          "ja": "セミョーン",
+          "ko": "세묜"
+         },
+         "text": {
+          "en": "Wh... WHAT?! An Ankhorfall struck our Base...? Wait... Yeah. It's all coming back to me.",
+          "zh-TW": "什麼？！你說……錨點襲擊了基地？……等等……我想起來了。",
+          "zh-CN": "什么？！你说……锚点袭击了基地？……等等……我想起来了。",
+          "ja": "なに！？　アンカーが基地を襲撃したって？……待てよ……思い出した。",
+          "ko": "뭐라고요?! 앵커가... 기지를 습격했다고요?... 잠시만요... 생각났어요."
+         }
+        },
+        {
+         "key": "dlg_e1m3_10_007",
+         "speaker": {
+          "en": "Semyon",
+          "zh-TW": "謝苗",
+          "zh-CN": "谢苗",
+          "ja": "セミョーン",
+          "ko": "세묜"
+         },
+         "text": {
+          "en": "There was this very loud explosion and the entire place shook like jelly. Something then probably hit my head...",
+          "zh-TW": "確實有一聲巨響，然後天搖地動，有什麼東西砸到了我的頭……",
+          "zh-CN": "确实有一声巨响，然后天摇地动，有什么东西砸到了我的头……",
+          "ja": "何か、大きな音がして……それから地面が揺れて、何かが頭に当たって……",
+          "ko": "확실히 어디선가 큰 소리가 나더니, 땅이 흔들렸어요. 그리고 뭔가 제 머리에 부딪혔죠..."
+         }
+        },
+        {
+         "key": "dlg_e1m3_10_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "......",
+          "zh-TW": "……",
+          "zh-CN": "……",
+          "ja": "……",
+          "ko": "......"
+         }
+        },
+        {
+         "key": "dlg_e1m3_10_012",
+         "speaker": {
+          "en": "Semyon",
+          "zh-TW": "謝苗",
+          "zh-CN": "谢苗",
+          "ja": "セミョーン",
+          "ko": "세묜"
+         },
+         "text": {
+          "en": "Thank you, Endministrator and Supervisor Perlica. You saved my life. I must return to my post... Hngghh...",
+          "zh-TW": "管理員，佩麗卡監督，感謝你們的搭救，但我必須回到崗位上了……呃——",
+          "zh-CN": "管理员，佩丽卡监督，感谢你们的搭救，但我必须回到岗位上了……呃——",
+          "ja": "管理人、ペリカ監察官。窮地を救ってもらって感謝するよ。でも、すぐ持ち場に戻らないと……うっ……",
+          "ko": "관리자님, 펠리카 감독관님, 구해줘서 고맙습니다. 하지만 저는 제자리로 돌아가야 해요. 윽!"
+         }
+        },
+        {
+         "key": "dlg_e1m3_10_018",
+         "speaker": {
+          "en": "Semyon",
+          "zh-TW": "謝苗",
+          "zh-CN": "谢苗",
+          "ja": "セミョーン",
+          "ko": "세묜"
+         },
+         "text": {
+          "en": "Fortunately ... this arsenal still seems intact. Take a piece or two. It's my duty to make sure you're wielding the best weapons we have.",
+          "zh-TW": "幸好軍械庫沒受太多損失。請帶上一件吧，我得保證各位手裡的武器是最可靠的。",
+          "zh-CN": "幸好军械库没受太多损失。请带上一件吧，我得保证各位手里的武器是最可靠的。",
+          "ja": "幸いなことに、武器庫の被害はほとんどなかった。武器を1つ持っていってくれ。皆が使う武器には、ちゃんと責任を持ちたいんだ。",
+          "ko": "그래도 무기고가 큰 피해를 보지 않아서 다행이에요. 아, 무기 하나씩 챙겨가세요. 진짜 괜찮은 무기들이라는 건 제가 보증할게요."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_map01_lv001_env_10_1_002",
+           "text": {
+            "en": "Check weapon arsenal",
+            "zh-TW": "查看武器庫存",
+            "zh-CN": "查看武器库存",
+            "ja": "武器の在庫を確認する",
+            "ko": "무기 재고 보기."
+           },
+           "lines": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#66"
+   ],
+   "objectives": [
+    {
+     "en": "Read the message from Andre",
+     "zh-TW": "查看安德烈傳來的訊息",
+     "zh-CN": "查看安德烈发来的消息",
+     "ja": "アンドレイから届いたメッセージを確認する",
+     "ko": "안드레가 보낸 메시지를 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#39"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the underground lab",
+     "zh-TW": "前往地下實驗室",
+     "zh-CN": "前往地下实验室",
+     "ja": "地下実験室に向かう",
+     "ko": "지하 실험실로 이동하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m3_8",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m3_8_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Speaking of which, the Valley won't be the only place that's getting an AIC Factory, right?",
+          "zh-TW": "說起來，集成工業系統並不打算只在谷地應用吧？",
+          "zh-CN": "说起来，集成工业系统并不打算只在谷地应用吧？",
+          "ja": "あのさ、集成工業システムって、四号谷地以外でも使うんだよね？",
+          "ko": "근데 말이야, 통합 공업 시스템을 협곡에만 쓸 건 아니지?"
+         }
+        },
+        {
+         "key": "radio_e1m3_8_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Valley IV is the first step for the AIC Factory. Our plan is to deploy the AIC in various regions along the frontiers.",
+          "zh-TW": "四號谷地只是集成工業系統的第一站。將來，我們還會把它推廣到開拓區各處。",
+          "zh-CN": "四号谷地只是集成工业系统的第一站。将来，我们还会把它推广到开拓区各处。",
+          "ja": "ええ。あくまで四号谷地は最初の一歩。これから、開拓エリアに広げていくつもりよ。",
+          "ko": "4번 협곡은 통합 공업 시스템의 시작점일 뿐이야. 나중에는 개척 지역 각지에서 시스템을 사용할 수 있도록 조금씩 확대해 나가야지."
+         }
+        },
+        {
+         "key": "radio_e1m3_8_004",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "So what happens after that?",
+          "zh-TW": "再之後呢？",
+          "zh-CN": "再之后呢？",
+          "ja": "で、その次は？",
+          "ko": "그리고는?"
+         }
+        },
+        {
+         "key": "radio_e1m3_8_005",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Uh ... after that?",
+          "zh-TW": "嗯？之後？",
+          "zh-CN": "嗯？之后？",
+          "ja": "……その次？",
+          "ko": "음? 그리고?"
+         }
+        },
+        {
+         "key": "radio_e1m3_8_006",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Yeah. Once we step into the frontiers, what do you want to see? Brand new cities? Or cozy homes for everybody?",
+          "zh-TW": "進入開拓區之後。你想見到什麼樣的景色？城市興起？還是想看到所有人都能安居樂業？",
+          "zh-CN": "进入开拓区之后。你想见到什么样的景色？城市兴起？还是想看到所有人都能安居乐业？",
+          "ja": "うん。開拓エリアをさ、どんなふうにしたいのかなって。都市をいっぱい作るとか？　それとも、みんながずっと同じところで幸せに暮らせるように、とか？",
+          "ko": "개척 지역까지 들어서면 어떤 모습을 보고 싶어? 도시가 건설되는 것? 아니면 모두가 안락하고 행복하게 사는 모습?"
+         }
+        },
+        {
+         "key": "radio_e1m3_8_007",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "...I actually hope to see all those visions you listed.",
+          "zh-TW": "……這些景象我都想見到。",
+          "zh-CN": "……这些景象我都想见到。",
+          "ja": "……どれも、全部……見てみたい。",
+          "ko": "...그런 모습을 내 눈으로 직접 볼 수 있다면 정말 좋을 것 같아."
+         }
+        },
+        {
+         "key": "radio_e1m3_8_008",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "But truth be told, I never thought about the question you asked. Perhaps ... I only hope to witness the fulfillment of a long-held wish.",
+          "zh-TW": "不過，我還真沒想過這個問題。也許……我只是想看見長久以來的願望塵埃落定的那一刻。",
+          "zh-CN": "不过，我还真没想过这个问题。也许……我只是想看见长久以来的愿望尘埃落定的那一刻。",
+          "ja": "でも、ちゃんと考えたことはなかったわ。もしかすると……ずっと願い続けたことが叶う瞬間を見たいだけなのかもしれない……",
+          "ko": "그러고 보니, 한 번도 그런 문제를 생각해 본 적이 없네. 어쩌면... 난 그냥 오랫동안 바라왔던 소원이 이뤄지는 순간을 보고 싶었던 걸지도 몰라."
+         }
+        },
+        {
+         "key": "radio_e1m3_8_009",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Oh, a wish from Perly... I bet it's something noble and compassionate.",
+          "zh-TW": "佩麗卡的願望，一定又正經又善良吧。",
+          "zh-CN": "佩丽卡的愿望，一定又正经又善良吧。",
+          "ja": "そっか。でも、ペリカの願いなら……なんか、きっと真面目で優しいやつなんだろうな。",
+          "ko": "펠리카의 소원은 분명 올바르고 선한 걸 거야."
+         }
+        },
+        {
+         "key": "radio_e1m3_8_010",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Uhm, no, it's not a wish from me. It came from someone else ... someone who shared it with me.",
+          "zh-TW": "不，不是我的心願。是……別人的願望。別人給我的願望。",
+          "zh-CN": "不，不是我的心愿。是……别人的愿望。别人给我的愿望。",
+          "ja": "ううん、違うの。私の願いではなくて……他の、誰かの願い。皆から預かった、私への願い……",
+          "ko": "아니, 그건 내 소원이 아니야. 다른... 사람의 소원이야. 다른 사람이 내게 준 소원이지."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#22",
+    "e1m3_q#38"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Andre",
+     "zh-TW": "與安德烈交談",
+     "zh-CN": "与安德烈交谈",
+     "ja": "アンドレイと話す",
+     "ko": "안드레와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#42",
+    "e1m3_q#41"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the base and talk to Director Qin",
+     "zh-TW": "返回基地，與秦茳尺交談",
+     "zh-CN": "返回基地，与秦茳尺交谈",
+     "ja": "基地に戻ってシン・ジャンチーと話す",
+     "ko": "기지로 돌아가서 진강척과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m3_q#44",
+    "e1m3_q#65",
+    "e1m3_q#45",
+    "e1m3_q#46"
+   ],
+   "objectives": [
+    {
+     "en": "Fix the Hub Base comms node",
+     "zh-TW": "修復樞紐區基地通訊節點",
+     "zh-CN": "修复枢纽区基地通讯节点",
+     "ja": "中枢基地の通信システムを修理する",
+     "ko": "거점 지역 기지의 통신 노드를 수리하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m3_16",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m3_16_001",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "The Security Division and the crew mates managed to find some pieces of gear from our stockpile. Though they're not top notch, equipping them is at least better than nothing.",
+          "zh-TW": "防衛科和工人們剛剛找回了一些庫存裝備。雖然規格不高，總比沒有踏實一些。",
+          "zh-CN": "防卫科和工人们刚刚找回了一些库存装备。虽然规格不高，总比没有踏实一些。",
+          "ja": "警備課と作業員が、備蓄装備を回収してきました。性能はそれほど高くはありませんが……何もないよりは、ずっと安心です。",
+          "ko": "보안과랑 작업자들이 방금 예비 장비 몇 개를 찾아왔어요. 성능이 뛰어난 건 아니지만, 없는 것보단 훨씬 나을 거예요."
+         }
+        },
+        {
+         "key": "dlg_e1m3_16_002",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "When the Ankhor came crashing down on us, I did my best to keep my cool and soldier on. But truth be told, my mind turned into a total mess.",
+          "zh-TW": "錨點落下的時候，我雖然強裝鎮定，但心裡真的一團亂麻。",
+          "zh-CN": "锚点落下的时候，我虽然强装镇定，但心里真的一团乱麻。",
+          "ja": "アンカーが落下したとき、平静を装ってはいましたが……内心は、本当に穏やかではありませんでした。",
+          "ko": "앵커가 떨어졌을 때 겉으로는 침착한 척했지만, 사실 속으로는 정말 불안했어요."
+         }
+        },
+        {
+         "key": "dlg_e1m3_16_003",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Your intervention helped us through the worst of this crisis. You also sped up our recovery and post-disaster relief work...",
+          "zh-TW": "但是在各位的幫助下，我們不僅平穩渡過了難關，修復工作甚至比預期更快地展開……",
+          "zh-CN": "但是在各位的帮助下，我们不仅平稳渡过了难关，修复工作甚至比预期更快地展开……",
+          "ja": "しかし、皆さんのおかげで……危機を乗り越えられただけではなく、修復作業も想像よりずっと順調に進んでいます。",
+          "ko": "하지만 여러분의 도움 덕분에 순조롭게 위기를 넘겼을 뿐만 아니라, 복구 작업도 예상보다 훨씬 빠르게 진행되고 있어요..."
+         }
+        },
+        {
+         "key": "dlg_e1m3_16_004",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "It is my genuine wish, on behalf of the Hub Base and all site personnel, to express our everlasting gratitude for your help.",
+          "zh-TW": "我很想代表樞紐區基地，正式向各位道謝。",
+          "zh-CN": "我很想代表枢纽区基地，正式向各位道谢。",
+          "ja": "中枢基地を代表して、皆さんにお礼をさせてください。本当にありがとうございました。",
+          "ko": "다시 한번 거점 지역 기지를 대표해서 여러분께 감사 인사를 전하고 싶어요."
+         }
+        },
+        {
+         "key": "dlg_e1m3_16_005",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Oh and by the way, I actually planned a nice little reception for you. Once things get back on track at the Base, I'll try to organize another party for you.",
+          "zh-TW": "啊，當然，本來安排的接待也擱置了。等到一切恢復正常，一定要給我機會補上。",
+          "zh-CN": "啊，当然，本来安排的接待也搁置了。等到一切恢复正常，一定要给我机会补上。",
+          "ja": "それから、もう1つ！　予定していた歓迎会ですが。状況が落ち着いたら、改めて埋め合わせしますね。",
+          "ko": "아, 그리고 갑자기 이런 상황이 생겨서 제대로 여러분을 접대하지도 못했는데, 모든 게 정상으로 돌아가면 반드시 만회하게 해주세요."
+         }
+        },
+        {
+         "key": "dlg_e1m3_16_006",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Endmin, Supervisor Perlica, and Operator Chen...",
+          "zh-TW": "管理員，佩麗卡監督，陳千語幹員。",
+          "zh-CN": "管理员，佩丽卡监督，陈千语干员。",
+          "ja": "ペリカ監察官、チェン、そして……管理人。",
+          "ko": "관리자님, 펠리카 감독관님, 그리고 진천우 오퍼레이터님."
+         }
+        },
+        {
+         "key": "dlg_e1m3_16_007",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Never bite more than you can chew, and do not press a desperate foe. It's always better to be safe than sorry. You already did a lot for us and people at the Hub Base only wish to see you return safely.",
+          "zh-TW": "無論如何，不要勉強自己。你們已經做到了很多，窮寇莫追，過猶不及。這裡還有人等著你們回來。",
+          "zh-CN": "无论如何，不要勉强自己。你们已经做到了很多，穷寇莫追，过犹不及。这里还有人等着你们回来。",
+          "ja": "決して、無理はしないように。もう十分、よくやってくださいました。それから、ここに皆さんの帰りを待っている人がいることも、お忘れなく。",
+          "ko": "절대 무리하지 마세요. 여러분은 이미 충분히 많은 일들을 해내셨어요, 그러니 너무 부담 갖지 않으셔도 돼요. 여기서 여러분이 돌아오시는 걸 기다리는 사람들이 있으니까요."
+         }
+        },
+        {
+         "key": "dlg_e1m3_16_008",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "I understand, Director Qin. We all do.",
+          "zh-TW": "嗯。我們明白。",
+          "zh-CN": "嗯。我们明白。",
+          "ja": "ええ、わかっている。",
+          "ko": "네, 알겠어요."
+         }
+        },
+        {
+         "key": "dlg_e1m3_16_009",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Heheh. You can count on me!",
+          "zh-TW": "嘿嘿，您就放心吧！",
+          "zh-CN": "嘿嘿，您就放心吧！",
+          "ja": "へへ、全然……大丈夫だよ！",
+          "ko": "헤헤, 걱정 말고 맡겨주세요!"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e1m3_16_1_001",
+           "text": {
+            "en": "We can easily handle the Landbreakers.",
+            "zh-TW": "區區裂地者不足掛齒。",
+            "zh-CN": "区区裂地者不足挂齿。",
+            "ja": "たかがランドブレーカー、大したことないよ。",
+            "ko": "랜드브레이커는 우리의 상대가 되지 않아요."
+           },
+           "lines": []
+          },
+          {
+           "key": "option_dlg_e1m3_16_1_002",
+           "text": {
+            "en": "We'll get to the bottom of this.",
+            "zh-TW": "我們會查明真相的。",
+            "zh-CN": "我们会查明真相的。",
+            "ja": "必ず真実を明らかにしてみせる。",
+            "ko": "저희가 꼭 진실을 밝혀낼게요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e1m3_16_010",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Alright, then. Good luck out there.",
+          "zh-TW": "那，祝你們一切順利。",
+          "zh-CN": "那，祝你们一切顺利。",
+          "ja": "では、皆さんの無事とご武運をお祈りします。",
+          "ko": "그럼, 행운을 빌게요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m3_q#80"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the arsenal engineer",
+     "zh-TW": "與武庫工程師交談",
+     "zh-CN": "与武库工程师交谈",
+     "ja": "武庫エンジニアと話す",
+     "ko": "무기고 공학자와 대화하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m3_4d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_4d5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Look. The Landbreakers really turned this place upside down. They seem to be looking for something...",
+        "zh-TW": "你們看，裂地者把這裡全翻了一遍。他們好像是在找些什麼……",
+        "zh-CN": "你们看，裂地者把这里全翻了一遍。他们好像是在找些什么……",
+        "ja": "ここは……ランドブレーカーが何かを探していたみたいね。随分荒らされている……",
+        "ko": "이걸 봐, 랜드브레이커가 여길 한바탕 뒤집어 놨어. 대체 뭘 찾고 있는 걸까..."
+       }
+      },
+      {
+       "key": "dlg_e1m3_4d5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wait. Don't tell me that the LBs are really after the parts. What would they use them for?",
+        "zh-TW": "難道真是為了零件來的？那些東西裂地者拿著也沒用吧？",
+        "zh-CN": "难道真是冲着零件来的？那些东西裂地者拿着也没用吧？",
+        "ja": "やっぱり、「パーツ」が目当てなのかな。なんか、ランドブレーカーには意味ない感じしちゃうけど。",
+        "ko": "설마 진짜 부품을 노리고 온 걸까? 그런 걸 랜드브레이커가 가져가 봐야 쓸모가 없을 텐데?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_4d5_1_001",
+         "text": {
+          "en": "And where are all the crew mates?",
+          "zh-TW": "而且還沒有看到工人們。",
+          "zh-CN": "而且还没有看到工人们。",
+          "ja": "それに、作業員の姿が見えない……",
+          "ko": "게다가 작업자분들도 안 보여."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m3_4d5_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I hope they have evacuated to safety... Perhaps we should do another sweep, just to be sure.",
+        "zh-TW": "希望他們已經提前撤離了……保險起見，我們最好再搜索一遍。",
+        "zh-CN": "希望他们已经提前撤离了……保险起见，我们最好再搜索一遍。",
+        "ja": "きっと、皆避難していると思いますが……念のため、この周辺を調べておきましょう。",
+        "ko": "제대로 잘 대피한 거라면 좋겠지만... 만일을 대비해서 다시 한번 수색해 보자."
+       }
+      },
+      {
+       "key": "dlg_e1m3_4d5_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Give the area a scan, Endmin. The scanner might be able to locate some useful information.",
+        "zh-TW": "管理員，請使用掃描功能檢查周邊環境，也許能找到更多有用的資訊。",
+        "zh-CN": "管理员，请使用扫描功能检查周边环境，也许能找到更多有用的信息。",
+        "ja": "管理人。スキャン機能を使ってみてください。何か手がかりが残されているかもしれません。",
+        "ko": "관리자, 스캔 기능을 사용하면 주변 환경을 확인해 볼 수 있어. 뭔가 유용한 정보를 찾을 수 있을지도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m3_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_5_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Don't be afraid. We're the Endfield Crisis Team. You're now safe.",
+        "zh-TW": "別緊張，我們是終末地危機處理小組。你們現在安全了。",
+        "zh-CN": "别紧张，我们是终末地危机处理小组。你们现在安全了。",
+        "ja": "落ち着いて。私たちはエンドフィールドの危機対策班よ。もう心配いらないわ。",
+        "ko": "저희는 엔드필드 위기 대책팀이에요. 긴장하지 않으셔도 돼요. 이제 안전해요."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Yeah. We totally defeated those Landbreakers. They'll trouble you no more!",
+        "zh-TW": "裂地者已經被趕跑，你們不用再擔心了！",
+        "zh-CN": "裂地者已经被赶跑，你们不用再担心了！",
+        "ja": "ランドブレーカー、みんなやっちゃったし。大丈夫！",
+        "ko": "랜드브레이커들은 이미 다 쫓아냈으니, 걱정하지 마세요."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5_003",
+       "speaker": {
+        "en": "Vannikov",
+        "zh-TW": "萬尼科夫",
+        "zh-CN": "万尼科夫",
+        "ja": "ヴァンニコフ",
+        "ko": "반니코프"
+       },
+       "text": {
+        "en": "Oh... Thank you all! We're finally safe!",
+        "zh-TW": "這可真是……太謝謝了！終於得救了！",
+        "zh-CN": "这可……太谢谢了！终于得救了！",
+        "ja": "本当にありがとう！　助かった……",
+        "ko": "정말... 감사드립니다! 드디어 살았어요!"
+       }
+      },
+      {
+       "key": "dlg_e1m3_5_004",
+       "speaker": {
+        "en": "Dahlia",
+        "zh-TW": "達莉亞",
+        "zh-CN": "达莉亚",
+        "ja": "ダリア",
+        "ko": "달리아"
+       },
+       "text": {
+        "en": "Our security cameras found the Landbreaker mobs heading this way. We stopped our work immediately, then took this set of equipment and the accompanying technical documents with us.",
+        "zh-TW": "我們從監視器裡看到有裂地者朝這裡來，就趕快丟下手裡的工作，先搬走了這套設備和它旁邊的資料。",
+        "zh-CN": "我们从监控里看到有裂地者朝这里来，就赶紧丢下手里的活，先搬走了这套设备和它边上的资料。",
+        "ja": "こっちに向かってくるランドブレーカーが監視システムに映ったのを見て、すぐに作業を中断してこの機械と資料を運び出したのよ。",
+        "ko": "감시 카메라에 랜드브레이커가 이쪽으로 오는 모습이 잡히자마자, 하던 일을 모두 멈추고 우선 이 설비랑 근처에 있던 자료부터 옮겼거든요."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5_005",
+       "speaker": {
+        "en": "Vannikov",
+        "zh-TW": "萬尼科夫",
+        "zh-CN": "万尼科夫",
+        "ja": "ヴァンニコフ",
+        "ko": "반니코프"
+       },
+       "text": {
+        "en": "We got no idea what it's for, but the packaging label says it's top priority. It's covered in Endfield logos. You came for this, right? Guess we really did save something important.",
+        "zh-TW": "我們不知道它是做什麼用的，但它的包裝上備註著很高的優先等級，還有終末地的標誌。你們就是為了它來的吧？我們是不是立功了？",
+        "zh-CN": "我们不知道它是做什么用的，但它的包装上备注着很高的优先等级，还有终末地的标志。你们就是为了它来的吧？我们是不是立功了？",
+        "ja": "何に使われるものかはわからなかったが、外に優先度が高いと書かれてたし、エンドフィールドのマークもある。ここに来た理由はこれだろ？　俺たちも役に立ったってことか？",
+        "ko": "어디에 쓰는 건지 잘 모르겠지만, 포장에 등급이 매우 높은 레벨로 표기되어 있었고 엔드필드의 마크까지 있길래 중요한 거로 생각했어요. 여러분들은 이 설비 때문에 오신 건가요? 저희가 도움이 된 건가요?"
+       }
+      },
+      {
+       "key": "dlg_e1m3_5_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...This is it. This is the set of prototype parts that Mr. Andre mentioned.",
+        "zh-TW": "……的確是安德烈先生提到的原型機零件。",
+        "zh-CN": "……确实是安德烈先生提到的原型机零件。",
+        "ja": "……これは確かに、アンドレイさんが言っていた試作モデルのパーツね。",
+        "ko": "...확실히 안드레 씨가 얘기했던 프로토타입 부품이야."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Thank you. The two of you acted in a decisive and timely manner to save a key asset of Endfield Industries. Now that it's been recovered, I shall relay your actions to the site director.",
+        "zh-TW": "多虧了二位及時應變。這套設備現在由終末地接收了，我會把二位的事蹟轉告給基地負責人。",
+        "zh-CN": "多亏了二位及时应变。这套设备现在由终末地接收了，我会把二位的事迹转告给基地负责人。",
+        "ja": "2人とも、適切な対応ね。感謝するわ。この機械はエンドフィールドが引き取る。基地の担当者にも伝えておく。",
+        "ko": "두 분이 신속하게 대응해 주신 덕분에 설비가 안전할 수 있었어요. 지금부터는 엔드필드에서 맡을게요. 두 분의 노력은 제가 기지 책임자에게 꼭 전달하겠습니다."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5_009",
+       "speaker": {
+        "en": "Vannikov",
+        "zh-TW": "萬尼科夫",
+        "zh-CN": "万尼科夫",
+        "ja": "ヴァンニコフ",
+        "ko": "반니코프"
+       },
+       "text": {
+        "en": "Great! Oh, we also found a few other things... These combat records might be useful to you. Please take them.",
+        "zh-TW": "對了，我們還找到了幾樣別的東西……這些作戰紀錄各位也許用得上，請收下吧。",
+        "zh-CN": "对了，我们还找到了别的几样东西……这些作战记录各位也许用得上，请收下吧。",
+        "ja": "それと、この作戦記録だが……あんたたちの役に立ちそうじゃないか？　持っていきな。",
+        "ko": "아, 그리고 또 이런 것도 찾았습니다... 이 작전 기록들이 여러분한테 도움이 될지도 모르겠네요, 받아주세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m3_5d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_5d5_002",
+       "speaker": {
+        "en": "Dahlia",
+        "zh-TW": "達莉亞",
+        "zh-CN": "达莉亚",
+        "ja": "ダリア",
+        "ko": "달리아"
+       },
+       "text": {
+        "en": "Since the Landbreakers are gone, we should start the emergency repairs. They should last until the Base sends more people and materials for a proper makeover...",
+        "zh-TW": "裂地者都被打敗了，這樣我們就可以做一些緊急修復。然後就等基地再送點人手和材料過來……",
+        "zh-CN": "裂地者都被打败了，这样我们就可以做一些应急修复。接着就等基地再送点人手和材料过来……",
+        "ja": "でも、ランドブレーカーを倒してくれたから、緊急修理ができそうね。あとは、基地から人員と材料さえ来れば……",
+        "ko": "휴... 랜드브레이커가 다 처리됐으니, 일단은 급한 대로라도 수리할 수 있을 것 같아요. 그다음에, 기지에서 인력이랑 재료가 오기를 기다려봐야죠..."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5d5_003",
+       "speaker": {
+        "en": "Dahlia",
+        "zh-TW": "達莉亞",
+        "zh-CN": "达莉亚",
+        "ja": "ダリア",
+        "ko": "달리아"
+       },
+       "text": {
+        "en": "You know, we really appreciate all the help you gave us, my Endfielder friends. Things look good for now.",
+        "zh-TW": "我們這裡沒問題了，各位也繼續自己的任務吧，感謝你們，真的，非常感謝。",
+        "zh-CN": "我们这里没问题了。各位也继续自己的任务吧。感谢你们。真的，感谢你们。",
+        "ja": "ここはもう大丈夫よ。皆さんの仕事を続けてもらっていいわ。助けてくれて、本当にありがとう！",
+        "ko": "이제 남은 건 저희 쪽에서 처리해 볼게요. 구해주셔서 정말 감사해요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m3_5d7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_5d7_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hoo... They just won't give up. What is it, Perlica? Thinking about something?",
+        "zh-TW": "呼……真是沒完沒了。怎麼了，佩麗卡？在想什麼？",
+        "zh-CN": "呼……真是没完没了。怎么了，佩丽卡？在想什么？",
+        "ja": "ふう……キリないよ……ん？　ペリカ、どうしたの？",
+        "ko": "후... 진짜 해도 해도 끝이 없네. 왜 그래, 펠리카? 무슨 생각 하고 있어?"
+       }
+      },
+      {
+       "key": "dlg_e1m3_5d7_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Those Landbreakers... You heard what they said. Their leader is looking for the parts and the documents.",
+        "zh-TW": "裂地者。你們剛剛應該也聽到了，他們的首領在尋找這些零件和資料。",
+        "zh-CN": "裂地者。你们刚刚应该也听到了，他们的首领在寻找这些零件和资料。",
+        "ja": "ランドブレーカーの……さっき言っていたことが気になって。「お頭が箱を探している」と……",
+        "ko": "랜드브레이커 말이야. 방금 너희들도 들었겠지만, 지금 랜드브레이커의 리더가 이 부품이랑 자료를 찾고 있는 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5d7_009",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "But why would the LBs want the documents? I mean, can they even understand this stack of technobabble?",
+        "zh-TW": "可是這些東西對他們來說，不是比無字天書還天書嗎？",
+        "zh-CN": "可这些东西对他们来说，不是比无字天书还天书么？",
+        "ja": "そもそもさ、ランドブレーカーには全然わかんなそうなのにね。",
+        "ko": "근데 랜드브레이커 입장에서는 너무 해독하기 어려운 물건 아닐까?"
+       }
+      },
+      {
+       "key": "dlg_e1m3_5d7_014",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "What's even more suspicious is... Mr. Andre mentioned that he ordered and paid for the Originium modification parts himself. How would the Landbreakers acquire such information...?",
+        "zh-TW": "而且，安德烈先生說過，這些源石改裝零件是他自掏腰包訂購的，裂地者怎麼會連這種消息都知道……",
+        "zh-CN": "而且，安德烈先生说过，这些源石改装零件是他自掏腰包订购的，裂地者怎么会连这种信息都知道……",
+        "ja": "それに、アンドレイさんは「自腹で特殊パーツを買った」と言っていた……どうして、ランドブレーカーがその情報を？",
+        "ko": "그렇겠지, 게다가 안드레 씨는 이 오리지늄 개조 부품을 자기가 직접 샀다고 하셨어. 랜드브레이커가 어떻게 이런 정보까지 알고 있는 걸까..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_5d7_1_001",
+         "text": {
+          "en": "What is that Prototype for anyway?",
+          "zh-TW": "那台原型機是做什麼用的？",
+          "zh-CN": "那台原型机是做什么用的？",
+          "ja": "試作モデルは、何に使うものなんだろう。",
+          "ko": "저 프로토타입은 어디다 쓰는 거야?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m3_5d7_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Mr. Andre should know more than us. Endfield has worked together with the UWST for quite a while. We often carry out joint engineering projects together.",
+        "zh-TW": "安德烈先生更清楚相關細節。終末地和工團合作了很長時間，經常彼此分享一些工程任務。",
+        "zh-CN": "安德烈先生更清楚相关细节。终末地和工团合作了很长时间，经常彼此分享一些工程任务。",
+        "ja": "詳細はアンドレイさんに聞いたほうがいいでしょう。エンドフィールドと工業団は長年協力して、いろいろなプロジェクトを進めているのです。",
+        "ko": "자세한 내용은 안드레 씨가 가장 잘 알고 계실 거야. 엔드필드랑 공단은 오랫동안 협력해 왔거든. 종종 서로 공학 임무를 공유하곤 했어."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5d7_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The UWST has spent years researching the Æther Rift of Valley IV. They have constructed an Æther Test Site at the Power Plateau for this purpose.",
+        "zh-TW": "聯盟工團過去一直在對四號谷地的超域裂隙進行研究，供能高地就有工團建設的超域實驗場。",
+        "zh-CN": "联盟工团过去一直在对四号谷地的超域裂隙进行研究，供能高地就有工团建设的超域试验场。",
+        "ja": "工業団は四号谷地の裂け目についてずっと研究を続けていましたし、エネルギー高地には超域実験場もあります。",
+        "ko": "연맹 공단은 예전부터 4번 협곡의 초자연 균열에 관해서 연구해 왔어. 에너지 공급 고지에도 공단이 건설한 초자연 실험장이 있고."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5d7_013",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Though it does make little sense, I have a feeling that these Landbreakers are indeed looking for our technology and products.",
+        "zh-TW": "雖然聽起來很不可思議，但裂地者似乎真的在尋找我們的技術產物。",
+        "zh-CN": "虽然听起来很不可思议，但裂地者似乎真的在寻找我们的技术产物。",
+        "ja": "信じがたい話ではありますが……ランドブレーカーが探しているのは、私たちの「技術的な成果」で間違いなさそうですね。",
+        "ko": "이상하게 들릴지도 모르지만, 랜드브레이커가 지금 우리의 기술로 만든 생산품을 찾고 있는 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e1m3_5d7_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We'll get to the bottom of this afterwards. The good news is that we successfully secured the processing center and recovered the parts and the documents. We should head back to Mr. Andre.",
+        "zh-TW": "之後再調查吧。無論如何，我們確保了副產物中心的安全，也找到了零件和資料。先回安德烈先生那裡吧。",
+        "zh-CN": "之后再调查吧。无论如何，我们确保了副产物中心的安全，也找到了零件和资料。先回安德烈先生那里吧。",
+        "ja": "それについては、また後で調べましょう。副産物センターの安全は確保できましたし、パーツと資料も見つかりました。先に、アンドレイさんに報告しておかないと……",
+        "ko": "나중에 다시 조사해 보자. 어쨌든... 이젠 부산물 센터도 안전해졌고, 부품이랑 자료도 다 찾았으니까. 일단 안드레 씨가 있는 곳으로 돌아가자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m3_8",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_8_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Originium Powder? I am sure Big Owl knows how to make it, right?",
+        "zh-TW": "源石粉末啊，沒問題，胖大鳥一定能搞定，對吧？",
+        "zh-CN": "源石粉末啊，没事，胖大鸟一定能搞定，对吧？",
+        "ja": "源石粉末かあ……まあ、毛玉じいならさ、なんとかできるよ。ね？",
+        "ko": "오리지늄 가루... 문제없지. 부엉이 삼촌이 해결해 줄 거죠?"
+       }
+      },
+      {
+       "key": "dlg_e1m3_8_002",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Of course I do! It's time to reveal the Shredding Unit! Mineral ores, metals, plants, it doesn't matter! You name it, it *sshhrreeds* it! This is your penultimate shredding solution, proudly designed by Endfield Industries!",
+        "zh-TW": "當然，現在輪到粉碎機登場了！幾乎所有原材料它都能處理，礦石、藥草，只要你能叫出名字的，全都能碎成粉末。這就是終末地設計的通用解決方案！",
+        "zh-CN": "当然，现在轮到粉碎机登场了！几乎所有原材料它都能处理，矿石、药草，只要你能叫上名字的，全都能碎成粉末。这就是终末地设计的通用解决方案！",
+        "ja": "うんうん。今回は粉砕機の出番だな。鉱石、薬草……なんでも粉々にできる。エンドフィールド謹製、万能の機械だ！",
+        "ko": "당연하지, 이제 분쇄기가 등장할 차례인가! 분쇄기는 거의 모든 원자재를 처리할 수 있지. 광석, 약초 등 이름이 있는 건 전부 가루로 만들 수 있어. 이게 바로 엔드필드에서 설계한 만능 해결책!"
+       }
+      },
+      {
+       "key": "dlg_e1m3_8_003",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Head to the PAC and use it to construct a Shredding Unit. The PAC is meeting all our expectations so far ... we just don't have a lot of numbers from field operations. We're counting on you to generate the data, Endmin.",
+        "zh-TW": "前往協議核心就可以製造粉碎機了。協議核心的功能如預期般強大……不過還缺乏實際數據，希望管理員多多留意。",
+        "zh-CN": "前往协议核心就可以制造粉碎机了。协议核心的功能如预期般强大……不过还缺乏实地数据，希望管理员多多留意。",
+        "ja": "協約核心に行けば、粉砕機を作れる。やっぱり協約核心はすごい……予測通りだ！　でも、まだ実地データが不足しているから、管理人、まだまだ手伝ってくれると助かるよ。",
+        "ko": "프로토콜 코어로 가면 분쇄기를 제작할 수 있어. 프로토콜 코어의 기능이 예상만큼 강력하긴 하겠지만... 현장 데이터는 아직도 좀 부족하거든, 관리자가 신경 좀 써줘."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m3_10d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_10d5_001",
+       "speaker": {
+        "en": "Semyon",
+        "zh-TW": "謝苗",
+        "zh-CN": "谢苗",
+        "ja": "セミョーン",
+        "ko": "세묜"
+       },
+       "text": {
+        "en": "...Good. It puts my mind at ease knowing I could help.",
+        "zh-TW": "……好，能幫上點忙，我也算安心了。",
+        "zh-CN": "……好，能帮上点忙，我也算安心了。",
+        "ja": "……少しでも役に立てたなら、よかったよ。",
+        "ko": "...좋아요, 그나마 도움을 드릴 수 있어서, 저도 마음이 좀 놓이네요."
+       }
+      },
+      {
+       "key": "dlg_e1m3_10d5_002",
+       "speaker": {
+        "en": "Semyon",
+        "zh-TW": "謝苗",
+        "zh-CN": "谢苗",
+        "ja": "セミョーン",
+        "ko": "세묜"
+       },
+       "text": {
+        "en": "I still have some gear in stock. Come find me if you need anything.",
+        "zh-TW": "我這還有些庫存。如果你們有需要，隨時可以來採買裝備。",
+        "zh-CN": "我这还有些库存。如果你们有需要，随时可以来采买装备。",
+        "ja": "まだ在庫はある。またいつでも見に来てくれ。",
+        "ko": "재고는 더 있으니, 필요하시다면 언제든지 찾아오세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e1m3_13",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_13_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Hoo! Activation success...! Can you hear me? Helloooo? Are you there, my little buddy? TA-TA?",
+        "zh-TW": "哦！順利啟動了……聽得見我說話嗎？嘿，你好？TA-TA？",
+        "zh-CN": "哦！顺利启动了……听得见我说话吗？嘿，你好？TA-TA？",
+        "ja": "よし、起動できた……聞こえてるかな？　おーい、もしもし。TA-TA？",
+        "ko": "오! 순조롭게 가동됐구먼... 내 목소리 들리나? 음, 안녕? TA-TA?"
+       }
+      },
+      {
+       "key": "dlg_e1m3_13_003",
+       "speaker": {
+        "en": "TA-TA Prototype",
+        "zh-TW": "TA-TA原型機",
+        "zh-CN": "TA-TA原型机",
+        "ja": "TA-TA試作モデル",
+        "ko": "TA-TA 프로토타입"
+       },
+       "text": {
+        "en": "*Happy emote*",
+        "zh-TW": "（高興的表情）",
+        "zh-CN": "（高兴的表情）",
+        "ja": "（嬉しそうな顔）",
+        "ko": "(기쁜 표정)"
+       }
+      },
+      {
+       "key": "dlg_e1m3_13_004",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Absolutely wonderful! This proves my repair work was a success!",
+        "zh-TW": "哦！太好了，看來修復工作很順利。",
+        "zh-CN": "哦！太好了，看来修复工作很顺利。",
+        "ja": "おお、よかった！　うまく修復できたみたいだ。",
+        "ko": "오! 됐다, 수리가 잘 됐나 보군."
+       }
+      },
+      {
+       "key": "dlg_e1m3_13_005",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "This here is Operator Chen. This is Supervisor Perlica. And this ... is our Endministrator!",
+        "zh-TW": "這位是陳千語，這位是佩麗卡監督，而這位，就是管理員。",
+        "zh-CN": "这位是陈千语，这位是佩丽卡监督，而这位，就是管理员。",
+        "ja": "この人は、チェン・センユー。それから、こっちはペリカ監察官。最後に、管理人だ。",
+        "ko": "여기는 진천우, 여기는 펠리카 감독관이야. 그리고 이쪽은 관리자고."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_13_0d5_001",
+         "text": {
+          "en": "It remembers you?",
+          "zh-TW": "它還記得你？",
+          "zh-CN": "它还记得你？",
+          "ja": "君のこと、覚えているの？",
+          "ko": "프로토타입이 안드레 씨를 기억하는 건가요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m3_13_006",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "This little buddy's smart module is what Yvonne slapped together in her spare time. Though it might offer a bit of fun, the module's functions are rather limited.",
+        "zh-TW": "這小傢伙的智慧模組是伊馮的餘興作品，功能有限得很，只能逗著玩玩。",
+        "zh-CN": "这小家伙的智能模块是伊冯的余兴作品，功能有限得很，只能逗着玩玩。",
+        "ja": "この子の知能ユニットは、イヴォンヌがついでにってつけたから……性能は大したことないんだ。まあ、ちょっとした遊び心ってやつ。",
+        "ko": "이 녀석의 지능 모듈은 이본이 재미 삼아 만든 작품이야. 기능이 상당히 제한적이지. 그냥 장난감 정도라고 할까."
+       }
+      },
+      {
+       "key": "dlg_e1m3_13_008",
+       "speaker": {
+        "en": "TA-TA Prototype",
+        "zh-TW": "TA-TA原型機",
+        "zh-CN": "TA-TA原型机",
+        "ja": "TA-TA試作モデル",
+        "ko": "TA-TA 프로토타입"
+       },
+       "text": {
+        "en": "*Confused emote*",
+        "zh-TW": "（疑惑的表情）",
+        "zh-CN": "（疑惑的表情）",
+        "ja": "（困惑している顔）",
+        "ko": "(의문에 잠긴 표정)"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_13_1_001",
+         "text": {
+          "en": "Yvonne...",
+          "zh-TW": "伊馮……",
+          "zh-CN": "伊冯……",
+          "ja": "イヴォンヌ……",
+          "ko": "이본 씨..."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dlg_e1m3_13d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_13d5_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "*Embarrassed whimpering*",
+        "zh-TW": "……",
+        "zh-CN": "……",
+        "ja": "……",
+        "ko": "......"
+       }
+      },
+      {
+       "key": "dlg_e1m3_13d5_002",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Endmin! Supervisor Perlica! YOU MUST BE MY WITNESSES! I did nothing wrong! I did my best!",
+        "zh-TW": "管理員！佩麗卡監督！你們一定要為我作證啊！我真的盡力了！",
+        "zh-CN": "管理员！佩丽卡监督！你们可一定要为我作证！我真的尽力了！",
+        "ja": "……か、管理人！　ペリカ監察官も……ちゃんとイヴォンヌに説明……おれ、全力でやったって……！",
+        "ko": "관리자! 펠리카 감독관! 꼭 내 편 들어줘야 해, 난 정말 최선을 다했다고!"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_13d5_1_001",
+         "text": {
+          "en": "I shall do my best and plead your case.",
+          "zh-TW": "我會盡力的。",
+          "zh-CN": "我会尽力的。",
+          "ja": "頑張って説明してみる。",
+          "ko": "노력해 볼게요."
+         },
+         "lines": [
+          {
+           "key": "dlg_e1m3_13d5_003",
+           "speaker": {
+            "en": "Andre",
+            "zh-TW": "安德烈",
+            "zh-CN": "安德烈",
+            "ja": "アンドレイ",
+            "ko": "안드레"
+           },
+           "text": {
+            "en": "Oh, thank you so much, Endmin!",
+            "zh-TW": "管理員，感謝！",
+            "zh-CN": "管理员，感谢！",
+            "ja": "か……管理人……！！",
+            "ko": "역시 관리자밖에 없다니까, 고마워!"
+           }
+          }
+         ]
+        },
+        {
+         "key": "option_dlg_e1m3_13d5_1_002",
+         "text": {
+          "en": "Ah, well. Good luck, I guess.",
+          "zh-TW": "自求多福吧。",
+          "zh-CN": "自求多福吧。",
+          "ja": "自分でなんとか……頑張って。",
+          "ko": "행운을 빌게요."
+         },
+         "lines": [
+          {
+           "key": "dlg_e1m3_13d5_004",
+           "speaker": {
+            "en": "Andre",
+            "zh-TW": "安德烈",
+            "zh-CN": "安德烈",
+            "ja": "アンドレイ",
+            "ko": "안드레"
+           },
+           "text": {
+            "en": "*Gasp* That's cruel...",
+            "zh-TW": "怎麼這樣！",
+            "zh-CN": "怎么这样！",
+            "ja": "そんな……！",
+            "ko": "그런 게 어디 있어!"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m3_13d5_006",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Hooo... In any case, I have plenty of legitimate reasons to reactivate the Prototype.",
+        "zh-TW": "不過，我確實有必須重啟它的理由。",
+        "zh-CN": "不过，我确实有必须重启它的理由。",
+        "ja": "でも、どうしても起動する必要があったんだ。",
+        "ko": "하지만, 나한테는 이걸 꼭 재가동시켜야 하는 이유가 있다고."
+       }
+      },
+      {
+       "key": "dlg_e1m3_13d5_009",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Even in maintenance mode, the Prototype can still monitor and log ambient data of its surroundings. Thanks to the parts you retrieved, these datalogs have now been successfully decrypted.",
+        "zh-TW": "原型機即使在維護模式也持續監控著周圍的環境數據。多虧你們找回來的零件，這些數據已經被順利解析了。",
+        "zh-CN": "原型机即使在维护模式也持续监控着周围的环境数据。多亏你们找回来的零件，这些数据已经被顺利解析了。",
+        "ja": "試作モデルは、メンテナンスモードでも周りの環境データの観測をしてるんだ。回収してもらったパーツを使って、ようやくその解析を進められた……",
+        "ko": "프로토타입은 유지보수 모드에서도 주변 환경 데이터를 지속적으로 감시하지. 너희가 부품을 찾아와 준 덕분에 이 데이터들을 제대로 해석할 수 있었어."
+       }
+      },
+      {
+       "key": "dlg_e1m3_13d5_010",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Is that why you told us to come over? Alright, stop hoarding the info to yourself. Tell us what you discovered.",
+        "zh-TW": "所以你才讓我們過來的？別賣關子了，快說說你都發現了什麼。",
+        "zh-CN": "所以你才让我们过来的？别卖关子了，快说说你都发现了什么。",
+        "ja": "あ、だからあたしたちも呼んだってこと？　で、何が分かったの？",
+        "ko": "그래서 저희를 부른 거군요? 시간 끌지 말고, 얼른 뭘 발견했는지 알려주세요."
+       }
+      },
+      {
+       "key": "dlg_e1m3_13d5_007",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Ok, listen. I found abnormal energy fluctuations coming from the Valley Fort. They appeared shortly before the Ankhorfall. The intervals between these fluctuations are nearly identical to the intervals between the Ankhors' arrival.",
+        "zh-TW": "錨點襲擊發生前不久，谷地要塞方向有過幾次異常能量波動。它們發生的間隔和錨點抵達的間隔幾乎一模一樣。",
+        "zh-CN": "锚点袭击发生前不久，谷地要塞方向有过几次异常能量波动。它们发生的间隔和锚点抵达的间隔几乎一模一样。",
+        "ja": "アンカーが落下する直前、谷地要塞から異常なエネルギー信号が何度か観測されていた。信号の間隔は、アンカーが落下する間隔とほぼ一致していたよ……",
+        "ko": "앵커 습격이 일어나기 전에, 협곡 요새 쪽에서 몇 차례 이상 에너지 파동이 발생했어. 근데 그 발생 간격이 앵커가 떨어진 간격이랑 거의 똑같았지."
+       }
+      },
+      {
+       "key": "dlg_e1m3_13d5_008",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "They are just too similar so I have to conclude there's a link between them. I don't know about the details or principles of how it happened, but this feels like a valuable finding we should look into.",
+        "zh-TW": "我很難不把兩者連結起來。雖然還不明白其中的具體原理，但這應該是個有價值的突破口。",
+        "zh-CN": "我很难不把两者联系起来。虽然还不明白其中的具体原理，但这应该是个有价值的突破口。",
+        "ja": "さすがに無関係ってことは考えにくい。詳細は不明だが、何かのヒントにはなるはずだ。",
+        "ko": "난 그 두 개가 분명 어떤 연결점을 갖고 있다고 생각해. 아직 구체적인 원리를 파악하진 못했지만, 분명히 의미 있는 돌파구가 될 수 있을 거야."
+       }
+      },
+      {
+       "key": "dlg_e1m3_13d5_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Then we should try to contact the Valley Fort quickly... Let's head to the Control Tower. We can probably use the comms node there.",
+        "zh-TW": "必須儘快和那邊取得聯絡……我們去中控塔看看吧，也許能用通訊節點做些什麼。",
+        "zh-CN": "必须尽快和那边取得联络……我们去中控塔看看吧，也许能用通讯节点做些什么。",
+        "ja": "急ぎ、連絡を取らなくては……中央制御タワーに戻りましょう。通信システムが復旧しているかもしれません。",
+        "ko": "최대한 빨리 저쪽이랑 연락을 취해야 해... 통제탑으로 가보자. 통신 노드를 사용하면 뭔가를 할 수 있을지도 몰라."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m3_14",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_14_001",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "The Control Tower received plenty of great news from around the Base! Stellar work out there, Endministrator!",
+        "zh-TW": "中控塔接到了基地各方面的彙報，管理員，你們做得很完美！",
+        "zh-CN": "中控塔接到了基地各方面的汇报，管理员，你们做得很完美！",
+        "ja": "中央制御タワーに、基地の各所から報告が上がっています。管理人……それに皆さんも。完璧な仕事でした。",
+        "ko": "통제탑에서 기지의 여러 곳으로부터 보고를 받았어요. 관리자님, 정말 눈부신 활약이에요!"
+       }
+      },
+      {
+       "key": "dlg_e1m3_14_002",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Basic amenities of the Hub area are working again. There's only one core issue that we still need to fix right now.",
+        "zh-TW": "樞紐區的各項基礎功能已經恢復。眼下，我們還剩一個核心問題要解決。",
+        "zh-CN": "枢纽区的各项基础功能已经恢复。眼下，我们还剩一个核心问题要解决。",
+        "ja": "中枢エリアの基本的な機能は、概ね復旧が完了しました。現時点で残された問題は1つ……",
+        "ko": "거점 지역의 기본적인 기능들은 모두 복구됐어요. 다만... 가장 중요한 문제가 하나 남았어요."
+       }
+      },
+      {
+       "key": "dlg_e1m3_14_009",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Our main comms node is currently inoperable. I've taken parts from other machines and got most of the node fixed, but the core component has suffered devastating damage.",
+        "zh-TW": "總通訊節點無法運作。我拆解其他設備修復了它的大部分結構，但核心部分出現了致命損壞。",
+        "zh-CN": "总通讯节点无法运作。我拆解其他设备修复了它的大部分结构，但核心部分出现了致命损坏。",
+        "ja": "総合通信システムが動かないのです。私が構造の修復はしましたが、コア部分に致命的な損傷が見つかり……",
+        "ko": "중앙 통신 노드가 작동하지 않아요. 다른 설비를 해체해서 대부분의 구조는 복구했지만, 핵심 부품에 치명적인 손상이 생겼어요."
+       }
+      },
+      {
+       "key": "dlg_e1m3_14_003",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "It's a top-secret component and the backup part has been lost during the attack. Endmin, I know I've already asked a lot from you, but...",
+        "zh-TW": "它屬於重要保密元件，僅存的備件也在襲擊中損失了。管理員，我知道很為難，但是……",
+        "zh-CN": "它属于重要保密元件，仅存的备件也在袭击中损失了。管理员，我知道很为难，但是……",
+        "ja": "重要な機密が含まれるユニットで、かつ予備パーツも襲撃によって破損してしまいました。管理人、難しいお願いだと分かっているのですが……",
+        "ko": "아주 중요한 기밀 부품인데, 몇 개 없던 예비 부품마저 이번 습격에서 손상되어 버렸어요. 관리자님, 이런 말씀 드려서 죄송하지만..."
+       }
+      },
+      {
+       "key": "dlg_e1m3_14_004",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Legends speak of your miraculous work with Originium equipment. We desperately need some of those miracles right now...",
+        "zh-TW": "關於源石設備，有一些只有您才能引發的奇蹟。現在我們只能依仗您的「奇蹟」了。",
+        "zh-CN": "关于源石设备，有一些只有您才能引发的奇迹。现在我们只能依仗您的“奇迹”了。",
+        "ja": "源石設備に関しては、あなただけの「奇跡」があります。今はそれに賭けるしかないのです……",
+        "ko": "오리지늄 설비에 관해서는 관리자님만이 기적을 일으킬 수 있다고 들었어요. 이젠 그 기적에 의지할 수밖에 없는 상황이고요..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_14_1_001",
+         "text": {
+          "en": "Miracles?",
+          "zh-TW": "奇蹟？",
+          "zh-CN": "奇迹？",
+          "ja": "奇跡？",
+          "ko": "기적이요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m3_14_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, there was a time when you could directly sense the operations of Originium machinery.",
+        "zh-TW": "管理員，你曾經可以直接感應運作中的源石設備。",
+        "zh-CN": "管理员，你曾经可以直接感应运行中的源石设备。",
+        "ja": "管理人。かつてのあなたは、稼働中の源石設備を感知することができていました。",
+        "ko": "관리자, 과거의 넌 작동 중인 오리지늄 설비와 직접 교감할 수 있었어."
+       }
+      },
+      {
+       "key": "dlg_e1m3_14_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "You could even fine-tune Originium circuits on the fly — modify gear, repair machines... You used this special form of Arts often.",
+        "zh-TW": "同時，你也能主動調整源石電路，改造或修復設備……過去你經常使用這項技藝。",
+        "zh-CN": "同时，你也能主动调整源石电路，改造或修复设备……过去你经常使用这项技艺。",
+        "ja": "それだけではなく、源石回路を調整し、設備の改造と修復も行っていました……",
+        "ko": "게다가 오리지늄 회로를 조정하거나 개조하고, 또 설비를 수리할 수도 있었지. 과거의 넌 이런 아츠를 자주 사용했어."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_14_1d5_001",
+         "text": {
+          "en": "These Originium and machinery...",
+          "zh-TW": "這些「源石」和設備……",
+          "zh-CN": "这些“源石”和设备……",
+          "ja": "「源石」……それに設備……",
+          "ko": "이 '오리지늄'이랑 설비는..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m3_14_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Originium has a wide range of applications. We used both the Originium Arts and industrial technology for power production and the processing of various materials.",
+        "zh-TW": "源石的用途十分廣泛，藉助源石技藝和工業技術，我們不僅能用它獲得能源，還能加工各種材料。",
+        "zh-CN": "源石的用途十分广泛，借助源石技艺和工业技术，我们不仅能用它获得能源，还能加工各种材料。",
+        "ja": "源石には幅広い用途があり、エネルギー源として利用できるほか、アーツと工業技術を組み合わせることで素材への加工も可能です。",
+        "ko": "오리지늄의 용도는 아주 다양해. 오리지늄 아츠랑 공업 기술을 사용하면 에너지뿐만 아니라 다양한 재료들을 가공할 수도 있어."
+       }
+      },
+      {
+       "key": "dlg_e1m3_14_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Talos-II has plenty of Originium cultivation sites and mines. In fact, we can call ourselves a civilization that stands atop the shoulders of Originium.",
+        "zh-TW": "塔衛二到處都有源石種植與開採基地。可以說，我們就是一個站在源石肩膀上的文明。",
+        "zh-CN": "塔卫二到处都有源石种植与开采基地。可以说，我们就是一个站在源石肩膀上的文明。",
+        "ja": "タロⅡには源石を育て、採掘する拠点が多く存在しています。私たちの文明は「源石」の恩恵によるものなのです。",
+        "ko": "탈로스 II 곳곳에는 오리지늄을 재배하고 채굴하는 기지가 있어. 우리는 오리지늄 위에 세워진 문명이라고 할 수 있지."
+       }
+      },
+      {
+       "key": "dlg_e1m3_14_014",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "At one point in our history, Originium mining led to a series of environmental and social issues. However, we had no choice but to press forward... Originium is a resource essential for our survival.",
+        "zh-TW": "歷史上，開採源石曾經帶來過一系列環境和社會問題。即便如此，我們還是只能繼續……這是我們賴以生存的重要資源。",
+        "zh-CN": "历史上，开采源石曾经带来过一系列环境和社会问题。即便如此，我们还是只能继续……这是我们赖以生存的重要资源。",
+        "ja": "源石の採掘によって、環境や社会的な問題を引き起こした歴史はありますが……それでも、私たちは依存するしかありませんでした。源石は、生きるために必要不可欠な物資なのです。",
+        "ko": "역사적으로, 오리지늄 채굴은 일련의 환경과 사회 문제를 일으켰어요. 그런데도 우리는 멈추지를 않았죠... 생존에 필요한 중요 자원이니까요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_14_1d7_001",
+         "text": {
+          "en": "Let me try something.",
+          "zh-TW": "讓我試試吧。",
+          "zh-CN": "让我试试吧。",
+          "ja": "とにかく、やってみるよ。",
+          "ko": "해볼게요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m3_14_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "But the Endmin has just been awakened recently ... and wielding powerful forms of Originium Arts will affect anyone's health. Let me try something else. We can always find another way...",
+        "zh-TW": "但管理員才剛剛甦醒，高強度使用源石技藝會為身體增添負擔。讓我來幫忙吧，總會有其他辦法……",
+        "zh-CN": "但管理员才刚刚苏醒，高强度使用源石技艺会给身体增添负担。让我来帮忙吧，总有其他办法……",
+        "ja": "管理人はまだ目覚めたばかりで、無理にアーツを使えば身体への負担になります。私にやらせてください。何か、方法があるかもしれませんから……",
+        "ko": "하지만 관리자는 깨어난 지 얼마 되지도 않았고, 과도하게 오리지늄 아츠를 사용하는 건 분명 신체에 부담을 주게 될 거예요. 저한테 맡겨주세요, 분명 다른 방법이 있을 거예요..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_14_2_001",
+         "text": {
+          "en": "This isn't the time to get worried about health.",
+          "zh-TW": "現在不是考慮負擔的時候。",
+          "zh-CN": "现在不是考虑负担的时候。",
+          "ja": "今は、そんなことを気にしていられる状況じゃない。",
+          "ko": "지금은 그런 걸 생각할 때가 아니야."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m3_14_2_002",
+         "text": {
+          "en": "Desperate times call for desperate solutions, right?",
+          "zh-TW": "可是現在火燒眉毛了，對吧？",
+          "zh-CN": "可现在火烧眉毛了，对吧？",
+          "ja": "一刻を争う事態なんだ。",
+          "ko": "하지만 지금 급한 상황이잖아, 안 그래?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m3_14_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "*Sigh*... Fine... But if you feel any discomfort, stop immediately.",
+        "zh-TW": "好吧……一旦感覺有什麼不適，請立刻停下。",
+        "zh-CN": "好吧……一旦感觉有什么不适，请立刻停下。",
+        "ja": "わかりました……けれど、少しでも体調に違和感を感じたら、すぐに中断してください。",
+        "ko": "알겠어... 대신 조금이라도 불편한 느낌이 들면 바로 중단해야 해."
+       }
+      },
+      {
+       "key": "dlg_e1m3_14_008",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "We're all counting on you, Endministrator!",
+        "zh-TW": "拜託了，管理員！",
+        "zh-CN": "拜托了，管理员！",
+        "ja": "頼みましたよ……管理人！",
+        "ko": "부탁드릴게요, 관리자님!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m3_15",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m3_15_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...The Valley Fort seems to have fallen.",
+        "zh-TW": "……看來谷地要塞已經被占領了。",
+        "zh-CN": "……看来谷地要塞已经被占领了。",
+        "ja": "……谷地要塞は、占拠されてしまった……",
+        "ko": "...협곡 요새가 함락된 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e1m3_15_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "That Landbreaker... Was he trying to taunt us?",
+        "zh-TW": "那個裂地者，他在……挑釁我們？",
+        "zh-CN": "那个裂地者，他在……挑衅我们？",
+        "ja": "ランドブレーカー……これ、わざとやってるのかな。",
+        "ko": "아까 그 랜드브레이커... 우릴 도발한 거야?"
+       }
+      },
+      {
+       "key": "dlg_e1m3_15_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "An LB mob raided Andre's basement labs. Another group attacked the Originium Byproduct Processing Center. And then there's this group...",
+        "zh-TW": "潛入安德烈地下實驗室的人，攻擊源石副產物中心的人，還有這一批……",
+        "zh-CN": "潜入安德烈地下实验室的人，攻击源石副产物中心的人，还有这一批……",
+        "ja": "アンドレイさんの地下実験室の件、源石副産物センターの襲撃、そして今回のこと……",
+        "ko": "안드레 씨의 지하 실험실에 침입한 적과, 오리지늄 부산물 센터를 습격한 적, 그리고 방금 전 영상 속 저 무리까지..."
+       }
+      },
+      {
+       "key": "dlg_e1m3_15_004",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "It seems like while our comms were down, the Landbreakers launched simultaneous attacks at multiple key locations throughout Valley IV... I'll have our comms team keep constant tabs on the situation.",
+        "zh-TW": "看來，就在我們通訊系統停轉的時候，四號谷地的許多關鍵位置都同時遭到了裂地者的攻擊……我會讓通訊組持續關注。",
+        "zh-CN": "看来，就在我们通信系统停转的时候，四号谷地的许多关键位置都同时遭到了裂地者的攻击……我会让通信组持续关注。",
+        "ja": "我々の通信システムが停止している間に、四号谷地の重要拠点が襲撃に遭っていたと……それも複数箇所、同時に。ひとまず、通信班には引き続き情報を集めさせます。",
+        "ko": "아무래도 통신 시스템이 작동하지 않는 동안, 4번 협곡의 여러 핵심 위치가 동시에 랜드브레이커의 공격을 받은 모양이에요... 통신팀에게 계속 주시하라고 할게요."
+       }
+      },
+      {
+       "key": "dlg_e1m3_15_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...Simultaneous attacks across an entire region... This doesn't make sense. The Landbreakers lack the organizational capacity to pull this off.",
+        "zh-TW": "……裂地者素來缺乏組織，這麼步調一致的襲擊，絕對不是他們能夠做到的。",
+        "zh-CN": "……裂地者素来缺乏组织，这么步调一致的袭击，绝对不是他们能够做到的。",
+        "ja": "……ランドブレーカーには、組織的な力はない。一斉攻撃なんて、できるはずが……",
+        "ko": "...랜드브레이커는 원래 조직적으로 움직이지 않아요. 이렇게 계획적으로 공격하는 건 절대로 그들 스스로 할 수 있는 일이 아니에요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m3_15_1_001",
+         "text": {
+          "en": "We shouldn't just sit around at this place.",
+          "zh-TW": "我們不能只是坐在這裡。",
+          "zh-CN": "我们不能只是坐在这里。",
+          "ja": "ここでじっとしているわけにはいかない。",
+          "ko": "가만히 앉아서 공격받고 있을 수만은 없지."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m3_15_1_002",
+         "text": {
+          "en": "I say we head out there and seize the initiative.",
+          "zh-TW": "我更喜歡掌握主導權。",
+          "zh-CN": "我更喜欢掌握主导权。",
+          "ja": "主導権を握る方が、性に合ってる気がする。",
+          "ko": "난 주도권을 쥐는 쪽이 좋거든."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m3_15_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Agreed. We need to act and respond in kind.",
+        "zh-TW": "嗯，我們需要行動。",
+        "zh-CN": "嗯，我们需要行动。",
+        "ja": "ええ。早く動かなければ。",
+        "ko": "응, 우리도 움직이자."
+       }
+      },
+      {
+       "key": "dlg_e1m3_15_009",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hell yeah! I say it's time for the Endfield counterattack!",
+        "zh-TW": "那麼，該反擊了？",
+        "zh-CN": "那么，该反击了？",
+        "ja": "お？　ついに、反撃するってわけだね？",
+        "ko": "그럼, 우리가 반격할 차례인가?"
+       }
+      },
+      {
+       "key": "dlg_e1m3_15_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Before we made our landing, I had Dijiang contact all combat operators in the surrounding regions to reinforce our position.",
+        "zh-TW": "來到地表前，我從帝江號上對周邊地區的所有幹員傳送了訊息，讓他們前來支援。",
+        "zh-CN": "来到地表前，我从帝江号上对周边地区的所有干员发送了信息，让他们前来支援。",
+        "ja": "地上に降りる前、帝江号から周辺エリアの全戦闘オペレーターに支援要請を送ったわ。",
+        "ko": "지상에 내려오기 전에, 제강호에서 이미 주변에 있는 모든 작전 오퍼레이터에게 지원 요청을 보내놨어."
+       }
+      },
+      {
+       "key": "dlg_e1m3_15_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "One of them is a Landbreaker specialist... His last reported position is just nearby. We shall rendezvous with him on our way to the Valley Fort.",
+        "zh-TW": "其中，有一位「裂地者專家」……他最後的定位就在附近。我們將在去谷地要塞的路上與他會合。",
+        "zh-CN": "其中，有一位“裂地者专家”……他最后的定位信息就在附近。我们将在去谷地要塞的路上与他会合。",
+        "ja": "その中に――「ランドブレーカーの専門家」がいる。最後に確認された位置情報はこの近くだった。谷地要塞へ向かう途中で、彼と合流しましょう。",
+        "ko": "그중에는 '랜드브레이커 전문가'도 있지... 그의 마지막 위치 정보가 이 근처였어. 협곡 요새로 가는 길에 그와 합류할 예정이야."
+       }
+      },
+      {
+       "key": "dlg_e1m3_15_012",
+       "speaker": {
+        "en": "Qin Jiangchi",
+        "zh-TW": "秦茳尺",
+        "zh-CN": "秦茳尺",
+        "ja": "シン・ジャンチー",
+        "ko": "진강척"
+       },
+       "text": {
+        "en": "Wait, Endmin! Before you set off, I actually have something for you.",
+        "zh-TW": "等等，管理員！出發前，這個東西也得交給您。",
+        "zh-CN": "等等，管理员！出发前，这个东西也得交给您。",
+        "ja": "管理人、お待ちください！　出発前にこちらをお渡ししておきます。",
+        "ko": "잠시만요, 관리자님! 출발하시기 전에 전해드릴 물건이 있어요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_7d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_7d5_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Shared facilities left by others are temporary. Feel free to try them out if you want!",
+        "zh-TW": "別人留下的共享設備只能保留一段時間。想用的話，就趕快試試吧。",
+        "zh-CN": "别人留下的共享设备只能保留一段时间。想用的话，就赶紧试试吧。",
+        "ja": "そうそう、他の人が残した設備はしばらくしたら撤去されるんだ。使うなら、早めにね。",
+        "ko": "공용 설비는 일정 시간 동안만 사용할 수 있다는 점을 꼭 기억해야 해. 자, 얼른 한번 써보라고."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_9_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Woah... This looks way worse than the photo.",
+        "zh-TW": "哇！這看起來可是比照片裡的嚴重多了！",
+        "zh-CN": "哇！这看着可比照片里的严重多了！",
+        "ja": "うわ……写真で見てたより、ずっとひどいね……",
+        "ko": "와! 사진에서 본 것보다 더 심각한데..."
+       }
+      },
+      {
+       "key": "radio_e1m3_9_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Something's not right. They smashed the circuitry when the gate was closed... Those inside probably want to keep everyone out.",
+        "zh-TW": "不過，很奇怪。大門竟然是在關閉狀態被破壞了電路……更像是裡面的敵人為了阻礙別人進去一樣。",
+        "zh-CN": "不过，很奇怪。大门竟然是在关闭状态被破坏了电路……更像是里面的敌人为了阻碍别人进去似的。",
+        "ja": "でも、変ね。ゲートが閉まったまま、回路が壊されている……中にいる敵が、他の誰かの侵入を拒むような……",
+        "ko": "근데 좀 이상하네. 문이 닫힌 상태에서 전력 회로가 파괴되었다니... 마치 안쪽의 적들이 누군가 들어오는 것을 방해하려고 하는 것처럼 말이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_12_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Some documents have been taken away... But what about the parts?",
+        "zh-TW": "有些資料的確被帶走了……可是零件在哪裡？",
+        "zh-CN": "确实有些资料被带走了……可是零件在哪里？",
+        "ja": "一部の資料は持ち出されているみたいですが……パーツは一体どこに……？",
+        "ko": "확실히 자료가 사라진 것 같네... 근데 부품은 어디 있는 걸까?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_14_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The footprints lead deeper into this facility!",
+        "zh-TW": "腳印往深處去了！",
+        "zh-CN": "脚印往深处去了！",
+        "ja": "あ！　足跡、奥まで続いてるよ！",
+        "ko": "발자국이 안쪽으로 이어져!"
+       }
+      },
+      {
+       "key": "radio_e1m3_14_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That would lead to a dead end... We should hurry up.",
+        "zh-TW": "後面應該是一條死路……我們得再快一點。",
+        "zh-CN": "后面应该是一条死路……我们得再快一点。",
+        "ja": "この先は行き止まりのはずですが……急ぎましょう。",
+        "ko": "그쪽은 막힌 길일 텐데... 좀 더 서두르자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e1m3_14d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_14d5_001",
+       "speaker": {
+        "en": "Panicked Landbreaker {e1-Panicked Landbreaker}",
+        "zh-TW": "慌張的裂地者{e1-慌張的裂地者}",
+        "zh-CN": "慌张的裂地者{e1-慌张的裂地者}",
+        "ja": "慌てふためくランドブレーカー{e1-慌てふためくランドブレーカー}",
+        "ko": "당황한 랜드브레이커 {e1 - 당황한 랜드브레이커}"
+       },
+       "text": {
+        "en": "It MUST be somewhere! Baws wants the crate! *Mumbles*. Search this place again!",
+        "zh-TW": "一定藏起來了！頭領要那個箱子！……再搜一遍！",
+        "zh-CN": "一定藏起来了！头领要那个箱子！*咕哝*再搜一遍！",
+        "ja": "お頭が探してる箱を探せェ！　どこかに隠してあるはずだ……ガァ……見つかるまで探せ……！",
+        "ko": "분명 숨겼을 거다! 리더는 그 상자를 원한다고! 쿨럭... 한 번 더 찾아보라고!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e1m3_35",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_35_001",
+       "speaker": {
+        "en": "Panicked Landbreaker {e1-Panicked Landbreaker}",
+        "zh-TW": "慌張的裂地者{e1-慌張的裂地者}",
+        "zh-CN": "慌张的裂地者{e1-慌张的裂地者}",
+        "ja": "慌てふためくランドブレーカー{e1-慌てふためくランドブレーカー}",
+        "ko": "당황한 랜드브레이커 {e1 - 당황한 랜드브레이커}"
+       },
+       "text": {
+        "en": "Keep looking! I'll poke around ... other places!",
+        "zh-TW": "繼續找！我去看看，別的地方！",
+        "zh-CN": "继续找！我去看看，别的地方！",
+        "ja": "そのまま続けろォ……！　オレは他を見てくる！",
+        "ko": "계속 찾아! 난 다른 곳을 찾아볼 테니까!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e1m3_14d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_14d7_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "So quiet ... m-maybe they're gone?",
+        "zh-TW": "好、好像……安靜了？",
+        "zh-CN": "好、好像……安静了？",
+        "ja": "ど、どうしたんだ……？　急に静かに……",
+        "ko": "조, 조용해진 것 같지...?"
+       }
+      },
+      {
+       "key": "radio_e1m3_14d7_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Shhhh... Keep your head down and shush.",
+        "zh-TW": "噓……躲好，別出聲。",
+        "zh-CN": "嘘……躲好，别出声。",
+        "ja": "しっ……隠れて、声を出さないで。",
+        "ko": "쉿... 잘 숨어요, 소리 내지 말고요."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e1m3_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_15_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The footprints fade into that direction. We need to find a way to reach the upper platform. Let's look around. Perhaps we can find a crate to hop on.",
+        "zh-TW": "腳印在這個方向消失了。我們得想辦法抵達上方的平台，看看周圍有沒有可以墊腳的箱子吧。",
+        "zh-CN": "脚印在这个方向消失了。我们得想办法抵达上方的平台，看看周围有没有可以垫脚的箱子吧。",
+        "ja": "足跡はこの方向ね……上の台に登る方法を考えないと。周辺に何か、足場になるようなものがないか探してみましょう。",
+        "ko": "발자국이 이 방향에서 사라졌어. 위쪽으로 가야 할 것 같은데, 주변에 발판으로 쓸 수 있는 상자가 있는지 찾아보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_15d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_15d5_001",
+       "speaker": {
+        "en": "Landbreaker {e1m3-Crazy Landbreaker A}",
+        "zh-TW": "裂地者{e1m3-瘋狂的裂地者A}",
+        "zh-CN": "裂地者{e1m3-疯狂的裂地者A}",
+        "ja": "ランドブレーカー{e1m3-狂気的なランドブレーカーA}",
+        "ko": "랜드브레이커 {e1m3 - 광기의 랜드브레이커 A}"
+       },
+       "text": {
+        "en": "You! Stop! Drop the loot!",
+        "zh-TW": "別讓他們走！東西，留下！",
+        "zh-CN": "别让他们走！东西，留下！",
+        "ja": "逃がすなぁ！　奪い返せ！",
+        "ko": "보내줄 수 없다! 물건, 넘겨라!"
+       }
+      },
+      {
+       "key": "radio_e1m3_15d5_002",
+       "speaker": {
+        "en": "Landbreaker {e1m3-Crazy Landbreaker B}",
+        "zh-TW": "裂地者{e1m3-瘋狂的裂地者B}",
+        "zh-CN": "裂地者{e1m3-疯狂的裂地者B}",
+        "ja": "ランドブレーカー{e1m3-狂気的なランドブレーカーB}",
+        "ko": "랜드브레이커 {e1m3 - 광기의 랜드브레이커 B}"
+       },
+       "text": {
+        "en": "That crate! It's ours!",
+        "zh-TW": "箱子，把箱子搶回來！",
+        "zh-CN": "箱子，把箱子抢回来！",
+        "ja": "箱だ！　取り返せぇ！",
+        "ko": "상자, 상자를 내놔!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e1m3_15d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_15d7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, the Automation-Core can also be a target destination for tele-protocol.",
+        "zh-TW": "管理員，協議核心同樣能夠成為協議傳送的目標落點。",
+        "zh-CN": "管理员，协议核心同样能够成为协议传送的目标落点。",
+        "ja": "管理人、協約核心へも協約転送で移動ができます。",
+        "ko": "관리자, 프로토콜 코어도 프로토콜 전송의 목표 지점으로 지정할 수 있어."
+       }
+      },
+      {
+       "key": "radio_e1m3_15d7_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Time is a luxury we don't really have. So, let's try using tele-protocol and get back to the Automation-Core instantly.",
+        "zh-TW": "時間有限，我們可以透過協議傳送直接返程。",
+        "zh-CN": "时间有限，我们可以通过协议传送直接返程。",
+        "ja": "時間がありません。協約転送を使って、急いで戻りましょう。",
+        "ko": "시간이 없을 때는 프로토콜 전송을 사용해서 바로 돌아갈 수 있을 거야."
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e1m3_15d2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_15d2_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Now that everything's settled, I guess Mr. Andre can finally breathe easy.",
+        "zh-TW": "這樣安德烈先生就可以放心了吧。",
+        "zh-CN": "这样安德烈先生就可以放心了吧。",
+        "ja": "これでアンドレイさんも……一安心ね。",
+        "ko": "이러면 안드레 씨도 안심할 수 있겠지."
+       }
+      },
+      {
+       "key": "radio_e1m3_15d2_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Guys, you've gotta make Big Owl treat us to a mega feast! Otherwise, you're just spoiling him!",
+        "zh-TW": "回頭一定要讓胖大鳥請客！管理員，佩麗卡，你們可不能慣著他啊！",
+        "zh-CN": "回头一定要让胖大鸟请客！管理员，佩丽卡，你们可不能惯着他呀！",
+        "ja": "へへ、今度毛玉じいに奢ってもらわなきゃ。管理人もペリカも遠慮なしでさ、パーッと！",
+        "ko": "나중에 부엉이 삼촌한테 꼭 밥 사달라고 하자! 관리자, 펠리카, 이런 건 그냥 넘어가면 안 되거든!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_20_001",
+       "speaker": {
+        "en": "Andre",
+        "zh-TW": "安德烈",
+        "zh-CN": "安德烈",
+        "ja": "アンドレイ",
+        "ko": "안드레"
+       },
+       "text": {
+        "en": "Try to deploy the Shredding Unit close to the PAC.",
+        "zh-TW": "把粉碎機部署在協議核心附近吧。",
+        "zh-CN": "把粉碎机部署在协议核心附近吧。",
+        "ja": "協約核心の近くに設置しよう。",
+        "ko": "분쇄기를 프로토콜 코어 근처에 배치해 봐."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e1m3_23",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_23_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "We got the powder! Time to head to the arsenal! I haven't had proper fireworks ever since I left Wuling.",
+        "zh-TW": "走吧，去軍械庫！我離開武陵城以後再也沒放過「煙火」了！",
+        "zh-CN": "走吧，去军械库！我离开武陵城以后再也没放过“烟花”了！",
+        "ja": "よーし、武器庫に出発！　武陵出てから、ずっと……やってなかったしさ。でっかい花火、景気よくね！",
+        "ko": "가자, 무기고로! 무릉성을 떠난 이후로는 한 번도 불꽃놀이를 못 봤어!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e1m3_24",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_24_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "If I'm not mistaken, the local arsenal is managed by an arsenal engineer from Endfield.",
+        "zh-TW": "如果我記得沒錯，那個軍械庫也是由終末地的武庫工程師在管理。",
+        "zh-CN": "如果我记得没错，那个军械库也是由终末地的武库工程师在管理。",
+        "ja": "確か、あの武器庫もエンドフィールドの武庫エンジニアが管理していたはずです。",
+        "ko": "내가 기억하는 게 맞다면, 그 무기고도 엔드필드의 무기고 공학자가 관리하고 있어."
+       }
+      },
+      {
+       "key": "radio_e1m3_24_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Arsenal engineer...? I remember seeing a little girl who was always running around with weapons in her arms back in Endfield... Are they related?",
+        "zh-TW": "「武庫工程師」……我記得在終末地見過一個永遠抱著武器的小姑娘，和她有關係？",
+        "zh-CN": "“武库工程师”……我记得在终末地见过一个永远抱着武器的小姑娘，和她有关系？",
+        "ja": "「武庫エンジニア」って言えばさ。エンドフィールドに、ずーーっと……武器抱えてる女の子、いるよね？　関係あるのかな。",
+        "ko": "'무기고 공학자'... 엔드필드에서 항상 무기를 안고 다니던 여자아이를 본 기억이 있는데, 혹시 그 친구랑 관계가 있는 거야?"
+       }
+      },
+      {
+       "key": "radio_e1m3_24_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The arsenal engineers of Endfield Industries are professionals in all forms of armaments. The little girl you saw is actually their director.",
+        "zh-TW": "終末地的武庫工程師們都是在武器裝備方面樣樣精通的好手。至於你見到過的那位，則是他們的總負責人。",
+        "zh-CN": "终末地的武库工程师们都是在武器装备方面样样精通的好手。至于你见到过的那位，则是他们的总负责人。",
+        "ja": "エンドフィールドの武庫エンジニアは、どんな武器にも精通した達人ばかり。チェンが見たという「女の子」……それは、武庫エンジニアの総責任者よ。",
+        "ko": "엔드필드의 무기고 공학자들은 무기와 장비에 관한 전문가야. 네가 만났던 그 사람은 무기고 공학자들의 총책임자고."
+       }
+      },
+      {
+       "key": "radio_e1m3_24_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I'll properly introduce our arsenal director once we find the time. I'm sure she will get along with you and our Endmin.",
+        "zh-TW": "之後有空的話，也會正式介紹給管理員和陳。我想你們一定合得來。",
+        "zh-CN": "之后有空的话，也会正式介绍给管理员和陈。我想你们一定合得来。",
+        "ja": "今度、管理人とチェンにも正式に紹介します。きっと、気が合うと思うから。",
+        "ko": "나중에 시간 되면 관리자와 천우에게 정식으로 소개해 줄게. 분명 잘 맞을 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_25",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_25_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ugh. There's no way we can get through all this rubble. Let's go and find our fellow Endfielder.",
+        "zh-TW": "真的完全堵死了。我們去找終末地的幹員吧。",
+        "zh-CN": "真的完全堵死了。我们去找终末地的干员吧。",
+        "ja": "おっと……見事に塞がれてるね。エンドフィールドのオペレーターって人、探しに行こうよ。",
+        "ko": "꽉 막혔네. 우선 엔드필드의 직원을 찾아보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_26",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_26_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Alrighty. Hope I don't miss.",
+        "zh-TW": "好了，可得丟準點……",
+        "zh-CN": "好嘞，可得丢准点……",
+        "ja": "よーく狙って……っと。",
+        "ko": "좋았어, 잘 조준하고..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_32",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_32_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, let's just jump down this hole!",
+        "zh-TW": "管理員，不如我們從這個洞口直接跳下去？",
+        "zh-CN": "管理员，不如咱们从这个洞口直接跳下去？",
+        "ja": "ねえねえ、管理人。この穴から……飛び降りちゃうってのは、どう？",
+        "ko": "관리자, 여기서 그냥 뛰어내릴까?"
+       }
+      },
+      {
+       "key": "radio_e1m3_32_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Chen, stop giving the Endmin dangerous—Ugh. Forget it.",
+        "zh-TW": "陳千語，不要慫恿管理員做這種……算了。",
+        "zh-CN": "陈千语，不要怂恿管理员做这种……算了。",
+        "ja": "チェン……管理人に変なことを言わないで。まあ、いいけれど……",
+        "ko": "천우야, 관리자를 자꾸 그렇게 부추기지 마... 에휴, 됐다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m3_34",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m3_34_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Every action taken by the Landbreakers ... seems to be pointed at Andre's prototype, Endfield Industries, and ... even you, Endministrator.",
+        "zh-TW": "裂地者行為背後的關聯，似乎都指向了安德烈的原型機、終末地工業……甚至說，你，管理員。",
+        "zh-CN": "裂地者行为背后的联系，似乎都指向了安德烈的原型机、终末地工业……甚至说，你，管理员。",
+        "ja": "ランドブレーカーの裏にある目的は……アンドレイさんの試作モデル、エンドフィールド、そして……管理人。あなたにも繋がっています。",
+        "ko": "이번 랜드브레이커의 작전은 어쩌면, 안드레 씨가 담당하는 프로토타입과 엔드필드 공업... 나아가서는 관리자, 네가 목표일지도 몰라."
+       }
+      },
+      {
+       "key": "radio_e1m3_34_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I say it's time to go and reveal the truth.",
+        "zh-TW": "出發吧，該去親自揭開真相了。",
+        "zh-CN": "出发吧，该去亲自揭开真相了。",
+        "ja": "行きましょう。すべてを明らかにするために。",
+        "ko": "가자, 우리가 직접 진실을 밝혀내야지."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [
+  "dlg_e1m3_11d5",
+  "dlg_e1m3_17",
+  "dlg_e1m3_101",
+  "dlg_e1m3_102"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e1m3.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e1m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

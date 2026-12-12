@@ -1,0 +1,2647 @@
+{
+ "id": "e12m1",
+ "name": {
+  "en": "Enter the Painted World",
+  "zh-TW": "入丹青",
+  "zh-CN": "入丹青",
+  "ja": "丹青に入る",
+  "ko": "단청 속으로 스며들리라"
+ },
+ "description": null,
+ "parts": [
+  "e12m1"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 12,
+  "num": {
+   "en": "Process VIII",
+   "zh-TW": "進度VIII",
+   "zh-CN": "进程VIII",
+   "ja": "プロセスⅧ",
+   "ko": "프로세스 VIII"
+  },
+  "name": {
+   "en": "Sanctuary from the Rift",
+   "zh-TW": "離淵",
+   "zh-CN": "离渊",
+   "ja": "離淵",
+   "ko": "심연을 떠나며"
+  }
+ },
+ "prev": {
+  "id": "e11m8",
+  "name": {
+   "en": "Stubbornly Lingers the Setting Sun",
+   "zh-TW": "餘暉未卻",
+   "zh-CN": "余晖未却",
+   "ja": "薄明、なお消えず",
+   "ko": "지지 않는 노을"
+  }
+ },
+ "next": {
+  "id": "e12m2",
+  "name": {
+   "en": "Learn of Rise and Fall",
+   "zh-TW": "知興衰",
+   "zh-CN": "知兴衰",
+   "ja": "盛衰を知る",
+   "ko": "흥망성쇠를 헤아리리라"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e12m1_q#0d5"
+   ],
+   "objectives": [
+    {
+     "en": "Read messages from Fiona the Comms Officer",
+     "zh-TW": "查看聯絡員菲奧娜傳來的訊息",
+     "zh-CN": "查看联络员菲奥娜发来的消息",
+     "ja": "連絡員フィオナから届いたメッセージを確認する",
+     "ko": "연락원 피오나가 보낸 메시지를 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Reception Room of Dijiang",
+     "zh-TW": "前往帝江號會客室",
+     "zh-CN": "前往帝江号会客室",
+     "ja": "帝江号の応接室に向かう",
+     "ko": "제강호 응접실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica and Zhuang Fangyi",
+     "zh-TW": "與佩麗卡和莊方宜聊一聊",
+     "zh-CN": "与佩丽卡和庄方宜聊一聊",
+     "ja": "ペリカ、ゾアン・ファンイと話す",
+     "ko": "펠리카, 장방이와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e12m1_2",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e12m1_2_001",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Endmin, Lady Si must have her reasons for making this arrangement.",
+          "zh-TW": "管理員，祀小姐這樣安排，總有她的道理。",
+          "zh-CN": "管理员，祀小姐这样安排，总有她的道理。",
+          "ja": "管理人。スー代理人には、お考えがあるのでしょう。",
+          "ko": "관리자님, 사 님이 이렇게까지 말씀하시는 건 분명 이유가 있을 거예요."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e12m1_2_1_001",
+           "text": {
+            "en": "Can you help me sort this out clearly?",
+            "zh-TW": "再幫我梳理一下現狀吧。",
+            "zh-CN": "再帮我梳理一下现状吧。",
+            "ja": "今の状況を整理したい……",
+            "ko": "지금 구체적으로 어떤 상황이죠?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e12m1_2_003",
+             "speaker": {
+              "en": "Zhuang Fangyi",
+              "zh-TW": "莊方宜",
+              "zh-CN": "庄方宜",
+              "ja": "ゾアン・ファンイ",
+              "ko": "장방이"
+             },
+             "text": {
+              "en": "We've successfully defeated Nefarith and the Bonekrushers, foiling their schemes on Wuling City and the Very Large Rift.",
+              "zh-TW": "我們成功擊退了聶菲斯和碾骨氏族，阻止了他們染指武陵城和甚大裂隙的陰謀。",
+              "zh-CN": "我们成功击退了聂菲斯和碾骨氏族，阻止了他们染指武陵城和甚大裂隙的阴谋。",
+              "ja": "私共はネファリスとボーンクラッシャーを退け、武陵城と巨大な裂け目にまつわる陰謀を阻止し――",
+              "ko": "저희는 네파리스와 본 크러셔 집단을 물리치고, 무릉성과 대균열을 노리던 음모를 저지했어요."
+             }
+            },
+            {
+             "key": "dlg_e12m1_2_012",
+             "speaker": {
+              "en": "Zhuang Fangyi",
+              "zh-TW": "莊方宜",
+              "zh-CN": "庄方宜",
+              "ja": "ゾアン・ファンイ",
+              "ko": "장방이"
+             },
+             "text": {
+              "en": "The North Wuling Exclusion Zone has also been reclaimed. We can finally rebuild our lost home.",
+              "zh-TW": "北部禁區已經收復，我們終於可以重建失落的家園。",
+              "zh-CN": "北部禁区已经收复，我们终于可以重建失落的家园。",
+              "ja": "北部封鎖区域の奪還にも成功いたしました。失われていた「家」の再建にも取り掛かっております。",
+              "ko": "북쪽 금지 구역의 탈환도 성공적으로 끝났고, 잃어버린 고향을 재건할 수 있게 됐죠."
+             }
+            },
+            {
+             "key": "dlg_e12m1_2_013",
+             "speaker": {
+              "en": "Zhuang Fangyi",
+              "zh-TW": "莊方宜",
+              "zh-CN": "庄方宜",
+              "ja": "ゾアン・ファンイ",
+              "ko": "장방이"
+             },
+             "text": {
+              "en": "You should take this opportunity to heal up. That will put my ... our worries to rest.",
+              "zh-TW": "你也該趁著這個機會，早點把傷治好。這樣我……我們才能安心。",
+              "zh-CN": "你也该趁着这个机会，早点把伤治好。这样我……我们才能安心。",
+              "ja": "故に、貴方も今こそ傷を癒す時。さもなくば、私……いえ、皆が安心出来ませんから。",
+              "ko": "그러니... 관리자님도 이번 기회에 치료를 제대로 받으시면 좋을 것 같아요. 그래야 저도... 저희 모두도, 안심할 수 있을 테니까요."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e12m1_2_1_002",
+           "text": {
+            "en": "What do you know about Si?",
+            "zh-TW": "你對祀都瞭解多少？",
+            "zh-CN": "你对祀都了解多少？",
+            "ja": "スーとは親しいの？",
+            "ko": "사 님에 대해서는 얼마나 알고 계신 거죠?"
+           },
+           "lines": [
+            {
+             "key": "dlg_e12m1_2_006",
+             "speaker": {
+              "en": "Zhuang Fangyi",
+              "zh-TW": "莊方宜",
+              "zh-CN": "庄方宜",
+              "ja": "ゾアン・ファンイ",
+              "ko": "장방이"
+             },
+             "text": {
+              "en": "As a Feranmut Proxy, Lady Si rarely makes public appearances. She usually communicates with HAS through special liaisons.",
+              "zh-TW": "作為巨獸代理人，祀小姐平常很少公開露面，只透過專人與宏科院保持聯絡。",
+              "zh-CN": "作为巨兽代理人，祀小姐平时很少公开露面，只通过专人与宏科院保持联络。",
+              "ja": "彼女は巨獣の代理人ですから、公の場に姿を現すことは滅多にございません。専任の担当者を介し、宏科院とのみ連絡を取っているのです。",
+              "ko": "베헤모스 대리인으로서, 평소엔 거의 모습을 드러내지 않으세요. 전담 인원을 통해서만 홍산 과학원과 연락을 주고받죠."
+             }
+            },
+            {
+             "key": "dlg_e12m1_2_007",
+             "speaker": {
+              "en": "Zhuang Fangyi",
+              "zh-TW": "莊方宜",
+              "zh-CN": "庄方宜",
+              "ja": "ゾアン・ファンイ",
+              "ko": "장방이"
+             },
+             "text": {
+              "en": "Her sudden presence to support us at Yinglung Pass is probably due to your presence, Endmin.",
+              "zh-TW": "她上次突然增援應龍關，多半也是因為……有管理員你在。",
+              "zh-CN": "她上次突然增援应龙关，多半也是因为……有管理员你在。",
+              "ja": "増援として応龍関に足を運んだのは、恐らく……管理人の存在があってこそ。",
+              "ko": "지난번, 응룡 관문으로 지원을 와주셨던 것도... 아마, 관리자님이 계셨기 때문일 거예요."
+             }
+            },
+            {
+             "key": "dlg_e12m1_2_008",
+             "speaker": {
+              "en": "Endministrator",
+              "zh-TW": "管理員",
+              "zh-CN": "管理员",
+              "ja": "管理人",
+              "ko": "관리자"
+             },
+             "text": {
+              "en": "......",
+              "zh-TW": "……",
+              "zh-CN": "……",
+              "ja": "……",
+              "ko": "......"
+             }
+            },
+            {
+             "key": "dlg_e12m1_2_009",
+             "speaker": {
+              "en": "Zhuang Fangyi",
+              "zh-TW": "莊方宜",
+              "zh-CN": "庄方宜",
+              "ja": "ゾアン・ファンイ",
+              "ko": "장방이"
+             },
+             "text": {
+              "en": "That being said, Lady Si is never absent in times of need. You can always trust her, both professionally and personally.",
+              "zh-TW": "話雖這麼說，祀小姐也從未在需要她的時候缺席。於公於私，你都可以信任她的安排。",
+              "zh-CN": "话虽这么说，祀小姐也从未在需要她的时候缺席。于公于私，你都可以信任她的安排。",
+              "ja": "なれど、スー代理人は自身が必要な場面で不在だったことは一度たりともございません。信頼のおける方ですよ。",
+              "ko": "하지만 필요한 순간에 자리를 비우신 적은 단 한 번도 없어요. 공적으로도, 사적으로도... 사 님의 판단은 믿으셔도 돼요."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e12m1_2_1_003",
+           "text": {
+            "en": "I'm ready to go.",
+            "zh-TW": "我準備出發了。",
+            "zh-CN": "我准备出发了。",
+            "ja": "出発しよう。",
+            "ko": "그럼 출발할 준비를 할게요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e12m1_2_011",
+             "speaker": {
+              "en": "Zhuang Fangyi",
+              "zh-TW": "莊方宜",
+              "zh-CN": "庄方宜",
+              "ja": "ゾアン・ファンイ",
+              "ko": "장방이"
+             },
+             "text": {
+              "en": "I hope it works out, Endmin.",
+              "zh-TW": "管理員，一切順利。",
+              "zh-CN": "管理员，一切顺利。",
+              "ja": "管理人、どうかくれぐれもご自愛ください。",
+              "ko": "모든 일이 잘 풀리시길 바랄게요."
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e12m1_3",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e12m1_3_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Endmin, does your head still hurt? The suppressor gave very troubling readings just then.",
+          "zh-TW": "管理員，頭還痛嗎？剛才抑制器的數據很驚人。",
+          "zh-CN": "管理员，头还疼吗？刚才抑制器的数据很惊人。",
+          "ja": "管理人、頭はまだ痛みますか？　リミッターのデータを確認しましたが、数値があまり……",
+          "ko": "관리자, 괜찮아? 방금 억제기 수치가 비정상적이었거든..."
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_011",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Sorry, Perlica...",
+          "zh-TW": "抱歉，佩麗卡……",
+          "zh-CN": "抱歉，佩丽卡……",
+          "ja": "ペリカ、ごめんね……",
+          "ko": "미안해, 펠리카..."
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "I understand. You don't want to make us worried.",
+          "zh-TW": "我明白，你不想讓我們太擔心。",
+          "zh-CN": "我明白，你不想让我们太担心。",
+          "ja": "大丈夫ですよ。あなたの気持ちは、わかっています。",
+          "ko": "이해해... 우릴 걱정시키고 싶지 않은 거지?"
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_012",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "But your body can no longer afford to delay treatment. Conventional measures have had little effect. Lady Si's solution might work.",
+          "zh-TW": "但你的身體情況不能再拖了，這段時間的例行診療成效甚微，或許祀小姐真的有辦法。",
+          "zh-CN": "但你的身体情况不能再拖了，这段时间的常规诊疗收效甚微，或许祀小姐真有办法。",
+          "ja": "ですが、直近で行った治療の効果が見られず、このままにしておくわけにはいかないのです。スーさんなら、何か方法を知っているはずですから……",
+          "ko": "하지만 지금 몸 상태로는... 더는 미룰 수 없어. 그동안 진행했던 치료도 큰 효과가 없었고... 사 님이라면 정말 방법이 있을지도 몰라."
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_016",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Endmin, I'll be waiting for you on Dijiang.",
+          "zh-TW": "管理員，我會在帝江號上等你回來。",
+          "zh-CN": "管理员，我会在帝江号上等你回来。",
+          "ja": "帝江号で帰りを待っていますね、管理人。",
+          "ko": "관리자, 제강호에서 널 기다릴게."
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_013",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Wait. You're not coming with me?",
+          "zh-TW": "等等，你不和我一起去？",
+          "zh-CN": "等等，你不和我一起去？",
+          "ja": "君は……一緒に来てくれないの？",
+          "ko": "잠깐만... 넌 나랑 같이 안 가는 거야?"
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_005",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "No. It's what Lady Si requested. She did not explain why.",
+          "zh-TW": "嗯。這是祀小姐的要求，她也沒有解釋太多。",
+          "zh-CN": "嗯。这是祀小姐的要求，她也没有解释太多。",
+          "ja": "……スーさんはそれが条件だと言っていました。多くは説明してくれませんでしたが……",
+          "ko": "응. 사 님이 그렇게 요청하셨거든. 자세한 설명은 없었지만..."
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_014",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "......",
+          "zh-TW": "……",
+          "zh-CN": "……",
+          "ja": "……",
+          "ko": "......"
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_006",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Feranmut power is not like Originium Arts. There are certain principles known only to the proxies.",
+          "zh-TW": "巨獸權能和源石技藝不同，存在一些只有代理人自己知曉的規則。",
+          "zh-CN": "巨兽权能和源石技艺不同，存在一些只有代理人自己知晓的规则。",
+          "ja": "巨獣の力はアーツとは違い、代理人しか知らないルールが存在しています。",
+          "ko": "베헤모스의 권능은 오리지늄 아츠랑 달라. 대리인 자신만 알 수 있는 규칙들이 존재해."
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_007",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "I have faith in Lady Si. The two of you have been friends for many, many years.",
+          "zh-TW": "我相信祀小姐。早在很久之前，你們就已經是朋友了。",
+          "zh-CN": "我相信祀小姐。早在很久之前，你们就已经是朋友了。",
+          "ja": "私はスーさんを信じています。長い間ずっと、管理人の友人だったのですから。",
+          "ko": "난 사 님을 믿어. 아주 오래전부터 너랑 사 님은 친구 사이였으니까."
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_008",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Endmin, please cooperate and let her treat you.",
+          "zh-TW": "管理員，好好配合她治療吧。",
+          "zh-CN": "管理员，好好配合她治疗吧。",
+          "ja": "治療をちゃんと受けてきてくださいね、管理人。",
+          "ko": "관리자, 치료 잘 받고 와."
+         }
+        },
+        {
+         "key": "dlg_e12m1_3_015",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "...Okay.",
+          "zh-TW": "……我明白了。",
+          "zh-CN": "……我明白了。",
+          "ja": "……わかったよ。",
+          "ko": "...응."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e12m1_q#5",
+    "e12m1_q#4",
+    "e12m1_q#7",
+    "e12m1_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Meet up with Si at the designated location",
+     "zh-TW": "前往指定地點，與祀會合",
+     "zh-CN": "前往指定地点，与祀会合",
+     "ja": "指定の場所に向かいスーと合流する",
+     "ko": "지정된 장소로 이동하여 사와 합류하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e12m1_12",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e12m1_12_002",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Back here again... Hope the rebuilding is on schedule.",
+          "zh-TW": "又回到這裡了……希望重建能順利。",
+          "zh-CN": "又回到这里了……希望重建能顺利。",
+          "ja": "再建がうまくいくといいな……",
+          "ko": "여기로 돌아왔네... 재건 작업은 순조롭게 진행되고 있으려나..."
+         }
+        },
+        {
+         "key": "radio_e12m1_12_003",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "The marked location is that way.",
+          "zh-TW": "標記的位置在那個方向。",
+          "zh-CN": "标记的位置在那个方向。",
+          "ja": "マークされた場所はあっちだ。",
+          "ko": "표시된 위치는... 저쪽이야."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e12m1_13",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e12m1_13_001",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Has this road been here all along, right next to the Very Large Rift?",
+          "zh-TW": "甚大裂隙旁邊，原本就有這樣一條路？",
+          "zh-CN": "甚大裂隙旁边，原本就有这样一条路？",
+          "ja": "巨大な裂け目のそばに、こんな道はなかった気がする……",
+          "ko": "대균열 옆에 이런 길이 있었나?"
+         }
+        },
+        {
+         "key": "radio_e12m1_13_002",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Well, Si has chosen quite a place...",
+          "zh-TW": "祀選的地方還真是奇怪……",
+          "zh-CN": "祀选的地方还真是奇怪……",
+          "ja": "スーはどうしてこんな場所を……",
+          "ko": "되게 별난 장소를 고르셨네..."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e12m1_22",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e12m1_22_001",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Did Si make this special shortcut?",
+          "zh-TW": "這是祀專門開的近路嗎？",
+          "zh-CN": "这是祀专门开的近路吗？",
+          "ja": "スーが近道を作ってくれたのかな。",
+          "ko": "이건 사 님이 열어 주신 지름길인가?"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e12m1_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Ride the raft",
+     "zh-TW": "乘坐竹筏前進",
+     "zh-CN": "乘坐竹筏前进",
+     "ja": "いかだに乗って進む",
+     "ko": "뗏목을 타고 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Si to a place where you can rest",
+     "zh-TW": "跟隨祀，前往落腳處",
+     "zh-CN": "跟随祀，前往落脚处",
+     "ja": "スーについていき泊まる場所に向かう",
+     "ko": "사를 따라 머물 곳으로 향하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the room on the second floor",
+     "zh-TW": "前往二樓客房",
+     "zh-CN": "前往二楼客房",
+     "ja": "2階の客室に向かう",
+     "ko": "2층 객실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Get some rest in bed",
+     "zh-TW": "上床休息",
+     "zh-CN": "上床休息",
+     "ja": "ベッドで休む",
+     "ko": "침대에 누워 휴식하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Find Si and discuss the next steps",
+     "zh-TW": "尋找祀，與她商討後續安排",
+     "zh-CN": "寻找祀，与她商讨后续安排",
+     "ja": "スーを捜し今後のことについて相談する",
+     "ko": "사를 찾아 이후 계획을 상의하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to inn assistants",
+     "zh-TW": "和幫工們聊一聊",
+     "zh-CN": "和帮工们聊一聊",
+     "ja": "従業員たちと話す",
+     "ko": "종업원들과 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e12m1_11",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e12m1_11_004",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Back in the courtyard, you actually recognized me, right?",
+          "zh-TW": "剛剛在院子裡，你是不是認出我來了？",
+          "zh-CN": "刚刚在院子里，你是不是认出我来了？",
+          "ja": "私のことを知っているみたいだったけど……",
+          "ko": "아까 마당에서... 저 알아보신 거 맞죠?"
+         },
+         "male": {
+          "ja": "僕のことを知っているみたいだったけど……"
+         }
+        },
+        {
+         "key": "dlg_e12m1_11_005",
+         "speaker": {
+          "en": "\"Job Rusher\"",
+          "zh-TW": "「手不停」",
+          "zh-CN": "“手不停”",
+          "ja": "「コマメ」",
+          "ko": "'열일이'"
+         },
+         "text": {
+          "en": "Haha. You found out.",
+          "zh-TW": "哈哈，被您發現了。",
+          "zh-CN": "哈哈，被您发现了。",
+          "ja": "……やっぱり、お見通しでしたか。",
+          "ko": "하하, 눈치채셨어요?"
+         }
+        },
+        {
+         "key": "dlg_e12m1_11_006",
+         "speaker": {
+          "en": "\"Job Rusher\"",
+          "zh-TW": "「手不停」",
+          "zh-CN": "“手不停”",
+          "ja": "「コマメ」",
+          "ko": "'열일이'"
+         },
+         "text": {
+          "en": "Ten years ago, you were a regular at the inn.",
+          "zh-TW": "……十年前，您可是客棧的常客。",
+          "zh-CN": "……十年前，您可是客栈的常客。",
+          "ja": "10年前……お客様はこの宿の常連客だったんですよ。",
+          "ko": "...십 년 전, 당신은 이 객잔의 단골손님이셨으니까요."
+         }
+        },
+        {
+         "key": "dlg_e12m1_11_007",
+         "speaker": {
+          "en": "\"Job Rusher\"",
+          "zh-TW": "「手不停」",
+          "zh-CN": "“手不停”",
+          "ja": "「コマメ」",
+          "ko": "'열일이'"
+         },
+         "text": {
+          "en": "Every time you came by, our Lady would get really excited, and the inn would be buzzing with energy.",
+          "zh-TW": "您每次來，大小姐唷，可都開心得不行，客棧也會跟著熱鬧好一陣。",
+          "zh-CN": "您每次来，大小姐哟，可都开心得不行，客栈也会跟着热闹好一阵。",
+          "ja": "いらっしゃるたびに、お嬢様はそれはもう大喜びで。宿も、大賑わいで……",
+          "ko": "여길 찾아주실 때마다 아가씨가 얼마나 기뻐하셨는데요. 객잔도 떠들썩해졌고요."
+         }
+        },
+        {
+         "key": "dlg_e12m1_11_008",
+         "speaker": {
+          "en": "\"Job Rusher\"",
+          "zh-TW": "「手不停」",
+          "zh-CN": "“手不停”",
+          "ja": "「コマメ」",
+          "ko": "'열일이'"
+         },
+         "text": {
+          "en": "And I mean real excitement, not the kind whipped up with her little trick.",
+          "zh-TW": "那種真正的熱鬧，可不是她剛剛耍的小把戲。",
+          "zh-CN": "那种真正的热闹，可不是她刚刚耍的小把戏。",
+          "ja": "さっきお嬢様が見せたものとは全然違って、本当に賑やかで……",
+          "ko": "방금 아가씨가 만들어 내셨던 그런 떠들썩함이 아니라, 진짜 활기가 넘쳤어요."
+         }
+        },
+        {
+         "key": "dlg_e12m1_11_011",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Can you tell me more?",
+          "zh-TW": "能具體講講嗎？",
+          "zh-CN": "能具体讲讲吗？",
+          "ja": "詳しく聞かせてもらえないかな。",
+          "ko": "좀 더 자세히 말해 주실 수 있나요?"
+         }
+        },
+        {
+         "key": "dlg_e12m1_11_009",
+         "speaker": {
+          "en": "\"Job Rusher\"",
+          "zh-TW": "「手不停」",
+          "zh-CN": "“手不停”",
+          "ja": "「コマメ」",
+          "ko": "'열일이'"
+         },
+         "text": {
+          "en": "Oh dear, I just can't keep secrets! Our Lady forbids us to tell you about the past!",
+          "zh-TW": "哎呀，瞧我這張嘴！大小姐可是嚴令禁止我們在您面前提過去的事情！",
+          "zh-CN": "哎呀，瞧我这张嘴！大小姐可是严令禁止我们在您面前提过去的事情！",
+          "ja": "あらやだ、私としたことが！　お嬢様から、お客様の前で過去の話は厳禁だと言われているんです！",
+          "ko": "아, 그... 아유, 요놈의 입이 또! 사 님이 과거 얘기는 절대 꺼내지 말라고 단단히 일러두셨거든요."
+         }
+        },
+        {
+         "key": "dlg_e12m1_11_010",
+         "speaker": {
+          "en": "\"Job Rusher\"",
+          "zh-TW": "「手不停」",
+          "zh-CN": "“手不停”",
+          "ja": "「コマメ」",
+          "ko": "'열일이'"
+         },
+         "text": {
+          "en": "Sorry, patron! I gotta get back to work!",
+          "zh-TW": "貴客，我先去忙了！",
+          "zh-CN": "贵客，我先去忙了！",
+          "ja": "仕事に戻らないと！",
+          "ko": "전 이제 일하러 가볼게요!"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e12m1_23",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e12m1_23_001",
+         "speaker": {
+          "en": "\"Speed Dasher\"",
+          "zh-TW": "「跑得快」",
+          "zh-CN": "“跑得快”",
+          "ja": "「ハヤテ」",
+          "ko": "'쌩쌩이'"
+         },
+         "text": {
+          "en": "My dear patron! The mountain is a trove of game and herbs. I'm treating you to a proper welcoming feast!",
+          "zh-TW": "貴客，山中多的是天材地寶，我得好好為您準備一桌接風宴！",
+          "zh-CN": "贵客，山中多的是天材地宝，我得好好给您准备一桌接风宴！",
+          "ja": "お客様、山の幸はいかがですか。腕によりをかけて、歓迎の宴を準備しますよ！",
+          "ko": "산에는 진귀한 재료가 넘쳐난답니다. 성대한 환영회를 열어야겠군요!"
+         }
+        },
+        {
+         "key": "dlg_e12m1_23_011",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Sorry, but I'm here for treatment of my injuries. I'll take a rain check this time.",
+          "zh-TW": "抱歉，我是來治傷的，暫時就不麻煩你們了。",
+          "zh-CN": "抱歉，我是来治伤的，暂时就不麻烦你们了。",
+          "ja": "ごめん……ここには治療で来たから、遠慮させてもらうよ。",
+          "ko": "아... 전 그냥 치료받으러 왔을 뿐이라서요. 그렇게까지 폐를 끼치고 싶진 않아요."
+         }
+        },
+        {
+         "key": "dlg_e12m1_23_004",
+         "speaker": {
+          "en": "\"Speed Dasher\"",
+          "zh-TW": "「跑得快」",
+          "zh-CN": "“跑得快”",
+          "ja": "「ハヤテ」",
+          "ko": "'쌩쌩이'"
+         },
+         "text": {
+          "en": "It seems something has happened to you. People say nothing in life is predictable. But they also say your actions determine the outcomes.",
+          "zh-TW": "看來您遇到了一些事情啊……老話講，世事無常，但老話又講，事在人為。",
+          "zh-CN": "看来您遇到了一些事情啊……老话讲，世事无常，但老话又讲，事在人为。",
+          "ja": "何かご事情が……「世は無常」とは言いますが、「物事は人次第」でもあります。",
+          "ko": "많은 일을 겪으셨나 보군요... 옛말에, 진인사대천명이라 했습니다. 세상일은 무상하지만, 사람 하기 나름이라는 뜻이지요."
+         }
+        },
+        {
+         "key": "dlg_e12m1_23_005",
+         "speaker": {
+          "en": "\"Speed Dasher\"",
+          "zh-TW": "「跑得快」",
+          "zh-CN": "“跑得快”",
+          "ja": "「ハヤテ」",
+          "ko": "'쌩쌩이'"
+         },
+         "text": {
+          "en": "And you, dear patron, appear to believe in the second saying.",
+          "zh-TW": "貴客，您一看就更信後一句。",
+          "zh-CN": "贵客，您一看就更信后一句。",
+          "ja": "お客様は後者を信じているのですね。",
+          "ko": "딱 봐도 손님은 사람 하기 나름이라는 말이 잘 어울리는 분 같습니다."
+         }
+        },
+        {
+         "key": "dlg_e12m1_23_006",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "You three are pretty different from everyone else in the painting...",
+          "zh-TW": "你們果然和畫境裡的其他人不一樣……",
+          "zh-CN": "你们果然和画境里的其他人不一样……",
+          "ja": "やっぱり君たちは、絵巻の中の他の人とは違う気がする……",
+          "ko": "역시 여러분은 그림 세계의 다른 분들이랑은 뭔가 좀 다른 것 같네요..."
+         }
+        },
+        {
+         "key": "dlg_e12m1_23_007",
+         "speaker": {
+          "en": "\"Speed Dasher\"",
+          "zh-TW": "「跑得快」",
+          "zh-CN": "“跑得快”",
+          "ja": "「ハヤテ」",
+          "ko": "'쌩쌩이'"
+         },
+         "text": {
+          "en": "Haha. I can't say much, but Lady Si is a great benefactor to all three of us. That's why we are her assistants.",
+          "zh-TW": "哈哈。我能說的是，大小姐曾經是我們三個的恩人，所以我們現在是她的夥計。",
+          "zh-CN": "哈哈。我能说的是，大小姐曾经是我们三个的恩人，所以我们现在是她的伙计。",
+          "ja": "ははは……私が言えるのは、お嬢様は我々の恩人であること、だからこそ従業員として働いているということだけです。",
+          "ko": "하하. 제가 말씀드릴 수 있는 건, 아가씨가 저희의 은인이라는 것뿐입니다. 그래서 이렇게 아가씨의 밑에서 일하고 있는 거지요."
+         }
+        },
+        {
+         "key": "dlg_e12m1_23_008",
+         "speaker": {
+          "en": "\"Speed Dasher\"",
+          "zh-TW": "「跑得快」",
+          "zh-CN": "“跑得快”",
+          "ja": "「ハヤテ」",
+          "ko": "'쌩쌩이'"
+         },
+         "text": {
+          "en": "As for our origins, our actual names, and whether we're Ink Spirits or not...",
+          "zh-TW": "至於我們來自何方，姓甚名誰，如今是人還是墨魎……",
+          "zh-CN": "至于我们来自何方，姓甚名谁，如今是人还是墨魉……",
+          "ja": "どこから来たのかも、本当の名前も、今は人間なのか墨魎なのかも……",
+          "ko": "저희가 어디서 왔는지, 이름이 무엇인지, 지금 사람인지 아니면 묵량인지..."
+         }
+        },
+        {
+         "key": "dlg_e12m1_23_009",
+         "speaker": {
+          "en": "\"Speed Dasher\"",
+          "zh-TW": "「跑得快」",
+          "zh-CN": "“跑得快”",
+          "ja": "「ハヤテ」",
+          "ko": "'쌩쌩이'"
+         },
+         "text": {
+          "en": "It's just as our Lady said: real or imagined, it doesn't really matter.",
+          "zh-TW": "大小姐不是說了嘛，真真假假，不必去細究。",
+          "zh-CN": "大小姐不是说了嘛，真真假假，不必去细究。",
+          "ja": "真実か作り物かなんて……お嬢様の言う通り、関係ありませんよ。",
+          "ko": "아가씨께서 말씀하신 것처럼, 굳이 진짜와 가짜를 따지실 필요는 없습니다."
+         }
+        },
+        {
+         "key": "dlg_e12m1_23_010",
+         "speaker": {
+          "en": "\"Speed Dasher\"",
+          "zh-TW": "「跑得快」",
+          "zh-CN": "“跑得快”",
+          "ja": "「ハヤテ」",
+          "ko": "'쌩쌩이'"
+         },
+         "text": {
+          "en": "Life is an arduous journey, and we are all but travelers upon it.",
+          "zh-TW": "人生如逆旅，你我都是行人嘛。",
+          "zh-CN": "人生如逆旅，你我都是行人嘛。",
+          "ja": "人生は旅のようなもの。あなたも私も、旅人ですからね。",
+          "ko": "인생은 흘러가는 것, 당신도, 저도... 그저 지나가는 여행자일 뿐이니까요."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e12m1_24",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e12m1_24_014",
+         "speaker": {
+          "en": "\"Loud Speaker\"",
+          "zh-TW": "「大嗓門」",
+          "zh-CN": "“大嗓门”",
+          "ja": "「イサミ」",
+          "ko": "'괄괄이'"
+         },
+         "text": {
+          "en": "Please, Witty! Stop swallowing things!",
+          "zh-TW": "前輩，你可別再亂吞東西了！",
+          "zh-CN": "前辈，你可别再乱吞东西了！",
+          "ja": "先輩、もう変なものを飲み込まないでくださいよ！",
+          "ko": "선배, 또 아무거나 삼키시면 안 돼요!"
+         }
+        },
+        {
+         "key": "dlg_e12m1_24_010",
+         "speaker": {
+          "en": "\"Witty\"",
+          "zh-TW": "「小聰明」",
+          "zh-CN": "“小聪明”",
+          "ja": "「ソウメイ」",
+          "ko": "'꾸러기'"
+         },
+         "text": {
+          "en": "(Hmhmph)",
+          "zh-TW": "*哼哼~*",
+          "zh-CN": "（哼唧）",
+          "ja": "（ふんっ）",
+          "ko": "(끙끙거리는 소리가 들린다.)"
+         }
+        },
+        {
+         "key": "dlg_e12m1_24_012",
+         "speaker": {
+          "en": "\"Loud Speaker\"",
+          "zh-TW": "「大嗓門」",
+          "zh-CN": "“大嗓门”",
+          "ja": "「イサミ」",
+          "ko": "'괄괄이'"
+         },
+         "text": {
+          "en": "Ah... I-it's you, dear patron...",
+          "zh-TW": "啊——是、是貴客您啊……",
+          "zh-CN": "啊——是、是贵客您啊……",
+          "ja": "あなた――あ、お客様でしたか……",
+          "ko": "아... 손, 손님이셨군요..."
+         }
+        },
+        {
+         "key": "dlg_e12m1_24_015",
+         "speaker": {
+          "en": "\"Loud Speaker\"",
+          "zh-TW": "「大嗓門」",
+          "zh-CN": "“大嗓门”",
+          "ja": "「イサミ」",
+          "ko": "'괄괄이'"
+         },
+         "text": {
+          "en": "\"Witty\" just swallowed the service bell. I had a hard time getting it to spit the thing out.",
+          "zh-TW": "「小聰明」剛剛把提醒營業用的鈴鐺吞掉了，我費了好大功夫才讓牠吐出來。",
+          "zh-CN": "“小聪明”刚刚把提醒营业用的铃铛给吞了，我费了好大功夫才让它吐出来。",
+          "ja": "「ソウメイ」がさっき、営業を知らせる鈴を飲み込んで……大変だったんです。",
+          "ko": "선배가 아까 영업 시작을 알리는 종을 삼켜버려서... 겨우 토하게 했어요."
+         }
+        },
+        {
+         "key": "dlg_e12m1_24_016",
+         "speaker": {
+          "en": "\"Witty\"",
+          "zh-TW": "「小聰明」",
+          "zh-CN": "“小聪明”",
+          "ja": "「ソウメイ」",
+          "ko": "'꾸러기'"
+         },
+         "text": {
+          "en": "(Hmhmph)",
+          "zh-TW": "*哼哼~*",
+          "zh-CN": "（哼唧）",
+          "ja": "（ふんっ）",
+          "ko": "(끙끙거리는 소리가 들린다.)"
+         }
+        },
+        {
+         "key": "dlg_e12m1_24_017",
+         "speaker": {
+          "en": "\"Loud Speaker\"",
+          "zh-TW": "「大嗓門」",
+          "zh-CN": "“大嗓门”",
+          "ja": "「イサミ」",
+          "ko": "'괄괄이'"
+         },
+         "text": {
+          "en": "Sorry, Witty, swallowing isn't a bad habit. It just gets ink all over the place and makes quite a mess...",
+          "zh-TW": "啊，前輩，這個習慣也不能說壞，雖然有時候弄得到處都是墨水確實有點難處理……",
+          "zh-CN": "啊，前辈，这个习惯也不能说坏，虽然有时候弄得到处都是墨水确实有点难处理……",
+          "ja": "あっ、先輩！　その癖が悪いとかじゃなくて……墨だらけになっちゃったら、掃除が大変なので……",
+          "ko": "아, 선배... 그게 꼭 나쁘다는 게 아니라요. 가끔 여기저기 먹물이 튄단 말이에요. 그러면 처리하기 힘드니까..."
+         }
+        },
+        {
+         "key": "dlg_e12m1_24_013",
+         "speaker": {
+          "en": "\"Loud Speaker\"",
+          "zh-TW": "「大嗓門」",
+          "zh-CN": "“大嗓门”",
+          "ja": "「イサミ」",
+          "ko": "'괄괄이'"
+         },
+         "text": {
+          "en": "I wasn't blaming you. I wasn't, really.",
+          "zh-TW": "我真沒有怪罪你的意思！",
+          "zh-CN": "我真没有怪罪你的意思！",
+          "ja": "先輩を責めるつもりは……",
+          "ko": "진짜 탓하려는 게 아니고요!"
+         }
+        },
+        {
+         "key": "dlg_e12m1_24_018",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Guess I'll ... take my leave now.",
+          "zh-TW": "那我就，不打擾你們了……",
+          "zh-CN": "那我就，不打扰你们了……",
+          "ja": "じゃあ、私はこれで……",
+          "ko": "으음... 그럼 전 이만 가 볼게요..."
+         },
+         "male": {
+          "ja": "じゃあ、僕はこれで……"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e12m1_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Find \"Witty\"",
+     "zh-TW": "尋找「小聰明」",
+     "zh-CN": "寻找“小聪明”",
+     "ja": "「ソウメイ」を探す",
+     "ko": "'꾸러기'를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#23"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the waregeists",
+     "zh-TW": "擊敗器倀",
+     "zh-CN": "击败器伥",
+     "ja": "器鬼を倒す",
+     "ko": "치창을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Keep looking for \"Witty\"",
+     "zh-TW": "繼續尋找「小聰明」",
+     "zh-CN": "继续寻找“小聪明”",
+     "ja": "引き続き「ソウメイ」を探す",
+     "ko": "계속해서 '꾸러기'를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#25"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the waregeists",
+     "zh-TW": "擊敗器倀",
+     "zh-CN": "击败器伥",
+     "ja": "器鬼を倒す",
+     "ko": "치창을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m1_q#26"
+   ],
+   "objectives": [
+    {
+     "en": "Keep looking for \"Witty\"",
+     "zh-TW": "繼續尋找「小聰明」",
+     "zh-CN": "继续寻找“小聪明”",
+     "ja": "引き続き「ソウメイ」を探す",
+     "ko": "계속해서 '꾸러기'를 찾기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e12m1_17",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_17_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I've sent the location marked by Lady Si to your Protosync.",
+        "zh-TW": "我已經將祀小姐標記的地點傳送到了你的協議同步器上。",
+        "zh-CN": "我已经将祀小姐标记的地点发送到了你的协议同步器上。",
+        "ja": "スーさんが指定した場所は、協約同期装置にマークしておきました。",
+        "ko": "사 님이 표시해 둔 위치를 프로토콜 동기화 장치에 전송해 뒀어."
+       }
+      },
+      {
+       "key": "radio_e12m1_17_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Go there once you're ready, Endmin.",
+        "zh-TW": "準備好了，就出發吧。",
+        "zh-CN": "准备好了，就出发吧。",
+        "ja": "気をつけて行ってきてくださいね。",
+        "ko": "준비되면 바로 출발해도 좋아."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e12m1_45",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e12m1_45_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Believe in Lady Si's ability. You'll be getting a full recovery, Endmin.",
+        "zh-TW": "以祀小姐的能力，一定能夠讓你痊癒的，管理員。",
+        "zh-CN": "以祀小姐的能力，一定能够让你痊愈的，管理员。",
+        "ja": "管理人、スーさんの力があれば、傷を癒せるはずです。",
+        "ko": "사 님의 힘이라면 분명 다 나을 거야, 관리자."
+       }
+      },
+      {
+       "key": "dlg_e12m1_45_002",
+       "title": {
+        "en": "Unconventional Therapy",
+        "zh-TW": "特殊治療",
+        "zh-CN": "非常规治疗",
+        "ja": "型破りの治療",
+        "ko": "특수 치료"
+       },
+       "text": {
+        "en": "M3 has informed Perlica that the Æther burns inflicted by Alleikhreos are reacting against the Endministrator's Originium powers and causing an Æther sickness. Perlica has tried to treat it, but the effects are limited. Feranmut Proxy Si might be the only one with the power to cure the Endministrator.\nSi has temporarily alleviated the Endministrator's sickness and is heading back early to prepare a treatment. Zhuang Fangyi has quickly approved the Endministrator's paperwork and personally shows up at Dijiang for a visit. Everything is ready for the Endministrator to visit Si and receive treatment.",
+        "zh-TW": "阿萊克琉斯留下的超域烙印不斷與源石力量互斥。這種幾乎不停息的衝突讓管理員十分痛苦。即使佩麗卡從M3處知曉此事後已嘗試過對管理員進行治療，但一般的治療手段效果甚微，或許只有藉助巨獸代理人祀的力量，才能消除超域對管理員的影響。\n祀已暫時緩解了管理員的病症，並提前回去準備療傷之法。莊方宜則在知曉此事後迅速審核了管理員往來所需的檔案並抵達帝江號看望。如今，在做好一切準備之後，管理員便可隨時啟程前往為其安排的療養地。",
+        "zh-CN": "阿莱克琉斯留下的超域烙印不断与源石力量互斥。这种几无停息的冲突让管理员十分痛苦。即使佩丽卡从M3处知晓此事后已尝试过对管理员进行治疗，但常规的治疗手段收效甚微，或许只有借助巨兽代理人祀的力量，才能消除超域对管理员的影响。\n祀已暂时缓解了管理员的病症，并提前回去准备疗伤之法。庄方宜则在知晓此事后迅速批复了管理员往来所需的文件并抵达帝江号看望。如今，在做好一切准备之后，管理员便可随时启程前往为其安排的疗养地。",
+        "ja": "アレイクレウスが残した超域の烙印は、源石の力と絶えず反発し合っている。この休むことのない衝突が、管理人をひどく苦しめている。M3からこのことを聞かされたペリカは、治療を試みたものの、通常の治療法ではほとんど効果が見られなかった。おそらく、巨獣の代理人であるスーの力を借りることでしか、超域の影響を取り除くことはできないだろう。\nスーは一時的に管理人の症状を和らげ、治療の準備をするため先に戻っていった。ゾアン・ファンイはこのことを知ると、管理人の移動に必要な書類を迅速に承認し、帝江号へと見舞いに訪れた。すべての準備が整った今、管理人は手配された療養地へいつでも出発できる状態にある。",
+        "ko": "알레이크레오스가 남긴 초자연의 흔적은 오리지늄의 힘과 끊임없이 충돌한다. 좀처럼 멈추지 않는 이 충돌은 관리자에게 극심한 고통을 안긴다. M3에게 이 사실을 전해 들은 펠리카도 관리자를 치료해 보았지만, 일반적인 치료법으로는 거의 효과를 보지 못했다. 어쩌면 베헤모스 대리인 사의 힘을 빌려야만 초자연이 관리자에게 미치는 영향을 없앨 수 있을지도 모른다.\n사는 관리자의 증세를 일시적으로 완화한 뒤, 치료법을 준비하러 먼저 돌아갔다. 장방이는 이 소식을 듣자마자 관리자의 이동에 필요한 서류를 신속히 승인하고, 제강호까지 찾아와 문병했다. 이제 모든 준비가 끝났으니 관리자는 언제든 마련된 요양지로 떠날 수 있다."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e12m1_45_1_001",
+         "text": {
+          "en": "Leave",
+          "zh-TW": "離開",
+          "zh-CN": "离开",
+          "ja": "離れる",
+          "ko": "떠나기."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e12m1_49",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e12m1_49_002",
+       "title": {
+        "en": "Tea, Fruits, and Desserts",
+        "zh-TW": "茶、水果與糕點",
+        "zh-CN": "茶、果品与糕点",
+        "ja": "お茶、果物、お菓子",
+        "ko": "차와 과일, 과자"
+       },
+       "text": {
+        "en": "The table next to the window has a pile of fruits and desserts as well as freshly brewed tea. Is this VIP treatment from Si? Or standard fare for every guest staying at the inn? The quantity is quite shocking. There is enough to feed a hungry burdenbeast.",
+        "zh-TW": "水果和糕點在窗邊的桌子上堆成了小山，剛沏好的茶水放在一邊。這究竟是祀專門為你準備的，還是客棧按慣例給入住客人的見面禮？你看著面前足以餵飽一頭馱獸的食物，有點不知所措。",
+        "zh-CN": "水果和糕点在窗边的桌子上堆成了小山，刚沏好的茶水放在一边。这究竟是祀专门为你准备的，还是客栈按惯例给入住客人的见面礼？你看着面前足够喂饱一头驮兽的食物，有点不知所措。",
+        "ja": "窓際のテーブルには果物やお菓子が山のように積まれ、傍らには淹れたてのお茶が置かれている。これはスーがわざわざ用意してくれたのか、それとも宿の客にいつも出している歓迎の品なのだろうか。駄獣1頭が満腹になりそうな量の食べ物を前に、少し戸惑ってしまった。",
+        "ko": "창가의 탁자에는 과일과 과자가 작은 산처럼 쌓여 있고, 한쪽에는 갓 우린 차가 놓여 있다. 이것은 사가 특별히 준비한 것일까, 아니면 객잔에서 손님에게 주는 기본 선물인가? 눈앞의 음식은 버든비스트 한 마리를 배불리 먹이고도 남을 만큼 많다. 어디서부터 손을 대야 할지 몰라 잠시 난감해진다."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e12m1_49_1_001",
+         "text": {
+          "en": "Taste it",
+          "zh-TW": "嚐一嚐",
+          "zh-CN": "尝一尝",
+          "ja": "食べてみる",
+          "ko": "맛보기."
+         },
+         "lines": [
+          {
+           "key": "dlg_e12m1_49_003",
+           "text": {
+            "en": "Always look on the bright side of life. You quickly recover from the surprise and taste the desserts prepared by Si. They are very delicious, with the warmth and fragrance of a nice oven. The fruits in the basket offer juicy bursts of tanginess and sweetness that tease your palate. The tea perfectly complements the snack and cleanses the throat for another round. After spending quite a while eating and drinking away, you notice that the pile of food remains just as large, the teapot just as full, and your belly just as empty. Finally, you realize that the snacks have been made with Si's powers to sate the curious palate.",
+            "zh-TW": "既來之則安之，在短暫的錯愕後，你拿起食物開始品嚐。不得不說，祀準備的糕點非常美味，即使放了許久，也如同剛剛出爐般帶著溫熱與麥香。水果似乎是採摘下來經過清洗後剛剛放入籃中的，一口下去，汁水充足，酸甜在口腔中肆意擴散。若是吃累了，嘴巴乾了，一杯茶水下肚，茶香順著口腔滑入食道，便能把口中的乾噎與酸澀一掃而空。於是你吃了很久，很久——直到發現糕點與水果一點也沒少，壺中的茶水也飲之不盡，吃喝許久卻只飽而不腹脹時，你才意識到眼前這小食桌是祀動用權能製作，專門用來滿足口腹之欲的。",
+            "zh-CN": "既来之则安之，在短暂的错愕后，你拿起食物开始品尝。不得不说，祀准备的糕点非常美味，即使放置许久，也如同刚刚出炉一般带着温热与麦香。水果似乎是采摘下来经过清洗后刚刚放入篮中的，一口下去，汁水充足，酸甜在口腔中肆意扩散。若是吃乏了，吃干了，一杯茶水下肚，茶香顺着口腔滑入食道，便能把口中的干噎与酸涩一扫而空。于是你吃了很久，很久——直到发现糕点与水果一点也没少，壶中的茶水也饮之不尽，吃喝许久却只饱而不腹胀时，你才意识到眼前这小食桌是祀动用权能制作，专门用来满足口腹之欲的。",
+            "ja": "少し呆気に取られたが、せっかく用意されているのだからと、食べ物に手を伸ばしてみた。スーが用意したお菓子はとてもおいしく、長いこと置かれていたはずなのに、まるで焼きたてのように温かく麦の香りがした。果物も摘み取って洗ったばかりのものを、そのままかごに入れたような瑞々しさで、一口かじると果汁がたっぷりとあふれ出し、甘酸っぱさが口いっぱいに広がった。食べ疲れたり、口が渇いたりしたときは、お茶を1杯飲めば、茶の香りが口から食道へとすっと抜け、口の中のパサつきや酸味をすっかり洗い流してくれる。そうして、ずいぶん長いこと食べ続けた――ところが、ふと気づけば、お菓子も果物もまったく減っておらず、急須のお茶も尽きることがない。これだけ長く飲み食いしたというのに、満腹にはなっても胃がもたれることはなかった。そこでようやく、目の前のこの小さな食卓が、スーが力を使って、純粋に食欲を満たすためだけに作り出したものだと気づいた。",
+            "ko": "잠깐 얼떨떨했지만, 이왕 이렇게 된 이상 마음 편히 즐기기로 하고 음식을 하나씩 맛보기 시작했다. 사가 준비한 과자는 감탄이 절로 나올 만큼 맛있었다. 오래 놓여 있었는데도 갓 구워 낸 듯 따뜻했고, 고소한 밀 향이 그대로 살아 있었다. 과일은 방금 따서 깨끗이 씻은 뒤 바구니에 담은 듯 싱싱했다. 한입 베어 물자 풍성한 과즙이 터져 나왔고, 새콤달콤한 맛이 입안 가득 퍼졌다. 먹다가 물리거나 입안이 퍽퍽해질 때 차를 한 모금 마시면, 향긋한 차가 목을 타고 부드럽게 넘어가며 입안의 텁텁함과 시고 떫은 맛을 말끔히 씻어 냈다. 그렇게 한참을, 또 한참을 먹고 마셨다. 그러다 문득 과자와 과일이 조금도 줄지 않고, 주전자 속 차도 아무리 마셔도 바닥나지 않으며, 그토록 먹고 마셨는데도 배는 부를 뿐 전혀 더부룩하지 않다는 사실을 알아차렸다. 그제야 눈앞의 다과상이 마음껏 먹고 마실 수 있도록 사가 권능으로 만들어 낸 것임을 깨달았다."
+           }
+          }
+         ]
+        },
+        {
+         "key": "option_dlg_e12m1_49_1_002",
+         "text": {
+          "en": "Ponder it",
+          "zh-TW": "陷入沉思",
+          "zh-CN": "陷入沉思",
+          "ja": "考え込む",
+          "ko": "생각에 잠기기."
+         },
+         "lines": [
+          {
+           "key": "dlg_e12m1_49_004",
+           "text": {
+            "en": "You look at the pile of food and many questions arise.\n\"Have I been someone with a huge appetite? If I'm getting this much for snacks, a typical meal should have at least twelve or so choice dishes.\"\n\"Wait. This is Si's painting. Maybe the snacks are made with ink. If I were to close my eyes to the visual effects, will they taste of ink?\"\n\"This teapot seems endless, but it's not connected to any fluid tank. How did she do it? Is this the Arts of Feranmut powers?\"\n......\nAll sorts of questions fly about your mind, and quite a while has passed when you finally decide to stop obsessing about things.\nNevertheless, the sky outside the window has barely changed, adding yet another puzzle to the many questions you already have.",
+            "zh-TW": "看著眼前這堆吃食，一大堆問題浮上了你的心頭。\n「原來從前的我是那麼會吃的人嗎？一頓餐間小食都要吃那麼多，那到了正餐，真要吃個十二三碟珍饈才能滿足？」\n「既然這是祀的畫，那畫裡的食物會不會只是墨水？我要是閉上眼睛，沒了視覺，是不是眼前的東西就只有墨水味了？」\n「這茶壺好像能夠無限傾倒出茶水，究竟是怎麼做到的？這茶壺下面也沒連接水桶，難道這就是巨獸權能的神通嗎？」\n…………\n各式各樣的問題在你腦中衝撞，以至於回過神來時，已經過了許久——\n話雖如此，窗外的天色並沒有一絲一毫的變化。這樣一來，剛剛沒想通的疑問，便又加了一條。",
+            "zh-CN": "看着眼前这堆吃食，一大堆问题浮上了你的心头。\n“原来从前的我是那么能吃的人吗？一顿餐间小食都要吃那么多，那到了正餐，真要吃上十二三碟珍馐才能满足？”\n“既然这是祀的画，那画里的食物会不会只是墨水？我要是闭上眼，没了视觉，是不是眼前的东西就只有墨味了？”\n“这茶壶好像能够无限倾倒出茶水，究竟是怎么做到的？这茶壶下也没接水桶，难道这就是巨兽权能的神通吗？”\n…………\n各种各样的问题在你脑中冲撞，以至于回过神来时，已经过了许久——\n话虽如此，窗外的天色并没有一丝一毫的变化。这样一来，刚刚没想通的疑问，便又加了一条。",
+            "ja": "目の前のこの食べ物の山を見て、いくつもの疑問が浮かび上がった。\n「昔の自分はこんなに大食いだったのかな？軽食だけでこんなに食べるなら、きちんとした食事のときは、大盛りを何皿も食べないと満足できなかったんじゃ……」\n「これがスーの絵だとしたら、絵の中の食べ物はただの墨汁だったりするのかな？目を閉じて見えなくなったら、全部ただの墨の味になるとか？」\n「この急須は、いくらでもお茶を注げるみたいだけど、どういう仕組みなんだろう？下に水桶がつながっているわけでもないし、これも巨獣の力ってやつなのかな？」\n…………\nさまざまな疑問が頭の中を駆け巡り、我に返ったときには、すでにかなりの時間が経っていた――\nとはいえ、窓の外の空の色は少しも変わっていない。これにより、先ほど解決しなかった疑問が、また1つ増えてしまった。",
+            "ko": "눈앞에 수북이 쌓인 먹을거리를 바라보자 온갖 의문이 꼬리에 꼬리를 물고 떠올랐다.\n\"예전의 나는 그렇게나 많이 먹는 사람이었나? 간식으로도 이만큼을 먹었다면, 정작 끼니때는 진수성찬을 열두세 접시나 먹어야 성이 찼던 걸까?\"\n\"여기가 사의 그림 속이라면, 이 음식들도 실은 먹물로 된 게 아닐까? 눈을 감으면 전부 먹물 맛만 나는 건 아닐까?\"\n\"이 찻주전자에서는 아무리 따라도 차가 계속 나오는 것 같은데, 대체 어떻게 된 거지? 밑에 물통이 연결된 것도 아닌데, 설마 이것도 베헤모스의 권능인가?\"\n...\n온갖 의문이 머릿속에서 서로 부딪치고 뒤엉키는 사이, 정신을 차리고 보니 어느새 한참이 지나 있었다.\n그런데도 창밖의 하늘빛은 조금도 변하지 않았다. 덕분에 풀리지 않은 의문만 하나 더 늘었다."
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e12m1_49_2_001",
+         "text": {
+          "en": "Leave",
+          "zh-TW": "離開",
+          "zh-CN": "离开",
+          "ja": "離れる",
+          "ko": "떠나기."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e12m1_50",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e12m1_50_002",
+       "title": {
+        "en": "\"My\" Bookshelf",
+        "zh-TW": "「我」的書架",
+        "zh-CN": "“我”的书架",
+        "ja": "「自分」の本棚",
+        "ko": "'나'의 책장"
+       },
+       "text": {
+        "en": "This seems to be an auto-bookshelf filled with books. Pressing various buttons lets the shelf display new collections. Perhaps Si does control the flow of time in this place, allowing the past you to gather quite a library. You decide to pick a book and gauge the reading preferences of your past self.",
+        "zh-TW": "書架上塞滿了書籍，仔細一看，這書架似乎還有機關，按下書架上的各種符號後，書架便會運作起來，更換上其他藏書。或許祀真的能在一定程度上控制這裡的時間，不然你很難想像，自己與祀在畫卷中相處時，竟收集並閱讀了這麼多的書籍。你決定挑一本，看看從前的自己究竟將怎樣的書籍塞入收藏中。",
+        "zh-CN": "书架上塞满了书籍，仔细一看，这书架似乎还有机关，摁下书架上的各种符号后，书架便会运作起来，更换上其他藏书。或许祀真的能在一定程度上控制这里的时间，不然你很难想象，自己与祀在画卷中相处时，竟收集并阅读了这么多的书籍。你决定挑上一本，看看从前的自己究竟将怎样的书籍塞入了收藏。",
+        "ja": "本棚には本がぎっしりと詰まっている。よく見ると、この本棚には仕掛けがあるようで、本棚のさまざまな記号を押すと本棚が動き出し、別の本に入れ替わる仕組みになっている。おそらく、スーは本当にここの時間をある程度コントロールできるのだろう。自分がスーと一緒に絵巻の中で過ごしていたときに、これほど多くの本を集めて読んだとは到底考えられないからだ。かつての自分が一体どのような本をコレクションに加えていたのか、1冊選んで見てみることにした。",
+        "ko": "책장에는 책이 빼곡히 꽂혀 있다. 자세히 살펴보니 책장 안에는 별도의 장치가 숨겨져 있는 듯하다. 책장에 새겨진 여러 기호를 누르면 장치가 작동해 꽂힌 책이 다른 책들로 바뀐다. 어쩌면 사는 정말로 이곳의 시간을 어느 정도 다룰 수 있는지도 모른다. 그렇지 않고서는 사와 그림 속에서 함께 지내는 동안 자신이 이렇게 많은 책을 모아 읽었다는 사실이 도무지 믿기지 않는다. 예전의 자신이 어떤 책들을 수집해 두었는지 알아보기 위해 한 권을 골라 보기로 한다."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e12m1_50_1_001",
+         "text": {
+          "en": "Slapping the Table in Amazement: Anthology of Yanese Myths",
+          "zh-TW": "《拍案驚奇：炎國傳奇故事輯錄》",
+          "zh-CN": "《拍案惊奇：炎国传奇故事辑录》",
+          "ja": "『奇聞壮談：炎国伝奇物語選集』",
+          "ko": "<얼마나 놀란 건지 책상이 부서지라 두드리더라: 염국 전설 기록집>"
+         },
+         "lines": [
+          {
+           "key": "dlg_e12m1_50_003",
+           "text": {
+            "en": "A collection of mythical court cases in Yanese history. One is a complex high-profile case that threatened the very fabric of the Yan nation. It spanned decades and involved tens of thousands of Imperial Court officials \"Four murders for each of the four ages. Three children with three leads. Two dynasties and two factions. One timeline and one culprit. Zero further reports, and zero conclusions.\" Another case involved a Feranmut Proxy who once served as a judge, facing a suspect who gave a seemingly perfect defense. But the judge cited the imperial constitution, hammered his verdict, and achieved justice like a bolt of lightning. There are other cases that took place when both Great Yan and her Laws were young, where truth was weighed against public morality, traditions, and personal relationships. Some stories deviated from the main theme of the book, though they are easy to read and very engaging. You notice flip marks and folds on the book. Si probably read it recently.",
+            "zh-TW": "這本書介紹了炎國歷史上各種與斷案相關的傳奇故事。像是有著「四場血案四個時代，三個孩童三條線索，兩大家族兩個派系，一個時間一個主謀，沒有後續沒有結果」之判詞，延宕數十載，牽扯朝堂上下千萬人，影響國祚的複合式要案；又或是一位曾升堂斷案的巨獸代理人，面對犯人縝密的脫罪證據時，口含天憲，一錘定音，以雷霆手段伸張正義的故事；還有大炎初成，法律初定時那些遊走於道德、民俗、情感與真相間的樁樁件件——有些故事似乎偏離了書本的主旨，但其中的內容大多易讀且精彩。這本書還留有最近被翻折過的痕跡，看來祀不久前剛看過。",
+            "zh-CN": "这本书介绍了炎国历史上各种与断案相关的传奇故事。像是有着“四场血案四个时代，三个孩童三条线索，两大家族两个派系，一个时间一个主谋，没有后续没有结果”之判词，延宕数十载，牵扯朝堂上下千万人，影响国祚的复合式要案；又或是一位曾升堂断案的巨兽代理人，面对犯人缜密的脱罪证据时，口含天宪，一锤定音，以雷霆手段伸张正义的故事；还有大炎初成，法律初定时那些游走于道德、民俗、情感与真相间的桩桩件件——有些故事似乎偏离了书本的主旨，但其中的内容大多易读且精彩。这本书还留有最近被翻折过的痕迹，看来祀不久前刚看过。",
+            "ja": "この本には、炎国の歴史に残る、裁判や事件解決にまつわるさまざまな伝説が収められている。例えば、「4つの殺人事件と4つの時代、3人の子どもと3つの手がかり、二大一族と2つの派閥、1つの時間と1人の主犯、その後の進展もなければ帰結もなし」という判決が下され、数十年にわたって解決されず、朝廷の上から下まで数千万人を巻き込み、国の命運にまで影響を与えた複雑な重要事件。あるいは、かつて法廷に立ち事件を裁いた巨獣の代理人が、犯人の周到な無罪の証拠を前にしても、絶対的な権威をもって即座に判決を下し、豪腕とも言える手段で正義を貫いた物語。さらには、炎国ができたばかりで法律がまだ完全には整っていなかった頃、道徳、風習、人情、真実の狭間で揺れ動いた数々の出来事――中には、本の主旨から少し外れているようにも思える物語もあるが、どれも読みやすく、内容も素晴らしい。この本には、つい最近ページを折った跡も残っている。どうやらスーも、少し前にこの本を読んでいたらしい。",
+            "ko": "이 책은 염국 역사에 전해지는 기이한 재판과 사건 해결 이야기를 소개한다. 가령 '네 건의 유혈 사건과 네 시대, 세 아이와 세 단서, 두 가문과 두 파벌, 한 시점과 한 명의 주모자, 후일담도 결말도 없다'라는 평이 붙은 복합 사건도 있다. 수십 년간 미제로 남아 조정 안팎의 수많은 사람을 휘말리게 했고, 국운마저 뒤흔든 대사건이다. 또 직접 법정에 나서 판결을 내렸던 베헤모스 대리인이, 범인이 죄를 벗으려고 치밀하게 마련한 증거 앞에서도 말 한마디로 시비를 가르고 벼락같은 처분으로 정의를 바로 세운 이야기도 있다. 대염이 막 세워지고 법의 기틀이 잡히던 시절, 도덕과 풍속, 감정과 진실 사이를 오간 온갖 사건도 실려 있다. 몇몇 이야기는 책의 본래 주제에서 다소 벗어난 듯하지만, 대부분 읽기 쉽고 흥미진진하다. 책에는 최근에 페이지 귀퉁이를 접어 표시해 둔 흔적도 남아 있다. 사가 얼마 전 이 책을 읽은 듯하다."
+           }
+          },
+          {
+           "option": [
+            {
+             "key": "option_dlg_e12m1_50_1_002",
+             "text": {
+              "en": "Seš'qa Esoterica: Origins of Nomadic Cities",
+              "zh-TW": "《塞什卡逸話：移動城市的前世今生》",
+              "zh-CN": "《塞什卡逸话：移动城市的前世今生》",
+              "ja": "『セシュカの裏話：移動都市の前世と今』",
+              "ko": "<세쉬카 일화: 이동 도시의 과거와 현재>"
+             },
+             "lines": [
+              {
+               "key": "dlg_e12m1_50_004",
+               "text": {
+                "en": "This book describes the origins of nomadic cities in Terra, the adaptations after the Terrans arrived at Talos-II, and finally mentions Seš'qa, the most mysterious nomadic city in existence. During the Age of Terra, nomadic cities were mainly built to provide platforms capable of accommodating large populations and industries, establishing presences in national borders, while avoiding Originium Catastrophes. Continuous development of nomadic city technology also made other variants possible, an example being the high-speed battleship. Given the absence of Catastrophes on Talos-II, most people chose to live in permanent cities instead and ushered in a new age of nomadic city technology. Though every faction maintains a sizable fleet of landships, hardly any additional city-scale ships have been built. As a nomadic city, Seš'qa is unique since it is also a flying city, made possible with essentially irreproducible technology. These add to the mysteries of this Sarkazian city. While reading, you notice various markings in the book. The past you must have left them, but the current you fail to recall what they meant.",
+                "zh-TW": "這本書講述了移動城市在泰拉的起源和到塔衛二後的因地制宜，最終提及我們如今最為神秘的移動城市——塞什卡。在泰拉時代，建立移動城市的初衷，是為了躲避源石引發的天災、集中人口與產業，並確立國家的邊界。移動城市技術在經過發展後，也衍生出了各種變體，其中最經典的就是高速戰艦。在進入塔衛二後，由於沒有了天災襲擾，人們更傾向於在固定區域聚居，移動城市技術也就此翻開了新的篇章。如今，各個陣營都仍保有一定數量的艦船，但幾乎不再建造移動城市級別的艦船了。作為移動城市，塞什卡的特殊之處在於其是一座飛行都市，由於其技術幾乎沒有復刻的可能性，這也讓這座薩卡茲的城市一直籠罩在神秘的面紗之中——在閱讀的時候，你看到了書中的各種記號，毫無疑問，這是曾經的你留下的筆記，只是，有些記號的作用，你還沒回想起來。",
+                "zh-CN": "这本书讲述了移动城市在泰拉的起源和到塔卫二后的因地制宜，最终提及我们如今最为神秘的移动城市——塞什卡。在泰拉时代，建立移动城市的初衷，是为了躲避源石引发的天灾，集中人口与产业，并确立国家的边界。移动城市技术在经过发展后，也衍生出了各种变体，其中最经典的就是高速战舰。在进入塔卫二后，由于没有了天灾袭扰，人们更倾向于在固定区域聚居，移动城市技术也就此翻开了新的篇章。如今，各个阵营都仍保有一定数量的舰船，但几乎不再建造移动城市级别的舰船了。作为移动城市，塞什卡的特殊之处在于其是一座飞行都市，由于其技术几乎没有复刻的可能性，这也让这座萨卡兹的城市一直笼罩在神秘的面纱之中——在阅读的时候，你看到了书中的各种记号，毫无疑问，这是曾经的你留下的笔记，只是，有些记号的作用，你还没回想起来。",
+                "ja": "この本では、テラにおける移動都市の起源と、タロⅡへ来てからその土地に合わせてどう変化したかについて語られており、最後には現在最も神秘的な移動都市「セシュカ」に言及している。テラ時代において、移動都市を建設した当初の目的は、源石によって引き起こされる天災から逃れ、人口と産業を集中させ、国家の境界を確立することであった。やがて移動都市の技術が発展すると、そこからさまざまな派生型も生まれた。その代表例が、高速戦艦だ。タロⅡに入ってからは、天災に脅かされることもなくなり、人々は一定の地域に定住する傾向を強めていった。移動都市の技術も、それに伴って新たな段階へと入っていく。今日では、各陣営とも一定数の艦船を保有しているが、移動都市クラスの艦船を新たに建造することはほぼなくなった。移動都市としてのセシュカの特殊性は、それが飛行都市であるという点にある。その技術はほぼ再現不可能とされており、それゆえに、このサルカズの都市は常に神秘のベールに包まれている――本を読んでいると、中にさまざまな記号が書き込まれていることに気づいた。かつての自分が残したメモであることは間違いないが、それが何を意味するのかまだ思い出せないものがいくつかある。",
+                "ko": "이 책은 이동도시가 테라에서 탄생한 배경과 탈로스 II에 도입된 뒤 현지 환경에 맞게 변화한 과정을 설명하며, 마지막에는 오늘날 가장 신비한 이동도시 세쉬카를 다룬다. 테라 시대에 이동도시를 건설한 본래 목적은 오리지늄으로 인해 발생하는 재앙을 피하고, 인구와 산업을 한곳에 모으며, 국경을 확립하는 데 있었다. 이동도시 기술은 발전을 거치며 다양한 형태로 파생되었고, 그중 가장 대표적인 것이 고속 전함이다. 인류가 탈로스 II에 들어온 뒤에는 재앙의 위협이 사라져 사람들이 일정한 지역에 정착해 살기를 선호했고, 이동도시 기술의 역사도 새로운 장을 맞았다. 오늘날에도 각 세력은 일정 수의 함선을 보유하고 있지만, 이동도시급 함선을 새로 건조하는 일은 거의 없다. 세쉬카는 이동도시 중에서도 하늘을 나는 도시라는 점에서 특별하다. 관련 기술은 사실상 재현할 수 없기에, 이 살카즈 도시는 지금까지도 베일에 싸여 있다. 책을 읽던 중 곳곳에 남은 여러 표시가 눈에 들어왔다. 틀림없이 과거의 자신이 남긴 노트만, 몇몇 표시가 무엇을 위한 것인지는 아직 기억나지 않는다."
+               }
+              },
+              {
+               "option": [
+                {
+                 "key": "option_dlg_e12m1_50_1_003",
+                 "text": {
+                  "en": "One Thousand Questions About Life on Talos-II",
+                  "zh-TW": "《塔衛二物種一千問》",
+                  "zh-CN": "《塔卫二物种一千问》",
+                  "ja": "『タロⅡ生物1000の疑問』",
+                  "ko": "<탈로스 II 종족에 관한 천 가지 질문>"
+                 },
+                 "lines": [
+                  {
+                   "key": "dlg_e12m1_50_005",
+                   "text": {
+                    "en": "An approachable book with relatively easy text. The book lists the background and current statuses of various lifeforms on Talos-II, including indigenous species, those brought from Terra, as well as novel hybrids and mutant variants of the previous two. The page for every species is furnished with beautiful illustrations. The Q&A sections give easy-to-understand answers to commonly asked questions. Species include everyday lifeforms such as burdenbeasts, buckflowers, and bugspitting lankybeasts, as well as rare organisms that only exist in records as the Terrans did not bring them to Talos-II. The book is obviously a work of general education for young readers. Though you cannot recall any details, part of you senses that some of the conclusions and discoveries were made by your past self. If the Aggeloi War never broke out ... if there was no hatred between the Terrans and the Foundation, you might be working on a similar book right now, instead of losing pieces of yourself and taking on bouts of pain and suffering with every conflict.",
+                    "zh-TW": "這是一本風格輕快、行文簡練的書。其收錄了塔衛二上各個物種的前世今生：有塔衛二原生物種，有從泰拉帶來的物種，也有雜交或變異後出現的新物種。每個物種都配有精美的插圖，而問答則以最直白的語言解答人們的各種疑惑。在這本書中，能看到像是馱獸、蕎花、吐蟲長股獸這種常常出現在身邊的動植物，也有許多稀有的，甚至是未從泰拉來到塔衛二，僅存在於紀錄中的動植物——這明顯是一本青少年為受眾的百科全書類的科普讀物。雖然細節你記不太清了，但仍能感覺到，其中的一些結論與發現，一定出自於你本人。如果沒有天使戰爭，沒有泰拉人與基石的恩仇，或許你現在就正在編寫這樣的書籍，而不是在戰爭中一次次失去，一次次痛苦。",
+                    "zh-CN": "这是一本风格轻快，行文简练的书。其收录了塔卫二上各个物种的前世今生：有塔卫二原生物种，有从泰拉带来的物种，也有杂交或变异后出现的新物种。每个物种都配有精美的插图，而问答则以最直白的语言解答人们的各种疑惑。在这本书中，能看到像是驮兽、荞花、吐虫长股兽这种常常出现在身边的动植物，也有许多稀有的，甚至是未从泰拉来到塔卫二，仅存在于记录中的动植物——这明显是一本面向青少年，百科全书类的科普读物。虽然细节你记不太清了，但仍能感觉到，其中的一些结论与发现，一定出自于你本人。如果没有天使战争，没有泰拉人与基石的恩仇，或许你现在就正在编写这样的书籍，而不是在战争中一次次失去，一次次痛苦。",
+                    "ja": "これは軽快なスタイルで、簡潔に書かれた本だ。タロⅡにおける各生物の過去と現在が収録されている。タロⅡの原生生物もあれば、テラから持ち込まれた生物もあり、交配や突然変異によって出現した新種の生物もある。それぞれの生物には美しい挿絵が添えられており、Q&A形式で人々のさまざまな疑問に最もわかりやすい言葉で答えている。この本の中には、駄獣や蕎花、虫吐き長脚獣といった身近な動植物のほか、珍しいものや、テラからタロⅡには来ておらず記録の中にのみ存在する動植物も数多く見られる――明らかに、青少年向けに書かれた百科事典的な科学系の読み物だ。詳細はあまり覚えていないが、それでも、ここに書かれている結論や発見の一部は、間違いなく自分自身の手によるものだと感じられる。もしアンゲロス戦争や、テラ人と礎石との間の確執がなければ、今頃自分は戦争の中で何度も何かを失ったり、苦しみを繰り返したりするのではなく、このような本を執筆していたのかもしれない。",
+                    "ko": "이 책은 경쾌하고 간결한 문체로 쓰였다. 탈로스 II에 존재하는 여러 생물종의 기원과 변천을 담고 있으며, 탈로스 II의 토착종과 테라에서 건너온 종은 물론 교배나 변이로 새롭게 나타난 종까지 소개한다. 생물종마다 정교한 삽화가 실려 있고, 문답 형식의 설명은 누구나 이해하기 쉬운 말로 온갖 궁금증을 풀어 준다. 책에는 버든비스트, 메밀꽃, 버그스피팅 랭키비스트처럼 주변에서 흔히 볼 수 있는 동식물뿐 아니라, 희귀종과 심지어 테라에서 탈로스 II로 건너오지 못한 채 기록으로만 남은 동식물도 다수 실려 있다. 청소년을 위한 백과사전식 과학 교양서임이 분명하다. 세부 내용은 잘 기억나지 않지만, 몇몇 결론과 발견은 분명 과거 자신의 연구에서 나온 것처럼 느껴진다. 아겔로스 전쟁도, 테라인들과 파운데이션 사이의 갈등과 원한도 없었다면, 지금쯤은 전쟁 속에서 소중한 것을 거듭 잃고 고통받는 대신 이런 책을 쓰고 있었을지도 모른다."
+                   }
+                  },
+                  {
+                   "option": [
+                    {
+                     "key": "option_dlg_e12m1_50_2_001",
+                     "text": {
+                      "en": "Leave",
+                      "zh-TW": "離開",
+                      "zh-CN": "离开",
+                      "ja": "離れる",
+                      "ko": "떠나기."
+                     },
+                     "lines": []
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "key": "option_dlg_e12m1_50_2_001",
+                 "text": {
+                  "en": "Leave",
+                  "zh-TW": "離開",
+                  "zh-CN": "离开",
+                  "ja": "離れる",
+                  "ko": "떠나기."
+                 },
+                 "lines": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "key": "option_dlg_e12m1_50_1_003",
+             "text": {
+              "en": "One Thousand Questions About Life on Talos-II",
+              "zh-TW": "《塔衛二物種一千問》",
+              "zh-CN": "《塔卫二物种一千问》",
+              "ja": "『タロⅡ生物1000の疑問』",
+              "ko": "<탈로스 II 종족에 관한 천 가지 질문>"
+             },
+             "lines": [
+              {
+               "key": "dlg_e12m1_50_005",
+               "text": {
+                "en": "An approachable book with relatively easy text. The book lists the background and current statuses of various lifeforms on Talos-II, including indigenous species, those brought from Terra, as well as novel hybrids and mutant variants of the previous two. The page for every species is furnished with beautiful illustrations. The Q&A sections give easy-to-understand answers to commonly asked questions. Species include everyday lifeforms such as burdenbeasts, buckflowers, and bugspitting lankybeasts, as well as rare organisms that only exist in records as the Terrans did not bring them to Talos-II. The book is obviously a work of general education for young readers. Though you cannot recall any details, part of you senses that some of the conclusions and discoveries were made by your past self. If the Aggeloi War never broke out ... if there was no hatred between the Terrans and the Foundation, you might be working on a similar book right now, instead of losing pieces of yourself and taking on bouts of pain and suffering with every conflict.",
+                "zh-TW": "這是一本風格輕快、行文簡練的書。其收錄了塔衛二上各個物種的前世今生：有塔衛二原生物種，有從泰拉帶來的物種，也有雜交或變異後出現的新物種。每個物種都配有精美的插圖，而問答則以最直白的語言解答人們的各種疑惑。在這本書中，能看到像是馱獸、蕎花、吐蟲長股獸這種常常出現在身邊的動植物，也有許多稀有的，甚至是未從泰拉來到塔衛二，僅存在於紀錄中的動植物——這明顯是一本青少年為受眾的百科全書類的科普讀物。雖然細節你記不太清了，但仍能感覺到，其中的一些結論與發現，一定出自於你本人。如果沒有天使戰爭，沒有泰拉人與基石的恩仇，或許你現在就正在編寫這樣的書籍，而不是在戰爭中一次次失去，一次次痛苦。",
+                "zh-CN": "这是一本风格轻快，行文简练的书。其收录了塔卫二上各个物种的前世今生：有塔卫二原生物种，有从泰拉带来的物种，也有杂交或变异后出现的新物种。每个物种都配有精美的插图，而问答则以最直白的语言解答人们的各种疑惑。在这本书中，能看到像是驮兽、荞花、吐虫长股兽这种常常出现在身边的动植物，也有许多稀有的，甚至是未从泰拉来到塔卫二，仅存在于记录中的动植物——这明显是一本面向青少年，百科全书类的科普读物。虽然细节你记不太清了，但仍能感觉到，其中的一些结论与发现，一定出自于你本人。如果没有天使战争，没有泰拉人与基石的恩仇，或许你现在就正在编写这样的书籍，而不是在战争中一次次失去，一次次痛苦。",
+                "ja": "これは軽快なスタイルで、簡潔に書かれた本だ。タロⅡにおける各生物の過去と現在が収録されている。タロⅡの原生生物もあれば、テラから持ち込まれた生物もあり、交配や突然変異によって出現した新種の生物もある。それぞれの生物には美しい挿絵が添えられており、Q&A形式で人々のさまざまな疑問に最もわかりやすい言葉で答えている。この本の中には、駄獣や蕎花、虫吐き長脚獣といった身近な動植物のほか、珍しいものや、テラからタロⅡには来ておらず記録の中にのみ存在する動植物も数多く見られる――明らかに、青少年向けに書かれた百科事典的な科学系の読み物だ。詳細はあまり覚えていないが、それでも、ここに書かれている結論や発見の一部は、間違いなく自分自身の手によるものだと感じられる。もしアンゲロス戦争や、テラ人と礎石との間の確執がなければ、今頃自分は戦争の中で何度も何かを失ったり、苦しみを繰り返したりするのではなく、このような本を執筆していたのかもしれない。",
+                "ko": "이 책은 경쾌하고 간결한 문체로 쓰였다. 탈로스 II에 존재하는 여러 생물종의 기원과 변천을 담고 있으며, 탈로스 II의 토착종과 테라에서 건너온 종은 물론 교배나 변이로 새롭게 나타난 종까지 소개한다. 생물종마다 정교한 삽화가 실려 있고, 문답 형식의 설명은 누구나 이해하기 쉬운 말로 온갖 궁금증을 풀어 준다. 책에는 버든비스트, 메밀꽃, 버그스피팅 랭키비스트처럼 주변에서 흔히 볼 수 있는 동식물뿐 아니라, 희귀종과 심지어 테라에서 탈로스 II로 건너오지 못한 채 기록으로만 남은 동식물도 다수 실려 있다. 청소년을 위한 백과사전식 과학 교양서임이 분명하다. 세부 내용은 잘 기억나지 않지만, 몇몇 결론과 발견은 분명 과거 자신의 연구에서 나온 것처럼 느껴진다. 아겔로스 전쟁도, 테라인들과 파운데이션 사이의 갈등과 원한도 없었다면, 지금쯤은 전쟁 속에서 소중한 것을 거듭 잃고 고통받는 대신 이런 책을 쓰고 있었을지도 모른다."
+               }
+              },
+              {
+               "option": [
+                {
+                 "key": "option_dlg_e12m1_50_1_002",
+                 "text": {
+                  "en": "Seš'qa Esoterica: Origins of Nomadic Cities",
+                  "zh-TW": "《塞什卡逸話：移動城市的前世今生》",
+                  "zh-CN": "《塞什卡逸话：移动城市的前世今生》",
+                  "ja": "『セシュカの裏話：移動都市の前世と今』",
+                  "ko": "<세쉬카 일화: 이동 도시의 과거와 현재>"
+                 },
+                 "lines": [
+                  {
+                   "key": "dlg_e12m1_50_004",
+                   "text": {
+                    "en": "This book describes the origins of nomadic cities in Terra, the adaptations after the Terrans arrived at Talos-II, and finally mentions Seš'qa, the most mysterious nomadic city in existence. During the Age of Terra, nomadic cities were mainly built to provide platforms capable of accommodating large populations and industries, establishing presences in national borders, while avoiding Originium Catastrophes. Continuous development of nomadic city technology also made other variants possible, an example being the high-speed battleship. Given the absence of Catastrophes on Talos-II, most people chose to live in permanent cities instead and ushered in a new age of nomadic city technology. Though every faction maintains a sizable fleet of landships, hardly any additional city-scale ships have been built. As a nomadic city, Seš'qa is unique since it is also a flying city, made possible with essentially irreproducible technology. These add to the mysteries of this Sarkazian city. While reading, you notice various markings in the book. The past you must have left them, but the current you fail to recall what they meant.",
+                    "zh-TW": "這本書講述了移動城市在泰拉的起源和到塔衛二後的因地制宜，最終提及我們如今最為神秘的移動城市——塞什卡。在泰拉時代，建立移動城市的初衷，是為了躲避源石引發的天災、集中人口與產業，並確立國家的邊界。移動城市技術在經過發展後，也衍生出了各種變體，其中最經典的就是高速戰艦。在進入塔衛二後，由於沒有了天災襲擾，人們更傾向於在固定區域聚居，移動城市技術也就此翻開了新的篇章。如今，各個陣營都仍保有一定數量的艦船，但幾乎不再建造移動城市級別的艦船了。作為移動城市，塞什卡的特殊之處在於其是一座飛行都市，由於其技術幾乎沒有復刻的可能性，這也讓這座薩卡茲的城市一直籠罩在神秘的面紗之中——在閱讀的時候，你看到了書中的各種記號，毫無疑問，這是曾經的你留下的筆記，只是，有些記號的作用，你還沒回想起來。",
+                    "zh-CN": "这本书讲述了移动城市在泰拉的起源和到塔卫二后的因地制宜，最终提及我们如今最为神秘的移动城市——塞什卡。在泰拉时代，建立移动城市的初衷，是为了躲避源石引发的天灾，集中人口与产业，并确立国家的边界。移动城市技术在经过发展后，也衍生出了各种变体，其中最经典的就是高速战舰。在进入塔卫二后，由于没有了天灾袭扰，人们更倾向于在固定区域聚居，移动城市技术也就此翻开了新的篇章。如今，各个阵营都仍保有一定数量的舰船，但几乎不再建造移动城市级别的舰船了。作为移动城市，塞什卡的特殊之处在于其是一座飞行都市，由于其技术几乎没有复刻的可能性，这也让这座萨卡兹的城市一直笼罩在神秘的面纱之中——在阅读的时候，你看到了书中的各种记号，毫无疑问，这是曾经的你留下的笔记，只是，有些记号的作用，你还没回想起来。",
+                    "ja": "この本では、テラにおける移動都市の起源と、タロⅡへ来てからその土地に合わせてどう変化したかについて語られており、最後には現在最も神秘的な移動都市「セシュカ」に言及している。テラ時代において、移動都市を建設した当初の目的は、源石によって引き起こされる天災から逃れ、人口と産業を集中させ、国家の境界を確立することであった。やがて移動都市の技術が発展すると、そこからさまざまな派生型も生まれた。その代表例が、高速戦艦だ。タロⅡに入ってからは、天災に脅かされることもなくなり、人々は一定の地域に定住する傾向を強めていった。移動都市の技術も、それに伴って新たな段階へと入っていく。今日では、各陣営とも一定数の艦船を保有しているが、移動都市クラスの艦船を新たに建造することはほぼなくなった。移動都市としてのセシュカの特殊性は、それが飛行都市であるという点にある。その技術はほぼ再現不可能とされており、それゆえに、このサルカズの都市は常に神秘のベールに包まれている――本を読んでいると、中にさまざまな記号が書き込まれていることに気づいた。かつての自分が残したメモであることは間違いないが、それが何を意味するのかまだ思い出せないものがいくつかある。",
+                    "ko": "이 책은 이동도시가 테라에서 탄생한 배경과 탈로스 II에 도입된 뒤 현지 환경에 맞게 변화한 과정을 설명하며, 마지막에는 오늘날 가장 신비한 이동도시 세쉬카를 다룬다. 테라 시대에 이동도시를 건설한 본래 목적은 오리지늄으로 인해 발생하는 재앙을 피하고, 인구와 산업을 한곳에 모으며, 국경을 확립하는 데 있었다. 이동도시 기술은 발전을 거치며 다양한 형태로 파생되었고, 그중 가장 대표적인 것이 고속 전함이다. 인류가 탈로스 II에 들어온 뒤에는 재앙의 위협이 사라져 사람들이 일정한 지역에 정착해 살기를 선호했고, 이동도시 기술의 역사도 새로운 장을 맞았다. 오늘날에도 각 세력은 일정 수의 함선을 보유하고 있지만, 이동도시급 함선을 새로 건조하는 일은 거의 없다. 세쉬카는 이동도시 중에서도 하늘을 나는 도시라는 점에서 특별하다. 관련 기술은 사실상 재현할 수 없기에, 이 살카즈 도시는 지금까지도 베일에 싸여 있다. 책을 읽던 중 곳곳에 남은 여러 표시가 눈에 들어왔다. 틀림없이 과거의 자신이 남긴 노트만, 몇몇 표시가 무엇을 위한 것인지는 아직 기억나지 않는다."
+                   }
+                  },
+                  {
+                   "option": [
+                    {
+                     "key": "option_dlg_e12m1_50_2_001",
+                     "text": {
+                      "en": "Leave",
+                      "zh-TW": "離開",
+                      "zh-CN": "离开",
+                      "ja": "離れる",
+                      "ko": "떠나기."
+                     },
+                     "lines": []
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "key": "option_dlg_e12m1_50_2_001",
+                 "text": {
+                  "en": "Leave",
+                  "zh-TW": "離開",
+                  "zh-CN": "离开",
+                  "ja": "離れる",
+                  "ko": "떠나기."
+                 },
+                 "lines": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "key": "option_dlg_e12m1_50_2_001",
+             "text": {
+              "en": "Leave",
+              "zh-TW": "離開",
+              "zh-CN": "离开",
+              "ja": "離れる",
+              "ko": "떠나기."
+             },
+             "lines": []
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "key": "option_dlg_e12m1_50_1_002",
+         "text": {
+          "en": "Seš'qa Esoterica: Origins of Nomadic Cities",
+          "zh-TW": "《塞什卡逸話：移動城市的前世今生》",
+          "zh-CN": "《塞什卡逸话：移动城市的前世今生》",
+          "ja": "『セシュカの裏話：移動都市の前世と今』",
+          "ko": "<세쉬카 일화: 이동 도시의 과거와 현재>"
+         },
+         "lines": [
+          {
+           "key": "dlg_e12m1_50_004",
+           "text": {
+            "en": "This book describes the origins of nomadic cities in Terra, the adaptations after the Terrans arrived at Talos-II, and finally mentions Seš'qa, the most mysterious nomadic city in existence. During the Age of Terra, nomadic cities were mainly built to provide platforms capable of accommodating large populations and industries, establishing presences in national borders, while avoiding Originium Catastrophes. Continuous development of nomadic city technology also made other variants possible, an example being the high-speed battleship. Given the absence of Catastrophes on Talos-II, most people chose to live in permanent cities instead and ushered in a new age of nomadic city technology. Though every faction maintains a sizable fleet of landships, hardly any additional city-scale ships have been built. As a nomadic city, Seš'qa is unique since it is also a flying city, made possible with essentially irreproducible technology. These add to the mysteries of this Sarkazian city. While reading, you notice various markings in the book. The past you must have left them, but the current you fail to recall what they meant.",
+            "zh-TW": "這本書講述了移動城市在泰拉的起源和到塔衛二後的因地制宜，最終提及我們如今最為神秘的移動城市——塞什卡。在泰拉時代，建立移動城市的初衷，是為了躲避源石引發的天災、集中人口與產業，並確立國家的邊界。移動城市技術在經過發展後，也衍生出了各種變體，其中最經典的就是高速戰艦。在進入塔衛二後，由於沒有了天災襲擾，人們更傾向於在固定區域聚居，移動城市技術也就此翻開了新的篇章。如今，各個陣營都仍保有一定數量的艦船，但幾乎不再建造移動城市級別的艦船了。作為移動城市，塞什卡的特殊之處在於其是一座飛行都市，由於其技術幾乎沒有復刻的可能性，這也讓這座薩卡茲的城市一直籠罩在神秘的面紗之中——在閱讀的時候，你看到了書中的各種記號，毫無疑問，這是曾經的你留下的筆記，只是，有些記號的作用，你還沒回想起來。",
+            "zh-CN": "这本书讲述了移动城市在泰拉的起源和到塔卫二后的因地制宜，最终提及我们如今最为神秘的移动城市——塞什卡。在泰拉时代，建立移动城市的初衷，是为了躲避源石引发的天灾，集中人口与产业，并确立国家的边界。移动城市技术在经过发展后，也衍生出了各种变体，其中最经典的就是高速战舰。在进入塔卫二后，由于没有了天灾袭扰，人们更倾向于在固定区域聚居，移动城市技术也就此翻开了新的篇章。如今，各个阵营都仍保有一定数量的舰船，但几乎不再建造移动城市级别的舰船了。作为移动城市，塞什卡的特殊之处在于其是一座飞行都市，由于其技术几乎没有复刻的可能性，这也让这座萨卡兹的城市一直笼罩在神秘的面纱之中——在阅读的时候，你看到了书中的各种记号，毫无疑问，这是曾经的你留下的笔记，只是，有些记号的作用，你还没回想起来。",
+            "ja": "この本では、テラにおける移動都市の起源と、タロⅡへ来てからその土地に合わせてどう変化したかについて語られており、最後には現在最も神秘的な移動都市「セシュカ」に言及している。テラ時代において、移動都市を建設した当初の目的は、源石によって引き起こされる天災から逃れ、人口と産業を集中させ、国家の境界を確立することであった。やがて移動都市の技術が発展すると、そこからさまざまな派生型も生まれた。その代表例が、高速戦艦だ。タロⅡに入ってからは、天災に脅かされることもなくなり、人々は一定の地域に定住する傾向を強めていった。移動都市の技術も、それに伴って新たな段階へと入っていく。今日では、各陣営とも一定数の艦船を保有しているが、移動都市クラスの艦船を新たに建造することはほぼなくなった。移動都市としてのセシュカの特殊性は、それが飛行都市であるという点にある。その技術はほぼ再現不可能とされており、それゆえに、このサルカズの都市は常に神秘のベールに包まれている――本を読んでいると、中にさまざまな記号が書き込まれていることに気づいた。かつての自分が残したメモであることは間違いないが、それが何を意味するのかまだ思い出せないものがいくつかある。",
+            "ko": "이 책은 이동도시가 테라에서 탄생한 배경과 탈로스 II에 도입된 뒤 현지 환경에 맞게 변화한 과정을 설명하며, 마지막에는 오늘날 가장 신비한 이동도시 세쉬카를 다룬다. 테라 시대에 이동도시를 건설한 본래 목적은 오리지늄으로 인해 발생하는 재앙을 피하고, 인구와 산업을 한곳에 모으며, 국경을 확립하는 데 있었다. 이동도시 기술은 발전을 거치며 다양한 형태로 파생되었고, 그중 가장 대표적인 것이 고속 전함이다. 인류가 탈로스 II에 들어온 뒤에는 재앙의 위협이 사라져 사람들이 일정한 지역에 정착해 살기를 선호했고, 이동도시 기술의 역사도 새로운 장을 맞았다. 오늘날에도 각 세력은 일정 수의 함선을 보유하고 있지만, 이동도시급 함선을 새로 건조하는 일은 거의 없다. 세쉬카는 이동도시 중에서도 하늘을 나는 도시라는 점에서 특별하다. 관련 기술은 사실상 재현할 수 없기에, 이 살카즈 도시는 지금까지도 베일에 싸여 있다. 책을 읽던 중 곳곳에 남은 여러 표시가 눈에 들어왔다. 틀림없이 과거의 자신이 남긴 노트만, 몇몇 표시가 무엇을 위한 것인지는 아직 기억나지 않는다."
+           }
+          },
+          {
+           "option": [
+            {
+             "key": "option_dlg_e12m1_50_1_001",
+             "text": {
+              "en": "Slapping the Table in Amazement: Anthology of Yanese Myths",
+              "zh-TW": "《拍案驚奇：炎國傳奇故事輯錄》",
+              "zh-CN": "《拍案惊奇：炎国传奇故事辑录》",
+              "ja": "『奇聞壮談：炎国伝奇物語選集』",
+              "ko": "<얼마나 놀란 건지 책상이 부서지라 두드리더라: 염국 전설 기록집>"
+             },
+             "lines": [
+              {
+               "key": "dlg_e12m1_50_003",
+               "text": {
+                "en": "A collection of mythical court cases in Yanese history. One is a complex high-profile case that threatened the very fabric of the Yan nation. It spanned decades and involved tens of thousands of Imperial Court officials \"Four murders for each of the four ages. Three children with three leads. Two dynasties and two factions. One timeline and one culprit. Zero further reports, and zero conclusions.\" Another case involved a Feranmut Proxy who once served as a judge, facing a suspect who gave a seemingly perfect defense. But the judge cited the imperial constitution, hammered his verdict, and achieved justice like a bolt of lightning. There are other cases that took place when both Great Yan and her Laws were young, where truth was weighed against public morality, traditions, and personal relationships. Some stories deviated from the main theme of the book, though they are easy to read and very engaging. You notice flip marks and folds on the book. Si probably read it recently.",
+                "zh-TW": "這本書介紹了炎國歷史上各種與斷案相關的傳奇故事。像是有著「四場血案四個時代，三個孩童三條線索，兩大家族兩個派系，一個時間一個主謀，沒有後續沒有結果」之判詞，延宕數十載，牽扯朝堂上下千萬人，影響國祚的複合式要案；又或是一位曾升堂斷案的巨獸代理人，面對犯人縝密的脫罪證據時，口含天憲，一錘定音，以雷霆手段伸張正義的故事；還有大炎初成，法律初定時那些遊走於道德、民俗、情感與真相間的樁樁件件——有些故事似乎偏離了書本的主旨，但其中的內容大多易讀且精彩。這本書還留有最近被翻折過的痕跡，看來祀不久前剛看過。",
+                "zh-CN": "这本书介绍了炎国历史上各种与断案相关的传奇故事。像是有着“四场血案四个时代，三个孩童三条线索，两大家族两个派系，一个时间一个主谋，没有后续没有结果”之判词，延宕数十载，牵扯朝堂上下千万人，影响国祚的复合式要案；又或是一位曾升堂断案的巨兽代理人，面对犯人缜密的脱罪证据时，口含天宪，一锤定音，以雷霆手段伸张正义的故事；还有大炎初成，法律初定时那些游走于道德、民俗、情感与真相间的桩桩件件——有些故事似乎偏离了书本的主旨，但其中的内容大多易读且精彩。这本书还留有最近被翻折过的痕迹，看来祀不久前刚看过。",
+                "ja": "この本には、炎国の歴史に残る、裁判や事件解決にまつわるさまざまな伝説が収められている。例えば、「4つの殺人事件と4つの時代、3人の子どもと3つの手がかり、二大一族と2つの派閥、1つの時間と1人の主犯、その後の進展もなければ帰結もなし」という判決が下され、数十年にわたって解決されず、朝廷の上から下まで数千万人を巻き込み、国の命運にまで影響を与えた複雑な重要事件。あるいは、かつて法廷に立ち事件を裁いた巨獣の代理人が、犯人の周到な無罪の証拠を前にしても、絶対的な権威をもって即座に判決を下し、豪腕とも言える手段で正義を貫いた物語。さらには、炎国ができたばかりで法律がまだ完全には整っていなかった頃、道徳、風習、人情、真実の狭間で揺れ動いた数々の出来事――中には、本の主旨から少し外れているようにも思える物語もあるが、どれも読みやすく、内容も素晴らしい。この本には、つい最近ページを折った跡も残っている。どうやらスーも、少し前にこの本を読んでいたらしい。",
+                "ko": "이 책은 염국 역사에 전해지는 기이한 재판과 사건 해결 이야기를 소개한다. 가령 '네 건의 유혈 사건과 네 시대, 세 아이와 세 단서, 두 가문과 두 파벌, 한 시점과 한 명의 주모자, 후일담도 결말도 없다'라는 평이 붙은 복합 사건도 있다. 수십 년간 미제로 남아 조정 안팎의 수많은 사람을 휘말리게 했고, 국운마저 뒤흔든 대사건이다. 또 직접 법정에 나서 판결을 내렸던 베헤모스 대리인이, 범인이 죄를 벗으려고 치밀하게 마련한 증거 앞에서도 말 한마디로 시비를 가르고 벼락같은 처분으로 정의를 바로 세운 이야기도 있다. 대염이 막 세워지고 법의 기틀이 잡히던 시절, 도덕과 풍속, 감정과 진실 사이를 오간 온갖 사건도 실려 있다. 몇몇 이야기는 책의 본래 주제에서 다소 벗어난 듯하지만, 대부분 읽기 쉽고 흥미진진하다. 책에는 최근에 페이지 귀퉁이를 접어 표시해 둔 흔적도 남아 있다. 사가 얼마 전 이 책을 읽은 듯하다."
+               }
+              },
+              {
+               "option": [
+                {
+                 "key": "option_dlg_e12m1_50_1_003",
+                 "text": {
+                  "en": "One Thousand Questions About Life on Talos-II",
+                  "zh-TW": "《塔衛二物種一千問》",
+                  "zh-CN": "《塔卫二物种一千问》",
+                  "ja": "『タロⅡ生物1000の疑問』",
+                  "ko": "<탈로스 II 종족에 관한 천 가지 질문>"
+                 },
+                 "lines": [
+                  {
+                   "key": "dlg_e12m1_50_005",
+                   "text": {
+                    "en": "An approachable book with relatively easy text. The book lists the background and current statuses of various lifeforms on Talos-II, including indigenous species, those brought from Terra, as well as novel hybrids and mutant variants of the previous two. The page for every species is furnished with beautiful illustrations. The Q&A sections give easy-to-understand answers to commonly asked questions. Species include everyday lifeforms such as burdenbeasts, buckflowers, and bugspitting lankybeasts, as well as rare organisms that only exist in records as the Terrans did not bring them to Talos-II. The book is obviously a work of general education for young readers. Though you cannot recall any details, part of you senses that some of the conclusions and discoveries were made by your past self. If the Aggeloi War never broke out ... if there was no hatred between the Terrans and the Foundation, you might be working on a similar book right now, instead of losing pieces of yourself and taking on bouts of pain and suffering with every conflict.",
+                    "zh-TW": "這是一本風格輕快、行文簡練的書。其收錄了塔衛二上各個物種的前世今生：有塔衛二原生物種，有從泰拉帶來的物種，也有雜交或變異後出現的新物種。每個物種都配有精美的插圖，而問答則以最直白的語言解答人們的各種疑惑。在這本書中，能看到像是馱獸、蕎花、吐蟲長股獸這種常常出現在身邊的動植物，也有許多稀有的，甚至是未從泰拉來到塔衛二，僅存在於紀錄中的動植物——這明顯是一本青少年為受眾的百科全書類的科普讀物。雖然細節你記不太清了，但仍能感覺到，其中的一些結論與發現，一定出自於你本人。如果沒有天使戰爭，沒有泰拉人與基石的恩仇，或許你現在就正在編寫這樣的書籍，而不是在戰爭中一次次失去，一次次痛苦。",
+                    "zh-CN": "这是一本风格轻快，行文简练的书。其收录了塔卫二上各个物种的前世今生：有塔卫二原生物种，有从泰拉带来的物种，也有杂交或变异后出现的新物种。每个物种都配有精美的插图，而问答则以最直白的语言解答人们的各种疑惑。在这本书中，能看到像是驮兽、荞花、吐虫长股兽这种常常出现在身边的动植物，也有许多稀有的，甚至是未从泰拉来到塔卫二，仅存在于记录中的动植物——这明显是一本面向青少年，百科全书类的科普读物。虽然细节你记不太清了，但仍能感觉到，其中的一些结论与发现，一定出自于你本人。如果没有天使战争，没有泰拉人与基石的恩仇，或许你现在就正在编写这样的书籍，而不是在战争中一次次失去，一次次痛苦。",
+                    "ja": "これは軽快なスタイルで、簡潔に書かれた本だ。タロⅡにおける各生物の過去と現在が収録されている。タロⅡの原生生物もあれば、テラから持ち込まれた生物もあり、交配や突然変異によって出現した新種の生物もある。それぞれの生物には美しい挿絵が添えられており、Q&A形式で人々のさまざまな疑問に最もわかりやすい言葉で答えている。この本の中には、駄獣や蕎花、虫吐き長脚獣といった身近な動植物のほか、珍しいものや、テラからタロⅡには来ておらず記録の中にのみ存在する動植物も数多く見られる――明らかに、青少年向けに書かれた百科事典的な科学系の読み物だ。詳細はあまり覚えていないが、それでも、ここに書かれている結論や発見の一部は、間違いなく自分自身の手によるものだと感じられる。もしアンゲロス戦争や、テラ人と礎石との間の確執がなければ、今頃自分は戦争の中で何度も何かを失ったり、苦しみを繰り返したりするのではなく、このような本を執筆していたのかもしれない。",
+                    "ko": "이 책은 경쾌하고 간결한 문체로 쓰였다. 탈로스 II에 존재하는 여러 생물종의 기원과 변천을 담고 있으며, 탈로스 II의 토착종과 테라에서 건너온 종은 물론 교배나 변이로 새롭게 나타난 종까지 소개한다. 생물종마다 정교한 삽화가 실려 있고, 문답 형식의 설명은 누구나 이해하기 쉬운 말로 온갖 궁금증을 풀어 준다. 책에는 버든비스트, 메밀꽃, 버그스피팅 랭키비스트처럼 주변에서 흔히 볼 수 있는 동식물뿐 아니라, 희귀종과 심지어 테라에서 탈로스 II로 건너오지 못한 채 기록으로만 남은 동식물도 다수 실려 있다. 청소년을 위한 백과사전식 과학 교양서임이 분명하다. 세부 내용은 잘 기억나지 않지만, 몇몇 결론과 발견은 분명 과거 자신의 연구에서 나온 것처럼 느껴진다. 아겔로스 전쟁도, 테라인들과 파운데이션 사이의 갈등과 원한도 없었다면, 지금쯤은 전쟁 속에서 소중한 것을 거듭 잃고 고통받는 대신 이런 책을 쓰고 있었을지도 모른다."
+                   }
+                  },
+                  {
+                   "option": [
+                    {
+                     "key": "option_dlg_e12m1_50_2_001",
+                     "text": {
+                      "en": "Leave",
+                      "zh-TW": "離開",
+                      "zh-CN": "离开",
+                      "ja": "離れる",
+                      "ko": "떠나기."
+                     },
+                     "lines": []
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "key": "option_dlg_e12m1_50_2_001",
+                 "text": {
+                  "en": "Leave",
+                  "zh-TW": "離開",
+                  "zh-CN": "离开",
+                  "ja": "離れる",
+                  "ko": "떠나기."
+                 },
+                 "lines": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "key": "option_dlg_e12m1_50_1_003",
+             "text": {
+              "en": "One Thousand Questions About Life on Talos-II",
+              "zh-TW": "《塔衛二物種一千問》",
+              "zh-CN": "《塔卫二物种一千问》",
+              "ja": "『タロⅡ生物1000の疑問』",
+              "ko": "<탈로스 II 종족에 관한 천 가지 질문>"
+             },
+             "lines": [
+              {
+               "key": "dlg_e12m1_50_005",
+               "text": {
+                "en": "An approachable book with relatively easy text. The book lists the background and current statuses of various lifeforms on Talos-II, including indigenous species, those brought from Terra, as well as novel hybrids and mutant variants of the previous two. The page for every species is furnished with beautiful illustrations. The Q&A sections give easy-to-understand answers to commonly asked questions. Species include everyday lifeforms such as burdenbeasts, buckflowers, and bugspitting lankybeasts, as well as rare organisms that only exist in records as the Terrans did not bring them to Talos-II. The book is obviously a work of general education for young readers. Though you cannot recall any details, part of you senses that some of the conclusions and discoveries were made by your past self. If the Aggeloi War never broke out ... if there was no hatred between the Terrans and the Foundation, you might be working on a similar book right now, instead of losing pieces of yourself and taking on bouts of pain and suffering with every conflict.",
+                "zh-TW": "這是一本風格輕快、行文簡練的書。其收錄了塔衛二上各個物種的前世今生：有塔衛二原生物種，有從泰拉帶來的物種，也有雜交或變異後出現的新物種。每個物種都配有精美的插圖，而問答則以最直白的語言解答人們的各種疑惑。在這本書中，能看到像是馱獸、蕎花、吐蟲長股獸這種常常出現在身邊的動植物，也有許多稀有的，甚至是未從泰拉來到塔衛二，僅存在於紀錄中的動植物——這明顯是一本青少年為受眾的百科全書類的科普讀物。雖然細節你記不太清了，但仍能感覺到，其中的一些結論與發現，一定出自於你本人。如果沒有天使戰爭，沒有泰拉人與基石的恩仇，或許你現在就正在編寫這樣的書籍，而不是在戰爭中一次次失去，一次次痛苦。",
+                "zh-CN": "这是一本风格轻快，行文简练的书。其收录了塔卫二上各个物种的前世今生：有塔卫二原生物种，有从泰拉带来的物种，也有杂交或变异后出现的新物种。每个物种都配有精美的插图，而问答则以最直白的语言解答人们的各种疑惑。在这本书中，能看到像是驮兽、荞花、吐虫长股兽这种常常出现在身边的动植物，也有许多稀有的，甚至是未从泰拉来到塔卫二，仅存在于记录中的动植物——这明显是一本面向青少年，百科全书类的科普读物。虽然细节你记不太清了，但仍能感觉到，其中的一些结论与发现，一定出自于你本人。如果没有天使战争，没有泰拉人与基石的恩仇，或许你现在就正在编写这样的书籍，而不是在战争中一次次失去，一次次痛苦。",
+                "ja": "これは軽快なスタイルで、簡潔に書かれた本だ。タロⅡにおける各生物の過去と現在が収録されている。タロⅡの原生生物もあれば、テラから持ち込まれた生物もあり、交配や突然変異によって出現した新種の生物もある。それぞれの生物には美しい挿絵が添えられており、Q&A形式で人々のさまざまな疑問に最もわかりやすい言葉で答えている。この本の中には、駄獣や蕎花、虫吐き長脚獣といった身近な動植物のほか、珍しいものや、テラからタロⅡには来ておらず記録の中にのみ存在する動植物も数多く見られる――明らかに、青少年向けに書かれた百科事典的な科学系の読み物だ。詳細はあまり覚えていないが、それでも、ここに書かれている結論や発見の一部は、間違いなく自分自身の手によるものだと感じられる。もしアンゲロス戦争や、テラ人と礎石との間の確執がなければ、今頃自分は戦争の中で何度も何かを失ったり、苦しみを繰り返したりするのではなく、このような本を執筆していたのかもしれない。",
+                "ko": "이 책은 경쾌하고 간결한 문체로 쓰였다. 탈로스 II에 존재하는 여러 생물종의 기원과 변천을 담고 있으며, 탈로스 II의 토착종과 테라에서 건너온 종은 물론 교배나 변이로 새롭게 나타난 종까지 소개한다. 생물종마다 정교한 삽화가 실려 있고, 문답 형식의 설명은 누구나 이해하기 쉬운 말로 온갖 궁금증을 풀어 준다. 책에는 버든비스트, 메밀꽃, 버그스피팅 랭키비스트처럼 주변에서 흔히 볼 수 있는 동식물뿐 아니라, 희귀종과 심지어 테라에서 탈로스 II로 건너오지 못한 채 기록으로만 남은 동식물도 다수 실려 있다. 청소년을 위한 백과사전식 과학 교양서임이 분명하다. 세부 내용은 잘 기억나지 않지만, 몇몇 결론과 발견은 분명 과거 자신의 연구에서 나온 것처럼 느껴진다. 아겔로스 전쟁도, 테라인들과 파운데이션 사이의 갈등과 원한도 없었다면, 지금쯤은 전쟁 속에서 소중한 것을 거듭 잃고 고통받는 대신 이런 책을 쓰고 있었을지도 모른다."
+               }
+              },
+              {
+               "option": [
+                {
+                 "key": "option_dlg_e12m1_50_1_001",
+                 "text": {
+                  "en": "Slapping the Table in Amazement: Anthology of Yanese Myths",
+                  "zh-TW": "《拍案驚奇：炎國傳奇故事輯錄》",
+                  "zh-CN": "《拍案惊奇：炎国传奇故事辑录》",
+                  "ja": "『奇聞壮談：炎国伝奇物語選集』",
+                  "ko": "<얼마나 놀란 건지 책상이 부서지라 두드리더라: 염국 전설 기록집>"
+                 },
+                 "lines": [
+                  {
+                   "key": "dlg_e12m1_50_003",
+                   "text": {
+                    "en": "A collection of mythical court cases in Yanese history. One is a complex high-profile case that threatened the very fabric of the Yan nation. It spanned decades and involved tens of thousands of Imperial Court officials \"Four murders for each of the four ages. Three children with three leads. Two dynasties and two factions. One timeline and one culprit. Zero further reports, and zero conclusions.\" Another case involved a Feranmut Proxy who once served as a judge, facing a suspect who gave a seemingly perfect defense. But the judge cited the imperial constitution, hammered his verdict, and achieved justice like a bolt of lightning. There are other cases that took place when both Great Yan and her Laws were young, where truth was weighed against public morality, traditions, and personal relationships. Some stories deviated from the main theme of the book, though they are easy to read and very engaging. You notice flip marks and folds on the book. Si probably read it recently.",
+                    "zh-TW": "這本書介紹了炎國歷史上各種與斷案相關的傳奇故事。像是有著「四場血案四個時代，三個孩童三條線索，兩大家族兩個派系，一個時間一個主謀，沒有後續沒有結果」之判詞，延宕數十載，牽扯朝堂上下千萬人，影響國祚的複合式要案；又或是一位曾升堂斷案的巨獸代理人，面對犯人縝密的脫罪證據時，口含天憲，一錘定音，以雷霆手段伸張正義的故事；還有大炎初成，法律初定時那些遊走於道德、民俗、情感與真相間的樁樁件件——有些故事似乎偏離了書本的主旨，但其中的內容大多易讀且精彩。這本書還留有最近被翻折過的痕跡，看來祀不久前剛看過。",
+                    "zh-CN": "这本书介绍了炎国历史上各种与断案相关的传奇故事。像是有着“四场血案四个时代，三个孩童三条线索，两大家族两个派系，一个时间一个主谋，没有后续没有结果”之判词，延宕数十载，牵扯朝堂上下千万人，影响国祚的复合式要案；又或是一位曾升堂断案的巨兽代理人，面对犯人缜密的脱罪证据时，口含天宪，一锤定音，以雷霆手段伸张正义的故事；还有大炎初成，法律初定时那些游走于道德、民俗、情感与真相间的桩桩件件——有些故事似乎偏离了书本的主旨，但其中的内容大多易读且精彩。这本书还留有最近被翻折过的痕迹，看来祀不久前刚看过。",
+                    "ja": "この本には、炎国の歴史に残る、裁判や事件解決にまつわるさまざまな伝説が収められている。例えば、「4つの殺人事件と4つの時代、3人の子どもと3つの手がかり、二大一族と2つの派閥、1つの時間と1人の主犯、その後の進展もなければ帰結もなし」という判決が下され、数十年にわたって解決されず、朝廷の上から下まで数千万人を巻き込み、国の命運にまで影響を与えた複雑な重要事件。あるいは、かつて法廷に立ち事件を裁いた巨獣の代理人が、犯人の周到な無罪の証拠を前にしても、絶対的な権威をもって即座に判決を下し、豪腕とも言える手段で正義を貫いた物語。さらには、炎国ができたばかりで法律がまだ完全には整っていなかった頃、道徳、風習、人情、真実の狭間で揺れ動いた数々の出来事――中には、本の主旨から少し外れているようにも思える物語もあるが、どれも読みやすく、内容も素晴らしい。この本には、つい最近ページを折った跡も残っている。どうやらスーも、少し前にこの本を読んでいたらしい。",
+                    "ko": "이 책은 염국 역사에 전해지는 기이한 재판과 사건 해결 이야기를 소개한다. 가령 '네 건의 유혈 사건과 네 시대, 세 아이와 세 단서, 두 가문과 두 파벌, 한 시점과 한 명의 주모자, 후일담도 결말도 없다'라는 평이 붙은 복합 사건도 있다. 수십 년간 미제로 남아 조정 안팎의 수많은 사람을 휘말리게 했고, 국운마저 뒤흔든 대사건이다. 또 직접 법정에 나서 판결을 내렸던 베헤모스 대리인이, 범인이 죄를 벗으려고 치밀하게 마련한 증거 앞에서도 말 한마디로 시비를 가르고 벼락같은 처분으로 정의를 바로 세운 이야기도 있다. 대염이 막 세워지고 법의 기틀이 잡히던 시절, 도덕과 풍속, 감정과 진실 사이를 오간 온갖 사건도 실려 있다. 몇몇 이야기는 책의 본래 주제에서 다소 벗어난 듯하지만, 대부분 읽기 쉽고 흥미진진하다. 책에는 최근에 페이지 귀퉁이를 접어 표시해 둔 흔적도 남아 있다. 사가 얼마 전 이 책을 읽은 듯하다."
+                   }
+                  },
+                  {
+                   "option": [
+                    {
+                     "key": "option_dlg_e12m1_50_2_001",
+                     "text": {
+                      "en": "Leave",
+                      "zh-TW": "離開",
+                      "zh-CN": "离开",
+                      "ja": "離れる",
+                      "ko": "떠나기."
+                     },
+                     "lines": []
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "key": "option_dlg_e12m1_50_2_001",
+                 "text": {
+                  "en": "Leave",
+                  "zh-TW": "離開",
+                  "zh-CN": "离开",
+                  "ja": "離れる",
+                  "ko": "떠나기."
+                 },
+                 "lines": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "key": "option_dlg_e12m1_50_2_001",
+             "text": {
+              "en": "Leave",
+              "zh-TW": "離開",
+              "zh-CN": "离开",
+              "ja": "離れる",
+              "ko": "떠나기."
+             },
+             "lines": []
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "key": "option_dlg_e12m1_50_1_003",
+         "text": {
+          "en": "One Thousand Questions About Life on Talos-II",
+          "zh-TW": "《塔衛二物種一千問》",
+          "zh-CN": "《塔卫二物种一千问》",
+          "ja": "『タロⅡ生物1000の疑問』",
+          "ko": "<탈로스 II 종족에 관한 천 가지 질문>"
+         },
+         "lines": [
+          {
+           "key": "dlg_e12m1_50_005",
+           "text": {
+            "en": "An approachable book with relatively easy text. The book lists the background and current statuses of various lifeforms on Talos-II, including indigenous species, those brought from Terra, as well as novel hybrids and mutant variants of the previous two. The page for every species is furnished with beautiful illustrations. The Q&A sections give easy-to-understand answers to commonly asked questions. Species include everyday lifeforms such as burdenbeasts, buckflowers, and bugspitting lankybeasts, as well as rare organisms that only exist in records as the Terrans did not bring them to Talos-II. The book is obviously a work of general education for young readers. Though you cannot recall any details, part of you senses that some of the conclusions and discoveries were made by your past self. If the Aggeloi War never broke out ... if there was no hatred between the Terrans and the Foundation, you might be working on a similar book right now, instead of losing pieces of yourself and taking on bouts of pain and suffering with every conflict.",
+            "zh-TW": "這是一本風格輕快、行文簡練的書。其收錄了塔衛二上各個物種的前世今生：有塔衛二原生物種，有從泰拉帶來的物種，也有雜交或變異後出現的新物種。每個物種都配有精美的插圖，而問答則以最直白的語言解答人們的各種疑惑。在這本書中，能看到像是馱獸、蕎花、吐蟲長股獸這種常常出現在身邊的動植物，也有許多稀有的，甚至是未從泰拉來到塔衛二，僅存在於紀錄中的動植物——這明顯是一本青少年為受眾的百科全書類的科普讀物。雖然細節你記不太清了，但仍能感覺到，其中的一些結論與發現，一定出自於你本人。如果沒有天使戰爭，沒有泰拉人與基石的恩仇，或許你現在就正在編寫這樣的書籍，而不是在戰爭中一次次失去，一次次痛苦。",
+            "zh-CN": "这是一本风格轻快，行文简练的书。其收录了塔卫二上各个物种的前世今生：有塔卫二原生物种，有从泰拉带来的物种，也有杂交或变异后出现的新物种。每个物种都配有精美的插图，而问答则以最直白的语言解答人们的各种疑惑。在这本书中，能看到像是驮兽、荞花、吐虫长股兽这种常常出现在身边的动植物，也有许多稀有的，甚至是未从泰拉来到塔卫二，仅存在于记录中的动植物——这明显是一本面向青少年，百科全书类的科普读物。虽然细节你记不太清了，但仍能感觉到，其中的一些结论与发现，一定出自于你本人。如果没有天使战争，没有泰拉人与基石的恩仇，或许你现在就正在编写这样的书籍，而不是在战争中一次次失去，一次次痛苦。",
+            "ja": "これは軽快なスタイルで、簡潔に書かれた本だ。タロⅡにおける各生物の過去と現在が収録されている。タロⅡの原生生物もあれば、テラから持ち込まれた生物もあり、交配や突然変異によって出現した新種の生物もある。それぞれの生物には美しい挿絵が添えられており、Q&A形式で人々のさまざまな疑問に最もわかりやすい言葉で答えている。この本の中には、駄獣や蕎花、虫吐き長脚獣といった身近な動植物のほか、珍しいものや、テラからタロⅡには来ておらず記録の中にのみ存在する動植物も数多く見られる――明らかに、青少年向けに書かれた百科事典的な科学系の読み物だ。詳細はあまり覚えていないが、それでも、ここに書かれている結論や発見の一部は、間違いなく自分自身の手によるものだと感じられる。もしアンゲロス戦争や、テラ人と礎石との間の確執がなければ、今頃自分は戦争の中で何度も何かを失ったり、苦しみを繰り返したりするのではなく、このような本を執筆していたのかもしれない。",
+            "ko": "이 책은 경쾌하고 간결한 문체로 쓰였다. 탈로스 II에 존재하는 여러 생물종의 기원과 변천을 담고 있으며, 탈로스 II의 토착종과 테라에서 건너온 종은 물론 교배나 변이로 새롭게 나타난 종까지 소개한다. 생물종마다 정교한 삽화가 실려 있고, 문답 형식의 설명은 누구나 이해하기 쉬운 말로 온갖 궁금증을 풀어 준다. 책에는 버든비스트, 메밀꽃, 버그스피팅 랭키비스트처럼 주변에서 흔히 볼 수 있는 동식물뿐 아니라, 희귀종과 심지어 테라에서 탈로스 II로 건너오지 못한 채 기록으로만 남은 동식물도 다수 실려 있다. 청소년을 위한 백과사전식 과학 교양서임이 분명하다. 세부 내용은 잘 기억나지 않지만, 몇몇 결론과 발견은 분명 과거 자신의 연구에서 나온 것처럼 느껴진다. 아겔로스 전쟁도, 테라인들과 파운데이션 사이의 갈등과 원한도 없었다면, 지금쯤은 전쟁 속에서 소중한 것을 거듭 잃고 고통받는 대신 이런 책을 쓰고 있었을지도 모른다."
+           }
+          },
+          {
+           "option": [
+            {
+             "key": "option_dlg_e12m1_50_1_001",
+             "text": {
+              "en": "Slapping the Table in Amazement: Anthology of Yanese Myths",
+              "zh-TW": "《拍案驚奇：炎國傳奇故事輯錄》",
+              "zh-CN": "《拍案惊奇：炎国传奇故事辑录》",
+              "ja": "『奇聞壮談：炎国伝奇物語選集』",
+              "ko": "<얼마나 놀란 건지 책상이 부서지라 두드리더라: 염국 전설 기록집>"
+             },
+             "lines": [
+              {
+               "key": "dlg_e12m1_50_003",
+               "text": {
+                "en": "A collection of mythical court cases in Yanese history. One is a complex high-profile case that threatened the very fabric of the Yan nation. It spanned decades and involved tens of thousands of Imperial Court officials \"Four murders for each of the four ages. Three children with three leads. Two dynasties and two factions. One timeline and one culprit. Zero further reports, and zero conclusions.\" Another case involved a Feranmut Proxy who once served as a judge, facing a suspect who gave a seemingly perfect defense. But the judge cited the imperial constitution, hammered his verdict, and achieved justice like a bolt of lightning. There are other cases that took place when both Great Yan and her Laws were young, where truth was weighed against public morality, traditions, and personal relationships. Some stories deviated from the main theme of the book, though they are easy to read and very engaging. You notice flip marks and folds on the book. Si probably read it recently.",
+                "zh-TW": "這本書介紹了炎國歷史上各種與斷案相關的傳奇故事。像是有著「四場血案四個時代，三個孩童三條線索，兩大家族兩個派系，一個時間一個主謀，沒有後續沒有結果」之判詞，延宕數十載，牽扯朝堂上下千萬人，影響國祚的複合式要案；又或是一位曾升堂斷案的巨獸代理人，面對犯人縝密的脫罪證據時，口含天憲，一錘定音，以雷霆手段伸張正義的故事；還有大炎初成，法律初定時那些遊走於道德、民俗、情感與真相間的樁樁件件——有些故事似乎偏離了書本的主旨，但其中的內容大多易讀且精彩。這本書還留有最近被翻折過的痕跡，看來祀不久前剛看過。",
+                "zh-CN": "这本书介绍了炎国历史上各种与断案相关的传奇故事。像是有着“四场血案四个时代，三个孩童三条线索，两大家族两个派系，一个时间一个主谋，没有后续没有结果”之判词，延宕数十载，牵扯朝堂上下千万人，影响国祚的复合式要案；又或是一位曾升堂断案的巨兽代理人，面对犯人缜密的脱罪证据时，口含天宪，一锤定音，以雷霆手段伸张正义的故事；还有大炎初成，法律初定时那些游走于道德、民俗、情感与真相间的桩桩件件——有些故事似乎偏离了书本的主旨，但其中的内容大多易读且精彩。这本书还留有最近被翻折过的痕迹，看来祀不久前刚看过。",
+                "ja": "この本には、炎国の歴史に残る、裁判や事件解決にまつわるさまざまな伝説が収められている。例えば、「4つの殺人事件と4つの時代、3人の子どもと3つの手がかり、二大一族と2つの派閥、1つの時間と1人の主犯、その後の進展もなければ帰結もなし」という判決が下され、数十年にわたって解決されず、朝廷の上から下まで数千万人を巻き込み、国の命運にまで影響を与えた複雑な重要事件。あるいは、かつて法廷に立ち事件を裁いた巨獣の代理人が、犯人の周到な無罪の証拠を前にしても、絶対的な権威をもって即座に判決を下し、豪腕とも言える手段で正義を貫いた物語。さらには、炎国ができたばかりで法律がまだ完全には整っていなかった頃、道徳、風習、人情、真実の狭間で揺れ動いた数々の出来事――中には、本の主旨から少し外れているようにも思える物語もあるが、どれも読みやすく、内容も素晴らしい。この本には、つい最近ページを折った跡も残っている。どうやらスーも、少し前にこの本を読んでいたらしい。",
+                "ko": "이 책은 염국 역사에 전해지는 기이한 재판과 사건 해결 이야기를 소개한다. 가령 '네 건의 유혈 사건과 네 시대, 세 아이와 세 단서, 두 가문과 두 파벌, 한 시점과 한 명의 주모자, 후일담도 결말도 없다'라는 평이 붙은 복합 사건도 있다. 수십 년간 미제로 남아 조정 안팎의 수많은 사람을 휘말리게 했고, 국운마저 뒤흔든 대사건이다. 또 직접 법정에 나서 판결을 내렸던 베헤모스 대리인이, 범인이 죄를 벗으려고 치밀하게 마련한 증거 앞에서도 말 한마디로 시비를 가르고 벼락같은 처분으로 정의를 바로 세운 이야기도 있다. 대염이 막 세워지고 법의 기틀이 잡히던 시절, 도덕과 풍속, 감정과 진실 사이를 오간 온갖 사건도 실려 있다. 몇몇 이야기는 책의 본래 주제에서 다소 벗어난 듯하지만, 대부분 읽기 쉽고 흥미진진하다. 책에는 최근에 페이지 귀퉁이를 접어 표시해 둔 흔적도 남아 있다. 사가 얼마 전 이 책을 읽은 듯하다."
+               }
+              },
+              {
+               "option": [
+                {
+                 "key": "option_dlg_e12m1_50_1_002",
+                 "text": {
+                  "en": "Seš'qa Esoterica: Origins of Nomadic Cities",
+                  "zh-TW": "《塞什卡逸話：移動城市的前世今生》",
+                  "zh-CN": "《塞什卡逸话：移动城市的前世今生》",
+                  "ja": "『セシュカの裏話：移動都市の前世と今』",
+                  "ko": "<세쉬카 일화: 이동 도시의 과거와 현재>"
+                 },
+                 "lines": [
+                  {
+                   "key": "dlg_e12m1_50_004",
+                   "text": {
+                    "en": "This book describes the origins of nomadic cities in Terra, the adaptations after the Terrans arrived at Talos-II, and finally mentions Seš'qa, the most mysterious nomadic city in existence. During the Age of Terra, nomadic cities were mainly built to provide platforms capable of accommodating large populations and industries, establishing presences in national borders, while avoiding Originium Catastrophes. Continuous development of nomadic city technology also made other variants possible, an example being the high-speed battleship. Given the absence of Catastrophes on Talos-II, most people chose to live in permanent cities instead and ushered in a new age of nomadic city technology. Though every faction maintains a sizable fleet of landships, hardly any additional city-scale ships have been built. As a nomadic city, Seš'qa is unique since it is also a flying city, made possible with essentially irreproducible technology. These add to the mysteries of this Sarkazian city. While reading, you notice various markings in the book. The past you must have left them, but the current you fail to recall what they meant.",
+                    "zh-TW": "這本書講述了移動城市在泰拉的起源和到塔衛二後的因地制宜，最終提及我們如今最為神秘的移動城市——塞什卡。在泰拉時代，建立移動城市的初衷，是為了躲避源石引發的天災、集中人口與產業，並確立國家的邊界。移動城市技術在經過發展後，也衍生出了各種變體，其中最經典的就是高速戰艦。在進入塔衛二後，由於沒有了天災襲擾，人們更傾向於在固定區域聚居，移動城市技術也就此翻開了新的篇章。如今，各個陣營都仍保有一定數量的艦船，但幾乎不再建造移動城市級別的艦船了。作為移動城市，塞什卡的特殊之處在於其是一座飛行都市，由於其技術幾乎沒有復刻的可能性，這也讓這座薩卡茲的城市一直籠罩在神秘的面紗之中——在閱讀的時候，你看到了書中的各種記號，毫無疑問，這是曾經的你留下的筆記，只是，有些記號的作用，你還沒回想起來。",
+                    "zh-CN": "这本书讲述了移动城市在泰拉的起源和到塔卫二后的因地制宜，最终提及我们如今最为神秘的移动城市——塞什卡。在泰拉时代，建立移动城市的初衷，是为了躲避源石引发的天灾，集中人口与产业，并确立国家的边界。移动城市技术在经过发展后，也衍生出了各种变体，其中最经典的就是高速战舰。在进入塔卫二后，由于没有了天灾袭扰，人们更倾向于在固定区域聚居，移动城市技术也就此翻开了新的篇章。如今，各个阵营都仍保有一定数量的舰船，但几乎不再建造移动城市级别的舰船了。作为移动城市，塞什卡的特殊之处在于其是一座飞行都市，由于其技术几乎没有复刻的可能性，这也让这座萨卡兹的城市一直笼罩在神秘的面纱之中——在阅读的时候，你看到了书中的各种记号，毫无疑问，这是曾经的你留下的笔记，只是，有些记号的作用，你还没回想起来。",
+                    "ja": "この本では、テラにおける移動都市の起源と、タロⅡへ来てからその土地に合わせてどう変化したかについて語られており、最後には現在最も神秘的な移動都市「セシュカ」に言及している。テラ時代において、移動都市を建設した当初の目的は、源石によって引き起こされる天災から逃れ、人口と産業を集中させ、国家の境界を確立することであった。やがて移動都市の技術が発展すると、そこからさまざまな派生型も生まれた。その代表例が、高速戦艦だ。タロⅡに入ってからは、天災に脅かされることもなくなり、人々は一定の地域に定住する傾向を強めていった。移動都市の技術も、それに伴って新たな段階へと入っていく。今日では、各陣営とも一定数の艦船を保有しているが、移動都市クラスの艦船を新たに建造することはほぼなくなった。移動都市としてのセシュカの特殊性は、それが飛行都市であるという点にある。その技術はほぼ再現不可能とされており、それゆえに、このサルカズの都市は常に神秘のベールに包まれている――本を読んでいると、中にさまざまな記号が書き込まれていることに気づいた。かつての自分が残したメモであることは間違いないが、それが何を意味するのかまだ思い出せないものがいくつかある。",
+                    "ko": "이 책은 이동도시가 테라에서 탄생한 배경과 탈로스 II에 도입된 뒤 현지 환경에 맞게 변화한 과정을 설명하며, 마지막에는 오늘날 가장 신비한 이동도시 세쉬카를 다룬다. 테라 시대에 이동도시를 건설한 본래 목적은 오리지늄으로 인해 발생하는 재앙을 피하고, 인구와 산업을 한곳에 모으며, 국경을 확립하는 데 있었다. 이동도시 기술은 발전을 거치며 다양한 형태로 파생되었고, 그중 가장 대표적인 것이 고속 전함이다. 인류가 탈로스 II에 들어온 뒤에는 재앙의 위협이 사라져 사람들이 일정한 지역에 정착해 살기를 선호했고, 이동도시 기술의 역사도 새로운 장을 맞았다. 오늘날에도 각 세력은 일정 수의 함선을 보유하고 있지만, 이동도시급 함선을 새로 건조하는 일은 거의 없다. 세쉬카는 이동도시 중에서도 하늘을 나는 도시라는 점에서 특별하다. 관련 기술은 사실상 재현할 수 없기에, 이 살카즈 도시는 지금까지도 베일에 싸여 있다. 책을 읽던 중 곳곳에 남은 여러 표시가 눈에 들어왔다. 틀림없이 과거의 자신이 남긴 노트만, 몇몇 표시가 무엇을 위한 것인지는 아직 기억나지 않는다."
+                   }
+                  },
+                  {
+                   "option": [
+                    {
+                     "key": "option_dlg_e12m1_50_2_001",
+                     "text": {
+                      "en": "Leave",
+                      "zh-TW": "離開",
+                      "zh-CN": "离开",
+                      "ja": "離れる",
+                      "ko": "떠나기."
+                     },
+                     "lines": []
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "key": "option_dlg_e12m1_50_2_001",
+                 "text": {
+                  "en": "Leave",
+                  "zh-TW": "離開",
+                  "zh-CN": "离开",
+                  "ja": "離れる",
+                  "ko": "떠나기."
+                 },
+                 "lines": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "key": "option_dlg_e12m1_50_1_002",
+             "text": {
+              "en": "Seš'qa Esoterica: Origins of Nomadic Cities",
+              "zh-TW": "《塞什卡逸話：移動城市的前世今生》",
+              "zh-CN": "《塞什卡逸话：移动城市的前世今生》",
+              "ja": "『セシュカの裏話：移動都市の前世と今』",
+              "ko": "<세쉬카 일화: 이동 도시의 과거와 현재>"
+             },
+             "lines": [
+              {
+               "key": "dlg_e12m1_50_004",
+               "text": {
+                "en": "This book describes the origins of nomadic cities in Terra, the adaptations after the Terrans arrived at Talos-II, and finally mentions Seš'qa, the most mysterious nomadic city in existence. During the Age of Terra, nomadic cities were mainly built to provide platforms capable of accommodating large populations and industries, establishing presences in national borders, while avoiding Originium Catastrophes. Continuous development of nomadic city technology also made other variants possible, an example being the high-speed battleship. Given the absence of Catastrophes on Talos-II, most people chose to live in permanent cities instead and ushered in a new age of nomadic city technology. Though every faction maintains a sizable fleet of landships, hardly any additional city-scale ships have been built. As a nomadic city, Seš'qa is unique since it is also a flying city, made possible with essentially irreproducible technology. These add to the mysteries of this Sarkazian city. While reading, you notice various markings in the book. The past you must have left them, but the current you fail to recall what they meant.",
+                "zh-TW": "這本書講述了移動城市在泰拉的起源和到塔衛二後的因地制宜，最終提及我們如今最為神秘的移動城市——塞什卡。在泰拉時代，建立移動城市的初衷，是為了躲避源石引發的天災、集中人口與產業，並確立國家的邊界。移動城市技術在經過發展後，也衍生出了各種變體，其中最經典的就是高速戰艦。在進入塔衛二後，由於沒有了天災襲擾，人們更傾向於在固定區域聚居，移動城市技術也就此翻開了新的篇章。如今，各個陣營都仍保有一定數量的艦船，但幾乎不再建造移動城市級別的艦船了。作為移動城市，塞什卡的特殊之處在於其是一座飛行都市，由於其技術幾乎沒有復刻的可能性，這也讓這座薩卡茲的城市一直籠罩在神秘的面紗之中——在閱讀的時候，你看到了書中的各種記號，毫無疑問，這是曾經的你留下的筆記，只是，有些記號的作用，你還沒回想起來。",
+                "zh-CN": "这本书讲述了移动城市在泰拉的起源和到塔卫二后的因地制宜，最终提及我们如今最为神秘的移动城市——塞什卡。在泰拉时代，建立移动城市的初衷，是为了躲避源石引发的天灾，集中人口与产业，并确立国家的边界。移动城市技术在经过发展后，也衍生出了各种变体，其中最经典的就是高速战舰。在进入塔卫二后，由于没有了天灾袭扰，人们更倾向于在固定区域聚居，移动城市技术也就此翻开了新的篇章。如今，各个阵营都仍保有一定数量的舰船，但几乎不再建造移动城市级别的舰船了。作为移动城市，塞什卡的特殊之处在于其是一座飞行都市，由于其技术几乎没有复刻的可能性，这也让这座萨卡兹的城市一直笼罩在神秘的面纱之中——在阅读的时候，你看到了书中的各种记号，毫无疑问，这是曾经的你留下的笔记，只是，有些记号的作用，你还没回想起来。",
+                "ja": "この本では、テラにおける移動都市の起源と、タロⅡへ来てからその土地に合わせてどう変化したかについて語られており、最後には現在最も神秘的な移動都市「セシュカ」に言及している。テラ時代において、移動都市を建設した当初の目的は、源石によって引き起こされる天災から逃れ、人口と産業を集中させ、国家の境界を確立することであった。やがて移動都市の技術が発展すると、そこからさまざまな派生型も生まれた。その代表例が、高速戦艦だ。タロⅡに入ってからは、天災に脅かされることもなくなり、人々は一定の地域に定住する傾向を強めていった。移動都市の技術も、それに伴って新たな段階へと入っていく。今日では、各陣営とも一定数の艦船を保有しているが、移動都市クラスの艦船を新たに建造することはほぼなくなった。移動都市としてのセシュカの特殊性は、それが飛行都市であるという点にある。その技術はほぼ再現不可能とされており、それゆえに、このサルカズの都市は常に神秘のベールに包まれている――本を読んでいると、中にさまざまな記号が書き込まれていることに気づいた。かつての自分が残したメモであることは間違いないが、それが何を意味するのかまだ思い出せないものがいくつかある。",
+                "ko": "이 책은 이동도시가 테라에서 탄생한 배경과 탈로스 II에 도입된 뒤 현지 환경에 맞게 변화한 과정을 설명하며, 마지막에는 오늘날 가장 신비한 이동도시 세쉬카를 다룬다. 테라 시대에 이동도시를 건설한 본래 목적은 오리지늄으로 인해 발생하는 재앙을 피하고, 인구와 산업을 한곳에 모으며, 국경을 확립하는 데 있었다. 이동도시 기술은 발전을 거치며 다양한 형태로 파생되었고, 그중 가장 대표적인 것이 고속 전함이다. 인류가 탈로스 II에 들어온 뒤에는 재앙의 위협이 사라져 사람들이 일정한 지역에 정착해 살기를 선호했고, 이동도시 기술의 역사도 새로운 장을 맞았다. 오늘날에도 각 세력은 일정 수의 함선을 보유하고 있지만, 이동도시급 함선을 새로 건조하는 일은 거의 없다. 세쉬카는 이동도시 중에서도 하늘을 나는 도시라는 점에서 특별하다. 관련 기술은 사실상 재현할 수 없기에, 이 살카즈 도시는 지금까지도 베일에 싸여 있다. 책을 읽던 중 곳곳에 남은 여러 표시가 눈에 들어왔다. 틀림없이 과거의 자신이 남긴 노트만, 몇몇 표시가 무엇을 위한 것인지는 아직 기억나지 않는다."
+               }
+              },
+              {
+               "option": [
+                {
+                 "key": "option_dlg_e12m1_50_1_001",
+                 "text": {
+                  "en": "Slapping the Table in Amazement: Anthology of Yanese Myths",
+                  "zh-TW": "《拍案驚奇：炎國傳奇故事輯錄》",
+                  "zh-CN": "《拍案惊奇：炎国传奇故事辑录》",
+                  "ja": "『奇聞壮談：炎国伝奇物語選集』",
+                  "ko": "<얼마나 놀란 건지 책상이 부서지라 두드리더라: 염국 전설 기록집>"
+                 },
+                 "lines": [
+                  {
+                   "key": "dlg_e12m1_50_003",
+                   "text": {
+                    "en": "A collection of mythical court cases in Yanese history. One is a complex high-profile case that threatened the very fabric of the Yan nation. It spanned decades and involved tens of thousands of Imperial Court officials \"Four murders for each of the four ages. Three children with three leads. Two dynasties and two factions. One timeline and one culprit. Zero further reports, and zero conclusions.\" Another case involved a Feranmut Proxy who once served as a judge, facing a suspect who gave a seemingly perfect defense. But the judge cited the imperial constitution, hammered his verdict, and achieved justice like a bolt of lightning. There are other cases that took place when both Great Yan and her Laws were young, where truth was weighed against public morality, traditions, and personal relationships. Some stories deviated from the main theme of the book, though they are easy to read and very engaging. You notice flip marks and folds on the book. Si probably read it recently.",
+                    "zh-TW": "這本書介紹了炎國歷史上各種與斷案相關的傳奇故事。像是有著「四場血案四個時代，三個孩童三條線索，兩大家族兩個派系，一個時間一個主謀，沒有後續沒有結果」之判詞，延宕數十載，牽扯朝堂上下千萬人，影響國祚的複合式要案；又或是一位曾升堂斷案的巨獸代理人，面對犯人縝密的脫罪證據時，口含天憲，一錘定音，以雷霆手段伸張正義的故事；還有大炎初成，法律初定時那些遊走於道德、民俗、情感與真相間的樁樁件件——有些故事似乎偏離了書本的主旨，但其中的內容大多易讀且精彩。這本書還留有最近被翻折過的痕跡，看來祀不久前剛看過。",
+                    "zh-CN": "这本书介绍了炎国历史上各种与断案相关的传奇故事。像是有着“四场血案四个时代，三个孩童三条线索，两大家族两个派系，一个时间一个主谋，没有后续没有结果”之判词，延宕数十载，牵扯朝堂上下千万人，影响国祚的复合式要案；又或是一位曾升堂断案的巨兽代理人，面对犯人缜密的脱罪证据时，口含天宪，一锤定音，以雷霆手段伸张正义的故事；还有大炎初成，法律初定时那些游走于道德、民俗、情感与真相间的桩桩件件——有些故事似乎偏离了书本的主旨，但其中的内容大多易读且精彩。这本书还留有最近被翻折过的痕迹，看来祀不久前刚看过。",
+                    "ja": "この本には、炎国の歴史に残る、裁判や事件解決にまつわるさまざまな伝説が収められている。例えば、「4つの殺人事件と4つの時代、3人の子どもと3つの手がかり、二大一族と2つの派閥、1つの時間と1人の主犯、その後の進展もなければ帰結もなし」という判決が下され、数十年にわたって解決されず、朝廷の上から下まで数千万人を巻き込み、国の命運にまで影響を与えた複雑な重要事件。あるいは、かつて法廷に立ち事件を裁いた巨獣の代理人が、犯人の周到な無罪の証拠を前にしても、絶対的な権威をもって即座に判決を下し、豪腕とも言える手段で正義を貫いた物語。さらには、炎国ができたばかりで法律がまだ完全には整っていなかった頃、道徳、風習、人情、真実の狭間で揺れ動いた数々の出来事――中には、本の主旨から少し外れているようにも思える物語もあるが、どれも読みやすく、内容も素晴らしい。この本には、つい最近ページを折った跡も残っている。どうやらスーも、少し前にこの本を読んでいたらしい。",
+                    "ko": "이 책은 염국 역사에 전해지는 기이한 재판과 사건 해결 이야기를 소개한다. 가령 '네 건의 유혈 사건과 네 시대, 세 아이와 세 단서, 두 가문과 두 파벌, 한 시점과 한 명의 주모자, 후일담도 결말도 없다'라는 평이 붙은 복합 사건도 있다. 수십 년간 미제로 남아 조정 안팎의 수많은 사람을 휘말리게 했고, 국운마저 뒤흔든 대사건이다. 또 직접 법정에 나서 판결을 내렸던 베헤모스 대리인이, 범인이 죄를 벗으려고 치밀하게 마련한 증거 앞에서도 말 한마디로 시비를 가르고 벼락같은 처분으로 정의를 바로 세운 이야기도 있다. 대염이 막 세워지고 법의 기틀이 잡히던 시절, 도덕과 풍속, 감정과 진실 사이를 오간 온갖 사건도 실려 있다. 몇몇 이야기는 책의 본래 주제에서 다소 벗어난 듯하지만, 대부분 읽기 쉽고 흥미진진하다. 책에는 최근에 페이지 귀퉁이를 접어 표시해 둔 흔적도 남아 있다. 사가 얼마 전 이 책을 읽은 듯하다."
+                   }
+                  },
+                  {
+                   "option": [
+                    {
+                     "key": "option_dlg_e12m1_50_2_001",
+                     "text": {
+                      "en": "Leave",
+                      "zh-TW": "離開",
+                      "zh-CN": "离开",
+                      "ja": "離れる",
+                      "ko": "떠나기."
+                     },
+                     "lines": []
+                    }
+                   ]
+                  }
+                 ]
+                },
+                {
+                 "key": "option_dlg_e12m1_50_2_001",
+                 "text": {
+                  "en": "Leave",
+                  "zh-TW": "離開",
+                  "zh-CN": "离开",
+                  "ja": "離れる",
+                  "ko": "떠나기."
+                 },
+                 "lines": []
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "key": "option_dlg_e12m1_50_2_001",
+             "text": {
+              "en": "Leave",
+              "zh-TW": "離開",
+              "zh-CN": "离开",
+              "ja": "離れる",
+              "ko": "떠나기."
+             },
+             "lines": []
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "key": "option_dlg_e12m1_50_2_001",
+         "text": {
+          "en": "Leave",
+          "zh-TW": "離開",
+          "zh-CN": "离开",
+          "ja": "離れる",
+          "ko": "떠나기."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e12m1_51",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e12m1_51_002",
+       "title": {
+        "en": "Abstract Ink Painting",
+        "zh-TW": "意境水墨畫卷",
+        "zh-CN": "意境水墨画卷",
+        "ja": "風情ある水墨画の絵巻",
+        "ko": "정취를 담은 수묵화"
+       },
+       "text": {
+        "en": "You know most ornamentals are purely for aesthetics, or for a sudden need to \"fill that place up with a doodad\". But bedside objects are usually there for a distinct purpose. You study the strange composition with only a few random lines of ink. You do not know what is being drawn, but you are certain this is Si's work.\nThe lines of ink are serene yet seem to flow. You suddenly remember the dreamcatchers of Samivegr that protect people in their sleep against disturbing nightmares. You wonder if the painting does the same thing. Hold on. You are suddenly onto something!\nAs you gaze at the painting and try to make something out of the ink, you consider: If your intuition is correct, the ink patterns might be the shape of your dreams, molded by the many nights you have slept here. Asking Si might be the easiest way to learn about its secrets. Perhaps spending a night on the bed beneath the painting can let you follow the dream trails, enter the scroll, and create your own painted realm.",
+        "zh-TW": "你知道很多裝飾品都沒什麼用意，僅僅只是出於美觀，或者，裝潢時「那裡必須有點什麼！」的靈機一動。但如果東西是放在床頭的，那就不一定了，畢竟很少有東西會特意放在床頭上方的空間。你看著這幅奇怪的掛畫，上面只有幾筆飄逸的水墨，看不出來到底畫的是什麼，唯一能夠肯定的是，這是祀的手筆。\n你看著那靜止卻似乎正在流動的水墨，忽然想起薩米維格有一種叫作捕夢網的東西，如同護身符一般，它似乎有著保護睡夢中的人們免遭噩夢侵擾的能力，你不禁懷疑，這幅畫卷，本身也是類似的東西。等等，難道說？！\n你凝望著畫卷，試圖從水墨裡看出點什麼。如果你的直覺沒錯，那麼，這些水墨很有可能是你在這裡安眠的無數個日夜中睡夢的形狀。如果你想知道裡面潛藏的秘密，向祀尋求答案當然是最簡便的方式。又或者，在畫卷下方的床榻上休息一晚，是不是也能循著夢的痕跡，行入畫卷之中，進入由你自己描繪的天地？",
+        "zh-CN": "你知道很多装饰品都没什么用意，仅仅只是出于美观，或者，装潢时“那里必须有些什么！”的灵机一动。可要是东西是放在床头的，那就说不准了，毕竟很少有东西会特意安放在床头上方的空间。你看着这幅奇怪的挂画，上面只有几笔飘逸的水墨，看不出到底画的是什么，唯一能够肯定的是，它是祀的手笔。\n你看着那静止却似乎正在流动的水墨，忽然想起萨米维格有一种叫作捕梦网的东西，如同护身符一般，它似乎有着保护睡梦中的人们免遭噩梦侵扰的能力，你不禁怀疑，这幅画卷，本身也是类似的东西。等等，难道说？！\n你凝望着画卷，试图从水墨里瞧出些什么。如果你的直觉没错，那么，这些水墨很有可能是你在这里安眠的无数个日夜中睡梦的形状。如果你想知道里面潜藏的秘密，向祀寻求答案当然是最简便的方式。又或者，在画卷下方的床榻上休息一晚，是不是也能循着梦的痕迹，行入画卷之中，进入由你自己描绘的天地？",
+        "ja": "多くの装飾品には、これといった意味がない。ただ見た目がいいから置かれているだけだったり、内装を決めるときに「ここには何か置いたほうがいい」と思いついただけだったりする。しかし、それが枕元に置かれているとなると話は別だ。わざわざベッドの頭の上の空間に物を配置することは滅多にないからだ。この奇妙な絵には流れるような筆跡がいくつかあるだけで、何が描かれているのかはわからない。唯一確かなのは、それがスーの手によるものだということだけだ。\n静止しているはずなのに、どこか流れているようにも見える水墨画を眺めていると、ふと、サーミヴェグルには夢捕りの網と呼ばれるものがあることを思い出した。お守りのように、眠っている人々を悪夢から守る力があるらしい。もしかして、この絵巻もそれに似たものなのだろうか。待って。まさか――？\n絵巻をじっと見つめ、水墨画の中に何かを見つけようと目を凝らした。直感が正しければ、この水墨画は、自分がここで眠りについた何日もの夢が、形になったものなのかもしれない。もちろん、そこに隠された秘密を知りたいのなら、スーに尋ねるのが一番手っ取り早い。あるいは、絵巻の下にあるベッドで一晩眠れば、夢の痕跡をたどって絵巻の中へ入り、自分自身が描いた天地へ足を踏み入れることもできるのだろうか？",
+        "ko": "장식품 중에는 별다른 뜻 없이 그저 보기 좋으라고 놓아둔 것도 많다. 꾸미던 중 문득 '저기엔 뭐라도 있어야 해!'라는 생각이 들어 가져다 둔 것도 있다. 하지만 침대 머리맡에 걸린 물건이라면 이야기가 다르다. 침대 머리 위쪽에 무언가를 일부러 거는 일은 드물기 때문이다. 눈앞의 기묘한 그림에는 유려한 먹선 몇 획만이 그어져 있어 무엇을 그린 것인지 알아보기 어렵다. 분명한 것은 사가 그린 작품이라는 사실뿐이다.\n고요히 멈춰 있는데도 금세 흘러갈 듯한 먹빛을 바라보다 문득, 사미베르그에 드림캐처라는 물건이 있다는 사실이 떠오른다. 호신부처럼 잠든 사람을 악몽으로부터 지켜 주는 힘이 있다고 한다. 혹시 이 그림도 그와 비슷한 물건이 아닐까 하는 의문이 든다. 그러다 불현듯 한 가지 가능성이 머리를 스친다.\n그림을 응시하며 먹빛 속에 숨은 무언가를 찾아내려 한다. 직감이 맞는다면 이 먹빛은 이곳에서 잠든 무수한 밤 동안 꾸었던 꿈이 형체를 얻은 것일 가능성이 크다. 그 안에 감춰진 비밀을 알고 싶다면 사에게 답을 묻는 것이 가장 간단한 방법이다. 하지만 다른 방법도 있을지 모른다. 그림 아래 놓인 침상에서 하룻밤을 보내면 꿈의 흔적을 따라 그림 속으로 걸어 들어가, 스스로 그려 낸 세상에 닿을 수 있을지도 모른다."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e12m1_51_1_001",
+         "text": {
+          "en": "Leave",
+          "zh-TW": "離開",
+          "zh-CN": "离开",
+          "ja": "離れる",
+          "ko": "떠나기."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e12m1_52",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e12m1_52_001",
+       "text": {
+        "en": "A Stroke Condensed — A Portrait of \"You\"",
+        "zh-TW": "一幅筆觸凝練的——「你」的畫像。",
+        "zh-CN": "一幅笔触凝练的——“你”的画像。",
+        "ja": "洗練された筆づかいの――「自分」の肖像画。",
+        "ko": "간결한 필치로 그려 낸 '자신'의 초상화다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e12m1_53",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e12m1_53_002",
+       "title": {
+        "en": "A Delightful Work — \"The Endministrator\"",
+        "zh-TW": "得意之作——「管理員」",
+        "zh-CN": "得意之作——“管理员”",
+        "ja": "会心の作――「管理人」",
+        "ko": "회심작, '관리자'"
+       },
+       "text": {
+        "en": "An illustration of you without your suppressor mask. The painting depicts you happily discovering a piece of shining Originium. In addition to the works at Yuanyuan Manor, you faintly remember the paintings of Ardashir and of many others that Si has shown you — her elder siblings, Tianshi of Hongshan, Endfield operators, and even ordinary people when Si felt that urge to paint. She is fully capable of creating beautiful, elegant illustrations with extreme levels of detail, from breathtaking landscapes to depictions of people. In fact, her Feranmut power makes her work even more lifelike than the original objects.\nBut her favorite works remain these simple depictions, and fleeting moments of memories linked to them. \"The deepest memories should be recorded in the simplest way,\" she once said.\nAs for the unique approach to Ardashir's depiction —\n\"Does looking at it make you unhappy?\" Si shot the discussion down with a single line.",
+        "zh-TW": "這幅畫描繪了尚未戴上抑制器時你的模樣。畫中，你似乎正因獲得了一塊閃閃發光的源石而感到高興。你依稀回想起來，除了緣緣莊裡看到的，和阿達希爾被囚禁時祀所展現的那一幅，她曾經還跟你分享過許多這樣的畫像——有她哥哥姐姐的，有宏科院天師的，有終末地幹員的，還有更多一時興起畫下的普通人的。祀當然能畫更藝術、更優雅的畫，山川水墨，工筆人像，將細節刻畫到極致，藉著巨獸的權能，甚至能比實物更加鮮活。\n但她最喜歡的，還是這些簡單的畫，以及那些畫背後稍縱即逝的回憶。「最深刻的記憶，就應當用最簡單的方式記錄。」她當時是這樣說的。\n至於為什麼阿達希爾會被畫成那樣——\n「你難道看得不開心嗎？」祀用一句話把你堵了回去。",
+        "zh-CN": "这幅画描绘了尚未戴上抑制器时你的模样。画中，你似乎正因获得了一块闪闪发光的源石而感到高兴。你依稀回想起来，除了缘缘庄里看到的，和阿达希尔被囚禁时祀所展现的那一幅，她曾经还和你分享过许多这样的画像——有她哥哥姐姐的，有宏科院天师的，有终末地干员的，还有更多一时兴起画下的普通人的。祀当然能画更艺术、更优雅的画，山川水墨，工笔人像，将细节刻画到极致，借着巨兽的权能，甚至能比实物更加鲜活。\n但她最喜欢的，还是这些简单的画，以及那些画背后稍纵即逝的回忆。“最深刻的记忆，就应当用最简单的方式记录。”她当时是这么说。\n至于为什么阿达希尔会被画成那样——\n“你难道看得不开心吗？”祀用一句话给堵了回去。",
+        "ja": "この絵には、まだリミッターをつけていなかった頃の自分の姿が描かれている。絵の中の自分は、キラキラと輝く源石を手に入れて喜んでいるようだ。縁縁荘で見たものや、アルダシルが囚われたときにスーが見せてくれたもののほかにも、彼女が以前、このような肖像画をたくさん見せてくれたことを微かに思い出した――彼女の兄や姉のもの、宏科院の天師のもの、エンドフィールドのオペレーターのもの、そして思いつきで描かれたさらに多くの一般人のもの。もちろん、スーはもっと芸術的で優雅な絵だって描くことができる。自然の水墨画や繊細な人物画など、細部まで極限に描き込み、巨獣の力を使えば、実物以上に生き生きとした姿に仕上げることさえできるだろう。\nしかし、彼女が一番好きなのは、やはりこうしたシンプルな絵と、その絵の向こうにあるはかない思い出だった。「最も深く心に刻まれた記憶こそ、最もシンプルな方法で記録すべきじゃ」――当時、彼女はそう言っていた。\nなぜアルダシルがあのように描かれたのかについては――\n「お主はあれを見て、楽しくはなかったのか？」――スーはその一言で片付けてしまった。",
+        "ko": "이 그림은 아직 억제기를 착용하기 전의 모습을 담고 있다. 그림 속에서는 반짝이는 오리지늄 조각을 손에 넣고 무척 기뻐하는 듯하다. 희미한 기억을 더듬어 보면, 인연 마을에서 본 그림과 아다시르가 갇혀 있을 때 사가 보여 준 그 그림 말고도 사는 이런 초상화를 여러 번 보여 주었다. 그중에는 사의 오라버니와 언니를 그린 것도 있었고, 홍산 과학원의 천사나 엔드필드 오퍼레이터를 그린 것도 있었다. 순간의 흥에 겨워 그린 평범한 사람들의 초상도 많았다. 물론 사는 훨씬 더 예술적이고 우아한 그림도 그릴 수 있다. 산수를 담은 수묵화든 섬세한 인물화든 세부를 극한까지 살려 낸다. 베헤모스의 권능까지 빌리면 실물보다 더 생생하게 그려 내는 것도 가능하다.\n하지만 사가 가장 좋아하는 것은 이런 소박한 그림과 그 뒤에 깃든 찰나의 기억이다. \"마음에 가장 깊이 남은 기억은 가장 단순한 방식으로 기록해야 해.\" 그때 사는 그렇게 말했다.\n그렇다면 아다시르를 왜 그런 모습으로 그렸느냐 하면...\n\"보고 즐거웠으면 됐잖아?\" 사는 그 한마디로 더 이상의 질문을 막아 버렸다."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e12m1_53_1_001",
+         "text": {
+          "en": "Leave",
+          "zh-TW": "離開",
+          "zh-CN": "离开",
+          "ja": "離れる",
+          "ko": "떠나기."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m1_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_1_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "This doesn't look like an abandoned raft station...",
+        "zh-TW": "這不像是個荒廢的渡口……",
+        "zh-CN": "这不像是个荒废的渡口……",
+        "ja": "この渡し場、割と使われていそうだけど……",
+        "ko": "버려진 나루터 같진 않은데..."
+       }
+      },
+      {
+       "key": "radio_e12m1_1_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "The water's good, so anglers frequent this spot during spring and autumn.",
+        "zh-TW": "水這麼好，春秋季節當然會有捕鱗人過來。",
+        "zh-CN": "水这么好，春秋季节当然会有捕鳞人过来。",
+        "ja": "時期には鱗獣が捕れるからのう。",
+        "ko": "여긴 물이 좋으니까, 봄 가을엔 낚시꾼들이 오곤 해."
+       }
+      },
+      {
+       "key": "radio_e12m1_1_004",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "A Wulinger once stumbled into my place. He even wrote a travelogue bragging about his trip.",
+        "zh-TW": "以前武陵有個傢伙誤打誤撞進了我家，回去後還寫了篇遊記大肆宣傳。",
+        "zh-CN": "以前武陵有个家伙误打误撞进了我家，回去后还写了篇游记大肆宣传。",
+        "ja": "わらわの家に迷い込み、旅行記を書いたやつまでおった。",
+        "ko": "예전에 어떤 무릉 녀석이 우리 집에 들어와서 쫓아냈었는데, 나중에 이걸로 여행기까지 썼다고 하더라고."
+       }
+      },
+      {
+       "key": "radio_e12m1_1_005",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "So I sealed the entrance. Now no one gets to see or enter without my permission.",
+        "zh-TW": "後來我就把入口封了。我不允許，旁人別說進，連看都看不到。",
+        "zh-CN": "后来我就把入口封了。我不允许，旁人别说进，连看都看不到。",
+        "ja": "それで、入口を塞いで、許可制にしてやったのじゃ。",
+        "ko": "그 뒤로 입구를 봉인해 버렸어. 내가 허락하지 않는 이상, 들어오기는커녕 보지도 못하게 말이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m1_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_2_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Red leaves of fall... Is it always autumn in this world?",
+        "zh-TW": "滿地紅葉……畫裡面一直是秋天？",
+        "zh-CN": "满地红叶……画里面一直是秋天？",
+        "ja": "紅葉だ……ここはずっと秋なのかな。",
+        "ko": "단풍이네요... 그림 속은 항상 가을인 건가요?"
+       }
+      },
+      {
+       "key": "radio_e12m1_2_003",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "It's my painting, so I can change its season whenever I like. As for now...",
+        "zh-TW": "既然是畫，季節當然可以改啊。至於現在嘛……",
+        "zh-CN": "既然是画，季节当然可以改啊。至于现在嘛……",
+        "ja": "絵なのだから、季節など自由自在に決まっておろう。今は……",
+        "ko": "그림 속 계절쯤은 얼마든지 바꿀 수 있어. 지금은..."
+       }
+      },
+      {
+       "key": "radio_e12m1_2_004",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "\"Before frost touches the emerald spire, it first dons a mantle of crimson fire.\" The poem inspired me.",
+        "zh-TW": "「不等霜寒拂青翠，半山紅火自成裘」，我興致好，就照著詩描了。",
+        "zh-CN": "“不等霜寒拂青翠，半山红火自成裘”，我兴致好，就照着诗描了。",
+        "ja": "緑の褪せるを待たず、山に紅衣を纏わせる――気まぐれに描いただけじゃ。",
+        "ko": "'서리 추위가 푸르름을 지워버리기 전에 붉은 단풍이 불길처럼 번져 왔구나.'라는 시의 구절대로 그려본 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m1_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_4_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "How long did I sleep...?",
+        "zh-TW": "……我睡了多久？",
+        "zh-CN": "……我睡了多久？",
+        "ja": "……どれくらい寝ていたんだろう。",
+        "ko": "...얼마나 잔 거지?"
+       }
+      },
+      {
+       "key": "radio_e12m1_4_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "I should talk to Si.",
+        "zh-TW": "該去找祀了。",
+        "zh-CN": "该去找祀了。",
+        "ja": "スーのところへ行かないと。",
+        "ko": "사 님한테 가봐야겠다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m1_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_5_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "No sign of \"Witty\"...",
+        "zh-TW": "「小聰明」不在這裡……",
+        "zh-CN": "“小聪明”不在这里……",
+        "ja": "ここにはいないな……",
+        "ko": "여긴 없는 것 같네..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m1_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_6_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "More noises... It's coming from somewhere higher up...",
+        "zh-TW": "前面還有騷動，好像在更高的位置……",
+        "zh-CN": "前面还有骚动，好像在更高的位置……",
+        "ja": "何かあったみたいだ……もっと上のほうみたいだけど……",
+        "ko": "앞쪽이 꽤 소란스럽네. 뭔가 좀 더 높은 곳에서 소리가 나는 것 같아..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m1_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_8_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "What's that?",
+        "zh-TW": "那是……",
+        "zh-CN": "那是……",
+        "ja": "あれは……",
+        "ko": "저건..."
+       }
+      },
+      {
+       "key": "radio_e12m1_8_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Seems Si is right up ahead.",
+        "zh-TW": "看來祀就在前面。",
+        "zh-CN": "看来祀就在前面。",
+        "ja": "スーはこの先にいるみたいだね。",
+        "ko": "사 님이 나와계신 것 같네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m1_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_9_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Waregeists... Why are they here?",
+        "zh-TW": "這些器倀……怎麼鬧到這來了？",
+        "zh-CN": "这些器伥……怎么闹腾到这儿来了？",
+        "ja": "器鬼たちは……どうしてこんなところまで来たんだろう。",
+        "ko": "이 녀석들... 어떻게 여기까지 오게 된 거지?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m1_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_10_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "The noises came from that way...",
+        "zh-TW": "聲音是從那邊傳來的……",
+        "zh-CN": "声音是从那边传来的……",
+        "ja": "あっちから音が聞こえる……",
+        "ko": "저쪽에서 소리가 들리는 것 같은데..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m1_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m1_15_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Yuanyuan Manor...? What is this place?",
+        "zh-TW": "「緣緣莊」……這是什麼地方？",
+        "zh-CN": "“缘缘庄”……这是什么地方？",
+        "ja": "「縁縁荘」……ここは？",
+        "ko": "'인연 마을'... 여긴 뭐 하는 곳이지?"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e12m1_1",
+  "dlg_e12m1_5",
+  "dlg_e12m1_6",
+  "dlg_e12m1_7",
+  "dlg_e12m1_8",
+  "dlg_e12m1_14",
+  "dlg_e12m1_17",
+  "dlg_e12m1_18",
+  "dlg_e12m1_30",
+  "dlg_e12m1_43",
+  "dlg_e12m1_44"
+ ],
+ "notPlayed": [
+  "dlg_e12m1_39",
+  "dlg_e12m1_46",
+  "dlg_e12m1_47",
+  "dlg_e12m1_48",
+  "dlg_e12m1_54",
+  "dlg_e12m1_55"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e12m1.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e12m1"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

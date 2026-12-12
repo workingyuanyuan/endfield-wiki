@@ -8,6 +8,7 @@ import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
 import { readdirSync, readFileSync } from 'node:fs';
+import { anchorLabel } from './src/lib/anchor-label.mjs';
 
 /** Page slugs in a folder of the English pages, without its index, in file-name order. */
 const slugsIn = (dir) =>
@@ -19,6 +20,10 @@ const operatorSlugs = slugsIn('operators');
 const storySlugs = new Set(slugsIn('story'));
 // The operator guide pages of the community section, in the operator list's order (pipeline/build_community.py writes it).
 const guideSlugs = JSON.parse(readFileSync(new URL('./src/community-guides.json', import.meta.url), 'utf-8'));
+// The main missions have one index page per chapter (pipeline/build_missions.py); the sidebar
+// lists those, not the 72 missions, which would push the start of every page past the first
+// 5,000 characters of its text.
+const missionChapters = ['prologue', 'chapter-1', 'chapter-2'];
 
 export default defineConfig({
 	site: ORIGIN,
@@ -66,9 +71,14 @@ export default defineConfig({
 					],
 				},
 				{
+					label: 'Main missions',
+					translations: { 'zh-TW': '主線任務', 'zh-CN': '主线任务', ja: 'メイン任務', ko: '메인 임무' },
+					items: [{ slug: 'missions' }, ...missionChapters.map((s) => ({ slug: `missions/${s}` }))],
+				},
+				{
 					label: 'Systems',
 					translations: { 'zh-TW': '系統', 'zh-CN': '系统', ja: 'システム', ko: '시스템' },
-					items: [{ slug: 'systems' }, { slug: 'systems/headhunting' }, { slug: 'systems/arsenal' }, { slug: 'systems/combat' }, { slug: 'systems/operator-progression' }, { slug: 'systems/weapons' }, { slug: 'systems/gear' }, { slug: 'systems/enemies' }, { slug: 'systems/dijiang' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/platforms' }, { slug: 'systems/names' }],
+					items: [{ slug: 'systems' }, { slug: 'systems/headhunting' }, { slug: 'systems/arsenal' }, { slug: 'systems/combat' }, { slug: 'systems/operator-progression' }, { slug: 'systems/sanity' }, { slug: 'systems/authority-level' }, { slug: 'systems/materials' }, { slug: 'systems/weapons' }, { slug: 'systems/gear' }, { slug: 'systems/enemies' }, { slug: 'systems/dijiang' }, { slug: 'systems/trust' }, { slug: 'systems/etchspace-salvage' }, { slug: 'systems/umbral-monument' }, { slug: 'systems/innkeeping' }, { slug: 'systems/path-of-glory' }, { slug: 'systems/crafting' }, { slug: 'systems/shops' }, { slug: 'systems/trial-of-swordmancy' }, { slug: 'systems/archery-range' }, { slug: 'systems/collectibles' }, { slug: 'systems/servers-and-time' }, { slug: 'systems/platforms' }, { slug: 'systems/names' }],
 				},
 				{
 					label: 'AIC',
@@ -105,5 +115,7 @@ export default defineConfig({
 				}),
 			],
 		}),
+		// After Starlight: moves the heading anchor's hidden label to aria-label.
+		anchorLabel(),
 	],
 });

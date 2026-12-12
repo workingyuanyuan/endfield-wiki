@@ -1,6 +1,6 @@
 """Write the community section (社群攻略, /community/) from records/community/: one guide page per
-operator a guide is about, one per topic of TOPIC_PAGES (beginner, aic), and the index, in en,
-zh-tw, ja and ko.
+operator a guide is about, one per topic of TOPIC_PAGES (beginner, aic, bosses), and the index, in
+en, zh-tw, ja and ko.
 
   python3 -I pipeline/build_community.py
   python3 -I pipeline/build_community.py --check <claims.json>   # validate one claims file, write nothing
@@ -21,8 +21,9 @@ Every name inside a claim is the creator's Simplified Chinese name of a thing th
 hold and resolves here, or the build stops: operators against records/operators/ (titles of the
 operator pages in each language), weapons against records/weapons.json, gear sets against
 records/gear-sets.json (a trailing 套 is dropped), single gear pieces against
-records/gear-pieces.json, skills, talents and potentials against the operator's record; Japanese and
-Korean names come from records/names-jako.json and the pieces' own records. In Korean, a particle
+records/gear-pieces.json, skills, talents and potentials against the operator's record, enemies
+and Umbral Monument stages against records/monument.json; Japanese and Korean names come from
+records/names-jako.json and the pieces' and stages' own records. In Korean, a particle
 right after a placeholder (은/는, 이/가, 을/를, 과/와, 으로/로) is set to fit the name it becomes.
 
 The site never merges or ranks: every claim is shown under its creator's name, and pages and rows
@@ -48,7 +49,9 @@ PREFIX = {'en': '', 'zh-tw': 'zh-tw/', 'ja': 'ja/', 'ko': 'ko/'}
 CJK = ('zh-tw', 'ja')  # written without spaces around joiners and brackets
 GUIDE_KINDS = ('pull', 'gain', 'rotation', 'reason', 'tip')
 KINDS = GUIDE_KINDS + ('team', 'build')
-TOPICS = ('build', 'gear', 'teams', 'play', 'aic', 'routes')  # and 'team:<key>'; pull claims have none; aic: the AIC's production, power and trade; routes: ziplines and mining routes
+TOPICS = ('build', 'gear', 'teams', 'play', 'aic', 'routes')  # and 'team:<key>', 'stage:<id>'; pull claims have none; aic: the AIC's production, power and trade; routes: ziplines and mining routes
+# 'stage:<id>': one Umbral Monument stage (records/monument.json, e.g. indie_hard034): its part (h2) is
+# named after the stage, and holds its tips and the teams whose `stage` is that id.
 VIDEO = ('Bilibili',)  # platforms whose claims carry `at`; the others (NGA) carry `floor`
 
 # ---------------------------------------------------------------- vocabulary
@@ -147,6 +150,9 @@ TOPIC_PAGES = {
     'aic': dict(name={'en': 'AIC', 'zh-tw': '集成工業', 'ja': '集成工業', 'ko': '통합 공업', 'zh-cn': '集成工业'},
                 about={'en': 'on the AIC', 'zh-tw': '對集成工業', 'ja': '集成工業', 'ko': '통합 공업'},
                 aliases=['基建攻略', '基建']),
+    'bosses': dict(name={'en': 'Boss fight', 'zh-tw': 'Boss 戰', 'ja': 'ボス戦', 'ko': '보스전', 'zh-cn': 'Boss 战'},
+                   about={'en': 'on boss fights', 'zh-tw': '對 Boss 戰', 'ja': 'ボス戦', 'ko': '보스전'},
+                   aliases=['Boss 打法', 'Boss 攻略', '影拓丰碑攻略', '影拓豐碑攻略', 'Umbral Monument guide']),
 }
 # Words of a topic page's description, for the parts (h2) the page has.
 PART_WORD = {
@@ -166,6 +172,7 @@ CREATORS = {  # creators' names as their channels write them; zh-tw converts the
     '帝江攻略组': {'zh-tw': '帝江攻略組'},
     '终末协约攻略组': {'zh-tw': '終末協約攻略組'},
     '春风满马': {'zh-tw': '春風滿馬'},
+    '爱画画的暮雨': {'zh-tw': '愛畫畫的暮雨'},
 }
 
 
@@ -222,6 +229,25 @@ class Names:
         self.weapons = self._table(bp.load('weapons.json'))
         self.gear = self._table(bp.load('gear-sets.json'))
         self.pieces = self._table(bp.load('gear-pieces.json')['pieces'])
+        # Umbral Monument: each stage by id, named as its first mode without the difficulty numeral;
+        # each enemy by its full name, and by the name without its epithet where every form shares it.
+        mon = bp.load('monument.json')
+        self.stages, self.stage_order = {}, []
+        for series in mon['series']:
+            for st in series['stages']:
+                self.stages[st['id']] = {lang: re.sub(r'\s*[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩIVX]+$', '', st['modes'][0]['name'][REC_LANG[lang]]) for lang in LANGS}
+                self.stage_order.append(st['id'])
+        self.enemies, base = {}, {}
+        for r in mon['names'].values():
+            full = {lang: r[REC_LANG[lang]] for lang in LANGS}
+            for key in (r['en'], r['zh-TW'], r['zh-CN']):
+                self.enemies[norm(key)] = full
+            short = {lang: re.sub(r'^[「\'][^」\']*[」\']\s*|[，,]\s*["“「][^"”」]*["”」]$', '', v).strip() for lang, v in full.items()}
+            if short != full:
+                base.setdefault(norm(re.sub(r'[，,].*$', '', r['zh-CN'])), []).append(short)
+        for key, forms in base.items():
+            if all(f == forms[0] for f in forms) and key not in self.enemies:
+                self.enemies[key] = forms[0]
 
     @staticmethod
     def _table(rows):
@@ -255,6 +281,17 @@ class Names:
         if not n:
             die(f'unknown gear piece {name!r}')
         return n
+
+    def enemy(self, name):
+        n = self.enemies.get(norm(name))
+        if not n:
+            die(f'unknown enemy {name!r}')
+        return n
+
+    def stage(self, sid):
+        if sid not in self.stages:
+            die(f'unknown Umbral Monument stage {sid!r} (an id of records/monument.json)')
+        return self.stages[sid]
 
     def part(self, slug, kind, key):
         """A skill (kind 'skill', key basic|battle|combo|ultimate), talent (1, 2) or potential (1-5) of an operator."""
@@ -302,6 +339,8 @@ def validate(claims, sources, names, fill, acts):
             if not c.get('key'):
                 die('a team needs a key (the creator\'s name for it, or "@<its at>")')
             c['slugs'] = [[names.op(n) for n in slot] for slot in c['members']]
+            if 'stage' in c:
+                names.stage(c['stage'])
         elif kind == 'build':
             c['slug'] = names.op(c['operator'])
             for w in c.get('weapons', []):
@@ -332,8 +371,10 @@ def validate(claims, sources, names, fill, acts):
                     die(f'a step note needs {sorted(TEXT_LANGS)}: {st}')
         if kind in ('reason', 'tip'):
             topic = c.get('topic', '')
-            if topic not in TOPICS and not (topic.startswith('team:') and topic[5:] in keys):
-                die(f'unknown topic {topic!r} (one of {TOPICS} or team:<key of a team of the source>)')
+            if topic.startswith('stage:'):
+                names.stage(topic[6:])
+            elif topic not in TOPICS and not (topic.startswith('team:') and topic[5:] in keys):
+                die(f'unknown topic {topic!r} (one of {TOPICS}, team:<key of a team of the source> or stage:<id>)')
         if kind in ('pull', 'reason', 'tip') and 'text' not in c:
             die(f'{kind} needs text')
         for lang in LANGS:  # every placeholder and every action resolves in every language
@@ -373,9 +414,9 @@ def main():
     order = operator_order()
 
     def fill(text, lang):
-        """{op:X}, {weapon:X}, {gear:X}, {skill:<operator>:<slot>}, {talent:<operator>:<n>} and
-        {potential:<operator>:<n>} and {piece:X} (a single gear piece) in a claim's sentence -> that
-        name in the page's language."""
+        """{op:X}, {weapon:X}, {gear:X}, {skill:<operator>:<slot>}, {talent:<operator>:<n>},
+        {potential:<operator>:<n>}, {piece:X} (a single gear piece), {enemy:X} and {stage:<id>} in a
+        claim's sentence -> that name in the page's language."""
         def one(m):
             kind, arg = m.group(1), m.group(2)
             if kind == 'op':
@@ -386,6 +427,10 @@ def main():
                 return names.gearset(arg)[lang]
             if kind == 'piece':
                 return names.piece(arg)[lang]
+            if kind == 'enemy':
+                return names.enemy(arg)[lang]
+            if kind == 'stage':
+                return names.stage(arg)[lang]
             who, _, key = arg.rpartition(':')
             if not who:
                 die(f'{{{kind}:…}} needs <operator>:<key>: {arg!r}')
@@ -402,8 +447,8 @@ def main():
                     return name + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
                 pair = KO_JOSA[p]
                 return name + (pair[0] if jong else pair[1])
-            text = re.sub(r'\{(op|weapon|gear|piece|skill|talent|potential):([^}]+)\}(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
-        out = re.sub(r'\{(op|weapon|gear|piece|skill|talent|potential):([^}]+)\}', one, text)
+            text = re.sub(r'\{(op|weapon|gear|piece|enemy|stage|skill|talent|potential):([^}]+)\}(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
+        out = re.sub(r'\{(op|weapon|gear|piece|enemy|stage|skill|talent|potential):([^}]+)\}', one, text)
         if re.search(r'[{}]', out):
             die(f'a brace left in {text!r}')
         return out
@@ -561,10 +606,11 @@ def main():
                     out += [table(['', head()], [[label(c), text(c)] for c in gtips])]
                 return out
 
-            def part_teams(s, mine, head):
-                # Teams and rotations, in the order of the guide's own team list
-                out = part_tips('teams')(s, mine, head)
-                for tm in sorted([c for c in mine if c['kind'] == 'team'], key=at):
+            def part_teams(s, mine, head, stage=None):
+                # Teams and rotations, in the order of the guide's own team list; a stage's part holds
+                # the teams for that stage, and this part the rest.
+                out = part_tips('stage:' + stage if stage else 'teams')(s, mine, head)
+                for tm in sorted([c for c in mine if c['kind'] == 'team' and c.get('stage') == stage], key=at):
                     key = tm['key']
                     rows = [[t['members'], ' + '.join(t['or_'].join(link_op(x) for x in slot) for slot in tm['slugs'])]]
                     if tm.get('note'):
@@ -583,8 +629,13 @@ def main():
                         out += [table([t['operator'], t['weapon'].format(who=head()), t['gearset']] + ([t['note']] if note else []), brows)]
                 return out
 
-            parts = [('pull', part_pull), ('build', part_tips('build')), ('gear', part_gear), ('teams', part_teams)]
-            parts += [(k, part_tips(k)) for k in TOPICS if k not in ('build', 'gear', 'teams')]
+            stages = {c['topic'][6:] for c in cs if c.get('topic', '').startswith('stage:')} | {c['stage'] for c in cs if c['kind'] == 'team' and 'stage' in c}
+            parts = [('pull', part_pull), ('build', part_tips('build')), ('gear', part_gear)]
+            parts += [('stage:' + x, lambda s, mine, head, x=x: part_teams(s, mine, head, x)) for x in names.stage_order if x in stages]
+            parts += [('teams', part_teams)] + [(k, part_tips(k)) for k in TOPICS if k not in ('build', 'gear', 'teams')]
+
+            def heading(k):
+                return names.stage(k[6:])[lang] if k.startswith('stage:') else t[k]
             body = []
             for key, part in parts:
                 got = []
@@ -599,14 +650,14 @@ def main():
                         return f"[{who(s)}]({s['url']})"
                     got += part(s, [c for c in cs if c['source'] == s['id']], head)
                 if got:
-                    body += [f"## {t[key]}", ''] + got
+                    body += [f"## {heading(key)}", ''] + got
             name = subj_names(subj)[lang]
             titles = [T[x]['title'].format(name=subj_names(subj)[x]) for x in LANGS] + [T['zh-tw']['title'].format(name=subj_names(subj)['zh-cn'])]
             if subj in TOPIC_PAGES:
                 titles += TOPIC_PAGES[subj]['aliases']
-                shown = [k for k, _ in parts if any(ln == f"## {t[k]}" for ln in body)]
+                shown = [k for k, _ in parts if any(ln == f"## {heading(k)}" for ln in body)]
                 desc = t['tdesc'].format(about=TOPIC_PAGES[subj]['about'][lang], platforms=platforms(srcs),
-                                         topics=t['sep'].join(PART_WORD[k][lang] for k in shown))
+                                         topics=t['sep'].join(heading(k) if k.startswith('stage:') else PART_WORD[k][lang] for k in shown))
             topics = [k for k, hit in (
                 ('potentials', any(c['kind'] == 'gain' and 'potential' in c['item'] for c in cs)),
                 ('gear', any((c['kind'] == 'gain' and 'potential' not in c['item']) or c.get('topic') == 'gear' or c['kind'] == 'build' for c in cs)),

@@ -1,0 +1,3610 @@
+{
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+ "raid": {
+  "derangement": 300,
+  "exitSeconds": 10,
+  "sanity": 0,
+  "maxMetrics": 200000,
+  "hold": 4,
+  "currency": "item_weekraid_gold"
+ },
+ "zones": [
+  {
+   "zone": 1,
+   "nodules": [
+    {
+     "id": "item_weekraid_ore_1_1",
+     "crystals": 10
+    },
+    {
+     "id": "item_weekraid_ore_1_2",
+     "crystals": 20
+    },
+    {
+     "id": "item_weekraid_ore_1_3",
+     "crystals": 40
+    },
+    {
+     "id": "item_weekraid_ore_1_4",
+     "crystals": 20
+    },
+    {
+     "id": "item_weekraid_ore_1_5",
+     "crystals": 40
+    },
+    {
+     "id": "item_weekraid_ore_1_6",
+     "crystals": 80
+    }
+   ],
+   "manifests": [
+    "item_weekraid_collection_1_1",
+    "item_weekraid_collection_1_7",
+    "item_weekraid_collection_1_3",
+    "item_weekraid_collection_1_9",
+    "item_weekraid_collection_1_5",
+    "item_weekraid_collection_1_11"
+   ],
+   "enemy": [
+    "item_weekraid_enemy_drop_1"
+   ],
+   "boss": [
+    "item_weekraid_key_3"
+   ],
+   "name": {
+    "en": "Aberrant Zone 1",
+    "zh-TW": "像差區域1",
+    "zh-CN": "像差区域1",
+    "ja": "歪エリア1",
+    "ko": "수차 구역 1"
+   }
+  },
+  {
+   "zone": 2,
+   "nodules": [
+    {
+     "id": "item_weekraid_ore_2_1",
+     "crystals": 30
+    },
+    {
+     "id": "item_weekraid_ore_2_2",
+     "crystals": 60
+    },
+    {
+     "id": "item_weekraid_ore_2_3",
+     "crystals": 120
+    }
+   ],
+   "manifests": [
+    "item_weekraid_collection_2_1",
+    "item_weekraid_collection_2_3",
+    "item_weekraid_collection_2_5"
+   ],
+   "enemy": [
+    "item_weekraid_enemy_drop_3"
+   ],
+   "boss": [
+    "item_weekraid_key_4"
+   ],
+   "name": {
+    "en": "Aberrant Zone 2",
+    "zh-TW": "像差區域2",
+    "zh-CN": "像差区域2",
+    "ja": "歪エリア2",
+    "ko": "수차 구역 2"
+   }
+  },
+  {
+   "zone": 3,
+   "nodules": [
+    {
+     "id": "item_weekraid_ore_3_1",
+     "crystals": 50
+    },
+    {
+     "id": "item_weekraid_ore_3_2",
+     "crystals": 100
+    },
+    {
+     "id": "item_weekraid_ore_3_3",
+     "crystals": 200
+    }
+   ],
+   "manifests": [
+    "item_weekraid_collection_3_1",
+    "item_weekraid_collection_3_3",
+    "item_weekraid_collection_3_5"
+   ],
+   "enemy": [
+    "item_weekraid_enemy_drop_5"
+   ],
+   "boss": [
+    "item_weekraid_key_5",
+    "item_weekraid_key_6"
+   ],
+   "name": {
+    "en": "Aberrant Zone 3",
+    "zh-TW": "像差區域3",
+    "zh-CN": "像差区域3",
+    "ja": "歪エリア3",
+    "ko": "수차 구역 3"
+   }
+  },
+  {
+   "zone": 4,
+   "nodules": [
+    {
+     "id": "item_weekraid_ore_4_1",
+     "crystals": 75
+    },
+    {
+     "id": "item_weekraid_ore_4_2",
+     "crystals": 150
+    },
+    {
+     "id": "item_weekraid_ore_4_3",
+     "crystals": 300
+    }
+   ],
+   "manifests": [
+    "item_weekraid_collection_4_1",
+    "item_weekraid_collection_4_3",
+    "item_weekraid_collection_4_5"
+   ],
+   "enemy": [
+    "item_weekraid_enemy_drop_7"
+   ],
+   "boss": [
+    "item_weekraid_key_7"
+   ],
+   "name": {
+    "en": "Aberrant Zone 4",
+    "zh-TW": "像差區域4",
+    "zh-CN": "像差区域4",
+    "ja": "歪エリア4",
+    "ko": "수차 구역 4"
+   }
+  },
+  {
+   "zone": 5,
+   "nodules": [
+    {
+     "id": "item_weekraid_ore_5_1",
+     "crystals": 100
+    },
+    {
+     "id": "item_weekraid_ore_5_2",
+     "crystals": 200
+    },
+    {
+     "id": "item_weekraid_ore_5_3",
+     "crystals": 400
+    }
+   ],
+   "manifests": [
+    "item_weekraid_collection_5_1",
+    "item_weekraid_collection_5_3",
+    "item_weekraid_collection_5_5"
+   ],
+   "enemy": [
+    "item_weekraid_enemy_drop_9"
+   ],
+   "boss": [
+    "item_weekraid_key_8"
+   ],
+   "name": {
+    "en": "Aberrant Zone 5",
+    "zh-TW": "像差區域5",
+    "zh-CN": "像差区域5",
+    "ja": "歪エリア5",
+    "ko": "수차 구역 5"
+   }
+  },
+  {
+   "zone": 6,
+   "nodules": [
+    {
+     "id": "item_weekraid_ore_6_1",
+     "crystals": 150
+    },
+    {
+     "id": "item_weekraid_ore_6_2",
+     "crystals": 300
+    },
+    {
+     "id": "item_weekraid_ore_6_3",
+     "crystals": 600
+    }
+   ],
+   "manifests": [
+    "item_weekraid_collection_6_1",
+    "item_weekraid_collection_6_3",
+    "item_weekraid_collection_6_5"
+   ],
+   "enemy": [
+    "item_weekraid_enemy_drop_11"
+   ],
+   "boss": [
+    "item_weekraid_key_9"
+   ],
+   "name": {
+    "en": "Aberrant Zone 6",
+    "zh-TW": "像差區域6",
+    "zh-CN": "像差区域6",
+    "ja": "歪エリア6",
+    "ko": "수차 구역 6"
+   }
+  }
+ ],
+ "techs": [
+  {
+   "type": 2,
+   "name": {
+    "en": "Stable Protocols",
+    "zh-TW": "協議穩定",
+    "zh-CN": "协议稳定",
+    "ja": "協約安定",
+    "ko": "프로토콜 안정화"
+   },
+   "stat": {
+    "en": "Derangement Limit",
+    "zh-TW": "紊亂值上限",
+    "zh-CN": "紊乱值上限",
+    "ja": "撹乱値上限",
+    "ko": "혼란치 최대치"
+   },
+   "levels": [
+    {
+     "id": "db01m3d1",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 1",
+      "zh-TW": "探索研發·協議穩定1",
+      "zh-CN": "探索研发·协议稳定1",
+      "ja": "探索研究・協約安定1",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 1"
+     },
+     "difficulty": 1,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 100
+      }
+     ],
+     "oroberyl": 0,
+     "value": 300
+    },
+    {
+     "id": "db01m3d2",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 2",
+      "zh-TW": "探索研發·協議穩定2",
+      "zh-CN": "探索研发·协议稳定2",
+      "ja": "探索研究・協約安定2",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 2"
+     },
+     "difficulty": 1,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 200
+      },
+      {
+       "id": "item_weekraid_collection_1_1_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_1_5_d",
+       "count": 2
+      },
+      {
+       "id": "item_weekraid_collection_1_7_d",
+       "count": 2
+      }
+     ],
+     "oroberyl": 30,
+     "value": 300
+    },
+    {
+     "id": "db01m3d3",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 3",
+      "zh-TW": "探索研發·協議穩定3",
+      "zh-CN": "探索研发·协议稳定3",
+      "ja": "探索研究・協約安定3",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 3"
+     },
+     "difficulty": 1,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 400
+      },
+      {
+       "id": "item_weekraid_collection_1_5_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_1_7_d",
+       "count": 4
+      },
+      {
+       "id": "item_weekraid_collection_1_9_d",
+       "count": 4
+      }
+     ],
+     "oroberyl": 60,
+     "value": 300
+    },
+    {
+     "id": "db01m3d4",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 4",
+      "zh-TW": "探索研發·協議穩定4",
+      "zh-CN": "探索研发·协议稳定4",
+      "ja": "探索研究・協約安定4",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 4"
+     },
+     "difficulty": 2,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 600
+      },
+      {
+       "id": "item_weekraid_collection_2_1_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_2_3_d",
+       "count": 3
+      }
+     ],
+     "oroberyl": 30,
+     "value": 400
+    },
+    {
+     "id": "db01m3d5",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 5",
+      "zh-TW": "探索研發·協議穩定5",
+      "zh-CN": "探索研发·协议稳定5",
+      "ja": "探索研究・協約安定5",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 5"
+     },
+     "difficulty": 2,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 800
+      },
+      {
+       "id": "item_weekraid_collection_2_1_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_2_3_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_2_5_d",
+       "count": 4
+      }
+     ],
+     "oroberyl": 60,
+     "value": 400
+    },
+    {
+     "id": "db01m3d6",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 6",
+      "zh-TW": "探索研發·協議穩定6",
+      "zh-CN": "探索研发·协议稳定6",
+      "ja": "探索研究・協約安定6",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 6"
+     },
+     "difficulty": 3,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 800
+      },
+      {
+       "id": "item_weekraid_collection_3_1_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_3_3_d",
+       "count": 3
+      }
+     ],
+     "oroberyl": 30,
+     "value": 600
+    },
+    {
+     "id": "db01m3d7",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 7",
+      "zh-TW": "探索研發·協議穩定7",
+      "zh-CN": "探索研发·协议稳定7",
+      "ja": "探索研究・協約安定7",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 7"
+     },
+     "difficulty": 4,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 2000
+      },
+      {
+       "id": "item_weekraid_collection_4_1_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_4_3_d",
+       "count": 4
+      }
+     ],
+     "oroberyl": 30,
+     "value": 800
+    },
+    {
+     "id": "db01m3d8",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 8",
+      "zh-TW": "探索研發·協議穩定8",
+      "zh-CN": "探索研发·协议稳定8",
+      "ja": "探索研究・協約安定8",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 8"
+     },
+     "difficulty": 4,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 3000
+      },
+      {
+       "id": "item_weekraid_collection_4_1_d",
+       "count": 16
+      },
+      {
+       "id": "item_weekraid_collection_4_3_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_4_5_d",
+       "count": 6
+      }
+     ],
+     "oroberyl": 60,
+     "value": 800
+    },
+    {
+     "id": "db01m3d9",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 9",
+      "zh-TW": "探索研發·協議穩定9",
+      "zh-CN": "探索研发·协议稳定9",
+      "ja": "探索研究・協約安定9",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 9"
+     },
+     "difficulty": 5,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 5000
+      },
+      {
+       "id": "item_weekraid_collection_5_1_d",
+       "count": 16
+      },
+      {
+       "id": "item_weekraid_collection_5_3_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_5_5_d",
+       "count": 6
+      }
+     ],
+     "oroberyl": 60,
+     "value": 800
+    },
+    {
+     "id": "db01m3d10",
+     "name": {
+      "en": "Exploration R&D: Stable Protocols 10",
+      "zh-TW": "探索研發·協議穩定10",
+      "zh-CN": "探索研发·协议稳定10",
+      "ja": "探索研究・協約安定10",
+      "ko": "탐색 연구 개발 · 프로토콜 안정화 10"
+     },
+     "difficulty": 6,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 5000
+      },
+      {
+       "id": "item_weekraid_collection_6_1_d",
+       "count": 10
+      },
+      {
+       "id": "item_weekraid_collection_6_3_d",
+       "count": 5
+      }
+     ],
+     "oroberyl": 30,
+     "value": 5000
+    }
+   ],
+   "base": 300,
+   "max": 10000
+  },
+  {
+   "type": 1,
+   "name": {
+    "en": "Container Expansion",
+    "zh-TW": "封裝擴容",
+    "zh-CN": "封装扩容",
+    "ja": "容量拡大",
+    "ko": "포장 확장"
+   },
+   "stat": {
+    "en": "Isolation Container Capacity",
+    "zh-TW": "隔絕封裝器容量",
+    "zh-CN": "隔绝封装器容量",
+    "ja": "隔離密封器の容量",
+    "ko": "오염 차단 보관함의 용량"
+   },
+   "levels": [
+    {
+     "id": "db01m4d1",
+     "name": {
+      "en": "Exploration R&D: Container Expansion 1",
+      "zh-TW": "探索研發·封裝擴容1",
+      "zh-CN": "探索研发·封装扩容1",
+      "ja": "探索研究・容量拡大1",
+      "ko": "탐색 연구 개발 · 포장 확장 1"
+     },
+     "difficulty": 1,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 100
+      }
+     ],
+     "oroberyl": 0,
+     "value": 5
+    },
+    {
+     "id": "db01m4d2",
+     "name": {
+      "en": "Exploration R&D: Container Expansion 2",
+      "zh-TW": "探索研發·封裝擴容2",
+      "zh-CN": "探索研发·封装扩容2",
+      "ja": "探索研究・容量拡大2",
+      "ko": "탐색 연구 개발 · 포장 확장 2"
+     },
+     "difficulty": 1,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 200
+      },
+      {
+       "id": "item_weekraid_collection_1_3_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_1_5_d",
+       "count": 2
+      },
+      {
+       "id": "item_weekraid_collection_1_9_d",
+       "count": 2
+      }
+     ],
+     "oroberyl": 30,
+     "value": 5
+    },
+    {
+     "id": "db01m4d3",
+     "name": {
+      "en": "Exploration R&D: Container Expansion 3",
+      "zh-TW": "探索研發·封裝擴容3",
+      "zh-CN": "探索研发·封装扩容3",
+      "ja": "探索研究・容量拡大3",
+      "ko": "탐색 연구 개발 · 포장 확장 3"
+     },
+     "difficulty": 1,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 400
+      },
+      {
+       "id": "item_weekraid_collection_1_7_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_1_9_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_1_11_d",
+       "count": 3
+      }
+     ],
+     "oroberyl": 60,
+     "value": 5
+    },
+    {
+     "id": "db01m4d4",
+     "name": {
+      "en": "Exploration R&D: Container Expansion 4",
+      "zh-TW": "探索研發·封裝擴容4",
+      "zh-CN": "探索研发·封装扩容4",
+      "ja": "探索研究・容量拡大4",
+      "ko": "탐색 연구 개발 · 포장 확장 4"
+     },
+     "difficulty": 2,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 600
+      },
+      {
+       "id": "item_weekraid_collection_2_1_d",
+       "count": 4
+      },
+      {
+       "id": "item_weekraid_collection_2_3_d",
+       "count": 4
+      },
+      {
+       "id": "item_weekraid_collection_2_5_d",
+       "count": 2
+      }
+     ],
+     "oroberyl": 30,
+     "value": 5
+    },
+    {
+     "id": "db01m4d5",
+     "name": {
+      "en": "Exploration R&D: Container Expansion 5",
+      "zh-TW": "探索研發·封裝擴容5",
+      "zh-CN": "探索研发·封装扩容5",
+      "ja": "探索研究・容量拡大5",
+      "ko": "탐색 연구 개발 · 포장 확장 5"
+     },
+     "difficulty": 3,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 1200
+      },
+      {
+       "id": "item_weekraid_collection_3_1_d",
+       "count": 5
+      },
+      {
+       "id": "item_weekraid_collection_3_3_d",
+       "count": 5
+      },
+      {
+       "id": "item_weekraid_collection_3_5_d",
+       "count": 3
+      }
+     ],
+     "oroberyl": 30,
+     "value": 5
+    },
+    {
+     "id": "db01m4d6",
+     "name": {
+      "en": "Exploration R&D: Container Expansion 6",
+      "zh-TW": "探索研發·封裝擴容6",
+      "zh-CN": "探索研发·封装扩容6",
+      "ja": "探索研究・容量拡大6",
+      "ko": "탐색 연구 개발 · 포장 확장 6"
+     },
+     "difficulty": 4,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 2500
+      },
+      {
+       "id": "item_weekraid_collection_4_1_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_4_3_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_4_5_d",
+       "count": 4
+      }
+     ],
+     "oroberyl": 30,
+     "value": 5
+    },
+    {
+     "id": "db01m4d7",
+     "name": {
+      "en": "Exploration R&D: Container Expansion 7",
+      "zh-TW": "探索研發·封裝擴容7",
+      "zh-CN": "探索研发·封装扩容7",
+      "ja": "探索研究・容量拡大7",
+      "ko": "탐색 연구 개발 · 포장 확장 7"
+     },
+     "difficulty": 5,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 4000
+      },
+      {
+       "id": "item_weekraid_collection_5_1_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_5_3_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_5_5_d",
+       "count": 4
+      }
+     ],
+     "oroberyl": 30,
+     "value": 5
+    },
+    {
+     "id": "db01m4d8",
+     "name": {
+      "en": "Exploration R&D: Container Expansion 8",
+      "zh-TW": "探索研發·封裝擴容8",
+      "zh-CN": "探索研发·封装扩容8",
+      "ja": "探索研究・容量拡大8",
+      "ko": "탐색 연구 개발 · 포장 확장 8"
+     },
+     "difficulty": 6,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 5000
+      },
+      {
+       "id": "item_weekraid_collection_6_1_d",
+       "count": 10
+      },
+      {
+       "id": "item_weekraid_collection_6_3_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_6_5_d",
+       "count": 5
+      }
+     ],
+     "oroberyl": 60,
+     "value": 25
+    }
+   ],
+   "base": 20,
+   "max": 80
+  },
+  {
+   "type": 4,
+   "name": {
+    "en": "Derangement Tolerance",
+    "zh-TW": "紊亂耐受",
+    "zh-CN": "紊乱耐受",
+    "ja": "撹乱耐性",
+    "ko": "혼란 내성"
+   },
+   "stat": {
+    "en": "Ability to tolerate Derangement",
+    "zh-TW": "對紊亂耐受能力",
+    "zh-CN": "对紊乱耐受能力",
+    "ja": "撹乱への耐性",
+    "ko": "혼란 내성 능력"
+   },
+   "levels": [
+    {
+     "id": "db01m5d1",
+     "name": {
+      "en": "Exploration R&D: Derangement Tolerance 1",
+      "zh-TW": "探索研發·紊亂耐受1",
+      "zh-CN": "探索研发·紊乱耐受1",
+      "ja": "探索研究・撹乱耐性1",
+      "ko": "탐색 연구 개발 · 혼란 내성 1"
+     },
+     "difficulty": 3,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 1200
+      },
+      {
+       "id": "item_weekraid_collection_3_1_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_3_3_d",
+       "count": 6
+      },
+      {
+       "id": "item_weekraid_collection_3_5_d",
+       "count": 3
+      }
+     ],
+     "oroberyl": 60,
+     "value": 20
+    },
+    {
+     "id": "db01m5d2",
+     "name": {
+      "en": "Exploration R&D: Derangement Tolerance 2",
+      "zh-TW": "探索研發·紊亂耐受2",
+      "zh-CN": "探索研发·紊乱耐受2",
+      "ja": "探索研究・撹乱耐性2",
+      "ko": "탐색 연구 개발 · 혼란 내성 2"
+     },
+     "difficulty": 5,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 3000
+      },
+      {
+       "id": "item_weekraid_collection_5_1_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_5_3_d",
+       "count": 4
+      }
+     ],
+     "oroberyl": 60,
+     "value": 30
+    }
+   ],
+   "base": 0,
+   "max": 50
+  },
+  {
+   "type": 5,
+   "name": {
+    "en": "Portable Explosives",
+    "zh-TW": "爆炸物攜行",
+    "zh-CN": "爆炸物携行",
+    "ja": "爆発物携帯",
+    "ko": "폭발물 휴대"
+   },
+   "stat": {
+    "en": "Explosives Carried",
+    "zh-TW": "攜帶工業爆炸物數量",
+    "zh-CN": "携带工业爆炸物数量",
+    "ja": "工業爆弾の所持数",
+    "ko": "공업 폭발물 휴대 수량"
+   },
+   "levels": [
+    {
+     "id": "db01m6d1",
+     "name": {
+      "en": "Exploration R&D: Portable Explosives 1",
+      "zh-TW": "探索研發·爆炸物攜行1",
+      "zh-CN": "探索研发·爆炸物携行1",
+      "ja": "探索研究・爆発物携帯1",
+      "ko": "탐색 연구 개발 · 폭발물 휴대 1"
+     },
+     "difficulty": 2,
+     "submit": [],
+     "oroberyl": 0,
+     "value": 25
+    },
+    {
+     "id": "db01m6d2",
+     "name": {
+      "en": "Exploration R&D: Portable Explosives 2",
+      "zh-TW": "探索研發·爆炸物攜行2",
+      "zh-CN": "探索研发·爆炸物携行2",
+      "ja": "探索研究・爆発物携帯2",
+      "ko": "탐색 연구 개발 · 폭발물 휴대 2"
+     },
+     "difficulty": 3,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 1200
+      },
+      {
+       "id": "item_weekraid_collection_3_3_d",
+       "count": 8
+      },
+      {
+       "id": "item_weekraid_collection_3_5_d",
+       "count": 4
+      },
+      {
+       "id": "item_weekraid_key_6_d",
+       "count": 1
+      }
+     ],
+     "oroberyl": 60,
+     "value": 25
+    }
+   ],
+   "base": 0,
+   "max": 50
+  },
+  {
+   "type": 3,
+   "name": {
+    "en": "Nodule Refining",
+    "zh-TW": "結核精煉",
+    "zh-CN": "结核精炼",
+    "ja": "晶核精錬",
+    "ko": "결핵 정련"
+   },
+   "stat": {
+    "en": "Conversion Efficiency",
+    "zh-TW": "轉化效率",
+    "zh-CN": "转化效率",
+    "ja": "変換率",
+    "ko": "전환 효율"
+   },
+   "levels": [
+    {
+     "id": "db01m7d1",
+     "name": {
+      "en": "Conversion R&D: Nodule Refining 1",
+      "zh-TW": "轉化研發·結核精煉1",
+      "zh-CN": "转化研发·结核精炼1",
+      "ja": "転換研究・晶核精錬1",
+      "ko": "전환 연구 개발 · 결핵 정련 1"
+     },
+     "difficulty": 3,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 3000
+      },
+      {
+       "id": "item_weekraid_collection_1_11_d",
+       "count": 10
+      },
+      {
+       "id": "item_weekraid_collection_2_5_d",
+       "count": 10
+      },
+      {
+       "id": "item_weekraid_collection_3_5_d",
+       "count": 10
+      }
+     ],
+     "oroberyl": 100,
+     "value": 50
+    },
+    {
+     "id": "db01m7d2",
+     "name": {
+      "en": "Conversion R&D: Nodule Refining 2",
+      "zh-TW": "轉化研發·結核精煉2",
+      "zh-CN": "转化研发·结核精炼2",
+      "ja": "転換研究・晶核精錬2",
+      "ko": "전환 연구 개발 · 결핵 정련 2"
+     },
+     "difficulty": 6,
+     "submit": [
+      {
+       "id": "item_weekraid_gold",
+       "count": 50000
+      },
+      {
+       "id": "item_weekraid_collection_4_5_d",
+       "count": 10
+      },
+      {
+       "id": "item_weekraid_collection_5_5_d",
+       "count": 10
+      },
+      {
+       "id": "item_weekraid_collection_6_5_d",
+       "count": 10
+      }
+     ],
+     "oroberyl": 100,
+     "value": 50
+    }
+   ],
+   "base": 100,
+   "max": 200
+  }
+ ],
+ "combat": [
+  {
+   "id": "db01m8d1",
+   "name": {
+    "en": "Combat R&D: Fragmented Treatment",
+    "zh-TW": "作戰研發·碎片化醫療",
+    "zh-CN": "作战研发·碎片化医疗",
+    "ja": "作戦研究・分散治療",
+    "ko": "작전 연구 개발 · 조각화 의료"
+   },
+   "difficulty": 1,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 400
+    },
+    {
+     "id": "item_weekraid_collection_1_11_d",
+     "count": 5
+    },
+    {
+     "id": "item_weekraid_enemy_drop_1_d",
+     "count": 10
+    },
+    {
+     "id": "item_weekraid_key_3_d",
+     "count": 1
+    }
+   ],
+   "oroberyl": 60,
+   "tech": {
+    "en": "Fragmented Treatment",
+    "zh-TW": "碎片化醫療",
+    "zh-CN": "碎片化医疗",
+    "ja": "分散治療",
+    "ko": "조각화 의료"
+   },
+   "params": {
+    "heal_mob": 0.04,
+    "heal_elite": 0.2
+   },
+   "buff": "buff_dung_healhp_weekly"
+  },
+  {
+   "id": "db01m8d2",
+   "name": {
+    "en": "Combat R&D: Tactical Tempo",
+    "zh-TW": "作戰研發·戰術節奏",
+    "zh-CN": "作战研发·战术节奏",
+    "ja": "作戦研究・戦術テンポ",
+    "ko": "작전 연구 개발 · 전술 흐름"
+   },
+   "difficulty": 2,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 800
+    },
+    {
+     "id": "item_weekraid_collection_2_5_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_enemy_drop_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_key_4_d",
+     "count": 1
+    }
+   ],
+   "oroberyl": 60,
+   "tech": {
+    "en": "Tactical Tempo",
+    "zh-TW": "戰術節奏",
+    "zh-CN": "战术节奏",
+    "ja": "戦術テンポ",
+    "ko": "전술 흐름"
+   },
+   "params": {
+    "atb": 100.0,
+    "cd": 0.0
+   },
+   "buff": "buff_dung_atb_add_kill"
+  },
+  {
+   "id": "db01m8d3",
+   "name": {
+    "en": "Combat R&D: Armor Gilding",
+    "zh-TW": "作戰研發·裝甲鍍層",
+    "zh-CN": "作战研发·装甲镀层",
+    "ja": "作戦研究・防具加工",
+    "ko": "작전 연구 개발 · 장갑 코팅"
+   },
+   "difficulty": 3,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 1500
+    },
+    {
+     "id": "item_weekraid_collection_3_5_d",
+     "count": 4
+    },
+    {
+     "id": "item_weekraid_enemy_drop_5_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_key_5_d",
+     "count": 1
+    }
+   ],
+   "oroberyl": 60,
+   "tech": {
+    "en": "Armor Gilding",
+    "zh-TW": "裝甲鍍層",
+    "zh-CN": "装甲镀层",
+    "ja": "防具加工",
+    "ko": "장갑 코팅"
+   },
+   "params": {
+    "ratio": 0.3
+   },
+   "buff": "buff_dung_maxhp_01"
+  },
+  {
+   "id": "db01m8d4",
+   "name": {
+    "en": "Combat R&D: Charge Burst",
+    "zh-TW": "作戰研發·蓄能爆發",
+    "zh-CN": "作战研发·蓄能爆发",
+    "ja": "作戦研究・エネルギー爆発",
+    "ko": "작전 연구 개발 · 에너지 충전 폭발"
+   },
+   "difficulty": 4,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_collection_4_5_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_enemy_drop_7_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_key_7_d",
+     "count": 1
+    }
+   ],
+   "oroberyl": 60,
+   "tech": {
+    "en": "Charge Burst",
+    "zh-TW": "蓄能爆發",
+    "zh-CN": "蓄能爆发",
+    "ja": "エネルギー爆発",
+    "ko": "에너지 충전 폭발"
+   },
+   "params": {
+    "ratio": 2.0
+   },
+   "buff": "buff_dung_normalskill_damage_weekly"
+  },
+  {
+   "id": "db01m8d5",
+   "name": {
+    "en": "Combat R&D: Energy Capture",
+    "zh-TW": "作戰研發·能量捕獲",
+    "zh-CN": "作战研发·能量捕获",
+    "ja": "作戦研究・エネルギー捕獲",
+    "ko": "작전 연구 개발 · 에너지 수집"
+   },
+   "difficulty": 5,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 5000
+    },
+    {
+     "id": "item_weekraid_collection_5_5_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_enemy_drop_9_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_key_8_d",
+     "count": 1
+    }
+   ],
+   "oroberyl": 60,
+   "tech": {
+    "en": "Energy Capture",
+    "zh-TW": "能量捕獲",
+    "zh-CN": "能量捕获",
+    "ja": "エネルギー捕獲",
+    "ko": "에너지 수집"
+   },
+   "params": {
+    "sp": 0.2
+   },
+   "buff": "buff_dung_ultsp_add_weekly"
+  },
+  {
+   "id": "db01m8d6",
+   "name": {
+    "en": "Combat R&D: Stress Feedback",
+    "zh-TW": "作戰研發·應力回饋",
+    "zh-CN": "作战研发·应力回馈",
+    "ja": "作戦研究・反動強化",
+    "ko": "작전 연구 개발 · 응력 반작용"
+   },
+   "difficulty": 6,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 8000
+    },
+    {
+     "id": "item_weekraid_collection_6_5_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_enemy_drop_11_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_key_9_d",
+     "count": 1
+    }
+   ],
+   "oroberyl": 60,
+   "tech": {
+    "en": "Stress Feedback",
+    "zh-TW": "應力回饋",
+    "zh-CN": "应力回馈",
+    "ja": "反動強化",
+    "ko": "응력 반작용"
+   },
+   "params": {
+    "ratio": 0.5
+   },
+   "buff": "buff_dung_atb_recoverspeed_weekly"
+  }
+ ],
+ "focus": [
+  {
+   "id": "db01m9d1",
+   "name": {
+    "en": "Manifest Containment α:·Zone 1",
+    "zh-TW": "具象物封存α·區域1",
+    "zh-CN": "具象物封存α·区域1",
+    "ja": "物品保管α・エリア1",
+    "ko": "구상물 보관 α · 구역 1"
+   },
+   "difficulty": 1,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_1_1_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_1_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_1_5_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d2",
+   "name": {
+    "en": "Manifest Containment β: Zone 1",
+    "zh-TW": "具象物封存β·區域1",
+    "zh-CN": "具象物封存β·区域1",
+    "ja": "物品保管β・エリア1",
+    "ko": "구상물 보관 β · 구역 1"
+   },
+   "difficulty": 1,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_1_7_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_1_9_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_1_11_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d3",
+   "name": {
+    "en": "Manifest Containment: Zone 2",
+    "zh-TW": "具象物封存·區域2",
+    "zh-CN": "具象物封存·区域2",
+    "ja": "物品保管・エリア2",
+    "ko": "구상물 보관 · 구역 2"
+   },
+   "difficulty": 2,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_2_1_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_2_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_2_5_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d4",
+   "name": {
+    "en": "Manifest Containment: Zone 3",
+    "zh-TW": "具象物封存·區域3",
+    "zh-CN": "具象物封存·区域3",
+    "ja": "物品保管・エリア3",
+    "ko": "구상물 보관 · 구역 3"
+   },
+   "difficulty": 3,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_3_1_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_3_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_3_5_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d5",
+   "name": {
+    "en": "Manifest Containment: Zone 4",
+    "zh-TW": "具象物封存·區域4",
+    "zh-CN": "具象物封存·区域4",
+    "ja": "物品保管・エリア4",
+    "ko": "구상물 보관 · 구역 4"
+   },
+   "difficulty": 4,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_4_1_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_4_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_4_5_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d6",
+   "name": {
+    "en": "Manifest Containment: Zone 5",
+    "zh-TW": "具象物封存·區域5",
+    "zh-CN": "具象物封存·区域5",
+    "ja": "物品保管・エリア5",
+    "ko": "구상물 보관 · 구역 5"
+   },
+   "difficulty": 5,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_5_1_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_5_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_5_5_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d7",
+   "name": {
+    "en": "Manifest Containment: Zone 6",
+    "zh-TW": "具象物封存·區域6",
+    "zh-CN": "具象物封存·区域6",
+    "ja": "物品保管・エリア6",
+    "ko": "구상물 보관 · 구역 6"
+   },
+   "difficulty": 6,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_6_1_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_6_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_6_5_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d8",
+   "name": {
+    "en": "Classified Containment: Zone 1",
+    "zh-TW": "密檔封存·區域1",
+    "zh-CN": "密档封存·区域1",
+    "ja": "機密保管・エリア1",
+    "ko": "기밀 파일 보관 · 구역 1"
+   },
+   "difficulty": 1,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_1_1_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_1_7_d",
+     "count": 8
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d9",
+   "name": {
+    "en": "Classified Containment: Zones 2&3",
+    "zh-TW": "密檔封存·區域2&3",
+    "zh-CN": "密档封存·区域2＆3",
+    "ja": "機密保管・エリア2&3",
+    "ko": "기밀 파일 보관 · 구역 2&3"
+   },
+   "difficulty": 3,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_2_1_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_3_1_d",
+     "count": 8
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d10",
+   "name": {
+    "en": "Classified Containment: Zones 4&5",
+    "zh-TW": "密檔封存·區域4&5",
+    "zh-CN": "密档封存·区域4＆5",
+    "ja": "機密保管・エリア4&5",
+    "ko": "기밀 파일 보관 · 구역 4&5"
+   },
+   "difficulty": 5,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_4_1_d",
+     "count": 8
+    },
+    {
+     "id": "item_weekraid_collection_5_1_d",
+     "count": 8
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d11",
+   "name": {
+    "en": "Statuette Containment: Zone 1",
+    "zh-TW": "雕像封存·區域1",
+    "zh-CN": "雕像封存·区域1",
+    "ja": "金像保管・エリア1",
+    "ko": "조각상 보관 · 구역 1"
+   },
+   "difficulty": 1,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_1_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_1_9_d",
+     "count": 6
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d12",
+   "name": {
+    "en": "Statuette Containment: Zones 2&3",
+    "zh-TW": "雕像封存·區域2&3",
+    "zh-CN": "雕像封存·区域2＆3",
+    "ja": "金像保管・エリア2&3",
+    "ko": "조각상 보관 · 구역 2&3"
+   },
+   "difficulty": 3,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_2_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_3_3_d",
+     "count": 6
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d13",
+   "name": {
+    "en": "Statuette Containment: Zones 4&5",
+    "zh-TW": "雕像封存·區域4&5",
+    "zh-CN": "雕像封存·区域4＆5",
+    "ja": "金像保管・エリア4&5",
+    "ko": "조각상 보관 · 구역 4&5"
+   },
+   "difficulty": 5,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_4_3_d",
+     "count": 6
+    },
+    {
+     "id": "item_weekraid_collection_5_3_d",
+     "count": 6
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d14",
+   "name": {
+    "en": "Specimen Containment: Zone 1",
+    "zh-TW": "罐裝物封存·區域1",
+    "zh-CN": "罐装物封存·区域1",
+    "ja": "密封保管・エリア1",
+    "ko": "액침 표본 보관 · 구역 1"
+   },
+   "difficulty": 1,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_1_5_d",
+     "count": 5
+    },
+    {
+     "id": "item_weekraid_collection_1_11_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d15",
+   "name": {
+    "en": "Specimen Containment: Zones 2&3",
+    "zh-TW": "罐裝物封存·區域2&3",
+    "zh-CN": "罐装物封存·区域2＆3",
+    "ja": "密封保管・エリア2&3",
+    "ko": "액침 표본 보관 · 구역 2&3"
+   },
+   "difficulty": 3,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_2_5_d",
+     "count": 5
+    },
+    {
+     "id": "item_weekraid_collection_3_5_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d16",
+   "name": {
+    "en": "Specimen Containment: Zones 4&5",
+    "zh-TW": "罐裝物封存·區域4&5",
+    "zh-CN": "罐装物封存·区域4＆5",
+    "ja": "密封保管・エリア4&5",
+    "ko": "액침 표본 보관 · 구역 4&5"
+   },
+   "difficulty": 5,
+   "submit": [
+    {
+     "id": "item_weekraid_collection_4_5_d",
+     "count": 5
+    },
+    {
+     "id": "item_weekraid_collection_5_5_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d17",
+   "name": {
+    "en": "Thorough Hunt: Zone 1",
+    "zh-TW": "全面狩獵·區域1",
+    "zh-CN": "全面狩猎·区域1",
+    "ja": "全力討伐・エリア1",
+    "ko": "종합 사냥 · 구역 1"
+   },
+   "difficulty": 1,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_enemy_drop_1_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d18",
+   "name": {
+    "en": "Thorough Hunt: Zone 2",
+    "zh-TW": "全面狩獵·區域2",
+    "zh-CN": "全面狩猎·区域2",
+    "ja": "全力討伐・エリア2",
+    "ko": "종합 사냥 · 구역 2"
+   },
+   "difficulty": 2,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_enemy_drop_3_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d19",
+   "name": {
+    "en": "Thorough Hunt: Zone 3",
+    "zh-TW": "全面狩獵·區域3",
+    "zh-CN": "全面狩猎·区域3",
+    "ja": "全力討伐・エリア3",
+    "ko": "종합 사냥 · 구역 3"
+   },
+   "difficulty": 3,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_enemy_drop_5_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d20",
+   "name": {
+    "en": "Thorough Hunt: Zone 4",
+    "zh-TW": "全面狩獵·區域4",
+    "zh-CN": "全面狩猎·区域4",
+    "ja": "全力討伐・エリア4",
+    "ko": "종합 사냥 · 구역 4"
+   },
+   "difficulty": 4,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_enemy_drop_7_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d21",
+   "name": {
+    "en": "Thorough Hunt: Zone 5",
+    "zh-TW": "全面狩獵·區域5",
+    "zh-CN": "全面狩猎·区域5",
+    "ja": "全力討伐・エリア5",
+    "ko": "종합 사냥 · 구역 5"
+   },
+   "difficulty": 5,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_enemy_drop_9_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d22",
+   "name": {
+    "en": "Thorough Hunt: Zone 6",
+    "zh-TW": "全面狩獵·區域6",
+    "zh-CN": "全面狩猎·区域6",
+    "ja": "全力討伐・エリア6",
+    "ko": "종합 사냥 · 구역 6"
+   },
+   "difficulty": 6,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_enemy_drop_11_d",
+     "count": 5
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d23",
+   "name": {
+    "en": "Elite Hunt: Zone 1",
+    "zh-TW": "精銳狩獵·區域1",
+    "zh-CN": "精锐狩猎·区域1",
+    "ja": "精鋭討伐・エリア1",
+    "ko": "정예 사냥 · 구역 1"
+   },
+   "difficulty": 1,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_key_3_d",
+     "count": 1
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d24",
+   "name": {
+    "en": "Elite Hunt: Zone 2",
+    "zh-TW": "精銳狩獵·區域2",
+    "zh-CN": "精锐狩猎·区域2",
+    "ja": "精鋭討伐・エリア2",
+    "ko": "정예 사냥 · 구역 2"
+   },
+   "difficulty": 2,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_key_4_d",
+     "count": 1
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d25",
+   "name": {
+    "en": "Elite Hunt: Zone 3α",
+    "zh-TW": "精銳狩獵·區域3α",
+    "zh-CN": "精锐狩猎·区域3α",
+    "ja": "精鋭討伐・エリア3α",
+    "ko": "정예 사냥 · 구역 3α"
+   },
+   "difficulty": 3,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_key_5_d",
+     "count": 1
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d26",
+   "name": {
+    "en": "Elite Hunt: Zone 3β",
+    "zh-TW": "精銳狩獵·區域3β",
+    "zh-CN": "精锐狩猎·区域3β",
+    "ja": "精鋭討伐・エリア3β",
+    "ko": "정예 사냥 · 구역 3β"
+   },
+   "difficulty": 3,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_key_6_d",
+     "count": 1
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d27",
+   "name": {
+    "en": "Elite Hunt: Zone 4",
+    "zh-TW": "精銳狩獵·區域4",
+    "zh-CN": "精锐狩猎·区域4",
+    "ja": "精鋭討伐・エリア4",
+    "ko": "정예 사냥 · 구역 4"
+   },
+   "difficulty": 4,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_key_7_d",
+     "count": 1
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d28",
+   "name": {
+    "en": "Elite Hunt: Zone 5",
+    "zh-TW": "精銳狩獵·區域5",
+    "zh-CN": "精锐狩猎·区域5",
+    "ja": "精鋭討伐・エリア5",
+    "ko": "정예 사냥 · 구역 5"
+   },
+   "difficulty": 5,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_key_8_d",
+     "count": 1
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d29",
+   "name": {
+    "en": "Elite Hunt: Zone 6",
+    "zh-TW": "精銳狩獵·區域6",
+    "zh-CN": "精锐狩猎·区域6",
+    "ja": "精鋭討伐・エリア6",
+    "ko": "정예 사냥 · 구역 6"
+   },
+   "difficulty": 6,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 3000
+    },
+    {
+     "id": "item_weekraid_key_9_d",
+     "count": 1
+    }
+   ],
+   "metrics": 20000
+  },
+  {
+   "id": "db01m9d30",
+   "name": {
+    "en": "Aurylene Crystal Recovery",
+    "zh-TW": "醚質晶塊回收",
+    "zh-CN": "醚质晶块回收",
+    "ja": "オーリレン結晶回収",
+    "ko": "오리렌 결정 조각 회수"
+   },
+   "difficulty": 1,
+   "submit": [
+    {
+     "id": "item_weekraid_gold",
+     "count": 6000
+    }
+   ],
+   "metrics": 20000
+  }
+ ],
+ "refresh": [
+  0,
+  500,
+  1000,
+  2000,
+  3000,
+  4000,
+  5000,
+  5000,
+  5000
+ ],
+ "key": [
+  {
+   "id": "db01m2d1",
+   "rewards": [
+    {
+     "id": "item_adventureexp",
+     "count": 300
+    },
+    {
+     "id": "item_diamond",
+     "count": 150
+    },
+    {
+     "id": "item_expcard_stage1_mid",
+     "count": 14
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "id": "db01m2d2",
+   "rewards": [
+    {
+     "id": "item_adventureexp",
+     "count": 300
+    },
+    {
+     "id": "item_diamond",
+     "count": 150
+    },
+    {
+     "id": "item_expcard_stage1_mid",
+     "count": 14
+    },
+    {
+     "id": "item_gold",
+     "count": 10450
+    }
+   ]
+  },
+  {
+   "id": "db01m2d3",
+   "rewards": [
+    {
+     "id": "item_adventureexp",
+     "count": 300
+    },
+    {
+     "id": "item_diamond",
+     "count": 150
+    },
+    {
+     "id": "item_expcard_stage1_mid",
+     "count": 16
+    },
+    {
+     "id": "item_gold",
+     "count": 11150
+    }
+   ]
+  },
+  {
+   "id": "db01m2d4",
+   "rewards": [
+    {
+     "id": "item_adventureexp",
+     "count": 300
+    },
+    {
+     "id": "item_diamond",
+     "count": 150
+    },
+    {
+     "id": "item_expcard_stage2_low",
+     "count": 9
+    },
+    {
+     "id": "item_gold",
+     "count": 16000
+    }
+   ]
+  },
+  {
+   "id": "db01m2d5",
+   "rewards": [
+    {
+     "id": "item_adventureexp",
+     "count": 300
+    },
+    {
+     "id": "item_diamond",
+     "count": 150
+    },
+    {
+     "id": "item_expcard_stage2_low",
+     "count": 9
+    },
+    {
+     "id": "item_gold",
+     "count": 16000
+    }
+   ]
+  },
+  {
+   "id": "db01m2d6",
+   "rewards": [
+    {
+     "id": "item_adventureexp",
+     "count": 300
+    },
+    {
+     "id": "item_diamond",
+     "count": 150
+    },
+    {
+     "id": "item_expcard_stage2_low",
+     "count": 9
+    },
+    {
+     "id": "item_gold",
+     "count": 16000
+    }
+   ]
+  }
+ ],
+ "milestones": [
+  {
+   "metrics": 50,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_expcard_stage1_high",
+     "count": 10
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 300,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_weapon_expcard_high",
+     "count": 10
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 1200,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_char_skill_level_1_6",
+     "count": 50
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 2500,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_char_break_stage_1_2",
+     "count": 25
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 5000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_weapon_break_low",
+     "count": 30
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 10000,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_expcard_stage2_high",
+     "count": 6
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 20000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_weapon_expcard_high",
+     "count": 15
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 30000,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_char_skill_level_7_12",
+     "count": 15
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 40000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_char_break_stage_3_4",
+     "count": 12
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 50000,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_weapon_break_high",
+     "count": 12
+    },
+    {
+     "id": "item_gold",
+     "count": 10000
+    }
+   ]
+  },
+  {
+   "metrics": 60000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_expcard_stage2_high",
+     "count": 8
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "metrics": 70000,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_weapon_expcard_high",
+     "count": 20
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "metrics": 80000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_char_skill_level_7_12",
+     "count": 20
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "metrics": 90000,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_char_break_stage_3_4",
+     "count": 16
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "metrics": 100000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_weapon_break_high",
+     "count": 16
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "metrics": 120000,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_expcard_stage2_high",
+     "count": 6
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "metrics": 140000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_char_skill_level_7_12",
+     "count": 20
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "metrics": 160000,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_char_break_stage_3_4",
+     "count": 16
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "metrics": 180000,
+   "rewards": [
+    {
+     "id": "item_diamond",
+     "count": 400
+    },
+    {
+     "id": "item_weapon_break_high",
+     "count": 16
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  },
+  {
+   "metrics": 200000,
+   "rewards": [
+    {
+     "id": "item_ticketgacha_standard_single",
+     "count": 2
+    },
+    {
+     "id": "item_expcard_stage2_high",
+     "count": 6
+    },
+    {
+     "id": "item_gold",
+     "count": 15000
+    }
+   ]
+  }
+ ],
+ "terms": {
+  "Etchspace Salvage": {
+   "en": "Etchspace Salvage",
+   "zh-TW": "蝕像尋遺",
+   "zh-CN": "蚀像寻遗",
+   "ja": "蝕像探索",
+   "ko": "침식된 유산을 찾아서"
+  },
+  "Valley's Aberrants": {
+   "en": "Valley's Aberrants",
+   "zh-TW": "谷地像差",
+   "zh-CN": "谷地像差",
+   "ja": "谷地の歪",
+   "ko": "협곡 수차"
+  },
+  "Derangement": {
+   "en": "Derangement",
+   "zh-TW": "紊亂值",
+   "zh-CN": "紊乱值",
+   "ja": "撹乱値",
+   "ko": "혼란치"
+  },
+  "Derangement Limit": {
+   "en": "Derangement Limit",
+   "zh-TW": "紊亂值上限",
+   "zh-CN": "紊乱值上限",
+   "ja": "撹乱値上限",
+   "ko": "혼란치 최대치"
+  },
+  "Operation Metrics": {
+   "en": "Operation Metrics",
+   "zh-TW": "行動刻度",
+   "zh-CN": "行动刻度",
+   "ja": "行動進捗",
+   "ko": "작전 진도"
+  },
+  "Focus Commission": {
+   "en": "Focus Commission",
+   "zh-TW": "定向委託",
+   "zh-CN": "定向委托",
+   "ja": "指定依頼",
+   "ko": "지정 의뢰"
+  },
+  "Research Commission": {
+   "en": "Research Commission",
+   "zh-TW": "研發委託",
+   "zh-CN": "研发委托",
+   "ja": "研究依頼",
+   "ko": "연구 개발 의뢰"
+  },
+  "Key Commission": {
+   "en": "Key Commission",
+   "zh-TW": "重要委託",
+   "zh-CN": "重要委托",
+   "ja": "重要依頼",
+   "ko": "중요 의뢰"
+  },
+  "Isolation Container": {
+   "en": "Isolation Container",
+   "zh-TW": "隔絕封裝器",
+   "zh-CN": "隔绝封装器",
+   "ja": "隔離密封器",
+   "ko": "오염 차단 보관함"
+  },
+  "Aurylene Crystal": {
+   "en": "Aurylene Crystal",
+   "zh-TW": "醚質晶塊",
+   "zh-CN": "醚质晶块",
+   "ja": "オーリレン結晶",
+   "ko": "오리렌 결정 조각"
+  },
+  "Valuables Stash": {
+   "en": "Valuables Stash",
+   "zh-TW": "貴重品庫",
+   "zh-CN": "贵重品库",
+   "ja": "貴重品倉庫",
+   "ko": "귀중품 창고"
+  },
+  "Precipitation Nodule": {
+   "en": "Precipitation Nodule",
+   "zh-TW": "沉積結核",
+   "zh-CN": "沉积结核",
+   "ja": "沈殿晶核",
+   "ko": "침적 결핵"
+  },
+  "Precipitation Manifest": {
+   "en": "Precipitation Manifest",
+   "zh-TW": "沉積具象物",
+   "zh-CN": "沉积具象物",
+   "ja": "沈殿物品",
+   "ko": "침적 구상물"
+  },
+  "Precipitation Crystal": {
+   "en": "Precipitation Crystal",
+   "zh-TW": "沉積晶石",
+   "zh-CN": "沉积晶石",
+   "ja": "沈殿晶石",
+   "ko": "침적 크리스털"
+  },
+  "Exploration Support Tech": {
+   "en": "Exploration Support Tech",
+   "zh-TW": "輔助探測技術",
+   "zh-CN": "辅助探测技术",
+   "ja": "探索補助技術",
+   "ko": "보조 탐측 기술"
+  },
+  "Industrial Explosive": {
+   "en": "Industrial Explosive",
+   "zh-TW": "工業爆炸物",
+   "zh-CN": "工业爆炸物",
+   "ja": "工業爆弾",
+   "ko": "공업 폭발물"
+  },
+  "Sanity": {
+   "en": "Sanity",
+   "zh-TW": "理智",
+   "zh-CN": "理智",
+   "ja": "理性",
+   "ko": "이성"
+  },
+  "Authority Level": {
+   "en": "Authority Level",
+   "zh-TW": "權限等階",
+   "zh-CN": "权限等阶",
+   "ja": "行動レベル",
+   "ko": "권한 등급"
+  },
+  "The Mission Continues": {
+   "en": "The Mission Continues",
+   "zh-TW": "再度啟程",
+   "zh-CN": "再度启程",
+   "ja": "任務継続",
+   "ko": "다시 출발"
+  },
+  "Aberrant Exploration": [
+   {
+    "en": "Aberrant Exploration I",
+    "zh-TW": "像差探索計劃I",
+    "zh-CN": "像差探索计划I",
+    "ja": "歪探索計画I",
+    "ko": "수차 탐색 계획 I"
+   },
+   {
+    "en": "Aberrant Exploration II",
+    "zh-TW": "像差探索計劃II",
+    "zh-CN": "像差探索计划II",
+    "ja": "歪探索計画II",
+    "ko": "수차 탐색 계획 II"
+   },
+   {
+    "en": "Aberrant Exploration III",
+    "zh-TW": "像差探索計劃III",
+    "zh-CN": "像差探索计划III",
+    "ja": "歪探索計画III",
+    "ko": "수차 탐색 계획 III"
+   },
+   {
+    "en": "Aberrant Exploration IV",
+    "zh-TW": "像差探索計劃IV",
+    "zh-CN": "像差探索计划IV",
+    "ja": "歪探索計画IV",
+    "ko": "수차 탐색 계획 IV"
+   },
+   {
+    "en": "Aberrant Exploration V",
+    "zh-TW": "像差探索計劃V",
+    "zh-CN": "像差探索计划V",
+    "ja": "歪探索計画V",
+    "ko": "수차 탐색 계획 V"
+   },
+   {
+    "en": "Aberrant Exploration VI",
+    "zh-TW": "像差探索計劃VI",
+    "zh-CN": "像差探索计划VI",
+    "ja": "歪探索計画VI",
+    "ko": "수차 탐색 계획 VI"
+   }
+  ]
+ },
+ "wikigg": {
+  "rate": {
+   "1": 1,
+   "2": 3,
+   "3": 5,
+   "4": 7,
+   "5": 10,
+   "6": 20
+  },
+  "unlockLevel": 22,
+  "keyLevel": {
+   "1": 22,
+   "4": 40,
+   "5": 45
+  },
+  "differ": {
+   "key": {
+    "2": {
+     "item_gold": 10400
+    },
+    "3": {
+     "item_gold": 11100
+    }
+   },
+   "research": {
+    "db01m8d2": {
+     "item_weekraid_enemy_drop_3_d": 10
+    }
+   }
+  }
+ },
+ "items": {
+  "item_adventureexp": {
+   "en": "Operational EXP",
+   "zh-TW": "行動資歷",
+   "zh-CN": "行动资历",
+   "ja": "行動遍歴",
+   "ko": "작전 경력"
+  },
+  "item_char_break_stage_1_2": {
+   "en": "Protodisk",
+   "zh-TW": "協議圓盤",
+   "zh-CN": "协议圆盘",
+   "ja": "協約ディスク",
+   "ko": "프로토콜 디스크"
+  },
+  "item_char_break_stage_3_4": {
+   "en": "Protoset",
+   "zh-TW": "協議圓盤組",
+   "zh-CN": "协议圆盘组",
+   "ja": "協約ディスクセット",
+   "ko": "프로토콜 디스크 세트"
+  },
+  "item_char_skill_level_1_6": {
+   "en": "Protoprism",
+   "zh-TW": "協議稜柱",
+   "zh-CN": "协议棱柱",
+   "ja": "協約角柱",
+   "ko": "프로토콜 프리즘"
+  },
+  "item_char_skill_level_7_12": {
+   "en": "Protohedron",
+   "zh-TW": "協議稜柱組",
+   "zh-CN": "协议棱柱组",
+   "ja": "協約角柱セット",
+   "ko": "프로토콜 프리즘 세트"
+  },
+  "item_diamond": {
+   "en": "Oroberyl",
+   "zh-TW": "嵌晶玉",
+   "zh-CN": "嵌晶玉",
+   "ja": "赤晶玉",
+   "ko": "오로베릴"
+  },
+  "item_expcard_stage1_high": {
+   "en": "Advanced Combat Record",
+   "zh-TW": "高級作戰紀錄",
+   "zh-CN": "高级作战记录",
+   "ja": "上級作戦記録",
+   "ko": "고급 작전 기록"
+  },
+  "item_expcard_stage1_mid": {
+   "en": "Intermediate Combat Record",
+   "zh-TW": "中級作戰紀錄",
+   "zh-CN": "中级作战记录",
+   "ja": "中級作戦記録",
+   "ko": "중급 작전 기록"
+  },
+  "item_expcard_stage2_high": {
+   "en": "Advanced Cognitive Carrier",
+   "zh-TW": "高級認知載體",
+   "zh-CN": "高级认知载体",
+   "ja": "上級認識媒体",
+   "ko": "고급 인지 매개체"
+  },
+  "item_expcard_stage2_low": {
+   "en": "Elementary Cognitive Carrier",
+   "zh-TW": "初級認知載體",
+   "zh-CN": "初级认知载体",
+   "ja": "初級認識媒体",
+   "ko": "초급 인지 매개체"
+  },
+  "item_gold": {
+   "en": "T-Creds",
+   "zh-TW": "折金票",
+   "zh-CN": "折金票",
+   "ja": "折金券",
+   "ko": "탈로시안 화폐"
+  },
+  "item_ticketgacha_standard_single": {
+   "en": "Basic HH Permit",
+   "zh-TW": "基礎尋訪憑證",
+   "zh-CN": "基础寻访凭证",
+   "ja": "通常スカウト券",
+   "ko": "기초 헤드헌팅 허가증"
+  },
+  "item_weapon_break_high": {
+   "en": "Heavy Cast Die",
+   "zh-TW": "重型強固模具",
+   "zh-CN": "重型强固模具",
+   "ja": "重硬質金型",
+   "ko": "중형 모형 틀"
+  },
+  "item_weapon_break_low": {
+   "en": "Cast Die",
+   "zh-TW": "強固模具",
+   "zh-CN": "强固模具",
+   "ja": "硬質金型",
+   "ko": "모형 틀"
+  },
+  "item_weapon_expcard_high": {
+   "en": "Arms INSP Set",
+   "zh-TW": "武器檢查套組",
+   "zh-CN": "武器检查套组",
+   "ja": "武器検査ボックス",
+   "ko": "무기 점검 세트"
+  },
+  "item_weekraid_collection_1_1": {
+   "en": "Classified: Aggelos Rotreed",
+   "zh-TW": "天使腐草的密檔",
+   "zh-CN": "天使腐草的密档",
+   "ja": "アンゲロス腐草の機密資料",
+   "ko": "기밀 파일: 아겔로스 썩은 풀"
+  },
+  "item_weekraid_collection_1_11": {
+   "en": "Specimen: Blighted Armorscale",
+   "zh-TW": "罐裝侵蝕甲片",
+   "zh-CN": "罐装侵蚀甲片",
+   "ja": "密封侵蝕防護板",
+   "ko": "액침 표본: 침식 갑판"
+  },
+  "item_weekraid_collection_1_11_d": {
+   "en": "Specimen: Blighted Armorscale",
+   "zh-TW": "罐裝侵蝕甲片",
+   "zh-CN": "罐装侵蚀甲片",
+   "ja": "密封侵蝕防護板",
+   "ko": "액침 표본: 침식 갑판"
+  },
+  "item_weekraid_collection_1_1_d": {
+   "en": "Classified: Aggelos Rotreed",
+   "zh-TW": "天使腐草的密檔",
+   "zh-CN": "天使腐草的密档",
+   "ja": "アンゲロス腐草の機密資料",
+   "ko": "기밀 파일: 아겔로스 썩은 풀"
+  },
+  "item_weekraid_collection_1_3": {
+   "en": "Gold Statuette: Bigfowl",
+   "zh-TW": "巨大胖鳥金雕像",
+   "zh-CN": "巨大胖鸟金雕像",
+   "ja": "丸々とした毛玉の黄金像",
+   "ko": "황금 조각상: 거대한 뚱뚱새"
+  },
+  "item_weekraid_collection_1_3_d": {
+   "en": "Gold Statuette: Bigfowl",
+   "zh-TW": "巨大胖鳥金雕像",
+   "zh-CN": "巨大胖鸟金雕像",
+   "ja": "丸々とした毛玉の黄金像",
+   "ko": "황금 조각상: 거대한 뚱뚱새"
+  },
+  "item_weekraid_collection_1_5": {
+   "en": "Specimen: Bread",
+   "zh-TW": "罐裝麵包",
+   "zh-CN": "罐装面包",
+   "ja": "密封パン",
+   "ko": "액침 표본: 빵"
+  },
+  "item_weekraid_collection_1_5_d": {
+   "en": "Specimen: Bread",
+   "zh-TW": "罐裝麵包",
+   "zh-CN": "罐装面包",
+   "ja": "密封パン",
+   "ko": "액침 표본: 빵"
+  },
+  "item_weekraid_collection_1_7": {
+   "en": "Classified: Meat-Packing Plant",
+   "zh-TW": "肉品工廠的密檔",
+   "zh-CN": "肉联厂的密档",
+   "ja": "精肉工場の機密資料",
+   "ko": "기밀 파일: 육류 가공 공장"
+  },
+  "item_weekraid_collection_1_7_d": {
+   "en": "Classified: Meat-Packing Plant",
+   "zh-TW": "肉品工廠的密檔",
+   "zh-CN": "肉联厂的密档",
+   "ja": "精肉工場の機密資料",
+   "ko": "기밀 파일: 육류 가공 공장"
+  },
+  "item_weekraid_collection_1_9": {
+   "en": "Gold Statuette: Tata",
+   "zh-TW": "塔塔金雕像",
+   "zh-CN": "塔塔金雕像",
+   "ja": "タタの黄金像",
+   "ko": "황금 조각상: 타타"
+  },
+  "item_weekraid_collection_1_9_d": {
+   "en": "Gold Statuette: Tata",
+   "zh-TW": "塔塔金雕像",
+   "zh-CN": "塔塔金雕像",
+   "ja": "タタの黄金像",
+   "ko": "황금 조각상: 타타"
+  },
+  "item_weekraid_collection_2_1": {
+   "en": "Classified: Aburrey",
+   "zh-TW": "阿伯莉的密檔",
+   "zh-CN": "阿伯莉的密档",
+   "ja": "アブリーの機密資料",
+   "ko": "기밀 파일: 아부레이"
+  },
+  "item_weekraid_collection_2_1_d": {
+   "en": "Classified: Aburrey",
+   "zh-TW": "阿伯莉的密檔",
+   "zh-CN": "阿伯莉的密档",
+   "ja": "アブリーの機密資料",
+   "ko": "기밀 파일: 아부레이"
+  },
+  "item_weekraid_collection_2_3": {
+   "en": "Gold Statuette: Chen Qianyu",
+   "zh-TW": "陳千語金雕像",
+   "zh-CN": "陈千语金雕像",
+   "ja": "チェンの黄金像",
+   "ko": "황금 조각상: 진천우"
+  },
+  "item_weekraid_collection_2_3_d": {
+   "en": "Gold Statuette: Chen Qianyu",
+   "zh-TW": "陳千語金雕像",
+   "zh-CN": "陈千语金雕像",
+   "ja": "チェンの黄金像",
+   "ko": "황금 조각상: 진천우"
+  },
+  "item_weekraid_collection_2_5": {
+   "en": "Specimen: Originium Branch",
+   "zh-TW": "罐裝源石樹枝",
+   "zh-CN": "罐装源石树枝",
+   "ja": "密封源石の枝",
+   "ko": "액침 표본: 오리지늄 나뭇가지"
+  },
+  "item_weekraid_collection_2_5_d": {
+   "en": "Specimen: Originium Branch",
+   "zh-TW": "罐裝源石樹枝",
+   "zh-CN": "罐装源石树枝",
+   "ja": "密封源石の枝",
+   "ko": "액침 표본: 오리지늄 나뭇가지"
+  },
+  "item_weekraid_collection_3_1": {
+   "en": "Classified: The Pack",
+   "zh-TW": "狼群的密檔",
+   "zh-CN": "狼群的密档",
+   "ja": "狼群の機密資料",
+   "ko": "기밀 파일: 울프팀"
+  },
+  "item_weekraid_collection_3_1_d": {
+   "en": "Classified: The Pack",
+   "zh-TW": "狼群的密檔",
+   "zh-CN": "狼群的密档",
+   "ja": "狼群の機密資料",
+   "ko": "기밀 파일: 울프팀"
+  },
+  "item_weekraid_collection_3_3": {
+   "en": "Gold Statuette: Wulfgard",
+   "zh-TW": "狼衛金雕像",
+   "zh-CN": "狼卫金雕像",
+   "ja": "ウルフガードの黄金像",
+   "ko": "황금 조각상: 울프가드"
+  },
+  "item_weekraid_collection_3_3_d": {
+   "en": "Gold Statuette: Wulfgard",
+   "zh-TW": "狼衛金雕像",
+   "zh-CN": "狼卫金雕像",
+   "ja": "ウルフガードの黄金像",
+   "ko": "황금 조각상: 울프가드"
+  },
+  "item_weekraid_collection_3_5": {
+   "en": "Specimen: DELTA Aggelos",
+   "zh-TW": "罐裝DELTA天使",
+   "zh-CN": "罐装DELTA天使",
+   "ja": "密封DELTA型アンゲロス",
+   "ko": "액침 표본: 델타 아겔로스"
+  },
+  "item_weekraid_collection_3_5_d": {
+   "en": "Specimen: DELTA Aggelos",
+   "zh-TW": "罐裝DELTA天使",
+   "zh-CN": "罐装DELTA天使",
+   "ja": "密封DELTA型アンゲロス",
+   "ko": "액침 표본: 델타 아겔로스"
+  },
+  "item_weekraid_collection_4_1": {
+   "en": "Classified: Giant Weaponry",
+   "zh-TW": "巨型武器的密檔",
+   "zh-CN": "巨型武器的密档",
+   "ja": "巨大兵器の機密資料",
+   "ko": "기밀 파일: 거대 무기"
+  },
+  "item_weekraid_collection_4_1_d": {
+   "en": "Classified: Giant Weaponry",
+   "zh-TW": "巨型武器的密檔",
+   "zh-CN": "巨型武器的密档",
+   "ja": "巨大兵器の機密資料",
+   "ko": "기밀 파일: 거대 무기"
+  },
+  "item_weekraid_collection_4_3": {
+   "en": "Gold Statuette: Yvonne",
+   "zh-TW": "伊馮金雕像",
+   "zh-CN": "伊冯金雕像",
+   "ja": "イヴォンヌの黄金像",
+   "ko": "황금 조각상: 이본"
+  },
+  "item_weekraid_collection_4_3_d": {
+   "en": "Gold Statuette: Yvonne",
+   "zh-TW": "伊馮金雕像",
+   "zh-CN": "伊冯金雕像",
+   "ja": "イヴォンヌの黄金像",
+   "ko": "황금 조각상: 이본"
+  },
+  "item_weekraid_collection_4_5": {
+   "en": "Specimen: Tube Professor",
+   "zh-TW": "罐裝充氣教授",
+   "zh-CN": "罐装充气教授",
+   "ja": "密封バルーン教授",
+   "ko": "액침 표본: 풍선 교수"
+  },
+  "item_weekraid_collection_4_5_d": {
+   "en": "Specimen: Tube Professor",
+   "zh-TW": "罐裝充氣教授",
+   "zh-CN": "罐装充气教授",
+   "ja": "密封バルーン教授",
+   "ko": "액침 표본: 풍선 교수"
+  },
+  "item_weekraid_collection_5_1": {
+   "en": "Classified: Security Bureau Staff",
+   "zh-TW": "安全局成員的密檔",
+   "zh-CN": "安全局成员的密档",
+   "ja": "保安局員の機密資料",
+   "ko": "기밀 파일: 안전국 직원"
+  },
+  "item_weekraid_collection_5_1_d": {
+   "en": "Classified: Security Bureau Staff",
+   "zh-TW": "安全局成員的密檔",
+   "zh-CN": "安全局成员的密档",
+   "ja": "保安局員の機密資料",
+   "ko": "기밀 파일: 안전국 직원"
+  },
+  "item_weekraid_collection_5_3": {
+   "en": "Gold Statuette: Old Bombtail",
+   "zh-TW": "老暴鴒金雕像",
+   "zh-CN": "老暴鸰金雕像",
+   "ja": "ボムバチさんの黄金像",
+   "ko": "황금 조각상: 낡은 폭탄새"
+  },
+  "item_weekraid_collection_5_3_d": {
+   "en": "Gold Statuette: Old Bombtail",
+   "zh-TW": "老暴鴒金雕像",
+   "zh-CN": "老暴鸰金雕像",
+   "ja": "ボムバチさんの黄金像",
+   "ko": "황금 조각상: 낡은 폭탄새"
+  },
+  "item_weekraid_collection_5_5": {
+   "en": "Specimen: Arts Unit",
+   "zh-TW": "罐裝施術單元",
+   "zh-CN": "罐装施术单元",
+   "ja": "密封アーツユニット",
+   "ko": "액침 표본: 아츠 유닛"
+  },
+  "item_weekraid_collection_5_5_d": {
+   "en": "Specimen: Arts Unit",
+   "zh-TW": "罐裝施術單元",
+   "zh-CN": "罐装施术单元",
+   "ja": "密封アーツユニット",
+   "ko": "액침 표본: 아츠 유닛"
+  },
+  "item_weekraid_collection_6_1": {
+   "en": "Classified: Rhodagn",
+   "zh-TW": "羅丹的密檔",
+   "zh-CN": "罗丹的密档",
+   "ja": "ロダンの機密資料",
+   "ko": "기밀 파일: 로댄"
+  },
+  "item_weekraid_collection_6_1_d": {
+   "en": "Classified: Rhodagn",
+   "zh-TW": "羅丹的密檔",
+   "zh-CN": "罗丹的密档",
+   "ja": "ロダンの機密資料",
+   "ko": "기밀 파일: 로댄"
+  },
+  "item_weekraid_collection_6_3": {
+   "en": "Gold Statuette: Perlica",
+   "zh-TW": "佩麗卡金雕像",
+   "zh-CN": "佩丽卡金雕像",
+   "ja": "ペリカの黄金像",
+   "ko": "황금 조각상: 펠리카"
+  },
+  "item_weekraid_collection_6_3_d": {
+   "en": "Gold Statuette: Perlica",
+   "zh-TW": "佩麗卡金雕像",
+   "zh-CN": "佩丽卡金雕像",
+   "ja": "ペリカの黄金像",
+   "ko": "황금 조각상: 펠리카"
+  },
+  "item_weekraid_collection_6_5": {
+   "en": "Specimen: Bonekrusher Dolls",
+   "zh-TW": "罐裝碾骨布偶",
+   "zh-CN": "罐装碾骨布偶",
+   "ja": "密封ボーンクラッシャーの人形",
+   "ko": "액침 표본: 본 크러셔 인형"
+  },
+  "item_weekraid_collection_6_5_d": {
+   "en": "Specimen: Bonekrusher Dolls",
+   "zh-TW": "罐裝碾骨布偶",
+   "zh-CN": "罐装碾骨布偶",
+   "ja": "密封ボーンクラッシャーの人形",
+   "ko": "액침 표본: 본 크러셔 인형"
+  },
+  "item_weekraid_enemy_drop_1": {
+   "en": "Mask Fragment",
+   "zh-TW": "面具殘塊",
+   "zh-CN": "面具残块",
+   "ja": "マスクの欠片",
+   "ko": "마스크 조각"
+  },
+  "item_weekraid_enemy_drop_11": {
+   "en": "Tactical Equipment Fragment",
+   "zh-TW": "戰術裝具殘塊",
+   "zh-CN": "战术装具残块",
+   "ja": "装備ベルトの欠片",
+   "ko": "전술 장비 조각"
+  },
+  "item_weekraid_enemy_drop_11_d": {
+   "en": "Tactical Equipment Fragment",
+   "zh-TW": "戰術裝具殘塊",
+   "zh-CN": "战术装具残块",
+   "ja": "装備ベルトの欠片",
+   "ko": "전술 장비 조각"
+  },
+  "item_weekraid_enemy_drop_1_d": {
+   "en": "Mask Fragment",
+   "zh-TW": "面具殘塊",
+   "zh-CN": "面具残块",
+   "ja": "マスクの欠片",
+   "ko": "마스크 조각"
+  },
+  "item_weekraid_enemy_drop_3": {
+   "en": "Rust Fragment",
+   "zh-TW": "鏽鐵殘塊",
+   "zh-CN": "锈铁残块",
+   "ja": "錆鉄の欠片",
+   "ko": "녹슨 금속 조각"
+  },
+  "item_weekraid_enemy_drop_3_d": {
+   "en": "Rust Fragment",
+   "zh-TW": "鏽鐵殘塊",
+   "zh-CN": "锈铁残块",
+   "ja": "錆鉄の欠片",
+   "ko": "녹슨 금속 조각"
+  },
+  "item_weekraid_enemy_drop_5": {
+   "en": "Crystal-Embedded Fragment",
+   "zh-TW": "附晶體殘塊",
+   "zh-CN": "附晶体残块",
+   "ja": "付着結晶の欠片",
+   "ko": "부착 결정 조각"
+  },
+  "item_weekraid_enemy_drop_5_d": {
+   "en": "Crystal-Embedded Fragment",
+   "zh-TW": "附晶體殘塊",
+   "zh-CN": "附晶体残块",
+   "ja": "付着結晶の欠片",
+   "ko": "부착 결정 조각"
+  },
+  "item_weekraid_enemy_drop_7": {
+   "en": "Tubular Fragment",
+   "zh-TW": "軟管殘塊",
+   "zh-CN": "软管残块",
+   "ja": "チューブの欠片",
+   "ko": "파이프 조각"
+  },
+  "item_weekraid_enemy_drop_7_d": {
+   "en": "Tubular Fragment",
+   "zh-TW": "軟管殘塊",
+   "zh-CN": "软管残块",
+   "ja": "チューブの欠片",
+   "ko": "파이프 조각"
+  },
+  "item_weekraid_enemy_drop_9": {
+   "en": "Densolite Fragment",
+   "zh-TW": "重岩殘塊",
+   "zh-CN": "重岩残块",
+   "ja": "重岩の欠片",
+   "ko": "무거운 바위 조각"
+  },
+  "item_weekraid_enemy_drop_9_d": {
+   "en": "Densolite Fragment",
+   "zh-TW": "重岩殘塊",
+   "zh-CN": "重岩残块",
+   "ja": "重岩の欠片",
+   "ko": "무거운 바위 조각"
+  },
+  "item_weekraid_exp": {
+   "en": "Operation Metrics",
+   "zh-TW": "行動刻度",
+   "zh-CN": "行动刻度",
+   "ja": "行動進捗",
+   "ko": "작전 진도"
+  },
+  "item_weekraid_gold": {
+   "en": "Aurylene Crystal",
+   "zh-TW": "醚質晶塊",
+   "zh-CN": "醚质晶块",
+   "ja": "オーリレン結晶",
+   "ko": "오리렌 결정 조각"
+  },
+  "item_weekraid_key_3": {
+   "en": "Detonation Unit Fragment",
+   "zh-TW": "爆破單元殘塊",
+   "zh-CN": "爆破单元残块",
+   "ja": "破壊ユニットの欠片",
+   "ko": "폭발 유닛 조각"
+  },
+  "item_weekraid_key_3_d": {
+   "en": "Detonation Unit Fragment",
+   "zh-TW": "爆破單元殘塊",
+   "zh-CN": "爆破单元残块",
+   "ja": "破壊ユニットの欠片",
+   "ko": "폭발 유닛 조각"
+  },
+  "item_weekraid_key_4": {
+   "en": "Amberite Fragment",
+   "zh-TW": "琥珀色岩殘塊",
+   "zh-CN": "琥珀色岩残块",
+   "ja": "琥珀岩の欠片",
+   "ko": "호박색 바위 조각"
+  },
+  "item_weekraid_key_4_d": {
+   "en": "Amberite Fragment",
+   "zh-TW": "琥珀色岩殘塊",
+   "zh-CN": "琥珀色岩残块",
+   "ja": "琥珀岩の欠片",
+   "ko": "호박색 바위 조각"
+  },
+  "item_weekraid_key_5": {
+   "en": "Axe Armor Fragment",
+   "zh-TW": "斧甲殘塊",
+   "zh-CN": "斧甲残块",
+   "ja": "斧甲の欠片",
+   "ko": "도끼 장갑 조각"
+  },
+  "item_weekraid_key_5_d": {
+   "en": "Axe Armor Fragment",
+   "zh-TW": "斧甲殘塊",
+   "zh-CN": "斧甲残块",
+   "ja": "斧甲の欠片",
+   "ko": "도끼 장갑 조각"
+  },
+  "item_weekraid_key_6": {
+   "en": "Refractorite Fragment",
+   "zh-TW": "烙石殘塊",
+   "zh-CN": "烙石残块",
+   "ja": "烙石の欠片",
+   "ko": "낙석 조각"
+  },
+  "item_weekraid_key_6_d": {
+   "en": "Refractorite Fragment",
+   "zh-TW": "烙石殘塊",
+   "zh-CN": "烙石残块",
+   "ja": "烙石の欠片",
+   "ko": "낙석 조각"
+  },
+  "item_weekraid_key_7": {
+   "en": "Scorching Hot Bolt Fragment",
+   "zh-TW": "灼熱弩箭殘塊",
+   "zh-CN": "灼热弩箭残块",
+   "ja": "灼熱クロスボウの欠片",
+   "ko": "열기 화살 조각"
+  },
+  "item_weekraid_key_7_d": {
+   "en": "Scorching Hot Bolt Fragment",
+   "zh-TW": "灼熱弩箭殘塊",
+   "zh-CN": "灼热弩箭残块",
+   "ja": "灼熱クロスボウの欠片",
+   "ko": "열기 화살 조각"
+  },
+  "item_weekraid_key_8": {
+   "en": "Unbreachable Crystal Fragment",
+   "zh-TW": "不滅晶壁殘塊",
+   "zh-CN": "不灭晶壁残块",
+   "ja": "不滅晶壁の欠片",
+   "ko": "불멸의 결정벽 조각"
+  },
+  "item_weekraid_key_8_d": {
+   "en": "Unbreachable Crystal Fragment",
+   "zh-TW": "不滅晶壁殘塊",
+   "zh-CN": "不灭晶壁残块",
+   "ja": "不滅晶壁の欠片",
+   "ko": "불멸의 결정벽 조각"
+  },
+  "item_weekraid_key_9": {
+   "en": "Aberrant Hazefyre Fragment",
+   "zh-TW": "像差霧火殘塊",
+   "zh-CN": "像差雾火残块",
+   "ja": "歪の霧火の欠片",
+   "ko": "수차 안갯불 조각"
+  },
+  "item_weekraid_key_9_d": {
+   "en": "Aberrant Hazefyre Fragment",
+   "zh-TW": "像差霧火殘塊",
+   "zh-CN": "像差雾火残块",
+   "ja": "歪の霧火の欠片",
+   "ko": "수차 안갯불 조각"
+  },
+  "item_weekraid_ore_1_1": {
+   "en": "Malformed Nodule [S]",
+   "zh-TW": "不成型的小結核",
+   "zh-CN": "不成型的小结核",
+   "ja": "いびつな小晶核",
+   "ko": "미형성 소결핵"
+  },
+  "item_weekraid_ore_1_2": {
+   "en": "Malformed Nodule [M]",
+   "zh-TW": "不成型的中結核",
+   "zh-CN": "不成型的中结核",
+   "ja": "いびつな中晶核",
+   "ko": "미형성 중결핵"
+  },
+  "item_weekraid_ore_1_3": {
+   "en": "Malformed Nodule [L]",
+   "zh-TW": "不成型的大結核",
+   "zh-CN": "不成型的大结核",
+   "ja": "いびつな大晶核",
+   "ko": "미형성 대결핵"
+  },
+  "item_weekraid_ore_1_4": {
+   "en": "Rough Nodule [S]",
+   "zh-TW": "粗糙的小結核",
+   "zh-CN": "粗糙的小结核",
+   "ja": "粗末な小晶核",
+   "ko": "거친 소결핵"
+  },
+  "item_weekraid_ore_1_5": {
+   "en": "Rough Nodule [M]",
+   "zh-TW": "粗糙的中結核",
+   "zh-CN": "粗糙的中结核",
+   "ja": "粗末な中晶核",
+   "ko": "거친 중결핵"
+  },
+  "item_weekraid_ore_1_6": {
+   "en": "Rough Nodule [L]",
+   "zh-TW": "粗糙的大結核",
+   "zh-CN": "粗糙的大结核",
+   "ja": "粗末な大晶核",
+   "ko": "거친 대결핵"
+  },
+  "item_weekraid_ore_2_1": {
+   "en": "Common Nodule [S]",
+   "zh-TW": "普通的小結核",
+   "zh-CN": "普通的小结核",
+   "ja": "普通の小晶核",
+   "ko": "일반 소결핵"
+  },
+  "item_weekraid_ore_2_2": {
+   "en": "Common Nodule [M]",
+   "zh-TW": "普通的中結核",
+   "zh-CN": "普通的中结核",
+   "ja": "普通の中晶核",
+   "ko": "일반 중결핵"
+  },
+  "item_weekraid_ore_2_3": {
+   "en": "Common Nodule [L]",
+   "zh-TW": "普通的大結核",
+   "zh-CN": "普通的大结核",
+   "ja": "普通の大晶核",
+   "ko": "일반 대결핵"
+  },
+  "item_weekraid_ore_3_1": {
+   "en": "Fine Nodule [S]",
+   "zh-TW": "精良的小結核",
+   "zh-CN": "精良的小结核",
+   "ja": "精巧な小晶核",
+   "ko": "양질 소결핵"
+  },
+  "item_weekraid_ore_3_2": {
+   "en": "Fine Nodule [M]",
+   "zh-TW": "精良的中結核",
+   "zh-CN": "精良的中结核",
+   "ja": "精巧な中晶核",
+   "ko": "양질 중결핵"
+  },
+  "item_weekraid_ore_3_3": {
+   "en": "Fine Nodule [L]",
+   "zh-TW": "精良的大結核",
+   "zh-CN": "精良的大结核",
+   "ja": "精巧な大晶核",
+   "ko": "양질 대결핵"
+  },
+  "item_weekraid_ore_4_1": {
+   "en": "Rare Nodule [S]",
+   "zh-TW": "稀有的小結核",
+   "zh-CN": "稀有的小结核",
+   "ja": "希少な小晶核",
+   "ko": "희귀 소결핵"
+  },
+  "item_weekraid_ore_4_2": {
+   "en": "Rare Nodule [M]",
+   "zh-TW": "稀有的中結核",
+   "zh-CN": "稀有的中结核",
+   "ja": "希少な中晶核",
+   "ko": "희귀 중결핵"
+  },
+  "item_weekraid_ore_4_3": {
+   "en": "Rare Nodule [L]",
+   "zh-TW": "稀有的大結核",
+   "zh-CN": "稀有的大结核",
+   "ja": "希少な大晶核",
+   "ko": "희귀 대결핵"
+  },
+  "item_weekraid_ore_5_1": {
+   "en": "Precious Nodule [S]",
+   "zh-TW": "珍貴的小結核",
+   "zh-CN": "珍贵的小结核",
+   "ja": "貴重な小晶核",
+   "ko": "진귀 소결핵"
+  },
+  "item_weekraid_ore_5_2": {
+   "en": "Precious Nodule [M]",
+   "zh-TW": "珍貴的中結核",
+   "zh-CN": "珍贵的中结核",
+   "ja": "貴重な中晶核",
+   "ko": "진귀 중결핵"
+  },
+  "item_weekraid_ore_5_3": {
+   "en": "Precious Nodule [L]",
+   "zh-TW": "珍貴的大結核",
+   "zh-CN": "珍贵的大结核",
+   "ja": "貴重な大晶核",
+   "ko": "진귀 대결핵"
+  },
+  "item_weekraid_ore_6_1": {
+   "en": "Sparkling Nodule [S]",
+   "zh-TW": "璀璨的小結核",
+   "zh-CN": "璀璨的小结核",
+   "ja": "まばゆい小晶核",
+   "ko": "찬란 소결핵"
+  },
+  "item_weekraid_ore_6_2": {
+   "en": "Sparkling Nodule [M]",
+   "zh-TW": "璀璨的中結核",
+   "zh-CN": "璀璨的中结核",
+   "ja": "まばゆい中晶核",
+   "ko": "찬란 중결핵"
+  },
+  "item_weekraid_ore_6_3": {
+   "en": "Sparkling Nodule [L]",
+   "zh-TW": "璀璨的大結核",
+   "zh-CN": "璀璨的大结核",
+   "ja": "まばゆい大晶核",
+   "ko": "찬란 대결핵"
+  },
+  "item_weekraid_tech_1_1": {
+   "en": "Protocol Stabilizing Chip 1",
+   "zh-TW": "協議穩定晶片1",
+   "zh-CN": "协议稳定芯片1",
+   "ja": "協約安定チップ1",
+   "ko": "프로토콜 안정 칩 1"
+  },
+  "item_weekraid_tech_1_10": {
+   "en": "Protocol Stabilizing Chip 10",
+   "zh-TW": "協議穩定晶片10",
+   "zh-CN": "协议稳定芯片10",
+   "ja": "協約安定チップ10",
+   "ko": "프로토콜 안정 칩 10"
+  },
+  "item_weekraid_tech_1_2": {
+   "en": "Protocol Stabilizing Chip 2",
+   "zh-TW": "協議穩定晶片2",
+   "zh-CN": "协议稳定芯片2",
+   "ja": "協約安定チップ2",
+   "ko": "프로토콜 안정 칩 2"
+  },
+  "item_weekraid_tech_1_3": {
+   "en": "Protocol Stabilizing Chip 3",
+   "zh-TW": "協議穩定晶片3",
+   "zh-CN": "协议稳定芯片3",
+   "ja": "協約安定チップ3",
+   "ko": "프로토콜 안정 칩 3"
+  },
+  "item_weekraid_tech_1_4": {
+   "en": "Protocol Stabilizing Chip 4",
+   "zh-TW": "協議穩定晶片4",
+   "zh-CN": "协议稳定芯片4",
+   "ja": "協約安定チップ4",
+   "ko": "프로토콜 안정 칩 4"
+  },
+  "item_weekraid_tech_1_5": {
+   "en": "Protocol Stabilizing Chip 5",
+   "zh-TW": "協議穩定晶片5",
+   "zh-CN": "协议稳定芯片5",
+   "ja": "協約安定チップ5",
+   "ko": "프로토콜 안정 칩 5"
+  },
+  "item_weekraid_tech_1_6": {
+   "en": "Protocol Stabilizing Chip 6",
+   "zh-TW": "協議穩定晶片6",
+   "zh-CN": "协议稳定芯片6",
+   "ja": "協約安定チップ6",
+   "ko": "프로토콜 안정 칩 6"
+  },
+  "item_weekraid_tech_1_7": {
+   "en": "Protocol Stabilizing Chip 7",
+   "zh-TW": "協議穩定晶片7",
+   "zh-CN": "协议稳定芯片7",
+   "ja": "協約安定チップ7",
+   "ko": "프로토콜 안정 칩 7"
+  },
+  "item_weekraid_tech_1_8": {
+   "en": "Protocol Stabilizing Chip 8",
+   "zh-TW": "協議穩定晶片8",
+   "zh-CN": "协议稳定芯片8",
+   "ja": "協約安定チップ8",
+   "ko": "프로토콜 안정 칩 8"
+  },
+  "item_weekraid_tech_1_9": {
+   "en": "Protocol Stabilizing Chip 9",
+   "zh-TW": "協議穩定晶片9",
+   "zh-CN": "协议稳定芯片9",
+   "ja": "協約安定チップ9",
+   "ko": "프로토콜 안정 칩 9"
+  },
+  "item_weekraid_tech_2_1": {
+   "en": "Container Expansion Chip 1",
+   "zh-TW": "封裝擴容晶片1",
+   "zh-CN": "封装扩容芯片1",
+   "ja": "容量拡大チップ1",
+   "ko": "포장 확장 칩 1"
+  },
+  "item_weekraid_tech_2_2": {
+   "en": "Container Expansion Chip 2",
+   "zh-TW": "封裝擴容晶片2",
+   "zh-CN": "封装扩容芯片2",
+   "ja": "容量拡大チップ2",
+   "ko": "포장 확장 칩 2"
+  },
+  "item_weekraid_tech_2_3": {
+   "en": "Container Expansion Chip 3",
+   "zh-TW": "封裝擴容晶片3",
+   "zh-CN": "封装扩容芯片3",
+   "ja": "容量拡大チップ3",
+   "ko": "포장 확장 칩 3"
+  },
+  "item_weekraid_tech_2_4": {
+   "en": "Container Expansion Chip 4",
+   "zh-TW": "封裝擴容晶片4",
+   "zh-CN": "封装扩容芯片4",
+   "ja": "容量拡大チップ4",
+   "ko": "포장 확장 칩 4"
+  },
+  "item_weekraid_tech_2_5": {
+   "en": "Container Expansion Chip 5",
+   "zh-TW": "封裝擴容晶片5",
+   "zh-CN": "封装扩容芯片5",
+   "ja": "容量拡大チップ5",
+   "ko": "포장 확장 칩 5"
+  },
+  "item_weekraid_tech_2_6": {
+   "en": "Container Expansion Chip 6",
+   "zh-TW": "封裝擴容晶片6",
+   "zh-CN": "封装扩容芯片6",
+   "ja": "容量拡大チップ6",
+   "ko": "포장 확장 칩 6"
+  },
+  "item_weekraid_tech_2_7": {
+   "en": "Container Expansion Chip 7",
+   "zh-TW": "封裝擴容晶片7",
+   "zh-CN": "封装扩容芯片7",
+   "ja": "容量拡大チップ7",
+   "ko": "포장 확장 칩 7"
+  },
+  "item_weekraid_tech_2_8": {
+   "en": "Container Expansion Chip 8",
+   "zh-TW": "封裝擴容晶片8",
+   "zh-CN": "封装扩容芯片8",
+   "ja": "容量拡大チップ8",
+   "ko": "포장 확장 칩 8"
+  },
+  "item_weekraid_tech_3_1": {
+   "en": "Derangement Tolerance Chip 1",
+   "zh-TW": "紊亂耐受晶片1",
+   "zh-CN": "紊乱耐受芯片1",
+   "ja": "撹乱耐性チップ1",
+   "ko": "혼란 저항 칩 1"
+  },
+  "item_weekraid_tech_3_2": {
+   "en": "Derangement Tolerance Chip 2",
+   "zh-TW": "紊亂耐受晶片2",
+   "zh-CN": "紊乱耐受芯片2",
+   "ja": "撹乱耐性チップ2",
+   "ko": "혼란 저항 칩 2"
+  },
+  "item_weekraid_tech_4_1": {
+   "en": "Portable Explosives Chip 1",
+   "zh-TW": "爆炸物攜行晶片1",
+   "zh-CN": "爆炸物携行芯片1",
+   "ja": "爆発物携帯チップ1",
+   "ko": "폭발물 휴대 칩 1"
+  },
+  "item_weekraid_tech_4_2": {
+   "en": "Portable Explosives Chip 2",
+   "zh-TW": "爆炸物攜行晶片2",
+   "zh-CN": "爆炸物携行芯片2",
+   "ja": "爆発物携帯チップ2",
+   "ko": "폭발물 휴대 칩 2"
+  },
+  "item_weekraid_tech_5_1": {
+   "en": "Nodule Refining Chip 1",
+   "zh-TW": "結核精煉晶片1",
+   "zh-CN": "结核精炼芯片1",
+   "ja": "晶核精錬チップ1",
+   "ko": "결핵 정련 칩 1"
+  },
+  "item_weekraid_tech_5_2": {
+   "en": "Nodule Refining Chip 2",
+   "zh-TW": "結核精煉晶片2",
+   "zh-CN": "结核精炼芯片2",
+   "ja": "晶核精錬チップ2",
+   "ko": "결핵 정련 칩 2"
+  },
+  "item_weekraid_tech_6_1": {
+   "en": "Fragmented Treatment Chip",
+   "zh-TW": "碎片化醫療晶片",
+   "zh-CN": "碎片化医疗芯片",
+   "ja": "分散治療チップ",
+   "ko": "조각화 의료 칩"
+  },
+  "item_weekraid_tech_6_2": {
+   "en": "Tactical Tempo Chip",
+   "zh-TW": "戰術節奏晶片",
+   "zh-CN": "战术节奏芯片",
+   "ja": "戦術テンポチップ",
+   "ko": "전술 흐름 칩"
+  },
+  "item_weekraid_tech_6_3": {
+   "en": "Armor Gilding Chip",
+   "zh-TW": "裝甲鍍層晶片",
+   "zh-CN": "装甲镀层芯片",
+   "ja": "防具加工チップ",
+   "ko": "장갑 코팅 칩"
+  },
+  "item_weekraid_tech_6_4": {
+   "en": "Charge Burst Chip",
+   "zh-TW": "蓄能爆發晶片",
+   "zh-CN": "蓄能爆发芯片",
+   "ja": "エネルギー爆発チップ",
+   "ko": "에너지 충전 폭발 칩"
+  },
+  "item_weekraid_tech_6_5": {
+   "en": "Energy Capture Chip",
+   "zh-TW": "能量捕獲晶片",
+   "zh-CN": "能量捕获芯片",
+   "ja": "エネルギー捕獲チップ",
+   "ko": "에너지 수집 칩"
+  },
+  "item_weekraid_tech_6_6": {
+   "en": "Stress Feedback Chip",
+   "zh-TW": "應力回饋晶片",
+   "zh-CN": "应力回馈芯片",
+   "ja": "反動強化チップ",
+   "ko": "응력 반작용 칩"
+  }
+ }
+}

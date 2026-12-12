@@ -1,0 +1,589 @@
+{
+ "id": "e1m8",
+ "name": {
+  "en": "Fort Showdown",
+  "zh-TW": "要塞決戰",
+  "zh-CN": "要塞决战",
+  "ja": "要塞決戦",
+  "ko": "요새 결전"
+ },
+ "description": {
+  "en": "The Valley Fort is within reach. Get inside and prepare for battle.",
+  "zh-TW": "谷地要塞近在咫尺。深入其中，準備面對可能的戰鬥。",
+  "zh-CN": "谷地要塞近在咫尺。深入其中，准备面对可能的战斗。",
+  "ja": "谷地要塞は目の前だ。奥へ進み、戦闘に備えよう。",
+  "ko": "협곡 요새가 바로 앞에 있다. 깊은 곳으로 진입하여 언젠가 찾아올 전투를 위해 준비해야 한다."
+ },
+ "parts": [
+  "e1m8"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 1,
+  "num": {
+   "en": "Process Ⅰ",
+   "zh-TW": "進度I",
+   "zh-CN": "进程Ⅰ",
+   "ja": "プロセスⅠ",
+   "ko": "프로세스 I"
+  },
+  "name": {
+   "en": "The Broken Lands",
+   "zh-TW": "碎裂大地",
+   "zh-CN": "碎裂大地",
+   "ja": "砕かれし大地",
+   "ko": "파괴된 대지"
+  }
+ },
+ "prev": {
+  "id": "e1m7",
+  "name": {
+   "en": "Through the Haze",
+   "zh-TW": "踏破霧火",
+   "zh-CN": "踏破雾火",
+   "ja": "霧火踏破",
+   "ko": "안갯불 돌파"
+  }
+ },
+ "next": {
+  "id": "e1m9",
+  "name": {
+   "en": "Paving the Way",
+   "zh-TW": "開拓前路",
+   "zh-CN": "开拓前路",
+   "ja": "前路開拓",
+   "ko": "앞길 개척"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e1m8_q#0d2",
+    "e1m8_q#0d5",
+    "e1m8_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Reach the Valley Fort",
+     "zh-TW": "前往谷地要塞",
+     "zh-CN": "前往谷地要塞",
+     "ja": "谷地要塞に向かう",
+     "ko": "협곡 요새로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m8_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat Rhodagn",
+     "zh-TW": "擊敗羅丹",
+     "zh-CN": "击败罗丹",
+     "ja": "ロダンを倒す",
+     "ko": "로댄을 처치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e1m8_2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e1m8_2_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "That woman is gone.",
+          "zh-TW": "那個人不見了。",
+          "zh-CN": "那个人不见了。",
+          "ja": "あの人、消えちゃったね。",
+          "ko": "그 여자가 안 보여."
+         }
+        },
+        {
+         "key": "radio_e1m8_2_002",
+         "speaker": {
+          "en": "Wulfgard",
+          "zh-TW": "狼衛",
+          "zh-CN": "狼卫",
+          "ja": "ウルフガード",
+          "ko": "울프가드"
+         },
+         "text": {
+          "en": "She was stalling us with her lackeys. We need to move — take the elevator!",
+          "zh-TW": "她在用手下拖延時間，別被拖慢了腳步！從那邊的電梯上去！",
+          "zh-CN": "她在用手下拖延时间，别被拖慢了脚步！从那边的电梯上去！",
+          "ja": "下っ端を使って時間稼ぎしてるだけだ。足止めされてる場合じゃない……あっちのリフトから上に行くぞ。",
+          "ko": "부하들을 방패 삼아 시간을 끌었던 거야, 더 지체되면 안 돼! 저쪽 엘리베이터를 타고 올라가!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m8_q#3",
+    "e1m8_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Take the elevator and reach the upper floors of the fort",
+     "zh-TW": "乘坐電梯，前往要塞上層",
+     "zh-CN": "乘坐电梯，前往要塞上层",
+     "ja": "リフトに乗って要塞の上に向かう",
+     "ko": "엘리베이터를 타고 요새 위층으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m8_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m8_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The smoke has cleared. Let's go!",
+        "zh-TW": "煙散了，我們走！",
+        "zh-CN": "烟散了，我们走！",
+        "ja": "煙、消えたね。行こっか！",
+        "ko": "연기가 사라졌어, 가자!"
+       }
+      },
+      {
+       "key": "radio_e1m8_1_002",
+       "speaker": {
+        "en": "Nefarith",
+        "zh-TW": "聶菲斯",
+        "zh-CN": "聂菲斯",
+        "ja": "ネファリス",
+        "ko": "네파리스"
+       },
+       "text": {
+        "en": "The Band Accord is a lie. You are living proof of their falsehoods.",
+        "zh-TW": "《環帶公約》是他們捏造的謊言，而你們就是謊言的鐵證。",
+        "zh-CN": "《环带公约》是他们捏造的谎言，而你们就是谎言的铁证。",
+        "ja": "「文明地帯協定」など、所詮紛い物の虚構にすぎない……そして、お前たちはその動かぬ証拠だ……",
+        "ko": "<밴드 협약>은 그자들이 지어낸 거짓말일 뿐이다, 너희가 바로 그 살아 있는 증거지."
+       }
+      },
+      {
+       "key": "radio_e1m8_1_003",
+       "speaker": {
+        "en": "Nefarith",
+        "zh-TW": "聶菲斯",
+        "zh-CN": "聂菲斯",
+        "ja": "ネファリス",
+        "ko": "네파리스"
+       },
+       "text": {
+        "en": "I shall give onto you a brand new weapon for butchery. Embrace the Æther. Its powers are already mine to command.",
+        "zh-TW": "我將展示給你們一把嶄新的屠刀。擁抱超域吧，現在，它已經臣服於我。",
+        "zh-CN": "我将展示给你们一把崭新的屠刀。拥抱超域吧，现在，它已经臣服于我。",
+        "ja": "見せてやろう……獲物を切り刻む剣を。受け入れろ……今や私に跪いている超域を……",
+        "ko": "내가 너희들에게 새로운 칼날을 보여줄 것이다... 초자연을 품어라, 나한테 굴복한 그 힘을!"
+       }
+      },
+      {
+       "key": "radio_e1m8_1_004",
+       "speaker": {
+        "en": "Nefarith",
+        "zh-TW": "聶菲斯",
+        "zh-CN": "聂菲斯",
+        "ja": "ネファリス",
+        "ko": "네파리스"
+       },
+       "text": {
+        "en": "The old world of Originium has abandoned you. Now, it deserves to be utterly destroyed.",
+        "zh-TW": "源石建立的舊世界拋棄了你們，既然如此，那就徹底顛覆它。",
+        "zh-CN": "源石建立的旧世界抛弃了你们，既然如此，那就彻底颠覆它。",
+        "ja": "源石が築いた旧き世界はお前達を見捨てた……ならば、徹底的に……潰せ。",
+        "ko": "오리지늄으로 세워진 낡은 세계는 너희를 버렸다. 이제... 그 세계를 완전히 뒤엎을 때가 왔다."
+       }
+      },
+      {
+       "key": "radio_e1m8_1_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Embrace the Æther? But ... that's impossible...",
+        "zh-TW": "擁抱超域？可是……這不可能……",
+        "zh-CN": "拥抱超域？可是……这不可能……",
+        "ja": "「超域を受け入れる」……？　そんなこと、あり得ない……",
+        "ko": "초자연을 품어라...? 하지만 그건... 말도 안 돼..."
+       }
+      },
+      {
+       "key": "radio_e1m8_1_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We must stop her. Quickly.",
+        "zh-TW": "我們要儘快阻止她。",
+        "zh-CN": "我们得尽快阻止她。",
+        "ja": "ネファリスを止めなければ――",
+        "ko": "얼른 네파리스를 막아야 해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m8_1d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m8_1d5_001",
+       "speaker": {
+        "en": "Nefarith",
+        "zh-TW": "聶菲斯",
+        "zh-CN": "聂菲斯",
+        "ja": "ネファリス",
+        "ko": "네파리스"
+       },
+       "text": {
+        "en": "We must step onto the path of rage and frenzy. No turning back. No compromises. And no end to our pursuit.",
+        "zh-TW": "我們依然要踏上那條狂暴之路，沒有退路，沒有妥協，沒有終點。",
+        "zh-CN": "我们依然要踏上那条狂暴之路，没有退路，没有妥协，没有终点。",
+        "ja": "狂気に溢れた道……退路を断ち、妥協も、終わりもない道を征かねばならぬ……",
+        "ko": "우린 여전히 그 험난한 길을 걸어야 한다. 물러설 곳도, 타협도, 끝도 없는 그 길을 말이야."
+       }
+      },
+      {
+       "key": "radio_e1m8_1d5_003",
+       "speaker": {
+        "en": "Nefarith",
+        "zh-TW": "聶菲斯",
+        "zh-CN": "聂菲斯",
+        "ja": "ネファリス",
+        "ko": "네파리스"
+       },
+       "text": {
+        "en": "We will fall. And then ... we will exist.",
+        "zh-TW": "我們倒下，然後，我們存在。",
+        "zh-CN": "我们倒下，然后，我们存在。",
+        "ja": "我々は倒れる。しかし……それでも存在する。",
+        "ko": "우리는 쓰러진다. 그리고... 존재할 것이다."
+       }
+      },
+      {
+       "key": "radio_e1m8_1d5_004",
+       "speaker": {
+        "en": "Nefarith",
+        "zh-TW": "聶菲斯",
+        "zh-CN": "聂菲斯",
+        "ja": "ネファリス",
+        "ko": "네파리스"
+       },
+       "text": {
+        "en": "Remember you still have a name. Landbreakers.",
+        "zh-TW": "記得自己還有一個名字，「裂地者」。",
+        "zh-CN": "记得自己还有一个名字，“裂地者”。",
+        "ja": "忘れるな。もう1つの名を――「ランドブレーカー」という、その名を……",
+        "ko": "너희들에겐 또 다른 이름이 있다는 걸 잊지 마라, '랜드브레이커'."
+       }
+      },
+      {
+       "key": "radio_e1m8_1d5_005",
+       "speaker": {
+        "en": "Nefarith",
+        "zh-TW": "聶菲斯",
+        "zh-CN": "聂菲斯",
+        "ja": "ネファリス",
+        "ko": "네파리스"
+       },
+       "text": {
+        "en": "Now, let loose the war of humanity upon itself.",
+        "zh-TW": "現在，人與人的戰爭開始了。",
+        "zh-CN": "现在，人与人的战争开始了。",
+        "ja": "今……人類同士の戦いが始まるのだ――",
+        "ko": "지금, 이 순간부터... 인간과 인간의 전쟁이 시작될 것이니...!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m8_1d6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m8_1d6_001",
+       "speaker": {
+        "en": "Rhodagn",
+        "zh-TW": "羅丹",
+        "zh-CN": "罗丹",
+        "ja": "ロダン",
+        "ko": "로댄"
+       },
+       "text": {
+        "en": "Another wolf. Too many mongrels.",
+        "zh-TW": "又一頭狼，狼太多了。",
+        "zh-CN": "又一头狼，狼太多了。",
+        "ja": "また狼野郎か……鬱陶しい……",
+        "ko": "또 늑대인가... 늑대가 너무 많군."
+       }
+      },
+      {
+       "key": "radio_e1m8_1d6_002",
+       "speaker": {
+        "en": "Rhodagn",
+        "zh-TW": "羅丹",
+        "zh-CN": "罗丹",
+        "ja": "ロダン",
+        "ko": "로댄"
+       },
+       "text": {
+        "en": "No matter. I'll kill you all.",
+        "zh-TW": "沒關係，都得死。",
+        "zh-CN": "没关系，都得死。",
+        "ja": "いい。どうせ、死ぬ運命だ……！",
+        "ko": "상관없다, 다 죽을 테니까."
+       }
+      },
+      {
+       "key": "radio_e1m8_1d6_003",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "...You talk too much.",
+        "zh-TW": "……你的話也太多了。",
+        "zh-CN": "……你的话也太多了。",
+        "ja": "……おしゃべりなヤツだな。",
+        "ko": "...말이 많네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m8_1d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m8_1d7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "His pipes are sucking us in!",
+        "zh-TW": "他那些管子好像要把我們吸進去了……",
+        "zh-CN": "他那些管子好像要把我们吸进去了……",
+        "ja": "あのパイプ……こっちを吸い込むつもりかな。",
+        "ko": "저 파이프들이 우리를 다 빨아들이려는 것 같아..."
+       }
+      },
+      {
+       "key": "radio_e1m8_1d7_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "He can change air density nearby. Don't get caught in his vortex!",
+        "zh-TW": "他似乎能改變周圍氣體的密度，小心低氣壓漩渦。",
+        "zh-CN": "他似乎能改变周围气体的密度，当心低气压漩涡。",
+        "ja": "空気を操れるみたいだ。気圧の渦に注意しろ！",
+        "ko": "주변의 기체 밀도를 변화시킬 수 있는 것 같아, 저기압 소용돌이를 조심해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m8_1d8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m8_1d8_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "How does he move so fast with all that bulk?",
+        "zh-TW": "這個體型……怎麼還能這麼靈活啊！",
+        "zh-CN": "这个体型……怎么还能这么灵活啊！",
+        "ja": "思ってたより、なかなか……動けるね？",
+        "ko": "저 덩치에... 날렵하기까지!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m8_1d9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m8_1d9_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "What's he doing?",
+        "zh-TW": "他在幹什麼？",
+        "zh-CN": "他在干什么？",
+        "ja": "何か、仕掛けてくる！",
+        "ko": "대체 뭘 하려는 거지?"
+       }
+      },
+      {
+       "key": "radio_e1m8_1d9_002",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Careful. Stay away from the glowing lights!",
+        "zh-TW": "小心，不要靠近那些紅光。",
+        "zh-CN": "小心，不要靠近那些红光。",
+        "ja": "気をつけろ。あの赤い光に近づくな。",
+        "ko": "조심해! 붉은빛 근처로 가면 안 돼!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m8_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m8_4_001",
+       "speaker": {
+        "en": "Wulfgard",
+        "zh-TW": "狼衛",
+        "zh-CN": "狼卫",
+        "ja": "ウルフガード",
+        "ko": "울프가드"
+       },
+       "text": {
+        "en": "Find cover. He's dangerous up close!",
+        "zh-TW": "快找掩護，他的身邊很危險！",
+        "zh-CN": "快找掩体，他的身边很危险！",
+        "ja": "下がれ！　そいつから離れろ！",
+        "ko": "숨을 곳을 빨리 찾아, 근처에 있으면 안 돼!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [
+  "dlg_e1m8_1"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e1m8.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e1m8"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

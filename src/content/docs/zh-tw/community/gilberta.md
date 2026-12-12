@@ -6,17 +6,17 @@ aliases:
   - "ギルベルタ攻略"
   - "질베르타 공략"
   - "洁尔佩塔攻略"
-appliesTo: "1.7 版，國服；爱画画的暮雨的 1 份攻略（Bilibili，2026-11-23 發布，2026-12-09 讀取）"
+appliesTo: "1.7 版，國服；愛畫畫的暮雨的 1 份攻略（Bilibili，2026-11-23 發布，2026-12-09 讀取）"
 lastVerified: 2026-12-09
 caveat: "每項數字都是創作者在該列條件下、於其所玩版本與伺服器的估算。"
 sources:
-  - title: "【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？（Bilibili，爱画画的暮雨，2026-11-23）"
+  - title: "【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？（Bilibili，愛畫畫的暮雨，2026-11-23）"
     url: https://www.bilibili.com/video/BV1BJyDzqEmz/
 ---
 
 ## 抽取與潛能
 
-| 建議（[爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/)） |
+| 建議（[愛畫畫的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/)） |
 | --- |
 | 潔爾佩塔是偏向混傷隊的萬金油輔助；已經有混傷大C（明河或洛西）的玩家，推薦補一隻潔爾佩塔。 |
 | 專武使命必達不推薦抽取，潔爾佩塔用悼亡詩即可。 |
@@ -24,14 +24,14 @@ sources:
 
 ## 武器與裝備
 
-|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
+|  | [愛畫畫的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
 | 技巧 | 專武使命必達優先度較低：五星施術單元悼亡詩較容易滿潛，效果也很適合潔爾佩塔。 |
 | 技巧 | 專武帶大充能詞條，能頻繁放終結技確實舒服；但武庫配額是較珍貴的資源，不太推薦為此花費太多。 |
 
 ## 配隊與出招順序
 
-|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
+|  | [愛畫畫的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
 | 理由 | 作者將潔爾佩塔定位為自然屬性的輔助幹員：通用的法術增益手，兼聚怪控制手。 |
 | 理由 | 作者的理由：潔爾佩塔是法術輔助，卻與物理破防掛鉤（連攜技上一層破防，終結技依破防層數提升增益，給的是不限屬性的法術脆弱），所以混傷隊無疑是最佳選擇，也不像梨諾、祀那樣受屬性限制。 |
@@ -41,27 +41,27 @@ sources:
 
 ### 洛麗塔三人組
 
-|  | 爱画画的暮雨 |
+|  | 愛畫畫的暮雨 |
 | --- | --- |
 | 成員 | [洛西](/zh-tw/operators/rossi/) + [佩麗卡](/zh-tw/operators/perlica/) + [潔爾佩塔](/zh-tw/operators/gilberta/) |
 | 備註 | 作者稱為經典組合；洛西能把法術附著轉成破防層數，與潔爾佩塔依破防層數提升法術脆弱的機制十分相配 |
 
 ### 明河隊
 
-|  | 爱画画的暮雨 |
+|  | 愛畫畫的暮雨 |
 | --- | --- |
 | 成員 | [明河](/zh-tw/operators/argent-flow/) + [訣](/zh-tw/operators/arcane/) + [潔爾佩塔](/zh-tw/operators/gilberta/) + [梨諾](/zh-tw/operators/liino/) |
 | 備註 | 訣為意志形態；作者認為明河能較頻繁地強制觸發導電，輕鬆啟動潔爾佩塔，而明河的電磁爆發傷害也吃得到潔爾佩塔的增益 |
 
 ### 伊馮祀隊
 
-|  | 爱画画的暮雨 |
+|  | 愛畫畫的暮雨 |
 | --- | --- |
 | 成員 | [伊馮](/zh-tw/operators/yvonne/) + [祀](/zh-tw/operators/si/) + [訣](/zh-tw/operators/arcane/) + [潔爾佩塔](/zh-tw/operators/gilberta/) |
 | 備註 | 訣為意志形態；作者認為潔爾佩塔和祀、伊馮這類需要打異色反應的角色也相配 |
 
 ## 操作技巧
 
-|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
+|  | [愛畫畫的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
 | 理由 | 在作者看來，秘杖·引力模式能大範圍聚怪，對付站位分散的小怪非常好用：意志形態訣的拉近只有小幅牽引，潔爾佩塔卻能長時間把一群怪擠成一團，一刀就能砍到一群。 |
