@@ -1,0 +1,2716 @@
+{
+ "id": "e2m6",
+ "name": {
+  "en": "Shattered Veins",
+  "zh-TW": "礦脈斷章",
+  "zh-CN": "矿脉断章",
+  "ja": "鉱山断章",
+  "ko": "잊힌 광맥의 이야기"
+ },
+ "description": {
+  "en": "You bid Yvonne farewell, and press on with Tata through the Origin Lodespring.",
+  "zh-TW": "告別伊馮，管理員一行人帶著塔塔繼續前進，穿過礦脈源區。",
+  "zh-CN": "告别伊冯，管理员一行人带着塔塔继续前进，穿过矿脉源区。",
+  "ja": "イヴォンヌと別れ、タタを連れて鉱山エリアの先へと進もう。",
+  "ko": "이본과 작별한 후, 관리자 일행은 타타를 데리고 광맥 구역을 지나 계속 앞으로 나아간다."
+ },
+ "parts": [
+  "e2m6"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e2m5d5",
+  "name": {
+   "en": "Down the Hill",
+   "zh-TW": "山道下行",
+   "zh-CN": "山道下行",
+   "ja": "山道下行",
+   "ko": "산길을 따라"
+  }
+ },
+ "next": {
+  "id": "e2m7",
+  "name": {
+   "en": "Lodespring Crossing",
+   "zh-TW": "踏足礦脈",
+   "zh-CN": "踏足矿脉",
+   "ja": "鉱脈踏込",
+   "ko": "광맥 진입"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m6_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Origin Lodespring",
+     "zh-TW": "前往礦脈源區",
+     "zh-CN": "前往矿脉源区",
+     "ja": "鉱山エリアに向かう",
+     "ko": "광맥 구역으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Landbreakers",
+     "zh-TW": "擊敗裂地者",
+     "zh-CN": "击败裂地者",
+     "ja": "ランドブレーカーを倒す",
+     "ko": "랜드브레이커를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#01"
+   ],
+   "objectives": [
+    {
+     "en": "Support that member of the Pack",
+     "zh-TW": "支援那位狼群成員",
+     "zh-CN": "支援那位狼群成员",
+     "ja": "狼群のランドブレーカーを助けに行く",
+     "ko": "울프팀 구성원을 지원하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Rossi to the Mining Area Clinic",
+     "zh-TW": "跟隨洛西前往礦區醫療站",
+     "zh-CN": "跟随洛茜前往矿区医疗站",
+     "ja": "ロッシについて鉱区診療所に向かう",
+     "ko": "로시를 따라 광산 지역 의료소로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Rossi",
+     "zh-TW": "與洛西交談",
+     "zh-CN": "与洛茜交谈",
+     "ja": "ロッシと話す",
+     "ko": "로시와 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m6_17",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m6_17_001",
+         "speaker": {
+          "en": "Rossi",
+          "zh-TW": "洛西",
+          "zh-CN": "洛茜",
+          "ja": "ロッシ",
+          "ko": "로시"
+         },
+         "text": {
+          "en": "We're here! This is the clinic of the Mining Camp!",
+          "zh-TW": "我們到了！這裡就是礦區營地的診所。",
+          "zh-CN": "我们到了！这里就是矿区营地的诊所。",
+          "ja": "あ、ここ！　鉱区の診療所。",
+          "ko": "도착했어! 여기가 바로 광산 생활 구역의 진료소야."
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_008",
+         "speaker": {
+          "en": "Alia",
+          "zh-TW": "阿麗婭",
+          "zh-CN": "阿丽娅",
+          "ja": "アリア",
+          "ko": "아리야"
+         },
+         "text": {
+          "en": "You made it back! And there's not a scratch on you! Wonderful!",
+          "zh-TW": "你們回來啦！太好了，看上去沒有人受傷。",
+          "zh-CN": "你们回来啦！太好了，看上去没有人受伤。",
+          "ja": "皆さん、戻られたんですね！　怪我もなさそうで、安心しました……",
+          "ko": "돌아오셨군요! 정말 다행이에요. 다친 분은 없으신 것 같네요."
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_009",
+         "speaker": {
+          "en": "Rossi",
+          "zh-TW": "洛西",
+          "zh-CN": "洛茜",
+          "ja": "ロッシ",
+          "ko": "로시"
+         },
+         "text": {
+          "en": "Heheh. All thanks to our Endmin and friends.",
+          "zh-TW": "嘿嘿，多虧了管理員她們。",
+          "zh-CN": "嘿嘿，多亏了管理员她们。",
+          "ja": "へへっ、管理人のおかげだよ。",
+          "ko": "헤헤, 관리자님이랑 친구들 덕분이야."
+         },
+         "male": {
+          "zh-TW": "嘿嘿，多虧了管理員他們。",
+          "zh-CN": "嘿嘿，多亏了管理员他们。"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e2m6_17_1_001",
+           "text": {
+            "en": "Erm... We didn't do much, actually.",
+            "zh-TW": "不……我們沒做什麼。",
+            "zh-CN": "不……我们没做什么。",
+            "ja": "自分たちは、何もしていないけど……",
+            "ko": "음... 저희는 별로 한 게 없는데요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e2m6_17_010",
+         "speaker": {
+          "en": "Rossi",
+          "zh-TW": "洛西",
+          "zh-CN": "洛茜",
+          "ja": "ロッシ",
+          "ko": "로시"
+         },
+         "text": {
+          "en": "Is Medical Officer Yue inside?",
+          "zh-TW": "越醫生在裡面嗎？",
+          "zh-CN": "越医生在里面吗？",
+          "ja": "ユエ先生は中にいるの？",
+          "ko": "월 선생님은 안에 계셔?"
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_011",
+         "speaker": {
+          "en": "Alia",
+          "zh-TW": "阿麗婭",
+          "zh-CN": "阿丽娅",
+          "ja": "アリア",
+          "ko": "아리야"
+         },
+         "text": {
+          "en": "He just took a five-minute break, and he's already back at work...",
+          "zh-TW": "他剛休息了五分鐘，現在又回到崗位上了……",
+          "zh-CN": "他刚休息了五分钟，现在又回到岗位上了……",
+          "ja": "さっき、5分だけ休んで……今はもう仕事に戻っています。",
+          "ko": "방금 5분 정도 쉬시더니, 지금 또 자리로 돌아가셨어..."
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_002",
+         "speaker": {
+          "en": "Alia",
+          "zh-TW": "阿麗婭",
+          "zh-CN": "阿丽娅",
+          "ja": "アリア",
+          "ko": "아리야"
+         },
+         "text": {
+          "en": "The clinic used to be pretty empty with hardly any visitors. But it's now filled with injured people and we're running out of beds.",
+          "zh-TW": "這個小診所平常看不到什麼人，可是現在，傷患多得已經擠不下了。",
+          "zh-CN": "这个小诊所平时见不着什么人，可现在，伤员多得已经挤不下了。",
+          "ja": "小さな診療所ですから、普段はあまり人がいないのに、今は負傷者で溢れかえっていて……",
+          "ko": "평소에는 사람도 별로 없는 작은 진료소인데... 지금은 부상자가 너무 많아서 발 디딜 틈도 없어."
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I can imagine. Our medical staff at the Hub Base also have their hands full... Can your surgeon handle all this work on his own?",
+          "zh-TW": "可以想像，樞紐區基地的醫護人員壓力也很大……他一個人能應付得過來嗎？",
+          "zh-CN": "可以想象，枢纽区基地的医护人员压力也很大……他一个人能应付得过来吗？",
+          "ja": "中枢基地の医療スタッフだって、いっつも大変そうなのにさ。先生1人だけで、やれてるの？",
+          "ko": "거점 지역 기지에 있을 때도 의료진분들이 엄청나게 고생하시는 것 같았는데... 월 선생님 혼자서 여길 맡기엔 너무 힘들지 않을까요?"
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_004",
+         "speaker": {
+          "en": "Alia",
+          "zh-TW": "阿麗婭",
+          "zh-CN": "阿丽娅",
+          "ja": "アリア",
+          "ko": "아리야"
+         },
+         "text": {
+          "en": "Surgeon Yue has been here for years and he hasn't asked for help. He's an experienced medical officer from the HAS (Hongshan Academy of Sciences) and his treatments always work. We have faith in him.",
+          "zh-TW": "越醫生在這裡很多年了，他說自己可以解決，大家也都相信他。他是從宏科院來的醫生，經驗豐富，總是藥到病除。",
+          "zh-CN": "越医生在这里很多年了，他说自己可以解决，大家也都相信他。他是从宏科院来的医生，经验丰富，总是药到病除。",
+          "ja": "ユエ先生はここに来て長いですから。大丈夫と言ってくれる先生のことを、みんなもすごく信頼しています。先生は宏山科学院出身で、経験も豊富ですし、薬もよく効くんですよ。",
+          "ko": "월 선생님은 여기서 오랫동안 계셨거든요. 선생님께서 직접 해결할 수 있다고 하셨고, 저희도 그런 선생님을 믿어요. 예전에는 홍산 과학원의 의사로 계셨는데, 그래서 경험도 풍부하시고 의술도 엄청나게 뛰어나시죠."
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_005",
+         "speaker": {
+          "en": "Alia",
+          "zh-TW": "阿麗婭",
+          "zh-CN": "阿丽娅",
+          "ja": "アリア",
+          "ko": "아리야"
+         },
+         "text": {
+          "en": "You can find him in the clinic right now! I'm gonna stick around and help our nurse. Extra hands will help get things done.",
+          "zh-TW": "他就在診所裡！我打算留在這裡幫護理師的忙。多一個人多一份力量。",
+          "zh-CN": "他就在诊所里！我打算留在这里帮护士小姐的忙。多一个人多一份力量。",
+          "ja": "先生は診療所の中です。私はここで、看護師さんのお手伝いをしようと思います。今は1人でも多くの人手が必要ですから。",
+          "ko": "선생님은 지금 진료소 안에 계세요! 전 여기서 간호사님을 도와드리고 있을게요. 한 사람이라도 더 있으면 도움이 될 테니까요."
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_012",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Okay, get to it. The people here need your help.",
+          "zh-TW": "傷患就全靠你們了！",
+          "zh-CN": "伤员就全靠你们了！",
+          "ja": "うん、じゃあここは任せたよ！",
+          "ko": "부상자들을 잘 부탁드려요!"
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_013",
+         "speaker": {
+          "en": "Rossi",
+          "zh-TW": "洛西",
+          "zh-CN": "洛茜",
+          "ja": "ロッシ",
+          "ko": "로시"
+         },
+         "text": {
+          "en": "Alright then, you guys head in and ask around. I will talk to the crew mates we just saved. They probably have some clues about what's going on outside.",
+          "zh-TW": "那……你們先進去問問看吧，我還要去接一下剛剛獲救的工人們，說不定也能問到一些外面的線索。",
+          "zh-CN": "那……你们先进去问问看吧，我还要去接一下刚刚获救的工人们，说不定也能问到一些外面的线索。",
+          "ja": "じゃ……中で話を聞いてみたらいいんじゃない？　アタシはさっき助けた作業員を迎えに行ってくるから。外の状況も確認できるかもしれないし。",
+          "ko": "그럼... 먼저 안으로 들어가서 물어봐, 난 방금 구조된 작업자들을 데리러 가야 하거든. 어쩌면 외부 상황에 대한 단서를 얻을 수 있을지도 모르니까."
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_006",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "No problem. We'll split our forces, and share any new findings we come across.",
+          "zh-TW": "沒問題，我們分開行動，有什麼情報隨時同步。",
+          "zh-CN": "没问题，我们分开行动，有什么情报随时同步。",
+          "ja": "ええ、わかったわ。それぞれで動くことにしましょう。こちらも何かあればすぐに共有するから。",
+          "ko": "좋아, 그럼 우리 나눠서 움직이자. 새로운 정보가 있으면 바로바로 공유하고."
+         }
+        },
+        {
+         "key": "dlg_e2m6_17_007",
+         "speaker": {
+          "en": "Rossi",
+          "zh-TW": "洛西",
+          "zh-CN": "洛茜",
+          "ja": "ロッシ",
+          "ko": "로시"
+         },
+         "text": {
+          "en": "Of course, Perlica, Chen, and ... Endministrator. Catch you later.",
+          "zh-TW": "嗯！佩麗卡姐姐、陳千語姐姐，還有……管理員，那我們等一會見囉。",
+          "zh-CN": "嗯！佩丽卡姐姐，陈千语姐姐，还有……管理员，那我们等会儿见咯。",
+          "ja": "うん！　じゃ、ペリカ姉さん、チェン姉さん……えっと、管理人も……また、あとで。",
+          "ko": "응! 펠리카 언니, 진천우 언니, 그리고... 관리자님, 그럼 조금 이따 봬요!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m6_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Ask Medical Officer Yue about the situation",
+     "zh-TW": "向越醫生瞭解情況",
+     "zh-CN": "向越医生了解情况",
+     "ja": "ユエ先生に事情を聞く",
+     "ko": "닥터 월에게 상황을 파악하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Search 2F of the clinic for Alfass",
+     "zh-TW": "在醫療站二樓尋找艾爾法斯",
+     "zh-CN": "在医疗站二楼寻找艾尔法斯",
+     "ja": "診療所の2階でアルファスを捜す",
+     "ko": "의료소 2층에서 엘파스를 찾기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m6_19",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m6_19_001",
+         "speaker": {
+          "en": "Medical Officer Yue",
+          "zh-TW": "越醫生",
+          "zh-CN": "越医生",
+          "ja": "ユエ先生",
+          "ko": "닥터 월"
+         },
+         "text": {
+          "en": "Anything I can help you with, friends from Endfield?",
+          "zh-TW": "終末地的諸位，還有什麼事嗎？",
+          "zh-CN": "终末地的诸位，还有什么事吗？",
+          "ja": "どうしたんだ？　何か聞きたいことでも？",
+          "ko": "엔드필드의 여러분, 혹시 무슨 볼일이라도 있으신가요?"
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e2m6_19_1_001",
+           "text": {
+            "en": "We're looking for an SAR crew mate named Alfass.",
+            "zh-TW": "我們在尋找一名叫艾爾法斯的搜救隊員。",
+            "zh-CN": "我们在寻找一名叫艾尔法斯的搜救队员。",
+            "ja": "救助隊員のアルファスを探している。",
+            "ko": "엘파스라는 구조대원을 찾고 있어요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e2m6_19_002",
+             "speaker": {
+              "en": "Medical Officer Yue",
+              "zh-TW": "越醫生",
+              "zh-CN": "越医生",
+              "ja": "ユエ先生",
+              "ko": "닥터 월"
+             },
+             "text": {
+              "en": "You'll find him in the clinic, second floor, the bed further in. Not too hurt physically, but... he's pretty shaken up. Try not to say or do anything that might set him off.",
+              "zh-TW": "他就在裡面，二樓靠裡面的位置。他的傷不算重，但是……情緒才剛剛穩定，你們注意不要刺激到他。",
+              "zh-CN": "他就在里面，二楼靠里的位置。他的伤不算重，但是……情绪才刚刚稳定，你们注意不要刺激到他。",
+              "ja": "2階の奥にいるよ。傷はそこまで深くないが……落ち着いてきたところだ。無理はさせないでくれ。",
+              "ko": "여기에 계신 분이네요. 2층 안쪽으로 들어가시면 돼요. 부상이 심한 건 아니지만... 이제야 좀 안정된 상태니까, 너무 무리하지 않게 부탁드릴게요."
+             }
+            },
+            {
+             "key": "dlg_e2m6_19_003",
+             "speaker": {
+              "en": "Perlica",
+              "zh-TW": "佩麗卡",
+              "zh-CN": "佩丽卡",
+              "ja": "ペリカ",
+              "ko": "펠리카"
+             },
+             "text": {
+              "en": "Thank you, sir. Don't worry, we'll keep your words in mind.",
+              "zh-TW": "多謝了，放心，我們會注意的。",
+              "zh-CN": "多谢了，放心，我们会注意的。",
+              "ja": "ええ、わかりました。ありがとうございます。",
+              "ko": "감사합니다. 걱정하지 마세요, 주의할게요."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e2m6_19_1_002",
+           "text": {
+            "en": "We're good for now.",
+            "zh-TW": "我們暫時不需要幫助。",
+            "zh-CN": "我们暂时不需要帮助。",
+            "ja": "今のところは大丈夫だ。",
+            "ko": "아니요, 지금은 별일 없어요."
+           },
+           "lines": [
+            {
+             "key": "dlg_e2m6_19_004",
+             "speaker": {
+              "en": "Medical Officer Yue",
+              "zh-TW": "越醫生",
+              "zh-CN": "越医生",
+              "ja": "ユエ先生",
+              "ko": "닥터 월"
+             },
+             "text": {
+              "en": "Alright. I'll get back to work. Talk to me any time if you need my support.",
+              "zh-TW": "那我先繼續工作了，有需要幫助的地方再來找我就好。",
+              "zh-CN": "那我先继续工作了，有需要帮助的地方再来找我就好。",
+              "ja": "なら、仕事に戻るよ。何かあれば、いつでも来てくれていい。",
+              "ko": "그럼 전 다시 일하러 가볼게요. 도움이 필요하시면 언제든지 불러 주세요."
+             }
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m6_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Alfass",
+     "zh-TW": "與艾爾法斯交談",
+     "zh-CN": "与艾尔法斯交谈",
+     "ja": "アルファスと話す",
+     "ko": "엘파스와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#9",
+    "e2m6_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Meet with Rossi",
+     "zh-TW": "與洛西會合",
+     "zh-CN": "与洛茜会合",
+     "ja": "ロッシと合流する",
+     "ko": "로시와 합류하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Search 1F of the clinic for Alfass",
+     "zh-TW": "在醫療站一樓尋找艾爾法斯",
+     "zh-CN": "在医疗站一楼寻找艾尔法斯",
+     "ja": "診療所の1階でアルファスを捜す",
+     "ko": "의료소 1층에서 엘파스를 찾기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m6_20",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m6_20_001",
+         "speaker": {
+          "en": "Helpless Patient {e2m6-Helpless Patient}",
+          "zh-TW": "無助的病人{e2m6-無助的病人}",
+          "zh-CN": "无助的病人{e2m6-无助的病人}",
+          "ja": "無力な患者{e2m6-心細い患者}",
+          "ko": "무력한 환자 {e2m6 - 무력한 환자}"
+         },
+         "text": {
+          "en": "The Blight... It's eating right through my eyes...",
+          "zh-TW": "侵蝕……好像刻在我的眼睛裡……",
+          "zh-CN": "侵蚀……好像刻在我的眼睛里……",
+          "ja": "侵蝕が……目の奥に刻まれてるみたいだ……",
+          "ko": "침식이... 아직도 내 눈에 생생하게 남아있어..."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e2m6_20_1_001",
+           "text": {
+            "en": "Calm down. You're at a safe place.",
+            "zh-TW": "冷靜一點，你在這裡很安全。",
+            "zh-CN": "冷静一点，你在这里很安全。",
+            "ja": "落ち着いて。もう大丈夫だ。",
+            "ko": "진정하세요, 여기는 안전해요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e2m6_20_002",
+         "speaker": {
+          "en": "Helpless Patient {e2m6-Helpless Patient}",
+          "zh-TW": "無助的病人{e2m6-無助的病人}",
+          "zh-CN": "无助的病人{e2m6-无助的病人}",
+          "ja": "無力な患者{e2m6-心細い患者}",
+          "ko": "무력한 환자 {e2m6 - 무력한 환자}"
+         },
+         "text": {
+          "en": "Get me out of the place... Run, you fools... AAAARRGGH...",
+          "zh-TW": "我不要待在那種地方……快逃吧……啊啊……",
+          "zh-CN": "我不要待在那种地方……快逃吧……啊啊……",
+          "ja": "ここは嫌だ……早く逃げないと……ああ……",
+          "ko": "더 이상 여기 있고 싶지 않아... 빨리 도망쳐야... 으아악..."
+         }
+        },
+        {
+         "key": "dlg_e2m6_20_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "A traumatic stress reaction... Just leave him by himself for now, Endministrator.",
+          "zh-TW": "……是急性壓力反應，讓他冷靜一下吧，管理員。",
+          "zh-CN": "……是应激反应，让他冷静一会儿吧，管理员。",
+          "ja": "……ストレス反応ね。管理人、しばらく1人にしてあげましょう。",
+          "ko": "...외상후 스트레스 장애야. 관리자, 안정을 찾을 때까지 기다리자."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m6_21",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m6_21_001",
+         "speaker": {
+          "en": "Distressed Patient {e2m6-Distressed Patient}",
+          "zh-TW": "痛苦的病人{e2m6-痛苦的病人}",
+          "zh-CN": "痛苦的病人{e2m6-痛苦的病人}",
+          "ja": "苦しそうな患者{e2m6-苦しそうな患者}",
+          "ko": "고통에 찬 환자 {e2m6 - 고통에 찬 환자}"
+         },
+         "text": {
+          "en": "Hngh ... it hurts ... it really, really hurts...",
+          "zh-TW": "痛，痛啊……好痛……",
+          "zh-CN": "疼，疼啊……好疼……",
+          "ja": "いた、痛い……痛いよ……",
+          "ko": "아파, 아파... 너무 아파..."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m6_22",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m6_22_001",
+         "speaker": {
+          "en": "Nurse {Nurse in Yue's Clinic}",
+          "zh-TW": "護理師{越醫生診所的護理師}",
+          "zh-CN": "护士{越医生诊所的护士}",
+          "ja": "看護師{ユエ先生の診療所にいる看護師}",
+          "ko": "간호사 {닥터 월 진료소의 간호사}"
+         },
+         "text": {
+          "en": "Can't you see I'm busy...? Didn't even find a chance to eat something.",
+          "zh-TW": "我已經忙不過來了……一整天什麼也沒吃。",
+          "zh-CN": "我已经忙不过来了……一整天什么也没吃。",
+          "ja": "目が回る……1日、何も食べてないし……",
+          "ko": "정말 눈코 뜰 새 없이 바빠요... 오늘 하루 종일 아무것도 못 먹었어요."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e2m6_22_1_001",
+           "text": {
+            "en": "You're working really hard.",
+            "zh-TW": "你們太辛苦了。",
+            "zh-CN": "你们太辛苦了。",
+            "ja": "皆、頑張ったんだね……",
+            "ko": "정말 고생이 많으시네요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e2m6_22_002",
+         "speaker": {
+          "en": "Nurse {Nurse in Yue's Clinic}",
+          "zh-TW": "護理師{越醫生診所的護理師}",
+          "zh-CN": "护士{越医生诊所的护士}",
+          "ja": "看護師{ユエ先生の診療所にいる看護師}",
+          "ko": "간호사 {닥터 월 진료소의 간호사}"
+         },
+         "text": {
+          "en": "I can manage, but my patients are having it worse... And the injured and wounded keep coming in. We're desperately short on trained medical staff.",
+          "zh-TW": "病人們才是最難受的，我還能堅持……但傷患還在源源不斷地送過來。我們現在太缺乏受過醫療訓練的人了。",
+          "zh-CN": "病人们才是最难受的，我还能坚持……但伤员还在源源不断地送过来。我们现在太缺受过医疗培训的人了。",
+          "ja": "一番つらいのは患者。私はまだ、大丈夫……でも、けが人が増え続けていて、医療訓練を受けたことのある人が足りなくて。",
+          "ko": "환자들이 제일 힘들죠, 뭐. 저는 아직 버틸만해요... 하지만 부상자들이 끊임없이 들어오고 있어서... 지금 저희한테는 치료 경험이 있는 사람이 너무 부족한 상황이에요."
+         }
+        },
+        {
+         "key": "dlg_e2m6_22_003",
+         "speaker": {
+          "en": "Nurse {Nurse in Yue's Clinic}",
+          "zh-TW": "護理師{越醫生診所的護理師}",
+          "zh-CN": "护士{越医生诊所的护士}",
+          "ja": "看護師{ユエ先生の診療所にいる看護師}",
+          "ko": "간호사 {닥터 월 진료소의 간호사}"
+         },
+         "text": {
+          "en": "I really hope we'll live till help arrives.",
+          "zh-TW": "希望能順利撐到救援趕到。",
+          "zh-CN": "希望能顺利撑到救援赶到。",
+          "ja": "救援が到着するまで、持ちこたえられたら……",
+          "ko": "구조대가 도착할 때까지 무사히 버틸 수 있길 바랄 뿐이죠."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m6_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Jenner",
+     "zh-TW": "與詹娜交談",
+     "zh-CN": "与詹娜交谈",
+     "ja": "ジェンナーと話す",
+     "ko": "제너와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Resolve the emergency at the Mining Camp",
+     "zh-TW": "解決礦區營地內的緊急狀況",
+     "zh-CN": "解决矿区营地内的紧急情况",
+     "ja": "鉱区居住地で起きた緊急事態に対応する",
+     "ko": "광산 생활 구역의 긴급 상황을 해결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#19",
+    "e2m6_q#3",
+    "e2m6_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi around Tata",
+     "zh-TW": "擊敗包圍塔塔的天使",
+     "zh-CN": "击败包围塔塔的天使",
+     "ja": "タタを囲んでいるアンゲロスを倒す",
+     "ko": "타타를 둘러싼 아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e2m6_16",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e2m6_16_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Great job, Tata! You protected these kids!",
+          "zh-TW": "塔塔保護了他們啊，做得真棒！",
+          "zh-CN": "塔塔保护了他们呀，干得真棒！",
+          "ja": "タタ……みんなのこと、守ってくれたんだ……えらいよ！",
+          "ko": "타타, 네가 지켜주고 있었구나. 잘했어!"
+         }
+        },
+        {
+         "key": "dlg_e2m6_16_002",
+         "speaker": {
+          "en": "Tata {TA-TA Prototype}",
+          "zh-TW": "塔塔{TA-TA原型機}",
+          "zh-CN": "塔塔{TA-TA原型机}",
+          "ja": "タタ{TA-TA試作モデル}",
+          "ko": "타타 {TA-TA 프로토타입}"
+         },
+         "text": {
+          "en": "*Happy emote*",
+          "zh-TW": "（開心的表情）",
+          "zh-CN": "（开心的表情）",
+          "ja": "（嬉しそうな顔）",
+          "ko": "(신나는 표정)"
+         }
+        },
+        {
+         "key": "dlg_e2m6_16_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Thank goodness nothing terrible happened. Chen, we must pay attention to Tata's safety.",
+          "zh-TW": "還好沒有發生意外，陳，我們要更關注塔塔的安全。",
+          "zh-CN": "还好没有发生意外，陈，我们要更关注塔塔的安全。",
+          "ja": "無事でよかった……チェン、この先はもっとタタに気を配るようにしましょう。",
+          "ko": "늦지 않게 와서 정말 다행이야. 타타의 안전에 조금 더 신경 써야 할 것 같아."
+         }
+        },
+        {
+         "key": "dlg_e2m6_16_004",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "OK! Leave that to me!",
+          "zh-TW": "交給我吧！",
+          "zh-CN": "交给我吧！",
+          "ja": "うん、任せてよ！",
+          "ko": "나한테 맡겨!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m6_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Resolve the emergency at the Mining Camp",
+     "zh-TW": "解決礦區營地內的緊急狀況",
+     "zh-CN": "解决矿区营地内的紧急情况",
+     "ja": "鉱区居住地で起きた緊急事態に対応する",
+     "ko": "광산 생활 구역의 긴급 상황을 해결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m6_q#18",
+    "e2m6_q#7",
+    "e2m6_q#21",
+    "e2m6_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi invading the Mining Camp",
+     "zh-TW": "擊敗入侵礦區營地的天使",
+     "zh-CN": "击败入侵矿区营地的天使",
+     "ja": "鉱区居住地に侵入したアンゲロスを倒す",
+     "ko": "광산 생활 구역에 침입한 아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m6_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m6_3_001",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Happy emote*",
+        "zh-TW": "（開心的表情）",
+        "zh-CN": "（开心的表情）",
+        "ja": "（嬉しそうな顔）",
+        "ko": "(신나는 표정)"
+       }
+      },
+      {
+       "key": "dlg_e2m6_3_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Why is Tata so excited? Is it because of its functional upgrade? Do you want to try it out?",
+        "zh-TW": "塔塔這麼興奮啊？是因為剛升級了功能，有些躍躍欲試嗎？",
+        "zh-CN": "塔塔这么兴奋呀？是因为刚升级了功能，有些跃跃欲试吗？",
+        "ja": "タタ、ご機嫌だね。機能のアップグレードってやつ、嬉しかったのかな。",
+        "ko": "타타가 엄청나게 신난 것 같은데? 방금 업그레이드한 기능을 사용해 볼 수 있어서 그런 건가?"
+       }
+      },
+      {
+       "key": "dlg_e2m6_3_003",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Sweet emote*",
+        "zh-TW": "（乖巧的表情）",
+        "zh-CN": "（乖巧的表情）",
+        "ja": "（いい子にしている顔）",
+        "ko": "(얌전한 표정)"
+       }
+      },
+      {
+       "key": "dlg_e2m6_3_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I totally understand how you feel! Every time I learn a new move, I start itching for my next fight with a true master!",
+        "zh-TW": "我懂你的感覺！每次學到新的劍招，我也想找個高手好好練練。",
+        "zh-CN": "我懂你的感觉！每次学到新的剑招，我也想找个高手好好练练。",
+        "ja": "うんうん、わかるわかる。あたしも新しい剣法覚えたときとか、強い相手と手合わせしたくなるもんね。",
+        "ko": "무슨 느낌인지 알겠어! 나도 새로운 검술을 배울 때마다 고수랑 대련해 보고 싶다는 생각이 들거든."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m6_3_1_001",
+         "text": {
+          "en": "You seem to have a good understanding of Tata's emotes.",
+          "zh-TW": "你對塔塔的表情已經解讀得這麼深了嗎？",
+          "zh-CN": "你对塔塔的表情已经解读得这么深了吗？",
+          "ja": "タタの表情から、気持ちまでわかるようになったの？",
+          "ko": "타타의 표정만 보고도 무슨 말을 하고 싶은지 알 수 있는 거야?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m6_3_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Of course I can. Tata's emotes convey a rich variety of fine emotions, you know. Come on, Tata, show us what you've got.",
+        "zh-TW": "可不是嘛。塔塔的表情還是有很多細微差別的。來，塔塔，表現一下。",
+        "zh-CN": "可不是嘛。塔塔的表情还是有很多细微差别的。来，塔塔，表现一下。",
+        "ja": "うん、もちろん！　タタ、結構いろんな顔するんだよね。ほれ……タタ、見せてあげてよ。",
+        "ko": "당연하지. 타타의 표정에는 아주 미세한 차이가 있다고. 그렇지, 타타? 한번 보여줘."
+       }
+      },
+      {
+       "key": "dlg_e2m6_3_006",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Happy emote*",
+        "zh-TW": "（開心的表情）",
+        "zh-CN": "（开心的表情）",
+        "ja": "（嬉しそうな顔）",
+        "ko": "(신나는 표정)"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m6_3_2_003",
+         "text": {
+          "en": "I got no idea what this means.",
+          "zh-TW": "猜不出來。",
+          "zh-CN": "猜不出来。",
+          "ja": "さっぱりわからない。",
+          "ko": "모르겠어..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m6_3_2_001",
+         "text": {
+          "en": "Wanna reach the Protocol Signal Tower quickly?",
+          "zh-TW": "想趕快抵達協議電波塔？",
+          "zh-CN": "想赶紧抵达协议信号塔？",
+          "ja": "「早く電波塔に行きたい」かな。",
+          "ko": "얼른 프로토콜 신호탑으로 가고 싶다고?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m6_3_2_002",
+         "text": {
+          "en": "Wanna check out Chen's new moves?",
+          "zh-TW": "想看看陳千語的新劍招？",
+          "zh-CN": "想看看陈千语的新剑招？",
+          "ja": "「チェンの新しい剣技を見たい」とか。",
+          "ko": "진천우의 새로운 기술을 보고 싶다고?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m6_3_007",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You're happy to be traveling again! That's what you're trying to tell us, right, Tata?",
+        "zh-TW": "「很開心又能繼續上路了！」是這個意思，對吧塔塔？",
+        "zh-CN": "“很开心又能继续上路了！”是这个意思，对吧塔塔？",
+        "ja": "「また一緒に旅ができて嬉しい」……だよね、タタ！",
+        "ko": "'다시 출발할 수 있어서 진짜 기뻐!'라는 뜻이야, 맞지, 타타?"
+       }
+      },
+      {
+       "key": "dlg_e2m6_3_008",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Happy emote*",
+        "zh-TW": "（開心的表情）",
+        "zh-CN": "（开心的表情）",
+        "ja": "（嬉しそうな顔）",
+        "ko": "(신나는 표정)"
+       }
+      },
+      {
+       "key": "dlg_e2m6_3_009",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ooh. And I think Perlica's emote is trying to tell us this: \"Enough, team. We should get moving.\"",
+        "zh-TW": "順便，佩麗卡現在的表情，是在催促我們，「差不多了，繼續趕路吧」。",
+        "zh-CN": "顺便，佩丽卡现在的表情，是在催促我们，“差不多了，继续赶路吧”。",
+        "ja": "ついでに、今のペリカは……「もう十分でしょ、早く行きましょう」って顔だね。",
+        "ko": "그리고 지금 펠리카의 표정은 '이제 그만하고 얼른 가자'라고 우릴 재촉하는 표정이고."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m6_3_3_001",
+         "text": {
+          "en": "Now that emote is super obvious.",
+          "zh-TW": "這個我倒是一看就知道了。",
+          "zh-CN": "这个我倒是一看便知。",
+          "ja": "それは、一目でわかる。",
+          "ko": "그건 나도 바로 알겠더라고..."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m6_3_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Ahem...",
+        "zh-TW": "……嗯。",
+        "zh-CN": "……嗯。",
+        "ja": "……ふぅ。",
+        "ko": "...응."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m6_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m6_4_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These wounds... They were made by a master of the blade.",
+        "zh-TW": "這些傷口……動手的人是用劍的高手。",
+        "zh-CN": "这些伤口……动手的人是用剑的高手。",
+        "ja": "うーん、この切り口の感じ、剣の遣い手だと思うけどな。",
+        "ko": "이 상처들... 검을 엄청나게 잘 쓰는 사람이 분명해."
+       }
+      },
+      {
+       "key": "dlg_e2m6_4_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Blade wounds? I'll need to think about this...",
+        "zh-TW": "用劍？讓我想想……",
+        "zh-CN": "用剑？让我想想……",
+        "ja": "剣？　それは……",
+        "ko": "검을 쓴다고? 잠시만..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "dlg_e2m6_6",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m6_6_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "They're still alive. Someone spared them.",
+        "zh-TW": "他們還活著，有人留了他們一命。",
+        "zh-CN": "他们还活着，有人留了他们一命。",
+        "ja": "まだ息がある……命までは奪わなかったみたいね。",
+        "ko": "아직 숨을 쉬고 있어... 일부러 급소를 피해서 공격한 것 같아."
+       }
+      },
+      {
+       "key": "dlg_e2m6_6_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Spared them? That doesn't sound like Wulfgard to me.",
+        "zh-TW": "狼衛居然還會手下留情？",
+        "zh-CN": "狼卫居然还会手下留情？",
+        "ja": "ウルフガードも……手加減、知ってたんだね？",
+        "ko": "울프가드가 봐줬다는 거야?"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e2m6_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Alright, let's go meet our friend from the Pack.",
+        "zh-TW": "走吧，該見一見那位狼群的朋友了。",
+        "zh-CN": "走吧，该见一见那位狼群的朋友了。",
+        "ja": "行きましょう。狼群の、私たちの仲間に会いに。",
+        "ko": "가자, 그 울프팀의 친구를 만나러 가야겠어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m6_13",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m6_13_001",
+       "speaker": {
+        "en": "Rossi",
+        "zh-TW": "洛西",
+        "zh-CN": "洛茜",
+        "ja": "ロッシ",
+        "ko": "로시"
+       },
+       "text": {
+        "en": "Endmin! You're here.",
+        "zh-TW": "管理員！你們來啦。",
+        "zh-CN": "管理员！你们来啦。",
+        "ja": "管理人！　来てくださったんですね！",
+        "ko": "관리자님! 언니랑 친구도 왔네!"
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_002",
+       "speaker": {
+        "en": "Rossi",
+        "zh-TW": "洛西",
+        "zh-CN": "洛茜",
+        "ja": "ロッシ",
+        "ko": "로시"
+       },
+       "text": {
+        "en": "This is Royle, and this is the Endmin I've mentioned before. So, Royle, go ahead and tell us what happened. The Endmin can definitely help!",
+        "zh-TW": "這位是羅伊爾，這位就是我提到過的管理員。你把情況再說一遍吧，管理員一定能幫上忙！",
+        "zh-CN": "这位是罗伊尔，这位就是我提到过的管理员。你把情况再说一遍吧，管理员肯定能帮上忙！",
+        "ja": "この人はロイル。こちらはさっき話した管理人ね。さっきの話、もう一回してもらっていい？　管理人なら、絶対なんとかしてくれるから！",
+        "ko": "여기는 로일이에요, 이분은 내가 얘기했던 관리자님! 얼른 다시 한번 상황을 설명해 봐, 관리자님께서 분명 도와주실 수 있을 거니까!"
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_003",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "Really? Endmin, will you go and save my friends in the team?",
+        "zh-TW": "真的嗎？你能把我的隊友們帶回來嗎？",
+        "zh-CN": "真的吗？你能把我的队友们带回来吗？",
+        "ja": "ほ、本当ですか！？　仲間たちを助けて貰えませんか？",
+        "ko": "정말인가요? 저희 팀원들을 데려와 주실 수 있는 겁니까?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m6_13_1_001",
+         "text": {
+          "en": "Slow down. Tell me what happened first.",
+          "zh-TW": "別急，先說說是怎麼一回事。",
+          "zh-CN": "别着急，先说说是怎么一回事。",
+          "ja": "まずは状況を教えて。",
+          "ko": "진정하세요, 무슨 일인지 천천히 말씀해 보시겠어요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m6_13_004",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "Okay, okay... So this is what happened. We were one of the first survey teams to be sent out there to look for survivors... There were three of us, me included.",
+        "zh-TW": "好的……是這樣的，我們是最早被派出去搜索倖存者的探查隊之一，連我在內一共有三個人。",
+        "zh-CN": "好的……是这样的，我们是最早被派出去搜索幸存者的探查队之一，连我在内一共有三个人。",
+        "ja": "はい……僕は最初に生存者を探しに向かった調査隊の一員なんです。メンバーは全部で3人でした。",
+        "ko": "후우... 저희는 생존자 수색을 위해 첫 번째로 파견된 탐사대 중 하나였습니다. 절 포함해서 총 세 명으로 구성되어 있고요."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_005",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "We knew the shockwave was a threat, so we got ourselves a twenty-minute window of opportunity. Our task was to identify the danger zones, clear a path, and make things easier for the SAR crew and their rescue work.",
+        "zh-TW": "由於有震盪波的威脅，我們只有二十分鐘的行動時間。重點是探查危險，開拓路線，方便下一批搜救隊進行搜索。",
+        "zh-CN": "由于有震荡波的威胁，我们只有二十分钟的行动时间。重点是探查危险，开拓路线，方便下一批搜救队进行搜索。",
+        "ja": "パルス波のせいで動ける時間は20分に制限されていましたから……主な任務は危険な場所の確認と安全ルートの確保、そして救助隊が動きやすくするための準備です。",
+        "ko": "충격파가 언제 발생할지 모르기 때문에 저희한테 주어진 시간은 불과 20분 정도였습니다. 가장 중요한 임무는 위험 지역을 탐사하고 길을 개척하는 거였고요. 다음 구조대의 탐색이 순조롭게 진행될 수 있도록 말입니다."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_006",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "But ... we were too impatient and pushed too deep... We got really close to an Ankhor.",
+        "zh-TW": "但……我們有點太心急了，深入到了錨點附近……",
+        "zh-CN": "但……我们有点太心急了，深入到了锚点附近……",
+        "ja": "なのに、つい焦って……アンカーの近くまで入り込んでしまって……",
+        "ko": "근데... 저희가 너무 성급했습니다. 앵커 부근 깊숙한 곳까지 들어가 버렸거든요..."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Close to an Ankhor?",
+        "zh-TW": "錨點附近？",
+        "zh-CN": "锚点附近？",
+        "ja": "アンカーの近くまで……？",
+        "ko": "앵커 부근이요?"
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_008",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "Yes... A senior mate of the crew said he saw an Ankhorfall with his own eyes in his last survey run.",
+        "zh-TW": "對……隊裡有位前輩說，他上次出來探查的時候，親眼看到了錨點墜落。",
+        "zh-CN": "对……队里有位前辈说，他上次出来探查的时候，亲眼看到了锚点坠落。",
+        "ja": "はい……同じ調査隊の先輩が、前の調査でアンカーが落ちるのを見たらしく……",
+        "ko": "네... 탐사대의 선배님이 말씀하시길, 지난번 탐사 때 앵커가 추락하는 걸 직접 보셨다고 하셨거든요."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_009",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "The barrier blocking the way to the Cradle of the Ages appeared after the Ankhorfall... We thought these two events were related.",
+        "zh-TW": "世代搖籃入口處的屏障是在錨點墜落後才出現的……我們懷疑二者之間有所關聯。",
+        "zh-CN": "世代摇篮入口处的屏障是在锚点坠落后才出现的……我们怀疑二者之间有所联系。",
+        "ja": "時代揺籠の入口のバリアは、アンカーが落ちた直後にできたって。だから、何か関係があるんじゃないかと思ったんです。",
+        "ko": "세대의 요람 입구 쪽의 보호벽도 앵커가 추락한 다음에 나타난 겁니다... 저희는 그 둘 사이에 뭔가 연관이 있을지도 모른다고 추측하고 있고요."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_010",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "But then, the Ankhor started giving off shockwaves before we could even get close enough...",
+        "zh-TW": "但沒等我們靠近，錨點就釋放出了震盪波……",
+        "zh-CN": "但没等我们靠近，锚点就释放出了震荡波……",
+        "ja": "でも、近づこうとしたときに、アンカーから急にパルス波が……",
+        "ko": "근데 저희가 가까이 다가가기도 전에 앵커가 충격파를 방출했습니다...."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_011",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Shockwaves? But you got back without a scratch. How did you pull that off?",
+        "zh-TW": "震盪波？你居然毫髮無傷地挺過來了？是怎麼做到的？",
+        "zh-CN": "震荡波？你居然毫发无伤地挺过来了？是怎么做到的？",
+        "ja": "パルス波で……ケガしなかったってこと？　どうやって？",
+        "ko": "충격파요? 하지만 보기에는 큰 상처가 없으신 것 같은데, 어떻게 된 일이죠?"
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_012",
+       "speaker": {
+        "en": "Rossi",
+        "zh-TW": "洛西",
+        "zh-CN": "洛茜",
+        "ja": "ロッシ",
+        "ko": "로시"
+       },
+       "text": {
+        "en": "That's your key finding, Royle. Show our friends what you've found.",
+        "zh-TW": "這就是關鍵點了，羅伊爾，你把那個拿給他們看看。",
+        "zh-CN": "这就是关键了，罗伊尔，你把那个拿给他们看看。",
+        "ja": "ロイル、見せてあげてよ。それがポイントなんだから。",
+        "ko": "그게 바로 핵심이야. 로일, 그걸 꺼내서 보여줘."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_013",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "I don't know what exactly happened... I just grabbed this branch in a moment of desperation... Here, this one!",
+        "zh-TW": "我也不知道發生了什麼……當時情急之下，我抓住了一旁的樹枝……就是這個！",
+        "zh-CN": "我也不知道发生了什么……当时情急之下，我抓住了一旁的树枝……就是这个！",
+        "ja": "これです……！　あのときはとにかく必死で、側にあった枝を無我夢中で掴んで……",
+        "ko": "저도 어떻게 된 건지는 모르겠는데... 그때 너무 급하다 보니 옆에 있던 나뭇가지를 잡았거든요... 이겁니다!"
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_014",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "An Originium formation shaped like a branch...",
+        "zh-TW": "源石結構的樹枝……",
+        "zh-CN": "源石结构的树枝……",
+        "ja": "……源石構造の枝……",
+        "ko": "오리지늄의 구조를 가진 나뭇가지..."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_015",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "This branch suddenly glowed and everything around me flashed... I didn't get a clear look of what exactly happened, but it managed to block the shockwave.",
+        "zh-TW": "這根樹枝突然發出了光，周圍就閃了一下……我沒看清楚，但確實擋住了震盪波。",
+        "zh-CN": "这根树枝突然发出了光，周围就闪了一下……我没看清楚，但确实挡住了震荡波。",
+        "ja": "この枝が光ったと思ったら、周りも光って……はっきり見たわけじゃないんですけど、パルス波を防いでくれたのは間違いありません！",
+        "ko": "이 나뭇가지가 갑자기 빛을 내더니, 주변이 반짝거리기 시작했습니다... 제대로 본 건 아니지만, 분명히 충격파를 막아줬고요."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_016",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Really? Does that mean we can use this thing to get rid of the Ankhor?",
+        "zh-TW": "真的嗎？那我們是不是可以藉助它去解決錨點？",
+        "zh-CN": "真的吗？那我们是不是可以借助它去解决锚点？",
+        "ja": "ほんと？　なら、それ使えばアンカーもさ……",
+        "ko": "진짜요? 그럼 우리도 이걸로 앵커 문제를 해결할 수 있는 거 아닌가?"
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_017",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Hmm... No. This branch has gone inert.",
+        "zh-TW": "……不行，看上去它已經失去活性了。",
+        "zh-CN": "……不行，看上去它已经失去活性了。",
+        "ja": "……残念だけれど、この枝はもう使えないみたいね。",
+        "ko": "그건 어려워... 이미 활성을 잃은 것 같거든."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_018",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "We just kept running and running, but the shockwaves demolished the road... I-I was the only one ... who made it back...",
+        "zh-TW": "我們逃了一路，但震盪波直接摧毀了路面，只有我跑了回來……只有我一個……",
+        "zh-CN": "我们逃了一路，但震荡波直接摧毁了路面，只有我跑了回来……只有我一个……",
+        "ja": "逃げている途中、パルス波で道が崩れて……戻ってこられたのは僕1人だったんです……",
+        "ko": "저희는 계속해서 도망쳤습니다. 하지만 충격파 때문에 길이 바로 끊겨버리면서 저만 도망쳐올 수 있었죠... 저, 단 한 명만요..."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_019",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "But... But I believe they're still alive! Perhaps they found other branches! Endmin! PLEASE! Please head out there and save them!",
+        "zh-TW": "但我相信他們還活著！或許他們能找到別的樹枝呢？管理員，請、請一定要救救他們！！",
+        "zh-CN": "但我相信他们还活着！或许他们能找到别的树枝呢？管理员，请、请一定要救救他们！！",
+        "ja": "でも、皆は生きていると思うんです！　他の枝を見つけているかもしれません！　管理人さん、お願いします。どうか助けてあげてください！",
+        "ko": "하지만 전 아직도 동료들이 살아 있을 거라고 믿습니다! 어쩌면 다른 대원들도 또 다른 나뭇가지를 찾았을지도 모르지 않습니까? 관리자님, 제발... 제발 제 동료들을 구해주세요!"
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_020",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I understand how you feel, but we must find a way that can reliably negate the shockwave...",
+        "zh-TW": "我理解你的心情，但我們先得找到能夠抵禦震盪波的方法……",
+        "zh-CN": "我理解你的心情，但我们先得找到能够抵御震荡波的方法……",
+        "ja": "気持ちはわかるけれど、まずはパルス波の対策方法を見つけなければいけません。",
+        "ko": "마음은 충분히 이해해요. 하지만 먼저 충격파에 대응할 방법을 찾아야만 해요..."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_021",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This Originium branch has a very unique structure. The only one capable of molding the crystal into this form is...",
+        "zh-TW": "這種源石樹枝非常特殊，能把源石重塑到這種程度的……",
+        "zh-CN": "这种源石树枝十分特殊，能把源石重塑到这种程度的……",
+        "ja": "それに、この「源石の枝」……普通では考えられない。源石をこれほどまで再構築できるのは……",
+        "ko": "이 오리지늄 나뭇가지는 굉장히 특별해요. 오리지늄을 이 정도까지 재구성할 수 있다면..."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_022",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Endmin's memories have not returned. There is no way for us to verify this link.",
+        "zh-TW": "管理員還沒有恢復記憶，我們沒辦法確認其中的關聯。",
+        "zh-CN": "管理员还没有恢复记忆，我们没办法确认其中的联系。",
+        "ja": "管理人はまだ記憶が戻っていませんし、詳しいことまではわかりませんが……",
+        "ko": "관리자의 기억이 아직 돌아오지 않아서... 저희도 그 연관성을 확인할 방법이 없네요."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_023",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "I believe I saw something like this branch! Right in our very own camp!",
+        "zh-TW": "關於這樹枝，我在我們營地裡看到過一樣的東西！",
+        "zh-CN": "关于这树枝，我在我们营地里见到过一样的东西！",
+        "ja": "そうだ！　似たような枝なら、この居住地にもあるはずです！　見たことがあります！",
+        "ko": "아, 이런 나뭇가지라면... 이쪽 생활 구역에서 똑같은 걸 본 적 있습니다!"
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_024",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Really? If we can get a replacement, we'll be able to get close to the Ankhor.",
+        "zh-TW": "真的嗎？如果有替代品的話，可能就有辦法接近錨點了。",
+        "zh-CN": "真的吗？如果有替代品的话，可能就有办法接近锚点了。",
+        "ja": "お？　それ使えば、アンカーに近づけるかもだよね。",
+        "ko": "진짜요? 대체할 물건이 있다면 앵커에 접근할 방법이 있을지도 몰라요."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_025",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "There is a living Originium sapling in the camp, growing on that platform over there. Granny Jenner has been taking care of it for twenty years. She definitely knows something.",
+        "zh-TW": "營地裡有一棵活著的源石樹苗，就生長在那邊的高台上。詹娜奶奶照料了它二十年，她一定知道些什麼。",
+        "zh-CN": "营地里有一棵活着的源石树苗，就生长在那边的高台上。詹娜奶奶照料了它二十年，她一定知道些什么。",
+        "ja": "居住地の高台に源石樹の苗木があるんです。ジェンナーばあちゃんが20年ずっと世話し続けてますから……何か、知っているかもしれません！",
+        "ko": "생활 구역에 살아 있는 작은 오리지늄 나무가 있습니다. 저기 언덕에서 자라고 있고요. 제너 할머니께서 20년 넘게 돌봐오셨으니 분명 뭔가 알고 계실지도 모릅니다."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_026",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "A living Originium sapling... Team, there's no time to waste. Let's talk to Granny Jenner. The sapling and the branches will be crucial for our subsequent actions.",
+        "zh-TW": "活著的源石樹苗……事不宜遲，我們去問問那位詹娜奶奶吧，這些樹枝會是我們接下來行動的關鍵。",
+        "zh-CN": "活着的源石树苗……事不宜迟，我们去问问那位詹娜奶奶吧，这些树枝会是我们接下来行动的关键。",
+        "ja": "時間がありません。急いで「ジェンナーさん」に話を聞きに行きましょう。その枝が先に進む鍵になるかもしれません。",
+        "ko": "살아 있는 작은 오리지늄 나무... 최대한 빨리 그 제너 할머니한테 가보는 게 좋겠네요. 이 나뭇가지들이 앞으로의 작전에서 중요한 열쇠가 될 거예요."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_027",
+       "speaker": {
+        "en": "Rossi",
+        "zh-TW": "洛西",
+        "zh-CN": "洛茜",
+        "ja": "ロッシ",
+        "ko": "로시"
+       },
+       "text": {
+        "en": "I'll take Royle to Surgeon Yue for his checkup.",
+        "zh-TW": "我先送他去越醫生那裡檢查。",
+        "zh-CN": "我先送他去越医生那里检查。",
+        "ja": "じゃ、アタシはロイルをユエ先生のとこに連れていくね。",
+        "ko": "그럼 난 일단 로일이 검사를 받을 수 있게 월 선생님께 데려다주고 올게."
+       }
+      },
+      {
+       "key": "dlg_e2m6_13_028",
+       "speaker": {
+        "en": "Royle",
+        "zh-TW": "羅伊爾",
+        "zh-CN": "罗伊尔",
+        "ja": "ロイル",
+        "ko": "로일"
+       },
+       "text": {
+        "en": "Please! People! Please find my friends out there!",
+        "zh-TW": "拜託你們了！請一定要找到我的同伴們！",
+        "zh-CN": "拜托你们了！请一定要找到我的同伴们！",
+        "ja": "頼みます……どうか、仲間を助け出してください……！",
+        "ko": "정말 부탁드리겠습니다! 동료들을 꼭 좀 찾아주세요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m6_15",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m6_15_001",
+       "speaker": {
+        "en": "Matvei",
+        "zh-TW": "馬特維",
+        "zh-CN": "马特维",
+        "ja": "マトヴィ",
+        "ko": "마트베이"
+       },
+       "text": {
+        "en": "Halt! You can't go this way. It's too early to dispatch the next SAR team, and you definitely don't look like no SAR crew mates to me.",
+        "zh-TW": "不能通過！還沒到下一組搜救隊的出動時間，而且你們幾個也不是搜救隊的吧？",
+        "zh-CN": "不能通过！还没到下一组搜救队的出动时间，而且你们几个也不是搜救队的吧？",
+        "ja": "ここは今通れないぞ！　次の救助隊が出るまでにはまだ時間がある……というか、アンタたち、救助隊じゃないな？",
+        "ko": "지나가실 수 없습니다! 아직 다음 구조대가 출발할 시간이 아니거든요. 그리고 여러분은 구조대 소속도 아니신 것 같습니다만?"
+       }
+      },
+      {
+       "key": "dlg_e2m6_15_002",
+       "speaker": {
+        "en": "Matvei",
+        "zh-TW": "馬特維",
+        "zh-CN": "马特维",
+        "ja": "マトヴィ",
+        "ko": "마트베이"
+       },
+       "text": {
+        "en": "Strange shockwaves started going off outside not too long ago, and killed everyone they hit! If you wanna stay alive, behave and keep yourself safe in the camp.",
+        "zh-TW": "外面不久前出現了詭異的震盪波，被波及的人沒一個活下來的！不想白白送命就乖乖待在營地裡。",
+        "zh-CN": "外面不久前出现了诡异的震荡波，被波及的人没一个活下来的！不想白白送命就老实待在营地里。",
+        "ja": "さっき、おかしなパルス波が発生したばかりなんだ。巻き込まれたヤツは全員……無駄死にしたくないだろ？　居住地で大人しくしててくれ。",
+        "ko": "최근 외부에서 이상한 충격파가 발생하고 있습니다. 거기에 휩쓸린 사람들은 단 한 명도 살아남지 못했고요! 괜히 목숨을 잃고 싶지 않으면 생활 구역에 계시는 게 좋을 겁니다."
+       }
+      },
+      {
+       "key": "dlg_e2m6_15_003",
+       "speaker": {
+        "en": "Matvei",
+        "zh-TW": "馬特維",
+        "zh-CN": "马特维",
+        "ja": "マトヴィ",
+        "ko": "마트베이"
+       },
+       "text": {
+        "en": "I don't know when these shockwaves might start again. We have no choice but to apply strict limits to anyone heading outside, and only send out small survey or SAR teams to look for survivors. Please understand why we're doing this and follow the rules.",
+        "zh-TW": "那些震盪波不知道什麼時候還會再出現，我們只能嚴格控制放行間隔，派遣少數探查隊和搜救隊去尋找倖存者。希望你們理解和配合。",
+        "zh-CN": "那些震荡波不知道什么时候还会再出现，我们只能严格控制放行间隔，派遣少数探查队和搜救队去寻找幸存者。希望你们理解和配合。",
+        "ja": "次にいつパルス波が来るかわからない……だからこそ、ここは調査隊と救助隊だけしか通れないようにしてるんだ。わかってくれ、頼むよ。",
+        "ko": "충격파가 언제 다시 발생할지 모르니 저희는 출입 간격을 철저히 통제하고 있습니다. 소수의 탐사대랑 구조대만 보내서 생존자를 찾는 중이고요. 협조 부탁드리겠습니다."
+       }
+      },
+      {
+       "key": "dlg_e2m6_15_004",
+       "speaker": {
+        "en": "Matvei",
+        "zh-TW": "馬特維",
+        "zh-CN": "马特维",
+        "ja": "マトヴィ",
+        "ko": "마트베이"
+       },
+       "text": {
+        "en": "The last survey team isn't back yet... But it's been over twenty minutes already.",
+        "zh-TW": "上一批探查隊還沒回來嗎……已經快超過二十分鐘的時限了。",
+        "zh-CN": "上一批探查队还没回来吗……已经快超过二十分钟的时限了。",
+        "ja": "前の調査隊も戻ってないか……制限時間の20分まで間もなくだが……",
+        "ko": "이전에 나간 탐사대가 아직도 돌아오지 않았단 말입니다. 제한 시간 20분이 지났는데도..."
+       }
+      },
+      {
+       "key": "dlg_e2m6_15_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, things don't look very good outside the Mining Camp. We should gather some intel from this place before making our next move.",
+        "zh-TW": "管理員，礦區營地外的情況不容樂觀，我們先在這裡收集一些情報再做行動吧。",
+        "zh-CN": "管理员，矿区营地外的情况不容乐观，我们先在这里收集一些情报再做行动吧。",
+        "ja": "管理人、今居住地から出るのは危険かもしれません。少し、情報を集めましょう。",
+        "ko": "관리자, 광산 생활 구역 밖은 아직 위험한 것 같으니 우선 정보를 더 수집하고 나서 움직이는 게 좋겠어."
+       }
+      },
+      {
+       "key": "dlg_e2m6_15_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The camp looks safe for now. Let's go.",
+        "zh-TW": "這營地目前還算安全，我們走吧。",
+        "zh-CN": "这营地目前还算安全，我们走吧。",
+        "ja": "少なくとも今は……ここは安全そうですから。",
+        "ko": "생활 구역은 그래도 안전한 편이니까... 가자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m6_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_1_001",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Hello? HELLLOOO? Does anyone copy?",
+        "zh-TW": "喂？喂喂？聽得到嗎？",
+        "zh-CN": "喂？喂喂？听得到吗？",
+        "ja": "もしもし？　もしもーし？　聞こえてる？",
+        "ko": "여보세요? 여보세요? 들려?"
+       }
+      }
+     ]
+    },
+    {
+     "id": "dlg_e2m6_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m6_1_001",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "It's been a while, Endmin. Are things working out for you?",
+        "zh-TW": "管理員，好久不見，情況還算順利嗎？",
+        "zh-CN": "管理员，好久不见，情况还算顺利吗？",
+        "ja": "管理人、ひさしぶりー？　調子どう？　イイ感じ？",
+        "ko": "관리자, 오랜만이야. 상황은 어때?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m6_1_1_001",
+         "text": {
+          "en": "A while? We left just moments ago.",
+          "zh-TW": "我們不是才剛分開沒多久？",
+          "zh-CN": "我们不是才分开没多久？",
+          "ja": "さっき別れたばかりだけど……",
+          "ko": "우리 금방 헤어진 거 아닌가요?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m6_1_1_002",
+         "text": {
+          "en": "We're about to move out.",
+          "zh-TW": "我們正準備繼續上路。",
+          "zh-CN": "我们正准备继续上路。",
+          "ja": "次の目的地に向かっているところだ。",
+          "ko": "지금 막 출발하려던 참이에요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m6_1_002",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Good. Then I caught you in time! I hope you still remember the user instructions for Tata.",
+        "zh-TW": "那還算及時！你們還記得塔塔的使用說明吧？",
+        "zh-CN": "那还算及时！你们还记得塔塔的使用说明吧？",
+        "ja": "まあ、タイミングバッチリ……ってコトね。ちょっと、タタの使い方について話しときたいコトがあるんだけど。",
+        "ko": "아직 멀리 가지 않아서 다행이네! 타타 말이야, 어떻게 사용하는 건지 기억해?"
+       }
+      },
+      {
+       "key": "dlg_e2m6_1_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "You're calling it Tata too?! It's a super cute and lovely name, right?",
+        "zh-TW": "你也開始用這個稱呼啦？塔塔這個名字特別可愛，對不對？",
+        "zh-CN": "你也开始用这个称呼啦？塔塔这个名字特别可爱，对不对？",
+        "ja": "お、タタって呼んでるね？　うんうん、やっぱりタタってかわいいもんね！",
+        "ko": "이본 씨도 그 이름을 쓰기 시작한 거예요? 타타라는 이름 진짜 귀엽지 않아요? 그렇죠?"
+       }
+      },
+      {
+       "key": "dlg_e2m6_1_004",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Your habit just rubbed off on me... Back to business. You used Tata in dangerous ways, but that data proved crucial. I tweaked a few performance parameters during repairs. Let's just say, I gave it an upgrade.",
+        "zh-TW": "還不是跟你學的……說正事，雖然之前的用法有點危險，但那些數據非常關鍵。我在維修的時候調整了幾項性能參數，算是升級啦。",
+        "zh-CN": "还不是跟你学的……说正事，虽然之前的用法有些危险，但那些数据十分关键。我在维修的时候调整了几项效能参数，算是升级啦。",
+        "ja": "アンタのマネしただけ……そんなことより、タタについてね。前の使い方は微妙だったけど、正直データとしてはイイものが取れてたんだ。だから、メンテのときにパラメーターを調整して、アップグレードしといたよ。",
+        "ko": "너 때문에 나까지 이렇게 됐잖아... 됐고, 지난번에 조금 위험하긴 했지만 그 데이터들은 충분히 가치가 있었어. 수리하면서 효율 파라미터 몇 개를 조정했거든, 업그레이드됐다고 생각하면 돼."
+       }
+      },
+      {
+       "key": "dlg_e2m6_1_005",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "You can now use Tata normally to scan for Blight Cores. Now I'll remind you that my baby bot is a delicate prototype, so you better take care of it — Do whatever you can to keep it safe!",
+        "zh-TW": "這樣一來，塔塔就可以正常掃描侵蝕核心了。但它畢竟只是台誕生沒多久的原型機，你們還是要小心——多小心點！",
+        "zh-CN": "这样一来，塔塔就可以正常扫描侵蚀核心了。但它毕竟只是台诞生没多久的原型机，你们还是得当心——多当点儿心！",
+        "ja": "つまり、コレで侵蝕コアのスキャンも問題ナシ！　でも、まだ赤ちゃんなんだからね。ちゃんと気をつけて使ってよ、ゼッタイ！",
+        "ko": "그러니까, 이제 타타는 침식 코어를 정상적으로 스캔할 수 있게 됐단 말씀! 그렇지만, 이제 막 만들어진 프로토타입이니까, 조심... 또 조심하는 거 잊지 말고!"
+       }
+      },
+      {
+       "key": "dlg_e2m6_1_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Great. Now we don't have to worry about the Blight blocking our path anymore.",
+        "zh-TW": "太好了，這樣再也不用擔心侵蝕攔路了。",
+        "zh-CN": "太好了，这下再也不用担心侵蚀拦路了。",
+        "ja": "よーっし、これで侵蝕のせいで進めないってのはなくなったってことだよね。",
+        "ko": "진짜 잘됐다! 이제 침식 때문에 못 지나갈 걱정은 안 해도 되겠네요!"
+       }
+      },
+      {
+       "key": "dlg_e2m6_1_007",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "Don't celebrate just yet! We should play things safe and avoid unnecessary power consumption. First connect Tata to a Protocom Signal Tower before scanning the entire area for Blight Cores, just like what you did at the Science Park.",
+        "zh-TW": "別光顧著高興！為了保障安全，避免不必要的能源損耗，你們還是得像在園區裡那樣，藉由連接協議通訊電波塔，來掃描整片區域的侵蝕核心。",
+        "zh-CN": "别光顾着高兴！为了保障安全，避免不必要的能源损耗，你们还是得像在园区里那样，通过连接协议通讯信号塔，来扫描整片区域的侵蚀核心。",
+        "ja": "そんなカンタンな話じゃないんだからね！　安全面も考慮して、エネルギーのロスを防いでってなったら、実験エリアでやったみたいに協約通信電波塔に繋いでエリア全体の侵蝕コアをスキャンしなきゃなんだし。",
+        "ko": "기뻐하기에는 아직 일러! 안전을 확보하고 불필요한 에너지 낭비를 피하려면 실험 구역에서처럼 프로토콜 통신 신호탑이랑 연결해서 구역 전체에 퍼져있는 침식 코어를 스캔해야 하거든."
+       }
+      },
+      {
+       "key": "dlg_e2m6_1_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I remember that a Signal Tower with the same parameters has been deployed in our next destination, the Origin Lodespring.",
+        "zh-TW": "我記得前方的礦脈源區也部署過相同參數的電波塔。",
+        "zh-CN": "我记得前方的矿脉源区也部署过相同参数的信号塔。",
+        "ja": "たしか、この先の鉱山エリアにも電波塔があったはず……",
+        "ko": "앞쪽 광맥 구역에도 같은 파라미터의 신호탑이 배치돼 있었던 걸로 기억해요."
+       }
+      },
+      {
+       "key": "dlg_e2m6_1_009",
+       "speaker": {
+        "en": "Yvonne",
+        "zh-TW": "伊馮",
+        "zh-CN": "伊冯",
+        "ja": "イヴォンヌ",
+        "ko": "이본"
+       },
+       "text": {
+        "en": "That's right. I was just about to tell you that. Please, please, please, take proper care of Tata. Maker mommy's got a ton of tests in store for her wuvly baby bot!",
+        "zh-TW": "沒錯，就是想提醒你們這件事。你們一定一定一定要照顧好塔塔喔，我還有好多測試計劃等著塔塔呢！",
+        "zh-CN": "没错，就是想提醒你们这件事。你们可一定一定一定要照顾好塔塔喔，我还有好多测试计划等着塔塔呢！",
+        "ja": "あ、それ。言おうと思ってた話。とにかく、タタのことはほんっとに大事にしてよ。まだまだ調べたいこと、めちゃくちゃあるんだからね。",
+        "ko": "정확해, 나도 방금 그 말을 해주려고 했어. 그리고 꼭... 꼭! 타타를 잘 챙겨 줘야 해. 타타를 기다리는 테스트가 잔뜩 있단 말이야."
+       }
+      },
+      {
+       "key": "dlg_e2m6_1_010",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Don't worry. We'll definitely keep it safe.",
+        "zh-TW": "放心吧，我們會保護好它的。",
+        "zh-CN": "放心吧，我们会保护好它的。",
+        "ja": "安心して。タタのことはちゃんと守るから。",
+        "ko": "걱정하지 마세요, 저희가 꼭 잘 챙길게요."
+       }
+      },
+      {
+       "key": "dlg_e2m6_1_011",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's confirm the map data for the next area before we start moving.",
+        "zh-TW": "動身前先確認一下前方的地圖資訊吧。",
+        "zh-CN": "动身前先确认一下前方的地图信息吧。",
+        "ja": "出発する前に、この先の地図を確認しておきましょう。",
+        "ko": "출발하기 전에 앞쪽 지도 정보를 먼저 확인하자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m6_1d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_1d5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Did Wulfgard do this?",
+        "zh-TW": "這是狼衛幹的？",
+        "zh-CN": "这是狼卫干的？",
+        "ja": "これ……ウルフガードがやったのかな。",
+        "ko": "이건 울프가드가 한 건가?"
+       }
+      },
+      {
+       "key": "radio_e2m6_1d5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "He should be the only member of the Pack who received the mission. Let's hope he has some intel about those unusual Ankhors.",
+        "zh-TW": "接到行動任務的狼群成員應該只有他。希望他掌握了那些異常錨點的情報。",
+        "zh-CN": "接到行动任务的狼群成员应该只有他。希望他掌握了那些异常锚点的情报。",
+        "ja": "狼群で任務に当たっているのはウルフガードだけのはず。あのアンカーについても、何か情報を掴んでいたら良いのだけれど……",
+        "ko": "현재 작전 임무를 수행하는 울프팀이라면 확실히 울프가드뿐이야. 저 이상 앵커에 대한 정보를 알고 있었으면 좋겠네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m6_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Careful! Breaker camp right ahead!",
+        "zh-TW": "這裡也有裂地者的營地！",
+        "zh-CN": "这里也有裂地者的营地！",
+        "ja": "ここ、ランドブレーカーの拠点になってる……！",
+        "ko": "여기에도 랜드브레이커 캠프가 있어!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m6_3d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_3d7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "These trails look fresh... Try scanning them and see if we can find out anything else.",
+        "zh-TW": "這些痕跡像是剛留下的……試試看能不能掃描出什麼線索。",
+        "zh-CN": "这些痕迹像是刚留下的……试试看能不能扫描出什么线索。",
+        "ja": "この痕跡はかなり新しい……手がかりがあるかもしれません。スキャンしてもらえますか？",
+        "ko": "이 흔적들은 방금 남겨진 것 같아... 단서가 있을지도 모르니까 스캔해 보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m6_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_4_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This campsite proves that they have been in this area for quite some time.",
+        "zh-TW": "營地……說明他們滲透這裡已經有一陣子了。",
+        "zh-CN": "营地……说明他们渗透这里已经有一阵子了。",
+        "ja": "拠点が出来ている……つまり、ここに来てからある程度時間が経過しているということね。",
+        "ko": "캠프까지 있다는 건... 이곳에 잠입한 지 꽤 오래됐다는 말인데."
+       }
+      },
+      {
+       "key": "radio_e2m6_4_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These Landbreakers are camped right between the Originium Science Park and the Origin Lodespring... Are they trying to block the way?",
+        "zh-TW": "這些裂地者隔絕了源石研究園和礦脈源區……這就是他們的目的嗎？",
+        "zh-CN": "这些裂地者隔绝了源石研究园和矿脉源区……这就是他们的目的吗？",
+        "ja": "源石研究パークと、鉱山エリアの間だから……バラバラにするのが狙いだったのかな。",
+        "ko": "이 랜드브레이커들, 오리지늄 연구 구역이랑 광맥 구역 사이를 가로막고 있어... 이게 랜드브레이커들의 목적일까?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m6_4d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_4d5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Someone actually built an elevator here...",
+        "zh-TW": "這台升降機居然在這種地方……",
+        "zh-CN": "这台升降机居然在这种地方……",
+        "ja": "このリフト、こんなとこにもあるんだね。",
+        "ko": "이런 곳에 승강기가 있다니..."
+       }
+      },
+      {
+       "key": "radio_e2m6_4d5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Seems like an old facility they had before the freight road was completed. Lucky for us, it's still working.",
+        "zh-TW": "看上去是公路蓋好前使用的舊設施，還好能正常啟動。",
+        "zh-CN": "看上去是公路建好前使用的旧设施，还好能正常启动。",
+        "ja": "道が整備される前に使われていたみたいね。問題なく動いてくれて、助かったわ。",
+        "ko": "도로가 지어지기 전에 사용됐던 오래된 시설 같아. 아직 정상적으로 작동돼서 다행이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m6_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Look! Over there!",
+        "zh-TW": "看！那邊！",
+        "zh-CN": "看！那边！",
+        "ja": "見て！　あっち！",
+        "ko": "봐! 저쪽이야!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m6_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_6_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's follow these footprints. They haven't gone far. We should be able to catch up.",
+        "zh-TW": "沿這些腳印前進，他們還沒走遠，我們趕得上。",
+        "zh-CN": "沿这些脚印前进，他们还没走远，我们赶得上。",
+        "ja": "足跡を辿ってみましょう。まだそう遠くには行っていないはず……追いつけます。",
+        "ko": "이 발자국을 따라가 볼까? 아직 멀리 못 갔을 테니, 따라잡을 수 있을 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m6_7d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_7d5_001",
+       "speaker": {
+        "en": "Rossi",
+        "zh-TW": "洛西",
+        "zh-CN": "洛茜",
+        "ja": "ロッシ",
+        "ko": "로시"
+       },
+       "text": {
+        "en": "Hello? Perlica? Do you copy?",
+        "zh-TW": "喂？佩麗卡姐姐，能聽見嗎？",
+        "zh-CN": "喂？佩丽卡姐姐，能听见吗？",
+        "ja": "もしもし？　ペリカ姉さん、聞こえる？",
+        "ko": "여보세요? 펠리카 언니, 들려?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m6_7d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_7d7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Originium sapling ... the three Accordatories have been extremely cautious and meticulous with the vaulting of information related to the Endministrator.",
+        "zh-TW": "源石樹苗……公約三方對管理員相關的資料封存都十分謹慎。",
+        "zh-CN": "源石树苗……公约三方对管理员相关的信息封存都十分谨慎。",
+        "ja": "苗木……管理人に関する情報を、協定の三大陣営はとても厳重に取り扱っていました。",
+        "ko": "작은 오리지늄 나무... 협약에 참여한 세 진영은 관리자에 관한 정보를 극도로 통제해 왔어."
+       }
+      },
+      {
+       "key": "radio_e2m6_7d7_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "I hope that Originium sapling can give us the answer we need.",
+        "zh-TW": "希望那棵源石樹苗能帶給我們答案。",
+        "zh-CN": "希望那棵源石树苗能带给我们答案。",
+        "ja": "源石樹の苗木に、何か手がかりがあると良いのですが……",
+        "ko": "그 나무가 우리한테 답을 줄 수 있었으면 좋겠네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m6_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_8_001",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "We've detected signals of a large Aggeloid cluster in the Origin Lodespring! The camp is also being attacked by Aggeloi at multiple sites!",
+        "zh-TW": "礦脈源區出現了大量天使的訊號！營地內有多處遭到了天使攻擊！",
+        "zh-CN": "矿脉源区出现了大量天使的信号！营地内有多处遭到了天使攻击！",
+        "ja": "鉱山エリアに大量のアンゲロス反応を確認！　居住地の何箇所かにも入り込んでるよ！",
+        "ko": "광맥 구역에서 대량의 아겔로스 신호가 포착됐어요! 생활 구역 내부 여러 곳에서 아겔로스의 공격이 시작됐고요!"
+       }
+      },
+      {
+       "key": "radio_e2m6_8_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Send us the coordinates! This camp lacks professional armed personnel. We must act quickly!",
+        "zh-TW": "把位置傳送給我們，這裡沒有什麼常備的武裝力量，動作要快！",
+        "zh-CN": "把位置发给我们，这里没有什么常备的武装力量，动作要快！",
+        "ja": "座標を送って。ここには防衛できるほどの戦闘員がいない……急いで向かうわ。",
+        "ko": "위치를 보내줘! 여긴 상비 병력이 없어서 최대한 빨리 움직여야 해!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e2m6_8d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_8d5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The crew mates are still evacuating!",
+        "zh-TW": "工人們還在緊急疏散！",
+        "zh-CN": "工人们还在紧急疏散！",
+        "ja": "作業員、まだ避難してる途中だよ！",
+        "ko": "작업자들은 아직 대피 중이야!"
+       }
+      },
+      {
+       "key": "radio_e2m6_8d5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Tata! What about Tata?",
+        "zh-TW": "塔塔，塔塔怎麼樣了？",
+        "zh-CN": "塔塔，塔塔怎么样了？",
+        "ja": "あ……タタ！　タタは？",
+        "ko": "타타는? 타타는 어떻게 됐어?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m6_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m6_9_001",
+       "speaker": {
+        "en": "Skinny boy {e2m6-UWST Boy}",
+        "zh-TW": "瘦小的男孩{e2m6-工團的男孩}",
+        "zh-CN": "瘦小的男孩{e2m6-工团的男孩}",
+        "ja": "小柄な少年{e2m6-工業団の少年}",
+        "ko": "몸이 약한 남자아이 {e2m6 - 공단 남자아이}"
+       },
+       "text": {
+        "en": "Help...! Help me...!",
+        "zh-TW": "救……救我……",
+        "zh-CN": "救……救我……",
+        "ja": "た、助けて……！",
+        "ko": "살... 살려주세요..."
+       }
+      },
+      {
+       "key": "radio_e2m6_9_002",
+       "speaker": {
+        "en": "Sweet girl {e2m6-UWST Girl}",
+        "zh-TW": "乖巧的女孩{e2m6-工團的女孩}",
+        "zh-CN": "乖巧的女孩{e2m6-工团的女孩}",
+        "ja": "可愛らしい少女{e2m6-工業団の少女}",
+        "ko": "귀여운 여자아이 {e2m6 - 공단 여자아이}"
+       },
+       "text": {
+        "en": "Hik, hik...",
+        "zh-TW": "嗚嗚……",
+        "zh-CN": "呜呜……",
+        "ja": "ううっ……！",
+        "ko": "흑흑..."
+       }
+      },
+      {
+       "key": "radio_e2m6_9_003",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Angry emote*",
+        "zh-TW": "（憤怒的表情）",
+        "zh-CN": "（愤怒的表情）",
+        "ja": "（怒っている顔）",
+        "ko": "(분노한 표정)"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e2m6_5",
+  "dlg_e2m6_7",
+  "dlg_e2m6_9",
+  "dlg_e2m6_11",
+  "dlg_e2m6_14"
+ ],
+ "notPlayed": [
+  "dlg_e2m6_8",
+  "dlg_e2m6_10",
+  "dlg_e2m6_12",
+  "dlg_e2m6_14d5",
+  "dlg_e2m6_23",
+  "dlg_e2m6_24",
+  "dlg_e2m6_25",
+  "dlg_e2m6_26",
+  "dlg_e2m6_27",
+  "dlg_e2m6_28",
+  "dlg_e2m6_29",
+  "dlg_e2m6_30"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e2m6.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e2m6"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

@@ -1,0 +1,646 @@
+{
+ "id": "e10m3",
+ "name": {
+  "en": "Forged at the Very Beginning",
+  "zh-TW": "終則有始",
+  "zh-CN": "终则有始",
+  "ja": "終わり、始まる",
+  "ko": "끝과 시작이 만나는 곳"
+ },
+ "description": {
+  "en": "The Bureau of Swordmancers has completed the work. As promised, the Endministrator now heads to the Institute of Materials Science to look for Zhuang Fangyi.",
+  "zh-TW": "選劍局的工作已經結束，管理員按照約定前往材料研究所尋找莊方宜。",
+  "zh-CN": "选剑局的工作已经结束，管理员按照约定前往材料研究所寻找庄方宜。",
+  "ja": "選剣局の一件は片付いた。約束通り、材料研究所に行ってゾアン・ファンイを探そう。",
+  "ko": "선검국의 업무가 마무리되자, 관리자는 약속대로 재료 연구소로 이동하여 장방이를 찾았다."
+ },
+ "parts": [
+  "e10m3",
+  "e10m3d5"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 10,
+  "num": {
+   "en": "Process VI",
+   "zh-TW": "進度VI",
+   "zh-CN": "进程VI",
+   "ja": "プロセスⅥ",
+   "ko": "프로세스 VI"
+  },
+  "name": {
+   "en": "Ponderous Load",
+   "zh-TW": "千鈞",
+   "zh-CN": "千钧",
+   "ja": "千鈞",
+   "ko": "천근의 무게"
+  }
+ },
+ "prev": {
+  "id": "e10m2",
+  "name": {
+   "en": "Patience Makes Greatness",
+   "zh-TW": "大器晚成",
+   "zh-CN": "大器晚成",
+   "ja": "大器晩成",
+   "ko": "대기만성"
+  }
+ },
+ "next": {
+  "id": "e10m4",
+  "name": {
+   "en": "Kindred Souls Who Share a Vision",
+   "zh-TW": "志同道合",
+   "zh-CN": "志同道合",
+   "ja": "同じ道征く者",
+   "ko": "같은 방향을 바라보며"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e10m3_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Find Zhuang at the Institute of Materials Science",
+     "zh-TW": "前往材料研究所，尋找莊方宜",
+     "zh-CN": "前往材料研究所，寻找庄方宜",
+     "ja": "材料研究所に行ってゾアン・ファンイを探す",
+     "ko": "재료 연구소로 이동하여 장방이를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m3_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Read the letter left by Zhuang Fangyi",
+     "zh-TW": "查看莊方宜留下的信",
+     "zh-CN": "查看庄方宜留下的信",
+     "ja": "ゾアン・ファンイが残した手紙を確認する",
+     "ko": "장방이가 남긴 편지 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m3d5_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Visit the patient who woke up",
+     "zh-TW": "探望甦醒的傷患",
+     "zh-CN": "探望苏醒的伤患",
+     "ja": "目を覚ました負傷者を見舞う",
+     "ko": "깨어난 부상자 문병하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m3d5_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Ask the physician how the patients are doing",
+     "zh-TW": "向醫生詢問傷患狀況",
+     "zh-CN": "向医生询问伤患状况",
+     "ja": "医師に負傷者の容態を尋ねる",
+     "ko": "의사에게 부상자의 상태를 묻기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m3d5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Comfort the family of the injured",
+     "zh-TW": "安慰傷患的家屬",
+     "zh-CN": "安慰伤患的家属",
+     "ja": "負傷者の家族を慰める",
+     "ko": "부상자의 가족을 위로하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m3d5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Bureau of Swordmancers and find the Endmin",
+     "zh-TW": "前往選劍局，尋找管理員",
+     "zh-CN": "前往选剑局，寻找管理员",
+     "ja": "選剣局に行って管理人を探す",
+     "ko": "선검국으로 이동하여, 관리자를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m3d5_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Xiranite Central Laboratory",
+     "zh-TW": "前往息壤中心實驗室",
+     "zh-CN": "前往息壤中心实验室",
+     "ja": "息壌実験センターに向かう",
+     "ko": "식양 중앙 실험실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m3d5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Go upstairs and read the documents",
+     "zh-TW": "前往樓上，查看文件",
+     "zh-CN": "前往楼上，查看文件",
+     "ja": "上の階に行って書類を確認する",
+     "ko": "위층으로 이동해 파일 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e10m3_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Underground Array alone",
+     "zh-TW": "獨自進入地下陣列",
+     "zh-CN": "独自进入地下阵列",
+     "ja": "1人で地下陣に入る",
+     "ko": "지하 배열로 진입하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e10m3_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m3_1_001",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "Endmin? You're here!",
+        "zh-TW": "管理員？你怎麼才來啊？",
+        "zh-CN": "管理员？你怎么才来啊？",
+        "ja": "管理人？　今来たのか？",
+        "ko": "관리자? 이제야 온 건가?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m3_1_1_001",
+         "text": {
+          "en": "Where's Tianshi Zhuang? I hope I didn't keep her waiting.",
+          "zh-TW": "莊天師呢？她沒等太久吧？",
+          "zh-CN": "庄天师呢？她没等太久吧？",
+          "ja": "ゾアン天師は？待たせてしまったかな。",
+          "ko": "장 천사님은요? 너무 오래 기다리신 건 아니겠죠?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e10m3_1_1_002",
+         "text": {
+          "en": "She told me to meet her at the lab. Where is she?",
+          "zh-TW": "莊天師說在實驗室等我，但是沒看到她啊……",
+          "zh-CN": "庄天师说在实验室等我，但没看到她啊……",
+          "ja": "ゾアン天師が待っているはずで……",
+          "ko": "장 천사님이 여기서 기다리겠다고 하셨는데, 어디에 계시는 거죠?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e10m3_1_002",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "She left already. In a rush, too. She also brought the Xiranite Nexus along.",
+        "zh-TW": "她已經離開了！匆匆忙忙帶著樞壤儀走了。",
+        "zh-CN": "她已经离开了！匆匆忙忙带着枢壤仪走了。",
+        "ja": "ゾアン天師なら、枢壌儀を持って、急いで出て行ったよ！",
+        "ko": "한참 전에 중추 식양 장치를 챙기더니 급하게 나갔어."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m3_1_2_001",
+         "text": {
+          "en": "She didn't wait for me?",
+          "zh-TW": "她沒等我嗎？",
+          "zh-CN": "她没等我吗？",
+          "ja": "私を置いて……？",
+          "ko": "한참 전이요? 절 기다리시겠다고 그랬는데..."
+         },
+         "male": {
+          "ja": "僕を置いて……？"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e10m3_1_003",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "...I'm not sure. I did, in fact, ask her about you.",
+        "zh-TW": "……我也不清楚啊，我還問了一句你的事。",
+        "zh-CN": "……我也不清楚啊，我还问了一句你的事。",
+        "ja": "……それは、俺にもよくわからないよ。君のことも聞いてみたけど。",
+        "ko": "흐음... 그렇다면 나도 잘 모르겠군. 관리자는 같이 안 가냐고 묻긴 했는데..."
+       }
+      },
+      {
+       "key": "dlg_e10m3_1_004",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "But she shook her head ... said you were too busy with something else.",
+        "zh-TW": "但她只是搖了搖頭……說你有自己的事情要忙。",
+        "zh-CN": "但她只是摇了摇头……说你有自己的事情要忙。",
+        "ja": "首を振って……「管理人は忙しい」と言うだけだったんだ。",
+        "ko": "따로 해야 할 일이 있다면서 고개만 젓더라고."
+       }
+      },
+      {
+       "key": "dlg_e10m3_1_005",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "Oh, before she went, she left you a letter. It's upstairs.",
+        "zh-TW": "不過，莊天師走之前，留了一封信給你，放在樓上。",
+        "zh-CN": "不过，庄天师走之前，给你留了封信，放在楼上。",
+        "ja": "そうだ、ゾアン天師は君宛の手紙を残していったよ。上の階にあるはずだ。",
+        "ko": "그러면서 편지를 전해달라고 했어, 위층에 올라가면 볼 수 있을 거야."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e10m3_1_3_001",
+         "text": {
+          "en": "A letter...?",
+          "zh-TW": "信……？",
+          "zh-CN": "信……？",
+          "ja": "手紙……？",
+          "ko": "편지...?"
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e10m3_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e10m3_5_001",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "Tianshi Zhuang, the file you wanted is upstairs.",
+        "zh-TW": "莊天師，你要的文件，我都放在樓上了。",
+        "zh-CN": "庄天师，你要的文件，我都放在楼上了。",
+        "ja": "ゾアン天師、ご所望の書類は、全部上の階に置いておいたよ。",
+        "ko": "장 천사, 부탁했던 파일은 모두 위층에 뒀어."
+       }
+      },
+      {
+       "key": "dlg_e10m3_5_011",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Good. I'll get it signed and archived. Thank you for taking the trip for me.",
+        "zh-TW": "好，文件簽署完我會記得歸檔，辛苦你幫我跑這一趟了。",
+        "zh-CN": "好，文件签署完我会记得归档，辛苦你帮我跑这一趟了。",
+        "ja": "助かります。サインをして、まとめておきます。お手数を掛けましたね。",
+        "ko": "고마워요, 서명해서 바로 정리해 둘게요. 수고하셨어요."
+       }
+      },
+      {
+       "key": "dlg_e10m3_5_002",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "You're here on your own? Where's the Endmin?",
+        "zh-TW": "怎麼只有你一個人？管理員呢？",
+        "zh-CN": "怎么只有你一个人？管理员呢？",
+        "ja": "ところで、どうして1人でここに？　管理人は……",
+        "ko": "근데 왜 혼자야? 관리자는?"
+       }
+      },
+      {
+       "key": "dlg_e10m3_5_003",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "The Endmin... She's needed elsewhere...",
+        "zh-TW": "管理員，有她自己的事情……",
+        "zh-CN": "管理员，有她自己的事情……",
+        "ja": "管理人には、ご自身のすべきことがあるのです。",
+        "ko": "관리자님은 따로 하셔야 하는 일이 있으셔서요..."
+       },
+       "male": {
+        "en": "The Endmin... He's needed elsewhere...",
+        "zh-TW": "管理員，有他自己的事情……",
+        "zh-CN": "管理员，有他自己的事情……"
+       }
+      },
+      {
+       "key": "dlg_e10m3_5_004",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "That means you'll head down there yourself. Are you really sure about this?",
+        "zh-TW": "這次你一個人去地下，沒問題嗎？",
+        "zh-CN": "这次你一个人去地下，能行吗？",
+        "ja": "じゃあ、今日は1人で地下に？　大丈夫か？",
+        "ko": "그럼 이번에는 혼자 지하로 가는 건가? 그래도 괜찮겠어?"
+       }
+      },
+      {
+       "key": "dlg_e10m3_5_005",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Yes. We've upgraded the Xiranite Nexus. The risks are much lower now. I can do this on my own.",
+        "zh-TW": "嗯，樞壤儀的改進已經完成，風險程度降低很多，我一個人就夠了。",
+        "zh-CN": "嗯，枢壤仪的改进已经完成，风险程度降低很多，我一个人就够了。",
+        "ja": "ええ。枢壌儀も改良が終わり、リスクも大幅に下がっています。1人で十分です。",
+        "ko": "네, 중추 식양 장치의 개량은 잘 끝났으니, 위험도 크게 줄어서 저 혼자면 충분해요."
+       }
+      },
+      {
+       "key": "dlg_e10m3_5_009",
+       "speaker": {
+        "en": "Ge Yipu",
+        "zh-TW": "葛一樸",
+        "zh-CN": "葛一朴",
+        "ja": "グー・イプ",
+        "ko": "갈일박"
+       },
+       "text": {
+        "en": "Okay ... so anything else I might assist you with?",
+        "zh-TW": "那……你還有其他事情要我幫忙嗎？",
+        "zh-CN": "那……你还有其他事情要我帮忙吗？",
+        "ja": "そうか……なら、他に手伝えることは……",
+        "ko": "그럼... 내가 도와줄 일은 없나?"
+       }
+      },
+      {
+       "key": "dlg_e10m3_5_010",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "That'll be all, Tianshi Ge. Carry on.",
+        "zh-TW": "沒有了，葛天師，你忙吧。",
+        "zh-CN": "没有了，葛天师，你忙吧。",
+        "ja": "大丈夫ですよ。グー天師も、すべきことがあるのでしょう？",
+        "ko": "괜찮아요. 그럼 전 이만 가볼게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m3_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m3_1_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I should go now. Wonder how things are at the Bureau of Swordmancers. I'll take a look there.",
+        "zh-TW": "選劍局那邊不知道怎麼樣了……得快點去看看。",
+        "zh-CN": "选剑局那边不知道怎么样了……得赶紧去看看。",
+        "ja": "選剣局の様子も確認せねば……急ぎましょう。",
+        "ko": "선검국 쪽은 어떻게 되고 있는 건지 얼른 가봐야겠어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m3_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m3_7_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "I should say something, but...",
+        "zh-TW": "我該說些什麼……",
+        "zh-CN": "我该说些什么……",
+        "ja": "何と言ったらいいのか……",
+        "ko": "무슨 말을 해야 할까..."
+       }
+      },
+      {
+       "key": "radio_e10m3_7_002",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "Even if they regain consciousness, these injuries would probably affect the rest of their lives.",
+        "zh-TW": "就算醒了……這麼重的傷，以後的人生難免不受影響。",
+        "zh-CN": "就算醒转……这么重的伤，以后的人生难免不受影响。",
+        "ja": "意識が戻ったとしても、これほどの重傷ならば、今後生活に影響が出ないとも限りません。",
+        "ko": "깨어났다 해도... 심각한 상처라면, 평생 흔적을 안고 살아야 하겠지..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e10m3_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e10m3_8_001",
+       "speaker": {
+        "en": "Zhuang Fangyi",
+        "zh-TW": "莊方宜",
+        "zh-CN": "庄方宜",
+        "ja": "ゾアン・ファンイ",
+        "ko": "장방이"
+       },
+       "text": {
+        "en": "This is my responsibility. The duty is mine alone.",
+        "zh-TW": "這是我一個人的事，一個人的責任。",
+        "zh-CN": "这是我一个人的事，一个人的责任。",
+        "ja": "これは、私1人の……私だけの責任なのです。",
+        "ko": "이건 내가 해야 하는 일이야, 내가... 짊어져야 하는 일."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e10m3_4",
+  "dlg_e10m3_7",
+  "dlg_e10m3_8",
+  "dlg_e10m3_9"
+ ],
+ "notPlayed": [
+  "dlg_e10m3_2",
+  "dlg_e10m3_3"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e10m3.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e10m3d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e10m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

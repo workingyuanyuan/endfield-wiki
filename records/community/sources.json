@@ -1,5 +1,5 @@
 {
- "_about": "One record per guide of the community section (社群攻略): a Bilibili video, or one operator's card in an NGA forum post (the card's own date is `published`). Fields: creator (the Bilibili channel or NGA account), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy whose subtitles and frames were read; its title without the hashtags), reading date, the game version the creator played, the server (`cn`: the mainland China server), and the subject: the operator the guide is about, or a topic page of TOPIC_PAGES in pipeline/build_community.py (beginner, aic). Version: the version title among the video's Bilibili tags (公测 for 1.0); where the tags name none, and for forum cards, the version that records/versions.json gives as live on the publication date. No transcript, frame or picture is kept.",
+ "_about": "One record per guide of the community section (社群攻略): a Bilibili video, or one operator's card in an NGA forum post (the card's own date is `published`). Fields: creator (the Bilibili channel or NGA account), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy whose subtitles and frames were read; its title without the hashtags), reading date, the game version the creator played, the server (`cn`: the mainland China server), and the subject: the operator the guide is about, or a topic page of TOPIC_PAGES in pipeline/build_community.py (beginner, aic, bosses). Version: the version title among the video's Bilibili tags (公测 for 1.0); where the tags name none, and for forum cards, the version that records/versions.json gives as live on the publication date. No transcript, frame or picture is kept.",
  "sources": [
   {
    "id": "aishangxuexi-laevatain",
@@ -849,6 +849,60 @@
    "version": "1.6",
    "server": "cn",
    "subject": "laevatain"
+  },
+  {
+   "id": "aishangxuexi-trinity",
+   "creator": "让你爱上学习",
+   "platform": "Bilibili",
+   "title": "影拓丰碑暴君武装满级镀层攻略：三位一体",
+   "url": "https://www.bilibili.com/video/BV1tLkyzFEqR/",
+   "published": "2026-12-03",
+   "mirror": {
+    "platform": "YouTube",
+    "title": "影拓豐碑暴君武裝滿級鍍層攻略：三位一體",
+    "url": "https://www.youtube.com/watch?v=97dIiWvtoQ4",
+    "published": "2026-12-04"
+   },
+   "read": "2026-12-10",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "bosses"
+  },
+  {
+   "id": "damaohouhou-tyrant",
+   "creator": "大毛猴猴",
+   "platform": "Bilibili",
+   "title": "【终末地】暴君武装影拓丰碑原理攻略，如何用魂游思维解决问题",
+   "url": "https://www.bilibili.com/video/BV1uv1CzMEp8/",
+   "published": "2026-12-02",
+   "read": "2026-12-10",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "bosses"
+  },
+  {
+   "id": "yuezhou-nephis",
+   "creator": "YZ-月咒",
+   "platform": "Bilibili",
+   "title": "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略",
+   "url": "https://www.bilibili.com/video/BV19VCezCEDc/",
+   "published": "2026-12-09",
+   "read": "2026-12-10",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "bosses"
+  },
+  {
+   "id": "damaohouhou-trinity",
+   "creator": "大毛猴猴",
+   "platform": "Bilibili",
+   "title": "【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说",
+   "url": "https://www.bilibili.com/video/BV1QTkyzeEN3/",
+   "published": "2026-12-03",
+   "read": "2026-12-10",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "bosses"
   }
  ]
 }

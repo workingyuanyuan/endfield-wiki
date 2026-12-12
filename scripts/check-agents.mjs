@@ -14,7 +14,7 @@ const WARN_FROM = 0.9; // of a budget: move something out before the next rule
 const LINE_WARN = 800; // characters, one rule or one table row
 const ON_DEMAND_WARN = 25000; // bytes, a file read before one kind of work
 const ROOT_ON_DEMAND = ['RULES.md', 'START.md', 'STACK.md', 'LOOK.md', 'COMMUNITY.md', 'TESTS.md'];
-const SITE_ON_DEMAND = ['SOURCES.md', 'RUN.md', 'pipeline/README.md', 'upstream/README.md'];
+const SITE_ON_DEMAND = ['SOURCES.md', 'RUN.md', 'pipeline/README.md', 'pipeline/GAMETEXT.md', 'upstream/README.md'];
 
 const here = dirname(fileURLToPath(import.meta.url));
 const inSite = basename(here) === 'scripts';

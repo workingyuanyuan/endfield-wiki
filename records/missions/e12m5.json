@@ -1,0 +1,919 @@
+{
+ "id": "e12m5",
+ "name": {
+  "en": "Paint with Fresh Ink",
+  "zh-TW": "著新墨",
+  "zh-CN": "着新墨",
+  "ja": "新たなる墨",
+  "ko": "새로운 먹빛을 더하리라"
+ },
+ "description": null,
+ "parts": [
+  "e12m5",
+  "e12m5d5",
+  "e12m5d7",
+  "e12m5d8"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 12,
+  "num": {
+   "en": "Process VIII",
+   "zh-TW": "進度VIII",
+   "zh-CN": "进程VIII",
+   "ja": "プロセスⅧ",
+   "ko": "프로세스 VIII"
+  },
+  "name": {
+   "en": "Sanctuary from the Rift",
+   "zh-TW": "離淵",
+   "zh-CN": "离渊",
+   "ja": "離淵",
+   "ko": "심연을 떠나며"
+  }
+ },
+ "prev": {
+  "id": "e12m4",
+  "name": {
+   "en": "See Through the Self",
+   "zh-TW": "洞我執",
+   "zh-CN": "洞我执",
+   "ja": "我執を観る",
+   "ko": "집착의 본질을 깨달으리라"
+  }
+ },
+ "next": null,
+ "steps": [
+  {
+   "quests": [
+    "e12m5_q#2",
+    "e12m5d5_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Si and return to Dijiang",
+     "zh-TW": "與祀交談，返回帝江號",
+     "zh-CN": "与祀交谈，返回帝江号",
+     "ja": "スーと話して帝江号に戻る",
+     "ko": "사와 대화하고, 제강호로 돌아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m5d5_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the people on the ship",
+     "zh-TW": "和艦上眾人聊一聊",
+     "zh-CN": "和舰上众人聊一聊",
+     "ja": "帝江号にいる皆と話す",
+     "ko": "제강호 위의 동료들과 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e12m5_1",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e12m5_1_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Endmin, you're finally back! Are you feeling better?",
+          "zh-TW": "管理員，你終於回來了！身體好點了嗎？",
+          "zh-CN": "管理员，你终于回来了！身体好些了吗？",
+          "ja": "管理人、戻ってきたんだ！　身体、どうかな……もう平気？",
+          "ko": "관리자, 드디어 돌아왔구나! 몸은 좀 어때?"
+         }
+        },
+        {
+         "key": "dlg_e12m5_1_002",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Much better.",
+          "zh-TW": "好多了。",
+          "zh-CN": "好多了。",
+          "ja": "うん、だいぶ良くなったよ。",
+          "ko": "많이 좋아졌어."
+         }
+        },
+        {
+         "key": "dlg_e12m5_1_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I heard you visited Lady Si's place for treatment. A proxy's home must be totally awesome.",
+          "zh-TW": "我聽說你去祀小姐那裡療傷了？代理人的家，一定是個非常厲害的地方吧？",
+          "zh-CN": "我听说你去祀小姐那里疗伤了？代理人的家，一定是个非常厉害的地方吧？",
+          "ja": "スーさんとこで治療してたんだよね。代理人の家かあ……あのさ、やっぱりすごかった？",
+          "ko": "사 님이랑 치료하러 갔다는 얘기는 들었는데... 대리인의 집이라니, 엄청나게 대단한 곳 아니야?"
+         }
+        },
+        {
+         "key": "dlg_e12m5_1_004",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "I really wanted to go looking for you, but Perlica kept me here!",
+          "zh-TW": "我想要去找你的，佩麗卡就是不讓！",
+          "zh-CN": "我想要去找你的，佩丽卡非不让！",
+          "ja": "早く聞きに来たかったのに、ペリカが離してくれなくってさ。",
+          "ko": "원래 널 따라가려고 했는데, 펠리카가 절대 안 된다고 해서..."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e12m5_1_1_001",
+           "text": {
+            "en": "It's a mountain-sized painting, or it's big enough to hold one.",
+            "zh-TW": "一幅山那麼大的畫，或者說是一座藏在畫裡的山。",
+            "zh-CN": "一幅山那么大的画，或者说是一座藏在画里的山。",
+            "ja": "山みたいに大きい絵だったよ。絵の中の山とも言えるかもしれないけど……",
+            "ko": "산처럼 큰 그림... 아니, 거대한 산이 잠들어 있는 그림이라고나 할까."
+           },
+           "lines": [
+            {
+             "key": "dlg_e12m5_1_005",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "That sounds really ... cryptic.",
+              "zh-TW": "我怎麼聽不懂……",
+              "zh-CN": "我怎么听不懂……",
+              "ja": "ん？　それ、どういうこと……？",
+              "ko": "음... 상상이 잘 안 되는데..."
+             }
+            },
+            {
+             "key": "dlg_e12m5_1_006",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "But after seeing her powers at Yinglung Pass, I wouldn't be surprised if she could draw anything...",
+              "zh-TW": "不過看過她在應龍關的表現，她畫什麼好像都不稀奇……",
+              "zh-CN": "不过看过她在应龙关的表现，她画什么好像都不稀奇……",
+              "ja": "でも応龍関でのこと考えると、何描いたとしても不思議じゃないかも。",
+              "ko": "근데 전에 응룡 관문에서 사 님이 보여주신 걸 생각하면... 어떤 게 그려져 있든 놀랍진 않을 것 같아."
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e12m5_1_1_002",
+           "text": {
+            "en": "It's good beautiful scenery.",
+            "zh-TW": "風景真的很好。",
+            "zh-CN": "风景真的很好。",
+            "ja": "景色がすごく綺麗だった。",
+            "ko": "경치가 정말 좋은 곳이었어."
+           },
+           "lines": [
+            {
+             "key": "dlg_e12m5_1_007",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Really? Is it even prettier than Wuling?",
+              "zh-TW": "比武陵城還好看嗎？",
+              "zh-CN": "比武陵城还好看吗？",
+              "ja": "ほんと？　武陵城より？",
+              "ko": "무릉성보다 더?"
+             }
+            }
+           ]
+          },
+          {
+           "key": "option_dlg_e12m5_1_1_003",
+           "text": {
+            "en": "I met a powerful martial artist there.",
+            "zh-TW": "那裡有個很厲害的武學高手。",
+            "zh-CN": "那里有个很厉害的武学高手。",
+            "ja": "すごい武術の達人がいたよ。",
+            "ko": "거기 엄청 강한 무술의 고수가 있었어."
+           },
+           "lines": [
+            {
+             "key": "dlg_e12m5_1_008",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "Oh. Is it someone from Hongshan?",
+              "zh-TW": "哦，是宏科院的人嗎？",
+              "zh-CN": "哦，是宏科院的人吗？",
+              "ja": "ほーん、宏科院の人？",
+              "ko": "우와, 설마 홍산 과학원 사람이야?"
+             }
+            },
+            {
+             "key": "dlg_e12m5_1_009",
+             "speaker": {
+              "en": "Chen Qianyu",
+              "zh-TW": "陳千語",
+              "zh-CN": "陈千语",
+              "ja": "チェン・センユー",
+              "ko": "진천우"
+             },
+             "text": {
+              "en": "What weapons did this martial artist use? Is this warrior up for some sparring?",
+              "zh-TW": "那人用什麼兵器？我能和他切磋切磋嗎？",
+              "zh-CN": "那人用什么兵器，我能和他切磋切磋吗？",
+              "ja": "どんな武器使ってた？　あたしもそのうち手合わせできるかなあ。",
+              "ko": "무기는 어떤 걸 쓰는데? 한 번 겨뤄볼 수 있으면 좋을 텐데!"
+             }
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "key": "dlg_e12m5_1_010",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "If you're visiting Lady Si, please, take me along, Endministrator!",
+          "zh-TW": "管理員，你什麼時候再去找祀小姐？可一定要帶上我！",
+          "zh-CN": "管理员，你什么时候再去找祀小姐，可一定要带上我！",
+          "ja": "次、スーさんちに行くときは、あたしも絶対連れてってね！",
+          "ko": "어쨌든, 다음에 기회가 있으면 꼭 나도 같이 데려가 주는 거다?"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e12m5_2",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e12m5_2_007",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Hmm. You're looking much better.",
+          "zh-TW": "……嗯，氣色好多了。",
+          "zh-CN": "……嗯，气色好多了。",
+          "ja": "……随分と顔色が良くなりましたね。",
+          "ko": "...음, 상태가 훨씬 좋아지셨네요."
+         }
+        },
+        {
+         "key": "dlg_e12m5_2_008",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "Did you stay aboard Dijiang to wait for me?",
+          "zh-TW": "你一直在帝江號上等我嗎？",
+          "zh-CN": "你一直在帝江号上等我吗？",
+          "ja": "君もここで私を待っていてくれたの？",
+          "ko": "계속 제강호에서 기다리셨던 건가요?"
+         },
+         "male": {
+          "ja": "君もここで僕を待っていてくれたの？"
+         }
+        },
+        {
+         "key": "dlg_e12m5_2_009",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "I have many dependable colleagues in Wuling who can keep the city running, even in my absence.",
+          "zh-TW": "武陵城有那麼多值得信任的同僚，我倒也不至於一刻都離不開。",
+          "zh-CN": "武陵城有那么多值得信任的同僚，我倒也不至于一刻都离不开。",
+          "ja": "武陵城には頼もしい仲間がおります故、片時も離れずにいる必要はございません。",
+          "ko": "다행히... 무릉성엔 믿을 수 있는 동료분들이 많이 계시니까요. 항상 자리를 지키고 있진 않아도 돼요."
+         }
+        },
+        {
+         "key": "dlg_e12m5_2_010",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "I was here when you left. So here I must be, to welcome your return.",
+          "zh-TW": "你去的時候我在。那你回來時，我也應該在。",
+          "zh-CN": "你去的时候我在。那你回来时，我也应该在。",
+          "ja": "出立するのを見届けたならば、当然、お迎えもするべきかと。",
+          "ko": "관리자님이 떠나시는 길을 배웅했으니, 돌아오시는 길을 맞이해야 하지 않겠어요?"
+         }
+        },
+        {
+         "key": "dlg_e12m5_2_006",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Now I feel as though a huge burden has been lifted off my chest.",
+          "zh-TW": "現在，我心裡的石頭總算落了地。",
+          "zh-CN": "现在，我心里的石头总算落了地。",
+          "ja": "漸く、私も安心いたしました。",
+          "ko": "이제야... 마음이 좀 놓이네요."
+         }
+        },
+        {
+         "key": "dlg_e12m5_2_011",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "I really appreciate this.",
+          "zh-TW": "有心了。",
+          "zh-CN": "有心了。",
+          "ja": "いろいろ、助かったよ。",
+          "ko": "신경 써주셔서 감사해요."
+         }
+        },
+        {
+         "key": "dlg_e12m5_2_012",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Endministrator, we still have a long road ahead of us, but ... I sincerely hope you can pay more attention to yourself.",
+          "zh-TW": "管理員，雖然未來還有很長的路要走，但無論如何……我都不希望你忽略了自己。",
+          "zh-CN": "管理员，虽然未来还有很长的路要走，但无论如何……我都不希望你忽略了自己。",
+          "ja": "この先、如何に果てなき道程が伸びようとも、ご自身を蔑ろにすることのないよう、お願いしたいのです。",
+          "ko": "관리자님, 앞으로 갈 길이 멀겠지만... 그래도 자신을 소홀히 하지 않으셨으면 해요."
+         }
+        },
+        {
+         "key": "dlg_e12m5_2_013",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "I should be saying that to you.",
+          "zh-TW": "這話應該我對你說。",
+          "zh-CN": "这话应该我对你说。",
+          "ja": "それは……君もだ。",
+          "ko": "근데 그건 오히려 제가 하고 싶은 말인데..."
+         }
+        },
+        {
+         "key": "dlg_e12m5_2_015",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "Ahem ... the city is recently welcoming other new blossoms...",
+          "zh-TW": "咳，最近城裡又有別的花開了……",
+          "zh-CN": "咳，最近城里又有别的花开了……",
+          "ja": "近頃、また別の花が見頃を迎えましたから……",
+          "ko": "큼... 아, 요즘 무릉성에 꽃이 피기 시작했어요."
+         }
+        },
+        {
+         "key": "dlg_e12m5_2_014",
+         "speaker": {
+          "en": "Zhuang Fangyi",
+          "zh-TW": "莊方宜",
+          "zh-CN": "庄方宜",
+          "ja": "ゾアン・ファンイ",
+          "ko": "장방이"
+         },
+         "text": {
+          "en": "If you need a quiet place to rest and recover, Wuling is open to you, anytime.",
+          "zh-TW": "後續你如果想找個安靜的地方療養，可以隨時來武陵。",
+          "zh-CN": "后续你如果想找个安静的地方疗养，可以随时来武陵。",
+          "ja": "静かな場所で養生したくなったならば、何時でも武陵城にお越しください。",
+          "ko": "조용히 쉴 만한 곳이 필요하시다면 언제든지 무릉으로 찾아와 주세요."
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e12m5_15",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e12m5_15_001",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "Respiratory rate stable, like a well-working machine... You seem to have recovered.",
+          "zh-TW": "呼吸平穩如運轉良好的機器……看來您的傷好了。",
+          "zh-CN": "呼吸平稳如运行良好的机器……看来您的伤好了。",
+          "ja": "正常稼働中の機械と同様、鼓動は安定……傷の治療は完了したようですね。",
+          "ko": "잘 작동하는 기계처럼 안정적인 호흡이네요... 모두 회복하셨군요."
+         }
+        },
+        {
+         "key": "dlg_e12m5_15_002",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "During your absence from Dijiang, I have been conversing with the Law, praying for your safe return.",
+          "zh-TW": "您離開帝江號的這段時間，我一直在與律法對話，祈願您平安歸來。",
+          "zh-CN": "您离开帝江号的这段时间，我一直在与律法对话，祈愿您平安归来。",
+          "ja": "管理人が不在の間、私は法と対話し、無事に帰還するよう祈りを捧げていました。",
+          "ko": "관리자님이 떠나 계신 동안, 율법과 대화하며 무사히 돌아오시기만을 기도했거든요."
+         }
+        },
+        {
+         "key": "dlg_e12m5_15_003",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "The Law continues to watch over and protect the promised one.",
+          "zh-TW": "祂仍在注視與保護應許之人。",
+          "zh-CN": "祂仍在注视与保护应许之人。",
+          "ja": "主は、今も約束された人を見守り、加護を与えています。",
+          "ko": "그분께선 언제나 선택받은 자를 지켜보며 보호하고 계시니까요."
+         }
+        },
+        {
+         "key": "dlg_e12m5_15_004",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "I shall rejoice, and heighten my focus. Fare thee well, Endministrator.",
+          "zh-TW": "我應該喜悅，也應該更加專注。再見，管理員。",
+          "zh-CN": "我应该喜悦，也应该更加专注。再见，管理员。",
+          "ja": "この喜びをもって、務めを果たすべきかと。それではごきげんよう、管理人。",
+          "ko": "기뻐할 순간이지만, 더 집중해야 할 순간이기도 해요. 그럼 나중에 또 뵐게요, 관리자님."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e12m5d5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Perlica",
+     "zh-TW": "與佩麗卡交談",
+     "zh-CN": "与佩丽卡交谈",
+     "ja": "ペリカと話す",
+     "ko": "펠리카와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m5d5_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Follow the Ink Spirit",
+     "zh-TW": "跟隨墨魎",
+     "zh-CN": "跟随墨魉",
+     "ja": "墨魎についていく",
+     "ko": "묵량을 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m5d5_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Si",
+     "zh-TW": "和祀聊一聊",
+     "zh-CN": "和祀聊一聊",
+     "ja": "スーと話す",
+     "ko": "사와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m5_q#3",
+    "e12m5d7_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Complete Si's trial",
+     "zh-TW": "通過祀的考驗",
+     "zh-CN": "通过祀的考验",
+     "ja": "スーの試練を突破する",
+     "ko": "사의 시험을 통과하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e12m5_2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e12m5_2_001",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "You drafted the \"Zeroth Directive\". It can't be just some psychotherapy.",
+          "zh-TW": "你親自設置的「零號委託」，總不能只是一場心理疏導吧？",
+          "zh-CN": "你亲自设置的“零号委托”，总不能只是一场心理疏导吧？",
+          "ja": "お主が設けた「初号指令」が、カウンセリングだけで終わると思ったか？",
+          "ko": "네가 직접 남긴 '미션 제로'가 단순한 심리 상담일 리 없잖아?"
+         }
+        },
+        {
+         "key": "radio_e12m5_2_002",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "Now that you're physically and mentally healed, let's check the extent of your recovery.",
+          "zh-TW": "傷也好了，心結也解了，那就看看自己的實力恢復了多少。",
+          "zh-CN": "伤也好了，心结也解了，那就看看自己的实力恢复了多少。",
+          "ja": "傷も癒え、憂いも消え……お主の力は、どれほど戻ったのか。",
+          "ko": "몸도 나았고, 마음의 짐도 덜었다면... 이제 실력이 얼마나 돌아왔는지 한번 봐야지."
+         }
+        },
+        {
+         "key": "radio_e12m5_2_003",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "Do your best, Endmin. Defeat me to prove that you can still push forth.",
+          "zh-TW": "全力施為吧，管理員。戰勝我，證明自己有向前走的資格。",
+          "zh-CN": "全力施为吧，管理员。战胜我，证明自己有向前走的资格。",
+          "ja": "全力で来い。わらわを破り、前へ進む資格があると証明せよ。",
+          "ko": "온 힘을 다해서 덤벼. 날 이기고, 네가 앞으로 나아갈 자격이 있다는 걸 증명해."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e12m5d7_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Si",
+     "zh-TW": "和祀聊一聊",
+     "zh-CN": "和祀聊一聊",
+     "ja": "スーと話す",
+     "ko": "사와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m5_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Complete Si's trial",
+     "zh-TW": "通過祀的考驗",
+     "zh-CN": "通过祀的考验",
+     "ja": "スーの試練を突破する",
+     "ko": "사의 시험을 통과하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m5d8_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Step forward",
+     "zh-TW": "邁步向前",
+     "zh-CN": "迈步向前",
+     "ja": "前へ進む",
+     "ko": "앞으로 발걸음을 내딛기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the inn",
+     "zh-TW": "回到客棧",
+     "zh-CN": "回到客栈",
+     "ja": "宿屋に戻る",
+     "ko": "객잔으로 돌아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m5_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Say goodbye to Si",
+     "zh-TW": "與祀告別",
+     "zh-CN": "与祀告别",
+     "ja": "スーに別れを告げる",
+     "ko": "사와 작별하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m5_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Return to Dijiang and talk to Perlica",
+     "zh-TW": "返回帝江號，與佩麗卡交談",
+     "zh-CN": "返回帝江号，与佩丽卡交谈",
+     "ja": "帝江号に戻りペリカと話す",
+     "ko": "제강호로 돌아가 펠리카와 대화하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e12m5_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m5_5_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Time to return to Dijiang... Perlica is still waiting for me.",
+        "zh-TW": "該回帝江號了……佩麗卡還在等著我。",
+        "zh-CN": "该回帝江号了……佩丽卡还在等着我。",
+        "ja": "帝江号に戻らないと……ペリカが待っている。",
+        "ko": "제강호로 돌아가야겠어... 펠리카가 기다리고 있을 거야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e12m5_16",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e12m5_16_001",
+       "text": {
+        "en": "The Tower of Trails stands empty. It seems that due to maintenance, everything has been moved elsewhere.",
+        "zh-TW": "行跡高塔空空如也，似乎因為檢修，上面的東西被移到了別處。",
+        "zh-CN": "行迹高塔空空如也，似乎因为检修，上面的东西被移到了别处。",
+        "ja": "実績展示が空になっている。整備中だからか、別の場所に移されたようだ。",
+        "ko": "궤적의 고탑이 텅 비어 있다. 제강호의 점검 때문인지, 원래 있던 물건들은 다른 곳으로 옮겨둔 듯하다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m5_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m5_4_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Si is waiting for me over there...",
+        "zh-TW": "祀在那裡等我……",
+        "zh-CN": "祀在那里等我……",
+        "ja": "スーがあっちで待っている……",
+        "ko": "저기 계시네..."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e12m5_3",
+  "dlg_e12m5_4",
+  "dlg_e12m5_5",
+  "dlg_e12m5_6",
+  "dlg_e12m5_11",
+  "dlg_e12m5_14",
+  "dlg_e12m5_17",
+  "dlg_e12m5_18"
+ ],
+ "notPlayed": [
+  "dlg_e12m5_12",
+  "dlg_e12m5_19",
+  "dlg_e12m5_20",
+  "dlg_e12m5_21"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e12m5.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e12m5d5.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e12m5d7.json",
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e12m5d8.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e12m5"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

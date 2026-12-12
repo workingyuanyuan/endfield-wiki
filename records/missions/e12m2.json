@@ -1,0 +1,596 @@
+{
+ "id": "e12m2",
+ "name": {
+  "en": "Learn of Rise and Fall",
+  "zh-TW": "知興衰",
+  "zh-CN": "知兴衰",
+  "ja": "盛衰を知る",
+  "ko": "흥망성쇠를 헤아리리라"
+ },
+ "description": null,
+ "parts": [
+  "e12m2"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 12,
+  "num": {
+   "en": "Process VIII",
+   "zh-TW": "進度VIII",
+   "zh-CN": "进程VIII",
+   "ja": "プロセスⅧ",
+   "ko": "프로세스 VIII"
+  },
+  "name": {
+   "en": "Sanctuary from the Rift",
+   "zh-TW": "離淵",
+   "zh-CN": "离渊",
+   "ja": "離淵",
+   "ko": "심연을 떠나며"
+  }
+ },
+ "prev": {
+  "id": "e12m1",
+  "name": {
+   "en": "Enter the Painted World",
+   "zh-TW": "入丹青",
+   "zh-CN": "入丹青",
+   "ja": "丹青に入る",
+   "ko": "단청 속으로 스며들리라"
+  }
+ },
+ "next": {
+  "id": "e12m3",
+  "name": {
+   "en": "Witness the Game Unfold",
+   "zh-TW": "見縱橫",
+   "zh-CN": "见纵横",
+   "ja": "縦横を読む",
+   "ko": "천하의 형세를 굽어보리라"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e12m2_q#1",
+    "e12m2_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Ascend to the higher reaches",
+     "zh-TW": "向高處進發",
+     "zh-CN": "向高处进发",
+     "ja": "高所へ進む",
+     "ko": "높은 곳으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Investigate Xiaohe Manor",
+     "zh-TW": "調查小禾莊",
+     "zh-CN": "调查小禾庄",
+     "ja": "小稲村を調査する",
+     "ko": "소화 마을을 조사하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#4",
+    "e12m2_q#5",
+    "e12m2_q#6",
+    "e12m2_q#7",
+    "e12m2_q#8",
+    "e12m2_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Use the brush and solve the villagers' troubles",
+     "zh-TW": "用畫筆解決居民的煩惱",
+     "zh-CN": "用画笔解决居民的烦恼",
+     "ja": "筆で住民たちの悩みを解決する",
+     "ko": "붓을 이용해서 주민들의 고민을 해결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Find and resolve more issues",
+     "zh-TW": "尋找並解決更多問題",
+     "zh-CN": "寻找并解决更多问题",
+     "ja": "他の悩みを探して解決する",
+     "ko": "더 많은 문제를 찾아 해결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#11",
+    "e12m2_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Use the brush and solve the villagers' troubles",
+     "zh-TW": "用畫筆解決居民的煩惱",
+     "zh-CN": "用画笔解决居民的烦恼",
+     "ja": "筆で住民たちの悩みを解決する",
+     "ko": "붓을 이용해서 주민들의 고민을 해결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Find and resolve more issues",
+     "zh-TW": "尋找並解決更多問題",
+     "zh-CN": "寻找并解决更多问题",
+     "ja": "他の悩みを探して解決する",
+     "ko": "더 많은 문제를 찾아 해결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#14",
+    "e12m2_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Use the brush and solve the villagers' troubles",
+     "zh-TW": "用畫筆解決居民的煩惱",
+     "zh-CN": "用画笔解决居民的烦恼",
+     "ja": "筆で住民たちの悩みを解決する",
+     "ko": "붓을 이용해서 주민들의 고민을 해결하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Hear what Elder Li has to say",
+     "zh-TW": "聽聽李村長的想法",
+     "zh-CN": "听听李村长的想法",
+     "ja": "リ村長の考えを聞く",
+     "ko": "이 촌장의 생각을 들어 보기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#20",
+    "e12m2_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Use the brush to revive the Wishing Tree",
+     "zh-TW": "用畫筆讓祈願樹復甦",
+     "zh-CN": "用画笔让祈愿树复苏",
+     "ja": "筆で祈りの木を蘇らせる",
+     "ko": "붓을 사용해서 소원 나무를 되살리기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Elder Li",
+     "zh-TW": "跟隨李村長",
+     "zh-CN": "跟随李村长",
+     "ja": "リ村長についていく",
+     "ko": "이 촌장을 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e12m2_q#23",
+    "e12m2_q#24"
+   ],
+   "objectives": [
+    {
+     "en": "Repair the damaged site of the painted world",
+     "zh-TW": "修復畫境破損",
+     "zh-CN": "修复画境破损",
+     "ja": "絵巻の破損を修復する",
+     "ko": "그림 세계의 훼손을 복구하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e12m2_5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e12m2_5_002",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "We've spent quite a lot of time at Xiaohe Manor...",
+          "zh-TW": "在小禾莊耽擱了不少時間啊……",
+          "zh-CN": "在小禾庄耽搁了不少时间啊……",
+          "ja": "少し時間がかかってしまったね……",
+          "ko": "소화 마을에서 생각보다 오래 있었네요..."
+         }
+        },
+        {
+         "key": "radio_e12m2_5_001",
+         "speaker": {
+          "en": "Si",
+          "zh-TW": "祀",
+          "zh-CN": "祀",
+          "ja": "スー",
+          "ko": "사"
+         },
+         "text": {
+          "en": "The peak is still pretty far off. Rushing won't do you any good. Just take it easy.",
+          "zh-TW": "到山頂路還遠著呢，急這一小會也沒什麼用。慢慢走吧。",
+          "zh-CN": "到山顶路还远着呢，急这一小会儿也没什么用。慢慢走吧。",
+          "ja": "山頂はまだ先じゃ。焦っても仕方あるまい。ゆっくりと歩いて行くぞ。",
+          "ko": "산 정상까진 아직 멀었어. 잠깐 서두른다고 달라질 거 없으니까 천천히 가도 돼."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "other": [
+  {
+   "evidence": [
+    "level object"
+   ],
+   "items": [
+    {
+     "id": "dlg_e12m2_24",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e12m2_24_001",
+       "text": {
+        "en": "A pile of tables, chairs, bowls, and chopsticks.",
+        "zh-TW": "桌椅碗筷等物堆積在這裡。",
+        "zh-CN": "桌椅碗筷等物堆积在这里。",
+        "ja": "テーブルに椅子、食器や箸まで、さまざまな物が積み上げられている。",
+        "ko": "탁자와 의자, 그릇 같은 물건들이 쌓여 있다."
+       }
+      },
+      {
+       "key": "dlg_e12m2_24_002",
+       "text": {
+        "en": "There are enough to host a feast for a crowd much larger than everyone living in the village.",
+        "zh-TW": "餐具的數量足以舉辦一場盛宴，參與人數應該遠遠超過這裡的居民。",
+        "zh-CN": "餐具的数量足以举办一场盛宴，参与人数应该远远多过这里的居民。",
+        "ja": "宴を開けるくらいの数があり、ここに住んでいる人数をはるかに上回っているだろう。",
+        "ko": "식기 수를 봤을 땐 큰 연회도 열 수 있을 정도이다. 아마 여기 주민들보다 훨씬 많은 사람이 참여한 거 같다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m2_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m2_1_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Which way should we go next?",
+        "zh-TW": "接下來該怎麼走？",
+        "zh-CN": "接下来该怎么走？",
+        "ja": "ここからどう行くの？",
+        "ko": "이제 어디로 가죠?"
+       }
+      },
+      {
+       "key": "radio_e12m2_1_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "There are three peaks, two grottoes, and eighteen bends before we reach \"Dijiang\". You don't need to remember any more details.",
+        "zh-TW": "走過三峰兩窟一十八道彎，才能到「帝江號」，說太多了，你現在也記不住的。",
+        "zh-CN": "走过三峰两窟一十八道弯，才能到“帝江号”，说太多了，你现在也记不住的。",
+        "ja": "山3つに洞窟2つを抜け、18回角を曲がれば「帝江号」じゃが……覚えられぬであろうな。",
+        "ko": "봉우리 세 개, 동굴 두 개, 열여덟 굽이를 지나면 '제강호'에 도착할 거야. 지금 설명해 줘봐야 기억도 못 할걸?"
+       }
+      },
+      {
+       "key": "radio_e12m2_1_003",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "I'm your guide, so you won't be lost.",
+        "zh-TW": "有我帶路，你丟不了。",
+        "zh-CN": "有我带路，你丢不了。",
+        "ja": "わらわがおる。迷うことなどない。",
+        "ko": "잘 따라와, 미아 되기 싫으면."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m2_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m2_2_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Are we going to ride that rock?",
+        "zh-TW": "……我們不會要坐那塊石頭上去吧？",
+        "zh-CN": "……我们不会要坐那块石头上去吧？",
+        "ja": "まさか、あの岩から登るわけじゃ……",
+        "ko": "...설마 저 바위에 올라타서 가는 건가요?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m2_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m2_7_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "The elder might have the answer...",
+        "zh-TW": "或許能從這個村長身上找到答案……",
+        "zh-CN": "或许能从这个村长身上找到答案……",
+        "ja": "村長の話から、答えが見つかるかもしれない。",
+        "ko": "어쩌면 저 촌장님한테서 답을 찾을 수 있을지도 모르겠네요..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m2_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m2_10_005",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Huh... Is he climbing up the mountain too?",
+        "zh-TW": "這個方向，難道他也要上山？",
+        "zh-CN": "这个方向，难道他也要上山？",
+        "ja": "もしかして……山を登るつもりなのかな。",
+        "ko": "저 방향이라면... 설마 산에 오르시려는 걸까요?"
+       }
+      },
+      {
+       "key": "radio_e12m2_10_006",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "But the damage hasn't been repaired.",
+        "zh-TW": "……破損可還沒修復。",
+        "zh-CN": "……破损可还没修复。",
+        "ja": "絵は、まだ破れたままなのに……",
+        "ko": "...아직 훼손이 복구되지도 않았는데."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m2_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m2_11_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "My good people! Aren't you going to give it another chance?",
+        "zh-TW": "鄉親們，真的不再考慮考慮了？",
+        "zh-CN": "乡亲们，真的不再考虑考虑了？",
+        "ja": "皆、本当にいいのか？",
+        "ko": "여러분, 정말 다시 생각해 볼 마음은 없으십니까?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e12m2_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e12m2_14_001",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "It's a huge mountain. I'd have wasted ink if I only painted a boring hiking trail.",
+        "zh-TW": "偌大一座山，如果只能老老實實走路，豈不是浪費了我那麼多筆墨。",
+        "zh-CN": "偌大一座山，如果只能老老实实走路，岂不是浪费了我那么多笔墨。",
+        "ja": "これほどの山、ただ馬鹿正直に登ってはつまらん。仕掛けを施してやった。",
+        "ko": "이렇게 거대한 산을 걸어서만 다니면 내가 쏟아부은 먹이랑 붓질이 너무 아깝잖아."
+       }
+      },
+      {
+       "key": "radio_e12m2_14_002",
+       "speaker": {
+        "en": "Si",
+        "zh-TW": "祀",
+        "zh-CN": "祀",
+        "ja": "スー",
+        "ko": "사"
+       },
+       "text": {
+        "en": "There will be plenty more clever designs. Watch and learn.",
+        "zh-TW": "後面不少地方我都特別設計過，留心看。",
+        "zh-CN": "后面不少地方我都特别设计过，留心看。",
+        "ja": "よく見ることじゃな……わらわの墨をムダにするでないぞ。",
+        "ko": "내가 공들여 만든 장소들이 아주 많으니까, 잘 봐둬."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e12m2_1",
+  "dlg_e12m2_2",
+  "dlg_e12m2_3",
+  "dlg_e12m2_4",
+  "dlg_e12m2_5",
+  "dlg_e12m2_6",
+  "dlg_e12m2_10",
+  "dlg_e12m2_11",
+  "dlg_e12m2_12",
+  "dlg_e12m2_13",
+  "dlg_e12m2_17",
+  "dlg_e12m2_18"
+ ],
+ "notPlayed": [
+  "dlg_e12m2_14",
+  "dlg_e12m2_15",
+  "dlg_e12m2_16",
+  "dlg_e12m2_22"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e12m2.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e12m2"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

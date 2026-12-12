@@ -1,0 +1,220 @@
+{
+ "id": "e4m1d5",
+ "name": {
+  "en": "Conference of the Four",
+  "zh-TW": "四方會議",
+  "zh-CN": "四方会议",
+  "ja": "四方会議",
+  "ko": "사방 회의"
+ },
+ "description": {
+  "en": "The United Workers' Syndicates of Talos II (UWST), Talos-II General Chamber of Commerce (TGCC), and Hongshan Academy of Sciences (HAS) have jointly requested a secret meeting with the Endfield Industries. Go to Dijiang to join a remote conference with representatives from the three parties.",
+  "zh-TW": "聯盟工團、環塔商會和宏山科學院聯合來訊，希望與終末地工業進行秘密會晤。前往帝江號，與三方代表進行遠端會議。",
+  "zh-CN": "联盟工团、环塔商会和宏山科学院联合来讯，希望与终末地工业进行秘密会晤。前往帝江号，与三方代表进行远程会议。",
+  "ja": "工業団連盟、環タロ商会、宏山科学院がエンドフィールド工業との極秘会談を希望しているそうだ。帝江号へと戻り、三大陣営の代表と遠隔会談を行おう。",
+  "ko": "연맹 공단, 상업연합회와 홍산 과학원이 연합하여 엔드필드 공업과의 기밀 회담을 요청한다. 제강호로 이동하여 세 곳의 대표와 원격 회의를 진행해야 한다."
+ },
+ "parts": [
+  "e4m1d5"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 4,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Smoking Embers",
+   "zh-TW": "餘火狼煙",
+   "zh-CN": "余火狼烟",
+   "ja": "燻る残り火",
+   "ko": "잔불과 전쟁의 연기"
+  }
+ },
+ "prev": {
+  "id": "e4m1",
+  "name": {
+   "en": "Mysterious Signal",
+   "zh-TW": "神秘訊號",
+   "zh-CN": "神秘信号",
+   "ja": "不思議な信号",
+   "ko": "신비한 신호"
+  }
+ },
+ "next": {
+  "id": "e5m1",
+  "name": {
+   "en": "Arrival at Wuling",
+   "zh-TW": "初探武陵",
+   "zh-CN": "初探武陵",
+   "ja": "武陵到着",
+   "ko": "무릉 첫 방문"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e4m1d5_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Go to Dijiang and initiate the conference",
+     "zh-TW": "前往帝江號，開啟會議",
+     "zh-CN": "前往帝江号，开启会议",
+     "ja": "帝江号に戻り会談に参加する",
+     "ko": "제강호로 이동하여 회의를 열기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e4m1d5_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Take a temporary break",
+     "zh-TW": "稍作休息",
+     "zh-CN": "稍事休息",
+     "ja": "少し休む",
+     "ko": "잠깐 휴식을 취하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e4m1d5_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Go forth",
+     "zh-TW": "前進",
+     "zh-CN": "前进",
+     "ja": "先へ進む",
+     "ko": "앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e4m1d5_q#6",
+    "e4m1d5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Touch",
+     "zh-TW": "觸碰",
+     "zh-CN": "触碰",
+     "ja": "触れる",
+     "ko": "접촉하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e4m1d5_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e4m1d5_2_001",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Go forth and touch it. You have one last chance.",
+        "zh-TW": "前進吧，觸碰它，你還有最後一次機會。",
+        "zh-CN": "前进吧，触碰它，你还有最后一次机会。",
+        "ja": "前に進んで。それに触れて――まだ、最後のチャンスが残されている。",
+        "ko": "앞으로 가는 거야, 그리고 느껴봐. 너한테는 아직 마지막 기회가 남아 있어."
+       }
+      },
+      {
+       "key": "radio_e4m1d5_2_002",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "Reclaim the history that was yours. Remember your calling.",
+        "zh-TW": "重拾屬於你的歷史，重新想起你的使命。",
+        "zh-CN": "重拾属于你的历史，重新想起你的使命。",
+        "ja": "自分の歴史を取り戻して、使命を、思い出して――",
+        "ko": "잃어버린 과거를 찾고, 네 사명을 다시 떠올려."
+       }
+      },
+      {
+       "key": "radio_e4m1d5_2_003",
+       "speaker": {
+        "en": "???",
+        "zh-TW": "？？？",
+        "zh-CN": "？？？",
+        "ja": "？？？",
+        "ko": "???"
+       },
+       "text": {
+        "en": "This is the only gift you left for yourself.",
+        "zh-TW": "這是你為自己留下的，唯一一件禮物。",
+        "zh-CN": "这是你给自己留下的，唯一一件礼物。",
+        "ja": "それは、自分自身に残した、唯一の贈り物――",
+        "ko": "이건 네가 너 자신한테 남긴... 유일한 선물이니까."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e4m1d5_1",
+  "dlg_e4m1d5_2",
+  "dlg_e4m1d5_3",
+  "dlg_e4m1d5_6",
+  "dlg_e4m1d5_7"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e4m1d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e4m1d5"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

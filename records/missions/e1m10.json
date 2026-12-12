@@ -1,0 +1,1265 @@
+{
+ "id": "e1m10",
+ "name": {
+  "en": "Maintenance Progress",
+  "zh-TW": "修繕進展",
+  "zh-CN": "修缮进展",
+  "ja": "修繕の進捗",
+  "ko": "수리 진행 상황"
+ },
+ "description": {
+  "en": "Repair work on Dijiang has gone better than expected. Tele-protocol to Dijiang and hear Xaihi's report.",
+  "zh-TW": "帝江號的修復工程有了超出預期的進展。利用協議傳送返回帝江號，聽取幹員賽希的報告。",
+  "zh-CN": "帝江号的修复工程有了超出预期的进展。通过协议传送返回帝江号，听取干员赛希的报告。",
+  "ja": "帝江号の修復は、予想以上に順調に進んでいるようだ。協約転送で帝江号へ戻り、ザイヒの報告を聞こう。",
+  "ko": "제강호의 수리가 예상보다 빠르게 진행됐다. 프로토콜 전송을 이용하여 제강호로 돌아가 오퍼레이터 자이히의 보고를 들어봐야 한다."
+ },
+ "parts": [
+  "e1m10"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 2,
+  "num": {
+   "en": "Process Ⅱ",
+   "zh-TW": "進度II",
+   "zh-CN": "进程Ⅱ",
+   "ja": "プロセスⅡ",
+   "ko": "프로세스 II"
+  },
+  "name": {
+   "en": "The Turbid Heavens",
+   "zh-TW": "濁色天幕",
+   "zh-CN": "浊色天幕",
+   "ja": "鈍色の天幕",
+   "ko": "오염된 하늘의 장막"
+  }
+ },
+ "prev": {
+  "id": "e1m9",
+  "name": {
+   "en": "Paving the Way",
+   "zh-TW": "開拓前路",
+   "zh-CN": "开拓前路",
+   "ja": "前路開拓",
+   "ko": "앞길 개척"
+  }
+ },
+ "next": {
+  "id": "e2m1",
+  "name": {
+   "en": "The Mission Continues",
+   "zh-TW": "再度啟程",
+   "zh-CN": "再度启程",
+   "ja": "任務継続",
+   "ko": "다시 출발"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e1m10_q#10",
+    "e1m10_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Read Director Qin's message",
+     "zh-TW": "查看秦茳尺傳來的訊息",
+     "zh-CN": "查看秦茳尺发来的消息",
+     "ja": "シン・ジャンチーから届いたメッセージを確認する",
+     "ko": "진강척이 보낸 메시지를 확인하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m10_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Control Tower and talk to Director Qin",
+     "zh-TW": "前往中控塔，與秦茳尺交談",
+     "zh-CN": "前往中控塔，与秦茳尺交谈",
+     "ja": "中央制御タワーに向かいシン・ジャンチーと話す",
+     "ko": "통제탑으로 이동하여 진강척과 대화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m10_0d5",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m10_0d5_001",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Ah, Endmin, Supervisor Perlica. You came at the right time.",
+          "zh-TW": "啊，各位來得正好。",
+          "zh-CN": "啊，各位来得正好。",
+          "ja": "皆さん、ちょうどいいところに来てくれました！",
+          "ko": "아, 여러분, 때마침 잘 오셨네요."
+         }
+        },
+        {
+         "key": "dlg_e1m10_0d5_002",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Endmin, we just ran another test. Results are quite stellar. We can now progress to the next step.",
+          "zh-TW": "管理員，我們剛剛進行了一次測試，結果良好，可以開始後續流程。",
+          "zh-CN": "管理员，我们刚刚进行了一次测试，结果良好，可以开始后续流程。",
+          "ja": "管理人、先ほどテストを行いましたが、結果は良好でした。次の手順に進めます。",
+          "ko": "관리자님, 아까 테스트를 진행했는데 결과가 아주 좋았어요. 다음 절차를 시작할 수 있을 것 같아요."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e1m10_0d5_1_001",
+           "text": {
+            "en": "Where are we needed?",
+            "zh-TW": "需要我做什麼呢？",
+            "zh-CN": "需要我做什么呢？",
+            "ja": "何をすればいいの？",
+            "ko": "제가 뭘 하면 되죠?"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e1m10_0d5_003",
+         "speaker": {
+          "en": "???",
+          "zh-TW": "？？？",
+          "zh-CN": "？？？",
+          "ja": "？？？",
+          "ko": "???"
+         },
+         "text": {
+          "en": "Kindly connect your Protocol Synchronizer with OMV Dijiang. We shall, upon your request, proceed to reference it and calibrate the tele-protocol site of the TP-Point accordingly.",
+          "zh-TW": "請在這裡使用您的協議同步器連接帝江號，我們會根據請求，校準協議傳送的落點。",
+          "zh-CN": "请在这里使用您的协议同步器连接帝江号，我们会根据请求，校准协议传送的落点。",
+          "ja": "協約同期装置を使用して、帝江号に接続してください。こちらで協約転送の着地点を調整します。",
+          "ko": "여기서 관리자님의 프로토콜 동기화 장치로 제강호랑 연결해 주세요. 저희 쪽에서 프로토콜 전송 지점을 조정할게요."
+         }
+        },
+        {
+         "key": "dlg_e1m10_0d5_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Operator Xaihi? I'm glad to hear from you so quickly.",
+          "zh-TW": "是賽希幹員嗎？很高興這麼快就能聽到你的聲音。",
+          "zh-CN": "是赛希干员吗？很高兴这么快就能听到你的声音。",
+          "ja": "あなたがザイヒね。こんなに早く連絡を貰えると思っていなかったから、嬉しいわ。",
+          "ko": "자이히 오퍼레이터인가요? 이렇게 빨리 목소리를 들을 수 있어서 기쁘네요."
+         }
+        },
+        {
+         "key": "dlg_e1m10_0d5_005",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "Greetings, Supervisor Perlica. I am pleased to re-establish conventional communication with the Hub Base. Had we been forced to rely on the exclusive channel any longer, Communication Officer Fiona might have been displeased.",
+          "zh-TW": "我也很高興能恢復與樞紐區基地的正常聯絡。如果占用專線太久，菲奧娜會不開心的。",
+          "zh-CN": "我也很高兴能恢复与枢纽区基地的常规联络。如果占用专线太久，菲奥娜会不开心的。",
+          "ja": "こちらも中枢基地との通信が回復し、嬉しく思っています。ただ……専用回線を長く占有すると、フィオナさんの機嫌を損ねてしまいますから。",
+          "ko": "저도 거점 지역 기지와의 일반 통신 회선이 복구돼서 기뻐요. 전용 회선을 너무 오래 사용하면 피오나 씨가 싫어하실지도 모르니까요."
+         }
+        },
+        {
+         "key": "dlg_e1m10_0d5_006",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "Endministrator, you may reference the use of planetside TP-Points to tele-protocol to Dijiang. We have many work reports to present to you.",
+          "zh-TW": "管理員，您可以參考在地面進行協議傳送的方式來操作。我們有許多工作需要向各位報告。",
+          "zh-CN": "管理员，您可以参考在地面进行协议传送的方式来操作。我们有许多工作需要向各位报告。",
+          "ja": "管理人。地上での協約転送の方法を参考にして、操作をお願いします。皆さんに報告すべき業務内容も複数ありますので。",
+          "ko": "관리자님, 지상에서 프로토콜 전송을 사용하셨던 대로 조작해 주시면 돼요. 보고드릴 내용도 엄청 많거든요."
+         }
+        },
+        {
+         "key": "dlg_e1m10_0d5_007",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Work reports...? Are we making progress in the repairs of OMV Dijiang?",
+          "zh-TW": "工作報告是指……帝江號的修復工程有進展了？",
+          "zh-CN": "工作报告是指……帝江号的修复工程有进展了？",
+          "ja": "「業務報告」ということは……帝江号の修復に進展が？",
+          "ko": "업무 보고라면... 제강호의 수리 작업에 진전이 있었나요?"
+         }
+        },
+        {
+         "key": "dlg_e1m10_0d5_008",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "Yes, it is advancing more swiftly than anticipated, Supervisor. Now, please proceed with initiating the tele-protocols. I look forward to our meeting aboard Dijiang.",
+          "zh-TW": "比您預期的更快。那麼，請各位開始協議傳送吧，我們帝江號上見。",
+          "zh-CN": "比您预期的更快。那么，请各位开始协议传送吧，我们帝江号上见。",
+          "ja": "はい、想定以上に順調に進んでいます。では、皆さん。協約転送を開始してください。帝江号でお待ちしています。",
+          "ko": "네, 예상하셨던 것보다 훨씬 빠르게 진행되고 있어요. 그럼, 여러분 모두 프로토콜 전송을 시작해 주세요. 제강호에서 기다리고 있을게요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m10_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Return to Dijiang",
+     "zh-TW": "返回帝江號",
+     "zh-CN": "返回帝江号",
+     "ja": "帝江号に戻る",
+     "ko": "제강호로 돌아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m10_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Construct the Manufacturing Cabin",
+     "zh-TW": "建造製造艙",
+     "zh-CN": "建造制造舱",
+     "ja": "製造室を解放する",
+     "ko": "제조실을 건설하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m10_1",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "key": "dlg_e1m10_1_021",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "Welcome back, Endministrator, Supervisor Perlica. The surface-to-orbit tele-protocol seems to be operating smoothly. Truly, this calls for a celebration.",
+          "zh-TW": "歡迎回來，管理員、佩麗卡監督。地天協議傳送運作正常，值得祝賀。",
+          "zh-CN": "欢迎回来，管理员，佩丽卡监督。地天协议传送运作正常，值得祝贺。",
+          "ja": "ごきげんよう、管理人、ペリカ監察官。協約転送は正常に稼働を開始しました。心より祝福いたします。",
+          "ko": "돌아오신 걸 환영해요, 관리자님, 펠리카 감독관님. 프로토콜 궤도 전송은 정상적으로 작동하고 있어요. 축하할 만한 일이네요."
+         }
+        },
+        {
+         "key": "dlg_e1m10_1_009",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "And thank you for helping us with the calibration work. Endmin, Operator Xaihi is the resident liaison from the Cabal of Tranquility. She is currently performing various tasks at our Engineering Division.",
+          "zh-TW": "也辛苦你配合校準工作。管理員，賽希是寂語修會向終末地派遣的修會成員，目前也在工程中心執行任務。",
+          "zh-CN": "也辛苦你配合校准工作。管理员，赛希是寂语修会向终末地派遣的修会成员，目前也在工程中心执行任务。",
+          "ja": "調整作業、お疲れさま。管理人、ザイヒは静語伝道会からエンドフィールドに派遣されていて、現在はエンジニア部で業務を担当しています。",
+          "ko": "수고해 주신 덕분이죠. 관리자, 자이히 오퍼레이터는 고요한 수도회에서 엔드필드로 파견 나오신 분이야. 지금은 공학 센터에서도 업무를 도와주고 있고."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e1m10_1_1_001",
+           "text": {
+            "en": "Engineering Division?",
+            "zh-TW": "工程中心？",
+            "zh-CN": "工程中心？",
+            "ja": "エンジニア部？",
+            "ko": "공학 센터?"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e1m10_1_022",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "Yes. Many parts of Dijiang are in need of repairs. Cabal of Tranquility is a partner of Endfield. As a liaison from the Cabal, I am duty-bound to carry out the aforementioned repairs.",
+          "zh-TW": "是的，帝江號目前還存在許多需要修復的部分。作為寂語修會派遣的合作幹員，我有職責對它們進行維護。",
+          "zh-CN": "是的，帝江号目前还存在许多需要修复的部分。作为寂语修会派遣的合作干员，我有职责对它们进行维护。",
+          "ja": "はい。帝江号には修復すべき箇所が多く存在しますので。静語伝道会の協力オペレーターとして、修復を行う責任があります。",
+          "ko": "네, 제강호에는 아직 수리해야 할 부분이 많거든요. 고요한 수도회에서 파견된 협력 오퍼레이터로서, 그런 부분들을 점검하고 수리하는 게 제 책임이랍니다."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e1m10_1_2_001",
+           "text": {
+            "en": "Engineering doesn't sound like a ... Cabal job.",
+            "zh-TW": "聽起來不像是「修會」該做的。",
+            "zh-CN": "听起来不像是“修会”该做的。",
+            "ja": "なんだか「伝道会」とはかけ離れているような……",
+            "ko": "'수도회'에서 해야 할 일 같진 않은데요."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e1m10_1_011",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "We firmly believe that information and technology will, in time, establish the vital connections that preserve human unity. Equally, we recognize that repair work is also a form of meditative training.",
+          "zh-TW": "我們認為資訊與技術最終將為人類帶來必要的連繫。顯然，修理也是一種修行。",
+          "zh-CN": "我们认为信息与技术最终将为人类带来必要的联系。显然，修理也是一种修行。",
+          "ja": "私達は、情報と技術が最終的に人類を繋ぐと考えています。言うまでもなく、修理も修行の1つなのです。",
+          "ko": "저희는 정보랑 기술이 결국 인류에게 필요한 연결을 가져다줄 거라고 믿어요. 그러니, 수리 또한 일종의 수행인 거죠."
+         }
+        },
+        {
+         "key": "dlg_e1m10_1_013",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "Supervisor Perlica, the Engineering Division has readied the empty cabins aboard Dijiang. They stand prepared for your occupancy.",
+          "zh-TW": "佩麗卡監督，帝江號上之前空餘的艙室，工程中心已經重整完畢，可以投入使用。",
+          "zh-CN": "佩丽卡监督，帝江号上此前空余的舱室，工程中心已经重整完毕，可以投入使用。",
+          "ja": "ペリカ監察官。帝江号の空いていた船室ですが、先日エンジニア部によって整備され、使用可能な状態になっています。",
+          "ko": "펠리카 감독관님, 공학 센터에서 전에 있던 제강호의 빈 선실을 정리해 놨어요. 지금 바로 사용하실 수 있을 거예요."
+         }
+        },
+        {
+         "key": "dlg_e1m10_1_014",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "We may commence activation of several cabins forthwith. In the meantime, access to the Dijiang Control Nexus will soon be restored. Kindly assume command upon its readiness, Endministrator.",
+          "zh-TW": "我們可以優先啟用一部分功能。另外，帝江號總控中樞的控制權限也將恢復，請管理員接管。",
+          "zh-CN": "我们可以优先启用一部分功能。另外，帝江号总控中枢的控制权限也将恢复，请管理员接管。",
+          "ja": "機能の一部を優先的に起動できます。そして、帝江号の指揮中枢における制御権限も復旧が完了しました。管理人、引き継ぎをお願いします。",
+          "ko": "현재 일부 기능을 먼저 활성화할 수 있어요. 또, 제강호의 핵심 제어 중추에 대한 제어 권한도 곧 개방될 테니, 관리자님께서 인계받아 주시고요."
+         }
+        },
+        {
+         "key": "dlg_e1m10_1_020",
+         "speaker": {
+          "en": "Xaihi",
+          "zh-TW": "賽希",
+          "zh-CN": "赛希",
+          "ja": "ザイヒ",
+          "ko": "자이히"
+         },
+         "text": {
+          "en": "For the present, we may begin our earnest work from the least compromised Manufacturing Cabin.",
+          "zh-TW": "製造艙的受損程度最低，請各位從這裡開始統籌工作吧。",
+          "zh-CN": "制造舱的受损程度最低，请各位从这里开始统筹工作吧。",
+          "ja": "まずは、損傷の程度が最も軽微だった「製造室」から調整を開始しましょう。",
+          "ko": "제조실의 손상 정도가 가장 낮아요. 여기서부터 작업을 계획해 주시면 좋을 것 같아요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m10_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Xaihi to the Manufacturing Cabin",
+     "zh-TW": "跟隨賽希前往製造艙",
+     "zh-CN": "跟随赛希前往制造舱",
+     "ja": "ザイヒについて製造室へ向かう",
+     "ko": "자이히를 따라 제조실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m10_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Construct the Manufacturing Cabin",
+     "zh-TW": "建造製造艙",
+     "zh-CN": "建造制造舱",
+     "ja": "製造室を解放する",
+     "ko": "제조실을 건설하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m10_q#4",
+    "e1m10_q#5",
+    "e1m10_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Use the control panel",
+     "zh-TW": "使用操作台",
+     "zh-CN": "使用操作台",
+     "ja": "管理パネルを使う",
+     "ko": "조작대를 사용하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m10_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Xaihi to the Reception Room",
+     "zh-TW": "跟隨賽希前往會客室",
+     "zh-CN": "跟随赛希前往会客室",
+     "ja": "ザイヒについて応接室へ向かう",
+     "ko": "자이히를 따라 응접실로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m10_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Reception Room",
+     "zh-TW": "進入會客室",
+     "zh-CN": "进入会客室",
+     "ja": "応接室に入る",
+     "ko": "응접실로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m10_q#9",
+    "e1m10_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Xaihi to the Bridge",
+     "zh-TW": "跟隨賽希前往艦橋",
+     "zh-CN": "跟随赛希前往舰桥",
+     "ja": "ザイヒについてブリッジへ向かう",
+     "ko": "자이히를 따라 갑판으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e1m10_q#11",
+    "e1m10_q#18",
+    "e1m10_q#15",
+    "e1m10_q#12",
+    "e1m10_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Activate the Control Nexus of Dijiang",
+     "zh-TW": "啟動帝江號的總控中樞",
+     "zh-CN": "激活帝江号的总控中枢",
+     "ja": "帝江号の指揮中枢を起動する",
+     "ko": "제강호의 핵심 제어 중추를 활성화하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "condition"
+     ],
+     "items": [
+      {
+       "id": "dlg_e1m10_4",
+       "kind": "dialog",
+       "cutscenes": 0,
+       "lines": [
+        {
+         "option": [
+          {
+           "key": "option_dlg_e1m10_4_1_001",
+           "text": {
+            "en": "It seems to be ... calling out to me.",
+            "zh-TW": "它好像……在呼喚我。",
+            "zh-CN": "它好像……在呼唤我。",
+            "ja": "なんだか……呼ばれている気がする。",
+            "ko": "날... 부르고 있는 것만 같아."
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e1m10_4_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Only you can truly command Dijiang. The ship has waited ten years for this very moment.",
+          "zh-TW": "它始終都是只有你才能完全駕馭的航船。這一天，帝江號已經等待了十年。",
+          "zh-CN": "它始终都是只有你才能完全驾驭的航船。这一天，帝江号已经等待了十年。",
+          "ja": "帝江号は――あなたにしか操縦できない船です。この日を10年もの間、待ち続けてきたのですから。",
+          "ko": "이 함선을 완전하게 다룰 수 있는 건 오직 너뿐이야. 제강호는 지금, 이 순간을 위해 십 년이란 시간을 기다려왔던 거지."
+         }
+        },
+        {
+         "option": [
+          {
+           "key": "option_dlg_e1m10_4_2_001",
+           "text": {
+            "en": "Can I really do it?",
+            "zh-TW": "我真的能做到嗎？",
+            "zh-CN": "我真的能做到吗？",
+            "ja": "本当にできるのかな。",
+            "ko": "내가 정말 할 수 있을까?"
+           },
+           "lines": []
+          }
+         ]
+        },
+        {
+         "key": "dlg_e1m10_4_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "Have faith in yourself, Endmin. You were the one who built this ship. There is no changing this fact.",
+          "zh-TW": "請相信自己，管理員。你親手完成了它，事實不會改變。",
+          "zh-CN": "请相信自己，管理员。你亲手完成了它，事实不会改变。",
+          "ja": "自分を信じてください、管理人。これは、あなたの船です。その事実は決して変わることはありません。",
+          "ko": "너 자신을 믿어, 관리자. 네 손으로 직접 이 함선을 만들었다는 사실은 어떤 일이 있어도 바뀌지 않아."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e1m10_q#14",
+    "e1m10_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Follow Perlica to the marked location",
+     "zh-TW": "跟隨佩麗卡到指定位置",
+     "zh-CN": "跟随佩丽卡到指定位置",
+     "ja": "ペリカについて指定位置に向かう",
+     "ko": "펠리카를 따라 지정한 위치로 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m10_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m10_2_006",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "This control panel serves as the main controller of the Manufacturing Cabin. Kindly interact with it to designate personnel or to stipulate production plans.",
+        "zh-TW": "那座操作台就是這間製造艙的主腦。您可以透過與它互動來完成艙室的人員調動，或者制定生產規劃。",
+        "zh-CN": "那座操作台就是这间制造舱的主脑。您可以通过与它交互来完成舱室的人员调配，或者制定生产规划。",
+        "ja": "あの管理パネルが、この製造室の基盤です。船室の人員配置や、生産計画も実行することができます。",
+        "ko": "저 조작대가 바로 이 제조실의 주 시스템이에요. 상호작용 후 인원 배치나 생산 계획을 세울 수 있어요."
+       }
+      },
+      {
+       "key": "dlg_e1m10_2_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It seems the software has undergone significant optimizations.",
+        "zh-TW": "這個程序似乎與之前的相比優化了不少。",
+        "zh-CN": "这个程序似乎与之前的相比优化了不少。",
+        "ja": "このプログラムは……以前より、随分最適化されたみたいね。",
+        "ko": "이 프로그램은 이전에 비해 상당히 최적화된 것 같네요."
+       }
+      },
+      {
+       "key": "dlg_e1m10_2_008",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "Ah, yes ... a few changes were enacted in compliance with the relic scripts of ancient knowledge... Um, if I have transgressed my authorized boundaries, may I submit my written confessions afterwards?",
+        "zh-TW": "我按照古代知識的遺存，對其做了一些修改……啊，如果這超出了權限，稍後再給檢討書可以嗎？",
+        "zh-CN": "我按照古代知识的遗存，对其进行了一些修改……啊，如果这超出了权限，稍后再给检讨书可以吗？",
+        "ja": "古代の知識が遺したものに、わずかに手を加えたまで……ああ、もし権限を逸脱するようなら、後で始末書を提出しますが……",
+        "ko": "고대 지식의 유산을 바탕으로 살짝 수정해 봤어요... 아, 혹시 이게 과도한 월권행위였을까요? 그럼 나중에 경위서를 제출할게요..."
+       }
+      },
+      {
+       "key": "dlg_e1m10_2_009",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That ... that won't be necessary, Xaihi. What I meant was that the UI has been improved...",
+        "zh-TW": "沒關係，我是在誇獎啦……",
+        "zh-CN": "没关系，我是在夸奖啦……",
+        "ja": "全く、問題ないわ。むしろ、褒めているのだけれど……",
+        "ko": "괜찮아요, 칭찬이에요..."
+       }
+      },
+      {
+       "key": "dlg_e1m10_2_010",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "That is most reassuring to hear... I shall await the completion of your configuration setup. Please feel free to utilize it at your discretion.",
+        "zh-TW": "那麼，我會等候各位完成設定，請隨意使用。",
+        "zh-CN": "那么，我会等候各位完成设置，请随意使用。",
+        "ja": "では、皆さんの設定が完了するまで待機いたします。どうぞご遠慮なく。",
+        "ko": "그럼 여러분이 설정을 마치실 때까지 기다리고 있을게요. 자유롭게 사용해 주세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m10_2d5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m10_2d5_001",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "Several cabins within the Kernel Sector of Dijiang have been cleaned up. The Reception Room is now available for Clue Exchange.",
+        "zh-TW": "核心區的一些艙室也已經完成清理，我們可以使用會客室進行更多情報交流工作了。",
+        "zh-CN": "核心区的一些舱室也已经完成清理，我们可以使用会客室进行更多情报交流工作了。",
+        "ja": "中枢区画の船室も整備が完了しました。応接室では、より多くの情報共有が可能です。",
+        "ko": "핵심 구역의 일부 선실도 모두 정리해 놓은 상태예요. 응접실에서는 더 많은 정보 교류를 진행하실 수도 있어요."
+       }
+      },
+      {
+       "key": "dlg_e1m10_2d5_002",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "I have also carried out maintenance routines for facilities furnished with the Stasis Core. I pray this may be of help to your endeavor.",
+        "zh-TW": "另外，我對靜滯核心的設備進行了維護，希望能對您有幫助。",
+        "zh-CN": "另外，我对静滞核心的设备进行了维护，希望能对您有帮助。",
+        "ja": "さらに、静止中枢のメンテナンスも実施済みです。少しでもお役に立てれば良いのですが。",
+        "ko": "또, 정적 핵심 설비도 점검해 놨어요. 관리자님께 도움이 됐으면 좋겠네요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m10_2d5_2_001",
+         "text": {
+          "en": "I just came out of that place for a few days.",
+          "zh-TW": "才剛從那裡出來沒幾天呢。",
+          "zh-CN": "从那里出来还没几天呢。",
+          "ja": "そこから出てきたばかりだ……",
+          "ko": "거기서 나온 지 얼마 안 됐는데요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e1m10_2d5_2_002",
+         "text": {
+          "en": "I don't intend to take another stasis nap any time soon.",
+          "zh-TW": "短期內我還不打算躺回去。",
+          "zh-CN": "短期内我还不打算躺回去。",
+          "ja": "もうしばらくは、入らなくてもいいかな。",
+          "ko": "당분간은 다시 들어갈 생각 없어요."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m10_2d5_003",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "Just a simple reminder, Endministrator. Now, allow me to lead you to the Reception Room.",
+        "zh-TW": "只是一個提醒。接下來，我將帶您去會客室看看。",
+        "zh-CN": "只是一个提醒。接下来，我将带您去会客室看看。",
+        "ja": "ご報告したまで……それでは、応接室にご案内いたします。",
+        "ko": "그냥 알려드리는 거예요. 이제 여러분을 응접실로 안내할게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m10_2d7CBT3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m10_2d7_001",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "This is the Reception Room.",
+        "zh-TW": "這裡就是會客室。",
+        "zh-CN": "这里就是会客室。",
+        "ja": "こちらが応接室です。",
+        "ko": "여기가 바로 응접실이에요."
+       }
+      },
+      {
+       "key": "dlg_e1m10_2d7_005",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "We have also repaired the Display Section. This is where you can showcase the various achievements of Endfield. The Sanctilamina Cathedralis Tranquillae has an embedded Aggelos and it has exerted rather impressive effects.",
+        "zh-TW": "另外，展示區的修理也完成了。您可以在這裡展示終末地的一些成就。寂語大教堂裡就鑲嵌了一隻天使，效果很好。",
+        "zh-CN": "另外，展示区的修理也完成了。您可以在这里展示终末地的一些成就。寂语大教堂里就镶嵌了一只天使，效果很好。",
+        "ja": "展示スペースの修理も完了しました。エンドフィールドの実績を展示いただけます。静語大聖堂にはアンゲロスが飾られていますが、私達の士気を高める効果がありましたので。",
+        "ko": "그리고 전시 구역도 모두 수리됐어요. 여기에 엔드필드의 여러 성과들을 전시하실 수 있을 거예요. 고요한 대성당에도 아겔로스가 한 마리 박혀 있는데, 효과가 아주 좋더라고요."
+       }
+      },
+      {
+       "key": "dlg_e1m10_2d7_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That might be a little ... too avant-garde for us. But you are right. A good Display Section will be effective. Visitors will get a better understanding of our work at Endfield.",
+        "zh-TW": "那樣還是有點太……前衛了。不過你說得對，恰當的展示可以讓訪客們更容易理解我們正在推進的工作。",
+        "zh-CN": "那样还是有点太……前卫了。不过你说得对，恰当的展示可以让访客们更容易理解我们正在推进的工作。",
+        "ja": "あれは少し……前衛的ではあるけれど……確かに、成果を展示することで、私たちの活動を理解してもらうきっかけになるかもしれません。",
+        "ko": "그건 좀 너무... 아방가르드한걸요. 하지만 자이히 씨 말이 맞아요, 적절하게 전시한다면 방문객들이 우리가 진행하는 일을 더 쉽게 이해할 수 있게 해줄 테니까요."
+       }
+      },
+      {
+       "key": "dlg_e1m10_2d7_007",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "The Reception Room is now prepared for use in full. You are welcome to explore its functions at your convenience.",
+        "zh-TW": "會客室的所有功能已經準備就緒，您可以直接嘗試一下。",
+        "zh-CN": "会客室的所有功能已经准备就绪，您可以直接尝试一下。",
+        "ja": "以上、応接室の機能はすべて準備完了です。いつでもご利用ください。",
+        "ko": "응접실의 모든 기능이 다 준비됐어요, 바로 한번 사용해 보세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e1m10_3",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e1m10_3_001",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "The Control Nexus is just ahead.",
+        "zh-TW": "總控中樞就在前面。",
+        "zh-CN": "总控中枢就在前面。",
+        "ja": "指揮中枢はこの先に。",
+        "ko": "핵심 제어 중추는 저 앞에 있어요."
+       }
+      },
+      {
+       "key": "dlg_e1m10_3_002",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "——Hmm? Strange... It was reconfigured just a short while ago...",
+        "zh-TW": "——嗯？奇怪……不是剛重置過嗎……",
+        "zh-CN": "——嗯？奇怪……不是刚重置过么……",
+        "ja": "――おや？　変ですね。先ほどリセットしたはずですが……",
+        "ko": "음? 이상하네요... 초기화한 지 얼마 안 됐는데..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m10_3_1_001",
+         "text": {
+          "en": "What is it?",
+          "zh-TW": "怎麼回事？",
+          "zh-CN": "怎么回事？",
+          "ja": "どうしたの？",
+          "ko": "왜 그러세요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m10_3_004",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "The Sarkaz from the General Technological Committee seeks my presence. Please allow my temporary absence.",
+        "zh-TW": "技術總務委員會的那位薩卡茲在找我，還請允許我暫離片刻。",
+        "zh-CN": "技术总务委员会的那位萨卡兹在找我，还请允许我暂离片刻。",
+        "ja": "技術総務委員会のサルカズが用があるとのこと……少し、席を外させていただいてもよろしいでしょうか。",
+        "ko": "기술 총무 위원회의 그 살카즈 분이 절 찾으시네요, 잠깐 자리를 비워도 괜찮을까요?"
+       }
+      },
+      {
+       "key": "dlg_e1m10_3_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That's alright, Operator Xaihi. You are always free to work on your mission.",
+        "zh-TW": "沒關係，賽希幹員，去處理你的任務吧。",
+        "zh-CN": "没关系，赛希干员，去处理你的任务吧。",
+        "ja": "大丈夫よ。ザイヒ、自分の業務を優先して構わないわ。",
+        "ko": "괜찮아요, 자이히 오퍼레이터. 돌아가서 일 보세요."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e1m10_3_2_001",
+         "text": {
+          "en": "The Cabal of Tranquility seems like a close partner of ours.",
+          "zh-TW": "寂語修會好像跟我們走得很近。",
+          "zh-CN": "寂语修会似乎和我们走得很近。",
+          "ja": "静語伝道会とは関係が良いみたいだね。",
+          "ko": "우리가 고요한 수도회랑 꽤 사이가 좋은 것 같네."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e1m10_3_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "You once shared numerous critical data with the Cabal of Tranquility. Their technological achievements are directly tied to your actions. This is why we could share a number of key technical projects with them.",
+        "zh-TW": "你曾經和寂語修會共享過許多重要資料，他們的技術進步與你有直接相關。因此，我們能夠分享一些較關鍵的技術任務。",
+        "zh-CN": "你曾经和寂语修会共享过许多重要资料，他们的技术进步与你直接相关。因此，我们能够分享一些关键的技术任务。",
+        "ja": "以前、あなたが提供した数多くの重要な資料があってこそ、静語伝道会の技術は飛躍的に進歩し――そして、私たちは技術任務を任せられるようになりました。",
+        "ko": "과거에 넌 고요한 수도회랑 많은 중요 자료를 공유했었거든, 그래서 수도회의 기술 발전은 너와 직접적인 관계가 있어. 덕분에 지금 우리가 일부 핵심 기술 임무를 함께 나눌 수 있게 된 거기도 하고."
+       }
+      },
+      {
+       "key": "dlg_e1m10_3_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Sow the seeds of trust and reap a harvest of friendship. This is how Endfield and the other factions of the Civilization Band have supported each other to this day.",
+        "zh-TW": "施予信任，收穫幫助。終末地和文明環帶的其他成員就是這樣互相扶持至今的。",
+        "zh-CN": "施予信任，收获帮助。终末地和文明环带的其他成员就是这样互相扶持至今的。",
+        "ja": "信頼が、協力となって戻ってくる……エンドフィールドと文明地帯は、こうして支え合ってきたのです。",
+        "ko": "신뢰를 주고, 도움을 받는다... 엔드필드와 문명 밴드의 사람들은 바로 그렇게 서로에게 의지하며 지금까지 이어져 왔어."
+       }
+      },
+      {
+       "key": "dlg_e1m10_3_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Control Nexus is before us. Let's go.",
+        "zh-TW": "總控中樞就在前面，我們走吧。",
+        "zh-CN": "总控中枢就在前面，我们走吧。",
+        "ja": "指揮中枢はこの先です。行きましょう。",
+        "ko": "바로 저 앞이 핵심 제어 중추야, 가자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m10_0d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m10_0d5_001",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "To facilitate the swift acquisition of clues, we have specifically prioritized the cleanup of the Reception Room.",
+        "zh-TW": "為了儘快提供更多資訊幫助，我們特地提高了清理會客室的優先順序。",
+        "zh-CN": "为了尽快提供更多信息支援，我们特地提高了清理会客室的优先级。",
+        "ja": "情報共有の効率化のため、応接室の整備優先度を上げました。",
+        "ko": "최대한 빨리 많은 정보를 수집하고 지원하기 위해서 응접실의 준비를 가장 먼저 끝낼 수 있도록 업무를 배분했어요."
+       }
+      },
+      {
+       "key": "radio_e1m10_0d5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The SOW will appreciate this adjustment. Operator Xaihi, may I ask what prompted the accelerated repairs of Dijiang?",
+        "zh-TW": "S.O.W.應該會很感激這個調整。不過，為什麼帝江號的修復進度變快了？",
+        "zh-CN": "S.O.W.应该会很感激这个调整。不过，为什么帝江号的修复进度变快了？",
+        "ja": "S.O.W.も助かると思うわ。それにしても、これほど早く修復が進むなんて……何があったの？",
+        "ko": "S.O.W.에서 좋아하겠네요. 근데, 왜 제강호의 수리 속도가 빨라진 건가요?"
+       }
+      },
+      {
+       "key": "radio_e1m10_0d5_003",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "Over the past several days, the Originium drive module has exhibited significant performance enhancements, thereby increasing the amount of energy available for allocation.",
+        "zh-TW": "最近幾日，源石動力組件的運轉狀態大幅改善，我們因此獲得了更多可分配的能源。",
+        "zh-CN": "最近几日，源石动力组件的运转状态大幅改善，我们因此获得了更多可分配的能源。",
+        "ja": "この数日で、源石動力コンポーネントの稼働状態が大幅に改善しました。そのため、各所に分配可能なエネルギーも増大したのです。",
+        "ko": "최근 오리지늄 동력 부품의 작동 상태가 크게 개선됐거든요. 덕분에 더 많은 에너지를 획득할 수 있게 됐고요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e1m10_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e1m10_1_005",
+       "speaker": {
+        "en": "Xaihi",
+        "zh-TW": "賽希",
+        "zh-CN": "赛希",
+        "ja": "ザイヒ",
+        "ko": "자이히"
+       },
+       "text": {
+        "en": "Supervisor Perlica, where should we head to next?",
+        "zh-TW": "佩麗卡監督，下一站是？",
+        "zh-CN": "佩丽卡监督，下一站是？",
+        "ja": "ペリカ監察官、次は何をされますか？",
+        "ko": "펠리카 감독관님, 다음은 어디로 가실 건가요?"
+       }
+      },
+      {
+       "key": "radio_e1m10_1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We can now officially hand over the control authority of Dijiang to our Endministrator.",
+        "zh-TW": "接下來，我們可以將帝江號的控制權限正式開放給管理員了。",
+        "zh-CN": "接下来，我们可以将帝江号的控制权限正式开放给管理员了。",
+        "ja": "管理人に、帝江号の制御権限を開放するわ。",
+        "ko": "지금부터 제강호에 대한 제어 권한을 정식으로 관리자한테 개방할 거예요."
+       }
+      },
+      {
+       "key": "radio_e1m10_1_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Me? But I'm still...",
+        "zh-TW": "給我？可是我還……",
+        "zh-CN": "给我？可是我还……",
+        "ja": "権限を？　でも、まだ……",
+        "ko": "나한테? 하지만 난 아직..."
+       }
+      },
+      {
+       "key": "radio_e1m10_1_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Don't worry. Once you return to the Bridge and re-establish control, I believe every piece will fall perfectly in place.",
+        "zh-TW": "別擔心。當你回到艦橋，再一次掌握它，我相信……一切都會重新契合的。",
+        "zh-CN": "别担心。当你回到舰桥，再一次掌握它，我相信……一切都会重新契合的。",
+        "ja": "心配はいりません。ブリッジに戻り、その手で舵を取れば……すべてが動き出すはずです。",
+        "ko": "걱정하지 마. 난 네가 갑판으로 돌아가서 그걸 다시 손에 쥐는 순간... 모든 것이 다 맞아떨어질 거라고 믿고 있거든."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e1m10_5",
+  "dlg_e1m10_6",
+  "dlg_e1m10_7"
+ ],
+ "notPlayed": [
+  "dlg_e1m10_1T3",
+  "dlg_e1m10_2T3",
+  "dlg_e1m10_2d7"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e1m10.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e1m10"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

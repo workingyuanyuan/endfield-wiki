@@ -1,0 +1,2537 @@
+{
+ "id": "e8m3",
+ "name": {
+  "en": "Phantom Wisps",
+  "zh-TW": "片縷幻影",
+  "zh-CN": "片缕幻影",
+  "ja": "微かな幻影",
+  "ko": "사라질 듯 남은 잔상"
+ },
+ "description": {
+  "en": "Enter the Marker Stone Interiors and chase down Ardashir.",
+  "zh-TW": "進入首墩內部，追擊阿達希爾。",
+  "zh-CN": "进入首墩内部，追击阿达希尔。",
+  "ja": "首礎内部に入り、アルダシルを追撃しよう。",
+  "ko": "수돈 내부로 진입하여 아다시르를 추격한다."
+ },
+ "parts": [
+  "e8m3"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 8,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Tales of Old",
+   "zh-TW": "舊話",
+   "zh-CN": "旧话",
+   "ja": "昔話",
+   "ko": "과거의 이야기"
+  }
+ },
+ "prev": {
+  "id": "e8m2",
+  "name": {
+   "en": "A Lethal Invitation",
+   "zh-TW": "致命邀約",
+   "zh-CN": "致命邀约",
+   "ja": "死地への誘い",
+   "ko": "치명적인 초대"
+  }
+ },
+ "next": {
+  "id": "e8m4",
+  "name": {
+   "en": "Awaiting Thine Coming",
+   "zh-TW": "靜候光臨",
+   "zh-CN": "静候光临",
+   "ja": "訪れを待つ",
+   "ko": "고요한 기다림"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e8m3_q#0d7"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Marker Stone",
+     "zh-TW": "進入首墩內部",
+     "zh-CN": "进入首墩内部",
+     "ja": "首礎の中に入る",
+     "ko": "수돈 내부로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#1"
+   ],
+   "objectives": [
+    {
+     "en": "Leave the ink trail and enter Marker Stone Interiors",
+     "zh-TW": "離開水墨通路，進入首墩內部",
+     "zh-CN": "离开水墨通路，进入首墩内部",
+     "ja": "水墨画の通路を出て首礎の中に入る",
+     "ko": "수묵 통로를 떠나, 수돈 내부로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#1d5"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the Marker Stone",
+     "zh-TW": "進入首墩內部",
+     "zh-CN": "进入首墩内部",
+     "ja": "首礎の中に入る",
+     "ko": "수돈 내부로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the enemy",
+     "zh-TW": "擊敗敵人",
+     "zh-CN": "击败敌人",
+     "ja": "敵を倒す",
+     "ko": "적을 처치하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_3",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_3_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "We just need to return two pieces of Xirancore Jade.",
+          "zh-TW": "讓兩塊壤心玉都歸位就行！",
+          "zh-CN": "让两块壤心玉都归位就行！",
+          "ja": "壌心玉は2つ！　元に戻そう！",
+          "ko": "양심옥 두 개를 제자리에 돌려놓기만 하면 돼!"
+         }
+        },
+        {
+         "key": "radio_e8m3_3_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "They form the core of the Feranmut's Heart. Restart the heart and we'll have a way to chase Ardashir down!",
+          "zh-TW": "它們是巨獸心臟的核心，只要心臟恢復運作，我們就能打開追擊阿達希爾的通路！",
+          "zh-CN": "它们是巨兽心脏的核心，只要心脏恢复运作，我们就能打开追击阿达希尔的通路！",
+          "ja": "あれ、巨獣の心臓のコアになってるんだ。心臓が動けば、アルダシルを追いかける道、開くはず……",
+          "ko": "이게 바로 베헤모스의 심장의 핵심이거든, 심장이 정상적으로 작동하기만 하면 아다시르를 따라갈 통로를 열 수 있을 거야!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#3",
+    "e8m3_q#3d5"
+   ],
+   "objectives": [
+    {
+     "en": "Return the Xirancore Jade",
+     "zh-TW": "將壤心玉歸位",
+     "zh-CN": "将壤心玉归位",
+     "ja": "壌心玉を元の場所へ戻す",
+     "ko": "양심옥을 제자리로 돌려놓기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the Feranmut's Heart",
+     "zh-TW": "返回巨獸心臟處",
+     "zh-CN": "返回巨兽心脏处",
+     "ja": "巨獣の心臓の場所へ戻る",
+     "ko": "베헤모스의 심장으로 돌아가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the pass into the scroll",
+     "zh-TW": "進入畫卷中的通路",
+     "zh-CN": "进入画卷中的通路",
+     "ja": "絵巻の中の通路に入る",
+     "ko": "그림 속 통로로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#5d5"
+   ],
+   "objectives": [
+    {
+     "en": "Leave the ink trail and enter Marker Stone Middle Floor",
+     "zh-TW": "離開水墨通路，進入首墩中層",
+     "zh-CN": "离开水墨通路，进入首墩中层",
+     "ja": "水墨画の通路を出て首礎中層に入る",
+     "ko": "수묵 통로를 떠나, 수돈 중층으로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Investigate the Feranmut Heart at the Middle Floor",
+     "zh-TW": "調查首墩中層的巨獸心臟",
+     "zh-CN": "调查首墩中层的巨兽心脏",
+     "ja": "首礎中層の巨獣の心臓を調べる",
+     "ko": "수돈 중층의 베헤모스의 심장을 조사하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Approach the first Xirancore Jade",
+     "zh-TW": "靠近第一塊壤心玉",
+     "zh-CN": "靠近第一块壤心玉",
+     "ja": "1つ目の壌心玉に近づく",
+     "ko": "첫 번째 양심옥에게 가까이 가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_30",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_30_001",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "It's over there.",
+          "zh-TW": "在那個方向。",
+          "zh-CN": "在那个方向。",
+          "ja": "あっちだ。",
+          "ko": "저쪽입니다."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Activate the Xiranite Bridge",
+     "zh-TW": "開啟息壤橋",
+     "zh-CN": "开启息壤桥",
+     "ja": "息壌橋を開放する",
+     "ko": "식양 다리를 가동하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#9",
+    "e8m3_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_21",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_21_001",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "The YSTF does have a special link with the Feranmuts. This is my first time seeing someone proficiently wielding Feranmut power.",
+          "zh-TW": "應龍特勤隊和巨獸的關係果然特殊。我也是第一次親眼見到嫻熟使用巨獸權能的人類。",
+          "zh-CN": "应龙特勤队和巨兽的联系果然特殊。我也是第一次亲眼见到娴熟使用巨兽权能的人类。",
+          "ja": "応龍特殊部隊と巨獣には、特別な繋がりがあるのね。これほど扱いに慣れているのだから……",
+          "ko": "응룡 특수부대랑 베헤모스의 관계는 역시 특별하네요. 권능을 이렇게 능숙하게 다루시는 분은 처음 보거든요."
+         }
+        },
+        {
+         "key": "radio_e8m3_21_002",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "Years ago, people like us were called \"ritualists\" or \"priests\".",
+          "zh-TW": "很久以前，我們這樣的人應該被稱為「巫祝」和「祭司」。",
+          "zh-CN": "很久以前，我们这样的人应该被称为“巫祝”和“祭司”。",
+          "ja": "遥か昔、私たちのような存在は「巫」や「祭司」と呼ばれていたそうだ。",
+          "ko": "옛날이었다면 저희가 '주술사'나 '사제'로 불렸을지도 모르죠."
+         }
+        },
+        {
+         "key": "radio_e8m3_21_003",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "But now, we're a blade that HAS plunged into Talos-II.",
+          "zh-TW": "但現在，我們只是宏科院插在塔衛二的一把劍。",
+          "zh-CN": "但现在，我们只是宏科院插在塔卫二的一把剑。",
+          "ja": "しかし、今は……宏科院がタロⅡに突き立てた、剣だ。",
+          "ko": "하지만 지금 저희는 홍산 과학원이 탈로스 II에 꽂아둔 검에 불과합니다."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Use the mechanism to open the door",
+     "zh-TW": "使用機關開門",
+     "zh-CN": "使用机关开门",
+     "ja": "仕掛けを使って扉を開ける",
+     "ko": "장치를 사용하여 문을 열기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#12"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#13",
+    "e8m3_q#14"
+   ],
+   "objectives": [
+    {
+     "en": "Switch the runic state of the dichromolite",
+     "zh-TW": "改變二色儀的符文狀態",
+     "zh-CN": "改变二色仪的符文状态",
+     "ja": "二色儀の銘文状態を変える",
+     "ko": "이중 색상 장치의 룬 상태를 변경하기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_23",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_23_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "The jet drone can definitely activate the dichromolite!",
+          "zh-TW": "射流無人機應該能啟動二色儀！",
+          "zh-CN": "射流无人机应该能激活二色仪！",
+          "ja": "噴射ドローンで二色儀、動かせるよ！",
+          "ko": "분사형 드론을 사용하면 이중 색상 장치를 활성화할 수 있을 거야!"
+         }
+        },
+        {
+         "key": "radio_e8m3_23_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Changing the dichromolite's rune will also change the Xiranite blocks.",
+          "zh-TW": "只要二色儀上的符文狀態有變化，息壤塊的狀態應該也會對應地變化。",
+          "zh-CN": "只要二色仪上的符文状态有变化，息壤块的状态应该也会相应变化。",
+          "ja": "「銘文」変えられたら、息壌ブロックも一緒に変わるはず！",
+          "ko": "이중 색상 장치의 룬 상태가 변하기만 하면, 식양 덩어리의 상태도 같이 변할 거거든."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#15"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#16"
+   ],
+   "objectives": [
+    {
+     "en": "Approach the first Xirancore Jade",
+     "zh-TW": "靠近第一塊壤心玉",
+     "zh-CN": "靠近第一块壤心玉",
+     "ja": "1つ目の壌心玉に近づく",
+     "ko": "첫 번째 양심옥에게 가까이 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#17"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#18"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way to keep advancing",
+     "zh-TW": "尋找繼續前進的辦法",
+     "zh-CN": "寻找继续前进的办法",
+     "ja": "先へ進む方法を探す",
+     "ko": "계속 앞으로 갈 수 있는 방법을 찾기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_31",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_31_001",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "Head up.",
+          "zh-TW": "往上。",
+          "zh-CN": "往上。",
+          "ja": "上だ。",
+          "ko": "올라가시죠."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#19"
+   ],
+   "objectives": [
+    {
+     "en": "Use the rope to head up",
+     "zh-TW": "使用繩索前往上方",
+     "zh-CN": "使用绳索前往上方",
+     "ja": "ロープを使って上へ行く",
+     "ko": "로프를 사용하여 위로 올라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#21"
+   ],
+   "objectives": [
+    {
+     "en": "Approach the first Xirancore Jade",
+     "zh-TW": "靠近第一塊壤心玉",
+     "zh-CN": "靠近第一块壤心玉",
+     "ja": "1つ目の壌心玉に近づく",
+     "ko": "첫 번째 양심옥에게 가까이 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#22"
+   ],
+   "objectives": [
+    {
+     "en": "Switch dichromolite status and return the Xirancore Jade",
+     "zh-TW": "改變二色儀的符文狀態，將壤心玉歸位",
+     "zh-CN": "改变二色仪的符文状态，将壤心玉归位",
+     "ja": "二色儀の銘文状態を変えて壌心玉を元の場所に戻す",
+     "ko": "이중 색상 장치의 룬 상태를 변경하여, 양심옥을 제자리에 돌려놓기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_14",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_14_001",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "Next. I can sense it.",
+          "zh-TW": "下一個，我感應到了。",
+          "zh-CN": "下一个，我感应到了。",
+          "ja": "次だ……感知した。",
+          "ko": "다음 목표를 감지했습니다."
+         }
+        },
+        {
+         "key": "radio_e8m3_14_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Li... I mean, Arcane, we'll help you.",
+          "zh-TW": "李……訣，我們會幫你的。",
+          "zh-CN": "李……诀，我们会帮你的。",
+          "ja": "チー……オクギ、あたしたちも手伝うから。",
+          "ko": "이지... 결, 우리가 도와줄게."
+         }
+        },
+        {
+         "key": "radio_e8m3_14_003",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "...Sure.",
+          "zh-TW": "……嗯。",
+          "zh-CN": "……嗯。",
+          "ja": "……わかった。",
+          "ko": "...좋습니다."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#23"
+   ],
+   "objectives": [
+    {
+     "en": "Leave this place",
+     "zh-TW": "離開此處",
+     "zh-CN": "离开此处",
+     "ja": "ここから離れる",
+     "ko": "이곳을 떠나기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#24",
+    "e8m3_q#25"
+   ],
+   "objectives": [
+    {
+     "en": "Approach the second Xirancore Jade",
+     "zh-TW": "靠近第二塊壤心玉",
+     "zh-CN": "靠近第二块壤心玉",
+     "ja": "2つ目の壌心玉に近づく",
+     "ko": "두 번째 양심옥에 가까이 다가가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#26"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_25",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_25_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Wha—What's going on?!",
+          "zh-TW": "怎、怎麼回事？！",
+          "zh-CN": "怎、怎么回事？！",
+          "ja": "ど、どういうこと……？",
+          "ko": "무, 무슨 일이지?!"
+         }
+        },
+        {
+         "key": "radio_e8m3_25_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "He's almost done. The Marker Stone is on the brink of collapse.",
+          "zh-TW": "他就快要成功了，首墩在逐漸崩潰。",
+          "zh-CN": "他就快要成功了，首墩在逐渐崩溃。",
+          "ja": "アルダシル……首礎が崩壊しつつある。目的まで、もうすぐかもしれない……",
+          "ko": "이제 얼마 남지 않았다는 거겠지... 수돈이 조금씩 붕괴하고 있어."
+         }
+        },
+        {
+         "key": "radio_e8m3_25_003",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "I can find the correct path.",
+          "zh-TW": "我能找到正確的道路。",
+          "zh-CN": "我能找到正确的道路。",
+          "ja": "私が連れて行く。",
+          "ko": "제가 길을 찾을 수 있습니다."
+         }
+        },
+        {
+         "key": "radio_e8m3_25_004",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "Stay close!",
+          "zh-TW": "跟緊我！",
+          "zh-CN": "跟紧我！",
+          "ja": "ついてこい！",
+          "ko": "절 따라오세요!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#27"
+   ],
+   "objectives": [
+    {
+     "en": "En route along the correct path",
+     "zh-TW": "在正確的道路上前進",
+     "zh-CN": "在正确的道路上前进",
+     "ja": "正しい道を進む",
+     "ko": "정확한 길을 따라 전진하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#28"
+   ],
+   "objectives": [
+    {
+     "en": "Find a way to keep advancing",
+     "zh-TW": "尋找繼續前進的辦法",
+     "zh-CN": "寻找继续前进的办法",
+     "ja": "先へ進む方法を探す",
+     "ko": "계속 앞으로 갈 수 있는 방법을 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#30",
+    "e8m3_q#31"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_28",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_28_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "WATCH YOUR STEP!",
+          "zh-TW": "小心腳下！",
+          "zh-CN": "小心脚下！",
+          "ja": "足元、気を付けて！",
+          "ko": "발밑을 조심해!"
+         }
+        },
+        {
+         "key": "radio_e8m3_28_002",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "You sure this is the right way?!",
+          "zh-TW": "這條路真的對嗎？！",
+          "zh-CN": "这路真的对吗？！",
+          "ja": "この道さ……ほんとに合ってるの？",
+          "ko": "정말 이쪽 길이 맞는 거야?!"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#32"
+   ],
+   "objectives": [
+    {
+     "en": "Leap into the bright light",
+     "zh-TW": "跳進光亮之中",
+     "zh-CN": "跳进光亮之中",
+     "ja": "光の中に飛び込む",
+     "ko": "빛으로 뛰어들기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_32",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_32_001",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Ugghh... Where are we?",
+          "zh-TW": "呃……我們到哪了？",
+          "zh-CN": "呃……我们到哪儿了？",
+          "ja": "……ここは？",
+          "ko": "으음... 여긴 어디지?"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#33"
+   ],
+   "objectives": [
+    {
+     "en": "Find the exit",
+     "zh-TW": "找到出口",
+     "zh-CN": "找到出口",
+     "ja": "出口を見つける",
+     "ko": "출구를 찾기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#34"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the enemy",
+     "zh-TW": "擊敗敵人",
+     "zh-CN": "击败敌人",
+     "ja": "敵を倒す",
+     "ko": "적을 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#35"
+   ],
+   "objectives": [
+    {
+     "en": "Keep advancing",
+     "zh-TW": "繼續前進",
+     "zh-CN": "继续前进",
+     "ja": "先へ進む",
+     "ko": "계속 앞으로 가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#36"
+   ],
+   "objectives": [
+    {
+     "en": "Approach the second Xirancore Jade",
+     "zh-TW": "靠近第二塊壤心玉",
+     "zh-CN": "靠近第二块壤心玉",
+     "ja": "2つ目の壌心玉に近づく",
+     "ko": "두 번째 양심옥에 가까이 다가가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#37",
+    "e8m3_q#38"
+   ],
+   "objectives": [
+    {
+     "en": "Return the Xirancore Jade",
+     "zh-TW": "將壤心玉歸位",
+     "zh-CN": "将壤心玉归位",
+     "ja": "壌心玉を元の場所へ戻す",
+     "ko": "양심옥을 제자리로 돌려놓기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#39"
+   ],
+   "objectives": [
+    {
+     "en": "Leave this place",
+     "zh-TW": "離開此處",
+     "zh-CN": "离开此处",
+     "ja": "ここから離れる",
+     "ko": "이곳을 떠나기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_18",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_18_004",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Don't worry. We'll definitely stop Ardashir.",
+          "zh-TW": "放心，這次一定能堵住阿達希爾。",
+          "zh-CN": "放心，这次肯定能堵住阿达希尔。",
+          "ja": "安心して！　今度はきっとアルダシル止めれるから。",
+          "ko": "이번에는 분명 아다시르를 막을 수 있을 거야."
+         }
+        },
+        {
+         "key": "radio_e8m3_18_003",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "He better not escape this time —",
+          "zh-TW": "他可別再想跑掉——",
+          "zh-CN": "他可别再想跑掉——",
+          "ja": "絶対、逃さない――",
+          "ko": "더 이상 도망치게 두지 않겠어..."
+         }
+        },
+        {
+         "key": "radio_e8m3_18_005",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "There's no escape for him.",
+          "zh-TW": "他跑不掉了。",
+          "zh-CN": "他跑不掉了。",
+          "ja": "絶対に、逃げられない。",
+          "ko": "도망갈 순 없을 겁니다."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#40"
+   ],
+   "objectives": [
+    {
+     "en": "Return to the Feranmut's Heart",
+     "zh-TW": "返回巨獸心臟處",
+     "zh-CN": "返回巨兽心脏处",
+     "ja": "巨獣の心臓の場所へ戻る",
+     "ko": "베헤모스의 심장으로 돌아가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m3_19",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m3_19_004",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "Time to end him.",
+          "zh-TW": "去解決他。",
+          "zh-CN": "去解决他。",
+          "ja": "あいつを倒す。",
+          "ko": "처리하러 가죠."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m3_q#41"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the pass into the scroll",
+     "zh-TW": "進入畫卷中的通路",
+     "zh-CN": "进入画卷中的通路",
+     "ja": "絵巻の中の通路に入る",
+     "ko": "그림 속 통로로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m3_q#14d5"
+   ],
+   "objectives": [
+    {
+     "en": "Use the Xiranite flow control node",
+     "zh-TW": "使用息壤控流節點",
+     "zh-CN": "使用息壤控流节点",
+     "ja": "息壌制流装置を使う",
+     "ko": "식양 유량 제어 노드를 사용하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e8m3_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "option": [
+        {
+         "key": "option_dlg_e8m3_1_1_001",
+         "text": {
+          "en": "You made the winning move.",
+          "zh-TW": "剛才多虧有你。",
+          "zh-CN": "刚才多亏有你。",
+          "ja": "さっきはありがとう。",
+          "ko": "아까는 고마웠어요."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e8m3_1_1_002",
+         "text": {
+          "en": "That's great teamwork back there!",
+          "zh-TW": "我們合作很有默契嘛！",
+          "zh-CN": "我们合作很默契嘛！",
+          "ja": "息が合っていたね。",
+          "ko": "손발이 잘 맞던데요?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e8m3_1_006",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "...I only fulfilled your command.",
+        "zh-TW": "……只是完成了你的命令。",
+        "zh-CN": "……只是完成了你的命令。",
+        "ja": "……指揮に、従ったまでだ。",
+        "ko": "...명령을 따랐을 뿐입니다."
+       }
+      },
+      {
+       "key": "dlg_e8m3_1_007",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "\"Open the entrance\". That's all.",
+        "zh-TW": "「打開入口」，僅此而已。",
+        "zh-CN": "“打开入口”，仅此而已。",
+        "ja": "「入口を開けた」……それだけだ。",
+        "ko": "'길을 열어야 한다', 그뿐이죠."
+       }
+      },
+      {
+       "key": "dlg_e8m3_1_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hey! Our Endmin just commended you. A bit of honest appreciation doesn't cost much, you know!",
+        "zh-TW": "喂！管理員都誇你了，你就不能坦率一點嗎？",
+        "zh-CN": "喂！管理员都夸你了，你就不能坦率一点吗？",
+        "ja": "むう……！　管理人、せっかく褒めてくれたのに。素直じゃないなあ。",
+        "ko": "관리자가 이렇게 칭찬해 주는데, 좀 솔직해질 수는 없어?"
+       }
+      },
+      {
+       "key": "dlg_e8m3_1_008",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "I am being honest.",
+        "zh-TW": "我很坦率。",
+        "zh-CN": "我很坦率。",
+        "ja": "素直だ。",
+        "ko": "적당히 솔직하다고 생각합니다만."
+       }
+      },
+      {
+       "key": "dlg_e8m3_1_005",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The Marker Stone is just ahead. Your orders, Endmin.",
+        "zh-TW": "首墩已經在眼前了，下令吧，管理員。",
+        "zh-CN": "首墩已经在眼前了，下令吧，管理员。",
+        "ja": "首礎は目の前だ。管理人、指揮を。",
+        "ko": "이제 얼마 남지 않았습니다. 다음 명령을 내려주시죠, 관리자님."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e8m3_1_2_001",
+         "text": {
+          "en": "Let's go.",
+          "zh-TW": "走吧。",
+          "zh-CN": "走吧。",
+          "ja": "行こう。",
+          "ko": "서둘러 움직이죠."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e8m3_1_2_002",
+         "text": {
+          "en": "Time to take care of this Ardashir.",
+          "zh-TW": "該去解決阿達希爾了。",
+          "zh-CN": "该去解决阿达希尔了。",
+          "ja": "アルダシルを止めに行こう。",
+          "ko": "아다시르의 문제를 해결하러 가죠."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e8m3_4",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e8m3_4_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "That's how it works... The scroll opens up the channel. How interesting.",
+        "zh-TW": "原來如此……透過畫卷展開通道，真是稀奇的手段。",
+        "zh-CN": "原来如此……通过画卷展开通道，真是稀奇的手段。",
+        "ja": "なるほど……絵巻によって、通路が開く。珍しい方法ね……",
+        "ko": "그림으로 통로를 펼쳐 열다니... 되게 독특한 방법이네."
+       }
+      },
+      {
+       "key": "dlg_e8m3_4_006",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Ardashir better have some tricks. Even if he were to breach the Marker Stone, moving around won't be easy.",
+        "zh-TW": "若非阿達希爾能力特殊，就算他入侵了首墩，也沒那麼容易在其中移動。",
+        "zh-CN": "若非阿达希尔能力特殊，就算他入侵了首墩，也没那么容易在其中移动。",
+        "ja": "特殊な力でも無い限り……アルダシルが首礎に侵入したとして、自由に動き回ることなど出来ないだろう。",
+        "ko": "아다시르에게 그런 특수한 능력이 없었다면, 설령 수돈에 침입했다고 해도 이렇게 자유롭게 돌아다닐 수는 없었을 겁니다."
+       }
+      },
+      {
+       "key": "dlg_e8m3_4_007",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "But...",
+        "zh-TW": "但是……",
+        "zh-CN": "但是……",
+        "ja": "ただし……",
+        "ko": "하지만..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e8m3_4_1_001",
+         "text": {
+          "en": "What is it?",
+          "zh-TW": "怎麼了？",
+          "zh-CN": "怎么了？",
+          "ja": "どうしたの？",
+          "ko": "왜요?"
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e8m3_4_1_002",
+         "text": {
+          "en": "But what?",
+          "zh-TW": "但是？",
+          "zh-CN": "但是？",
+          "ja": "ただし？",
+          "ko": "하지만?"
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e8m3_4_008",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "But he is intentionally sabotaging the Feranmut's Heart and seems to know the Marker Stone really well.",
+        "zh-TW": "但是他在有意識地破壞巨獸心臟，似乎對首墩非常瞭解。",
+        "zh-CN": "但是他在有意识地破坏巨兽心脏，似乎对首墩十分了解。",
+        "ja": "アルダシル……首礎のこと、よく知ってそうだった。巨獣の心臓を壊すのも、狙ってやってた。",
+        "ko": "아다시르는 지금 의도적으로 베헤모스의 심장을 파괴하고 있어. 어쩌면 수돈의 구조를 잘 알고 있는 걸지도 몰라."
+       }
+      },
+      {
+       "key": "dlg_e8m3_4_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's not speculate. Capture him and we'll have our answers.",
+        "zh-TW": "多說無益，抓住他才能知道答案。",
+        "zh-CN": "多说无益，抓住他才能知道答案。",
+        "ja": "……アルダシルを確保して、話を聞くしかないわ。",
+        "ko": "빨리 제압해서 본인한테 물어보는 수밖에는 없겠어."
+       }
+      },
+      {
+       "key": "dlg_e8m3_4_005",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Agreed. Make ready.",
+        "zh-TW": "說得對，做好準備吧。",
+        "zh-CN": "说得对，做好准备吧。",
+        "ja": "その通りだ。準備しろ。",
+        "ko": "네, 긴장을 놓쳐선 안 됩니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e8m3_7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e8m3_7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "It's the Xirancore Jade!",
+        "zh-TW": "是壤心玉！",
+        "zh-CN": "是壤心玉！",
+        "ja": "壌心玉よ！",
+        "ko": "저기 양심옥이 있어!"
+       }
+      },
+      {
+       "key": "dlg_e8m3_7_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "It's within reach...",
+        "zh-TW": "近在眼前了……",
+        "zh-CN": "近在眼前了……",
+        "ja": "もう目の前だ……",
+        "ko": "이제 다 왔군요..."
+       }
+      },
+      {
+       "key": "dlg_e8m3_7_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "But he's not going to make things easy for us.",
+        "zh-TW": "不過，他也沒想輕易放我們過去。",
+        "zh-CN": "不过，他也没想轻易放我们过去。",
+        "ja": "しかし、簡単には通してくれないだろう。",
+        "ko": "하지만, 저희를 그렇게 쉽게 놓아주진 않을 겁니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_1_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "It's Ardashir!",
+        "zh-TW": "是阿達希爾！",
+        "zh-CN": "是阿达希尔！",
+        "ja": "アルダシルだ！",
+        "ko": "아다시르다!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Phantoms? Here? But if they're Æther-based, why won't the Marker Stone keep them out...?",
+        "zh-TW": "連這裡都有幻影嗎？如果是超域現象，應該會被首墩壓制啊……",
+        "zh-CN": "连这里都有幻影吗？如果是超域现象，应该会被首墩压制啊……",
+        "ja": "ここにも幻影……超域なら、首礎が抑えてるはずなのに……",
+        "ko": "여기에도 환영이 나타나다니... 수돈이라면 억제할 수 있을 줄 알았는데..."
+       }
+      },
+      {
+       "key": "radio_e8m3_2_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Careful. Ardashir has already destabilized the Marker Stone.",
+        "zh-TW": "阿達希爾已經削弱了首墩的穩定性。",
+        "zh-CN": "阿达希尔已经削弱了首墩的稳定性。",
+        "ja": "アルダシルが、首礎を狂わせた。",
+        "ko": "아다시르가 수돈을 불안정하게 만든 결과겠죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_4_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Creating fire with Æther energy ... as if wielding Originium Arts.",
+        "zh-TW": "用超域能量來形成火焰，簡直就像是……在使用源石技藝。",
+        "zh-CN": "用超域能量来形成火焰，简直就像是……在使用源石技艺。",
+        "ja": "超域エネルギーを炎に……まるでアーツだ。",
+        "ko": "초자연 에너지로 불꽃을 만들어 내다니, 꼭... 오리지늄 아츠를 사용하는 것 같군요."
+       }
+      },
+      {
+       "key": "radio_e8m3_4_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Endmin, your call.",
+        "zh-TW": "管理員，交給你。",
+        "zh-CN": "管理员，交给你。",
+        "ja": "管理人、頼む。",
+        "ko": "관리자님, 부탁드리겠습니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_5_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Next target. On the double.",
+        "zh-TW": "去下一個目標，速戰速決。",
+        "zh-CN": "去下一个目标，速战速决。",
+        "ja": "次だ。迅速に処理する。",
+        "ko": "다음 목표로 가시죠, 최대한 빨리 움직여야 합니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_6_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "This should restart the Feranmut's Heart.",
+        "zh-TW": "巨獸心臟應該重啟了。",
+        "zh-CN": "巨兽心脏应该重启了。",
+        "ja": "これで、心臓は再稼働しただろう。",
+        "ko": "베헤모스의 심장이 다시 가동됐을 겁니다."
+       }
+      },
+      {
+       "key": "radio_e8m3_6_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Time to confirm it.",
+        "zh-TW": "去確認一下吧。",
+        "zh-CN": "去确认一下吧。",
+        "ja": "確認に行く。",
+        "ko": "확인해 보시죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_8_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Huh? Isn't this supposed to take us to the top...? What floor are we on?",
+        "zh-TW": "呃？我以為可以直達頂層……這裡是哪一層？",
+        "zh-CN": "呃？我以为可以直达顶层……这里是哪一层？",
+        "ja": "あれ、一番上だと思ったけど……ここ、どこ？",
+        "ko": "어? 바로 최상층으로 갈 수 있는 거 아니었어? 여긴... 몇 층이지?"
+       }
+      },
+      {
+       "key": "radio_e8m3_8_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The middle. Look. The Feranmut's Heart has been damaged.",
+        "zh-TW": "中層。看那邊，巨獸心臟被破壞了。",
+        "zh-CN": "中层。看那边，巨兽心脏被破坏了。",
+        "ja": "まだ中層だ。見ろ……巨獣の心臓が破壊されている。",
+        "ko": "중층입니다. 그리고... 저쪽 베헤모스의 심장이 파괴됐군요."
+       }
+      },
+      {
+       "key": "radio_e8m3_8_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "The original path has been severed.",
+        "zh-TW": "原本的通路被阻斷了。",
+        "zh-CN": "原本的通路被阻断了。",
+        "ja": "元の通路も塞がれている。",
+        "ko": "통로가 막혔습니다."
+       }
+      },
+      {
+       "key": "radio_e8m3_8_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...He does know the structure of the Marker Stone.",
+        "zh-TW": "……他果然對首墩的結構有所瞭解。",
+        "zh-CN": "……他果然对首墩的结构有所了解。",
+        "ja": "……首礎の構造を知っていたのね。",
+        "ko": "...역시 아다시르는 수돈의 구조를 알고 있던 거였어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_9",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_9_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Aggeloi? HERE?!",
+        "zh-TW": "天使？在這？！",
+        "zh-CN": "天使？在这儿？！",
+        "ja": "アンゲロス？　なんでここに……",
+        "ko": "아겔로스? 여기에 아겔로스가 있다고?!"
+       }
+      },
+      {
+       "key": "radio_e8m3_9_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Ardashir must have teleported them here...",
+        "zh-TW": "是阿達希爾傳送進來的……",
+        "zh-CN": "是阿达希尔传送进来的……",
+        "ja": "アルダシルが転送の力を使った……",
+        "ko": "아다시르가 전송문으로 데려온 것 같아..."
+       }
+      },
+      {
+       "key": "radio_e8m3_9_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Good news. He's feeling the heat.",
+        "zh-TW": "是好消息，說明他也感到壓力了。",
+        "zh-CN": "是好消息，说明他也感到压力了。",
+        "ja": "焦っている証拠だと思えば、朗報だ。",
+        "ko": "그렇다면 좋은 소식이군요, 압박을 느낀다는 뜻이니까."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_10",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_10_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These things just keep coming...",
+        "zh-TW": "這些東西真是沒完沒了……",
+        "zh-CN": "这些东西真是没完没了……",
+        "ja": "ほんと、キリないよ……",
+        "ko": "이 녀석들 정말 끝이 없네..."
+       }
+      },
+      {
+       "key": "radio_e8m3_10_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Ignore them. Speed is of the essence.",
+        "zh-TW": "無視它們，快速通過。",
+        "zh-CN": "无视它们，快速通过。",
+        "ja": "無視しろ。急いでここを抜ける。",
+        "ko": "무시하고 빠르게 통과하죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_11_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Even managed to set an ambush here...",
+        "zh-TW": "竟然連這裡都有埋伏……",
+        "zh-CN": "竟然这里都有埋伏……",
+        "ja": "ここにも、待ち伏せがいるとは……",
+        "ko": "역시 여기도 매복하고 있는 건가..."
+       }
+      },
+      {
+       "key": "radio_e8m3_11_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Keep the Endmin safe.",
+        "zh-TW": "保護好管理員。",
+        "zh-CN": "保护好管理员。",
+        "ja": "管理人を守れ。",
+        "ko": "관리자님, 조심하세요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_12",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_12_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Over here!",
+        "zh-TW": "這裡！",
+        "zh-CN": "这里！",
+        "ja": "こっちだよ！",
+        "ko": "여기야!"
+       }
+      },
+      {
+       "key": "radio_e8m3_12_005",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "I sense it... It's up ahead.",
+        "zh-TW": "能感覺到……就在前面。",
+        "zh-CN": "能感觉到……就在前面。",
+        "ja": "感じる……この先だ。",
+        "ko": "느껴집니다... 바로 이 앞입니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_13",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_13_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "The Xiranite blocks have been broken apart...",
+        "zh-TW": "息壤塊都被打散了……",
+        "zh-CN": "息壤块都被打散了……",
+        "ja": "息壌ブロック、バラバラになってる……",
+        "ko": "식양 덩어리가 모두 흩어졌어..."
+       }
+      },
+      {
+       "key": "radio_e8m3_13_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, use the dichromolite to create a new path!",
+        "zh-TW": "管理員，試試用二色儀重新搭出一條路來！",
+        "zh-CN": "管理员，试试用二色仪重新搭出条路来！",
+        "ja": "管理人。二色儀で、道作り直そう！",
+        "ko": "관리자, 이중 색상 장치를 써서 다시 길을 만들어보자!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_16",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_16_002",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "You're here.",
+        "zh-TW": "你們來了。",
+        "zh-CN": "你们来了。",
+        "ja": "来てくれたんだね。",
+        "ko": "왔네."
+       }
+      },
+      {
+       "key": "radio_e8m3_16_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Ardashir...",
+        "zh-TW": "阿達希爾……",
+        "zh-CN": "阿达希尔……",
+        "ja": "アルダシル……",
+        "ko": "아다시르..."
+       }
+      },
+      {
+       "key": "radio_e8m3_16_006",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "No need to rush. You are indeed a threat to my plans.",
+        "zh-TW": "不必著急，你們確實威脅到了我的計劃。",
+        "zh-CN": "不必着急，你们确实威胁到了我的计划。",
+        "ja": "焦らなくても大丈夫だ。君たちは間違いなく、僕の計画を脅かしているんだから。",
+        "ko": "대단해, 내 계획을 위협하다니."
+       }
+      },
+      {
+       "key": "radio_e8m3_16_005",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "The Feranmut Proxy influencing the Marker Stone with just a scroll from a thousand miles away ... proved to be quite the variable.",
+        "zh-TW": "遠在千里之外的巨獸代理人也能透過畫卷干涉首墩……確實是個不小的變數。",
+        "zh-CN": "远在千里之外的巨兽代理人也能通过画卷干涉首墩……确实是个不小的变数。",
+        "ja": "遠く離れた巨獣の代理人が、絵巻を通じて首礎に干渉できるなんて……思わなかったよ。",
+        "ko": "멀리 떨어져 있는 베헤모스 대리인이 그림으로 수돈에 개입할 줄이야... 확실히 꽤 큰 변수였어."
+       }
+      },
+      {
+       "key": "radio_e8m3_16_007",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Such is the power of \"Sui\"...",
+        "zh-TW": "這就是「歲」的力量……",
+        "zh-CN": "这就是“岁”的力量……",
+        "ja": "これが「歳」の力……",
+        "ko": "이게 바로 '쉐이'의 힘..."
+       }
+      },
+      {
+       "key": "radio_e8m3_16_008",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Endmin, I have underestimated your companions. Combat seems inevitable between us.",
+        "zh-TW": "管理員，是我小看了與你同行之人。也許，我們真的就要兵戎相見了。",
+        "zh-CN": "管理员，是我小看了与你同行之人。也许，我们真的就要兵戈相见了。",
+        "ja": "管理人。君の仲間を見くびっていたよ。どうやら、本当に戦わないといけないみたいだ。",
+        "ko": "관리자, 내가 네 동료들을 너무 과소평가했나 봐. 정말 한번 맞서야 할 때가 온 걸지도 모르겠네."
+       }
+      },
+      {
+       "key": "radio_e8m3_16_009",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Do not worry... I will not let you be harmed.",
+        "zh-TW": "放心吧……我不會傷害你。",
+        "zh-CN": "放心吧……我不会伤害你。",
+        "ja": "大丈夫。君を傷つけたりしないよ。",
+        "ko": "안심해... 널 해치진 않을 테니까."
+       }
+      },
+      {
+       "key": "radio_e8m3_16_010",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "I will only bring you to the place to which you belong.",
+        "zh-TW": "我只會把你帶回你本應回去的地方。",
+        "zh-CN": "我只会把你带回你本应回去的地方。",
+        "ja": "君を、在るべき場所へと、還すだけ……",
+        "ko": "난 그냥... 네가 돌아가야 할 곳으로 널 데려갈 뿐이야."
+       }
+      },
+      {
+       "key": "radio_e8m3_16_011",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "I shall wait for you.",
+        "zh-TW": "我等你。",
+        "zh-CN": "我等你。",
+        "ja": "待っているよ。",
+        "ko": "기다리고 있을게."
+       }
+      },
+      {
+       "key": "radio_e8m3_16_012",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "...Don't let him distract you! Find the Xirancore Jade first!",
+        "zh-TW": "……不要被他干擾，先找到壤心玉！",
+        "zh-CN": "……不要被他干扰，先找到壤心玉！",
+        "ja": "……惑わされてはいけません。まずは壌心玉を探しましょう。",
+        "ko": "...현혹되면 안 돼! 일단 양심옥을 찾자!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_20",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_20_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "There's a Feranmut Proxy in the HAS... What power does she wield?",
+        "zh-TW": "宏科院的那位巨獸代理人……究竟擁有什麼樣的權能？",
+        "zh-CN": "宏科院的那位巨兽代理人……究竟拥有什么样的权能？",
+        "ja": "宏科院の「巨獣の代理人」は……一体どんな力を？",
+        "ko": "홍산 과학원의 베헤모스 대리인이라는 사람은... 어떤 권능을 갖고 있을까?"
+       }
+      },
+      {
+       "key": "radio_e8m3_20_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "We call it the \"Scroll\", but it's just one of her many powers we know.",
+        "zh-TW": "我們稱之為「畫卷」，只知道是她的若干權能之一。",
+        "zh-CN": "我们称之为“画卷”，只知道是她的若干权能之一。",
+        "ja": "「絵巻」と呼ばれている。複数ある力の1つ……知っているのは、それだけだ。",
+        "ko": "저희는 이걸 '그림'이라고 부릅니다. 대리인이 가진 권능 중 하나일 뿐이죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_22",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_22_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wait! That's a...",
+        "zh-TW": "等等！那是……",
+        "zh-CN": "等等！那是……",
+        "ja": "待って、あれって……",
+        "ko": "잠깐만! 저건..."
+       }
+      },
+      {
+       "key": "radio_e8m3_22_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "A dichromolite. A switch for controlling Xiranite blocks.",
+        "zh-TW": "二色儀，是控制息壤塊的開關。",
+        "zh-CN": "二色仪，是控制息壤块的开关。",
+        "ja": "二色儀。息壌ブロックの起動装置だ。",
+        "ko": "이중 색상 장치... 식양 덩어리를 조종할 수 있는 스위치입니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_24",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_24_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "So, Arcane, since you're a task leader... did you get to see the Proxy herself?",
+        "zh-TW": "那個，訣，你既然已經是隊長了……是不是見過代理人本尊？",
+        "zh-CN": "那个，诀，你既然已经是队长了……是不是见过代理人本尊？",
+        "ja": "えーっと、オクギ……もう隊長なんだしさ。代理人、会ったことあるんだよね？",
+        "ko": "근데, 대장이면... 대리인의 본체를 본 적도 있어?"
+       }
+      },
+      {
+       "key": "radio_e8m3_24_002",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "...Yes.",
+        "zh-TW": "……見過。",
+        "zh-CN": "……见过。",
+        "ja": "……ある。",
+        "ko": "...네."
+       }
+      },
+      {
+       "key": "radio_e8m3_24_003",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "So, is she what we've imagined her to be back then?",
+        "zh-TW": "那她是不是和我們猜的一樣？",
+        "zh-CN": "那她是不是和我们猜的一样？",
+        "ja": "あ、やっぱり……あたしたちの想像通りだった？",
+        "ko": "그럼... 우리가 생각했던 거랑 똑같아?"
+       }
+      },
+      {
+       "key": "radio_e8m3_24_004",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Steer away from idle chatter during missions.",
+        "zh-TW": "任務中不要閒聊。",
+        "zh-CN": "任务中不要闲聊。",
+        "ja": "任務中に、無駄な会話はしない。",
+        "ko": "임무 중입니다. 집중해 주시죠."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_29",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_29_001",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Through here.",
+        "zh-TW": "穿過這裡。",
+        "zh-CN": "穿过这里。",
+        "ja": "ここを抜ける。",
+        "ko": "여길 지나가야 합니다."
+       }
+      },
+      {
+       "key": "radio_e8m3_29_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Into that bright light?",
+        "zh-TW": "是那道亮光？",
+        "zh-CN": "是那道亮光？",
+        "ja": "あの光？",
+        "ko": "저 빛 말이죠?"
+       }
+      },
+      {
+       "key": "radio_e8m3_29_003",
+       "speaker": {
+        "en": "Arcane",
+        "zh-TW": "訣",
+        "zh-CN": "诀",
+        "ja": "オクギ",
+        "ko": "결"
+       },
+       "text": {
+        "en": "Correct. Now jump.",
+        "zh-TW": "對，跳下去。",
+        "zh-CN": "对，跳下去。",
+        "ja": "そうだ。飛び降りる。",
+        "ko": "맞습니다, 여기서 뛰어 내려가야 합니다."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m3_33",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m3_33_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Whenever I sense Feranmut power, I can't help but feel awed by it.",
+        "zh-TW": "每次感受巨獸的權能，都覺得震撼。",
+        "zh-CN": "每次感受巨兽的权能，都觉得震撼。",
+        "ja": "巨獣の力って、なんか圧倒されるっていうか……",
+        "ko": "베헤모스의 권능은 볼 때마다 놀랍다니까..."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e8m3_2",
+  "dlg_e8m3_3",
+  "dlg_e8m3_5",
+  "dlg_e8m3_6",
+  "dlg_e8m3_8"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e8m3.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e8m3"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

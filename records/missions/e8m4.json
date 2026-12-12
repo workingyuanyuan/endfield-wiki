@@ -1,0 +1,802 @@
+{
+ "id": "e8m4",
+ "name": {
+  "en": "Awaiting Thine Coming",
+  "zh-TW": "靜候光臨",
+  "zh-CN": "静候光临",
+  "ja": "訪れを待つ",
+  "ko": "고요한 기다림"
+ },
+ "description": {
+  "en": "Find a path to chase down Ardashir",
+  "zh-TW": "尋找道路，追擊阿達希爾。",
+  "zh-CN": "寻找道路，追击阿达希尔。",
+  "ja": "道を探し、アルダシルを追撃しよう。",
+  "ko": "길을 찾아 아다시르를 추격한다."
+ },
+ "parts": [
+  "e8m4"
+ ],
+ "chapter": {
+  "n": 2,
+  "num": {
+   "en": "Chapter II",
+   "zh-TW": "第二章",
+   "zh-CN": "第二章",
+   "ja": "第二章",
+   "ko": "2장"
+  },
+  "name": {
+   "en": "Edge of the Abyss",
+   "zh-TW": "臨淵記",
+   "zh-CN": "临渊记",
+   "ja": "臨淵記",
+   "ko": "벼랑 끝의 기록"
+  }
+ },
+ "process": {
+  "ep": 8,
+  "num": {
+   "en": "Process Ⅳ",
+   "zh-TW": "進度IV",
+   "zh-CN": "进程Ⅳ",
+   "ja": "プロセスⅣ",
+   "ko": "프로세스 IV"
+  },
+  "name": {
+   "en": "Tales of Old",
+   "zh-TW": "舊話",
+   "zh-CN": "旧话",
+   "ja": "昔話",
+   "ko": "과거의 이야기"
+  }
+ },
+ "prev": {
+  "id": "e8m3",
+  "name": {
+   "en": "Phantom Wisps",
+   "zh-TW": "片縷幻影",
+   "zh-CN": "片缕幻影",
+   "ja": "微かな幻影",
+   "ko": "사라질 듯 남은 잔상"
+  }
+ },
+ "next": {
+  "id": "e8m5",
+  "name": {
+   "en": "Free Will",
+   "zh-TW": "自由意志",
+   "zh-CN": "自由意志",
+   "ja": "固き意志",
+   "ko": "자유의지"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e8m4_q#0d5",
+    "e8m4_q#1",
+    "e8m4_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Approach the Feranmut's Heart",
+     "zh-TW": "靠近巨獸心臟",
+     "zh-CN": "靠近巨兽心脏",
+     "ja": "巨獣の心臓に近づく",
+     "ko": "베헤모스의 심장으로 가까이 가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m4_1",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m4_1_008",
+         "speaker": {
+          "en": "Endministrator",
+          "zh-TW": "管理員",
+          "zh-CN": "管理员",
+          "ja": "管理人",
+          "ko": "관리자"
+         },
+         "text": {
+          "en": "What...?",
+          "zh-TW": "什麼……",
+          "zh-CN": "什么……",
+          "ja": "どうして……",
+          "ko": "아니, 어떻게..."
+         }
+        },
+        {
+         "key": "radio_e8m4_1_007",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "When your memories are gone, what of the duty you've always upheld —?",
+          "zh-TW": "當記憶都不復存在，那你所堅持的責任——",
+          "zh-CN": "当记忆都不复存在，那你所坚持的责任——",
+          "ja": "記憶が消えてしまったのなら、守ろうとしている「責任」は――",
+          "ko": "기억도 없으면서... 왜 계속 책임을 고집하는 거지?"
+         }
+        },
+        {
+         "key": "radio_e8m4_1_002",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "Is it truly a choice of yours ... or something forced upon you?",
+          "zh-TW": "是出自本心，還是旁人所強加？",
+          "zh-CN": "是出自本心，还是旁人所强加？",
+          "ja": "君の本心なのかな。それとも、誰かに押し付けられたもの？",
+          "ko": "그건 너의 진심에서 비롯된 거야, 아니면 누군가가 너한테 강요한 거야?"
+         }
+        },
+        {
+         "key": "radio_e8m4_1_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "I still can't find any of you...!",
+          "zh-TW": "我找不到你們……！",
+          "zh-CN": "我找不到你们……！",
+          "ja": "皆、どこに……",
+          "ko": "다들 어디 있어?"
+         }
+        },
+        {
+         "key": "radio_e8m4_1_004",
+         "speaker": {
+          "en": "Chen Qianyu",
+          "zh-TW": "陳千語",
+          "zh-CN": "陈千语",
+          "ja": "チェン・センユー",
+          "ko": "진천우"
+         },
+         "text": {
+          "en": "Perlica! Endmin! Li!",
+          "zh-TW": "佩麗卡！管理員！李織煙！",
+          "zh-CN": "佩丽卡！管理员！李织烟！",
+          "ja": "ペリカ！　管理人！　チーエン！",
+          "ko": "펠리카! 관리자! 이지연!"
+         }
+        },
+        {
+         "key": "radio_e8m4_1_005",
+         "speaker": {
+          "en": "Arcane",
+          "zh-TW": "訣",
+          "zh-CN": "诀",
+          "ja": "オクギ",
+          "ko": "결"
+         },
+         "text": {
+          "en": "Where are you?!",
+          "zh-TW": "你們在哪裡？！",
+          "zh-CN": "你们在哪里？！",
+          "ja": "……どこだ？",
+          "ko": "다들 어디 있는 겁니까?"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e8m4_2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e8m4_2_002",
+         "speaker": {
+          "en": "Ardashir",
+          "zh-TW": "阿達希爾",
+          "zh-CN": "阿达希尔",
+          "ja": "アルダシル",
+          "ko": "아다시르"
+         },
+         "text": {
+          "en": "You are trapped by a meaningless duty that was never yours — a path already proven to end in utter defeat.",
+          "zh-TW": "你被困在了一個不屬於自己的虛無使命裡，一條早已被證明失敗的道路上。",
+          "zh-CN": "你被困在了一个不属于自己的虚无使命里，一条早已被证明失败的道路上。",
+          "ja": "君は、空虚な使命に囚われているんだ。既に失敗が証明された道を、ずっと歩かされているんだね……",
+          "ko": "넌... 무의미한 사명에 묶여 있어, 네 것도 아닌데 말이야. 이미 실패라는 게 증명된 길 위에 서 있는 거지."
+         }
+        },
+        {
+         "key": "radio_e8m4_2_003",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "I will find you...",
+          "zh-TW": "我會找到你……",
+          "zh-CN": "我会找到你……",
+          "ja": "必ず、探し出します……",
+          "ko": "내가 널 꼭 찾아낼게..."
+         }
+        },
+        {
+         "key": "radio_e8m4_2_004",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "...Wait for me, Endmin.",
+          "zh-TW": "……等著我，管理員。",
+          "zh-CN": "……等着我，管理员。",
+          "ja": "……待っていてください、管理人。",
+          "ko": "...기다려줘, 관리자."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e8m4_q#3"
+   ],
+   "objectives": [
+    {
+     "en": "Approach the Feranmut's Heart once more",
+     "zh-TW": "再次靠近巨獸心臟",
+     "zh-CN": "再次靠近巨兽心脏",
+     "ja": "再び巨獣の心臓に近づく",
+     "ko": "다시 베헤모스의 심장으로 접근하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m4_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Touch the Feranmut's Heart",
+     "zh-TW": "觸碰巨獸心臟",
+     "zh-CN": "触碰巨兽心脏",
+     "ja": "巨獣の心臓に触れる",
+     "ko": "베헤모스의 심장과 상호작용하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m4_q#5",
+    "e8m4_q#5d3",
+    "e8m4_q#5d5",
+    "e8m4_q#5d7"
+   ],
+   "objectives": [
+    {
+     "en": "Catch up to Ardashir",
+     "zh-TW": "跟上阿達希爾",
+     "zh-CN": "跟上阿达希尔",
+     "ja": "アルダシルについて行く",
+     "ko": "아다시르를 따라가기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m4_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Enter the pass into the scroll",
+     "zh-TW": "進入畫卷中的通路",
+     "zh-CN": "进入画卷中的通路",
+     "ja": "絵巻の中の通路に入る",
+     "ko": "그림 속 통로로 진입하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m4_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to Ardashir",
+     "zh-TW": "與阿達希爾交談",
+     "zh-CN": "与阿达希尔交谈",
+     "ja": "アルダシルと話す",
+     "ko": "아다시르와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e8m4_q#8",
+    "e8m4_q#9",
+    "e8m4_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Chase down Ardashir and stop him",
+     "zh-TW": "追上並阻止阿達希爾",
+     "zh-CN": "追上并阻止阿达希尔",
+     "ja": "追いかけてアルダシルを止める",
+     "ko": "아다시르를 뒤쫓아 저지하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m4_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m4_3_001",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Be careful where you tread.",
+        "zh-TW": "小心腳下。",
+        "zh-CN": "小心脚下。",
+        "ja": "足下に気をつけて。",
+        "ko": "발밑 조심해."
+       }
+      },
+      {
+       "key": "radio_e8m4_3_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "...Who are you?",
+        "zh-TW": "……你是誰？",
+        "zh-CN": "……你是谁？",
+        "ja": "……君は、何者なんだ？",
+        "ko": "넌... 누구야?"
+       }
+      },
+      {
+       "key": "radio_e8m4_3_004",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Ardashir. A Phidia. And a traveler.",
+        "zh-TW": "阿達希爾，一個斐迪亞，一個旅行者。",
+        "zh-CN": "阿达希尔，一个斐迪亚，一个旅行者。",
+        "ja": "アルダシル……ただのフィディアで、しがない旅人だよ。",
+        "ko": "난 아다시르라고 해. 피디아이자, 여행자지."
+       }
+      },
+      {
+       "key": "radio_e8m4_3_005",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "You should have directed that question ... to yourself.",
+        "zh-TW": "你真正該問的是，你是誰。",
+        "zh-CN": "你真正该问的是，你是谁。",
+        "ja": "君が本当に尋ねるべきは、「自分は何者か」……",
+        "ko": "근데... 네가 궁금해야 할 건, 내가 아닌 네가 누군지가 아닐까?"
+       }
+      },
+      {
+       "key": "radio_e8m4_3_006",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "You carry the future of Terra and Talos-II, yet no one cares about your sacrifice.",
+        "zh-TW": "你背負著泰拉和塔衛二共同的未來，從來沒人在意你犧牲了什麼。",
+        "zh-CN": "你背负着泰拉和塔卫二共同的未来，从来没人在意你牺牲了什么。",
+        "ja": "君は、テラとタロⅡの未来を背負っている。なのに、君が犠牲にしたものを気にする人は、いない。",
+        "ko": "넌 테라와 탈로스 II의 미래를 짊어지고 있어, 하지만 그 누구도 네가 뭘 희생했는지는 신경 쓰지 않지."
+       }
+      },
+      {
+       "key": "radio_e8m4_3_007",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "But I witnessed your disappointment and despair...",
+        "zh-TW": "可我目睹過你的落寞和絕望。",
+        "zh-CN": "可我目睹过你的落寞和绝望。",
+        "ja": "でも、僕は……君の孤独と絶望を見たんだ。",
+        "ko": "난 봤어, 네 절망과 고독을..."
+       }
+      },
+      {
+       "key": "radio_e8m4_3_008",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "...multiple times.",
+        "zh-TW": "遠不止一次。",
+        "zh-CN": "远不止一次。",
+        "ja": "何度もね……",
+        "ko": "그것도, 여러 번이나."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m4_4",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m4_4_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Where are they?",
+        "zh-TW": "她們在哪裡？",
+        "zh-CN": "她们在哪里？",
+        "ja": "皆は、どこにいる？",
+        "ko": "다른 사람들은 어디에 있지?"
+       }
+      },
+      {
+       "key": "radio_e8m4_4_009",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "No fear. They are safe. Your companions are exceptional.",
+        "zh-TW": "放心，她們很安全，都是你很不錯的戰友。",
+        "zh-CN": "放心，她们很安全，都是你很不错的战友。",
+        "ja": "心配はいらないよ。皆無事だ。君の大切な仲間だからね。",
+        "ko": "걱정하지 마, 모두 무사하니까. 이번에도 꽤 좋은 동료들을 뒀던데?"
+       }
+      },
+      {
+       "key": "radio_e8m4_4_004",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "...Still, after so many years, so many awakenings, barely a few stayed true to you till the end.",
+        "zh-TW": "……可是這麼多年，這麼多次甦醒，卻很少有人真的陪你走到最後。",
+        "zh-CN": "……可是这么多年，这么多次苏醒，却很少有人真的陪你走到最后。",
+        "ja": "……でも、長い間、何度も覚醒めて……最後まで、君と一緒に歩みを進められる人なんて、いなかった。",
+        "ko": "...하지만 이렇게 오랜 시간, 몇 번이나 깨어났는데도... 너와 끝까지 함께한 사람은 거의 없었어."
+       }
+      },
+      {
+       "key": "radio_e8m4_4_010",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "You know my past...",
+        "zh-TW": "你認識以前的我……",
+        "zh-CN": "你认识以前的我……",
+        "ja": "昔の……私を知っているの？",
+        "ko": "넌, 과거의 날... 알고 있구나..."
+       },
+       "male": {
+        "ja": "昔の……僕を知っているの？"
+       }
+      },
+      {
+       "key": "radio_e8m4_4_005",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "We last met ten years ago. When I learned of your reawakening, I left Kjersch to look upon your expedition from afar.",
+        "zh-TW": "最近一次是十年前，當我得知你再次甦醒時，我離開耶爾什，遠遠矚目著你的遠征。",
+        "zh-CN": "最近一次是十年前，当我得知你再次苏醒时，我离开耶尔什，远远瞩目着你的远征。",
+        "ja": "10年前……君が覚醒めたと聞いて、僕はイェルシェを離れて、君の遠征を見守っていたんだよ。",
+        "ko": "마지막이라면... 십 년 전이었지. 네가 다시 깨어났다는 소식을 듣고, 옐시를 떠나 먼 곳에서 네 여정을 지켜봤었거든."
+       }
+      },
+      {
+       "key": "radio_e8m4_4_006",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "But it was yet another tragedy. Your wounds from betrayal were grievous.",
+        "zh-TW": "但那只是又一次慘劇，背叛令你身負重傷。",
+        "zh-CN": "但那只是又一次惨剧，背叛令你身负重伤。",
+        "ja": "でも、悲劇が繰り返されただけ……君は裏切られて、重傷を負った。",
+        "ko": "하지만 그건 또 한 번의 비극일 뿐이었어, 넌 배신으로 깊은 상처를 입게 됐으니까."
+       }
+      },
+      {
+       "key": "radio_e8m4_4_007",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Over a century of futile labor... Numerous lives at stake. Will this game ever end?",
+        "zh-TW": "百餘年的徒勞……以成千上萬的生命為籌碼，這場博弈真的有盡頭嗎？",
+        "zh-CN": "百余年的徒劳……以成千上万的生命为筹码，这场博弈真的有尽头吗？",
+        "ja": "100年以上も……数多の命を駒にした勝負に、終わりなんてあるのかな……",
+        "ko": "백 년이 넘는 의미 없는 노력이라... 수천수만의 목숨을 건 이 도박에 정말 끝이 있을 거라고 생각해?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m4_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m4_5_003",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Come back to us...",
+        "zh-TW": "回到我們的身邊吧……",
+        "zh-CN": "回到我们的身边吧……",
+        "ja": "こっちに、戻ってくるんだ……",
+        "ko": "우리 곁으로 돌아와..."
+       }
+      },
+      {
+       "key": "radio_e8m4_5_005",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Do not continue down the road of despair.",
+        "zh-TW": "別在絕望的道路上越行越遠。",
+        "zh-CN": "别在绝望的道路上越行越远。",
+        "ja": "絶望の道を、これ以上進ませたくはない……",
+        "ko": "더 이상 절망의 길을 걷지 마."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m4_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m4_6_001",
+       "speaker": {
+        "en": "Ardashir",
+        "zh-TW": "阿達希爾",
+        "zh-CN": "阿达希尔",
+        "ja": "アルダシル",
+        "ko": "아다시르"
+       },
+       "text": {
+        "en": "Is this your dream? This is my first time here as well.",
+        "zh-TW": "這是你的夢嗎？我也是第一次來這裡。",
+        "zh-CN": "这是你的梦吗？我也是第一次来这里。",
+        "ja": "これは、君の夢かな……ここには、初めて来たよ。",
+        "ko": "이건 네 꿈이야? 나도 여긴 처음 와 보거든."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e8m4_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e8m4_7_004",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "I'm back on the path within the scroll.",
+        "zh-TW": "回到畫卷的通路裡了。",
+        "zh-CN": "回到画卷的通路里了。",
+        "ja": "……絵巻の通路に、戻ってきたんだ。",
+        "ko": "그림의 통로로 되돌아왔네."
+       }
+      },
+      {
+       "key": "radio_e8m4_7_001",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "But the Sargonian pasha from the other side of the Cosmic Gate...",
+        "zh-TW": "不過，來自星門另一頭的薩爾貢帕夏……",
+        "zh-CN": "不过，来自星门另一头的萨尔贡帕夏……",
+        "ja": "星門の向こうから来た、サルゴンのパーディシャー……",
+        "ko": "스타게이트의 너머에서 온 사르곤의 파샤..."
+       }
+      },
+      {
+       "key": "radio_e8m4_7_002",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Aurora of the north, the final lord he served...",
+        "zh-TW": "北方的極光，還有最後侍奉的王……",
+        "zh-CN": "北方的极光，还有最后侍奉的王……",
+        "ja": "北方のオーロラ、最後に仕えた王……",
+        "ko": "북쪽의 오로라, 그리고 마지막으로 섬겼다는 왕..."
+       }
+      },
+      {
+       "key": "radio_e8m4_7_003",
+       "speaker": {
+        "en": "Endministrator",
+        "zh-TW": "管理員",
+        "zh-CN": "管理员",
+        "ja": "管理人",
+        "ko": "관리자"
+       },
+       "text": {
+        "en": "Keep hiding your secrets. Once I stop you, I shall reveal the truths myself.",
+        "zh-TW": "無論你藏了多少秘密，阻止你之後，我自會弄清楚。",
+        "zh-CN": "无论你藏了多少秘密，阻止你之后，我自会弄清。",
+        "ja": "どんな秘密があったとしても、必ず止めてみせる。そして、すべてを明らかにする……",
+        "ko": "얼마나 많은 비밀을 감추고 있는지는 모르겠지만, 널 막은 다음... 내 손으로 모든 걸 밝혀내 주겠어."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [
+  "dlg_e8m4_1",
+  "dlg_e8m4_2",
+  "dlg_e8m4_3"
+ ],
+ "notPlayed": [],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e8m4.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e8m4"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

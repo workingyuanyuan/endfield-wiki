@@ -52,6 +52,10 @@ FIXES = {
     # Shifts of a Dijiang room are 班组 in the game's Simplified text; 小组 elsewhere (危机处理小组) stays.
     'systems/dijiang.md': [('A、B 两个小组', 'A、B 两个班组')],
     'versions/1-6.md': [('A、B 两个小组', 'A、B 两个班组')],
+    # 資料銘牌 and 資料過載 are 数据铭牌 and 数据溢出 in the game's Simplified text.
+    'systems/trial-of-swordmancy.md': [('资料铭牌', '数据铭牌'), ('资料过载', '数据溢出')],
+    # 標靶 is 靶标 in the game's Simplified text; game texts are swapped after these.
+    'systems/archery-range.md': [('箭矢晶片击破标靶', '箭矢晶片击破靶标'), ('  - 标靶：', '  - 靶标：'), ('各关卡的标靶', '各关卡的靶标')],
 }
 
 
@@ -119,10 +123,18 @@ def page(src, rel):
     for texts, form in page_texts(rel):
         render = quoted if form == 'quoted' else inline
         swaps.append(('\n'.join(conv(x) for x in render(texts['zh-TW']).split('\n')), render(texts['zh-CN'])))
-    for a, b in sorted(swaps, key=lambda ab: -len(ab[0])):
+    # Each text becomes a placeholder first, so that a shorter text (a name) does not match inside a
+    # longer one already swapped; a text found only inside a longer one is swapped with it.
+    done = []
+    for k, (a, b) in enumerate(sorted(swaps, key=lambda ab: -len(ab[0]))):
         if a not in body:
+            if any(a in d for d in done):
+                continue
             sys.exit(f'{rel}: game text not found after conversion: {a[:40]}')
-        body = body.replace(a, b)
+        body = body.replace(a, f'\x00{k}\x00')
+        done.append(a)
+    for k, (a, b) in enumerate(sorted(swaps, key=lambda ab: -len(ab[0]))):
+        body = body.replace(f'\x00{k}\x00', b)
     body = body.replace('/zh-tw/', '/zh-cn/')
 
     dst = os.path.join(root, 'zh-cn', rel)
@@ -131,8 +143,9 @@ def page(src, rel):
 
 
 base = os.path.join(root, 'zh-tw')
-# story/ is written by pipeline/build_story.py from the game's own Simplified Chinese text.
-files = sorted(f for f in glob.glob(base + '/**/*.md', recursive=True) if not os.path.relpath(f, base).startswith('story' + os.sep))
+# story/ and missions/ are written by pipeline/build_story.py and pipeline/build_missions.py from the
+# game's own Simplified Chinese text.
+files = sorted(f for f in glob.glob(base + '/**/*.md', recursive=True) if not os.path.relpath(f, base).startswith(('story' + os.sep, 'missions' + os.sep)))
 for f in files:
     page(f, os.path.relpath(f, base))
 print(len(files), 'pages written to', os.path.join(root, 'zh-cn'))

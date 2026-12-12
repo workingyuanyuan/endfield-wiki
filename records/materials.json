@@ -1,0 +1,7103 @@
+{
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+ "materials": {
+  "item_expcard_stage1_low": {
+   "group": "progression",
+   "name": {
+    "en": "Elementary Combat Record",
+    "zh-TW": "初級作戰紀錄",
+    "zh-CN": "初级作战记录",
+    "ja": "初級作戦記録",
+    "ko": "초급 작전 기록"
+   },
+   "rarity": 1,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0001_untouched",
+     "name": {
+      "en": "Protocol Space: Operator EXP",
+      "zh-TW": "協議空間·幹員經驗",
+      "zh-CN": "协议空间·干员经验",
+      "ja": "協約空間・経験値",
+      "ko": "프로토콜 공간 · 오퍼레이터 경험치"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_manu",
+     "name": {
+      "en": "Dijiang Production: MFG Cabin",
+      "zh-TW": "帝江號-製造艙生產",
+      "zh-CN": "帝江号-制造舱生产",
+      "ja": "帝江号 - 製造室で製造",
+      "ko": "제강호 - 제조실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "exp": {
+    "kind": "operator",
+    "value": 200
+   }
+  },
+  "item_expcard_stage1_mid": {
+   "group": "progression",
+   "name": {
+    "en": "Intermediate Combat Record",
+    "zh-TW": "中級作戰紀錄",
+    "zh-CN": "中级作战记录",
+    "ja": "中級作戦記録",
+    "ko": "중급 작전 기록"
+   },
+   "rarity": 2,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0001_untouched",
+     "name": {
+      "en": "Protocol Space: Operator EXP",
+      "zh-TW": "協議空間·幹員經驗",
+      "zh-CN": "协议空间·干员经验",
+      "ja": "協約空間・経験値",
+      "ko": "프로토콜 공간 · 오퍼레이터 경험치"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_manu",
+     "name": {
+      "en": "Dijiang Production: MFG Cabin",
+      "zh-TW": "帝江號-製造艙生產",
+      "zh-CN": "帝江号-制造舱生产",
+      "ja": "帝江号 - 製造室で製造",
+      "ko": "제강호 - 제조실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "exp": {
+    "kind": "operator",
+    "value": 1000
+   }
+  },
+  "item_expcard_stage1_high": {
+   "group": "progression",
+   "name": {
+    "en": "Advanced Combat Record",
+    "zh-TW": "高級作戰紀錄",
+    "zh-CN": "高级作战记录",
+    "ja": "上級作戦記録",
+    "ko": "고급 작전 기록"
+   },
+   "rarity": 3,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0001_untouched",
+     "name": {
+      "en": "Protocol Space: Operator EXP",
+      "zh-TW": "協議空間·幹員經驗",
+      "zh-CN": "协议空间·干员经验",
+      "ja": "協約空間・経験値",
+      "ko": "프로토콜 공간 · 오퍼레이터 경험치"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_manu",
+     "name": {
+      "en": "Dijiang Production: MFG Cabin",
+      "zh-TW": "帝江號-製造艙生產",
+      "zh-CN": "帝江号-制造舱生产",
+      "ja": "帝江号 - 製造室で製造",
+      "ko": "제강호 - 제조실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket",
+     "name": {
+      "en": "Acquisition Center: AIC Trading",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "exp": {
+    "kind": "operator",
+    "value": 10000
+   }
+  },
+  "item_expcard_stage2_low": {
+   "group": "progression",
+   "name": {
+    "en": "Elementary Cognitive Carrier",
+    "zh-TW": "初級認知載體",
+    "zh-CN": "初级认知载体",
+    "ja": "初級認識媒体",
+    "ko": "초급 인지 매개체"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0001_untouched",
+     "name": {
+      "en": "Protocol Space: Operator EXP",
+      "zh-TW": "協議空間·幹員經驗",
+      "zh-CN": "协议空间·干员经验",
+      "ja": "協約空間・経験値",
+      "ko": "프로토콜 공간 · 오퍼레이터 경험치"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_manu",
+     "name": {
+      "en": "Dijiang Production: MFG Cabin",
+      "zh-TW": "帝江號-製造艙生產",
+      "zh-CN": "帝江号-制造舱生产",
+      "ja": "帝江号 - 製造室で製造",
+      "ko": "제강호 - 제조실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "exp": {
+    "kind": "operator-61",
+    "value": 1000
+   }
+  },
+  "item_expcard_stage2_high": {
+   "group": "progression",
+   "name": {
+    "en": "Advanced Cognitive Carrier",
+    "zh-TW": "高級認知載體",
+    "zh-CN": "高级认知载体",
+    "ja": "上級認識媒体",
+    "ko": "고급 인지 매개체"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0001_untouched",
+     "name": {
+      "en": "Protocol Space: Operator EXP",
+      "zh-TW": "協議空間·幹員經驗",
+      "zh-CN": "协议空间·干员经验",
+      "ja": "協約空間・経験値",
+      "ko": "프로토콜 공간 · 오퍼레이터 경험치"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_manu",
+     "name": {
+      "en": "Dijiang Production: MFG Cabin",
+      "zh-TW": "帝江號-製造艙生產",
+      "zh-CN": "帝江号-制造舱生产",
+      "ja": "帝江号 - 製造室で製造",
+      "ko": "제강호 - 제조실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket",
+     "name": {
+      "en": "Acquisition Center: AIC Trading",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_expcard_stage2_high",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "exp": {
+    "kind": "operator-61",
+    "value": 10000
+   }
+  },
+  "item_char_break_stage_1_2": {
+   "group": "progression",
+   "name": {
+    "en": "Protodisk",
+    "zh-TW": "協議圓盤",
+    "zh-CN": "协议圆盘",
+    "ja": "協約ディスク",
+    "ko": "프로토콜 디스크"
+   },
+   "rarity": 3,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0004_untouched",
+     "name": {
+      "en": "Protocol Space: Promotions",
+      "zh-TW": "協議空間·幹員進階",
+      "zh-CN": "协议空间·干员进阶",
+      "ja": "協約空間・昇進素材",
+      "ko": "프로토콜 공간 · 오퍼레이터 돌파"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_break_stage_1_2",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "promotion": {
+     "1": 35,
+     "2": 35
+    }
+   }
+  },
+  "item_char_break_stage_3_4": {
+   "group": "progression",
+   "name": {
+    "en": "Protoset",
+    "zh-TW": "協議圓盤組",
+    "zh-CN": "协议圆盘组",
+    "ja": "協約ディスクセット",
+    "ko": "프로토콜 디스크 세트"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0004_untouched",
+     "name": {
+      "en": "Protocol Space: Promotions",
+      "zh-TW": "協議空間·幹員進階",
+      "zh-CN": "协议空间·干员进阶",
+      "ja": "協約空間・昇進素材",
+      "ko": "프로토콜 공간 · 오퍼레이터 돌파"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_break_stage_3_4",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_char_break_stage_3_4",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "promotion": {
+     "3": 35,
+     "4": 35
+    }
+   }
+  },
+  "item_char_skill_level_1_6": {
+   "group": "progression",
+   "name": {
+    "en": "Protoprism",
+    "zh-TW": "協議稜柱",
+    "zh-CN": "协议棱柱",
+    "ja": "協約角柱",
+    "ko": "프로토콜 프리즘"
+   },
+   "rarity": 3,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0006_untouched",
+     "name": {
+      "en": "Protocol Space: Skill Up",
+      "zh-TW": "協議空間·技能提升",
+      "zh-CN": "协议空间·技能提升",
+      "ja": "協約空間・スキル強化",
+      "ko": "프로토콜 공간 · 스킬 업그레이드"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_skill_level_1_6",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "skill": {
+     "2": 35,
+     "3": 35,
+     "4": 35,
+     "5": 35,
+     "6": 35
+    },
+    "node": {
+     "0": 35
+    }
+   }
+  },
+  "item_char_skill_level_7_12": {
+   "group": "progression",
+   "name": {
+    "en": "Protohedron",
+    "zh-TW": "協議稜柱組",
+    "zh-CN": "协议棱柱组",
+    "ja": "協約角柱セット",
+    "ko": "프로토콜 프리즘 세트"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0006_untouched",
+     "name": {
+      "en": "Protocol Space: Skill Up",
+      "zh-TW": "協議空間·技能提升",
+      "zh-CN": "协议空间·技能提升",
+      "ja": "協約空間・スキル強化",
+      "ko": "프로토콜 공간 · 스킬 업그레이드"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_skill_level_7_12",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_char_skill_level_7_12",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "skill": {
+     "7": 35,
+     "8": 35,
+     "9": 35,
+     "10": 35,
+     "11": 35,
+     "12": 35
+    },
+    "node": {
+     "0": 35
+    }
+   }
+  },
+  "item_char_skill_specialize_1": {
+   "group": "progression",
+   "name": {
+    "en": "Metadiastima Photoemission Tube",
+    "zh-TW": "超距輝映管",
+    "zh-CN": "超距辉映管",
+    "ja": "超距離分光管",
+    "ko": "초거리 빛 반사 파이프"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_ss01_untouched",
+     "name": {
+      "en": "Protocol Space: Hazardous Material Landfill",
+      "zh-TW": "協議空間·高危險材料掩埋場",
+      "zh-CN": "协议空间·高危材料填埋场",
+      "ja": "協約空間・危険素材処理場",
+      "ko": "프로토콜 공간 · 고위험 재료 매립장"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_bossrush_01_04",
+     "name": {
+      "en": "Crisis Pandemonium: Rhodagn (Deep Dive)",
+      "zh-TW": "危境狂影·羅丹-深潛模式",
+      "zh-CN": "危境狂影·罗丹-深潜模式",
+      "ja": "危機狂影・ロダン - 深潜モード",
+      "ko": "위험한 그림자 · 로댄 - 심층 모드"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_skill_specialize_1",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_char_skill_specialize_1",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: Crisis Drills",
+      "zh-TW": "部分協議空間·危境預演機率掉落",
+      "zh-CN": "部分协议空间·危境预演概率掉落",
+      "ja": "一部協約空間・危境演習（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 리허설에서 일정 확률로 획득 가능"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_bossrush_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive)",
+      "zh-TW": "部分協議空間·危境再現深潛模式機率掉落",
+      "zh-CN": "部分协议空间·危境再现深潜模式概率掉落",
+      "ja": "一部協約空間・危境再現の深潜モード（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 재현 심층 모드에서 일정 확률로 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "skill": {
+     "10": 11,
+     "11": 11,
+     "12": 11
+    },
+    "promotion": {
+     "4": 9
+    },
+    "tuning": {
+     "4": 19
+    }
+   }
+  },
+  "item_char_skill_specialize_2": {
+   "group": "progression",
+   "name": {
+    "en": "D96 Steel Sample 4",
+    "zh-TW": "D96鋼樣品四",
+    "zh-CN": "D96钢样品四",
+    "ja": "D96鋼試料Ⅳ",
+    "ko": "D96강 시제품 4번"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_ss02_untouched",
+     "name": {
+      "en": "Protocol Space: Hazardous Material Collection Site",
+      "zh-TW": "協議空間·高危險材料收集處",
+      "zh-CN": "协议空间·高危材料收集处",
+      "ja": "協約空間・危険素材回収場",
+      "ko": "프로토콜 공간 · 고위험 재료 수집소"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_bossrush_02_03",
+     "name": {
+      "en": "Crisis Calamity: Triaggelos (Deep Dive)",
+      "zh-TW": "危境禍影·三位一體-深潛模式",
+      "zh-CN": "危境祸影·三位一体-深潜模式",
+      "ja": "危機禍影・トリアンゲロス - 深潜モード",
+      "ko": "위험한 재앙 · 트리아겔로스 - 심층 모드"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_skill_specialize_2",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_char_skill_specialize_2",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: Crisis Drills",
+      "zh-TW": "部分協議空間·危境預演機率掉落",
+      "zh-CN": "部分协议空间·危境预演概率掉落",
+      "ja": "一部協約空間・危境演習（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 리허설에서 일정 확률로 획득 가능"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_bossrush_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive)",
+      "zh-TW": "部分協議空間·危境再現深潛模式機率掉落",
+      "zh-CN": "部分协议空间·危境再现深潜模式概率掉落",
+      "ja": "一部協約空間・危境再現の深潜モード（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 재현 심층 모드에서 일정 확률로 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "promotion": {
+     "4": 6
+    },
+    "skill": {
+     "10": 14,
+     "11": 14,
+     "12": 14
+    },
+    "tuning": {
+     "4": 17
+    }
+   }
+  },
+  "item_char_skill_specialize_3": {
+   "group": "progression",
+   "name": {
+    "en": "Tachyon Screening Lattice",
+    "zh-TW": "迅子遴撿晶格",
+    "zh-CN": "快子遴捡晶格",
+    "ja": "タキオン精選格子",
+    "ko": "타키온 차폐 구조체"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_ss03_untouched",
+     "name": {
+      "en": "Protocol Space: Hazardous Material Management Room",
+      "zh-TW": "協議空間·高危險材料管理室",
+      "zh-CN": "协议空间·高危材料管理室",
+      "ja": "協約空間・危険素材管理室",
+      "ko": "프로토콜 공간 · 고위험 재료 관리실"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_bossrush_03_03",
+     "name": {
+      "en": "Crisis Calamity: Marble Aggelomoirai (Deep Dive)",
+      "zh-TW": "危境禍影·白堊界衛-深潛模式",
+      "zh-CN": "危境祸影·白垩界卫-深潜模式",
+      "ja": "危機禍影・白亜・アンゲロミラ - 深潜モード",
+      "ko": "위험한 재앙 · 마블 아겔로미레 - 심층 모드"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_skill_specialize_3",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_char_skill_specialize_3",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: Crisis Drills",
+      "zh-TW": "部分協議空間·危境預演機率掉落",
+      "zh-CN": "部分协议空间·危境预演概率掉落",
+      "ja": "一部協約空間・危境演習（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 리허설에서 일정 확률로 획득 가능"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_bossrush_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive)",
+      "zh-TW": "部分協議空間·危境再現深潛模式機率掉落",
+      "zh-CN": "部分协议空间·危境再现深潜模式概率掉落",
+      "ja": "一部協約空間・危境再現の深潜モード（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 재현 심층 모드에서 일정 확률로 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "skill": {
+     "10": 16,
+     "11": 16,
+     "12": 16
+    },
+    "promotion": {
+     "4": 6
+    },
+    "tuning": {
+     "4": 15
+    }
+   }
+  },
+  "item_char_skill_specialize_4": {
+   "group": "progression",
+   "name": {
+    "en": "Quadrant Fitting Fluid",
+    "zh-TW": "象限擬合液",
+    "zh-CN": "象限拟合液",
+    "ja": "象限適合液",
+    "ko": "정합용 유체"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_ss04_untouched",
+     "name": {
+      "en": "Protocol Space: Hazardous Material Institute",
+      "zh-TW": "協議空間·高危險材料研究所",
+      "zh-CN": "协议空间·高危材料研究所",
+      "ja": "協約空間・危険素材研究所",
+      "ko": "프로토콜 공간 · 고위험 재료 연구소"
+     }
+    },
+    {
+     "way": "item_obtain_dung02_bossrush01_03",
+     "name": {
+      "en": "Crisis Calamity: Ruan Yi - Deep Dive Mode",
+      "zh-TW": "危境禍影·阮一-深潛模式",
+      "zh-CN": "危境祸影·阮一-深潜模式",
+      "ja": "危機禍影・ルアン・イー - 深潜モード",
+      "ko": "위험한 재앙 · 원일 - 심층 모드"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_skill_specialize_4",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_char_skill_specialize_4",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: Crisis Drills",
+      "zh-TW": "部分協議空間·危境預演機率掉落",
+      "zh-CN": "部分协议空间·危境预演概率掉落",
+      "ja": "一部協約空間・危境演習（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 리허설에서 일정 확률로 획득 가능"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_bossrush_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive)",
+      "zh-TW": "部分協議空間·危境再現深潛模式機率掉落",
+      "zh-CN": "部分协议空间·危境再现深潜模式概率掉落",
+      "ja": "一部協約空間・危境再現の深潜モード（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 재현 심층 모드에서 일정 확률로 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "skill": {
+     "10": 15,
+     "11": 15,
+     "12": 15
+    },
+    "promotion": {
+     "4": 6
+    },
+    "tuning": {
+     "4": 16
+    }
+   }
+  },
+  "item_char_skill_specialize_5": {
+   "group": "progression",
+   "name": {
+    "en": "Triphasic Nanoflake",
+    "zh-TW": "三相奈米片",
+    "zh-CN": "三相纳米片",
+    "ja": "三相ナノフレーク",
+    "ko": "3상 나노 플레이크 칩"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_ss05_untouched",
+     "name": {
+      "en": "Protocol Space: Hazardous Material Containment Vault",
+      "zh-TW": "協議空間·高危險材料封存庫",
+      "zh-CN": "协议空间·高危材料封存库",
+      "ja": "協約空間・危険素材保存場",
+      "ko": "프로토콜 공간 · 고위험 재료 보관 창고"
+     }
+    },
+    {
+     "way": "item_obtain_dung02_bossrush02_03",
+     "name": {
+      "en": "Crisis Calamity: Nefarith - Deep Dive Mode",
+      "zh-TW": "危境禍影·聶菲斯-深潛模式",
+      "zh-CN": "危境祸影·聂菲斯-深潜模式",
+      "ja": "危機禍影・ネファリス - 深潜モード",
+      "ko": "위험한 재앙 · 네파리스 - 심층 모드"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_skill_specialize_5",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_char_skill_specialize_5",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: Crisis Drills",
+      "zh-TW": "部分協議空間·危境預演機率掉落",
+      "zh-CN": "部分协议空间·危境预演概率掉落",
+      "ja": "一部協約空間・危境演習（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 리허설에서 일정 확률로 획득 가능"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_bossrush_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive)",
+      "zh-TW": "部分協議空間·危境再現深潛模式機率掉落",
+      "zh-CN": "部分协议空间·危境再现深潜模式概率掉落",
+      "ja": "一部協約空間・危境再現の深潜モード（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 재현 심층 모드에서 일정 확률로 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "skill": {
+     "10": 12,
+     "11": 12,
+     "12": 12
+    },
+    "promotion": {
+     "4": 7
+    },
+    "tuning": {
+     "4": 15
+    }
+   }
+  },
+  "item_char_skill_specialize_6": {
+   "group": "progression",
+   "name": {
+    "en": "Warp Plasma-Coated Slide",
+    "zh-TW": "躍遷漿體塗片",
+    "zh-CN": "跃迁浆体涂片",
+    "ja": "遷移スラリー塗抹標本",
+    "ko": "도약 교질 도말 표본"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_ss06_untouched",
+     "name": {
+      "en": "Protocol Space: Hazardous Material Dissolving Pool",
+      "zh-TW": "協議空間·高危險材料溶解池",
+      "zh-CN": "协议空间·高危材料溶解池",
+      "ja": "協約空間・危険素材処理槽",
+      "ko": "프로토콜 공간 · 고위험 재료 용해조"
+     }
+    },
+    {
+     "way": "item_obtain_dung02_bossrush04_03",
+     "name": {
+      "en": "Crisis Calamity: Si (Deep Dive)",
+      "zh-TW": "危境禍影·祀-深潛模式",
+      "zh-CN": "危境祸影·祀-深潜模式",
+      "ja": "危機禍影・スー - 深潜モード",
+      "ko": "위험한 재앙 · 사 - 심층 모드"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_char_skill_specialize_6",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_char_skill_specialize_6",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: Crisis Drills",
+      "zh-TW": "部分協議空間·危境預演機率掉落",
+      "zh-CN": "部分协议空间·危境预演概率掉落",
+      "ja": "一部協約空間・危境演習（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 리허설에서 일정 확률로 획득 가능"
+     }
+    },
+    {
+     "way": "item_obtain_dungeon_bossrush_common",
+     "name": {
+      "en": "Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive)",
+      "zh-TW": "部分協議空間·危境再現深潛模式機率掉落",
+      "zh-CN": "部分协议空间·危境再现深潜模式概率掉落",
+      "ja": "一部協約空間・危境再現の深潜モード（一定確率）",
+      "ko": "일부 프로토콜 공간 · 위험한 재현 심층 모드에서 일정 확률로 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "skill": {
+     "10": 2,
+     "11": 2,
+     "12": 2
+    },
+    "promotion": {
+     "4": 1
+    },
+    "tuning": {
+     "4": 4
+    }
+   }
+  },
+  "item_char_skill_crown": {
+   "group": "progression",
+   "name": {
+    "en": "Mark of Perseverance",
+    "zh-TW": "存續的痕跡",
+    "zh-CN": "存续的痕迹",
+    "ja": "存続の痕跡",
+    "ko": "존속의 흔적"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_shop_yellowticket",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    }
+   ],
+   "uses": {
+    "skill": {
+     "10": 35,
+     "11": 35,
+     "12": 35
+    }
+   }
+  },
+  "item_weapon_expcard_low": {
+   "group": "progression",
+   "name": {
+    "en": "Arms Inspector",
+    "zh-TW": "武器檢查單元",
+    "zh-CN": "武器检查单元",
+    "ja": "武器検査ユニット",
+    "ko": "무기 점검 유닛"
+   },
+   "rarity": 2,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0002_untouched",
+     "name": {
+      "en": "Protocol Space: Weapon EXP",
+      "zh-TW": "協議空間·武器經驗",
+      "zh-CN": "协议空间·武器经验",
+      "ja": "協約空間・武器経験値",
+      "ko": "프로토콜 공간 · 무기 경험치"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_manu",
+     "name": {
+      "en": "Dijiang Production: MFG Cabin",
+      "zh-TW": "帝江號-製造艙生產",
+      "zh-CN": "帝江号-制造舱生产",
+      "ja": "帝江号 - 製造室で製造",
+      "ko": "제강호 - 제조실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "exp": {
+    "kind": "weapon",
+    "value": 200
+   }
+  },
+  "item_weapon_expcard_mid": {
+   "group": "progression",
+   "name": {
+    "en": "Arms INSP Kit",
+    "zh-TW": "武器檢查裝置",
+    "zh-CN": "武器检查装置",
+    "ja": "武器検査セット",
+    "ko": "무기 점검 장치"
+   },
+   "rarity": 3,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0002_untouched",
+     "name": {
+      "en": "Protocol Space: Weapon EXP",
+      "zh-TW": "協議空間·武器經驗",
+      "zh-CN": "协议空间·武器经验",
+      "ja": "協約空間・武器経験値",
+      "ko": "프로토콜 공간 · 무기 경험치"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_manu",
+     "name": {
+      "en": "Dijiang Production: MFG Cabin",
+      "zh-TW": "帝江號-製造艙生產",
+      "zh-CN": "帝江号-制造舱生产",
+      "ja": "帝江号 - 製造室で製造",
+      "ko": "제강호 - 제조실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "exp": {
+    "kind": "weapon",
+    "value": 1000
+   }
+  },
+  "item_weapon_expcard_high": {
+   "group": "progression",
+   "name": {
+    "en": "Arms INSP Set",
+    "zh-TW": "武器檢查套組",
+    "zh-CN": "武器检查套组",
+    "ja": "武器検査ボックス",
+    "ko": "무기 점검 세트"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0002_untouched",
+     "name": {
+      "en": "Protocol Space: Weapon EXP",
+      "zh-TW": "協議空間·武器經驗",
+      "zh-CN": "协议空间·武器经验",
+      "ja": "協約空間・武器経験値",
+      "ko": "프로토콜 공간 · 무기 경험치"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_manu",
+     "name": {
+      "en": "Dijiang Production: MFG Cabin",
+      "zh-TW": "帝江號-製造艙生產",
+      "zh-CN": "帝江号-制造舱生产",
+      "ja": "帝江号 - 製造室で製造",
+      "ko": "제강호 - 제조실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket",
+     "name": {
+      "en": "Acquisition Center: AIC Trading",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_weapon_expcard_high",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "exp": {
+    "kind": "weapon",
+    "value": 10000
+   }
+  },
+  "item_weapon_break_low": {
+   "group": "progression",
+   "name": {
+    "en": "Cast Die",
+    "zh-TW": "強固模具",
+    "zh-CN": "强固模具",
+    "ja": "硬質金型",
+    "ko": "모형 틀"
+   },
+   "rarity": 3,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0003_untouched",
+     "name": {
+      "en": "Protocol Space: Weapon Tune",
+      "zh-TW": "協議空間·武器進階",
+      "zh-CN": "协议空间·武器进阶",
+      "ja": "協約空間・武器突破",
+      "ko": "프로토콜 공간 · 무기 돌파"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_weapon_break_low",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "tuning": {
+     "1": 86,
+     "2": 86
+    }
+   }
+  },
+  "item_weapon_break_high": {
+   "group": "progression",
+   "name": {
+    "en": "Heavy Cast Die",
+    "zh-TW": "重型強固模具",
+    "zh-CN": "重型强固模具",
+    "ja": "重硬質金型",
+    "ko": "중형 모형 틀"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_dungeon_0003_untouched",
+     "name": {
+      "en": "Protocol Space: Weapon Tune",
+      "zh-TW": "協議空間·武器進階",
+      "zh-CN": "协议空间·武器进阶",
+      "ja": "協約空間・武器突破",
+      "ko": "프로토콜 공간 · 무기 돌파"
+     }
+    },
+    {
+     "way": "item_obtain_shop_greenticket_weapon_break_high",
+     "name": {
+      "en": "Acquisition Center: AIC Quota Exchange",
+      "zh-TW": "採購中心-集成配額交易",
+      "zh-CN": "采购中心-集成配额交易",
+      "ja": "購買部 - 集成配給交換",
+      "ko": "구매 센터 - 통합 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_shop_yellowticket_weapon_break_high",
+     "name": {
+      "en": "Acquisition Center: Bond Quota Exchange",
+      "zh-TW": "採購中心-保障配額交易",
+      "zh-CN": "采购中心-保障配额交易",
+      "ja": "購買部 - 保証配給交換",
+      "ko": "구매 센터 - 보장 징표 거래"
+     }
+    },
+    {
+     "way": "item_obtain_explore",
+     "name": {
+      "en": "Exploring and Gathering",
+      "zh-TW": "冒險探索獲得",
+      "zh-CN": "冒险探索获取",
+      "ja": "探索",
+      "ko": "모험 탐색에서 획득 가능"
+     }
+    }
+   ],
+   "uses": {
+    "tuning": {
+     "3": 86,
+     "4": 86
+    }
+   }
+  },
+  "item_wpngem_enhance_dust": {
+   "group": "progression",
+   "name": {
+    "en": "Coolant Gel",
+    "zh-TW": "冷卻脂",
+    "zh-CN": "冷却脂",
+    "ja": "冷却グリース",
+    "ko": "냉각제"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gem_enhance",
+     "name": {
+      "en": "Essence Etching",
+      "zh-TW": "基質蝕刻",
+      "zh-CN": "基质蚀刻",
+      "ja": "基質食刻",
+      "ko": "기질 식각"
+     }
+    }
+   ],
+   "etching": true
+  },
+  "item_gem_stable_energy_point_tundra": {
+   "group": "progression",
+   "name": {
+    "en": "Valley Engraving Permit",
+    "zh-TW": "谷地刻寫券",
+    "zh-CN": "谷地刻写券",
+    "ja": "谷地刻印券",
+    "ko": "협곡 각인권"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_domain_shop_1",
+     "name": {
+      "en": "Purchase: Valley IV Stock Redistribution",
+      "zh-TW": "四號谷地-物資調度購買",
+      "zh-CN": "四号谷地-物资调度购买",
+      "ja": "四号谷地 - 商品取引購入",
+      "ko": "4번 협곡 - 물자 관리에서 구매"
+     }
+    },
+    {
+     "way": "item_obtain_domain_shop_levelup",
+     "name": {
+      "en": "Stock Redistribution Terminal Upgrade",
+      "zh-TW": "物資調度終端達到特定等級後解鎖",
+      "zh-CN": "物资调度终端达特定等级后解锁",
+      "ja": "商品取引端末が一定レベルで購入可能",
+      "ko": "물자 관리 단말기가 특정 레벨 도달 시 잠금 해제"
+     }
+    }
+   ]
+  },
+  "item_gem_stable_energy_point_wuling": {
+   "group": "progression",
+   "name": {
+    "en": "Wuling Engraving Permit",
+    "zh-TW": "武陵刻寫券",
+    "zh-CN": "武陵刻写券",
+    "ja": "武陵刻印券",
+    "ko": "무릉 각인권"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_domain_shop_2",
+     "name": {
+      "en": "Purchase: Wuling Stock Redistribution",
+      "zh-TW": "武陵-物資調度購買",
+      "zh-CN": "武陵-物资调度购买",
+      "ja": "武陵 - 商品取引購入",
+      "ko": "무릉 - 물자 관리에서 구매"
+     }
+    },
+    {
+     "way": "item_obtain_domain_shop_levelup",
+     "name": {
+      "en": "Stock Redistribution Terminal Upgrade",
+      "zh-TW": "物資調度終端達到特定等級後解鎖",
+      "zh-CN": "物资调度终端达特定等级后解锁",
+      "ja": "商品取引端末が一定レベルで購入可能",
+      "ko": "물자 관리 단말기가 특정 레벨 도달 시 잠금 해제"
+     }
+    }
+   ]
+  },
+  "item_plant_mushroom_1_1": {
+   "group": "rare",
+   "name": {
+    "en": "Pink Bolete",
+    "zh-TW": "輕紅柱狀菌",
+    "zh-CN": "轻红柱状菌",
+    "ja": "薄紅茸",
+    "ko": "연한 붉은 기둥 버섯"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_mushroom_1_1",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_mushroom_1_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map01_lv001",
+     "name": {
+      "en": "The Hub",
+      "zh-TW": "樞紐區等地採集",
+      "zh-CN": "枢纽区等地采集",
+      "ja": "中枢エリアなどで採集",
+      "ko": "거점 지역 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_mushroom_seed_1_1",
+   "uses": {
+    "promotion": {
+     "1": 35
+    }
+   }
+  },
+  "item_plant_mushroom_seed_1_1": {
+   "group": "rare",
+   "name": {
+    "en": "Pink Bolete Mycelia",
+    "zh-TW": "輕紅柱狀菌塊",
+    "zh-CN": "轻红柱状菌块",
+    "ja": "薄紅菌床",
+    "ko": "연한 붉은 기둥 버섯 조각"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_mushroom_1_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_mushroom_1_2": {
+   "group": "rare",
+   "name": {
+    "en": "Red Bolete",
+    "zh-TW": "中紅柱狀菌",
+    "zh-CN": "中红柱状菌",
+    "ja": "紅色茸",
+    "ko": "보통 붉은 기둥 버섯"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_mushroom_1_2",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_mushroom_1_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_formula_convert",
+     "name": {
+      "en": "Main Mission Progress and Unlock Transmute Formulas",
+      "zh-TW": "推進主線任務解鎖材料轉化配方",
+      "zh-CN": "推进主线任务解锁素材转化配方",
+      "ja": "メイン任務を進めて素材変換レシピを解放",
+      "ko": "메인 임무를 진행하여 재료 전환 조합 공식 잠금 해제"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map01_lv006_scf",
+     "name": {
+      "en": "Origin Lodespring",
+      "zh-TW": "礦脈源區等地採集",
+      "zh-CN": "矿脉源区等地采集",
+      "ja": "鉱山エリアなどで採集",
+      "ko": "광맥 구역 등의 지역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv002_sct",
+     "name": {
+      "en": "Wuling City",
+      "zh-TW": "武陵城等地採集",
+      "zh-CN": "武陵城等地采集",
+      "ja": "武陵城などで採集",
+      "ko": "무릉성 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_mushroom_seed_1_2",
+   "uses": {
+    "promotion": {
+     "2": 35
+    }
+   }
+  },
+  "item_plant_mushroom_seed_1_2": {
+   "group": "rare",
+   "name": {
+    "en": "Red Bolete Mycelia",
+    "zh-TW": "中紅柱狀菌塊",
+    "zh-CN": "中红柱状菌块",
+    "ja": "紅色菌床",
+    "ko": "보통 붉은 기둥 버섯 조각"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_mushroom_1_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_mushroom_1_3": {
+   "group": "rare",
+   "name": {
+    "en": "Ruby Bolete",
+    "zh-TW": "重紅柱狀菌",
+    "zh-CN": "重红柱状菌",
+    "ja": "深紅茸",
+    "ko": "진한 붉은 기둥 버섯"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_mushroom_1_3",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_mushroom_1_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv001",
+     "name": {
+      "en": "Jingyu Valley",
+      "zh-TW": "景玉谷等地採集",
+      "zh-CN": "景玉谷等地采集",
+      "ja": "景玉谷などで採集",
+      "ko": "경옥 골짜기 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_mushroom_seed_1_3",
+   "uses": {
+    "promotion": {
+     "3": 35
+    }
+   }
+  },
+  "item_plant_mushroom_seed_1_3": {
+   "group": "rare",
+   "name": {
+    "en": "Ruby Bolete Mycelia",
+    "zh-TW": "重紅柱狀菌塊",
+    "zh-CN": "重红柱状菌块",
+    "ja": "深紅菌床",
+    "ko": "진한 붉은 기둥 버섯 조각"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_mushroom_1_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_crylplant_1_1": {
+   "group": "rare",
+   "name": {
+    "en": "Kalkodendra",
+    "zh-TW": "晶化多齒葉",
+    "zh-CN": "晶化多齿叶",
+    "ja": "結晶鋭葉",
+    "ko": "칼코덴드라"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_crylplant_1_1",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_crylplant_1_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map01_lv001",
+     "name": {
+      "en": "The Hub",
+      "zh-TW": "樞紐區等地採集",
+      "zh-CN": "枢纽区等地采集",
+      "ja": "中枢エリアなどで採集",
+      "ko": "거점 지역 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_crylplant_seed_1_1",
+   "uses": {
+    "skill": {
+     "2": 35,
+     "3": 35
+    }
+   }
+  },
+  "item_plant_crylplant_seed_1_1": {
+   "group": "rare",
+   "name": {
+    "en": "Kalkodendra Tuber",
+    "zh-TW": "晶化多齒葉根莖",
+    "zh-CN": "晶化多齿叶根茎",
+    "ja": "結晶鋭葉の茎",
+    "ko": "칼코덴드라 줄기"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_crylplant_1_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_crylplant_1_2": {
+   "group": "rare",
+   "name": {
+    "en": "Chrysodendra",
+    "zh-TW": "純晶多齒葉",
+    "zh-CN": "纯晶多齿叶",
+    "ja": "純晶鋭葉",
+    "ko": "크리소덴드라"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_crylplant_1_2",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_crylplant_1_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_formula_convert",
+     "name": {
+      "en": "Main Mission Progress and Unlock Transmute Formulas",
+      "zh-TW": "推進主線任務解鎖材料轉化配方",
+      "zh-CN": "推进主线任务解锁素材转化配方",
+      "ja": "メイン任務を進めて素材変換レシピを解放",
+      "ko": "메인 임무를 진행하여 재료 전환 조합 공식 잠금 해제"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map01_lv006_scf",
+     "name": {
+      "en": "Origin Lodespring",
+      "zh-TW": "礦脈源區等地採集",
+      "zh-CN": "矿脉源区等地采集",
+      "ja": "鉱山エリアなどで採集",
+      "ko": "광맥 구역 등의 지역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv008_sct",
+     "name": {
+      "en": "North Wuling Exclusion Zone",
+      "zh-TW": "北部禁區等地採集",
+      "zh-CN": "北部禁区等地采集",
+      "ja": "武陵北部封鎖区域などで採集",
+      "ko": "북쪽 금지 구역 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_crylplant_seed_1_2",
+   "uses": {
+    "skill": {
+     "4": 35,
+     "5": 35,
+     "6": 35
+    }
+   }
+  },
+  "item_plant_crylplant_seed_1_2": {
+   "group": "rare",
+   "name": {
+    "en": "Chrysodendra Tuber",
+    "zh-TW": "純晶多齒葉根莖",
+    "zh-CN": "纯晶多齿叶根茎",
+    "ja": "純晶鋭葉の茎",
+    "ko": "크리소덴드라 줄기"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_crylplant_1_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_crylplant_1_3": {
+   "group": "rare",
+   "name": {
+    "en": "Vitrodendra",
+    "zh-TW": "至晶多齒葉",
+    "zh-CN": "至晶多齿叶",
+    "ja": "至晶鋭葉",
+    "ko": "비트로덴드라"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_crylplant_1_3",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_crylplant_1_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv001",
+     "name": {
+      "en": "Jingyu Valley",
+      "zh-TW": "景玉谷等地採集",
+      "zh-CN": "景玉谷等地采集",
+      "ja": "景玉谷などで採集",
+      "ko": "경옥 골짜기 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_crylplant_seed_1_3",
+   "uses": {
+    "skill": {
+     "7": 35,
+     "8": 35,
+     "9": 35
+    }
+   }
+  },
+  "item_plant_crylplant_seed_1_3": {
+   "group": "rare",
+   "name": {
+    "en": "Vitrodendra Tuber",
+    "zh-TW": "至晶多齒葉根莖",
+    "zh-CN": "至晶多齿叶根茎",
+    "ja": "至晶鋭葉の茎",
+    "ko": "비트로덴드라 줄기"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_crylplant_1_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_spcstone_1_1": {
+   "group": "rare",
+   "name": {
+    "en": "Kalkonyx",
+    "zh-TW": "輕黯石",
+    "zh-CN": "轻黯石",
+    "ja": "軽闇石",
+    "ko": "연한 흑암석"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_spcstone_1_1",
+     "name": {
+      "en": "Rare Mining Sites",
+      "zh-TW": "稀有礦物區採集",
+      "zh-CN": "稀有矿物区采集",
+      "ja": "希少鉱物エリアの採集",
+      "ko": "희귀 광물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_spcstone_1_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map01_lv001",
+     "name": {
+      "en": "The Hub",
+      "zh-TW": "樞紐區等地採集",
+      "zh-CN": "枢纽区等地采集",
+      "ja": "中枢エリアなどで採集",
+      "ko": "거점 지역 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_spcstone_seed_1_1",
+   "uses": {
+    "tuning": {
+     "1": 86
+    }
+   }
+  },
+  "item_plant_spcstone_seed_1_1": {
+   "group": "rare",
+   "name": {
+    "en": "Kalkonyx Seed",
+    "zh-TW": "輕黯石子簇",
+    "zh-CN": "轻黯石子簇",
+    "ja": "純軽闇石塊",
+    "ko": "연한 흑암석 덩이"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_spcstone_1_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_spcstone_1_2": {
+   "group": "rare",
+   "name": {
+    "en": "Auronyx",
+    "zh-TW": "中黯石",
+    "zh-CN": "中黯石",
+    "ja": "中闇石",
+    "ko": "일반 흑암석"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_spcstone_1_2",
+     "name": {
+      "en": "Rare Mining Sites",
+      "zh-TW": "稀有礦物區採集",
+      "zh-CN": "稀有矿物区采集",
+      "ja": "希少鉱物エリアの採集",
+      "ko": "희귀 광물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_spcstone_1_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_formula_convert",
+     "name": {
+      "en": "Main Mission Progress and Unlock Transmute Formulas",
+      "zh-TW": "推進主線任務解鎖材料轉化配方",
+      "zh-CN": "推进主线任务解锁素材转化配方",
+      "ja": "メイン任務を進めて素材変換レシピを解放",
+      "ko": "메인 임무를 진행하여 재료 전환 조합 공식 잠금 해제"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map01_lv006_scf",
+     "name": {
+      "en": "Origin Lodespring",
+      "zh-TW": "礦脈源區等地採集",
+      "zh-CN": "矿脉源区等地采集",
+      "ja": "鉱山エリアなどで採集",
+      "ko": "광맥 구역 등의 지역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv004_sct",
+     "name": {
+      "en": "Marker Stone",
+      "zh-TW": "首墩等地採集",
+      "zh-CN": "首墩等地采集",
+      "ja": "首礎などで採集",
+      "ko": "수돈 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_spcstone_seed_1_2",
+   "uses": {
+    "tuning": {
+     "2": 86
+    }
+   }
+  },
+  "item_plant_spcstone_seed_1_2": {
+   "group": "rare",
+   "name": {
+    "en": "Auronyx Seed",
+    "zh-TW": "中黯石子簇",
+    "zh-CN": "中黯石子簇",
+    "ja": "純中闇石塊",
+    "ko": "일반 흑암석 덩이"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_spcstone_1_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_spcstone_1_3": {
+   "group": "rare",
+   "name": {
+    "en": "Umbronyx",
+    "zh-TW": "重黯石",
+    "zh-CN": "重黯石",
+    "ja": "重闇石",
+    "ko": "진한 흑암석"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_spcstone_1_3",
+     "name": {
+      "en": "Rare Mining Sites",
+      "zh-TW": "稀有礦物區採集",
+      "zh-CN": "稀有矿物区采集",
+      "ja": "希少鉱物エリアの採集",
+      "ko": "희귀 광물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_spcstone_1_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv001",
+     "name": {
+      "en": "Jingyu Valley",
+      "zh-TW": "景玉谷等地採集",
+      "zh-CN": "景玉谷等地采集",
+      "ja": "景玉谷などで採集",
+      "ko": "경옥 골짜기 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_spcstone_seed_1_3",
+   "uses": {
+    "tuning": {
+     "3": 86
+    }
+   }
+  },
+  "item_plant_spcstone_seed_1_3": {
+   "group": "rare",
+   "name": {
+    "en": "Umbronyx Seed",
+    "zh-TW": "重黯石子簇",
+    "zh-CN": "重黯石子簇",
+    "ja": "純重闇石塊",
+    "ko": "진한 흑암석 덩이"
+   },
+   "rarity": 4,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_spcstone_1_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_mushroom_2_1": {
+   "group": "rare",
+   "name": {
+    "en": "Bloodcap",
+    "zh-TW": "血菌",
+    "zh-CN": "血菌",
+    "ja": "血潮茸",
+    "ko": "피버섯"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_mushroom_2_1",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_mushroom_2_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv002",
+     "name": {
+      "en": "Wuling City",
+      "zh-TW": "武陵城等地採集",
+      "zh-CN": "武陵城等地采集",
+      "ja": "武陵城などで採集",
+      "ko": "무릉성 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_mushroom_seed_2_1",
+   "uses": {
+    "promotion": {
+     "4": 15
+    }
+   }
+  },
+  "item_plant_mushroom_seed_2_1": {
+   "group": "rare",
+   "name": {
+    "en": "Bloodcap Mycelia",
+    "zh-TW": "血菌塊",
+    "zh-CN": "血菌块",
+    "ja": "血潮菌床",
+    "ko": "피버섯 조각"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_mushroom_2_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_crylplant_2_1": {
+   "group": "rare",
+   "name": {
+    "en": "Blighted Jadeleaf",
+    "zh-TW": "受蝕玉化葉",
+    "zh-CN": "受蚀玉化叶",
+    "ja": "侵蝕玉化葉",
+    "ko": "침식된 옥 잎"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_crylplant_2_1",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_crylplant_2_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv002",
+     "name": {
+      "en": "Wuling City",
+      "zh-TW": "武陵城等地採集",
+      "zh-CN": "武陵城等地采集",
+      "ja": "武陵城などで採集",
+      "ko": "무릉성 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_crylplant_seed_2_1",
+   "uses": {
+    "skill": {
+     "10": 17,
+     "11": 17,
+     "12": 17
+    }
+   }
+  },
+  "item_plant_crylplant_seed_2_1": {
+   "group": "rare",
+   "name": {
+    "en": "Blighted Jadeleaf Tuber",
+    "zh-TW": "受蝕玉化葉根莖",
+    "zh-CN": "受蚀玉化叶根茎",
+    "ja": "侵蝕玉化葉の茎",
+    "ko": "침식된 옥 잎 줄기"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_crylplant_2_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_spcstone_2_1": {
+   "group": "rare",
+   "name": {
+    "en": "Igneosite",
+    "zh-TW": "燎石",
+    "zh-CN": "燎石",
+    "ja": "燎石",
+    "ko": "화염석"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_spcstone_2_1",
+     "name": {
+      "en": "Rare Mining Sites",
+      "zh-TW": "稀有礦物區採集",
+      "zh-CN": "稀有矿物区采集",
+      "ja": "希少鉱物エリアの採集",
+      "ko": "희귀 광물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_spcstone_2_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv002",
+     "name": {
+      "en": "Wuling City",
+      "zh-TW": "武陵城等地採集",
+      "zh-CN": "武陵城等地采集",
+      "ja": "武陵城などで採集",
+      "ko": "무릉성 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_spcstone_seed_2_1",
+   "uses": {
+    "tuning": {
+     "4": 42
+    }
+   }
+  },
+  "item_plant_spcstone_seed_2_1": {
+   "group": "rare",
+   "name": {
+    "en": "Igneosite Seed",
+    "zh-TW": "燎石子簇",
+    "zh-CN": "燎石子簇",
+    "ja": "純燎石塊",
+    "ko": "화염석 덩이"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_spcstone_2_1",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_mushroom_2_2": {
+   "group": "rare",
+   "name": {
+    "en": "Cosmagaric",
+    "zh-TW": "星門菌",
+    "zh-CN": "星门菌",
+    "ja": "星門茸",
+    "ko": "스타게이트 버섯"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_mushroom_2_2",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_mushroom_2_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv002",
+     "name": {
+      "en": "Wuling City",
+      "zh-TW": "武陵城等地採集",
+      "zh-CN": "武陵城等地采集",
+      "ja": "武陵城などで採集",
+      "ko": "무릉성 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_mushroom_seed_2_2",
+   "uses": {
+    "promotion": {
+     "4": 15
+    }
+   }
+  },
+  "item_plant_mushroom_seed_2_2": {
+   "group": "rare",
+   "name": {
+    "en": "Cosmagaric Mycelia",
+    "zh-TW": "星門菌塊",
+    "zh-CN": "星门菌块",
+    "ja": "星門菌床",
+    "ko": "스타게이트 버섯 조각"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_mushroom_2_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_crylplant_2_2": {
+   "group": "rare",
+   "name": {
+    "en": "False Aggela",
+    "zh-TW": "岩天使葉",
+    "zh-CN": "岩天使叶",
+    "ja": "岩アンゲロス葉",
+    "ko": "바위아겔로스 잎"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_crylplant_2_2",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_crylplant_2_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv002",
+     "name": {
+      "en": "Wuling City",
+      "zh-TW": "武陵城等地採集",
+      "zh-CN": "武陵城等地采集",
+      "ja": "武陵城などで採集",
+      "ko": "무릉성 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_crylplant_seed_2_2",
+   "uses": {
+    "skill": {
+     "10": 15,
+     "11": 15,
+     "12": 15
+    }
+   }
+  },
+  "item_plant_crylplant_seed_2_2": {
+   "group": "rare",
+   "name": {
+    "en": "False Aggela Tuber",
+    "zh-TW": "岩天使葉根莖",
+    "zh-CN": "岩天使叶根茎",
+    "ja": "岩アンゲロス葉の茎",
+    "ko": "바위아겔로스 잎 줄기"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_crylplant_2_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_spcstone_2_2": {
+   "group": "rare",
+   "name": {
+    "en": "Wulingstone",
+    "zh-TW": "武陵石",
+    "zh-CN": "武陵石",
+    "ja": "武陵石",
+    "ko": "무릉석"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_spcstone_2_2",
+     "name": {
+      "en": "Rare Mining Sites",
+      "zh-TW": "稀有礦物區採集",
+      "zh-CN": "稀有矿物区采集",
+      "ja": "希少鉱物エリアの採集",
+      "ko": "희귀 광물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_spcstone_2_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv002",
+     "name": {
+      "en": "Wuling City",
+      "zh-TW": "武陵城等地採集",
+      "zh-CN": "武陵城等地采集",
+      "ja": "武陵城などで採集",
+      "ko": "무릉성 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_spcstone_seed_2_2",
+   "uses": {
+    "tuning": {
+     "4": 36
+    }
+   }
+  },
+  "item_plant_spcstone_seed_2_2": {
+   "group": "rare",
+   "name": {
+    "en": "Wulingstone Seed",
+    "zh-TW": "武陵石子簇",
+    "zh-CN": "武陵石子簇",
+    "ja": "純武陵石塊",
+    "ko": "무릉석 덩이"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_spcstone_2_2",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_mushroom_2_3": {
+   "group": "rare",
+   "name": {
+    "en": "Talos Cap",
+    "zh-TW": "塔羅斯菌",
+    "zh-CN": "塔罗斯菌",
+    "ja": "タロス茸",
+    "ko": "탈로스 버섯"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_mushroom_2_3",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_mushroom_2_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv007",
+     "name": {
+      "en": "Yinglung Pass",
+      "zh-TW": "應龍關等地採集",
+      "zh-CN": "应龙关等地采集",
+      "ja": "応龍関などで採集",
+      "ko": "응룡 관문 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_mushroom_seed_2_3",
+   "uses": {
+    "promotion": {
+     "4": 5
+    }
+   }
+  },
+  "item_plant_mushroom_seed_2_3": {
+   "group": "rare",
+   "name": {
+    "en": "Talos Cap Mycelia",
+    "zh-TW": "塔羅斯菌塊",
+    "zh-CN": "塔罗斯菌块",
+    "ja": "タロス菌床",
+    "ko": "탈로스 버섯 조각"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_mushroom_2_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_crylplant_2_3": {
+   "group": "rare",
+   "name": {
+    "en": "Crimson Spearleaf",
+    "zh-TW": "紅矛葉",
+    "zh-CN": "红矛叶",
+    "ja": "赤槍葉",
+    "ko": "붉은 창 잎"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_crylplant_2_3",
+     "name": {
+      "en": "Rare Gathering Sites",
+      "zh-TW": "稀有採集物區採集",
+      "zh-CN": "稀有采集物区采集",
+      "ja": "希少採集物エリアの採集",
+      "ko": "희귀 채집물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_crylplant_2_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv008",
+     "name": {
+      "en": "North Wuling Exclusion Zone",
+      "zh-TW": "北部禁區等地採集",
+      "zh-CN": "北部禁区等地采集",
+      "ja": "武陵北部封鎖区域などで採集",
+      "ko": "북쪽 금지 구역 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_crylplant_seed_2_3",
+   "uses": {
+    "skill": {
+     "10": 3,
+     "11": 3,
+     "12": 3
+    }
+   }
+  },
+  "item_plant_crylplant_seed_2_3": {
+   "group": "rare",
+   "name": {
+    "en": "Crimson Spearleaf Tuber",
+    "zh-TW": "紅矛葉根莖",
+    "zh-CN": "红矛叶根茎",
+    "ja": "赤槍葉の茎",
+    "ko": "붉은 창 잎 줄기"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_crylplant_2_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  },
+  "item_plant_spcstone_2_3": {
+   "group": "rare",
+   "name": {
+    "en": "Protocolith",
+    "zh-TW": "協議紋石",
+    "zh-CN": "协议纹石",
+    "ja": "協約紋石",
+    "ko": "프로토콜 문양석"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_gather_spcstone_2_3",
+     "name": {
+      "en": "Rare Mining Sites",
+      "zh-TW": "稀有礦物區採集",
+      "zh-CN": "稀有矿物区采集",
+      "ja": "希少鉱物エリアの採集",
+      "ko": "희귀 광물 구역에서 채집 가능"
+     }
+    },
+    {
+     "way": "item_obtain_spaceship_plant_spcstone_2_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber",
+      "zh-TW": "帝江號-培養艙生產",
+      "zh-CN": "帝江号-培养舱生产",
+      "ja": "帝江号 - 培養室で生産",
+      "ko": "제강호 - 재배실 생산"
+     }
+    },
+    {
+     "way": "item_obtain_gather_map02_lv008",
+     "name": {
+      "en": "North Wuling Exclusion Zone",
+      "zh-TW": "北部禁區等地採集",
+      "zh-CN": "北部禁区等地采集",
+      "ja": "武陵北部封鎖区域などで採集",
+      "ko": "북쪽 금지 구역 등의 지역에서 채집 가능"
+     }
+    }
+   ],
+   "seed": "item_plant_spcstone_seed_2_3",
+   "uses": {
+    "tuning": {
+     "4": 8
+    }
+   }
+  },
+  "item_plant_spcstone_seed_2_3": {
+   "group": "rare",
+   "name": {
+    "en": "Protocolith Seed",
+    "zh-TW": "協議紋石子簇",
+    "zh-CN": "协议纹石子簇",
+    "ja": "協約紋石塊",
+    "ko": "프로토콜 문양석 덩이"
+   },
+   "rarity": 5,
+   "obtain": [
+    {
+     "way": "item_obtain_spaceship_plant_seed_spcstone_2_3",
+     "name": {
+      "en": "Dijiang Production: Growth Chamber (seed extraction)",
+      "zh-TW": "帝江號-培養艙提取基核",
+      "zh-CN": "帝江号-培养舱提取基核",
+      "ja": "帝江号 - 培養室で基核を抽出",
+      "ko": "제강호 - 재배실 재배 코어 추출"
+     }
+    }
+   ]
+  }
+ },
+ "operators": [
+  {
+   "slug": "akekuri",
+   "rarity": 4,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     421
+    ],
+    [
+     "item_char_skill_level_7_12",
+     570
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939600
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "alesh",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "antal",
+   "rarity": 4,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "arcane",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_3",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     421
+    ],
+    [
+     "item_char_skill_level_7_12",
+     570
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     136
+    ],
+    [
+     "item_gold",
+     939600
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_3",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "arclight",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "ardelia",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     567
+    ],
+    [
+     "item_char_skill_level_7_12",
+     534
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_gold",
+     953600
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "argent-flow",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_6",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_3",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_char_skill_specialize_6",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_3",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "avywenna",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "camille",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "catcher",
+   "rarity": 4,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "chen-qianyu",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "da-pan",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "ember",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "endministrator",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     443
+    ],
+    [
+     "item_char_skill_level_7_12",
+     530
+    ],
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_gold",
+     906800
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "estella",
+   "rarity": 4,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "fluorite",
+   "rarity": 4,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "gilberta",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "kay",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_6",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     421
+    ],
+    [
+     "item_char_skill_level_7_12",
+     570
+    ],
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_char_skill_specialize_6",
+     116
+    ],
+    [
+     "item_gold",
+     939600
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "laevatain",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     421
+    ],
+    [
+     "item_char_skill_level_7_12",
+     570
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939600
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "last-rite",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "lifeng",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "liino",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "mi-fu",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "perlica",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     421
+    ],
+    [
+     "item_char_skill_level_7_12",
+     570
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_gold",
+     939600
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "pogranichnik",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "purrchena",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "rossi",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "si",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_6",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_6",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "snowshine",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     20
+    ],
+    [
+     "item_char_skill_specialize_5",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "tangtang",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     20
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "typhoeus",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_3",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     421
+    ],
+    [
+     "item_char_skill_level_7_12",
+     570
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_gold",
+     939600
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_3",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_3",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "wulfgard",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "xaihi",
+   "rarity": 5,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_4",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     421
+    ],
+    [
+     "item_char_skill_level_7_12",
+     570
+    ],
+    [
+     "item_char_skill_specialize_2",
+     20
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_4",
+     116
+    ],
+    [
+     "item_gold",
+     939600
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "yvonne",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_2",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_1",
+     116
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_2",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_1",
+     8
+    ]
+   ]
+  },
+  {
+   "slug": "zhuang-fangyi",
+   "rarity": 6,
+   "promotion4": [
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ],
+   "mastery": [
+    [
+     "item_char_skill_specialize_3",
+     116,
+     [
+      "battle",
+      "ultimate"
+     ]
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116,
+     [
+      "basic",
+      "combo"
+     ]
+    ]
+   ],
+   "masteryPlant": [
+    "item_plant_crylplant_2_1",
+    84
+   ],
+   "total": [
+    [
+     "item_char_break_stage_1_2",
+     33
+    ],
+    [
+     "item_char_break_stage_3_4",
+     60
+    ],
+    [
+     "item_char_skill_crown",
+     24
+    ],
+    [
+     "item_char_skill_level_1_6",
+     461
+    ],
+    [
+     "item_char_skill_level_7_12",
+     562
+    ],
+    [
+     "item_char_skill_specialize_2",
+     116
+    ],
+    [
+     "item_char_skill_specialize_3",
+     116
+    ],
+    [
+     "item_char_skill_specialize_5",
+     20
+    ],
+    [
+     "item_gold",
+     939400
+    ],
+    [
+     "item_plant_crylplant_1_1",
+     12
+    ],
+    [
+     "item_plant_crylplant_1_2",
+     16
+    ],
+    [
+     "item_plant_crylplant_1_3",
+     16
+    ],
+    [
+     "item_plant_crylplant_2_1",
+     84
+    ],
+    [
+     "item_plant_mushroom_1_1",
+     3
+    ],
+    [
+     "item_plant_mushroom_1_2",
+     5
+    ],
+    [
+     "item_plant_mushroom_1_3",
+     5
+    ],
+    [
+     "item_plant_mushroom_2_2",
+     8
+    ]
+   ]
+  }
+ ],
+ "tuning": {
+  "shared": [
+   {
+    "items": [
+     [
+      "item_weapon_break_low",
+      5
+     ],
+     [
+      "item_plant_spcstone_1_1",
+      3
+     ]
+    ],
+    "gold": 2200,
+    "fromLevel": 20,
+    "stage": 1
+   },
+   {
+    "items": [
+     [
+      "item_weapon_break_low",
+      18
+     ],
+     [
+      "item_plant_spcstone_1_2",
+      5
+     ]
+    ],
+    "gold": 8500,
+    "fromLevel": 40,
+    "stage": 2
+   },
+   {
+    "items": [
+     [
+      "item_weapon_break_high",
+      20
+     ],
+     [
+      "item_plant_spcstone_1_3",
+      5
+     ]
+    ],
+    "gold": 25000,
+    "fromLevel": 60,
+    "stage": 3
+   }
+  ],
+  "fourth": [
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_2",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_2",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_funnel_0010",
+     "wpn_lance_0015",
+     "wpn_sword_0006",
+     "wpn_sword_0017",
+     "wpn_funnel_0012",
+     "wpn_sword_0005",
+     "wpn_lance_0008",
+     "wpn_sword_0003"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_3",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_2",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_funnel_0011",
+     "wpn_pistol_0010",
+     "wpn_sword_0013",
+     "wpn_claym_0015",
+     "wpn_lance_0006",
+     "wpn_pistol_0003"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_5",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_2",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_funnel_0008",
+     "wpn_funnel_0017",
+     "wpn_claym_0013",
+     "wpn_claym_0014",
+     "wpn_pistol_0012",
+     "wpn_claym_0009"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_4",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_1",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_funnel_0013",
+     "wpn_claym_0017",
+     "wpn_pistol_0011",
+     "wpn_sword_0014",
+     "wpn_claym_0012",
+     "wpn_lance_0013",
+     "wpn_claym_0003"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_2",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_1",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_funnel_0018",
+     "wpn_claym_0008",
+     "wpn_claym_0007",
+     "wpn_lance_0017",
+     "wpn_sword_0012",
+     "wpn_claym_0011",
+     "wpn_sword_0019",
+     "wpn_pistol_0002"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_1",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_1",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_funnel_0015",
+     "wpn_funnel_0009",
+     "wpn_funnel_0020",
+     "wpn_lance_0012",
+     "wpn_sword_0016",
+     "wpn_sword_0010",
+     "wpn_funnel_0014",
+     "wpn_lance_0004",
+     "wpn_sword_0020",
+     "wpn_lance_0003",
+     "wpn_lance_0009"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_4",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_2",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_funnel_0006",
+     "wpn_pistol_0009",
+     "wpn_lance_0016",
+     "wpn_lance_0011",
+     "wpn_funnel_0005",
+     "wpn_sword_0015",
+     "wpn_sword_0009",
+     "wpn_pistol_0001"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_5",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_3",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_funnel_0016"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_4",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_3",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_funnel_0019"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_5",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_1",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_claym_0004",
+     "wpn_lance_0007",
+     "wpn_sword_0024",
+     "wpn_sword_0022",
+     "wpn_funnel_0007",
+     "wpn_pistol_0004",
+     "wpn_funnel_0001",
+     "wpn_claym_0010"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_1",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_2",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_claym_0006",
+     "wpn_pistol_0005",
+     "wpn_sword_0021",
+     "wpn_sword_0011",
+     "wpn_pistol_0006",
+     "wpn_sword_0018",
+     "wpn_funnel_0003"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_6",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_2",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_claym_0018"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_6",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_3",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_claym_0019",
+     "wpn_lance_0018",
+     "wpn_sword_0025"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_3",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_1",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_claym_0016",
+     "wpn_pistol_0007",
+     "wpn_pistol_0008",
+     "wpn_lance_0010",
+     "wpn_funnel_0004",
+     "wpn_sword_0007",
+     "wpn_sword_0008",
+     "wpn_funnel_0002"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_1",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_3",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_lance_0014"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_3",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_3",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_sword_0026"
+    ]
+   },
+   {
+    "items": [
+     [
+      "item_char_skill_specialize_2",
+      16
+     ],
+     [
+      "item_plant_spcstone_2_3",
+      8
+     ],
+     [
+      "item_weapon_break_high",
+      30
+     ]
+    ],
+    "gold": 90000,
+    "weapons": [
+     "wpn_sword_0023"
+    ]
+   }
+  ]
+ },
+ "weaponCount": 86,
+ "gold": {
+  "en": "T-Creds",
+  "zh-TW": "折金票",
+  "zh-CN": "折金票",
+  "ja": "折金券",
+  "ko": "탈로시안 화폐"
+ },
+ "terms": {
+  "Progression Materials": {
+   "en": "Progression Materials",
+   "zh-TW": "培養材料",
+   "zh-CN": "培养素材",
+   "ja": "育成強化",
+   "ko": "육성 재료"
+  },
+  "Rare Materials": {
+   "en": "Rare Materials",
+   "zh-TW": "珍貴材料",
+   "zh-CN": "珍贵材料",
+   "ja": "貴重素材",
+   "ko": "희귀 재료"
+  },
+  "Basic Attack": {
+   "en": "Basic Attack",
+   "zh-TW": "普攻",
+   "zh-CN": "普攻",
+   "ja": "通常攻撃",
+   "ko": "일반 공격"
+  },
+  "Battle Skill": {
+   "en": "Battle Skill",
+   "zh-TW": "戰技",
+   "zh-CN": "战技",
+   "ja": "戦技",
+   "ko": "배틀 스킬"
+  },
+  "Combo Skill": {
+   "en": "Combo Skill",
+   "zh-TW": "連攜技",
+   "zh-CN": "连携技",
+   "ja": "連携技",
+   "ko": "연계 스킬"
+  },
+  "Ultimate": {
+   "en": "Ultimate",
+   "zh-TW": "終結技",
+   "zh-CN": "终结技",
+   "ja": "必殺技",
+   "ko": "궁극기"
+  },
+  "Essence Etching": {
+   "en": "Essence Etching",
+   "zh-TW": "基質蝕刻",
+   "zh-CN": "基质蚀刻",
+   "ja": "基質食刻",
+   "ko": "기질 식각"
+  },
+  "Growth Chamber": {
+   "en": "Growth Chamber",
+   "zh-TW": "培養艙",
+   "zh-CN": "培养舱",
+   "ja": "培養室",
+   "ko": "재배실"
+  },
+  "Mastery": {
+   "en": "Mastery",
+   "zh-TW": "專精",
+   "zh-CN": "专精",
+   "ja": "特化",
+   "ko": "마스터리"
+  },
+  "Promotion I": {
+   "en": "Promotion I",
+   "zh-TW": "精英化I",
+   "zh-CN": "精英化·一",
+   "ja": "昇進・Ⅰ",
+   "ko": "정예화 I"
+  },
+  "Promotion II": {
+   "en": "Promotion II",
+   "zh-TW": "精英化II",
+   "zh-CN": "精英化·二",
+   "ja": "昇進・Ⅱ",
+   "ko": "정예화 II"
+  },
+  "Promotion III": {
+   "en": "Promotion III",
+   "zh-TW": "精英化III",
+   "zh-CN": "精英化·三",
+   "ja": "昇進・Ⅲ",
+   "ko": "정예화 III"
+  },
+  "Promotion IV": {
+   "en": "Promotion IV",
+   "zh-TW": "精英化IV",
+   "zh-CN": "精英化·四",
+   "ja": "昇進・Ⅳ",
+   "ko": "정예화 IV"
+  },
+  "Tune": {
+   "en": "Tune",
+   "zh-TW": "突破",
+   "zh-CN": "突破",
+   "ja": "突破",
+   "ko": "돌파"
+  },
+  "Transmute": {
+   "en": "Transmute",
+   "zh-TW": "轉化",
+   "zh-CN": "转化",
+   "ja": "転換",
+   "ko": "전환"
+  },
+  "Severe Energy Alluvium": {
+   "en": "Severe Energy Alluvium",
+   "zh-TW": "重度能量淤積點",
+   "zh-CN": "重度能量淤积点",
+   "ja": "重度超域活性点",
+   "ko": "고위 에너지 응집점"
+  },
+  "Operator EXP": {
+   "en": "Operator EXP",
+   "zh-TW": "幹員經驗材料",
+   "zh-CN": "干员经验素材",
+   "ja": "経験値素材",
+   "ko": "오퍼레이터 경험치 재료"
+  },
+  "Weapon EXP": {
+   "en": "Weapon EXP",
+   "zh-TW": "武器經驗材料",
+   "zh-CN": "武器经验素材",
+   "ja": "武器強化素材",
+   "ko": "무기 경험치 재료"
+  },
+  "Seed": {
+   "en": "Seed",
+   "zh-TW": "採種",
+   "zh-CN": "采种",
+   "ja": "採種",
+   "ko": "씨앗 추출"
+  },
+  "Valley IV": {
+   "en": "Valley IV",
+   "zh-TW": "四號谷地",
+   "zh-CN": "四号谷地",
+   "ja": "四号谷地",
+   "ko": "4번 협곡"
+  },
+  "Wuling": {
+   "en": "Wuling",
+   "zh-TW": "武陵",
+   "zh-CN": "武陵",
+   "ja": "武陵",
+   "ko": "무릉"
+  }
+ },
+ "seedType": {
+  "en": "Seed",
+  "zh-TW": "培養基核",
+  "zh-CN": "培养基核",
+  "ja": "基核培養素材",
+  "ko": "재배 코어 육성"
+ }
+}

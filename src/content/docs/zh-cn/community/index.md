@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《明日方舟：终末地》玩家攻略：Bilibili、NGA 上 50 份攻略对 33 名干员与 2 个主题的建议。"
+description: "《明日方舟：终末地》玩家攻略：Bilibili、NGA 上 54 份攻略对 33 名干员与 3 个主题的建议。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版，国服；让你爱上学习、叫我棉被、终末协约攻略组、bluemushoom、流曳、帝江攻略组、春风满马、大毛猴猴的 50 份攻略（Bilibili、NGA，2026-01-20 至 2026-11-28 发布，2026-11-29、2026-11-30、2026-12-01、2026-12-04、2026-12-05 读取）"
-lastVerified: 2026-12-05
+appliesTo: "1.0 版、1.1 版、1.2 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版，国服；让你爱上学习、叫我棉被、终末协约攻略组、bluemushoom、流曳、帝江攻略组、春风满马、大毛猴猴、YZ-月咒的 54 份攻略（Bilibili、NGA，2026-01-20 至 2026-12-09 发布，2026-11-29、2026-11-30、2026-12-01、2026-12-04、2026-12-05、2026-12-10 读取）"
+lastVerified: 2026-12-10
 caveat: "每项建议都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。"
 sources:
   - title: "诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评（Bilibili，让你爱上学习，2026-07-16）"
@@ -138,6 +138,16 @@ sources:
     url: https://www.youtube.com/watch?v=uflwb0IkPq4
   - title: "【终末地】武陵滑索+拉矿+基建 1期视频全解决！滑索毕业作业+基建蓝图 一条龙全图收菜！（Bilibili，叫我棉被、终末协约攻略组，2026-02-06）"
     url: https://www.bilibili.com/video/BV1eBFkz4EJ5/
+  - title: "【终末地】暴君武装影拓丰碑原理攻略，如何用魂游思维解决问题（Bilibili，大毛猴猴，2026-12-02）"
+    url: https://www.bilibili.com/video/BV1uv1CzMEp8/
+  - title: "影拓丰碑暴君武装满级镀层攻略：三位一体（Bilibili，让你爱上学习，2026-12-03）"
+    url: https://www.bilibili.com/video/BV1tLkyzFEqR/
+  - title: "影拓丰碑暴君武装满级镀层攻略：三位一体（YouTube，让你爱上学习，2026-12-04）"
+    url: https://www.youtube.com/watch?v=97dIiWvtoQ4
+  - title: "【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说（Bilibili，大毛猴猴，2026-12-03）"
+    url: https://www.bilibili.com/video/BV1QTkyzeEN3/
+  - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略（Bilibili，YZ-月咒，2026-12-09）"
+    url: https://www.bilibili.com/video/BV19VCezCEDc/
 ---
 
 ## 干员
@@ -180,6 +190,7 @@ sources:
 
 - [新手攻略](/zh-cn/community/beginner/)
 - [集成工业攻略](/zh-cn/community/aic/)
+- [Boss 战攻略](/zh-cn/community/bosses/)
 
 ## 来源
 
@@ -235,3 +246,7 @@ sources:
 | 叫我棉被、终末协约攻略组 | [【终末地】0基础入坑攻略！第一期：全面了解终末地 卡池氪金+战斗系统+养成系统](https://www.bilibili.com/video/BV1WbkjBdEdB/)（[YouTube](https://www.youtube.com/watch?v=0vLYtvmjL5E)） | 2026-01-20 | 国服 | 1.0 版 | [新手攻略](/zh-cn/community/beginner/) |
 | 叫我棉被、终末协约攻略组 | [【终末地】0基础入坑攻略！第二期：基建系统+蓝图作业](https://www.bilibili.com/video/BV1odzLBqEvE/)（[YouTube](https://www.youtube.com/watch?v=uflwb0IkPq4)） | 2026-01-21 | 国服 | 1.0 版 | [集成工业攻略](/zh-cn/community/aic/) |
 | 叫我棉被、终末协约攻略组 | [【终末地】武陵滑索+拉矿+基建 1期视频全解决！滑索毕业作业+基建蓝图 一条龙全图收菜！](https://www.bilibili.com/video/BV1eBFkz4EJ5/) | 2026-02-06 | 国服 | 1.0 版 | [集成工业攻略](/zh-cn/community/aic/) |
+| 大毛猴猴 | [【终末地】暴君武装影拓丰碑原理攻略，如何用魂游思维解决问题](https://www.bilibili.com/video/BV1uv1CzMEp8/) | 2026-12-02 | 国服 | 1.7 版 | [Boss 战攻略](/zh-cn/community/bosses/) |
+| 让你爱上学习 | [影拓丰碑暴君武装满级镀层攻略：三位一体](https://www.bilibili.com/video/BV1tLkyzFEqR/)（[YouTube](https://www.youtube.com/watch?v=97dIiWvtoQ4)） | 2026-12-03 | 国服 | 1.7 版 | [Boss 战攻略](/zh-cn/community/bosses/) |
+| 大毛猴猴 | [【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说](https://www.bilibili.com/video/BV1QTkyzeEN3/) | 2026-12-03 | 国服 | 1.7 版 | [Boss 战攻略](/zh-cn/community/bosses/) |
+| YZ-月咒 | [【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略](https://www.bilibili.com/video/BV19VCezCEDc/) | 2026-12-09 | 国服 | 1.7 版 | [Boss 战攻略](/zh-cn/community/bosses/) |

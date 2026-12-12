@@ -1,0 +1,534 @@
+{
+ "id": "e2m5d5",
+ "name": {
+  "en": "Down the Hill",
+  "zh-TW": "山道下行",
+  "zh-CN": "山道下行",
+  "ja": "山道下行",
+  "ko": "산길을 따라"
+ },
+ "description": {
+  "en": "Tata has regained its vigor. You decide to head to the Origin Lodespring.",
+  "zh-TW": "塔塔已經恢復了狀態，管理員一行人決定前往礦脈源區。",
+  "zh-CN": "塔塔已经恢复了状态，管理员一行决定前往矿脉源区。",
+  "ja": "タタは元気を取り戻した。鉱山エリアに向かおう。",
+  "ko": "타타가 이미 회복됐으니 관리자 일행은 광맥 구역으로 향하기로 한다."
+ },
+ "parts": [
+  "e2m5d5"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e2m5",
+  "name": {
+   "en": "Mystery in the Building",
+   "zh-TW": "詭樓尋蹤",
+   "zh-CN": "诡楼寻踪",
+   "ja": "奇楼捜索",
+   "ko": "수상한 건물 탐색"
+  }
+ },
+ "next": {
+  "id": "e2m6",
+  "name": {
+   "en": "Shattered Veins",
+   "zh-TW": "礦脈斷章",
+   "zh-CN": "矿脉断章",
+   "ja": "鉱山断章",
+   "ko": "잊힌 광맥의 이야기"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m5d5_q#1",
+    "e2m5d5_q#2",
+    "e2m5d5_q#3",
+    "e2m5d5_q#4",
+    "e2m5d5_q#5",
+    "e2m5d5_q#11"
+   ],
+   "objectives": [
+    {
+     "en": "Proceed down the mountain trail",
+     "zh-TW": "沿著山道下行",
+     "zh-CN": "沿着山道下行",
+     "ja": "山道に沿って下る",
+     "ko": "산길을 따라 내려가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m5d5_2",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m5d5_2_004",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Supervisor Perlica, what's the situation at your place?",
+          "zh-TW": "佩麗卡監督，你們情況如何？",
+          "zh-CN": "佩丽卡监督，你们情况如何？",
+          "ja": "ペリカ監察官、状況はいかがでしょうか？",
+          "ko": "펠리카 감독관님, 상황은 어떤가요?"
+         }
+        },
+        {
+         "key": "radio_e2m5d5_2_002",
+         "speaker": {
+          "en": "Perlica",
+          "zh-TW": "佩麗卡",
+          "zh-CN": "佩丽卡",
+          "ja": "ペリカ",
+          "ko": "펠리카"
+         },
+         "text": {
+          "en": "We've met Yvonne. She's safe. Tata ... I mean, the Prototype has been upgraded. We're taking it along the mountain path to reach the Origin Lodespring.",
+          "zh-TW": "我們見到伊馮了，她很安全。塔塔……我是說原型機，也完成了升級。我們正帶著它沿山道前往礦脈源區。",
+          "zh-CN": "我们见到伊冯了，她很安全。塔塔……我是说原型机，也完成了升级。我们正带着它沿山道前往矿脉源区。",
+          "ja": "イヴォンヌに会って、無事を確認したわ。タタ……試作モデルのアップグレードも完了した。今は、山道から鉱山エリアに向かっているところよ。",
+          "ko": "무사히 이본 씨랑 만났어요. 프로토타입도 업그레이드를 마쳤고요, 산길을 따라 광맥 구역으로 이동하는 중이에요."
+         }
+        },
+        {
+         "key": "radio_e2m5d5_2_003",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "The Origin Lodespring is severely affected by the Blight eruption. The Hub has yet to establish contact with that area. Please be careful out there.",
+          "zh-TW": "礦脈源區受侵蝕爆發影響嚴重，樞紐區到現在仍未能與那邊取得聯絡。你們務必小心。",
+          "zh-CN": "矿脉源区受侵蚀爆发影响严重，枢纽区到现在仍未能与那边取得联络。你们务必小心。",
+          "ja": "鉱山エリアは侵蝕による影響が大きく、未だに連絡が取れていない状況です。くれぐれも注意してください。",
+          "ko": "그쪽이랑은 침식의 영향 때문에 아직도 연락이 안 되고 있어요. 조심하세요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m5d5_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Complete Operational Manual missions and earn Operational EXP and rewards",
+     "zh-TW": "完成行動手冊，獲得大量行動資歷與獎勵",
+     "zh-CN": "完成行动手册，获取大量行动资历与奖励",
+     "ja": "案内所で行動遍歴や報酬を獲得する",
+     "ko": "작전 매뉴얼을 완료하고 작전 경력을 올리고 보상을 획득하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5d5_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Reach Authority Level 25",
+     "zh-TW": "將權限等階提升至25級",
+     "zh-CN": "将权限等阶提升至25级",
+     "ja": "行動レベルを25までアップする",
+     "ko": "권한 등급을 25레벨까지 올리기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5d5_q#13"
+   ],
+   "objectives": [
+    {
+     "en": "Once you are fully prepared, talk to Perlica",
+     "zh-TW": "準備充足後與佩麗卡交談",
+     "zh-CN": "准备充足后与佩丽卡交谈",
+     "ja": "準備ができたらペリカと話す",
+     "ko": "준비를 끝낸 다음 펠리카와 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m5d5_q#6"
+   ],
+   "objectives": [
+    {
+     "en": "Proceed down the mountain trail",
+     "zh-TW": "沿著山道下行",
+     "zh-CN": "沿着山道下行",
+     "ja": "山道に沿って下る",
+     "ko": "산길을 따라 내려가기"
+    }
+   ],
+   "dialogues": [
+    {
+     "evidence": [
+      "action map"
+     ],
+     "items": [
+      {
+       "id": "radio_e2m5d5_5",
+       "kind": "radio",
+       "lines": [
+        {
+         "key": "radio_e2m5d5_5_001",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Supervisor Perlica, this is the final stretch of the mountain path...",
+          "zh-TW": "佩麗卡監督，這裡是最後一段山道了。",
+          "zh-CN": "佩丽卡监督，这里是最后一段山道了。",
+          "ja": "ペリカ監察官。もうすぐで山道を抜けられます。",
+          "ko": "펠리카 감독관님, 여기가 마지막 산길 구간이에요."
+         }
+        },
+        {
+         "key": "radio_e2m5d5_5_002",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "Pass through this place and you'll reach the family apartments of the UWST crew.",
+          "zh-TW": "穿過這裡，就是工團家屬生活的區域了。",
+          "zh-CN": "穿过这里，就是工团家属生活的区域了。",
+          "ja": "その先は、工業団の家族が暮らす居住地になっています。",
+          "ko": "여기를 지나면 공단 사람들이 생활하는 구역으로 갈 수 있어요."
+         }
+        },
+        {
+         "key": "radio_e2m5d5_5_003",
+         "speaker": {
+          "en": "Qin Jiangchi",
+          "zh-TW": "秦茳尺",
+          "zh-CN": "秦茳尺",
+          "ja": "シン・ジャンチー",
+          "ko": "진강척"
+         },
+         "text": {
+          "en": "We don't know what's happening in that place. Let's hope everyone's alright.",
+          "zh-TW": "那裡的情況尚不明朗，希望他們一切平安。",
+          "zh-CN": "那里的情况尚不明朗，希望他们一切平安。",
+          "ja": "今の状況はわかりませんが……皆、無事であることを祈ります。",
+          "ko": "그쪽 상황이 어떤지 아직 확인된 게 없어요, 다들 무사하셨으면 좋겠네요."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "quests": [
+    "e2m5d5_q#7",
+    "e2m5d5_q#8"
+   ],
+   "objectives": [
+    {
+     "en": "Go to the Origin Lodespring",
+     "zh-TW": "前往礦脈源區",
+     "zh-CN": "前往矿脉源区",
+     "ja": "鉱山エリアに向かう",
+     "ko": "광맥 구역으로 이동하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m5d5_1",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m5d5_1_006",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Origin Lodespring lies before us... It's quite close to the Æther Test Site, but this also means it might be severely affected by the Blight.",
+        "zh-TW": "前面就是礦脈源區了……它距離超域實驗場很近，受侵蝕影響可能會更嚴重。",
+        "zh-CN": "前面就是矿脉源区了……它距离超域试验场很近，受侵蚀影响可能会更严重。",
+        "ja": "前方が鉱山エリアです。超域実験場からそう遠くはありませんから……侵蝕の影響も大きいはずです。",
+        "ko": "저 앞이 바로 광맥 구역이야... 초자연 실험장이랑 가까워서 침식의 영향을 더 심하게 받았겠지."
+       }
+      },
+      {
+       "key": "dlg_e2m5d5_1_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "I keep seeing breaker vandalism and signs along the way...",
+        "zh-TW": "這一路到處都是裂地者的痕跡……",
+        "zh-CN": "这一路到处都是裂地者的痕迹……",
+        "ja": "途中、ランドブレーカーが通った跡、いっぱい残ってたね……",
+        "ko": "여기저기 다 랜드브레이커의 흔적이야..."
+       }
+      },
+      {
+       "key": "dlg_e2m5d5_1_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Endmin, a tough battle may lie ahead. We'd best be ready.",
+        "zh-TW": "恐怕前面也會有一場惡戰。管理員，我們最好先做足準備。",
+        "zh-CN": "恐怕前面也会有一场恶战。管理员，我们最好先做足准备。",
+        "ja": "厳しい戦いが続くかもしれません。管理人、十分に準備を整えてから向かいましょう。",
+        "ko": "전투를 피할 수는 없겠어. 관리자, 우선 준비를 단단히 하자."
+       }
+      },
+      {
+       "key": "dlg_e2m5d5_1_004",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Yeah. Tata just got a little better. We could really use a break.",
+        "zh-TW": "塔塔的狀態也才剛恢復，我們需要休息一下。",
+        "zh-CN": "塔塔的状态也才刚恢复，我们需要休整一下。",
+        "ja": "タタも良くなったばっかりだし……ちょっと休憩していこうよ。",
+        "ko": "타타도 이제 좀 회복된 상황이니까, 우리도 잠깐 쉬는 게 어때?"
+       }
+      },
+      {
+       "key": "dlg_e2m5d5_1_005",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Tired emote*",
+        "zh-TW": "（疲憊的表情）",
+        "zh-CN": "（疲惫的表情）",
+        "ja": "（疲れている顔）",
+        "ko": "(지친 표정)"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m5d5_1_1_001",
+         "text": {
+          "en": "Understood.",
+          "zh-TW": "我明白了。",
+          "zh-CN": "我明白了。",
+          "ja": "わかった。",
+          "ko": "알겠어."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m5d5_1_1_002",
+         "text": {
+          "en": "So, let's take a break.",
+          "zh-TW": "先休息一下吧。",
+          "zh-CN": "先休整下吧。",
+          "ja": "ここで少し休もう。",
+          "ko": "우선 휴식하자."
+         },
+         "lines": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5d5_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5d5_1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This is the Mountain Path that Director Qin mentioned.",
+        "zh-TW": "這裡就是秦工程師提過的山道。",
+        "zh-CN": "这里就是秦工程师提过的山道。",
+        "ja": "ここがシン主任が言っていた山道ね。",
+        "ko": "여기가 진 선생님이 말씀하신 산길 같아."
+       }
+      },
+      {
+       "key": "radio_e2m5d5_1_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Look, there's the Power Plateau. That rift is terrifying...",
+        "zh-TW": "看，供能高地離我們更近了……裂隙的壓迫感也好強。",
+        "zh-CN": "看，供能高地离我们更近了……裂隙的压迫感也好强。",
+        "ja": "エネルギー高地、もうすぐだ……裂け目の圧も、なんか……すごいね。",
+        "ko": "저기 봐, 에너지 공급 고지랑 더 가까워졌어... 균열이 주는 압박감도 더 커진 것 같고..."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m5d5_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m5d5_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "WHOAAA!",
+        "zh-TW": "哇！",
+        "zh-CN": "哇啊！",
+        "ja": "うわっ！",
+        "ko": "으아!"
+       }
+      },
+      {
+       "key": "radio_e2m5d5_3_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "ENDMIN...?! Oh, thank goodness you're okay!",
+        "zh-TW": "管理員，你沒事吧……沒事就好！",
+        "zh-CN": "管理员，你没事吧……没事就好！",
+        "ja": "管理人、大丈夫ですか……無事でよかった……",
+        "ko": "관리자, 괜찮아? ...다행이다!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [
+  "dlg_e2m5d5_1d5",
+  "dlg_e2m5d5_1d7",
+  "dlg_e2m5d5_2"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e2m5d5.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e2m5d5"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}

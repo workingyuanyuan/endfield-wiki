@@ -1,5 +1,5 @@
 {
- "_about": "One record per piece of advice in a guide of records/community/sources.json: `source`, and `at` (the second of the video it rests on: the creator's speech or the text on screen), `floor` (of a forum post: the floor it rests on, 0 for the opening post, whose card for the operator it is) or `reply` (the id of the creator's comment under the video, or of the creator's reply in the forum thread); `part` (2 or more) where `at` counts within that part of a multi-part video. Sentences are the site's own, one per claim, in en, zh-tw, ja and ko (zh-cn: scripts/to-zh-cn.py on the pages), saying no more than the creator said; a reason that states a mechanic is the creator's reason. Names inside a sentence are placeholders resolved by pipeline/build_community.py: {op:X}, {weapon:X}, {gear:X}, {piece:X} (a single gear piece of records/gear-pieces.json) (X the creator's Simplified Chinese name of a record), {skill:<operator>:basic|battle|combo|ultimate}, {talent:<operator>:1|2}, {potential:<operator>:1-5}. Kinds: `pull` (whether and what to pull: `text`); `gain` (`item`: {potential: n}, {weapon: X} or {gear: X}; `value` the creator's figure or verdict with its kind and baseline as given; `cond` the creator's conditions, optional); `team` (`key` the creator's name for it, `label` that name in each language, `members` one list per slot, any one of those listed, the creator's own pick first; `note`); `rotation` (`team` its key; `steps` in order: `who` (null where the guide does not show who), `do` actions joined by > (普攻, 重击, 战技, 一段战技/二段战技/三段战技 for the moves of a battle skill that changes when cast, 连携技, 终结技), `note`; `variant`, `note`); `reason` and `tip` (`text`, `topic`: build for level and skills, gear for weapons and gear, teams, team:<key>, play, aic for the AIC's production, power and trade, routes for ziplines and mining routes); `build` (one operator's loadout as the guide shows it under a team: `team`, `operator`, `weapons` and `gear` sets, each a list of alternatives, `note`). Gear is named by set, or by piece where the guide names pieces.",
+ "_about": "One record per piece of advice in a guide of records/community/sources.json: `source`, and `at` (the second of the video it rests on: the creator's speech or the text on screen), `floor` (of a forum post: the floor it rests on, 0 for the opening post, whose card for the operator it is) or `reply` (the id of the creator's comment under the video, or of the creator's reply in the forum thread); `part` (2 or more) where `at` counts within that part of a multi-part video. Sentences are the site's own, one per claim, in en, zh-tw, ja and ko (zh-cn: scripts/to-zh-cn.py on the pages), saying no more than the creator said; a reason that states a mechanic is the creator's reason. Names inside a sentence are placeholders resolved by pipeline/build_community.py: {op:X}, {weapon:X}, {gear:X}, {piece:X} (a single gear piece of records/gear-pieces.json) (X the creator's Simplified Chinese name of a record), {skill:<operator>:basic|battle|combo|ultimate}, {talent:<operator>:1|2}, {potential:<operator>:1-5}, {enemy:X} (an enemy of records/monument.json, or its name without the epithet), {stage:<id>} (an Umbral Monument stage of records/monument.json, named without its difficulty numeral). Kinds: `pull` (whether and what to pull: `text`); `gain` (`item`: {potential: n}, {weapon: X} or {gear: X}; `value` the creator's figure or verdict with its kind and baseline as given; `cond` the creator's conditions, optional); `team` (`key` the creator's name for it, `label` that name in each language, `members` one list per slot, any one of those listed, the creator's own pick first; `note`; `stage`, the Umbral Monument stage id a team is for, which puts it in that stage's part); `rotation` (`team` its key; `steps` in order: `who` (null where the guide does not show who), `do` actions joined by > (普攻, 重击, 战技, 一段战技/二段战技/三段战技 for the moves of a battle skill that changes when cast, 连携技, 终结技), `note`; `variant`, `note`); `reason` and `tip` (`text`, `topic`: build for level and skills, gear for weapons and gear, teams, team:<key>, play, aic for the AIC's production, power and trade, routes for ziplines and mining routes, stage:<id> for one Umbral Monument stage); `build` (one operator's loadout as the guide shows it under a team: `team`, `operator`, `weapons` and `gear` sets, each a list of alternatives, `note`). Gear is named by set, or by piece where the guide names pieces.",
  "claims": [
   {
    "source": "aishangxuexi-laevatain",
@@ -48156,6 +48156,2130 @@
     "en": "When {op:诀} opens her ultimate, make sure the enemy carries an Infliction, and keep an eye on {op:诀}'s combo cooldown at all times.",
     "ja": "{op:诀}が必殺技を撃つときは敵に付着が付いているようにし、{op:诀}の連携技のクールタイムを常に見ておく。",
     "ko": "{op:诀}이 궁극기를 쓸 때는 적에게 부착이 걸려 있게 하고, {op:诀}의 연계 스킬 쿨타임을 늘 살핀다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 72,
+   "text": {
+    "zh-tw": "這份攻略按最高難度 Ⅷ 製作，也適用於難度 Ⅵ。",
+    "en": "The guide is made for the highest difficulty, Ⅷ, and also serves difficulty Ⅵ.",
+    "ja": "この攻略は最高難易度Ⅷを基準に作られており、難易度Ⅵにもそのまま使える。",
+    "ko": "이 공략은 최고 난이도 Ⅷ 기준으로 만들어졌으며, 난이도 Ⅵ에도 쓸 수 있다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 103,
+   "text": {
+    "zh-tw": "{enemy:三位一体}的紅圈衝擊波（隕石落地與牠對地打樁產生的紅圈）無法閃避，必須跳起來或飛到空中躲開。",
+    "en": "{enemy:三位一体}'s red shockwave rings, from meteors landing and from its ground strikes, cannot be dodged: jump or fly into the air to avoid them.",
+    "ja": "{enemy:三位一体}の赤い衝撃波の輪（隕石の着弾や地面への打ち込みで生じるもの）は回避できないので、ジャンプするか空中に飛んでかわす。",
+    "ko": "{enemy:三位一体}의 붉은 충격파 고리(운석 착탄과 지면 타격으로 생기는 것)는 회피할 수 없으니, 점프하거나 공중으로 날아올라 피한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 107,
+   "text": {
+    "zh-tw": "紅圈傷害不高，但會打斷動作；高難度下紅圈非常多，會一直打斷連擊。",
+    "en": "The rings deal little damage but interrupt your actions; at high difficulty there are so many that they keep breaking your combos.",
+    "ja": "赤い輪のダメージは低いが、行動を中断させる。高難易度では輪が非常に多く、連撃を何度も止められる。",
+    "ko": "붉은 고리는 피해는 낮지만 동작을 끊는다. 고난이도에서는 고리가 매우 많아 연속 공격이 계속 끊긴다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 124,
+   "text": {
+    "zh-tw": "頻繁把{enemy:三位一体}打入失衡、一點點磨血的打法這次不太行，每個階段大約最多打一次失衡：牠每次進入失衡都會移除自身的法術附著與破防，並永久提高 10% 攻擊力。",
+    "en": "Staggering {enemy:三位一体} again and again to wear its HP down bit by bit no longer works; plan on about one Stagger per phase at most: each Stagger removes its Arts Infliction and Vulnerability and permanently raises its ATK by 10%.",
+    "ja": "{enemy:三位一体}を何度もブレイクさせて少しずつHPを削る戦い方は今回あまり通用せず、各段階でブレイクは多くて1回と考える：ブレイクのたびにアーツ付着とクラッシュが除去され、攻撃力が永続的に10%上がる。",
+    "ko": "{enemy:三位一体}를 자주 불균형에 빠뜨려 조금씩 체력을 깎는 방식은 이번에 잘 통하지 않으며, 단계마다 불균형은 많아야 한 번 정도로 본다. 불균형에 들어갈 때마다 아츠 부착과 방어 불능을 모두 제거하고 공격력이 영구적으로 10% 오른다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 132,
+   "text": {
+    "zh-tw": "資源不要留到失衡時才用，因為{enemy:三位一体}會清空自身的附著；要組一套能在失衡期間快速累積資源的陣容。",
+    "en": "Don't save resources for when it is Staggered, since {enemy:三位一体} clears the inflictions on itself; build a team that can build up resources quickly during the Stagger.",
+    "ja": "リソースをブレイク時まで溜めておかない。{enemy:三位一体}は自身の付着を消してしまうため、ブレイク中に素早くリソースを溜められる編成を組む。",
+    "ko": "자원을 불균형 때까지 쌓아 두지 않는다. {enemy:三位一体}가 자신에게 걸린 부착을 지우기 때문이며, 불균형 동안 자원을 빠르게 모을 수 있는 파티를 짠다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 140,
+   "text": {
+    "zh-tw": "在後兩個階段，失衡幾乎是唯一的輸出窗口。",
+    "en": "In the last two phases, Stagger is almost the only damage window.",
+    "ja": "後半の2段階では、ブレイクがほぼ唯一の火力を出せる時間である。",
+    "ko": "뒤의 두 단계에서는 불균형이 거의 유일한 딜 타이밍이다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 162,
+   "text": {
+    "zh-tw": "{enemy:三位一体}變成 100 級，每個階段結束重組時最大生命值與失衡值上限各提升 30%，最後一階段達 160%；帶的輸出或輔助不夠強，可能 10 分鐘內打不死。",
+    "en": "{enemy:三位一体} is now level 100, and each time it re-forms at the end of a phase its Max HP and Max Stagger rise by 30%, to 160% in the last phase; with damage dealers or supporters that are not strong enough you may fail to defeat it within 10 minutes.",
+    "ja": "{enemy:三位一体}はレベル100になり、各段階の終わりに再構成するたびに最大HPとブレイク値の上限がそれぞれ30%上がり、最後の段階では160%になる。アタッカーやサポーターが十分に強くないと、10分以内に倒しきれないことがある。",
+    "ko": "{enemy:三位一体}는 100레벨이 되었고, 단계가 끝나 재구성될 때마다 최대 생명력과 불균형치 최대치가 각각 30% 올라 마지막 단계에서는 160%가 된다. 딜러나 서포터가 충분히 강하지 않으면 10분 안에 쓰러뜨리지 못할 수 있다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 186,
+   "text": {
+    "zh-tw": "第二形態的小怪必須速殺：牠們活著時{enemy:三位一体}無敵，還會連續施放第二階段技能的完全體。",
+    "en": "Kill the second form's minions fast: while they live, {enemy:三位一体} is invulnerable and chains the full versions of its second-phase skills.",
+    "ja": "第2形態の雑魚は素早く倒す：生きている間、{enemy:三位一体}は無敵で、第2段階スキルの完全版を連発する。",
+    "ko": "두 번째 형태의 잡몹은 빨리 처치한다. 살아 있는 동안 {enemy:三位一体}는 무적이며 두 번째 단계 스킬의 완전판을 연달아 쓴다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 211,
+   "text": {
+    "zh-tw": "需要一名能高效清雜的輸出迅速處理第二形態的小怪，最好不要拖到第三波召喚。",
+    "en": "Bring a damage dealer that clears groups efficiently to deal with the second form's minions quickly, preferably before the third summoning wave.",
+    "ja": "雑魚を効率よく処理できるアタッカーで第2形態の雑魚を素早く片付け、できれば3回目の召喚までに終わらせる。",
+    "ko": "잡몹을 효율적으로 정리하는 딜러로 두 번째 형태의 잡몹을 빠르게 처리하고, 되도록 세 번째 소환 전에 끝낸다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 236,
+   "text": {
+    "zh-tw": "第三階段的{enemy:三位一体}攻擊力加成 50%，追蹤射擊的彈幕更多、傷害更高：全程保持主控幹員奔跑，不能被命中。",
+    "en": "In its third phase {enemy:三位一体} has 50% more ATK, and its tracking shots come in far denser barrages that hit harder: keep the controlled operator running the whole time and do not get hit.",
+    "ja": "第3段階の{enemy:三位一体}は攻撃力が50%上がり、追尾射撃の弾幕が大幅に増えて威力も上がる：操作中のオペレーターを常に走らせ、被弾しないこと。",
+    "ko": "세 번째 단계의 {enemy:三位一体}는 공격력이 50% 올라가고, 추적 사격의 탄막이 크게 늘고 피해도 커진다. 메인 컨트롤 오퍼레이터를 내내 달리게 해서 맞지 않아야 한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 270,
+   "text": {
+    "zh-tw": "第三階段改版後的雷射與滾球技能本身不難躲，危險在於牠隱身時貼身施放，幾乎來不及反應。",
+    "en": "Its reworked third-phase laser and rolling-ball skills are not hard to dodge in themselves; the danger is when it casts them at close range while invisible, leaving almost no time to react.",
+    "ja": "第3段階で変わったレーザーと転がる球のスキル自体は避けやすいが、危ないのは透明化中に至近距離で撃たれる場合で、ほぼ反応できない。",
+    "ko": "세 번째 단계에서 바뀐 레이저와 굴러오는 구체 스킬은 그 자체로는 피하기 어렵지 않지만, 투명 상태에서 가까이서 쓰면 거의 반응할 수 없어 위험하다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 275,
+   "text": {
+    "zh-tw": "帶{op:余烬}、{op:昼雪}或{op:噗切娜}可以勉強扛下這一下；沒帶重裝，攜帶{op:小刻}、{op:梨诺}等治療可以避免血條一波清零。",
+    "en": "With {op:余烬}, {op:昼雪} or {op:噗切娜} you can just about take that hit; without a Defender, healers such as {op:小刻} and {op:梨诺} can keep your HP from being wiped in one go.",
+    "ja": "{op:余烬}、{op:昼雪}、{op:噗切娜}がいればなんとか耐えられる。重装がいなければ、{op:小刻}や{op:梨诺}などの回復役でHPが一気に尽きるのを防げる。",
+    "ko": "{op:余烬}, {op:昼雪}, {op:噗切娜}를 데려가면 그럭저럭 버틸 수 있다. 디펜더가 없다면 {op:小刻}, {op:梨诺} 같은 치유 담당으로 체력이 한 번에 바닥나는 것을 막을 수 있다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 284,
+   "text": {
+    "zh-tw": "看見{enemy:三位一体}要開始放這兩個技能時就不要貪輸出，拉遠距離，保證有足夠空間躲避。",
+    "en": "When you see {enemy:三位一体} start either of these two skills, stop chasing damage and pull away to leave yourself room to dodge.",
+    "ja": "{enemy:三位一体}がこの2つのスキルを使い始めたら、火力を欲張らずに距離を取り、回避する余裕を確保する。",
+    "ko": "{enemy:三位一体}가 이 두 스킬을 쓰기 시작하면 딜 욕심을 버리고 거리를 벌려 피할 공간을 확보한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 409,
+   "text": {
+    "zh-tw": "難度 Ⅶ 以上，{enemy:三位一体}投下 3 顆隕石後施放終極技能：觀察牠搓黑洞的過程，黑洞起初會保持很小好幾秒，開始以肉眼可見的速度變大時就快爆炸了，這時用便捷工具召喚源石樹苗。",
+    "en": "From difficulty Ⅶ, {enemy:三位一体} casts its ultimate after three meteors: watch it form the black hole, which stays small for several seconds; once it starts growing visibly it is about to explode, and that is when to use Easy Tools for the Originium Sapling.",
+    "ja": "難易度Ⅶ以上では、{enemy:三位一体}は隕石を3発放った後に必殺技を使う：ブラックホールを作る様子を見る。ブラックホールは最初の数秒は小さいままで、目に見えて大きくなり始めたらすぐに爆発するので、そこで探索ツールを使って源石樹の苗木を出す。",
+    "ko": "난이도 Ⅶ 이상에서는 {enemy:三位一体}가 운석 3개를 떨어뜨린 뒤 궁극기를 쓴다. 블랙홀을 만드는 과정을 지켜본다. 블랙홀은 처음 몇 초간 작은 상태를 유지하다가, 눈에 띄게 커지기 시작하면 곧 폭발하니 그때 간편 도구로 작은 오리지늄 나무를 소환한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 391,
+   "text": {
+    "zh-tw": "源石樹苗的保護罩大約持續 5 秒，而終極技能的前搖超過 5 秒，太早用的話，傷害到來時就得不到保護。",
+    "en": "The Sapling's shield lasts about 5 s while the ultimate's windup is longer than 5 s, so used too early it no longer protects you when the damage lands.",
+    "ja": "源石樹の苗木の保護は約5秒しか続かず、必殺技の予備動作は5秒より長いので、早すぎるとダメージが来たときに守られない。",
+    "ko": "작은 오리지늄 나무의 보호막은 약 5초 지속되는데 궁극기의 선딜레이는 5초보다 길어서, 너무 일찍 쓰면 피해가 들어올 때 보호받지 못한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 416,
+   "text": {
+    "zh-tw": "終極技能的傷害無法閃避，堆生命值或庇護也幾乎扛不住（{enemy:三位一体}攻擊力的 100 倍），只能靠源石樹苗。",
+    "en": "The ultimate cannot be dodged and can hardly be tanked with HP or Shields (it deals 100 times {enemy:三位一体}'s ATK); rely on the Originium Sapling.",
+    "ja": "必殺技は回避できず、HPやシールドを積んでもまず耐えられない（{enemy:三位一体}の攻撃力の100倍）ので、源石樹の苗木に頼る。",
+    "ko": "궁극기는 회피할 수 없고 생명력이나 보호를 쌓아도 거의 버틸 수 없으니({enemy:三位一体} 공격력의 100배), 작은 오리지늄 나무에 의지한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 432,
+   "text": {
+    "zh-tw": "對電隊、火隊、冰隊這些平常打不出連招的配隊來說，終極技能實際上是一個額外的輸出窗口。",
+    "en": "For Electric, Heat and Cryo teams, which normally cannot land their combos, the ultimate is in effect an extra damage window.",
+    "ja": "電磁・灼熱・寒冷チームのように普段は連続攻撃をつなげられない編成にとって、この必殺技は実質的に追加の火力を出せる時間である。",
+    "ko": "평소 연속 공격을 넣지 못하는 전기·열기·냉기 파티에게 이 궁극기는 사실상 추가 딜 타이밍이다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 455,
+   "text": {
+    "zh-tw": "這個關卡難度不算很大，但很吃操作水準；不按全面的思路組陣容、硬要用某支特定隊伍也能打，只是對操作要求比較高。",
+    "en": "The stage is not very hard but does test your skill; you can force a particular team instead of building a well-rounded one, it just demands more skill.",
+    "ja": "このステージの難しさはそれほどではないが、操作の腕が問われる。総合的な考え方で編成せず、特定の編成で押し通しても勝てるが、操作の要求は高くなる。",
+    "ko": "이 스테이지는 그다지 어렵지 않지만 조작 실력을 많이 탄다. 균형 잡힌 파티를 짜지 않고 특정 파티로 밀어붙여도 깰 수는 있지만, 조작 요구가 높아진다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 473,
+   "text": {
+    "zh-tw": "{enemy:三位一体}的傷害來源特別多，很容易掉血或被打斷，所以陣容裡最好有一名治療或重裝兜底，能大大提高容錯。",
+    "en": "{enemy:三位一体} has a great many damage sources, so you easily lose HP or get interrupted; the team should have a healer or a Defender as a safety net, which greatly raises your margin for error.",
+    "ja": "{enemy:三位一体}はダメージ源が非常に多く、HPを削られたり中断されたりしやすいので、編成に回復役か重装を保険として入れておくと、ミスの許容範囲が大きく広がる。",
+    "ko": "{enemy:三位一体}는 피해원이 특히 많아 체력이 쉽게 깎이거나 동작이 끊기므로, 파티에 치유 담당이나 디펜더를 보험으로 넣는 것이 좋고 실수 여유가 크게 늘어난다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 480,
+   "text": {
+    "zh-tw": "治療推薦{op:艾尔黛拉}、{op:梨诺}、{op:小刻}這類，有能力最好上兩個，因為{op:艾尔黛拉}與{op:梨诺}還能增益輸出。",
+    "en": "For healing, bring the likes of {op:艾尔黛拉}, {op:梨诺} and {op:小刻}, ideally two of them, since {op:艾尔黛拉} and {op:梨诺} also buff damage.",
+    "ja": "回復役は{op:艾尔黛拉}、{op:梨诺}、{op:小刻}などがおすすめで、できれば2人入れる。{op:艾尔黛拉}と{op:梨诺}は火力の強化もできるからである。",
+    "ko": "치유 담당은 {op:艾尔黛拉}, {op:梨诺}, {op:小刻} 같은 오퍼레이터를 추천하며, 가능하면 두 명을 넣는다. {op:艾尔黛拉}와 {op:梨诺}는 딜 강화도 해 주기 때문이다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 490,
+   "text": {
+    "zh-tw": "這個 Boss 對輸出也有要求：無腦堆{op:余烬}、{op:昼雪}，會發現自己 10 分鐘打不死 Boss。",
+    "en": "The boss also demands damage: stack {op:余烬} and {op:昼雪} without thought and you will find you cannot defeat it in 10 minutes.",
+    "ja": "このボスは火力も求める：何も考えずに{op:余烬}や{op:昼雪}を積むと、10分以内に倒せなくなる。",
+    "ko": "이 보스는 딜도 요구한다. 생각 없이 {op:余烬}, {op:昼雪}를 쌓으면 10분 안에 보스를 쓰러뜨리지 못하게 된다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 494,
+   "text": {
+    "zh-tw": "帶重裝的前提是其他三人的輸出足夠，一般帶一名重裝就夠了。",
+    "en": "Bring a Defender only if the other three deal enough damage; one Defender is usually enough.",
+    "ja": "重装を入れるのは他の3人の火力が足りている場合に限り、普通は重装1人で十分である。",
+    "ko": "디펜더는 나머지 세 명의 딜이 충분할 때만 넣으며, 보통 디펜더 한 명이면 충분하다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 505,
+   "text": {
+    "zh-tw": "第二形態召喚的小怪是主要難點之一，隊伍裡最好有群體傷害與聚怪能力。",
+    "en": "The minions of its second form are one of the main difficulties, so the team should have AoE damage and a way to group enemies.",
+    "ja": "第2形態で召喚される雑魚は主な難所の1つなので、編成には範囲ダメージと敵をまとめる力があるとよい。",
+    "ko": "두 번째 형태에서 소환하는 잡몹이 주요 난관 중 하나이므로, 파티에 광역 피해와 적을 모으는 능력이 있는 것이 좋다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 507,
+   "text": {
+    "zh-tw": "這次純堆輸出很容易死在半路，純堆抗傷又很容易打不完，配隊要平衡輸出與生存。",
+    "en": "Pure damage tends to die halfway and pure tankiness tends to run out of time, so balance a team's damage and survival.",
+    "ja": "今回は火力だけを積むと途中で倒れやすく、耐久だけを積むと倒しきれないので、編成の火力と生存力のバランスを取る。",
+    "ko": "이번에는 딜만 쌓으면 중간에 쓰러지기 쉽고 버티기만 쌓으면 끝내지 못하기 쉬우니, 파티의 딜과 생존력의 균형을 맞춘다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 516,
+   "text": {
+    "zh-tw": "首推{op:提弗洛斯}配隊與{op:弭弗}物理隊。",
+    "en": "The first picks are the {op:提弗洛斯} team and the {op:弭弗} Physical team.",
+    "ja": "一押しは{op:提弗洛斯}編成と{op:弭弗}の物理チームである。",
+    "ko": "가장 추천하는 것은 {op:提弗洛斯} 파티와 {op:弭弗} 물리 파티다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 761,
+   "text": {
+    "zh-tw": "{op:莱万汀}火隊與{op:伊冯}冰隊都能通關，但應該是這次玩起來最折磨的兩個配隊。",
+    "en": "The {op:莱万汀} Heat team and the {op:伊冯} Cryo team can both clear it, but they are probably the two most punishing teams to play here.",
+    "ja": "{op:莱万汀}の灼熱チームと{op:伊冯}の寒冷チームはどちらもクリアできるが、今回最もつらい2つの編成だろう。",
+    "ko": "{op:莱万汀} 열기 파티와 {op:伊冯} 냉기 파티 모두 깰 수는 있지만, 이번에 가장 괴로운 두 파티일 것이다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "team",
+   "at": 516,
+   "key": "提弗洛斯配队",
+   "label": {
+    "zh-tw": "{op:提弗洛斯}配隊",
+    "en": "{op:提弗洛斯} team",
+    "ja": "{op:提弗洛斯}編成",
+    "ko": "{op:提弗洛斯} 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "诀",
+     "噗切娜"
+    ],
+    [
+     "梨诺",
+     "艾尔黛拉"
+    ]
+   ],
+   "stage": "indie_hard034",
+   "note": {
+    "zh-tw": "三號位：有自信就帶陣訣·意或陣訣·智的{op:诀}，求穩換成{op:噗切娜}；四號位{op:梨诺}或{op:艾尔黛拉}",
+    "en": "third slot: {op:诀} in Array Arcana: WILL or INT if you are confident, {op:噗切娜} to play safe; fourth slot {op:梨诺} or {op:艾尔黛拉}",
+    "ja": "3枠目は腕に自信があれば陣訣・意か陣訣・知の{op:诀}、安定重視なら{op:噗切娜}。4枠目は{op:梨诺}か{op:艾尔黛拉}",
+    "ko": "3번 자리는 자신 있으면 진결 · 의지나 진결 · 지혜의 {op:诀}, 안정 위주라면 {op:噗切娜}. 4번 자리는 {op:梨诺}나 {op:艾尔黛拉}"
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:提弗洛斯配队",
+   "at": 519,
+   "text": {
+    "zh-tw": "{op:提弗洛斯}對{enemy:三位一体}有對策性優勢：她浮空時能無視除了隕石以外{enemy:三位一体}的所有技能，雷射也好滾球也好，飛在天上都沒有壓力。",
+    "en": "{op:提弗洛斯} has a counter advantage against {enemy:三位一体}: while airborne she ignores all of its skills except the meteors, lasers and rolling balls alike.",
+    "ja": "{op:提弗洛斯}は{enemy:三位一体}に対して相性の良さがある：空中にいる間は隕石以外の{enemy:三位一体}のスキルをすべて無視でき、レーザーも転がる球も苦にならない。",
+    "ko": "{op:提弗洛斯}는 {enemy:三位一体}에게 상성상 우위가 있다. 공중에 떠 있는 동안 운석을 제외한 {enemy:三位一体}의 모든 스킬을 무시할 수 있어, 레이저든 굴러오는 구체든 부담이 없다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:提弗洛斯配队",
+   "at": 532,
+   "text": {
+    "zh-tw": "要注意{op:提弗洛斯}飛到天上也會飛出源石樹苗的保護罩，會被終極技能打死。",
+    "en": "Mind that flying also takes {op:提弗洛斯} out of the Originium Sapling's shield, and the ultimate will kill her there.",
+    "ja": "{op:提弗洛斯}が空に飛ぶと源石樹の苗木の保護範囲からも出てしまい、必殺技で倒されるので注意する。",
+    "ko": "{op:提弗洛斯}가 공중으로 날아오르면 작은 오리지늄 나무의 보호막 밖으로도 나가게 되어 궁극기에 쓰러지니 주의한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:提弗洛斯配队",
+   "at": 543,
+   "text": {
+    "zh-tw": "{op:提弗洛斯}的隊友首推{op:小刻}：就算不上{op:诀}，最好也要上{op:小刻}。",
+    "en": "{op:小刻} is the first teammate for {op:提弗洛斯}: even without {op:诀}, bring {op:小刻} if you can.",
+    "ja": "{op:提弗洛斯}の味方は{op:小刻}が一押しで、{op:诀}を入れなくても{op:小刻}はできれば入れる。",
+    "ko": "{op:提弗洛斯}의 팀원으로는 {op:小刻}를 가장 추천하며, {op:诀}를 넣지 않더라도 {op:小刻}는 되도록 넣는다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:提弗洛斯配队",
+   "at": 576,
+   "text": {
+    "zh-tw": "{op:提弗洛斯}理論上限很高，但對操作要求也高，遇到打斷很容易讓啟示跟不上；{op:小刻}能大幅提升她的韌性，整體操作要求降低很多。",
+    "en": "{op:提弗洛斯} has a very high ceiling but demands a lot of skill, and interruptions easily leave her Signs lagging; {op:小刻} greatly raises her resilience and lowers the overall skill demand a lot.",
+    "ja": "{op:提弗洛斯}は理論上の上限が高いが操作の要求も高く、中断されると啓示が追いつかなくなりやすい。{op:小刻}は彼女の粘り強さを大きく高め、全体の操作の要求をかなり下げる。",
+    "ko": "{op:提弗洛斯}는 이론상 상한이 매우 높지만 조작 요구도 높아, 동작이 끊기면 계시가 따라가지 못하기 쉽다. {op:小刻}는 그녀의 안정성을 크게 높여 전체 조작 요구를 많이 낮춘다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:提弗洛斯配队",
+   "at": 616,
+   "text": {
+    "zh-tw": "有自信就在三號位帶{op:诀}，兩種形態皆可：陣訣·意幫{op:提弗洛斯}斷連後更快補回啟示，陣訣·智讓她在第三階段倒下後隊伍仍能打下去。",
+    "en": "If confident, put {op:诀} in the third slot in either form: Array Arcana: WILL helps {op:提弗洛斯} rebuild Signs faster after a broken chain; INT keeps the team fighting if she falls in the third phase.",
+    "ja": "腕に自信があれば3枠目は{op:诀}で、形態はどちらでもよい：陣訣・意は途切れた後の{op:提弗洛斯}の啓示の立て直しを早め、陣訣・知は第3段階で彼女が倒れても戦闘を続けられる。",
+    "ko": "자신 있으면 3번 자리에 {op:诀}를 넣으며 형태는 어느 쪽이든 된다. 진결 · 의지는 흐름이 끊긴 뒤 {op:提弗洛斯}의 계시 회복을 빠르게 하고, 진결 · 지혜는 세 번째 단계에서 그녀가 쓰러져도 전투를 이어 가게 한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:提弗洛斯配队",
+   "at": 634,
+   "text": {
+    "zh-tw": "{op:诀}的連攜技會讓{enemy:三位一体}的所有動作減慢，因此盡量不要在牠施放終極技能時放{op:诀}的連攜技，容易幫倒忙。",
+    "en": "{op:诀}'s combo skill slows all of {enemy:三位一体}'s actions, so avoid using it while {enemy:三位一体} casts its ultimate; it easily works against you.",
+    "ja": "{op:诀}の連携技は{enemy:三位一体}のすべての動作を遅くするので、{enemy:三位一体}が必殺技を使っている間は{op:诀}の連携技をなるべく使わない。裏目に出やすい。",
+    "ko": "{op:诀}의 연계 스킬은 {enemy:三位一体}의 모든 동작을 느리게 하므로, {enemy:三位一体}가 궁극기를 쓰는 동안에는 {op:诀}의 연계 스킬을 되도록 쓰지 않는다. 오히려 역효과가 나기 쉽다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:提弗洛斯配队",
+   "at": 645,
+   "text": {
+    "zh-tw": "求穩可以把三號位的{op:诀}換成{op:噗切娜}，也更推薦大部分玩家這樣保底：{op:噗切娜}加上{op:梨诺}、{op:小刻}的治療，基本上不太容易死。",
+    "en": "To play safe, swap the third-slot {op:诀} for {op:噗切娜}, which is the recommendation for most players: with {op:噗切娜} plus healing from {op:梨诺} and {op:小刻}, you rarely die.",
+    "ja": "安定を求めるなら3枠目の{op:诀}を{op:噗切娜}に替える。大半のプレイヤーにはこちらの保険がおすすめで、{op:噗切娜}に{op:梨诺}と{op:小刻}の回復があれば、まず倒れない。",
+    "ko": "안정을 원하면 3번 자리의 {op:诀}를 {op:噗切娜}로 바꾼다. 대부분의 플레이어에게 이 보험을 더 추천하며, {op:噗切娜}에 {op:梨诺}와 {op:小刻}의 치유가 더해지면 좀처럼 쓰러지지 않는다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:提弗洛斯配队",
+   "at": 653,
+   "text": {
+    "zh-tw": "四號位帶{op:梨诺}或{op:艾尔黛拉}補生存；{op:梨诺}的增益給{op:提弗洛斯}輸出也足夠。",
+    "en": "Fill the fourth slot with {op:梨诺} or {op:艾尔黛拉} for survival; {op:梨诺}'s buffs also give {op:提弗洛斯} enough damage.",
+    "ja": "4枠目は生存力を補う{op:梨诺}か{op:艾尔黛拉}。{op:梨诺}の強化があれば{op:提弗洛斯}の火力も十分出る。",
+    "ko": "4번 자리는 생존력을 보충할 {op:梨诺}나 {op:艾尔黛拉}. {op:梨诺}의 버프로 {op:提弗洛斯}의 딜도 충분히 나온다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "team",
+   "at": 663,
+   "key": "物理队",
+   "label": {
+    "zh-tw": "{op:弭弗}物理隊",
+    "en": "{op:弭弗} Physical team",
+    "ja": "{op:弭弗}物理チーム",
+    "ko": "{op:弭弗} 물리 파티"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "弭弗"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "余烬"
+    ]
+   ],
+   "stage": "indie_hard034",
+   "note": {
+    "zh-tw": "這次應該最好打的陣容；{op:明河}、{op:弭弗}、{op:余烬}三名 6 星缺一個都會不舒服",
+    "en": "probably the easiest team for this fight; missing any of the three 6-stars {op:明河}, {op:弭弗} and {op:余烬} makes it uncomfortable",
+    "ja": "今回おそらく最も楽な編成。{op:明河}、{op:弭弗}、{op:余烬}の星6の3人は1人欠けてもやりにくくなる",
+    "ko": "이번에 아마 가장 쉬운 파티. {op:明河}, {op:弭弗}, {op:余烬} 6성 세 명 중 하나라도 빠지면 불편해진다"
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:物理队",
+   "at": 661,
+   "text": {
+    "zh-tw": "物理隊打短軸挺好打，難點主要在第二階段清理小怪。",
+    "en": "The Physical team handles the short rotation well; its difficulty lies mainly in clearing the minions in the second phase.",
+    "ja": "物理チームは短いスキル回しで戦いやすく、難しいのは主に第2段階の雑魚処理である。",
+    "ko": "물리 파티는 짧은 순서로 싸우기 편하며, 어려운 점은 주로 두 번째 단계의 잡몹 정리다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:物理队",
+   "at": 670,
+   "text": {
+    "zh-tw": "{op:明河}的終結技與{op:弭弗}的一段戰技可以快速聚怪，補齊對群能力、速清小怪。",
+    "en": "{op:明河}'s ultimate and the first move of {op:弭弗}'s battle skill group enemies quickly, filling the gap in AoE and clearing the minions fast.",
+    "ja": "{op:明河}の必殺技と{op:弭弗}の戦技1段目は素早く敵を集められ、集団への対応力を補って雑魚を素早く倒せる。",
+    "ko": "{op:明河}의 궁극기와 {op:弭弗}의 배틀 스킬 1단은 적을 빠르게 모아, 다수 대응력을 채우고 잡몹을 빨리 정리한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:物理队",
+   "at": 684,
+   "text": {
+    "zh-tw": "對大多數玩家來說，最換不掉的是{op:余烬}：{enemy:三位一体}很容易讓人掉血，堆滿生存能力的{op:余烬}幾乎能讓你黏著牠打，操作上比{op:提弗洛斯}隊還無腦。",
+    "en": "For most players, the one member you cannot replace is {op:余烬}: {enemy:三位一体} drains HP easily, and an {op:余烬} built fully for survival lets you practically stick to it, with even less to think about than the {op:提弗洛斯} team.",
+    "ja": "大半のプレイヤーにとって最も替えがきかないのは{op:余烬}：{enemy:三位一体}はHPを削りやすく、生存力を積みきった{op:余烬}がいればほぼ張り付いて戦え、操作は{op:提弗洛斯}編成よりも楽である。",
+    "ko": "대부분의 플레이어에게 가장 바꿀 수 없는 것은 {op:余烬}다. {enemy:三位一体}는 체력을 쉽게 깎지만, 생존력을 꽉 채운 {op:余烬}가 있으면 거의 붙어서 싸울 수 있고 조작은 {op:提弗洛斯} 파티보다도 단순하다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:物理队",
+   "at": 693,
+   "text": {
+    "zh-tw": "只有{op:余烬}、沒有{op:明河}和{op:弭弗}的話，會在第二階段浪費非常多時間，導致 10 分鐘打不完。",
+    "en": "With {op:余烬} but neither {op:明河} nor {op:弭弗}, the second phase wastes a great deal of time and you may not finish within 10 minutes.",
+    "ja": "{op:余烬}だけで{op:明河}も{op:弭弗}もいないと、第2段階で非常に多くの時間を無駄にし、10分以内に倒しきれなくなる。",
+    "ko": "{op:余烬}만 있고 {op:明河}와 {op:弭弗}가 없으면 두 번째 단계에서 시간을 아주 많이 낭비해 10분 안에 끝내지 못하게 된다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "team",
+   "at": 701,
+   "key": "别礼冰队",
+   "label": {
+    "zh-tw": "{op:别礼}冰隊",
+    "en": "{op:别礼} Cryo team",
+    "ja": "{op:别礼}の寒冷チーム",
+    "ko": "{op:别礼} 냉기 파티"
+   },
+   "members": [
+    [
+     "别礼"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "梨诺",
+     "艾尔黛拉"
+    ]
+   ],
+   "stage": "indie_hard034",
+   "note": {
+    "zh-tw": "排在物理隊與自然隊之後；沒有{op:梨诺}可換{op:艾尔黛拉}",
+    "en": "ranked after the Physical and Nature teams; without {op:梨诺}, swap in {op:艾尔黛拉}",
+    "ja": "物理チームと自然チームの次。{op:梨诺}がいなければ{op:艾尔黛拉}に替える",
+    "ko": "물리 파티와 자연 파티 다음. {op:梨诺}가 없으면 {op:艾尔黛拉}로 바꾼다"
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:别礼冰队",
+   "at": 705,
+   "text": {
+    "zh-tw": "只要別帶{op:赛希}就不會折磨自己。",
+    "en": "As long as you don't bring {op:赛希}, it won't be a torment.",
+    "ja": "{op:赛希}さえ入れなければ苦労しない。",
+    "ko": "{op:赛希}만 데려가지 않으면 고생하지 않는다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:别礼冰队",
+   "at": 711,
+   "text": {
+    "zh-tw": "{enemy:三位一体}這次會平等地懲罰所有打軸依賴重擊的幹員；{op:别礼}只要一次重擊就能打出附著，倒還好，帶{op:赛希}的體驗則直線下降。",
+    "en": "This time {enemy:三位一体} punishes every operator whose rotation depends on Final Strikes; {op:别礼} needs just one Final Strike to apply her infliction, so she is fine, but bringing {op:赛希} makes it far worse.",
+    "ja": "今回の{enemy:三位一体}は、スキル回しが重攻撃に頼るオペレーターを等しく苦しめる。{op:别礼}は重攻撃1回で付着を付けられるので比較的よいが、{op:赛希}を入れると快適さが急落する。",
+    "ko": "이번 {enemy:三位一体}는 강력한 일격에 의존하는 순서를 가진 오퍼레이터를 모두 똑같이 괴롭힌다. {op:别礼}는 강력한 일격 한 번으로 부착을 걸 수 있어 괜찮지만, {op:赛希}를 데려가면 체감이 급격히 나빠진다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:别礼冰队",
+   "at": 718,
+   "text": {
+    "zh-tw": "實在沒有{op:梨诺}，可以換{op:艾尔黛拉}，或給{op:赛希}帶{weapon:骑士精神}堆滿治療；但操作越簡單，容錯率越高。",
+    "en": "If you have no {op:梨诺}, swap in {op:艾尔黛拉}, or give {op:赛希} {weapon:骑士精神} and stack healing; but the simpler the play, the bigger your margin for error.",
+    "ja": "どうしても{op:梨诺}がいなければ{op:艾尔黛拉}に替えるか、{op:赛希}に{weapon:骑士精神}を持たせて回復を積んでもよい。ただし操作が簡単なほどミスに強い。",
+    "ko": "{op:梨诺}가 정말 없다면 {op:艾尔黛拉}로 바꾸거나, {op:赛希}에게 {weapon:骑士精神}을 들려 치유를 꽉 채워도 된다. 다만 조작이 단순할수록 실수 여유가 커진다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "team",
+   "at": 731,
+   "key": "庄方宜电队",
+   "label": {
+    "zh-tw": "{op:庄方宜}電隊",
+    "en": "{op:庄方宜} Electric team",
+    "ja": "{op:庄方宜}電磁チーム",
+    "ko": "{op:庄方宜} 전기 파티"
+   },
+   "members": [
+    [
+     "庄方宜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "诀",
+     "弧光"
+    ],
+    [
+     "梨诺",
+     "艾尔黛拉"
+    ]
+   ],
+   "stage": "indie_hard034",
+   "note": {
+    "zh-tw": "{op:庄方宜}、{op:佩丽卡}、陣訣·意的{op:诀}加{op:梨诺}；傳統電隊{op:庄方宜}、{op:佩丽卡}、{op:弧光}、{op:艾尔黛拉}也能打",
+    "en": "{op:庄方宜}, {op:佩丽卡}, {op:诀} in Array Arcana: WILL and {op:梨诺}; the classic Electric team of {op:庄方宜}, {op:佩丽卡}, {op:弧光} and {op:艾尔黛拉} also works",
+    "ja": "{op:庄方宜}、{op:佩丽卡}、陣訣・意の{op:诀}、{op:梨诺}。従来の電磁チーム{op:庄方宜}、{op:佩丽卡}、{op:弧光}、{op:艾尔黛拉}でも戦える",
+    "ko": "{op:庄方宜}, {op:佩丽卡}, 진결 · 의지 {op:诀}, {op:梨诺}. 전통 전기 파티 {op:庄方宜}, {op:佩丽卡}, {op:弧光}, {op:艾尔黛拉}로도 깰 수 있다"
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:庄方宜电队",
+   "at": 744,
+   "text": {
+    "zh-tw": "傳統的{op:弧光}、{op:艾尔黛拉}組合很容易空技能，但{op:庄方宜}傷害極高，Boss 一進失衡基本就被秒殺。",
+    "en": "The classic lineup with {op:弧光} and {op:艾尔黛拉} easily whiffs skills, but {op:庄方宜} hits so hard that a Staggered boss dies almost at once.",
+    "ja": "{op:弧光}と{op:艾尔黛拉}の従来の編成はスキルを空振りしやすいが、{op:庄方宜}の火力が非常に高く、ブレイクしたボスはほぼ即座に倒れる。",
+    "ko": "{op:弧光}와 {op:艾尔黛拉}를 쓰는 전통 조합은 스킬이 쉽게 빗나가지만, {op:庄方宜}의 화력이 워낙 커서 불균형에 빠진 보스는 거의 바로 쓰러진다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:庄方宜电队",
+   "at": 755,
+   "text": {
+    "zh-tw": "第三階段的{enemy:三位一体}隱身時像是有無敵幀，特別容易讓技能落空。",
+    "en": "In its third phase, {enemy:三位一体} seems to have invincibility frames while invisible, which makes your skills miss very easily.",
+    "ja": "第3段階の{enemy:三位一体}は透明化中に無敵時間があるかのようで、スキルが特に空振りしやすい。",
+    "ko": "세 번째 단계의 {enemy:三位一体}는 투명 상태일 때 무적 프레임이 있는 것처럼 스킬이 특히 쉽게 빗나간다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "team",
+   "at": 767,
+   "key": "莱万汀火队",
+   "label": {
+    "zh-tw": "{op:莱万汀}火隊",
+    "en": "{op:莱万汀} Heat team",
+    "ja": "{op:莱万汀}灼熱チーム",
+    "ko": "{op:莱万汀} 열기 파티"
+   },
+   "members": [
+    [
+     "莱万汀"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "艾尔黛拉"
+    ],
+    [
+     "诀"
+    ]
+   ],
+   "stage": "indie_hard034",
+   "note": {
+    "zh-tw": "{op:诀}用陣訣·意",
+    "en": "{op:诀} in Array Arcana: WILL",
+    "ja": "{op:诀}は陣訣・意",
+    "ko": "{op:诀}는 진결 · 의지"
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:莱万汀火队",
+   "at": 775,
+   "text": {
+    "zh-tw": "{op:莱万汀}處理小怪群的優勢被{enemy:三位一体}的各種技能抵消，第二階段的小怪必須靠{op:祀}聚怪來打，而且很容易吃滿傷害，所以{op:艾尔黛拉}要堆滿治療避免暴斃。",
+    "en": "{op:莱万汀}'s strength against groups of minions is cancelled out by {enemy:三位一体}'s many skills; the second-phase minions have to be fought by grouping them with {op:祀}, and you easily take heavy damage, so {op:艾尔黛拉} should be built fully for healing to avoid sudden deaths.",
+    "ja": "{op:莱万汀}の雑魚の群れに強いという長所は{enemy:三位一体}の多彩なスキルに打ち消され、第2段階の雑魚は{op:祀}で集めて倒すしかなく、被ダメージもかさみやすいので、{op:艾尔黛拉}は回復を積みきって急死を防ぐ。",
+    "ko": "{op:莱万汀}의 잡몹 무리 처리 강점은 {enemy:三位一体}의 다양한 스킬에 상쇄되어, 두 번째 단계의 잡몹은 {op:祀}로 모아서 잡아야 하고 피해도 많이 받기 쉬우니 {op:艾尔黛拉}는 치유를 꽉 채워 급사를 막는다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:莱万汀火队",
+   "at": 787,
+   "text": {
+    "zh-tw": "{op:莱万汀}的傷害比較依賴終結技期間的輸出，所以關鍵的輸出窗口是 Boss 失衡或施放終極技能的時候。",
+    "en": "{op:莱万汀}'s damage leans on what she does during her ultimate, so the key damage windows are when the boss is Staggered or casting its ultimate.",
+    "ja": "{op:莱万汀}の火力は必殺技中の攻撃に頼る部分が大きいので、重要な火力の出しどころはボスのブレイク中か、ボスが必殺技を使うときである。",
+    "ko": "{op:莱万汀}의 딜은 궁극기 중의 공격에 많이 의존하므로, 핵심 딜 타이밍은 보스가 불균형일 때나 궁극기를 쓸 때다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:莱万汀火队",
+   "at": 799,
+   "text": {
+    "zh-tw": "第三階段{enemy:三位一体}飛上天搓黑洞時可以正常攻擊，是{op:莱万汀}的輸出窗口：普攻別打得移動太遠，鏡頭朝上盯著黑洞，它快速變大時就開源石樹苗。",
+    "en": "In the third phase {enemy:三位一体} can be hit while it hovers forming the black hole, a damage window for {op:莱万汀}: keep her attack strings from carrying her far, keep the camera on the black hole, and raise the Originium Sapling when it starts growing fast.",
+    "ja": "第3段階で{enemy:三位一体}が空中でブラックホールを作る間は普通に攻撃でき、{op:莱万汀}の火力の出しどころになる：通常攻撃で大きく動きすぎず、カメラでブラックホールを見続け、急に大きくなったら源石樹の苗木を出す。",
+    "ko": "세 번째 단계에서 {enemy:三位一体}가 공중에서 블랙홀을 만드는 동안은 정상적으로 공격할 수 있어 {op:莱万汀}의 딜 타이밍이 된다. 일반 공격으로 너무 멀리 움직이지 말고, 카메라로 블랙홀을 계속 보다가 빠르게 커지면 작은 오리지늄 나무를 소환한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:莱万汀火队",
+   "at": 813,
+   "text": {
+    "zh-tw": "{op:诀}的連攜技不能急著放，非常容易幫倒忙；這個操作比較難、很吃熟練度，但掌握後用火隊也能通關。",
+    "en": "Don't rush {op:诀}'s combo skill here; it very easily works against you. This is hard and takes practice, but once you have it down the Heat team can clear too.",
+    "ja": "{op:诀}の連携技を焦って使わないこと。裏目に出やすい。この操作は難しく熟練が要るが、身につければ灼熱チームでもクリアできる。",
+    "ko": "{op:诀}의 연계 스킬은 서둘러 쓰지 않는다. 역효과가 나기 매우 쉽다. 이 조작은 어렵고 숙련도가 많이 필요하지만, 익히면 열기 파티로도 깰 수 있다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "team",
+   "at": 861,
+   "key": "伊冯冰队",
+   "label": {
+    "zh-tw": "{op:伊冯}冰隊",
+    "en": "{op:伊冯} Cryo team",
+    "ja": "{op:伊冯}寒冷チーム",
+    "ko": "{op:伊冯} 냉기 파티"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "祀",
+     "小刻"
+    ],
+    [
+     "汤汤",
+     "诀"
+    ],
+    [
+     "艾尔黛拉"
+    ]
+   ],
+   "stage": "indie_hard034",
+   "note": {
+    "zh-tw": "兩套經過實戰檢驗的隊伍：{op:伊冯}、{op:祀}、{op:汤汤}、{op:艾尔黛拉}，以及{op:伊冯}、{op:小刻}、陣訣·意的{op:诀}、{op:艾尔黛拉}",
+    "en": "two lineups proven in play: {op:伊冯}, {op:祀}, {op:汤汤} and {op:艾尔黛拉}; and {op:伊冯}, {op:小刻}, {op:诀} in Array Arcana: WILL and {op:艾尔黛拉}",
+    "ja": "実戦で確かめた2つの編成：{op:伊冯}、{op:祀}、{op:汤汤}、{op:艾尔黛拉}と、{op:伊冯}、{op:小刻}、陣訣・意の{op:诀}、{op:艾尔黛拉}",
+    "ko": "실전에서 검증한 두 파티: {op:伊冯}, {op:祀}, {op:汤汤}, {op:艾尔黛拉}, 그리고 {op:伊冯}, {op:小刻}, 진결 · 의지 {op:诀}, {op:艾尔黛拉}"
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:伊冯冰队",
+   "at": 831,
+   "text": {
+    "zh-tw": "{op:伊冯}的輸出依賴固定目標，{enemy:三位一体}飛來飛去直接毀了這個條件；第二階段的小怪常常剛召喚出來就四散，{op:洁尔佩塔}和{op:诀}都聚不動，只能靠{op:祀}補，或一隻隻打。",
+    "en": "{op:伊冯}'s damage relies on a stationary target, and {enemy:三位一体} flying back and forth ruins it; the second-phase minions often scatter the moment they are summoned, neither {op:洁尔佩塔} nor {op:诀} can group them, so rely on {op:祀} or take them one by one.",
+    "ja": "{op:伊冯}の火力は動かない標的が前提だが、{enemy:三位一体}が飛び回ってそれを台無しにする。第2段階の雑魚は召喚直後に散ることが多く、{op:洁尔佩塔}も{op:诀}も集めきれないので、{op:祀}で補うか1体ずつ倒す。",
+    "ko": "{op:伊冯}의 딜은 고정된 표적을 전제로 하는데 {enemy:三位一体}가 이리저리 날아다녀 이를 망친다. 두 번째 단계의 잡몹은 소환되자마자 흩어지는 일이 잦아 {op:洁尔佩塔}도 {op:诀}도 모으지 못하니, {op:祀}로 보완하거나 한 마리씩 잡는다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:伊冯冰队",
+   "at": 842,
+   "text": {
+    "zh-tw": "第三階段{enemy:三位一体}隱身又飛來飛去，{op:伊冯}的技能大多會落空。",
+    "en": "In the third phase {enemy:三位一体} turns invisible and flies around, so most of {op:伊冯}'s skills miss.",
+    "ja": "第3段階の{enemy:三位一体}は透明化して飛び回るので、{op:伊冯}のスキルは大半が空振りする。",
+    "ko": "세 번째 단계의 {enemy:三位一体}는 투명해진 채 날아다녀 {op:伊冯}의 스킬이 대부분 빗나간다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "tip",
+   "topic": "team:伊冯冰队",
+   "at": 848,
+   "text": {
+    "zh-tw": "唯一的輸出窗口和{op:莱万汀}一樣，只能在失衡期或黑洞期輸出；黑洞期很容易犯致命錯誤，所以容錯率非常低。",
+    "en": "As with {op:莱万汀}, the only damage windows are the Stagger and the black-hole phase, and the black-hole phase invites fatal mistakes, so the margin for error is very small.",
+    "ja": "{op:莱万汀}と同じく、火力を出せるのはブレイク中かブラックホールの間だけで、ブラックホールの間は致命的なミスをしやすいので、ミスの許容範囲は非常に小さい。",
+    "ko": "{op:莱万汀}와 마찬가지로 딜 타이밍은 불균형 때나 블랙홀 때뿐이며, 블랙홀 때는 치명적인 실수를 하기 쉬워 실수 여유가 매우 적다."
+   }
+  },
+  {
+   "source": "aishangxuexi-trinity",
+   "kind": "reason",
+   "topic": "team:伊冯冰队",
+   "at": 859,
+   "text": {
+    "zh-tw": "好在{op:伊冯}傷害夠高，失衡期一套就能帶走{enemy:三位一体}。",
+    "en": "The upside is that {op:伊冯} hits hard enough to finish {enemy:三位一体} with one rotation during a Stagger.",
+    "ja": "救いは{op:伊冯}の火力が十分に高いことで、ブレイク中の1セットで{enemy:三位一体}を倒しきれる。",
+    "ko": "다행히 {op:伊冯}의 화력은 충분히 높아서, 불균형 때 한 사이클로 {enemy:三位一体}를 끝낼 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 76,
+   "text": {
+    "zh-tw": "難度 Ⅷ 以打血量為主、少用重擊、避免讓{enemy:三位一体}失衡：每次失衡牠都會清掉身上的法術附著與破防，攻擊力也會永久提高；照這樣打，到戰鬥後段牠的攻擊力仍不算高。",
+    "en": "On difficulty Ⅷ, aim at its HP, use Final Strikes sparingly and avoid Staggering {enemy:三位一体}: every Stagger wipes its Arts Infliction and Vulnerability and permanently raises its ATK, so played this way its ATK is still moderate late in the fight.",
+    "ja": "難度Ⅷでは HP を削ることを主とし、重攻撃は控えめにして{enemy:三位一体}のブレイクを避ける：ブレイクのたびにアーツ付着とクラッシュが消え、攻撃力が永続的に上がるため、こう戦えば終盤でも攻撃力はそれほど高くない。",
+    "ko": "난이도 Ⅷ에서는 생명력 깎기를 위주로 하고 강력한 일격은 아끼며 {enemy:三位一体}의 불균형을 피한다. 불균형이 될 때마다 아츠 부착과 방어 불능이 지워지고 공격력이 영구히 오르므로, 이렇게 싸우면 전투 후반에도 공격력이 그리 높지 않다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 87,
+   "text": {
+    "zh-tw": "第二階段召來的強化天使要集中一次清掉；只要{enemy:三位一体}沒機會再召喚一批，這個階段就不難。",
+    "en": "Clear the stronger Aggeloi of the second phase in a single push; as long as {enemy:三位一体} gets no chance to call a second wave, the phase is easy.",
+    "ja": "第2段階で呼ばれる強化アンゲロスは一気に片付ける。{enemy:三位一体}に二波目を呼ぶ機会を与えなければ、この段階は難しくない。",
+    "ko": "두 번째 단계에서 불려 나온 강화 아겔로스는 한 번에 몰아서 정리한다. {enemy:三位一体}가 두 번째 무리를 부를 기회만 없으면 이 단계는 어렵지 않다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 116,
+   "text": {
+    "zh-tw": "難度 Ⅷ 不允許長時間重擊或原地輸出，傷害得靠短促的爆發一輪輪打出，所以物理隊與自然隊最合適，也打得最輕鬆。",
+    "en": "Difficulty Ⅷ leaves no room for long Final Strike chains or damage from one spot; damage has to come in short bursts, round by round, which is why physical and Nature teams suit it best and have the easiest time.",
+    "ja": "難度Ⅷでは重攻撃を長く続けることも、その場から動かずに攻撃することもできず、短いバーストを一回ずつ重ねるしかない。だから物理チームと自然チームが最も適しており、最も楽である。",
+    "ko": "난이도 Ⅷ에서는 강력한 일격을 길게 이어 가거나 한자리에서 딜을 넣을 여유가 없고, 짧은 폭딜을 한 차례씩 쌓아야 한다. 그래서 물리 파티와 자연 파티가 가장 적합하고 가장 편하다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "team",
+   "at": 125,
+   "stage": "indie_hard034",
+   "key": "物理队",
+   "label": {
+    "zh-tw": "物理隊",
+    "en": "Physical team",
+    "ja": "物理チーム",
+    "ko": "물리 파티"
+   },
+   "members": [
+    [
+     "弭弗"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "明河"
+    ]
+   ],
+   "note": {
+    "zh-tw": "難度 Ⅷ 的通關示範，不帶治療，也不用{op:余烬}",
+    "en": "the difficulty Ⅷ clear shown, with no healer and without {op:余烬}",
+    "ja": "難度Ⅷのクリア実演で、回復役なし、{op:余烬}も使わない",
+    "ko": "난이도 Ⅷ 클리어 시연이며, 치유 담당 없이 {op:余烬}도 쓰지 않는다"
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 150,
+   "text": {
+    "zh-tw": "{enemy:三位一体}有三條命，又沒辦法靠重擊回技力，整體輸出節奏很慢：練度高約 6 分鐘通關，練度低要到 7、8 分鐘。",
+    "en": "With three lives for {enemy:三位一体} and no Final Strikes to regain SP, damage comes slowly: about 6 minutes to clear with well-built operators, 7 to 8 with weaker ones.",
+    "ja": "{enemy:三位一体}は命が3つあり、重攻撃でSPを回復することもできないため、全体の火力のテンポはとても遅い：育成度が高ければ約6分、低ければ7〜8分かかる。",
+    "ko": "{enemy:三位一体}는 목숨이 셋이고 강력한 일격으로 스킬 게이지를 회복할 수도 없어 전체 딜 템포가 매우 느리다. 육성도가 높으면 약 6분, 낮으면 7~8분 걸린다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "team:物理队",
+   "at": 208,
+   "text": {
+    "zh-tw": "第二階段用{potential:骏卫:1}上一層破防，再用{op:骏卫}的連攜技回技力。",
+    "en": "In the second phase, use {potential:骏卫:1} to add a Vulnerability stack, then {op:骏卫}'s combo skill to regain SP.",
+    "ja": "第2段階では{potential:骏卫:1}でクラッシュを1段階付け、{op:骏卫}の連携技でSPを回復する。",
+    "ko": "두 번째 단계에서는 {potential:骏卫:1}로 방어 불능 1스택을 걸고, {op:骏卫}의 연계 스킬로 스킬 게이지를 회복한다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 234,
+   "text": {
+    "zh-tw": "第二階段要留意最後一隻小怪的位置並把牠打死，之後才能開始打{enemy:三位一体}。",
+    "en": "In the second phase, watch where the last summoned enemy is and finish it; only then can you start on {enemy:三位一体}.",
+    "ja": "第2段階では最後の雑魚の位置に注意して倒す。そうしてから{enemy:三位一体}を攻撃できるようになる。",
+    "ko": "두 번째 단계에서는 마지막 졸개의 위치를 살펴 처치해야 하며, 그 뒤에야 {enemy:三位一体}를 공격할 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 238,
+   "text": {
+    "zh-tw": "第二階段{enemy:三位一体}放那招持續傷害技能時，站在場地中間：傷害落在外圍。",
+    "en": "In the second phase, when {enemy:三位一体} casts its damage-over-time skill, stand in the middle of the arena: the damage covers the outer ring.",
+    "ja": "第2段階で{enemy:三位一体}が継続ダメージのスキルを使うときは、フィールドの中央に立つ：ダメージは外周に来る。",
+    "ko": "두 번째 단계에서 {enemy:三位一体}가 지속 피해 스킬을 쓸 때는 필드 가운데에 선다. 피해는 바깥 둘레에 깔린다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "rotation",
+   "at": 241,
+   "team": "物理队",
+   "variant": {
+    "zh-tw": "第二階段的爆發",
+    "en": "the second-phase burst",
+    "ja": "第2段階のバースト",
+    "ko": "두 번째 단계 폭딜"
+   },
+   "steps": [
+    {
+     "who": "骏卫",
+     "do": "终结技"
+    },
+    {
+     "who": "弭弗",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "與{op:骏卫}的終結技一起打出一些破防，並掛上{op:骏卫}的效果",
+      "en": "together with {op:骏卫}'s ultimate, adds some Vulnerability and puts {op:骏卫}'s effect on the enemy",
+      "ja": "{op:骏卫}の必殺技と合わせてクラッシュをいくらか付け、{op:骏卫}の効果も敵に付ける",
+      "ko": "{op:骏卫}의 궁극기와 함께 방어 불능을 얼마간 걸고, {op:骏卫}의 효과도 적에게 건다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "打傷害",
+      "en": "for damage",
+      "ja": "ダメージを出す",
+      "ko": "피해를 넣는다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:弭弗}與{op:陈千语}的終結技之間：回技力、跳出紅圈，躲過攻擊再跳回來",
+    "en": "between {op:弭弗}'s and {op:陈千语}'s ultimates: regain SP, jump out of the red circle, dodge and jump back in",
+    "ja": "{op:弭弗}と{op:陈千语}の必殺技の間に、SPを回復し、赤い円から跳んで出て、攻撃をかわしてから跳んで戻る",
+    "ko": "{op:弭弗}와 {op:陈千语}의 궁극기 사이에 스킬 게이지를 회복하고, 빨간 원에서 점프해 나가 공격을 피한 뒤 다시 점프해 들어온다"
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "team:物理队",
+   "at": 271,
+   "text": {
+    "zh-tw": "示範中的{op:弭弗}是滿潛能；沒有滿潛能，或用{op:管理员}，會更難打。",
+    "en": "The {op:弭弗} shown is at full potential; without full potential, or with {op:管理员}, the fight is harder.",
+    "ja": "実演の{op:弭弗}は潜在が最大である。潜在が最大でない場合や{op:管理员}を使う場合は、さらに難しくなる。",
+    "ko": "시연의 {op:弭弗}는 잠재 능력이 최대다. 잠재 능력이 최대가 아니거나 {op:管理员}를 쓰면 더 어렵다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 340,
+   "text": {
+    "zh-tw": "像打魂系遊戲一樣等{enemy:三位一体}出招：牠開始蓄力大招時才上去輸出，打一下就跑開。",
+    "en": "As in a soulslike, wait for {enemy:三位一体} to commit: only when it starts charging its big attack do you go in and deal damage, hit once and back off.",
+    "ja": "ソウルライクのように{enemy:三位一体}の攻撃を待つ：大技のチャージを始めてから近づいて攻撃し、一撃入れたら離れる。",
+    "ko": "소울라이크처럼 {enemy:三位一体}가 공격을 내기를 기다린다. 큰 기술을 차징하기 시작할 때만 다가가 딜을 넣고, 한 번 치고 빠진다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 352,
+   "text": {
+    "zh-tw": "隕石寧可用身體扛下，源石樹苗要留著擋{enemy:三位一体}累計三顆隕石後放的終極技能；這招沒擋下，整隊都會倒，整場白打。",
+    "en": "Tank the meteors rather than spend the Originium Sapling on them: keep it for the ultimate {enemy:三位一体} casts after three meteors, since that hit unblocked takes out the whole team and the attempt with it.",
+    "ja": "隕石は体で受けてでも、源石樹の苗木は{enemy:三位一体}が隕石を3発放った後に撃つ必殺技のために取っておく。これを防げなければ全員が倒れ、その挑戦は無駄になる。",
+    "ko": "운석은 몸으로 버티더라도 작은 오리지늄 나무는 {enemy:三位一体}가 운석 3개를 쏜 뒤 쓰는 궁극기 스킬을 막는 데 남겨 둔다. 이를 막지 못하면 파티 전원이 쓰러지고 그 도전은 헛수고가 된다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "team:物理队",
+   "at": 378,
+   "text": {
+    "zh-tw": "最後階段即使{op:弭弗}倒下，只要血線已經壓低，靠{op:骏卫}的碎甲加上{op:陈千语}與{op:明河}的戰技也能把{enemy:三位一体}磨死，關鍵是不能失誤。",
+    "en": "In the last phase, even with {op:弭弗} down, once its HP is low {op:骏卫}'s Breach plus the battle skills of {op:陈千语} and {op:明河} can grind {enemy:三位一体} down; the key is to make no mistakes.",
+    "ja": "最終段階では{op:弭弗}が倒れても、HPを削ってあれば{op:骏卫}の破砕と{op:陈千语}、{op:明河}の戦技で{enemy:三位一体}を削りきれる。鍵はミスをしないこと。",
+    "ko": "마지막 단계에서는 {op:弭弗}가 쓰러져도 생명력을 많이 깎아 두었다면 {op:骏卫}의 갑옷 파괴와 {op:陈千语}, {op:明河}의 배틀 스킬로 {enemy:三位一体}를 갈아낼 수 있다. 핵심은 실수하지 않는 것이다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "reason",
+   "topic": "team:物理队",
+   "at": 394,
+   "text": {
+    "zh-tw": "最後階段{enemy:三位一体}常瞬移，技能容易落空；牠又會隱身，離遠了就完全看不見。{op:明河}的戰技命中後會在牠身上留下圓點標記，靠這個才找得到牠。",
+    "en": "In the last phase {enemy:三位一体} teleports often, so skills tend to miss; it also turns invisible and vanishes from sight at a distance. {op:明河}'s battle skill leaves a dot marker on it when it hits, and that marker is what lets you find it.",
+    "ja": "最終段階の{enemy:三位一体}は頻繁に瞬間移動するので、スキルが空振りしやすい。さらに透明化し、離れるとまったく見えなくなる。{op:明河}の戦技が当たると丸い印が付き、それを頼りに位置をつかめる。",
+    "ko": "마지막 단계의 {enemy:三位一体}는 자주 순간이동해 스킬이 빗나가기 쉽다. 또 은신해서 멀어지면 전혀 보이지 않는다. {op:明河}의 배틀 스킬이 명중하면 원형 표식이 남아, 그것으로 위치를 찾을 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-tyrant",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 409,
+   "text": {
+    "zh-tw": "到了最後一條命，攻擊力上升已無所謂：先把{enemy:三位一体}打進失衡，再接兩個終結技收尾。",
+    "en": "By its last life the ATK gain no longer matters: drive {enemy:三位一体} into Stagger, then close with two ultimates.",
+    "ja": "最後の命になれば攻撃力上昇はもう問題ではない：{enemy:三位一体}をブレイクさせ、必殺技2つで締める。",
+    "ko": "마지막 목숨에서는 공격력 상승이 더는 문제 되지 않는다. {enemy:三位一体}를 불균형 상태로 몰아넣은 뒤 궁극기 두 개로 마무리한다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "team",
+   "at": 8,
+   "key": "自然队",
+   "stage": "indie_hard034",
+   "label": {
+    "zh-tw": "自然隊",
+    "en": "Nature team",
+    "ja": "自然チーム",
+    "ko": "자연 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "噗切娜"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "小刻"
+    ]
+   ],
+   "note": {
+    "zh-tw": "難度 Ⅷ 的雙主 C 穩定通關隊，作者估勝率約八成；{op:诀}走智識；畫面上四人皆 90 級，潛能為{op:提弗洛斯} 0、{op:诀} 0、{op:噗切娜} 5、{op:小刻} 2",
+    "en": "a dual-carry team for a steady clear of difficulty Ⅷ, which the creator puts at about an 80% win rate; {op:诀} is built on Intellect; the screens show all four at level 90, with potentials {op:提弗洛斯} 0, {op:诀} 0, {op:噗切娜} 5 and {op:小刻} 2",
+    "ja": "難易度Ⅷを安定して突破するダブルアタッカー編成で、投稿者は勝率を約8割としている。{op:诀}は知性型。画面では4人ともLv.90、潜在は{op:提弗洛斯}0、{op:诀}0、{op:噗切娜}5、{op:小刻}2",
+    "ko": "난이도 Ⅷ를 안정적으로 클리어하는 더블 딜러 파티로, 제작자는 승률을 약 80%로 본다. {op:诀}는 지능형. 화면상 네 명 모두 90레벨, 잠재 능력은 {op:提弗洛斯} 0, {op:诀} 0, {op:噗切娜} 5, {op:小刻} 2"
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "reason",
+   "topic": "team:自然队",
+   "at": 19,
+   "text": {
+    "zh-tw": "這隊容錯率相當高：{op:噗切娜}負責各種擋盾，{op:小刻}回復技力。",
+    "en": "The team has a very high margin for error: {op:噗切娜} blocks with her shield and {op:小刻} restores SP.",
+    "ja": "この編成は許容範囲がかなり広い：{op:噗切娜}が盾で防ぎ、{op:小刻}がSPを回復する。",
+    "ko": "이 파티는 실수 허용 폭이 상당히 크다. {op:噗切娜}가 방패로 막고, {op:小刻}가 스킬 게이지를 회복한다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "reason",
+   "topic": "team:自然队",
+   "at": 23,
+   "text": {
+    "zh-tw": "一直用技能會讓{enemy:三位一体}接連放隕石，但這隊的保命能力強到扛得住。",
+    "en": "Using skills nonstop makes {enemy:三位一体} keep launching meteors, but the team survives so well that it can take them.",
+    "ja": "スキルを使い続けると{enemy:三位一体}が隕石を連発するが、この編成は生存力が高く耐えきれる。",
+    "ko": "스킬을 계속 쓰면 {enemy:三位一体}가 운석을 연달아 떨어뜨리지만, 이 파티는 생존력이 강해 버틸 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "reason",
+   "topic": "team:自然队",
+   "at": 29,
+   "text": {
+    "zh-tw": "{op:小刻}終結技的治療量，加上{op:噗切娜}被動與連攜技的治療，能讓這關打得非常輕鬆。",
+    "en": "{op:小刻}'s ultimate healing plus {op:噗切娜}'s passive and combo skill healing make the stage very easy.",
+    "ja": "{op:小刻}の必殺技の回復量に、{op:噗切娜}のパッシブと連携技の回復が加わり、このステージをとても楽に突破できる。",
+    "ko": "{op:小刻}의 궁극기 회복량에 {op:噗切娜}의 패시브와 연계 스킬 회복이 더해져 이 스테이지를 아주 쉽게 깰 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 38,
+   "text": {
+    "zh-tw": "開局的隕石直接用便捷工具的源石樹苗擋掉。",
+    "en": "Block the opening meteor with the Originium Sapling from Easy Tools.",
+    "ja": "開幕の隕石は探索ツールの源石樹の苗木でそのまま防ぐ。",
+    "ko": "시작 직후의 운석은 간편 도구의 작은 오리지늄 나무로 바로 막는다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "rotation",
+   "at": 41,
+   "team": "自然队",
+   "variant": {
+    "zh-tw": "開局",
+    "en": "the opening",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "噗切娜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "to open",
+      "ja": "起点",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技*2",
+     "note": {
+      "zh-tw": "兩個連攜技掛上增益",
+      "en": "two combo skills put the buffs on",
+      "ja": "連携技2つでバフを付ける",
+      "ko": "연계 스킬 두 개로 버프를 건다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "升空，打第一輪",
+      "en": "goes airborne for the first round",
+      "ja": "空中に飛び上がり、1巡目を攻撃",
+      "ko": "공중으로 떠올라 첫 바퀴를 친다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "reason",
+   "topic": "team:自然队",
+   "at": 49,
+   "text": {
+    "zh-tw": "這隊的增益能力一般，加上整個場地的限制，傷害確實不高，但非常穩定。",
+    "en": "The team's buffing is only middling and, with the arena's restrictions, its damage is not high, but it is very steady.",
+    "ja": "この編成のバフ性能は普通で、フィールドの制限もあって火力は高くないが、とても安定している。",
+    "ko": "이 파티는 버프 능력이 평범하고 필드 제약까지 있어 딜은 높지 않지만, 매우 안정적이다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "team:自然队",
+   "at": 66,
+   "text": {
+    "zh-tw": "主控{op:提弗洛斯}時即使在雙重治療與{op:噗切娜}的大盾保護下仍倒下，也能改主控智{op:诀}：智{op:诀}也能輸出，作為第三條命單獨打通都沒問題，因此這隊容錯遠高於作者的其他隊伍。",
+    "en": "If the controlled {op:提弗洛斯} still goes down despite the double healing and {op:噗切娜}'s big shield, switch control to Intellect {op:诀}: she deals damage too and can finish the stage alone as the third life, which is why the creator rates this team's margin for error far above that of the other teams the creator plays.",
+    "ja": "{op:提弗洛斯}を操作中、二重の回復と{op:噗切娜}の大盾があっても倒れたら、知性{op:诀}に操作を替える。知性{op:诀}も火力を出せ、3人目の命として単独で突破しても問題ない。そのためこの編成の許容範囲は投稿者の他の編成よりずっと広い。",
+    "ko": "{op:提弗洛斯}를 조작하다 이중 회복과 {op:噗切娜}의 큰 방패에도 쓰러지면 지능 {op:诀}로 조작을 바꾼다. 지능 {op:诀}도 딜이 나오고 세 번째 목숨으로 혼자 클리어해도 문제없어, 이 파티의 실수 허용 폭은 제작자의 다른 파티보다 훨씬 크다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 80,
+   "text": {
+    "zh-tw": "{op:提弗洛斯}用戰技升空射箭，能躲掉所有地波。",
+    "en": "{op:提弗洛斯} goes airborne with her battle skill and shoots from the air, dodging every ground wave.",
+    "ja": "{op:提弗洛斯}は戦技で空中に飛び上がって射撃し、地面を走る波動をすべて避けられる。",
+    "ko": "{op:提弗洛斯}는 배틀 스킬로 공중에 떠서 활을 쏘며 모든 지면 파동을 피할 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 87,
+   "text": {
+    "zh-tw": "{op:噗切娜}的失衡值特別高：用她的戰技頂掉紅圈攻擊後，{enemy:三位一体}很快就會失衡。",
+    "en": "{op:噗切娜} deals especially heavy Stagger: after her battle skill blocks the red-circle attack, {enemy:三位一体} is soon Staggered.",
+    "ja": "{op:噗切娜}はブレイク値が特に高い。彼女の戦技で赤い円の攻撃を受け止めると、{enemy:三位一体}はすぐにブレイク状態になる。",
+    "ko": "{op:噗切娜}는 불균형치가 특히 높다. 그녀의 배틀 스킬로 붉은 원 공격을 막아내면 {enemy:三位一体}가 곧 불균형 상태가 된다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 103,
+   "text": {
+    "zh-tw": "在這裡的難度 Ⅷ，觸發失衡節點能強制打斷必死的特殊大招；作者在{enemy:三位一体}準備放招時用{op:噗切娜}把它打斷。",
+    "en": "On difficulty Ⅷ here, reaching a Stagger Node forcibly interrupts the deadly special ultimate; the creator knocks {enemy:三位一体} out of it with {op:噗切娜} as it winds up.",
+    "ja": "ここでの難易度Ⅷでは、ブレイク点に達すると即死級の特殊必殺技を強制的に中断できる。投稿者は{enemy:三位一体}が構えたところを{op:噗切娜}で中断させている。",
+    "ko": "여기서 다루는 난이도 Ⅷ에서는 불균형 지점에 도달하면 즉사급 특수 궁극기를 강제로 끊을 수 있다. 제작자는 {enemy:三位一体}가 준비할 때 {op:噗切娜}로 끊어 낸다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 111,
+   "text": {
+    "zh-tw": "第二階段最難，至少要打兩波小怪。",
+    "en": "Phase 2 is the hardest, with at least two waves of adds to fight.",
+    "ja": "第2段階が最も難しく、少なくとも雑魚敵を2波倒す必要がある。",
+    "ko": "2페이즈가 가장 어렵고, 최소 두 웨이브의 잡몹을 처리해야 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 121,
+   "text": {
+    "zh-tw": "盡量把智{op:诀}的終結技留到第二階段。",
+    "en": "Save Intellect {op:诀}'s ultimate for phase 2 where you can.",
+    "ja": "できれば知性{op:诀}の必殺技を第2段階まで温存する。",
+    "ko": "가능하면 지능 {op:诀}의 궁극기를 2페이즈까지 아껴 둔다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 128,
+   "text": {
+    "zh-tw": "傷害不夠時就持續普攻，盡量避開隕石的攻擊範圍，終結技好了就放。",
+    "en": "When the damage falls short, keep basic attacking, stay out of meteor range and use ultimates as soon as they are ready.",
+    "ja": "火力が足りないときは通常攻撃を続け、隕石の攻撃範囲を避け、必殺技は溜まり次第撃つ。",
+    "ko": "딜이 부족하면 일반 공격을 계속하고, 운석 공격 범위를 최대한 피하며, 궁극기는 차는 대로 쓴다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "team:自然队",
+   "at": 132,
+   "text": {
+    "zh-tw": "{op:小刻}的終結技主要用來給治療回技力。",
+    "en": "{op:小刻}'s ultimate is mainly for giving the healer SP back.",
+    "ja": "{op:小刻}の必殺技は主にヒーラーのSPを回復するために使う。",
+    "ko": "{op:小刻}의 궁극기는 주로 힐러의 스킬 게이지를 회복하는 데 쓴다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 134,
+   "text": {
+    "zh-tw": "放完{op:提弗洛斯}的連攜技就趕緊往外走，避開馬上落下的隕石範圍。",
+    "en": "After {op:提弗洛斯}'s combo skill, move out quickly to clear the range of the meteor about to land.",
+    "ja": "{op:提弗洛斯}の連携技を撃ったらすぐ外側へ移動し、落ちてくる隕石の範囲から離れる。",
+    "ko": "{op:提弗洛斯}의 연계 스킬을 쓴 뒤 곧바로 바깥으로 나가, 곧 떨어질 운석 범위를 피한다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 141,
+   "text": {
+    "zh-tw": "躲完隕石、放了{op:小刻}的連攜技後，回去吃一口{op:小刻}終結技掉落的野餐點心，血量就回到很健康的水準。",
+    "en": "Once clear of the meteor and after {op:小刻}'s combo skill, go back and eat the Picnic Snack that {op:小刻}'s ultimate dropped, which brings HP back to a healthy level.",
+    "ja": "隕石を避けて{op:小刻}の連携技を撃った後、戻って{op:小刻}の必殺技でドロップしたピクニックのおやつを食べれば、HPが十分な水準まで戻る。",
+    "ko": "운석을 피하고 {op:小刻}의 연계 스킬을 쓴 뒤, 돌아가 {op:小刻}의 궁극기로 떨어진 소풍 간식을 먹으면 생명력이 충분한 수준으로 돌아온다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 161,
+   "text": {
+    "zh-tw": "必死技能蓄力時滿畫面都是紅色特效，特效清空、畫面突然一白的瞬間放出源石樹苗，就能百分之百躲掉；不必依賴音效，作者說音效也有 bug。",
+    "en": "While the deadly skill charges, the screen is full of red effects; drop the Originium Sapling at the instant the effects clear and the screen flashes white, and it is avoided every time; do not rely on the sound cue, which the creator says is buggy.",
+    "ja": "即死技のチャージ中は画面が赤いエフェクトで埋まる。エフェクトが消えて画面が白くなった瞬間に源石樹の苗木を出せば、確実に避けられる。効果音には頼らない。投稿者は効果音にも不具合があるとしている。",
+    "ko": "즉사기를 충전하는 동안 화면이 붉은 이펙트로 가득 찬다. 이펙트가 사라지고 화면이 하얗게 번쩍이는 순간 작은 오리지늄 나무를 꺼내면 100% 피할 수 있다. 효과음에 기대지 말 것. 제작자는 효과음에도 버그가 있다고 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 178,
+   "text": {
+    "zh-tw": "隕石可用{op:提弗洛斯}浮空時的被動防禦護罩擋下；沒有時就用終結技的無敵幀躲掉。",
+    "en": "Take a meteor on {op:提弗洛斯}'s passive Protective Barrier while she is Hovering, or, without it, dodge it with an ultimate's invincibility frames.",
+    "ja": "隕石は{op:提弗洛斯}が浮遊中に張るパッシブの防御シールドで防ぎ、ないときは必殺技の無敵時間で避ける。",
+    "ko": "운석은 {op:提弗洛斯}가 공중에 떠 있을 때의 패시브 방어 보호막으로 막고, 없으면 궁극기의 무적 시간으로 피한다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 195,
+   "text": {
+    "zh-tw": "第二階段打兩波小怪最穩，因為打完小怪{enemy:三位一体}也會掉血。",
+    "en": "Two waves of adds is the steadiest way through phase 2, because killing the adds also takes HP off {enemy:三位一体}.",
+    "ja": "第2段階は雑魚敵を2波倒すのが最も安定する。雑魚敵を倒すと{enemy:三位一体}のHPも減るからである。",
+    "ko": "2페이즈는 잡몹 두 웨이브를 처리하는 것이 가장 안정적이다. 잡몹을 처리하면 {enemy:三位一体}의 생명력도 줄기 때문이다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 219,
+   "text": {
+    "zh-tw": "第二階段只有兩種大範圍技能：原地插下四根柱子時要往外走；另一種大範圍攻擊則一定要貼到它身邊才不會被打到。",
+    "en": "Phase 2 has only two wide-area skills: when it plants four pillars where you stand, move outward; for the other wide-area attack, stay right next to it, where it cannot hit you.",
+    "ja": "第2段階の広範囲スキルは2種類だけ。その場に柱を4本立てるときは外側へ出る。もう一つの広範囲攻撃は、すぐそばに張り付けば当たらない。",
+    "ko": "2페이즈의 광역 스킬은 두 가지뿐이다. 그 자리에 기둥 네 개를 박을 때는 바깥으로 나가고, 다른 광역 공격은 바로 옆에 붙어 있어야 맞지 않는다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 245,
+   "text": {
+    "zh-tw": "不用緊張：拿滿獎勵很輕鬆，新手玩家可以放棄那點零碎獎勵。",
+    "en": "There is no need for pressure: the full rewards are easy, and new players can let the small extras go.",
+    "ja": "気負う必要はない。報酬を取りきるのは簡単で、初心者はわずかな上乗せ分を諦めてもよい。",
+    "ko": "긴장할 필요 없다. 보상을 다 받기는 쉽고, 신규 플레이어는 자잘한 추가 보상은 포기해도 된다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 278,
+   "text": {
+    "zh-tw": "第三階段會射出大量彈幕：跳過彈雨，再用普攻打掉它的隱身狀態。",
+    "en": "Phase 3 fires a heavy barrage: jump over the bullet rain, then basic attack to break its stealth.",
+    "ja": "第3段階は大量の弾幕を撃ってくる。弾の雨を飛び越え、通常攻撃でステルス状態を解除する。",
+    "ko": "3페이즈는 대량의 탄막을 쏜다. 탄막을 뛰어넘은 뒤 일반 공격으로 은신 상태를 깬다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 284,
+   "text": {
+    "zh-tw": "放大量彈幕時正是{op:噗切娜}的好時機：破隱後讓她直接一記頭槌撞上去。",
+    "en": "The heavy barrage is {op:噗切娜}'s moment: once the stealth is broken, have her charge straight in with a headbutt.",
+    "ja": "大量の弾幕を撃ってくるときは{op:噗切娜}の出番：ステルスを解除したら、そのまま頭突きで突っ込ませる。",
+    "ko": "대량의 탄막을 쏠 때가 {op:噗切娜}의 타이밍이다. 은신을 깬 뒤 바로 박치기로 들이받게 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "rotation",
+   "at": 290,
+   "team": "自然队",
+   "variant": {
+    "zh-tw": "第三階段",
+    "en": "phase 3",
+    "ja": "第3段階",
+    "ko": "3페이즈"
+   },
+   "steps": [
+    {
+     "who": null,
+     "do": "连携技*2",
+     "note": {
+      "zh-tw": "重複兩個連攜技",
+      "en": "repeat two combo skills",
+      "ja": "連携技2つを繰り返す",
+      "ko": "연계 스킬 두 개를 반복"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "保持在空中，暫時不用管地波",
+      "en": "stay airborne; the ground waves can be ignored for now",
+      "ja": "空中に留まり、地面の波動はひとまず気にしなくてよい",
+      "ko": "공중에 머물러, 지면 파동은 당분간 신경 쓰지 않아도 된다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 297,
+   "text": {
+    "zh-tw": "第三階段落地後要提防大粗雷射：先用{op:噗切娜}的盾擋一下，趕緊走進內圈，再放戰技重新立盾才能活；這是唯一需要注意、稍有難度的地方。",
+    "en": "After landing in phase 3, watch for the huge thick laser: block once with {op:噗切娜}'s shield, hurry into the inner circle, then cast her battle skill again to put the shield back up, or you will not survive; this is the only tricky part to watch.",
+    "ja": "第3段階で着地した後は極太レーザーに注意：まず{op:噗切娜}の盾で一度防ぎ、急いで内側の円に入り、もう一度戦技で盾を構え直さないと生き残れない。注意が必要でやや難しいのはここだけ。",
+    "ko": "3페이즈에서 착지한 뒤에는 굵은 레이저를 조심한다. 먼저 {op:噗切娜}의 방패로 한 번 막고, 서둘러 안쪽 원으로 들어간 뒤 배틀 스킬로 다시 방패를 들어야 살 수 있다. 주의가 필요하고 조금 어려운 부분은 여기뿐이다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 316,
+   "text": {
+    "zh-tw": "第三階段只有大雷射比較陰險：雷射又粗又大，會遮住視野。",
+    "en": "In phase 3 only the big laser is nasty: it is so thick and wide that it blocks the view.",
+    "ja": "第3段階で厄介なのは大レーザーだけ：太くて大きく、視界をふさぐ。",
+    "ko": "3페이즈에서 까다로운 것은 큰 레이저뿐이다. 굵고 커서 시야를 가린다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 323,
+   "text": {
+    "zh-tw": "作者認為難度 Ⅶ 比 Ⅵ 好打、建議大家都打 Ⅶ：它的大招等於白送，放大招時可以輸出，再用看特效的技巧就能百分之百躲掉。",
+    "en": "The creator finds difficulty Ⅶ easier than Ⅵ and recommends everyone play Ⅶ: its ultimate is a free opening, since you can deal damage during it, and with the trick of watching the effects you dodge it every time.",
+    "ja": "投稿者は難易度ⅦはⅥより戦いやすいとして、皆にⅦを勧める。その必殺技はただの隙で、撃っている間も攻撃でき、エフェクトを見る技を使えば確実に避けられる。",
+    "ko": "제작자는 난이도 Ⅶ이 Ⅵ보다 쉽다고 보고 모두에게 Ⅶ을 권한다. 그 궁극기는 사실상 공짜 기회로, 쓰는 동안 딜을 넣을 수 있고 이펙트를 보는 요령으로 100% 피할 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 339,
+   "text": {
+    "zh-tw": "難度 Ⅷ 無法極限閃避，就多用{op:噗切娜}的盾去擋傷害。",
+    "en": "On difficulty Ⅷ, with no perfect dodge, lean more on {op:噗切娜}'s shield to block the damage.",
+    "ja": "難易度Ⅷではジャスト回避ができないので、{op:噗切娜}の盾でダメージを防ぐ場面を増やす。",
+    "ko": "난이도 Ⅷ에서는 극한 회피를 할 수 없으니 {op:噗切娜}의 방패로 피해를 더 많이 막는다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "stage:indie_hard034",
+   "at": 343,
+   "text": {
+    "zh-tw": "大彈幕來時，先用智{op:诀}放減速，再讓{op:噗切娜}去擋；她不擋必死，這一擋擋下了隕石和所有彈幕。",
+    "en": "When the big barrage comes, slow it with Intellect {op:诀} first, then have {op:噗切娜} block: without her block it is certain death, and her block stops the meteor and all the bullets.",
+    "ja": "大きな弾幕が来たら、まず知性{op:诀}で減速をかけ、{op:噗切娜}に防がせる。防がなければ確実に倒れる。この防御で隕石と弾幕をすべて防いでいる。",
+    "ko": "큰 탄막이 오면 먼저 지능 {op:诀}로 감속을 걸고 {op:噗切娜}가 막게 한다. 막지 못하면 반드시 죽는다. 이 방어로 운석과 모든 탄막을 막아 낸다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "rotation",
+   "at": 358,
+   "team": "自然队",
+   "variant": {
+    "zh-tw": "失衡後收尾",
+    "en": "the finish after a Stagger",
+    "ja": "ブレイク後の締め",
+    "ko": "불균형 후 마무리"
+   },
+   "steps": [
+    {
+     "who": "诀",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "掛上脆弱，讓處決吃到",
+      "en": "applies Susceptibility for the finisher to benefit from",
+      "ja": "脆弱を付与し、終撃に乗せる",
+      "ko": "취약을 걸어 처형에 적용되게 한다"
+     }
+    },
+    {
+     "who": null,
+     "do": null,
+     "note": {
+      "zh-tw": "處決",
+      "en": "the finisher",
+      "ja": "終撃",
+      "ko": "처형"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "升空後接連攜技，盡量不要落地；隕石衝擊用{op:提弗洛斯}的被動防禦護罩擋",
+      "en": "go airborne, then the combo skills; try not to land, and take the meteor impact on her passive Protective Barrier",
+      "ja": "空中に飛び上がって連携技へ。なるべく着地せず、隕石の衝撃は{op:提弗洛斯}のパッシブの防御シールドで防ぐ",
+      "ko": "공중으로 떠오른 뒤 연계 스킬. 되도록 착지하지 말고, 운석 충격은 {op:提弗洛斯}의 패시브 방어 보호막으로 막는다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "reason",
+   "topic": "stage:indie_hard034",
+   "at": 371,
+   "text": {
+    "zh-tw": "這次失衡必須把它打倒：否則第三次失衡後{enemy:三位一体}的傷害高到根本扛不住。",
+    "en": "It has to go down during this Stagger: otherwise, after the third Stagger, {enemy:三位一体} hits far too hard to withstand.",
+    "ja": "このブレイク中に倒しきる必要がある。さもないと3回目のブレイク後、{enemy:三位一体}のダメージが高すぎて耐えられない。",
+    "ko": "이번 불균형 동안 반드시 쓰러뜨려야 한다. 그렇지 않으면 세 번째 불균형 이후 {enemy:三位一体}의 피해가 너무 높아 버틸 수 없다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "team:自然队",
+   "at": 376,
+   "text": {
+    "zh-tw": "最後一箭要吃到{gear:拓荒}與{gear:长息}的全部增傷。",
+    "en": "Land the last arrow with both the {gear:拓荒} and the {gear:长息} damage buffs active.",
+    "ja": "最後の一矢は{gear:拓荒}と{gear:长息}の与ダメージアップをすべて乗せて撃つ。",
+    "ko": "마지막 화살은 {gear:拓荒}와 {gear:长息}의 피해 증가를 모두 받은 상태로 쏜다."
+   }
+  },
+  {
+   "source": "damaohouhou-trinity",
+   "kind": "tip",
+   "topic": "team:自然队",
+   "at": 388,
+   "text": {
+    "zh-tw": "這套技能軸不難，能湊出這支隊伍就一定要試試。",
+    "en": "The rotation is not hard; if you can put this team together, it is well worth trying.",
+    "ja": "このスキル回しは難しくない。この編成を組めるなら、ぜひ試してほしい。",
+    "ko": "이 스킬 순서는 어렵지 않다. 이 파티를 꾸릴 수 있다면 꼭 시도해 볼 만하다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 6,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "這關比{stage:indie_hard034}簡單得多。",
+    "en": "This stage is much easier than {stage:indie_hard034}.",
+    "ja": "このステージは{stage:indie_hard034}よりずっと簡単。",
+    "ko": "이 스테이지는 {stage:indie_hard034}보다 훨씬 쉽다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "team",
+   "at": 8,
+   "key": "祀诀汤噗",
+   "stage": "indie_hard035",
+   "label": {
+    "zh-tw": "祀訣湯噗",
+    "en": "{op:祀}–{op:诀}–{op:汤汤}–{op:噗切娜} team",
+    "ja": "{op:祀}・{op:诀}・{op:汤汤}・{op:噗切娜}チーム",
+    "ko": "{op:祀}·{op:诀}·{op:汤汤}·{op:噗切娜} 파티"
+   },
+   "members": [
+    [
+     "诀"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "噗切娜"
+    ]
+   ],
+   "note": {
+    "zh-tw": "推薦用於難度Ⅷ，操作非常簡單；{op:诀}為陣訣·智；畫面中四人皆為 90 級，{op:诀}、{op:祀}、{op:汤汤}潛能 0，{op:噗切娜}潛能 5",
+    "en": "recommended for Difficulty Ⅷ and very easy to play; {op:诀} in Array Arcana: INT; all four are shown at level 90, {op:诀}, {op:祀} and {op:汤汤} at Potential 0 and {op:噗切娜} at Potential 5",
+    "ja": "難易度Ⅷ向けの推奨編成で、操作は非常に簡単。{op:诀}は陣訣・知。画面では4人ともLv.90で、{op:诀}、{op:祀}、{op:汤汤}は潜在0、{op:噗切娜}は潜在5",
+    "ko": "난이도 Ⅷ 추천 파티로, 조작이 매우 쉽다. {op:诀}는 진결 · 지혜. 화면에서 네 명 모두 90레벨이며, {op:诀}, {op:祀}, {op:汤汤}는 잠재 능력 0, {op:噗切娜}는 잠재 능력 5"
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 20,
+   "topic": "team:祀诀汤噗",
+   "text": {
+    "zh-tw": "終結技可以對齊{enemy:聂菲斯}的失衡施放。",
+    "en": "The ultimates can be lined up with {enemy:聂菲斯}'s Stagger.",
+    "ja": "必殺技は{enemy:聂菲斯}のブレイクに合わせて撃てばよい。",
+    "ko": "궁극기는 {enemy:聂菲斯}의 불균형에 맞춰 사용하면 된다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "reason",
+   "at": 21,
+   "topic": "team:祀诀汤噗",
+   "text": {
+    "zh-tw": "只要{op:噗切娜}的裝備穿對，生存方面基本沒有壓力。",
+    "en": "As long as {op:噗切娜} wears the right gear, survival is hardly a concern.",
+    "ja": "{op:噗切娜}の装備さえ正しければ、生存面はほぼ心配ない。",
+    "ko": "{op:噗切娜}의 장비만 제대로 갖추면 생존은 거의 부담이 없다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 26,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "開場時{enemy:聂菲斯}會跳到空中、身上出現紅圈：按畫面右側的互動鍵（R 鍵）起飛，再接普攻打出下墜攻擊，就能打斷紅圈。",
+    "en": "At the start {enemy:聂菲斯} leaps into the air with a red circle on her: press the interact button on the right of the screen (R) to take off, then a basic attack for a Dive Attack, which interrupts the red circle.",
+    "ja": "開幕で{enemy:聂菲斯}が空中に跳び、体に赤い円が出る。画面右側のインタラクトボタン（Rキー）で飛び上がり、通常攻撃で落下攻撃を出せば赤い円を中断できる。",
+    "ko": "시작하면 {enemy:聂菲斯}가 공중으로 뛰어오르며 몸에 빨간 원이 나타난다. 화면 오른쪽의 상호작용 버튼(R 키)으로 날아오른 뒤 일반 공격으로 낙하 공격을 하면 빨간 원을 끊을 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "rotation",
+   "at": 35,
+   "team": "祀诀汤噗",
+   "variant": {
+    "zh-tw": "從頭到尾都用的輸出流程（充能軸）",
+    "en": "the damage loop used from start to finish (an ultimate-charging rotation)",
+    "ja": "最初から最後まで使う火力ループ（チャージ型のスキル回し）",
+    "ko": "처음부터 끝까지 쓰는 딜 순서(충전형 순서)"
+   },
+   "steps": [
+    {
+     "who": "祀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "掛一層寒冷附著",
+      "en": "one Cryo Infliction stack",
+      "ja": "寒冷付着を1段階",
+      "ko": "냉기 부착 1스택"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "连携技"
+    },
+    {
+     "who": "汤汤",
+     "do": "战技",
+     "note": {
+      "zh-tw": "再掛一層寒冷附著",
+      "en": "a second Cryo Infliction stack",
+      "ja": "寒冷付着をもう1段階",
+      "ko": "냉기 부착 1스택 추가"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "引爆，把寒冷附著轉為腐蝕",
+      "en": "detonates, turning the Cryo Infliction into Corrosion",
+      "ja": "起爆し、寒冷付着を腐食に変える",
+      "ko": "기폭해 냉기 부착을 부식으로 바꾼다"
+     }
+    },
+    {
+     "who": "祀",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "收尾",
+      "en": "closes the loop",
+      "ja": "締め",
+      "ko": "마무리"
+     }
+    }
+   ]
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 47,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第一波打完後，{enemy:聂菲斯}會閃走並使用時停技能；這個技能有兩種形態，一種閃避就能躲，另一種要跳起來躲。",
+    "en": "After the first wave {enemy:聂菲斯} teleports away and uses a time-stop skill in one of two forms: one is avoided by dodging, the other by jumping.",
+    "ja": "第1波の後、{enemy:聂菲斯}は瞬間移動して時間停止スキルを使う。形態は2種類で、一方は回避で、もう一方はジャンプでかわす。",
+    "ko": "첫 번째 공세가 끝나면 {enemy:聂菲斯}가 순간이동해 시간 정지 스킬을 쓴다. 두 가지 형태가 있으며, 하나는 회피로, 다른 하나는 점프로 피한다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "reason",
+   "at": 54,
+   "topic": "team:祀诀汤噗",
+   "text": {
+    "zh-tw": "這些技能就算沒躲開也無妨：{op:噗切娜}在隊上就撐得住。",
+    "en": "Getting hit by these skills is no problem: {op:噗切娜} keeps the team alive.",
+    "ja": "これらのスキルを受けてしまっても構わない。{op:噗切娜}がいればチームは持ちこたえる。",
+    "ko": "이 스킬들에 맞아도 문제없다. {op:噗切娜}가 있으면 파티가 버틴다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 57,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "{enemy:聂菲斯}閃現到遠處時會放衝擊波，衝擊波有兩種；遇到第一種時連跳兩下，再接 R 鍵大跳，然後用下墜攻擊打斷。",
+    "en": "When {enemy:聂菲斯} teleports far away she releases one of two shockwaves; against the first, jump twice, then the big jump on R, then a Dive Attack to interrupt her.",
+    "ja": "{enemy:聂菲斯}が遠くへ瞬間移動すると衝撃波を放つ。衝撃波は2種類あり、1つ目には2回ジャンプしてからRキーの大ジャンプ、続けて落下攻撃で中断する。",
+    "ko": "{enemy:聂菲斯}가 멀리 순간이동하면 충격파를 쓴다. 충격파는 두 종류이며, 첫 번째에는 두 번 점프한 뒤 R 키 큰 점프, 이어서 낙하 공격으로 끊는다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 76,
+   "topic": "team:祀诀汤噗",
+   "text": {
+    "zh-tw": "打的過程中可以把{op:祀}的球（墨魂）拉出來。",
+    "en": "During the fight you can pull out {op:祀}'s ball (Inksoul).",
+    "ja": "戦闘中に{op:祀}の球（墨魂）を引き出してよい。",
+    "ko": "싸우는 동안 {op:祀}의 구슬(묵혼)을 끌어낼 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "reason",
+   "at": 81,
+   "topic": "team:祀诀汤噗",
+   "text": {
+    "zh-tw": "受到傷害時，{op:噗切娜}的連攜技必定命中，能幫我們回血。",
+    "en": "When you take damage, {op:噗切娜}'s combo skill always lands and heals you.",
+    "ja": "ダメージを受けると、{op:噗切娜}の連携技は必ず命中してHPを回復してくれる。",
+    "ko": "피해를 받으면 {op:噗切娜}의 연계 스킬이 반드시 명중해 생명력을 회복해 준다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 86,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "遇到第二種衝擊波時，直接按 R 鍵起飛，再接下墜攻擊。",
+    "en": "Against the second shockwave, take off with R straight away, then a Dive Attack.",
+    "ja": "2つ目の衝撃波には、すぐにRキーで飛び上がり、落下攻撃を続ける。",
+    "ko": "두 번째 충격파에는 바로 R 키로 날아올라 낙하 공격을 잇는다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "rotation",
+   "at": 103,
+   "team": "祀诀汤噗",
+   "variant": {
+    "zh-tw": "第一階段的失衡爆發",
+    "en": "the phase 1 Stagger burst",
+    "ja": "第1段階のブレイク時の火力集中",
+    "ko": "1페이즈 불균형 폭딜"
+   },
+   "steps": [
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "{enemy:聂菲斯}即將失衡時",
+      "en": "as {enemy:聂菲斯} is about to be Staggered",
+      "ja": "{enemy:聂菲斯}がブレイク寸前のとき",
+      "ko": "{enemy:聂菲斯}가 곧 불균형 상태가 될 때"
+     }
+    },
+    {
+     "who": "祀",
+     "do": "终结技"
+    },
+    {
+     "who": "诀",
+     "do": "重击",
+     "note": {
+      "zh-tw": "先處決{enemy:聂菲斯}，再打一次重擊，解鎖{op:诀}的第二段終結技",
+      "en": "first a Finisher on {enemy:聂菲斯}, then a Final Strike unlocks the second stage of {op:诀}'s ultimate",
+      "ja": "先に{enemy:聂菲斯}に終撃を入れ、さらに重攻撃を当てると{op:诀}の必殺技の2段目が解放される",
+      "ko": "먼저 {enemy:聂菲斯}를 처형하고, 강력한 일격을 한 번 더 넣으면 {op:诀}의 궁극기 2단계가 풀린다"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "战技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "第二段",
+      "en": "the second stage",
+      "ja": "2段目",
+      "ko": "2단계"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:祀}的球（墨魂）也跟著引爆，直接進入第二階段",
+    "en": "{op:祀}'s ball (Inksoul) bursts as well, and the fight goes straight into phase 2",
+    "ja": "{op:祀}の球（墨魂）も起爆し、そのまま第2段階に入る",
+    "ko": "{op:祀}의 구슬(묵혼)도 터지고, 바로 2페이즈로 넘어간다"
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 121,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第二階段開始時可以狂按閃避鍵，這一波有機率躲掉。",
+    "en": "When phase 2 starts, mash the dodge button: there is a chance to evade this wave.",
+    "ja": "第2段階の開始時は回避ボタンを連打する。この攻撃は確率でかわせる。",
+    "ko": "2페이즈가 시작되면 회피 버튼을 연타한다. 이 공격은 확률적으로 피할 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 127,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "{enemy:聂菲斯}出現雙紅圈時，可以先用一個戰技再接下墜攻擊，也可以用兩個技能打斷。",
+    "en": "When {enemy:聂菲斯} shows a double red circle, use a battle skill and then a Dive Attack, or interrupt her with two skills.",
+    "ja": "{enemy:聂菲斯}に二重の赤い円が出たら、戦技を1つ使ってから落下攻撃を出すか、スキル2つで中断する。",
+    "ko": "{enemy:聂菲斯}에게 이중 빨간 원이 나타나면 배틀 스킬 하나를 쓴 뒤 낙하 공격을 하거나, 스킬 두 개로 끊는다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "rotation",
+   "at": 134,
+   "team": "祀诀汤噗",
+   "variant": {
+    "zh-tw": "第二階段",
+    "en": "phase 2",
+    "ja": "第2段階",
+    "ko": "2페이즈"
+   },
+   "steps": [
+    {
+     "who": "祀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "掛一層寒冷附著",
+      "en": "one Cryo Infliction stack",
+      "ja": "寒冷付着を1段階",
+      "ko": "냉기 부착 1스택"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "战技",
+     "note": {
+      "zh-tw": "掛第二層寒冷附著",
+      "en": "the second Cryo Infliction stack",
+      "ja": "寒冷付着の2段階目",
+      "ko": "냉기 부착 2스택째"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:诀}的戰技可以先留著；第二階段可以掛到四層寒冷附著、四級腐蝕",
+    "en": "{op:诀}'s battle skill can be held back; in phase 2 you can build up to 4 Cryo Infliction stacks and level-4 Corrosion",
+    "ja": "{op:诀}の戦技は温存してよい。第2段階では寒冷付着4段階、レベル4の腐食まで積める",
+    "ko": "{op:诀}의 배틀 스킬은 아껴 둬도 된다. 2페이즈에서는 냉기 부착 4스택, 4레벨 부식까지 쌓을 수 있다"
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "reason",
+   "at": 145,
+   "topic": "team:祀诀汤噗",
+   "text": {
+    "zh-tw": "{op:噗切娜}的治療量很大：配上這套裝備，每次治療都能補回一大截生命值。",
+    "en": "{op:噗切娜} is a powerful healer: in this gear, each heal brings back a large chunk of HP.",
+    "ja": "{op:噗切娜}は回復量が大きく、この装備なら1回の回復でHPを大きく戻せる。",
+    "ko": "{op:噗切娜}는 회복량이 커서, 이 장비라면 한 번의 회복으로 생명력을 크게 되돌린다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 151,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第二階段的{enemy:聂菲斯}會抓人；被抓住後接著出現的紅圈，可用{op:汤汤}的終結技或其他幹員的技能打斷。",
+    "en": "In phase 2 {enemy:聂菲斯} grabs; the red circle that comes after a grab can be interrupted with {op:汤汤}'s ultimate or any other operator's skill.",
+    "ja": "第2段階の{enemy:聂菲斯}は掴み攻撃を使う。掴まれた後に出る赤い円は、{op:汤汤}の必殺技や他のオペレーターのスキルで中断できる。",
+    "ko": "2페이즈의 {enemy:聂菲斯}는 잡기 공격을 쓴다. 잡힌 뒤 나오는 빨간 원은 {op:汤汤}의 궁극기나 다른 오퍼레이터의 스킬로 끊을 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 161,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第二階段可以考慮給{enemy:聂菲斯}掛四層寒冷附著，再轉成四級腐蝕，傷害會更高一些。",
+    "en": "In phase 2, consider stacking 4 Cryo Infliction stacks on {enemy:聂菲斯} and turning them into level-4 Corrosion, for somewhat higher damage.",
+    "ja": "第2段階では{enemy:聂菲斯}に寒冷付着を4段階付けてからレベル4の腐食に変えると、ダメージが少し高くなる。",
+    "ko": "2페이즈에서는 {enemy:聂菲斯}에게 냉기 부착 4스택을 쌓은 뒤 4레벨 부식으로 바꾸는 것을 고려할 만하다. 피해가 조금 더 높아진다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "reason",
+   "at": 168,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "此階段只有兩個時機打得動{enemy:聂菲斯}：打斷她的紅圈之後，或她進入失衡之後。",
+    "en": "In this phase damage gets through to {enemy:聂菲斯} only after her red circle is interrupted or once she is Staggered.",
+    "ja": "この段階で{enemy:聂菲斯}にダメージが通るのは、赤い円を中断した後か、ブレイク状態になった後だけ。",
+    "ko": "이 페이즈에서 {enemy:聂菲斯}에게 피해가 들어가는 때는 빨간 원을 끊은 뒤나 불균형 상태가 된 뒤뿐이다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "rotation",
+   "at": 183,
+   "team": "祀诀汤噗",
+   "variant": {
+    "zh-tw": "第二階段打進失衡",
+    "en": "into the phase 2 Stagger",
+    "ja": "第2段階のブレイク",
+    "ko": "2페이즈 불균형"
+   },
+   "steps": [
+    {
+     "who": "汤汤",
+     "do": "战技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "战技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "{enemy:聂菲斯}即將失衡時",
+      "en": "as {enemy:聂菲斯} is about to be Staggered",
+      "ja": "{enemy:聂菲斯}がブレイク寸前のとき",
+      "ko": "{enemy:聂菲斯}가 곧 불균형 상태가 될 때"
+     }
+    },
+    {
+     "who": "噗切娜",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "打失衡",
+      "en": "to push her into Stagger",
+      "ja": "ブレイクさせるため",
+      "ko": "불균형 상태로 만들기 위해"
+     }
+    }
+   ]
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 201,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "{enemy:聂菲斯}在 15% 生命值時進入第三階段；進入之前要切換{op:噗切娜}為主控幹員，最後用她單挑。",
+    "en": "{enemy:聂菲斯} enters phase 3 at 15% HP; before that, switch to {op:噗切娜} as the controlled operator and fight the final duel with her.",
+    "ja": "{enemy:聂菲斯}はHP15%で第3段階に入る。その前に{op:噗切娜}を操作中のオペレーターに切り替え、最後の一騎打ちは彼女で戦う。",
+    "ko": "{enemy:聂菲斯}는 생명력 15%에서 3페이즈에 들어간다. 그 전에 {op:噗切娜}를 메인 컨트롤 오퍼레이터로 바꾸고, 마지막 일대일은 그녀로 싸운다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 210,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第三階段不需要打輸出，只要把{enemy:聂菲斯}打進失衡再處決就結束了。",
+    "en": "Phase 3 needs no damage: Stagger {enemy:聂菲斯} and land a Finisher, and the fight is over.",
+    "ja": "第3段階では火力は不要で、{enemy:聂菲斯}をブレイクさせて終撃を入れれば終わる。",
+    "ko": "3페이즈에서는 딜이 필요 없다. {enemy:聂菲斯}를 불균형 상태로 만들어 처형하면 끝난다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 224,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "最後的單挑有單紅圈與雙紅圈；遇到雙紅圈，可以跳起砸一下，再拿{op:噗切娜}的盾砸一下。",
+    "en": "The final duel has single and double red circles; against a double red circle, jump and slam once, then slam once with {op:噗切娜}'s shield.",
+    "ja": "最後の一騎打ちには単発と二重の赤い円がある。二重の赤い円には、ジャンプして1回叩きつけ、続けて{op:噗切娜}の盾で1回叩く。",
+    "ko": "마지막 일대일에는 단일 빨간 원과 이중 빨간 원이 있다. 이중 빨간 원에는 점프해서 한 번 내려찍고, 이어서 {op:噗切娜}의 방패로 한 번 내려찍는다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "at": 235,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "腳下出現紅圈時，直接用{op:噗切娜}的盾，也就是她的戰技{skill:噗切娜:battle}擋下。",
+    "en": "When a red circle appears under your feet, block it with {op:噗切娜}'s shield, her battle skill {skill:噗切娜:battle}.",
+    "ja": "足元に赤い円が出たら、{op:噗切娜}の盾、つまり戦技{skill:噗切娜:battle}で防ぐ。",
+    "ko": "발밑에 빨간 원이 나타나면 {op:噗切娜}의 방패, 즉 배틀 스킬 {skill:噗切娜:battle}로 막는다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "tip",
+   "reply": 322662086929,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "照這個思路，{op:提弗洛斯}隊可以把{op:梨诺}換成{op:噗切娜}，第三階段以{op:噗切娜}為主控幹員。",
+    "en": "To follow this approach, a {op:提弗洛斯} team can swap {op:梨诺} for {op:噗切娜} and control {op:噗切娜} in phase 3.",
+    "ja": "この考え方に沿うなら、{op:提弗洛斯}チームの{op:梨诺}を{op:噗切娜}に替え、第3段階は{op:噗切娜}を操作すればよい。",
+    "ko": "이 방식을 따르려면 {op:提弗洛斯} 파티의 {op:梨诺}를 {op:噗切娜}로 바꾸고, 3페이즈에서는 {op:噗切娜}를 메인 컨트롤로 쓰면 된다."
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "build",
+   "at": 284,
+   "team": "祀诀汤噗",
+   "operator": "诀",
+   "gear": [
+    "动火用"
+   ],
+   "note": {
+    "zh-tw": "3 件{gear:动火用}加{piece:生物辅助护板}",
+    "en": "3 {gear:动火用} pieces plus {piece:生物辅助护板}",
+    "ja": "{gear:动火用}3点＋{piece:生物辅助护板}",
+    "ko": "{gear:动火用} 3개 + {piece:生物辅助护板}"
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "build",
+   "at": 287,
+   "team": "祀诀汤噗",
+   "operator": "祀",
+   "gear": [
+    "50式应龙"
+   ],
+   "note": {
+    "zh-tw": "{gear:50式应龙}套裝加一塊護板（畫面中與{op:诀}的{piece:生物辅助护板}相同）",
+    "en": "the {gear:50式应龙} set plus a slab (on screen the same {piece:生物辅助护板} as {op:诀}'s)",
+    "ja": "{gear:50式应龙}セット＋プレート（画面では{op:诀}と同じ{piece:生物辅助护板}）",
+    "ko": "{gear:50式应龙} 세트 + 보호판(화면상 {op:诀}와 같은 {piece:生物辅助护板})"
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "build",
+   "at": 289,
+   "team": "祀诀汤噗",
+   "operator": "汤汤",
+   "gear": [
+    "碾骨"
+   ],
+   "note": {
+    "zh-tw": "{gear:碾骨}套裝加一塊護板（畫面中與{op:诀}的{piece:生物辅助护板}相同）",
+    "en": "the {gear:碾骨} set plus a slab (on screen the same {piece:生物辅助护板} as {op:诀}'s)",
+    "ja": "{gear:碾骨}セット＋プレート（画面では{op:诀}と同じ{piece:生物辅助护板}）",
+    "ko": "{gear:碾骨} 세트 + 보호판(화면상 {op:诀}와 같은 {piece:生物辅助护板})"
+   }
+  },
+  {
+   "source": "yuezhou-nephis",
+   "kind": "build",
+   "at": 291,
+   "team": "祀诀汤噗",
+   "operator": "噗切娜",
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "純治療裝：護手帶意志、力量、治療效率，兩個配件帶意志、治療效率，護甲用帶意志、治療效率的散件；{gear:生物辅助} 3 件套效果生效，治療效率合計 +90.3%",
+    "en": "a full healing loadout: gloves with Will, Strength and Treatment Efficiency, both kits with Will and Treatment Efficiency, and a loose armor piece with Will and Treatment Efficiency; the {gear:生物辅助} 3-piece effect is active, for Treatment Efficiency +90.3% in all",
+    "ja": "回復特化の装備：腕は意志・筋力・回復効率、アクセサリー2つは意志・回復効率、胴は意志・回復効率の単品。{gear:生物辅助}の3点セット効果が有効で、回復効率は合計+90.3%",
+    "ko": "치유 전용 장비: 보호 장갑은 의지·힘·치유 효율, 부품 두 개는 의지·치유 효율, 방어구는 의지·치유 효율의 단품. {gear:生物辅助} 3개 세트 효과가 적용되어 치유 효율 합계 +90.3%"
    }
   }
  ]

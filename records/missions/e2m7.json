@@ -1,0 +1,1347 @@
+{
+ "id": "e2m7",
+ "name": {
+  "en": "Lodespring Crossing",
+  "zh-TW": "踏足礦脈",
+  "zh-CN": "踏足矿脉",
+  "ja": "鉱脈踏込",
+  "ko": "광맥 진입"
+ },
+ "description": {
+  "en": "To counter the danger in the Origin Lodespring, you need to destroy all Ankhors and eliminate the shockwave threat.",
+  "zh-TW": "面對礦脈源區危險的局面，管理員一行人需要將錨點盡數破壞，消除震盪波帶來的威脅。",
+  "zh-CN": "面对矿脉源区危险的局面，管理员一行需要将锚点尽数破坏，消除震荡波带来的威胁。",
+  "ja": "鉱山エリアが危ない。パルス波から住民を守るため、すべてのアンカーを破壊しよう。",
+  "ko": "광맥 구역의 위기를 대처하기 위해 관리자 일행은 모든 앵커를 파괴해 충격파로 인한 위협을 제거해야 한다."
+ },
+ "parts": [
+  "e2m7"
+ ],
+ "chapter": {
+  "n": 1,
+  "num": {
+   "en": "Chapter I",
+   "zh-TW": "第一章",
+   "zh-CN": "第一章",
+   "ja": "第一章",
+   "ko": "1장"
+  },
+  "name": {
+   "en": "The Veiled Skies",
+   "zh-TW": "帷幕下的天空",
+   "zh-CN": "帷幕下的天空",
+   "ja": "帷に沈む空",
+   "ko": "장막에 가려진 하늘"
+  }
+ },
+ "process": {
+  "ep": 3,
+  "num": {
+   "en": "Process Ⅲ",
+   "zh-TW": "進度III",
+   "zh-CN": "进程Ⅲ",
+   "ja": "プロセスⅢ",
+   "ko": "프로세스 III"
+  },
+  "name": {
+   "en": "Path of Ascension",
+   "zh-TW": "登途之路",
+   "zh-CN": "登途之路",
+   "ja": "踏み出す一歩",
+   "ko": "여정의 길"
+  }
+ },
+ "prev": {
+  "id": "e2m6",
+  "name": {
+   "en": "Shattered Veins",
+   "zh-TW": "礦脈斷章",
+   "zh-CN": "矿脉断章",
+   "ja": "鉱山断章",
+   "ko": "잊힌 광맥의 이야기"
+  }
+ },
+ "next": {
+  "id": "e2m8",
+  "name": {
+   "en": "Cradle of the Ages",
+   "zh-TW": "世代搖籃",
+   "zh-CN": "世代摇篮",
+   "ja": "時代揺籠",
+   "ko": "세대의 요람"
+  }
+ },
+ "steps": [
+  {
+   "quests": [
+    "e2m7_q#20"
+   ],
+   "objectives": [
+    {
+     "en": "Destroy all the Ankhors at the Origin Lodespring",
+     "zh-TW": "破壞礦脈源區所有錨點",
+     "zh-CN": "破坏矿脉源区所有锚点",
+     "ja": "鉱山エリアのアンカーをすべて破壊する",
+     "ko": "광맥 구역의 모든 앵커를 파괴하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m7_q#2"
+   ],
+   "objectives": [
+    {
+     "en": "Destroy the first Ankhor",
+     "zh-TW": "破壞第一枚錨點",
+     "zh-CN": "破坏第一枚锚点",
+     "ja": "1つ目のアンカーを破壊する",
+     "ko": "첫 번째 앵커를 파괴하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m7_q#13",
+    "e2m7_q#3",
+    "e2m7_q#10"
+   ],
+   "objectives": [
+    {
+     "en": "Destroy the second Ankhor",
+     "zh-TW": "破壞第二枚錨點",
+     "zh-CN": "破坏第二枚锚点",
+     "ja": "2つ目のアンカーを破壊する",
+     "ko": "두 번째 앵커를 파괴하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m7_q#4"
+   ],
+   "objectives": [
+    {
+     "en": "Talk to the survey team member",
+     "zh-TW": "與探查隊隊員交談",
+     "zh-CN": "与探查队队员交谈",
+     "ja": "調査隊員と話す",
+     "ko": "탐사대원과 대화하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m7_q#8",
+    "e2m7_q#5"
+   ],
+   "objectives": [
+    {
+     "en": "Destroy the third Ankhor",
+     "zh-TW": "破壞第三枚錨點",
+     "zh-CN": "破坏第三枚锚点",
+     "ja": "3つ目のアンカーを破壊する",
+     "ko": "세 번째 앵커를 파괴하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m7_q#7"
+   ],
+   "objectives": [
+    {
+     "en": "Defeat the Aggeloi",
+     "zh-TW": "擊敗天使",
+     "zh-CN": "击败天使",
+     "ja": "アンゲロスを倒す",
+     "ko": "아겔로스를 처치하기"
+    }
+   ],
+   "dialogues": []
+  },
+  {
+   "quests": [
+    "e2m7_q#6",
+    "e2m7_q#9"
+   ],
+   "objectives": [
+    {
+     "en": "Destroy the third Ankhor",
+     "zh-TW": "破壞第三枚錨點",
+     "zh-CN": "破坏第三枚锚点",
+     "ja": "3つ目のアンカーを破壊する",
+     "ko": "세 번째 앵커를 파괴하기"
+    }
+   ],
+   "dialogues": []
+  }
+ ],
+ "other": [
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m7_2",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m7_2_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Nailed it!",
+        "zh-TW": "搞定了！",
+        "zh-CN": "搞定了！",
+        "ja": "お、できた！",
+        "ko": "됐다!"
+       }
+      },
+      {
+       "key": "dlg_e2m7_2_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "There's a wall of light blocking the way... Is this the barrier Royle was talking about?",
+        "zh-TW": "路上有一道「光牆」……是羅伊爾提到過的屏障嗎？",
+        "zh-CN": "路上有一道“光墙”……是罗伊尔提到过的屏障吗？",
+        "ja": "「光の壁」が見えるけど……あれ、ロイルが言ってたバリアかな。",
+        "ko": "길에 있는 저 '빛이 나는 벽'이... 로일 씨가 말했던 그 보호벽이야?"
+       }
+      },
+      {
+       "key": "dlg_e2m7_2_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "You're probably right.",
+        "zh-TW": "應該沒錯。",
+        "zh-CN": "应该没错。",
+        "ja": "ええ、おそらく……",
+        "ko": "아마 맞을 거야."
+       }
+      },
+      {
+       "key": "dlg_e2m7_2_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "When we destroyed the Ankhor, that barrier seemed to change as well.",
+        "zh-TW": "我們破壞剛才那個錨點的時候，屏障好像有變化。",
+        "zh-CN": "我们破坏刚才那个锚点的时候，屏障好像有变化。",
+        "ja": "さっきアンカーを破壊したときに、バリアにも変化があったみたいね。",
+        "ko": "방금 앵커를 파괴했을 때, 벽에 변화가 있었던 것 같은데..."
+       }
+      },
+      {
+       "key": "dlg_e2m7_2_005",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Yeah. A piece is obviously missing from the symbols! These Ankhors definitely have something to do with this barrier.",
+        "zh-TW": "對，上面的圖案明顯缺了一塊！錨點和這裡的屏障是有關的。",
+        "zh-CN": "对，上面的图案明显缺了一块！锚点和这里的屏障是有关的。",
+        "ja": "ほんとだ！　上にあった模様みたいなの、ちょっと無くなってる……アンカーとバリアは関係あるってことだね。",
+        "ko": "어, 진짜 그림의 일부분이 사라졌어! 분명 이 보호벽이랑 뭔가 관련이 있을 거야!"
+       }
+      },
+      {
+       "key": "dlg_e2m7_2_009",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The Ankhors are slowing our progress to reach the Cradle of the Ages...",
+        "zh-TW": "錨點在阻擋我們前往世代搖籃……",
+        "zh-CN": "锚点在阻挡我们前往世代摇篮……",
+        "ja": "つまり、アンカーが時代揺籠への道を塞いでいる……",
+        "ko": "세대의 요람으로 가지 못하도록 앵커가 우릴 막고 있는 건가..."
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m7_2_1_001",
+         "text": {
+          "en": "The strange red light is not emitted by the Ankhors.",
+          "zh-TW": "紅色的異光不是從這幾個錨點發出的。",
+          "zh-CN": "红色的异光不是从这几个锚点发出的。",
+          "ja": "赤い光は、アンカーから出ているわけではないみたいだね。",
+          "ko": "붉은빛은 이 앵커들한테서 나온 게 아니야."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m7_2_1_002",
+         "text": {
+          "en": "Something lurks in the ruins of the Great Oak.",
+          "zh-TW": "大樹殘骸裡，一定還有什麼東西在蠢蠢欲動。",
+          "zh-CN": "大树残骸里，肯定还有什么东西在蠢蠢欲动。",
+          "ja": "樹があった場所に、何かが潜んでいるかもしれない。",
+          "ko": "나무 잔해 속에 분명 뭔가 더 있을 거야."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m7_2_007",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Indeed. We know little about the situation in this area. Stay vigilant, team.",
+        "zh-TW": "是的，不能掉以輕心，我們對裡面的情況還沒有任何瞭解。",
+        "zh-CN": "是的，不能掉以轻心，我们对里面的情况还没有任何了解。",
+        "ja": "ええ、油断はできません。中の状況について、まだ何もわかっていませんから。",
+        "ko": "맞아, 절대 방심하면 안 돼. 아직 안쪽 상황에 대해선 잘 모르니까."
+       }
+      },
+      {
+       "key": "dlg_e2m7_2_008",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's go and take out the remaining Ankhors.",
+        "zh-TW": "走吧，先處理掉剩下的錨點。",
+        "zh-CN": "走吧，先处理掉剩下的锚点。",
+        "ja": "行きましょう。残りのアンカーを先に処理しなくては。",
+        "ko": "가자, 먼저 남은 앵커들을 처리해야 해."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m7_5",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m7_5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "This is such a hassle... Luckily we have these Originium branches.",
+        "zh-TW": "比想像中還要麻煩……多虧了這些源石樹枝。",
+        "zh-CN": "比想象中还要麻烦……多亏了这些源石树枝。",
+        "ja": "思ったより、大変だったね……源石の枝のおかげで助かったよ。",
+        "ko": "생각보다 골치 아프네... 오리지늄 나뭇가지가 있어서 그나마 다행이야."
+       }
+      },
+      {
+       "key": "dlg_e2m7_5_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "But how do these Originium branches block the shockwave? Are they any different from the usual Originium ore?",
+        "zh-TW": "不過，為什麼只有這些源石樹枝能夠抵擋震盪波？它比起普通源石有什麼特別之處？",
+        "zh-CN": "不过，为什么只有这些源石树枝能够抵挡震荡波？它比起普通源石有什么特别之处？",
+        "ja": "でも、なんでこの源石の枝だけパルス波防げるんだろ。普通の源石と何が違うのかな。",
+        "ko": "근데, 왜 오리지늄 나뭇가지만 충격파를 막을 수 있는 걸까? 보통 오리지늄하고 뭐가 다른 거지?"
+       }
+      },
+      {
+       "option": [
+        {
+         "key": "option_dlg_e2m7_5_1_001",
+         "text": {
+          "en": "I'm not sure, but when I touched them...",
+          "zh-TW": "我也不清楚，但是摸上去的時候，我感覺……",
+          "zh-CN": "我说不好，但是摸上去的时候，我感觉……",
+          "ja": "うまく言えないけど、触ってみると……なんだか……",
+          "ko": "설명하기 좀 어렵지만, 만질 때의 느낌이 좀..."
+         },
+         "lines": []
+        },
+        {
+         "key": "option_dlg_e2m7_5_1_002",
+         "text": {
+          "en": "I sensed differences in their structures.",
+          "zh-TW": "它們和普通源石的內部結構不太一樣。",
+          "zh-CN": "它们和普通源石的内部结构不太一样。",
+          "ja": "普通の源石と、内部構造が違うように感じる。",
+          "ko": "내부 구조가 일반적인 오리지늄이랑 좀 달라."
+         },
+         "lines": []
+        }
+       ]
+      },
+      {
+       "key": "dlg_e2m7_5_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "These branches seem to respond to our Endministrator... After all, the Great Oak does owe its existence to the Endmin.",
+        "zh-TW": "這些樹枝像是在回應管理員……畢竟，大樹也和管理員有淵源。",
+        "zh-CN": "这些树枝像是在回应管理员……毕竟，大树也和管理员有渊源。",
+        "ja": "この枝は、管理人に応えているようだった……やっぱり、源石樹も管理人と深い繋がりがあるはずです。",
+        "ko": "아마 관리자한테 반응하고 있는 걸 거야... 어쨌든, 나무랑 관리자는 깊은 인연이 있으니까."
+       }
+      },
+      {
+       "key": "dlg_e2m7_5_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The other Originium formations we found along the way do not share such structural properties. Perhaps we'll know more once we restore the Endmin's memories.",
+        "zh-TW": "我們一路上接觸的其他源石都沒有這樣的結構特質，等管理員恢復記憶後，我們就能知道更多了。",
+        "zh-CN": "我们一路上接触的其他源石都没有这样的结构特质，等管理员恢复记忆后，我们就能知道更多了。",
+        "ja": "他の源石にはこういった構造はありません。もし、管理人が記憶を取り戻したなら、もっといろいろなことがわかると思います。",
+        "ko": "이런 구조적 특징을 가진 오리지늄은 한 번 도 본 적이 없어. 언젠가 관리자의 기억이 돌아온다면, 우린 더 많은 걸 알 수 있게 되겠지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m7_6",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m7_6_001",
+       "speaker": {
+        "en": "Matvei",
+        "zh-TW": "馬特維",
+        "zh-CN": "马特维",
+        "ja": "マトヴィ",
+        "ko": "마트베이"
+       },
+       "text": {
+        "en": "Thank goodness you're alright! I was getting worried about you!",
+        "zh-TW": "太好了，你們都平平安安的！我還在擔心呢！",
+        "zh-CN": "太好了，你们都平平安安的！我正担心着呢！",
+        "ja": "これはこれは！　みんな無事だったか！　心配してたんだよ。",
+        "ko": "모두 무사해서 정말 다행이에요, 계속 걱정했어요!"
+       }
+      },
+      {
+       "key": "dlg_e2m7_6_012",
+       "speaker": {
+        "en": "Matvei",
+        "zh-TW": "馬特維",
+        "zh-CN": "马特维",
+        "ja": "マトヴィ",
+        "ko": "마트베이"
+       },
+       "text": {
+        "en": "The last Ankhor should be in the Logistics Area. Go ahead and take a short break. I'll clear the roads for you.",
+        "zh-TW": "最後一個錨點應該是在運輸區那邊。你們稍微休息一下，路障就交給我來處理。",
+        "zh-CN": "最后一个锚点应该是在运输区那边。你们稍微休息一下，路障就交给我来处理。",
+        "ja": "最後のアンカーは物流区のほうにあるが……少し休んだほうがいい。障害物のことは任せてくれ。",
+        "ko": "마지막 앵커는 아마도 운송 구역 쪽에 있을 거예요. 잠시 쉬고 계시면, 제가 장애물을 처리할게요."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m7_7",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m7_7_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We can connect Tata to the signal tower and perform another regional scan like we did before.",
+        "zh-TW": "把塔塔連到協議電波塔裡，就能和之前一樣進行大範圍掃描了。",
+        "zh-CN": "把塔塔连到协议信号塔里，就能和之前一样进行大范围扫描了。",
+        "ja": "タタと協約電波塔を繋げば、前やったように広範囲のスキャンができるようになるはずよ。",
+        "ko": "타타를 프로토콜 신호탑에 연결하면, 예전처럼 큰 범위로 스캔할 수 있어."
+       }
+      },
+      {
+       "key": "dlg_e2m7_7_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Once the scan is complete, we'll park Tata at this place.",
+        "zh-TW": "完成掃描之後，塔塔就先留在這裡吧。",
+        "zh-CN": "完成扫描之后，塔塔就先留在这里吧。",
+        "ja": "スキャンが終わったら、タタはここにいてもらいましょう。",
+        "ko": "스캔이 끝나면, 타타는 일단 여기에 세워놓자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "dlg_e2m7_8",
+     "kind": "dialog",
+     "cutscenes": 0,
+     "lines": [
+      {
+       "key": "dlg_e2m7_8_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "This is the last Ankhor.",
+        "zh-TW": "這就是最後一個錨點了。",
+        "zh-CN": "这就是最后一个锚点了。",
+        "ja": "これが最後のアンカーよ。",
+        "ko": "이게 마지막 앵커야."
+       }
+      },
+      {
+       "key": "dlg_e2m7_8_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Cradle of the Ages... I wonder what it's like inside right now.",
+        "zh-TW": "世代搖籃……還不知道那裡面現在變成了什麼樣子。",
+        "zh-CN": "世代摇篮……还不知道那里面现在变成了什么样。",
+        "ja": "時代揺籠……今、中どうなってるんだろうね。",
+        "ko": "세대의 요람... 그 안쪽은 어떤 상황일지 감도 안 잡혀."
+       }
+      },
+      {
+       "key": "dlg_e2m7_8_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "To take down the Aggelos inside there, the UWST was forced to detonate the Great Originium Oak... Endmin, your top priority is to keep yourself safe, no matter what happens. Chen, I'm counting on you as well.",
+        "zh-TW": "工團不惜引爆源石大樹來對抗的天使……管理員，接下來無論遇到什麼，都要優先以自身安全為主。陳，拜託你了。",
+        "zh-CN": "工团不惜引爆源石大树来对抗的天使……管理员，接下来无论遇到什么，都要以自身安全为最优先事项。陈，拜托你了。",
+        "ja": "工業団が源石樹の爆破を選択せざるを得なかったほどのアンゲロス……管理人。何があっても、身を守ることを最優先にしてください。それと、チェン……お願いね。",
+        "ko": "공단이 오리지늄 나무까지 폭파하면서 상대했던 아겔로스라니... 관리자, 앞으로 무슨 일이 있어도 자기의 안전을 최우선으로 생각해야 해. 천우, 부탁할게."
+       }
+      },
+      {
+       "key": "dlg_e2m7_8_006",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Leave it to me.",
+        "zh-TW": "交給我吧。",
+        "zh-CN": "交给我吧。",
+        "ja": "うん！　任せてよ。",
+        "ko": "나한테 맡겨."
+       }
+      },
+      {
+       "key": "dlg_e2m7_8_005",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The barrier to the Cradle of the Ages should be gone. Let's head back.",
+        "zh-TW": "世代搖籃入口的屏障應該消失了，我們回去吧。",
+        "zh-CN": "世代摇篮入口的屏障应该消失了，我们回去吧。",
+        "ja": "時代揺籠の入口にあったバリアは消えたはずです。戻りましょう。",
+        "ko": "세대의 요람 입구의 보호벽이 사라졌을 거야, 돌아가 보자."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m7_1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_1_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Let's park Tata here. Too risky to take it along right now.",
+        "zh-TW": "讓塔塔停在這裡吧，探明情況之前，不要帶著它冒險。",
+        "zh-CN": "让塔塔停在这里吧，探明情况之前，不要带着它冒险。",
+        "ja": "タタはここにいてもらいましょう。状況を把握するまでは、無闇に連れ回さないほうがいいから。",
+        "ko": "타타는 여기서 대기하는 게 좋을 것 같아. 상황을 파악하기 전까지는 타타가 위험에 빠져선 안 돼."
+       }
+      },
+      {
+       "key": "radio_e2m7_1_002",
+       "speaker": {
+        "en": "Tata {TA-TA Prototype}",
+        "zh-TW": "塔塔{TA-TA原型機}",
+        "zh-CN": "塔塔{TA-TA原型机}",
+        "ja": "タタ{TA-TA試作モデル}",
+        "ko": "타타 {TA-TA 프로토타입}"
+       },
+       "text": {
+        "en": "*Disappointed emote*",
+        "zh-TW": "（失望的表情）",
+        "zh-CN": "（失望的表情）",
+        "ja": "（がっかりした顔）",
+        "ko": "(실망한 표정)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e2m7_3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Endmin, look! I found an Originium branch here as well.",
+        "zh-TW": "管理員，看，這裡也有源石樹枝。",
+        "zh-CN": "管理员，看，这里也有源石树枝。",
+        "ja": "管理人、こっちこっち。ほら、また源石の枝。",
+        "ko": "관리자, 봐봐, 여기에도 오리지늄 나뭇가지가 있어."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_2",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_2_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "We need to destroy that Ankhor first.",
+        "zh-TW": "看來得先破壞這個錨點了。",
+        "zh-CN": "看来得先破坏这个锚点了。",
+        "ja": "まずは、このアンカーを破壊する必要があるようです。",
+        "ko": "이 앵커를 우선 파괴해야겠네."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_4d5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_4d5_001",
+       "speaker": {
+        "en": "Fiona the Comms Officer",
+        "zh-TW": "聯絡員菲奧娜",
+        "zh-CN": "联络员菲奥娜",
+        "ja": "連絡員フィオナ",
+        "ko": "연락원 피오나"
+       },
+       "text": {
+        "en": "Endmin! The safety gate to the Old Mines is back online! Head through to reach the second Ankhor.",
+        "zh-TW": "管理員！通向舊礦區的安全門恢復工作了，可以從那裡前往第二個錨點。",
+        "zh-CN": "管理员！通向旧矿区的安全门恢复工作了，可以从那里前往第二个锚点。",
+        "ja": "管理人！　旧鉱区に向かう非常用ゲートが通れるようになったよ。そこから2つ目のアンカーまで行けるはず！",
+        "ko": "관리자님! 옛 광산 지역으로 가는 안전문이 다시 작동하기 시작했어요. 이제 두 번째 앵커로 갈 수 있어요!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_4d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_4d7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Darn it! The bridge is out! And we can't use the crane car control panel!",
+        "zh-TW": "糟糕！橋斷了……沒有電，吊車控制台也用不了。",
+        "zh-CN": "糟糕！桥断了……没有电，吊车控制台也用不了。",
+        "ja": "橋、崩れちゃってる！　電気が通ってなくて、クレーンも動かないよ……",
+        "ko": "큰일이야! 다리가 끊어졌어... 전기가 없어서 크레인 제어기도 사용할 수 없겠네."
+       }
+      },
+      {
+       "key": "radio_e2m7_4d7_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Wait, what's that...? There are people over there!",
+        "zh-TW": "等一下，那邊是……有人在那裡！",
+        "zh-CN": "等一下，那边是……有人在那里！",
+        "ja": "待って、あそこ……誰かいる！",
+        "ko": "잠깐... 저쪽에 사람이 있어!"
+       }
+      },
+      {
+       "key": "radio_e2m7_4d7_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "They could be the survey team that failed to retreat.",
+        "zh-TW": "他們難道就是沒撤回來的探查隊隊員嗎？",
+        "zh-CN": "他们难道就是没撤回来的探查队队员吗？",
+        "ja": "逃げ遅れた調査隊の隊員かもしれない……！",
+        "ko": "저 사람들이 전에 말한 그 탐사대원들인가?"
+       }
+      },
+      {
+       "key": "radio_e2m7_4d7_004",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Not sure how long those Originium saplings will last... Let's hurry and take out that Ankhor!",
+        "zh-TW": "那些源石樹枝不知道還能堅持多久……我們要儘快破壞錨點！",
+        "zh-CN": "那些源石树枝不知道还能坚持多久……我们要尽快破坏锚点！",
+        "ja": "源石の枝が、あとどれくらい持つか……急いでアンカーを破壊しましょう！",
+        "ko": "저 오리지늄 나뭇가지들이 얼마나 버틸 수 있을지 모르겠어... 최대한 빨리 앵커를 파괴하자!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_5",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_5_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "There's Originium all over this place! Why would UWST abandon it? It could've been their Kolossals!",
+        "zh-TW": "這裡的源石都生長出地面了，工團放棄這裡，是不是太浪費了？",
+        "zh-CN": "这里的源石都生长出地面了，工团放弃这里，是不是太浪费了？",
+        "ja": "ここの源石さ、地面から生えてるのに……工業団が諦めちゃうの、もったいないと思うんだよね。",
+        "ko": "여긴 오리지늄이 지면 위까지 솟아나 있네? 공단이 이런 장소를 포기하다니, 너무 아까운 거 아니야?"
+       }
+      },
+      {
+       "key": "radio_e2m7_5_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "They probably had their reasons. With Originium this active, the risk of Oripathy goes way up.",
+        "zh-TW": "有幾方面考慮吧。一來，這裡的源石活性很高，感染礦石病的風險也會提升……",
+        "zh-CN": "有几方面考虑吧。一来，这里的源石活性很高，感染矿石病的风险也会提升……",
+        "ja": "理由はいくつかある。まず、源石活性が高いから……鉱石病に感染するリスクも増加するということ。",
+        "ko": "여러 가지를 고려했던 걸 거야. 여기의 오리지늄은 활성도가 너무 높아서 광석병에 걸릴 위험이 더 크거든."
+       }
+      },
+      {
+       "key": "radio_e2m7_5_003",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Originium demand in Valley IV has declined. The yields of other mines are more than capable of meeting local energy needs. There's no reason to sacrifice lives for overproduction.",
+        "zh-TW": "再者，四號谷地現在對源石的需求沒有以往大，靠已有的成熟礦區就足夠供應了。",
+        "zh-CN": "再者，四号谷地现在对源石的需求没有以往大，靠已有的成熟矿区就足够供应了。",
+        "ja": "そして、今、四号谷地において源石の需要が前ほど高くないということ。既存の鉱区だけで十分な量があるから。",
+        "ko": "그리고 현재 4번 협곡은 오리지늄에 대한 수요가 예전만큼 크지 않아. 지금 확보한 광산 지역만으로도 충분히 수요를 공급할 수 있기 때문이겠지."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_6",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_6_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Sheesh! I miss that Hub Base Ankhor. At least it didn't give off shockwaves like these.",
+        "zh-TW": "還好，落在樞紐區基地裡的錨點沒有這種震盪波。",
+        "zh-CN": "还好，落在枢纽区基地里的锚点没有这种震荡波。",
+        "ja": "ふー……よかった。中枢基地のアンカーが、こんなパルス波出すやつじゃなくて。",
+        "ko": "거점 지역 기지에 떨어진 앵커들은 이런 충격파가 없어서, 참 다행이야."
+       }
+      },
+      {
+       "key": "radio_e2m7_6_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "If it did, our entire Base could be leveled.",
+        "zh-TW": "不然，不知道會造成多大的破壞呢。",
+        "zh-CN": "不然，不知道会造成多大的破坏呢。",
+        "ja": "もしこんなんだったら、どうなってたかわかんないよ。",
+        "ko": "만약 있었으면 얼마나 큰 피해가 발생했을지 상상도 안 가."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "These machines look really old. I hope they're not dangerous.",
+        "zh-TW": "這些機械都有些年頭了，不會有什麼危險吧？",
+        "zh-CN": "这些机械都有些年头了，不会有什么危险吧？",
+        "ja": "ここにある機械って、結構古めな感じだけど……なんか、大丈夫かな？",
+        "ko": "이 기계들 말이야, 좀 오래돼 보이는데 위험한 건 아니겠지?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_8",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_8_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "This Ankhor just activated itself!",
+        "zh-TW": "這個錨點開始動了！",
+        "zh-CN": "这个锚点开始激活了！",
+        "ja": "このアンカー、光ってるよ！",
+        "ko": "앵커가 활성화되기 시작했어!"
+       }
+      },
+      {
+       "key": "radio_e2m7_8_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "It's starting to glow! Watch out!",
+        "zh-TW": "它在發光，注意了！",
+        "zh-CN": "它在发光，注意了！",
+        "ja": "気をつけて！",
+        "ko": "빛이 나고 있어! 조심해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_11",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_11_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Whoa! Hide behind something!",
+        "zh-TW": "哇，快躲開！",
+        "zh-CN": "哇，快躲开！",
+        "ja": "うわ……！　避けて！",
+        "ko": "으악, 빨리 피해!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_11d3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_11d3_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "There's a branch stuck to this Originium Slug.",
+        "zh-TW": "這隻源石蟲背上插著樹枝……",
+        "zh-CN": "这只源石虫背上插着树枝……",
+        "ja": "このオリジムシの背中、枝が刺さってる……",
+        "ko": "이 원석충 등에 나뭇가지가 꽂혀있어..."
+       }
+      },
+      {
+       "key": "radio_e2m7_11d3_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "It's moving! Let's follow it!",
+        "zh-TW": "牠要跑掉了，我們跟上去看看？",
+        "zh-CN": "它要跑掉了，我们跟上去看看？",
+        "ja": "逃げられちゃう！　追いかけようか？",
+        "ko": "도망가려고 하는데, 따라가 볼까?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_11d7",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_11d7_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Look! Power is back online. I think we can start using the control panel for the crane car.",
+        "zh-TW": "看！電力恢復了，吊車控制台好像能用了。",
+        "zh-CN": "看！电力恢复了，吊车控制台好像能用了。",
+        "ja": "あ！　電気、復旧したみたい！　どれどれ……クレーンも使えそうだね。",
+        "ko": "봐봐! 전기가 복구됐어, 크레인 제어기도 사용할 수 있을 거야."
+       }
+      },
+      {
+       "key": "radio_e2m7_11d7_002",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "Wonderful. Perhaps we can use the storage containers to create a path.",
+        "zh-TW": "太好了，也許能用貨櫃箱搭出一條通路來。",
+        "zh-CN": "太好了，也许能用集装箱搭出一条通路来。",
+        "ja": "よかった……コンテナを使って通路を作れるかもしれない。",
+        "ko": "좋았어, 컨테이너로 길을 만들 수 있을 것 같아."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [
+    "script chain"
+   ],
+   "items": [
+    {
+     "id": "radio_e2m7_12d1",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_12d1_001",
+       "speaker": {
+        "en": "Matvei",
+        "zh-TW": "馬特維",
+        "zh-CN": "马特维",
+        "ja": "マトヴィ",
+        "ko": "마트베이"
+       },
+       "text": {
+        "en": "Hey, hey! Are you actually the Endmin of Endfield? Power is back online! And I have a feeling that you were the ones who fixed it!",
+        "zh-TW": "喂喂！是終末地的管理員嗎？哈哈，電力恢復了，是你們做了什麼嗎？",
+        "zh-CN": "喂喂！是终末地的管理员吗？哈哈，电力恢复了，是你们做了什么吗？",
+        "ja": "もしもーし！　エンドフィールドの管理人さんか？　電力が復旧したんだが……もしかして、アンタたちのおかげか？",
+        "ko": "여보세요! 엔드필드의 관리자님이신가요? 하하, 전기가 들어왔어요. 어떻게 하신 건가요?"
+       }
+      },
+      {
+       "key": "radio_e2m7_12d1_002",
+       "speaker": {
+        "en": "Matvei",
+        "zh-TW": "馬特維",
+        "zh-CN": "马特维",
+        "ja": "マトヴィ",
+        "ko": "마트베이"
+       },
+       "text": {
+        "en": "Meet me at the intersection! I'm using the crane car to clear out the rest of the obstacles!",
+        "zh-TW": "來岔路口這邊吧！我用吊車幫你們清除剩下的路障！",
+        "zh-CN": "来岔路口这边吧！我用吊车为你们清除剩下的路障！",
+        "ja": "分かれ道のところまで来てくれ！　クレーンが使えるようになったから、障害物を片付けられるよ！",
+        "ko": "갈림길 쪽으로 오세요! 제가 크레인으로 남은 장애물들을 처리해 드릴게요!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "radio_e2m7_12d3",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_12d3_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The road is clear. Let's go, Endmin!",
+        "zh-TW": "路通了。管理員，我們出發吧！",
+        "zh-CN": "路通了。管理员，我们出发吧！",
+        "ja": "通れるようになりましたね。行きましょう、管理人。",
+        "ko": "길이 뚫렸어. 관리자, 출발하자!"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_14",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_14_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Man, this Logistics Area seems totally unusable. They'll have to rebuild the whole place, maybe even repave the roads!",
+        "zh-TW": "運輸區看樣子是沒辦法用了。車站和路面，全都要重新修吧？",
+        "zh-CN": "运输区看这样子是没法用了。车站和路面，全都要重新修吧？",
+        "ja": "物流区、こんなんなっちゃったんだ……駅も道路も、全部やり直さなきゃだ。",
+        "ko": "상태가 이래서야, 이 운송 지역은 더 이상 사용하기 어렵겠네. 정거장이랑 도로도 전부 다시 수리해야겠지?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_15",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_15_001",
+       "speaker": {
+        "en": "Perlica",
+        "zh-TW": "佩麗卡",
+        "zh-CN": "佩丽卡",
+        "ja": "ペリカ",
+        "ko": "펠리카"
+       },
+       "text": {
+        "en": "The entire Logistics Area has been devastated... What a tragic loss.",
+        "zh-TW": "整個運輸區已經完全看不出原本的模樣了……太可惜了。",
+        "zh-CN": "整个运输区已经完全看不出原本的模样了……太可惜了。",
+        "ja": "もう、元の影もなくなってしまっている……本当に、残念だけれど。",
+        "ko": "운송 구역은 이미 예전의 모습을 찾을 수 없게 됐어... 너무 안타까운 일이야."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "evidence": [],
+   "items": [
+    {
+     "id": "radio_e2m7_18",
+     "kind": "radio",
+     "lines": [
+      {
+       "key": "radio_e2m7_18_001",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Ugh. This is a dead end... We should have taken the other way.",
+        "zh-TW": "居然是條死路……早知道就選另一邊了。",
+        "zh-CN": "居然是条死路……早知道就选另一边了。",
+        "ja": "行き止まりかあ……残念。反対の道、行けばよかったよ。",
+        "ko": "막다른 길이라니... 다른 쪽으로 갈 걸 그랬네."
+       }
+      },
+      {
+       "key": "radio_e2m7_18_002",
+       "speaker": {
+        "en": "Chen Qianyu",
+        "zh-TW": "陳千語",
+        "zh-CN": "陈千语",
+        "ja": "チェン・センユー",
+        "ko": "진천우"
+       },
+       "text": {
+        "en": "Hey! I think we can head up over there!",
+        "zh-TW": "欸？那邊好像能上去！",
+        "zh-CN": "欸？那边好像能上去！",
+        "ja": "あ、あっち！　登れそうだよ！",
+        "ko": "어? 저쪽으로 올라갈 수 있을 것 같아!"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "leftOut": [],
+ "notPlayed": [
+  "dlg_e2m7_1",
+  "dlg_e2m7_3",
+  "dlg_e2m7_5d5"
+ ],
+ "sources": {
+  "tables": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+  "missions": [
+   "https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/MissionRuntimeAsset/e2m7.json"
+  ],
+  "scripts": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/Json/LevelScriptData",
+  "trees": [
+   "https://github.com/555me/beyondGameData/tree/95c0c97b73ca4d978182eb460efaab8c7707b9f8/dialog/json/mission/e2m7"
+  ],
+  "processes": "https://wiki.biligame.com/zmd/主线任务"
+ }
+}
