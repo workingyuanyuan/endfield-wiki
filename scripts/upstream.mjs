@@ -47,7 +47,7 @@ const TABLE_READERS = ['pipeline/ed_extract.py', 'pipeline/names_jako.py', 'pipe
 	'pipeline/ed_materials.py', 'pipeline/ed_authority.py', 'pipeline/ed_trust.py', 'pipeline/ed_etchspace.py',
 	'pipeline/ed_inn.py', 'pipeline/ed_glory.py', 'pipeline/ed_craft.py',
 	'pipeline/ed_trials.py', 'pipeline/ed_collectibles.py', 'pipeline/ed_monument.py', 'pipeline/ed_shops.py',
-	'pipeline/ed_dijiang.py'];
+	'pipeline/ed_dijiang.py', 'pipeline/ed_weapon_levels.py'];
 const PINNING = ['pipeline/ed_extract.py', 'pipeline/names_jako.py'];
 const TABLE_NAME = /\b[A-Z][A-Za-z0-9]*Table(?:_[A-Z]{2})?\b/g;
 // Tables read through table('<name>') whose names do not end in Table (DungeonConst, SpaceshipConst).

@@ -23,6 +23,7 @@ from gametext import inline  # noqa: E402
 CN = 'zh-CN'
 COP = ('이다', '다')
 WEAPONS = load('weapons.json')
+WLV = load('weapon-levels.json')
 # A record whose id is another weapon's id plus a suffix (wpn_sword_0021_ink) is a second
 # model of that weapon: same name, rarity and stats in the game tables (checked 2026-11-22
 # against WeaponBasicTable and ItemTable of rmxlinux/EndfieldData). It is one weapon.
@@ -111,10 +112,12 @@ def weapons(lang):
     L = chooser(lang)
     total = len(WEAPONS)
     titles = {EN: 'Weapons list', ZH: '武器列表', CN: '武器列表', JA: '武器一覧', KO: '무기 목록'}
-    desc = L(f'Arknights: Endfield has {total} weapons in Version 1.7.',
-             f'《明日方舟：終末地》1.7 版共有 {total} 把武器。',
-             f"{GAME[JA]}のバージョン1.7の武器は{total}種。",
-             f"{GAME[KO]} 1.7 버전의 무기는 {total}종이다.")
+    top = max(WLV['atk'][w['id']]['level90'] for w in WEAPONS)
+    atk_d = WLV['terms']['Base ATK'][lang]
+    desc = L(f'Arknights: Endfield has {total} weapons in Version 1.7; their base ATK at level 90 reaches {top}.',
+             f'《明日方舟：終末地》1.7 版共有 {total} 把武器，90 級{atk_d}最高 {top}。',
+             f"{GAME[JA]}のバージョン1.7の武器は{total}種。レベル90の{atk_d}は最高{top}。",
+             f"{GAME[KO]} 1.7 버전의 무기는 {total}종이며, 90레벨 {atk_d}은 최고 {top}이다.")
     fans = {}
     for slug, rec in bp.RECOMMEND['operators'].items():
         for wid in rec['weapons']:
@@ -131,7 +134,7 @@ def weapons(lang):
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; list from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；列表出自遊戲資料 1.7',
                                       f"{GAME[JA]}グローバル版、バージョン1.7。一覧はゲームデータ 1.7 による", f"{GAME[KO]} 글로벌 서비스, 1.7 버전. 목록은 게임 데이터 1.7 기준"),
-                caveat, '2026-11-04', sources)
+                caveat, '2026-11-04', sources, verified='2026-12-12')
     types = []
     for w in WEAPONS:
         if w['type'][EN] not in [t[EN] for t in types]:
@@ -152,23 +155,50 @@ def weapons(lang):
               '每名幹員只使用一種武器類型。4 到 6 星武器各有三個基質詞條：能力值、副屬性與技能詞條，基質帶有哪個詞條，就提升對應的武器技能；3 星武器沒有基質詞條。',
               f"オペレーターが使う{J('Weapon Type')}は1つである。星4〜6の武器には{es_j}が3つ（能力値、サブ、スキルが1つずつ）あり、{J('Essence')}は持っている{es_j}ごとに対応する{J('Weapon Skill')}を強化する。星3の武器には{es_j}がない。",
               f"오퍼레이터가 사용하는 {K('Weapon Type')}은 하나이다. 4~6성 무기에는 {josa(es_k, SUBJ)} 3개(능력치, 보조, 스킬 각 1개) 있으며, {josa(K('Essence'), TOPIC)} 지닌 {es_k}마다 대응하는 {josa(K('Weapon Skill'), OBJ)} 강화한다. 3성 무기에는 {josa(es_k, SUBJ)} 없다.")]
+    # Levels and base ATK (records/weapon-levels.json, ed_weapon_levels.py).
+    atk_t, gold = WLV['terms']['Base ATK'][lang], WLV['terms']['T-Creds'][lang]
+    wexp = L('Weapon EXP', '武器經驗', '武器EXP', '무기 경험치')
+    tuning = L('Tuning', '突破', '突破', '돌파')
+    ml = link(lang, L('Materials list', '材料列表', '素材一覧', '재료 목록'), 'systems/materials')
+    at90 = {}
+    for w in WEAPONS:
+        at90.setdefault(w['rarity'], set()).add(WLV['atk'][w['id']]['level90'])
+    assert all(len(at90[r]) == 1 for r in (3, 4, 5)), at90
+    a3, a4, a5 = (next(iter(at90[r])) for r in (3, 4, 5))
+    lo6, hi6 = min(at90[6]), max(at90[6])
+    out += ['', L(f'## Weapon levels and {atk_t}', f'## 武器等級與{atk_t}', f'## 武器のレベルと{atk_t}', f'## 무기 레벨과 {atk_t}'), '',
+            L(f'Every weapon reaches level 90 with the same weapon EXP and {gold}, whatever its rarity; {tuning} at levels 20, 40, 60 and 80 costs materials on top ({ml}).',
+              f'每把武器升到 90 級所需的武器經驗與{gold}都相同，與稀有度無關；在 20、40、60、80 級{tuning}另需材料（{ml}）。',
+              f"武器を90レベルまで上げるのに必要な武器EXPと{gold}は、{J('Rarity')}にかかわらずすべての武器で同じである。レベル20、40、60、80での{tuning}には別に素材が必要である（{ml}）。",
+              f"무기를 90레벨까지 올리는 데 필요한 무기 경험치와 {josa(gold, SUBJ)} {K('Rarity')}와 관계없이 모든 무기에서 같다. 20, 40, 60, 80레벨의 {tuning}에는 따로 재료가 필요하다({ml})."), '',
+            L(f'| Level | {wexp} from level 1 | {gold} from level 1 |', f'| 等級 | 從 1 級起的{wexp} | 從 1 級起的{gold} |',
+              f'| レベル | レベル1からの{wexp} | レベル1からの{gold} |', f'| 레벨 | 1레벨부터의 {wexp} | 1레벨부터의 {gold} |'), '| --- | --- | --- |']
+    for r in WLV['levels']:
+        out.append(f"| {r['level']} | {r['exp']:,} | {r['gold']:,} |")
+    out += ['', L(f'{atk_t} rises with the weapon\'s level. At level 90 it is {a3} for every 3-star weapon, {a4} for every 4-star weapon, {a5} for every 5-star weapon and {lo6} to {hi6} for 6-star weapons.',
+                  f'{atk_t}隨武器等級提升。90 級時，3 星武器都是 {a3}，4 星武器都是 {a4}，5 星武器都是 {a5}，6 星武器為 {lo6} 至 {hi6}。',
+                  f"{atk_t}は武器のレベルとともに上がる。レベル90では、星3の武器はすべて{a3}、星4はすべて{a4}、星5はすべて{a5}、星6は{lo6}～{hi6}である。",
+                  f"{josa(atk_t, TOPIC)} 무기 레벨에 따라 오른다. 90레벨에서 3성 무기는 모두 {a3}, 4성은 모두 {a4}, 5성은 모두 {a5}이고, 6성 무기는 {lo6}~{hi6}이다.")]
+    atk_h = L(f'{atk_t}, level 1 → 90', f'{atk_t}（1 → 90 級）', f'{atk_t}（Lv1 → 90）', f'{atk_t}(1 → 90레벨)')
     for t in types:
         out += ['', f"## {t[lang]}", '',
                 L(f"{t[EN]} is {t[ZH]} in Traditional Chinese and {t[CN]} in Simplified Chinese.", f"{t[ZH]}的英文是 {t[EN]}。",
                   f"{t[JA]}の英語名は {t[EN]} である。", f"{t[KO]}의 영어 이름은 ‘{t[EN]}’이다."), '',
-                L('| English | 繁體中文 | 簡體中文 | Rarity | Essence stats | Recommended in game for |', '| English | 繁體中文 | 簡體中文 | 稀有度 | 基質詞條 | 遊戲推薦的幹員 |',
-                  f"| 日本語 | 英語 | {J('Rarity')} | {es_j} | ゲーム内{J('Recommended')}オペレーター |", f"| 한국어 | 영어 | {K('Rarity')} | {es_k} | 게임 내 {K('Recommended')} 오퍼레이터 |"),
-                '| --- | --- | --- | --- | --- | --- |' if lang in (EN, ZH) else '| --- | --- | --- | --- | --- |']
+                L(f'| English | 繁體中文 | 簡體中文 | Rarity | {atk_h} | Essence stats | Recommended in game for |', f'| English | 繁體中文 | 簡體中文 | 稀有度 | {atk_h} | 基質詞條 | 遊戲推薦的幹員 |',
+                  f"| 日本語 | 英語 | {J('Rarity')} | {atk_h} | {es_j} | ゲーム内{J('Recommended')}オペレーター |", f"| 한국어 | 영어 | {K('Rarity')} | {atk_h} | {es_k} | 게임 내 {K('Recommended')} 오퍼레이터 |"),
+                '| --- | --- | --- | --- | --- | --- | --- |' if lang in (EN, ZH) else '| --- | --- | --- | --- | --- | --- |']
         for w in WEAPONS:
             if w['type'][EN] == t[EN]:
                 tags = bp.ESSENCE['weapons'].get(w['id'])
                 stats = sep.join(bp.ESSENCE['stats'][x]['name'][lang] for x in tags) if tags else L('None', '無', 'なし', '없음')
                 assert tags or w['rarity'] == 3, w['id']
                 who = sep.join(OPS[o]['name'][lang] for o in fans.get(w['id'], []))
+                a = WLV['atk'][w['id']]
+                atk = f"{a['level1']} → {a['level90']}"
                 if lang in (EN, ZH):
-                    out.append(f"| {w['name'][EN]} | {w['name'][ZH]} | {w['name'][CN]} | {w['rarity']} | {stats} | {who} |")
+                    out.append(f"| {w['name'][EN]} | {w['name'][ZH]} | {w['name'][CN]} | {w['rarity']} | {atk} | {stats} | {who} |")
                 else:
-                    out.append(f"| {w['name'][lang]} | {w['name'][EN]} | {w['rarity']} | {stats} | {who} |")
+                    out.append(f"| {w['name'][lang]} | {w['name'][EN]} | {w['rarity']} | {atk} | {stats} | {who} |")
     write('systems', 'weapons', lang, out)
 
 
