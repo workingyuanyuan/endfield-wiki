@@ -172,6 +172,7 @@ CREATORS = {  # creators' names as their channels write them; zh-tw converts the
     '帝江攻略组': {'zh-tw': '帝江攻略組'},
     '终末协约攻略组': {'zh-tw': '終末協約攻略組'},
     '春风满马': {'zh-tw': '春風滿馬'},
+    '爱画画的暮雨': {'zh-tw': '愛畫畫的暮雨'},
 }
 
 

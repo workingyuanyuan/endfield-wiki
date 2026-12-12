@@ -50281,6 +50281,1090 @@
     "ja": "回復特化の装備：腕は意志・筋力・回復効率、アクセサリー2つは意志・回復効率、胴は意志・回復効率の単品。{gear:生物辅助}の3点セット効果が有効で、回復効率は合計+90.3%",
     "ko": "치유 전용 장비: 보호 장갑은 의지·힘·치유 효율, 부품 두 개는 의지·치유 효율, 방어구는 의지·치유 효율의 단품. {gear:生物辅助} 3개 세트 효과가 적용되어 치유 효율 합계 +90.3%"
    }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "pull",
+   "at": 8,
+   "text": {
+    "zh-tw": "{op:洁尔佩塔}是偏向混傷隊的萬金油輔助；已經有混傷大C（{op:明河}或{op:洛茜}）的玩家，推薦補一隻{op:洁尔佩塔}。",
+    "en": "{op:洁尔佩塔} is an all-purpose supporter leaning towards mixed Physical/Arts teams; players who already have a mixed-team main DPS ({op:明河} or {op:洛茜}) are recommended to add one copy.",
+    "ja": "{op:洁尔佩塔}は物理・アーツ混合チーム寄りの万能型サポーター。混合チームのメインアタッカー（{op:明河}か{op:洛茜}）をすでに持っているプレイヤーには、1体補うのがおすすめ。",
+    "ko": "{op:洁尔佩塔}는 물리·아츠 혼합 파티 쪽의 만능 서포터다. 이미 혼합 파티 메인 딜러({op:明河} 또는 {op:洛茜})가 있는 플레이어에게는 한 명 보충하는 것을 추천한다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "pull",
+   "at": 30,
+   "text": {
+    "zh-tw": "專武{weapon:使命必达}不推薦抽取，{op:洁尔佩塔}用{weapon:悼亡诗}即可。",
+    "en": "Her signature weapon {weapon:使命必达} is not recommended; {op:洁尔佩塔} does fine with {weapon:悼亡诗}.",
+    "ja": "専用武器{weapon:使命必达}を引くのはおすすめしない。{op:洁尔佩塔}は{weapon:悼亡诗}で十分。",
+    "ko": "전용 무기 {weapon:使命必达}는 뽑기를 추천하지 않는다. {op:洁尔佩塔}는 {weapon:悼亡诗}면 충분하다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 38,
+   "text": {
+    "zh-tw": "作者將{op:洁尔佩塔}定位為自然屬性的輔助幹員：通用的法術增益手，兼聚怪控制手。",
+    "en": "The creator places {op:洁尔佩塔} as a Nature supporter: a general Arts buffer and an enemy-grouping controller.",
+    "ja": "投稿者は{op:洁尔佩塔}を自然属性のサポーターと位置づける：汎用のアーツバッファーで、敵を集める制御役でもある。",
+    "ko": "제작자는 {op:洁尔佩塔}를 자연 속성 서포터로 본다. 범용 아츠 버퍼이자 적을 모으는 제어 담당이다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "reason",
+   "topic": "play",
+   "at": 62,
+   "text": {
+    "zh-tw": "在作者看來，{skill:洁尔佩塔:battle}能大範圍聚怪，對付站位分散的小怪非常好用：意志形態{op:诀}的拉近只有小幅牽引，{op:洁尔佩塔}卻能長時間把一群怪擠成一團，一刀就能砍到一群。",
+    "en": "In the creator's view, {skill:洁尔佩塔:battle} groups enemies over a wide area and is very handy against scattered small enemies: {op:诀}'s Will-form pull only drags them a little, while {op:洁尔佩塔} holds a whole group together for a long time, so one swing hits them all.",
+    "ja": "投稿者の見方では、{skill:洁尔佩塔:battle}は広い範囲の敵を集められ、散らばった雑魚に非常に使いやすい。意志形態の{op:诀}の引き寄せは小幅だが、{op:洁尔佩塔}は長時間群れを一か所に固めるので、一振りでまとめて斬れる。",
+    "ko": "제작자가 보기에 {skill:洁尔佩塔:battle}는 넓은 범위의 적을 모아 흩어진 잡몹 상대로 아주 유용하다. 의지 형태 {op:诀}의 끌어당기기는 소폭에 그치지만, {op:洁尔佩塔}는 무리를 오래 한데 묶어 두어 한 번 베면 여럿을 맞힌다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 78,
+   "text": {
+    "zh-tw": "作者的理由：{op:洁尔佩塔}是法術輔助，卻與物理破防掛鉤（連攜技上一層破防，終結技依破防層數提升增益，給的是不限屬性的法術脆弱），所以混傷隊無疑是最佳選擇，也不像{op:梨诺}、{op:祀}那樣受屬性限制。",
+    "en": "The creator's reasoning: {op:洁尔佩塔} is an Arts supporter tied to Physical Vulnerability (her combo skill adds a Vulnerability stack, her ultimate's buff grows with the stacks, and its Arts Susceptibility is not limited to any element), so a mixed team is clearly her best home, and unlike {op:梨诺} or {op:祀} she is not bound to elements.",
+    "ja": "投稿者の理由：{op:洁尔佩塔}はアーツサポーターだが物理のクラッシュと結びついている（連携技でクラッシュを1段階付け、必殺技のバフはクラッシュの段階数で伸び、出すのは属性を問わないアーツ脆弱）。だから混合チームが間違いなく最適で、{op:梨诺}や{op:祀}のように属性に縛られない。",
+    "ko": "제작자의 이유: {op:洁尔佩塔}는 아츠 서포터지만 물리 방어 불능과 맞물린다(연계 스킬로 방어 불능 1스택을 걸고, 궁극기 버프는 방어 불능 스택 수에 따라 오르며, 주는 것은 속성 제한 없는 아츠 취약). 그래서 혼합 파티가 단연 최선이고, {op:梨诺}나 {op:祀}처럼 속성에 묶이지 않는다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 104,
+   "text": {
+    "zh-tw": "{op:洁尔佩塔}也能進各色法術隊，只是增益較難拉滿，作者因此稱她為萬金油輔助。",
+    "en": "{op:洁尔佩塔} can also join Arts teams of any element, though her buff is harder to max there; hence the creator calls her an all-purpose supporter.",
+    "ja": "{op:洁尔佩塔}はどの属性のアーツチームにも入れるが、そこではバフを最大まで引き出しにくい。それで投稿者は彼女を万能型サポーターと呼ぶ。",
+    "ko": "{op:洁尔佩塔}는 어느 속성의 아츠 파티에도 들어갈 수 있지만 버프를 끝까지 끌어올리기는 어렵다. 그래서 제작자는 그녀를 만능 서포터라 부른다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 108,
+   "text": {
+    "zh-tw": "作者另指出，沒有{op:洁尔佩塔}就做不到「一技力三破防」的效果。",
+    "en": "The creator also notes that 'three Vulnerability stacks for one SP cost' cannot be done without {op:洁尔佩塔}.",
+    "ja": "投稿者はさらに、{op:洁尔佩塔}なしでは「SP1回分でクラッシュ3段階」という効果は実現できないと指摘する。",
+    "ko": "제작자는 또 {op:洁尔佩塔} 없이는 '스킬 게이지 한 번에 방어 불능 3스택'이라는 효과를 낼 수 없다고 지적한다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "team",
+   "at": 114,
+   "key": "洛丽塔三人组",
+   "label": {
+    "zh-tw": "洛麗塔三人組",
+    "en": "'Lolita' trio",
+    "ja": "ロリータ三人組",
+    "ko": "롤리타 3인조"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "作者稱為經典組合；{op:洛茜}能把法術附著轉成破防層數，與{op:洁尔佩塔}依破防層數提升法術脆弱的機制十分相配",
+    "en": "a classic in the creator's words; {op:洛茜} can turn Arts Infliction into Vulnerability stacks, which fits {op:洁尔佩塔}'s Arts Susceptibility that rises with Vulnerability stacks",
+    "ja": "投稿者いわく定番の組み合わせ。{op:洛茜}はアーツ付着をクラッシュの段階数に変えられ、クラッシュの段階数でアーツ脆弱が伸びる{op:洁尔佩塔}の仕組みとよく噛み合う",
+    "ko": "제작자 말로는 고전적인 조합. {op:洛茜}는 아츠 부착을 방어 불능 스택으로 바꿀 수 있어, 방어 불능 스택 수에 따라 아츠 취약이 오르는 {op:洁尔佩塔}의 메커니즘과 잘 맞는다"
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "team",
+   "at": 134,
+   "key": "明河队",
+   "label": {
+    "zh-tw": "{op:明河}隊",
+    "en": "{op:明河} team",
+    "ja": "{op:明河}チーム",
+    "ko": "{op:明河} 파티"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "梨诺"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:诀}為意志形態；作者認為{op:明河}能較頻繁地強制觸發導電，輕鬆啟動{op:洁尔佩塔}，而{op:明河}的電磁爆發傷害也吃得到{op:洁尔佩塔}的增益",
+    "en": "{op:诀} in the Will form; in the creator's view {op:明河} forces Electrification fairly often, which starts {op:洁尔佩塔} easily, and {op:明河}'s Electric Burst damage also benefits from {op:洁尔佩塔}'s buff",
+    "ja": "{op:诀}は意志形態。投稿者の見方では、{op:明河}は感電を比較的頻繁に強制発動でき{op:洁尔佩塔}を楽に起動させ、{op:明河}の電磁爆発のダメージも{op:洁尔佩塔}のバフを受けられる",
+    "ko": "{op:诀}은 의지 형태. 제작자가 보기에 {op:明河}는 감전을 비교적 자주 강제로 일으켜 {op:洁尔佩塔}를 쉽게 발동시키고, {op:明河}의 전기 폭발 피해도 {op:洁尔佩塔}의 버프를 받는다"
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "team",
+   "at": 140,
+   "key": "伊冯祀队",
+   "label": {
+    "zh-tw": "{op:伊冯}{op:祀}隊",
+    "en": "{op:伊冯} and {op:祀} team",
+    "ja": "{op:伊冯}・{op:祀}チーム",
+    "ko": "{op:伊冯}·{op:祀} 파티"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:诀}為意志形態；作者認為{op:洁尔佩塔}和{op:祀}、{op:伊冯}這類需要打異色反應的角色也相配",
+    "en": "{op:诀} in the Will form; in the creator's view {op:洁尔佩塔} also pairs well with operators such as {op:祀} and {op:伊冯} who need reactions of other elements",
+    "ja": "{op:诀}は意志形態。投稿者の見方では、{op:洁尔佩塔}は{op:祀}や{op:伊冯}のように異なる属性の反応を必要とするキャラとも相性が良い",
+    "ko": "{op:诀}은 의지 형태. 제작자가 보기에 {op:洁尔佩塔}는 {op:祀}, {op:伊冯}처럼 다른 속성 반응이 필요한 캐릭터와도 잘 맞는다"
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 144,
+   "text": {
+    "zh-tw": "在純法術隊裡，{op:洁尔佩塔}或許會慢慢被專職輔助取代，但在混傷隊總有她的一席之地。",
+    "en": "In pure Arts teams {op:洁尔佩塔} may gradually be replaced by dedicated supporters, but in mixed teams she will always have a place.",
+    "ja": "純粋なアーツチームでは{op:洁尔佩塔}は専任のサポーターに少しずつ置き換えられるかもしれないが、混合チームには常に居場所がある。",
+    "ko": "순수 아츠 파티에서는 {op:洁尔佩塔}가 전담 서포터로 점차 대체될 수도 있지만, 혼합 파티에서는 언제나 자리가 있다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 150,
+   "text": {
+    "zh-tw": "專武{weapon:使命必达}優先度較低：五星施術單元{weapon:悼亡诗}較容易滿潛，效果也很適合{op:洁尔佩塔}。",
+    "en": "Her signature {weapon:使命必达} has low priority: the 5-star Arts Unit {weapon:悼亡诗} is fairly easy to take to full potential, and its effect suits {op:洁尔佩塔} well.",
+    "ja": "専用武器{weapon:使命必达}の優先度は低い。星5の施術ユニット{weapon:悼亡诗}は潜在を最大まで上げやすく、効果も{op:洁尔佩塔}によく合う。",
+    "ko": "전용 무기 {weapon:使命必达}의 우선도는 낮다. 5성 아츠 유닛 {weapon:悼亡诗}는 잠재를 끝까지 올리기 쉽고 효과도 {op:洁尔佩塔}에게 잘 맞는다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 158,
+   "text": {
+    "zh-tw": "專武帶大充能詞條，能頻繁放終結技確實舒服；但武庫配額是較珍貴的資源，不太推薦為此花費太多。",
+    "en": "The signature weapon's large charge stat does make frequent ultimates comfortable, but arsenal quota is a fairly precious resource, so spending much of it on this is not recommended.",
+    "ja": "専用武器は大きなチャージ効率の項目を持ち、必殺技を頻繁に撃てるのは確かに快適。ただ武器庫の交換枠は比較的貴重な資源なので、これに多く費やすのはあまりおすすめしない。",
+    "ko": "전용 무기에는 큰 충전 옵션이 있어 궁극기를 자주 쓸 수 있는 것은 확실히 편하다. 다만 무기고 교환 한도는 꽤 귀한 자원이라 여기에 많이 쓰는 것은 그다지 추천하지 않는다."
+   }
+  },
+  {
+   "source": "muyu-gilberta",
+   "kind": "pull",
+   "at": 296,
+   "text": {
+    "zh-tw": "{op:洛茜}與{op:洁尔佩塔}只能二選一時，有{op:明河}的話肯定優先補{op:洁尔佩塔}；沒有的話作者也建議先補{op:洁尔佩塔}：萬金油輔助的出場機會總是更廣，綜合強度與功能性也更優，而且她不太需要專武，造價很低。",
+    "en": "If you can only pick one of {op:洛茜} and {op:洁尔佩塔}: with {op:明河}, {op:洁尔佩塔} first, no question; without, the creator still advises {op:洁尔佩塔} first, since an all-purpose supporter always finds wider use, she is better on strength and utility combined, and she hardly needs her signature weapon, so she comes cheap.",
+    "ja": "{op:洛茜}と{op:洁尔佩塔}のどちらか一人なら、{op:明河}がいれば迷わず{op:洁尔佩塔}を優先。いなくても投稿者は{op:洁尔佩塔}を先に勧める：万能型サポーターは活躍の場が常に広く、性能と機能性を総合しても上で、専用武器もあまり必要とせず安く済む。",
+    "ko": "{op:洛茜}와 {op:洁尔佩塔} 중 하나만 고를 수 있다면, {op:明河}가 있으면 당연히 {op:洁尔佩塔}가 우선이다. 없더라도 제작자는 {op:洁尔佩塔}를 먼저 권한다. 만능 서포터는 쓰일 곳이 늘 더 넓고, 성능과 기능성을 종합해도 더 낫고, 전용 무기도 별로 필요 없어 비용이 낮다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "pull",
+   "at": 16,
+   "text": {
+    "zh-tw": "{op:洛茜}在混傷隊出場機會不錯，手上已有{op:洁尔佩塔}的玩家更推薦抽。",
+    "en": "{op:洛茜} finds good use in mixed teams; she is all the more recommended for players who already have {op:洁尔佩塔}.",
+    "ja": "{op:洛茜}は混合チームで活躍の場が多く、すでに{op:洁尔佩塔}を持っているプレイヤーにはなおさらおすすめ。",
+    "ko": "{op:洛茜}는 혼합 파티에서 쓰일 곳이 많고, 이미 {op:洁尔佩塔}가 있는 플레이어에게는 더욱 추천한다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "pull",
+   "at": 20,
+   "text": {
+    "zh-tw": "{op:洛茜}比較依賴隊友，不建議新手抽。",
+    "en": "{op:洛茜} depends heavily on teammates, so new players are advised not to pull her.",
+    "ja": "{op:洛茜}は味方への依存度が高いので、新規プレイヤーにはおすすめしない。",
+    "ko": "{op:洛茜}는 팀원 의존도가 높아 신규 플레이어에게는 추천하지 않는다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "pull",
+   "at": 22,
+   "text": {
+    "zh-tw": "已有{op:明河}物理隊的玩家可以跳過，兩者定位相似，沒必要重複投入；但想深入混傷隊的話，兩人能組雙C隊，可以考慮抽。",
+    "en": "Players who already have a {op:明河} physical team can skip her, as the two have similar roles and there is no need to invest twice; but to go deep into mixed teams, the two can form a double-DPS team, so she is worth considering.",
+    "ja": "すでに{op:明河}の物理チームを持っているプレイヤーは見送ってよい。二人の役割は似ており、重ねて投資する必要はない。ただ混合チームを突き詰めたいなら、二人でダブルアタッカーチームを組めるので検討してよい。",
+    "ko": "이미 {op:明河} 물리 파티가 있는 플레이어는 건너뛰어도 된다. 둘의 역할이 비슷해 중복 투자할 필요가 없다. 다만 혼합 파티를 깊이 파고 싶다면 둘이 더블 딜러 파티를 짤 수 있으니 고려할 만하다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "pull",
+   "at": 34,
+   "text": {
+    "zh-tw": "專武{weapon:狼之绯}推薦有{op:洛茜}或武庫配額充裕的玩家直接抽。",
+    "en": "Her signature {weapon:狼之绯} is a straightforward pull for players who have {op:洛茜} or plenty of arsenal quota.",
+    "ja": "専用武器{weapon:狼之绯}は、{op:洛茜}を持っているか武器庫の交換枠に余裕のあるプレイヤーなら迷わず引くのがおすすめ。",
+    "ko": "전용 무기 {weapon:狼之绯}는 {op:洛茜}가 있거나 무기고 교환 한도가 넉넉한 플레이어라면 고민 없이 뽑기를 추천한다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 166,
+   "text": {
+    "zh-tw": "作者將{op:洛茜}定位為物理與灼熱的混傷型幹員，可當隊伍主C或副C；她的終結技爆發傷害極為可觀。",
+    "en": "The creator places {op:洛茜} as a mixed Physical/Heat operator who can be the team's main or sub-DPS; her ultimate's burst damage is remarkable.",
+    "ja": "投稿者は{op:洛茜}を物理と灼熱の混合ダメージ型オペレーターと位置づけ、メインにもサブにもなれるアタッカーとする。必殺技の瞬間火力は非常に大きい。",
+    "ko": "제작자는 {op:洛茜}를 물리·열기 혼합 피해형 오퍼레이터로 보고, 파티의 메인 딜러나 서브 딜러가 될 수 있다고 한다. 궁극기의 순간 피해가 매우 크다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "pull",
+   "at": 176,
+   "text": {
+    "zh-tw": "推薦喜歡大數字一波流的玩家抽{op:洛茜}。",
+    "en": "{op:洛茜} is recommended for players who enjoy big numbers in a single burst.",
+    "ja": "一撃の大きな数字で押し切るのが好きなプレイヤーに{op:洛茜}をおすすめする。",
+    "ko": "한 방의 큰 숫자를 좋아하는 플레이어에게 {op:洛茜}를 추천한다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 178,
+   "text": {
+    "zh-tw": "{op:洛茜}的配隊花樣極多：作為第一個混傷隊主C，無論剛入坑的新手還是角色殘缺的老玩家，都不用怕抽了她沒有用武之地。",
+    "en": "{op:洛茜} has a great many team options: as the first main DPS of mixed teams, neither newcomers nor veterans with gaps in their roster need fear she will sit unused.",
+    "ja": "{op:洛茜}は編成の幅が非常に広い。混合チーム最初のメインアタッカーなので、始めたばかりの新規プレイヤーも手持ちが欠けているベテランも、引いて出番がないと心配する必要はない。",
+    "ko": "{op:洛茜}는 파티 구성의 폭이 매우 넓다. 혼합 파티 최초의 메인 딜러라, 갓 시작한 신규 플레이어든 캐릭터가 부족한 기존 플레이어든 뽑아 놓고 쓸 데가 없을까 걱정할 필요가 없다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 188,
+   "text": {
+    "zh-tw": "在作者看來混傷是兩頭吃的體系：對物理隊，{op:洛茜}的連攜技一次疊兩層破防，是優質的疊層手；對法術隊，她的終結技有較獨特的暴擊傷害乘區，能擔任法術大C。",
+    "en": "In the creator's view a mixed team draws on both sides: for physical teams, {op:洛茜}'s combo skill adds two Vulnerability stacks at once, making her a fine stacker; for Arts teams, her ultimate's rather distinctive Crit DMG multiplier lets her carry as the Arts main DPS.",
+    "ja": "投稿者の見方では混合ダメージは両取りの体系である。物理チームでは{op:洛茜}の連携技がクラッシュを一度に2段階重ね、優秀な重ね役になる。アーツチームでは必殺技の独特な会心ダメージ乗算枠により、アーツのメインアタッカーを担える。",
+    "ko": "제작자가 보기에 혼합 피해는 양쪽을 다 취하는 체계다. 물리 파티에서는 {op:洛茜}의 연계 스킬이 방어 불능을 한 번에 2스택 쌓아 좋은 스택 담당이 되고, 아츠 파티에서는 궁극기의 독특한 치명타 피해 배율 덕분에 아츠 메인 딜러를 맡을 수 있다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 200,
+   "text": {
+    "zh-tw": "只要有新的法術輔助或物理角色登場，{op:洛茜}就能跟著受益：之後登場的{op:卡缪}、意志形態的{op:诀}，以及 1.6 版的{op:祀}與{op:明河}，都可以當她的好隊友。",
+    "en": "Whenever a new Arts supporter or physical operator arrives, {op:洛茜} benefits too: {op:卡缪} and Will-form {op:诀}, who came after her, and {op:祀} and {op:明河} of version 1.6 all make good teammates for her.",
+    "ja": "新しいアーツサポーターや物理キャラが登場するたびに{op:洛茜}も恩恵を受ける。後から来た{op:卡缪}、意志形態の{op:诀}、バージョン1.6の{op:祀}と{op:明河}は、いずれも彼女の良い味方になる。",
+    "ko": "새 아츠 서포터나 물리 캐릭터가 나올 때마다 {op:洛茜}도 덕을 본다. 그녀 이후에 나온 {op:卡缪}, 의지 형태 {op:诀}, 1.6 버전의 {op:祀}와 {op:明河} 모두 그녀의 좋은 팀원이 된다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 210,
+   "text": {
+    "zh-tw": "{op:洛茜}的短板：她不能像{op:明河}那樣一人自循環，連攜技要有隊友上法術附著才能啟動；洛麗塔三人組也因此而生。",
+    "en": "{op:洛茜}'s weak spot: she cannot loop on her own the way {op:明河} does, and her combo skill needs a teammate to apply Arts Infliction before it starts; that is how the 'Lolita' trio came about.",
+    "ja": "{op:洛茜}の弱点：{op:明河}のように一人でループを回せず、連携技は味方がアーツ付着を付けないと起動しない。ロリータ三人組もそこから生まれた。",
+    "ko": "{op:洛茜}의 약점: {op:明河}처럼 혼자 순환을 돌리지 못하고, 연계 스킬은 팀원이 아츠 부착을 걸어 줘야 발동한다. 롤리타 3인조도 그래서 생겨났다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "pull",
+   "at": 218,
+   "text": {
+    "zh-tw": "已經有{op:洁尔佩塔}再考慮{op:洛茜}的話，作者的評價是抽一隻不虧。",
+    "en": "If you already have {op:洁尔佩塔} and are weighing {op:洛茜}, the creator's verdict is that one copy is not a waste.",
+    "ja": "すでに{op:洁尔佩塔}を持っていて{op:洛茜}を検討しているなら、投稿者の評価は「1体引いて損はない」。",
+    "ko": "이미 {op:洁尔佩塔}가 있고 {op:洛茜}를 고민 중이라면, 제작자의 평가는 한 명 뽑아도 손해는 아니라는 것이다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "tip",
+   "topic": "play",
+   "at": 224,
+   "text": {
+    "zh-tw": "{op:洛茜}是單體特化、專打首領的幹員，日常刷副本面對小怪群時表現一般，算不上日常輪椅。",
+    "en": "{op:洛茜} is a single-target, boss-focused operator: in everyday dungeon farming against groups of small enemies she is only average, not an everyday autopilot pick.",
+    "ja": "{op:洛茜}は単体特化のボス向けオペレーターで、日常の周回で雑魚の群れを相手にするときは平凡で、日常の楽勝キャラとは言えない。",
+    "ko": "{op:洛茜}는 단일 대상 특화, 보스 전문 오퍼레이터라 일상 파밍에서 잡몹 무리를 상대할 때는 평범해 일상용 휠체어 캐릭터라고 하긴 어렵다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "tip",
+   "topic": "play",
+   "at": 232,
+   "text": {
+    "zh-tw": "{op:洛茜}的終結技是站樁持續輸出，敵人亂跑就容易空大丟傷害，一般需要隊友提供控制，或對齊失衡條。",
+    "en": "{op:洛茜}'s ultimate deals sustained damage in place, so if the enemy runs around it easily whiffs and loses damage; she usually needs teammates to provide crowd control, or the ultimate timed to the Stagger bar.",
+    "ja": "{op:洛茜}の必殺技はその場で持続的にダメージを出すので、敵が動き回ると空振りしてダメージを失いやすい。通常は味方の行動阻害か、ブレイクゲージに合わせることが必要。",
+    "ko": "{op:洛茜}의 궁극기는 제자리에서 지속 피해를 주므로, 적이 돌아다니면 헛나가 피해를 잃기 쉽다. 보통은 팀원의 군중 제어가 필요하거나 불균형 게이지에 맞춰 써야 한다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 246,
+   "text": {
+    "zh-tw": "{op:洛茜}與{op:洁尔佩塔}相性特別好，因此在{op:洛茜}的混傷隊裡{op:洁尔佩塔}基本上少不了。",
+    "en": "{op:洛茜} and {op:洁尔佩塔} go together especially well, so {op:洁尔佩塔} is all but indispensable in {op:洛茜}'s mixed teams.",
+    "ja": "{op:洛茜}と{op:洁尔佩塔}は特に相性が良いので、{op:洛茜}の混合チームには{op:洁尔佩塔}がほぼ欠かせない。",
+    "ko": "{op:洛茜}와 {op:洁尔佩塔}는 궁합이 특히 좋아서, {op:洛茜}의 혼합 파티에는 {op:洁尔佩塔}가 거의 빠지지 않는다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "team",
+   "at": 250,
+   "key": "最新配队",
+   "label": {
+    "zh-tw": "最新配隊",
+    "en": "Newest team",
+    "ja": "最新編成",
+    "ko": "최신 파티"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "洛茜"
+    ],
+    [
+     "弭弗"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ]
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "team",
+   "at": 254,
+   "key": "祀洛茜队",
+   "label": {
+    "zh-tw": "{op:祀}{op:洛茜}隊",
+    "en": "{op:祀} and {op:洛茜} team",
+    "ja": "{op:祀}・{op:洛茜}チーム",
+    "ko": "{op:祀}·{op:洛茜} 파티"
+   },
+   "members": [
+    [
+     "祀"
+    ],
+    [
+     "洛茜"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:诀}為意志形態",
+    "en": "{op:诀} in the Will form",
+    "ja": "{op:诀}は意志形態",
+    "ko": "{op:诀}은 의지 형태"
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "team",
+   "at": 256,
+   "key": "洛丽塔三人组",
+   "label": {
+    "zh-tw": "洛麗塔三人組",
+    "en": "'Lolita' trio",
+    "ja": "ロリータ三人組",
+    "ko": "롤리타 3인조"
+   },
+   "members": [
+    [
+     "汤汤",
+     "管理员"
+    ],
+    [
+     "洛茜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "作者說是老配隊，但依舊輪椅好用",
+    "en": "an older team in the creator's words, but still easy and effective",
+    "ja": "投稿者いわく古い編成だが、今も楽で使いやすい",
+    "ko": "제작자 말로는 오래된 파티지만 여전히 쉽고 쓸 만하다"
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "team",
+   "at": 260,
+   "key": "双C队",
+   "label": {
+    "zh-tw": "{op:卡缪}{op:洛茜}雙C隊",
+    "en": "{op:卡缪} and {op:洛茜} double DPS team",
+    "ja": "{op:卡缪}・{op:洛茜}ダブルアタッカーチーム",
+    "ko": "{op:卡缪}·{op:洛茜} 더블 딜러 파티"
+   },
+   "members": [
+    [
+     "卡缪"
+    ],
+    [
+     "洛茜"
+    ],
+    [
+     "弭弗",
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "不帶{op:洁尔佩塔}也能玩：隨{op:卡缪}等角色加入，可以組雙C隊",
+    "en": "playable without {op:洁尔佩塔}: as operators such as {op:卡缪} join, double DPS teams become possible",
+    "ja": "{op:洁尔佩塔}なしでも遊べる。{op:卡缪}などのキャラが加わったことで、ダブルアタッカーチームが組める",
+    "ko": "{op:洁尔佩塔} 없이도 할 수 있다. {op:卡缪} 등의 캐릭터가 합류하면서 더블 딜러 파티를 짤 수 있다"
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 268,
+   "text": {
+    "zh-tw": "物理隊方向就沒那麼依賴{op:洁尔佩塔}，帶一個任意能上法術附著的隊友就能啟動{op:洛茜}。",
+    "en": "Physical teams depend less on {op:洁尔佩塔}: any teammate who applies Arts Infliction is enough to start {op:洛茜}.",
+    "ja": "物理チームの方向では{op:洁尔佩塔}への依存は小さく、アーツ付着を付けられる味方が誰か一人いれば{op:洛茜}を起動できる。",
+    "ko": "물리 파티 쪽은 {op:洁尔佩塔}에 그다지 의존하지 않는다. 아츠 부착을 걸 수 있는 팀원이 아무나 한 명 있으면 {op:洛茜}를 발동시킬 수 있다."
+   }
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "team",
+   "at": 272,
+   "key": "物理队",
+   "label": {
+    "zh-tw": "{op:洛茜}物理隊",
+    "en": "{op:洛茜} physical team",
+    "ja": "{op:洛茜}物理チーム",
+    "ko": "{op:洛茜} 물리 파티"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "管理员",
+     "弭弗"
+    ]
+   ]
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "team",
+   "at": 274,
+   "key": "高配物理队",
+   "label": {
+    "zh-tw": "{op:洛茜}高配物理隊",
+    "en": "{op:洛茜} high-end physical team",
+    "ja": "{op:洛茜}高コスト物理チーム",
+    "ko": "{op:洛茜} 고비용 물리 파티"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "洛茜"
+    ],
+    [
+     "弭弗"
+    ],
+    [
+     "陈千语"
+    ]
+   ]
+  },
+  {
+   "source": "muyu-rossi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 278,
+   "text": {
+    "zh-tw": "{op:洛茜}其實不算依賴{weapon:狼之绯}，通行證武器{weapon:光荣记忆}也不弱；只是{weapon:狼之绯}實在太強，泛用性也很廣，所以推薦所有沒有專武的{op:洛茜}玩家抽，武庫配額充裕的玩家也比較推薦抽一把。",
+    "en": "{op:洛茜} does not really depend on {weapon:狼之绯}, and the pass weapon {weapon:光荣记忆} is not weak; but {weapon:狼之绯} is simply too strong and very versatile, so every {op:洛茜} player without it should pull it, and it is also recommended for players with plenty of arsenal quota.",
+    "ja": "{op:洛茜}は{weapon:狼之绯}に依存しているとまでは言えず、パス武器{weapon:光荣记忆}も弱くない。ただ{weapon:狼之绯}はあまりに強く汎用性も広いので、専用武器を持たない{op:洛茜}使いには全員に勧め、武器庫の交換枠に余裕のあるプレイヤーにも1本引くのを勧める。",
+    "ko": "{op:洛茜}가 {weapon:狼之绯}에 의존한다고까지는 할 수 없고, 패스 무기 {weapon:光荣记忆}도 약하지 않다. 다만 {weapon:狼之绯}가 워낙 강하고 범용성도 넓어서, 전용 무기가 없는 {op:洛茜} 플레이어 모두에게 추천하고, 무기고 교환 한도가 넉넉한 플레이어에게도 한 자루 뽑기를 추천한다."
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 6,
+   "text": {
+    "zh-tw": "{gear:拓荒}套新增的幾個部位，屬性都完美契合{op:骏卫}。",
+    "en": "The pieces newly added to the {gear:拓荒} set all have stats that fit {op:骏卫} perfectly.",
+    "ja": "{gear:拓荒}セットに新しく加わった部位は、どれも能力が{op:骏卫}に完璧に合っている。",
+    "ko": "{gear:拓荒} 세트에 새로 추가된 부위들은 능력치가 모두 {op:骏卫}에게 완벽하게 맞는다."
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 62,
+   "text": {
+    "zh-tw": "以往的物理隊裡{op:骏卫}只是打碎甲的工具人，所以不怎麼需要養；他一直沒有合適的裝備，打不了輸出。",
+    "en": "In the old physical teams {op:骏卫} was just a tool for applying Breach, so he needed little investment; he never had fitting gear and could not deal damage.",
+    "ja": "以前の物理チームでは{op:骏卫}は破砕を付けるための道具役にすぎず、あまり育成する必要がなかった。合う装備がずっとなく、火力を出せなかった。",
+    "ko": "예전 물리 파티에서 {op:骏卫}는 갑옷 파괴를 거는 도구 역할일 뿐이라 별로 키울 필요가 없었다. 맞는 장비가 줄곧 없어 딜을 낼 수 없었다."
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "tip",
+   "topic": "team:明河物理队",
+   "at": 29,
+   "text": {
+    "zh-tw": "在{op:明河}物理隊裡，{op:骏卫}可以不打碎甲，也就不必堆源石技藝強度。",
+    "en": "In the {op:明河} physical team {op:骏卫} need not apply Breach, so he need not stack Arts Intensity either.",
+    "ja": "{op:明河}物理チームでは{op:骏卫}は破砕を付けなくてよく、アーツ強度を積む必要もない。",
+    "ko": "{op:明河} 물리 파티에서는 {op:骏卫}가 갑옷 파괴를 걸지 않아도 되므로 오리지늄 아츠 강도를 쌓을 필요도 없다."
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "build",
+   "at": 100,
+   "team": "明河物理队",
+   "operator": "骏卫",
+   "weapons": [
+    "热熔切割器"
+   ],
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "zh-tw": "護甲{piece:拓荒减重护甲}與護手{piece:拓荒减重护手}帶終結技充能效率；兩個配件都用帶物理傷害加成的{piece:拓荒供氧栓}",
+    "en": "{piece:拓荒减重护甲} armor and {piece:拓荒减重护手} gloves for Ultimate Gain Efficiency; both kit slots {piece:拓荒供氧栓}, for Physical DMG Bonus",
+    "ja": "胴の{piece:拓荒减重护甲}と腕の{piece:拓荒减重护手}で必殺チャージ効率を取り、アクセサリー2つはどちらも物理ダメージUPの{piece:拓荒供氧栓}",
+    "ko": "방어구 {piece:拓荒减重护甲}와 보호 장갑 {piece:拓荒减重护手}로 궁극기 충전 효율을 얻고, 부품 두 개는 모두 물리 피해 보너스가 붙은 {piece:拓荒供氧栓}"
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 116,
+   "text": {
+    "zh-tw": "以前不少人嫌{weapon:热熔切割器}不好看而替{op:骏卫}抽{weapon:不知归}，兩者差距其實不大；但{weapon:不知归}只加物理傷害，打電磁傷害的{op:明河}基本吃不到它的增益，所以在{op:明河}物理隊裡只有{weapon:热熔切割器}這一個選擇。",
+    "en": "Many players pulled {weapon:不知归} for {op:骏卫} because they found {weapon:热熔切割器} ugly, and the gap between the two was small; but {weapon:不知归} only adds Physical DMG, which {op:明河}, who deals Electric damage, hardly benefits from, so in the {op:明河} physical team {weapon:热熔切割器} is the only choice.",
+    "ja": "以前は{weapon:热熔切割器}の見た目を嫌って{op:骏卫}に{weapon:不知归}を引く人が多く、両者の差は実は大きくなかった。しかし{weapon:不知归}は物理ダメージしか上げず、電磁ダメージを出す{op:明河}はそのバフをほぼ受けられないので、{op:明河}物理チームでは{weapon:热熔切割器}一択になる。",
+    "ko": "예전에는 {weapon:热熔切割器}가 못생겼다며 {op:骏卫}에게 {weapon:不知归}를 뽑아 준 사람이 많았고, 둘의 차이도 사실 크지 않았다. 하지만 {weapon:不知归}는 물리 피해만 올려 주어 전기 피해를 주는 {op:明河}는 그 버프를 거의 받지 못하므로, {op:明河} 물리 파티에서는 {weapon:热熔切割器}가 유일한 선택이다."
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "tip",
+   "topic": "gear",
+   "reply": 325125066752,
+   "text": {
+    "zh-tw": "{op:明河}物理隊就要給{op:骏卫}帶{weapon:热熔切割器}；傳統物理隊則帶哪把都無所謂。",
+    "en": "In the {op:明河} physical team {op:骏卫} needs {weapon:热熔切割器}; in a traditional physical team it makes no difference.",
+    "ja": "{op:明河}物理チームなら{op:骏卫}には{weapon:热熔切割器}が必要。従来の物理チームならどちらでも構わない。",
+    "ko": "{op:明河} 물리 파티라면 {op:骏卫}에게 {weapon:热熔切割器}가 필요하고, 전통적인 물리 파티라면 어느 쪽이든 상관없다."
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 134,
+   "text": {
+    "zh-tw": "{weapon:热熔切割器}給的加成全是攻擊力，{op:明河}的專武又給全隊 12% 攻擊力，作者覺得攻擊力有點太多，所以不帶主能力配件，改帶一個物理傷害加成的配件。",
+    "en": "{weapon:热熔切割器}'s bonuses are all ATK, and {op:明河}'s signature weapon gives the team 12% ATK on top, so the creator finds ATK somewhat excessive and takes a Physical DMG Bonus kit instead of a Main Attribute kit.",
+    "ja": "{weapon:热熔切割器}のボーナスはすべて攻撃力で、さらに{op:明河}の専用武器がチームに攻撃力12%を与えるので、投稿者は攻撃力が多すぎると感じ、メイン能力のアクセサリーではなく物理ダメージUPのアクセサリーを付けている。",
+    "ko": "{weapon:热熔切割器}의 보너스는 전부 공격력이고 {op:明河}의 전용 무기도 팀에 공격력 12%를 주므로, 제작자는 공격력이 좀 지나치다고 보고 주요 능력치 부품 대신 물리 피해 보너스 부품을 단다."
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "gain",
+   "at": 223,
+   "item": {
+    "gear": "拓荒"
+   },
+   "value": {
+    "zh-tw": "{op:骏卫}一套打下來約可打掉「碾骨之拳」羅丹 20% 多的血；以往物理隊裡他的傷害可以忽略不計，作者認為這已是很大的提升",
+    "en": "one rotation of {op:骏卫} takes a little over 20% of Rhodagn the Bonekrushing Fist's HP; his damage in physical teams used to be negligible, so in the creator's view this is already a big improvement",
+    "ja": "{op:骏卫}の1セットで「ボーンクラッシャーの拳」ロダンのHPを20%あまり削れる。以前の物理チームでは彼のダメージは無視できるほどだったので、投稿者はすでに大きな強化だと見ている",
+    "ko": "{op:骏卫}의 한 세트로 '본 크러셔의 주먹' 로댄의 체력을 20% 남짓 깎는다. 예전 물리 파티에서는 그의 피해가 무시할 만했으므로, 제작자는 이미 큰 상향이라고 본다"
+   },
+   "cond": {
+    "zh-tw": "{op:骏卫}穿上述{gear:拓荒}配裝、帶潛能較高的{weapon:热熔切割器}，吃了 27% 攻擊力的食物；其他三名隊友的裝備與武器全部卸下，因此沒吃到{op:明河}專武的 12% 攻擊力，作者認為實際傷害可能更高一點",
+    "en": "{op:骏卫} in the {gear:拓荒} build above, with a fairly high-potential {weapon:热熔切割器} and a 27% ATK food buff; the other three teammates had all gear and weapons removed, so the 12% ATK of {op:明河}'s signature weapon was missing, and the creator expects the real damage to be somewhat higher",
+    "ja": "{op:骏卫}は上記の{gear:拓荒}構成で、潜在が高めの{weapon:热熔切割器}を持ち、攻撃力27%の料理を食べた状態。ほかの3人は装備と武器をすべて外しているため{op:明河}の専用武器の攻撃力12%がなく、投稿者は実際のダメージはもう少し高いと見ている",
+    "ko": "{op:骏卫}는 위의 {gear:拓荒} 구성에 잠재가 높은 편인 {weapon:热熔切割器}를 들고 공격력 27% 음식을 먹은 상태. 다른 팀원 셋은 장비와 무기를 모두 벗겨 {op:明河} 전용 무기의 공격력 12%가 빠졌으므로, 제작자는 실제 피해가 조금 더 높을 것으로 본다"
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "reason",
+   "topic": "gear",
+   "reply": 325248139648,
+   "text": {
+    "zh-tw": "在{op:明河}物理隊裡別讓{op:骏卫}穿{gear:50式应龙}打傷害：他帶{gear:拓荒}給全隊的增傷，收益遠大於給他自己的那點傷害提升，不要本末倒置。",
+    "en": "In the {op:明河} physical team, do not put {op:骏卫} in {gear:50式应龙} for his own damage: the team-wide damage bonus he gives in {gear:拓荒} is worth far more than that small gain to himself.",
+    "ja": "{op:明河}物理チームで{op:骏卫}に{gear:50式应龙}を着せて火力を出させるのはやめる。{gear:拓荒}で彼がチーム全体に与えるダメージ増加のほうが、彼自身のわずかな火力上昇よりはるかに大きい。",
+    "ko": "{op:明河} 물리 파티에서 {op:骏卫}에게 {gear:50式应龙}을 입혀 딜을 시키지 않는다. {gear:拓荒}으로 그가 팀 전체에 주는 피해 증가가 그 자신의 작은 피해 상승보다 훨씬 크다."
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "tip",
+   "topic": "teams",
+   "reply": 325115167232,
+   "text": {
+    "zh-tw": "沒有{op:明河}時{op:骏卫}仍要打碎甲；新的{gear:拓荒}部位裡有帶源石技藝強度的配件，比起從前多了些源石技藝強度來加強碎甲，對他也是加強。",
+    "en": "Without {op:明河}, {op:骏卫} still has to apply Breach; the new {gear:拓荒} pieces include a kit with Arts Intensity, which adds some Arts Intensity over before to strengthen Breach, so it is a buff for him there too.",
+    "ja": "{op:明河}がいなければ{op:骏卫}はやはり破砕を付ける必要がある。新しい{gear:拓荒}にはアーツ強度付きのアクセサリーがあり、以前よりアーツ強度が増えて破砕が強まるので、こちらでも強化になる。",
+    "ko": "{op:明河}가 없으면 {op:骏卫}는 여전히 갑옷 파괴를 걸어야 한다. 새 {gear:拓荒}에는 오리지늄 아츠 강도가 붙은 부품이 있어 예전보다 오리지늄 아츠 강도가 늘어 갑옷 파괴가 강해지므로, 이 경우에도 상향이다."
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "team",
+   "reply": 325192584688,
+   "key": "明河物理队",
+   "label": {
+    "zh-tw": "{op:明河}物理隊",
+    "en": "{op:明河} physical team",
+    "ja": "{op:明河}物理チーム",
+    "ko": "{op:明河} 물리 파티"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "弭弗"
+    ],
+    [
+     "骏卫"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:明河}與{op:陈千语}的配法，作者請觀眾照另一支新手配隊教學影片",
+    "en": "for building {op:明河} and {op:陈千语} the creator points to a separate beginner team guide",
+    "ja": "{op:明河}と{op:陈千语}の育成は、投稿者が別の初心者向け編成解説動画を参照するよう案内している",
+    "ko": "{op:明河}와 {op:陈千语}의 육성은 제작자가 별도의 초보자용 파티 해설 영상을 따르라고 안내한다"
+   }
+  },
+  {
+   "source": "butterflycore-pogranichnik",
+   "kind": "build",
+   "reply": 325192584688,
+   "team": "明河物理队",
+   "operator": "弭弗",
+   "weapons": [
+    "典范"
+   ],
+   "gear": [
+    "旧锋",
+    "点剑"
+   ],
+   "note": {
+    "zh-tw": "主副屬性相符的{gear:旧锋}套，加上{gear:点剑}裡帶源石技藝強度的配件；武器用專武或{weapon:典范}",
+    "en": "{gear:旧锋} pieces whose main and secondary attributes fit him, plus the {gear:点剑} kit with Arts Intensity; weapon: his signature weapon or {weapon:典范}",
+    "ja": "メイン・サブ能力が合う{gear:旧锋}セットに、{gear:点剑}のアーツ強度付きアクセサリーを加える。武器は専用武器か{weapon:典范}",
+    "ko": "주·보조 능력치가 맞는 {gear:旧锋} 세트에 {gear:点剑}의 오리지늄 아츠 강도 부품을 더한다. 무기는 전용 무기 또는 {weapon:典范}"
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "team",
+   "at": 28,
+   "key": "庄方宜明河队",
+   "label": {
+    "zh-tw": "{op:庄方宜}與{op:明河}隊",
+    "en": "{op:庄方宜} and {op:明河} team",
+    "ja": "{op:庄方宜}と{op:明河}のチーム",
+    "ko": "{op:庄方宜}·{op:明河} 파티"
+   },
+   "members": [
+    [
+     "庄方宜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "明河"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "作者讓{op:明河}進電隊；置頂留言稱這只能算一種玩法、偏特化的配隊",
+    "en": "the creator's way of bringing {op:明河} into an Electric team; the pinned comment calls it only one way to play, a specialised team",
+    "ja": "投稿者が{op:明河}を電磁チームに入れる編成。固定コメントでは、あくまで遊び方の一つで、特化寄りの編成だとしている",
+    "ko": "제작자가 {op:明河}를 전기 파티에 넣는 편성. 고정 댓글에서는 하나의 플레이 방식일 뿐이며 특화된 편성이라고 한다"
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "reason",
+   "topic": "team:庄方宜明河队",
+   "at": 12,
+   "text": {
+    "zh-tw": "作者說，帶上{op:洁尔佩塔}這個老角色，這隊在傷害和手感上都能與帶{op:梨诺}和{op:诀}的電隊（作者口中最強的電隊組合）全面持平。",
+    "en": "The creator says that with {op:洁尔佩塔}, an older operator, this team matches the Electric team with {op:梨诺} and {op:诀} (the strongest Electric line-up, in the creator's words) in both damage and feel.",
+    "ja": "投稿者の見方では、古参の{op:洁尔佩塔}を入れたこのチームは、ダメージでも操作感でも{op:梨诺}と{op:诀}を入れた電磁チーム（投稿者いわく最強の電磁編成）と全面的に互角になる。",
+    "ko": "제작자는 오래된 캐릭터인 {op:洁尔佩塔}를 넣은 이 파티가 피해와 조작감 모두에서 {op:梨诺}와 {op:诀}을 넣은 전기 파티(제작자 말로는 가장 강한 전기 조합)와 전면적으로 대등하다고 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "tip",
+   "topic": "team:庄方宜明河队",
+   "reply": 323862533984,
+   "text": {
+    "zh-tw": "作者在置頂留言補充：這隊只能算一種玩法，{op:洁尔佩塔}的連攜技太弱，只能說能玩，是偏特化的配隊。",
+    "en": "In the pinned comment the creator adds that the team is only one way to play: {op:洁尔佩塔}'s combo skill is too weak, so it is merely playable, a specialised team.",
+    "ja": "投稿者は固定コメントで補足している：このチームは遊び方の一つにすぎず、{op:洁尔佩塔}の連携技が弱すぎるので、使えるという程度の特化寄りの編成である。",
+    "ko": "제작자는 고정 댓글에서 보충한다. 이 파티는 하나의 플레이 방식일 뿐이고 {op:洁尔佩塔}의 연계 스킬이 너무 약해서, 쓸 만한 정도의 특화된 편성이라고 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "tip",
+   "topic": "team:庄方宜明河队",
+   "reply": 323884927888,
+   "text": {
+    "zh-tw": "作者在回覆中同意這隊的傷害上限確實不太行。",
+    "en": "In a reply the creator agrees that the team's damage ceiling is indeed not great.",
+    "ja": "投稿者は返信で、このチームのダメージ上限は確かに高くないと認めている。",
+    "ko": "제작자는 답글에서 이 파티의 피해 상한이 확실히 높지 않다는 데 동의한다."
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "tip",
+   "topic": "team:庄方宜明河队",
+   "reply": 324008547952,
+   "text": {
+    "zh-tw": "作者說從沒說過這隊最強，只是說差不多能玩。",
+    "en": "The creator says the team was never called the strongest, only about playable.",
+    "ja": "投稿者は、このチームが最強だとは言っておらず、まあまあ使えると言っただけだと述べている。",
+    "ko": "제작자는 이 파티가 가장 강하다고 한 적은 없고 그럭저럭 쓸 만하다고 했을 뿐이라고 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "reason",
+   "topic": "team:庄方宜明河队",
+   "at": 0,
+   "text": {
+    "zh-tw": "作者在開頭說，{op:明河}加入{op:庄方宜}的隊伍後，{op:明河}只要約 40 秒就能從零充好終結技，同時讓{op:庄方宜}維持九劍狀態兩分鐘以上。",
+    "en": "At the start the creator says that in {op:庄方宜}'s team {op:明河} fills the ultimate from zero in about 40 seconds, while keeping {op:庄方宜} at nine Sunderblades for over two minutes.",
+    "ja": "投稿者は冒頭で、{op:明河}が{op:庄方宜}のチームに入ると、{op:明河}は約40秒で必殺技がゼロからたまり、同時に{op:庄方宜}に蒼雷剣9本の状態を2分以上保たせると述べている。",
+    "ko": "제작자는 첫머리에서 {op:明河}가 {op:庄方宜}의 파티에 들어가면 {op:明河}는 약 40초 만에 궁극기를 0에서 채우고, 동시에 {op:庄方宜}가 청뢰검 9자루 상태를 2분 넘게 유지하게 한다고 말한다."
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "tip",
+   "topic": "team:庄方宜明河队",
+   "at": 31,
+   "text": {
+    "zh-tw": "示範中的{op:庄方宜}是潛能 1，但作者錄製時抵消了潛能 1 的效果，等同 0 潛，所以可以直接照抄。",
+    "en": "The {op:庄方宜} in the demonstration is at Potential 1, but the creator cancelled out its effect while recording, so it plays as potential 0 and can be copied as is.",
+    "ja": "実演の{op:庄方宜}は潜在1だが、投稿者は録画時に潜在1の効果を打ち消しており、潜在0と同等なので、そのまま真似してよい。",
+    "ko": "시연의 {op:庄方宜}는 잠재 능력 1이지만, 제작자가 녹화할 때 잠재 1의 효과를 상쇄해 잠재 0과 같으므로 그대로 따라 해도 된다."
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "tip",
+   "topic": "team:庄方宜明河队",
+   "at": 38,
+   "text": {
+    "zh-tw": "作者認為這隊整體操作比較複雜。",
+    "en": "In the creator's view the team is fairly complex to play overall.",
+    "ja": "投稿者は、このチームは全体として操作がやや複雑だと見ている。",
+    "ko": "제작자는 이 파티가 전체적으로 조작이 꽤 복잡하다고 본다."
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "reason",
+   "topic": "team:庄方宜明河队",
+   "at": 43,
+   "text": {
+    "zh-tw": "作者給的原理：幹員重擊觸發{op:佩丽卡}的連攜技，它再觸發{op:洁尔佩塔}的連攜技上一層破防；不耗技力就能接著觸發{op:明河}的連攜技，給敵人掛一層電磁附著；{op:庄方宜}的重擊把它轉成導電、觸發自己的連攜技，戰技再吸收大量導電。",
+    "en": "The creator's principle: a Final Strike triggers {op:佩丽卡}'s combo skill, which triggers {op:洁尔佩塔}'s combo skill for a Vulnerability stack; with no SP spent this goes on to trigger {op:明河}'s combo skill, which puts an Electric Infliction stack on the enemy; {op:庄方宜}'s Final Strike turns it into Electrification and triggers her own combo skill, and her battle skill then absorbs plenty of Electrification.",
+    "ja": "投稿者の示す原理：重攻撃で{op:佩丽卡}の連携技が発動し、それが{op:洁尔佩塔}の連携技を発動させてクラッシュを1段階付ける。SPを使わずに続けて{op:明河}の連携技が発動し、敵に電磁付着を1段階付ける。{op:庄方宜}の重攻撃がそれを感電に変えて自分の連携技を発動させ、戦技で多くの感電を吸収する。",
+    "ko": "제작자가 제시한 원리: 강력한 일격이 {op:佩丽卡}의 연계 스킬을 발동시키고, 그것이 {op:洁尔佩塔}의 연계 스킬을 발동시켜 방어 불능 1스택을 건다. 스킬 게이지 소모 없이 이어서 {op:明河}의 연계 스킬이 발동해 적에게 전기 부착 1스택을 건다. {op:庄方宜}의 강력한 일격이 이를 감전으로 바꾸고 자신의 연계 스킬을 발동시키며, 배틀 스킬로 많은 감전을 흡수한다."
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "reason",
+   "topic": "team:庄方宜明河队",
+   "at": 65,
+   "text": {
+    "zh-tw": "作者認為這隊的核心是{op:明河}：他與導電、附著以及{op:洁尔佩塔}所掛破防層數之間的聯動；幾乎所有技力都用在{op:庄方宜}的戰技上，為她的終結技充能。",
+    "en": "In the creator's view the core of the team is {op:明河}: his interplay with Electrification, with Infliction and with the Vulnerability stacks {op:洁尔佩塔} applies; nearly all SP goes into {op:庄方宜}'s battle skill to charge her ultimate.",
+    "ja": "投稿者はこのチームの核を{op:明河}と見る：彼と感電、付着、{op:洁尔佩塔}が付けるクラッシュの段階との連動である。SPはほぼすべて{op:庄方宜}の戦技に使い、彼女の必殺技をためる。",
+    "ko": "제작자는 이 파티의 핵심을 {op:明河}로 본다. 그와 감전, 부착, {op:洁尔佩塔}가 거는 방어 불능 스택 사이의 연동이다. 스킬 게이지는 거의 모두 {op:庄方宜}의 배틀 스킬에 써서 그녀의 궁극기를 충전한다."
+   }
+  },
+  {
+   "source": "damaohouhou-zhuang-fangyi",
+   "kind": "rotation",
+   "at": 90,
+   "team": "庄方宜明河队",
+   "variant": {
+    "zh-tw": "開局到第一輪爆發",
+    "en": "from the opening to the first burst",
+    "ja": "開幕から1回目の瞬間火力まで",
+    "ko": "시작부터 첫 폭딜까지"
+   },
+   "steps": [
+    {
+     "who": "庄方宜",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "觸發{op:佩丽卡}的連攜技",
+      "en": "triggers {op:佩丽卡}'s combo skill",
+      "ja": "{op:佩丽卡}の連携技を発動させる",
+      "ko": "{op:佩丽卡}의 연계 스킬을 발동"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技"
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "馬上放，吸收導電",
+      "en": "at once, absorbing the Electrification",
+      "ja": "すぐに撃ち、感電を吸収する",
+      "ko": "바로 써서 감전을 흡수"
+     }
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "觸發{op:明河}的連攜技",
+      "en": "triggers {op:明河}'s combo skill",
+      "ja": "{op:明河}の連携技を発動させる",
+      "ko": "{op:明河}의 연계 스킬을 발동"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "給敵人掛一層電磁附著",
+      "en": "leaves an Electric Infliction stack on the enemy",
+      "ja": "敵に電磁付着を1段階付ける",
+      "ko": "적에게 전기 부착 1스택"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "重击>连携技>战技",
+     "note": {
+      "zh-tw": "重擊觸發自己的連攜技，打完連攜再用戰技吸收導電",
+      "en": "the Final Strike triggers her own combo skill; after it, the battle skill absorbs the Electrification",
+      "ja": "重攻撃で自分の連携技を発動させ、連携技の後に戦技で感電を吸収する",
+      "ko": "강력한 일격으로 자신의 연계 스킬을 발동하고, 연계 뒤 배틀 스킬로 감전을 흡수"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技可放可不放；放了就能再上導電，讓{op:庄方宜}再用戰技吸收",
+      "en": "the enhanced battle skill is optional; cast it and it applies Electrification again for {op:庄方宜}'s battle skill to absorb",
+      "ja": "強化戦技は撃っても撃たなくてもよい。撃てば再び感電が付き、{op:庄方宜}が戦技で吸収できる",
+      "ko": "강화 배틀 스킬은 써도 안 써도 된다. 쓰면 다시 감전이 걸려 {op:庄方宜}가 배틀 스킬로 흡수할 수 있다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技"
+    },
+    {
+     "who": "庄方宜",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "等{op:佩丽卡}的連攜技冷卻好，連攜一出來就全部放出，{op:洁尔佩塔}的連攜也打上，破防層數就能續著",
+      "en": "until {op:佩丽卡}'s combo skill is off cooldown; when the combo skills come up, use them all, {op:洁尔佩塔}'s included, which keeps the Vulnerability stacks going",
+      "ja": "{op:佩丽卡}の連携技のクールタイムが明けるまで続け、連携技が出たらすべて撃つ。{op:洁尔佩塔}の連携技も入れれば、クラッシュの段階がつながる",
+      "ko": "{op:佩丽卡}의 연계 스킬 쿨타임이 돌아올 때까지 계속하고, 연계가 뜨면 {op:洁尔佩塔}의 연계까지 모두 써서 방어 불능 스택을 이어 간다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "重击>连携技>战技",
+     "note": {
+      "zh-tw": "循環到敵人失衡，{op:庄方宜}的終結技很快就能充滿",
+      "en": "loop until the enemy is Staggered; {op:庄方宜}'s ultimate fills quickly",
+      "ja": "敵がブレイクするまで繰り返す。{op:庄方宜}の必殺技はすぐにたまる",
+      "ko": "적이 불균형 상태가 될 때까지 반복한다. {op:庄方宜}의 궁극기가 금방 찬다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "重击",
+     "note": {
+      "zh-tw": "觸發所有連攜，敵人此時有 3 層破防；{op:明河}的連攜可以選擇先留著不放",
+      "en": "triggers every combo skill, leaving the enemy at 3 Vulnerability stacks; you can choose to hold {op:明河}'s combo skill for now",
+      "ja": "すべての連携技を発動させ、敵はクラッシュ3段階になる。{op:明河}の連携技は撃たずに取っておいてもよい",
+      "ko": "모든 연계를 발동시켜 적에게 방어 불능 3스택. {op:明河}의 연계는 쓰지 않고 남겨 둘 수 있다"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "终结技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "吃到 3 層破防的增幅",
+      "en": "gets the boost from the 3 Vulnerability stacks",
+      "ja": "クラッシュ3段階分の増幅を受ける",
+      "ko": "방어 불능 3스택의 증폭을 받는다"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "吃掉 3 層破防打出猛擊，再掛一層電磁附著",
+      "en": "consumes the 3 Vulnerability stacks for a Crush and adds an Electric Infliction stack",
+      "ja": "クラッシュ3段階を消費して猛撃を出し、電磁付着を1段階付ける",
+      "ko": "방어 불능 3스택을 소모해 강타를 내고 전기 부착 1스택을 건다"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "此時有兩層電磁附著",
+      "en": "now two Electric Infliction stacks",
+      "ja": "ここで電磁付着2段階",
+      "ko": "이때 전기 부착 2스택"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "再加一層電磁附著",
+      "en": "adds another Electric Infliction stack",
+      "ja": "電磁付着をもう1段階付ける",
+      "ko": "전기 부착 1스택 추가"
+     }
+    },
+    {
+     "who": "庄方宜",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "導電加 3 級附著，一次連攜就有 4 級導電，吃著增益猛打一輪",
+      "en": "with Electrification plus level-3 Infliction, one combo skill gives level-4 Electrification; burst a full round under the buffs",
+      "ja": "感電と付着3段階により、連携技1回で感電4段階になる。バフを受けたまま1周撃ち込む",
+      "ko": "감전에 부착 3레벨이 더해져 연계 한 번으로 감전 4레벨. 버프를 받으며 한 바퀴 몰아친다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "主控{op:庄方宜}；第二輪照同一個循環再打一次：{op:庄方宜}能維持九劍，作者說第二輪充能也比之前快一點",
+    "en": "control {op:庄方宜}; the second round repeats the same loop: {op:庄方宜} keeps nine Sunderblades, and the creator says the second round charges a little faster than the first",
+    "ja": "{op:庄方宜}を操作する。2周目も同じループを繰り返す：{op:庄方宜}は蒼雷剣9本を保てるので、投稿者の見方では2周目はチャージも少し速い",
+    "ko": "{op:庄方宜}를 메인 컨트롤로 둔다. 두 번째 바퀴도 같은 루프를 반복한다. {op:庄方宜}가 청뢰검 9자루를 유지해, 제작자 말로는 두 번째 바퀴는 충전도 조금 더 빠르다"
+   }
   }
  ]
 }
