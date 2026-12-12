@@ -25,7 +25,7 @@ By the owner unless marked.
 - Motion (2026-11-22, approved from demo videos): modelled on the official site and the login screen: 0.2–0.3 s pointer responses, a flicker-in for the title and section headings, a yellow line drawn once under the header and along each section rule, a wipe for the answer and tables, a cross-document view transition that keeps header and sidebar still. Each plays once; only a dotted tick ring behind the table of contents keeps turning, once per 240 s (2026-12-08); a block waits unseen for its entrance only while the script runs (motion section of `src/styles/endfield.css`, script in `SiteTitle.astro`). Favicon: a yellow inverted triangle with a cut on near-black.
 - Home page key visual: the launch key visual of the official site (`kv-obt-pc`, the whole cast, no lettering). The picture at the top of the official site changes with each version and is not used.
 - Community section 社群攻略 (owner, 2026-11-29): sources are the guides of 让你爱上学习 and 叫我棉被 on Bilibili (read from the creator's YouTube upload where there is one) and the operator cards of bluemushoom's NGA post 角色养成速查; `pipeline/build_community.py` writes `community/` from `records/community/` (`--check <claims.json>` validates one claims file), each operator showing only its newest version's guides, and topic pages (`beginner`, `aic`, `bosses`) beside them; `pnpm scout` finds and reads guides (`pipeline/README.md`).
-- The owner confirms every change before it goes live. `pnpm upstream` runs every day in a workflow that keeps one issue (2026-11-25).
+- `pnpm upstream` runs every day in a workflow that keeps one issue (2026-11-25).
 
 ## Commands
 
