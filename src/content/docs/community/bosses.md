@@ -11,12 +11,14 @@ aliases:
   - "影拓丰碑攻略"
   - "影拓豐碑攻略"
   - "Umbral Monument guide"
-appliesTo: "Version 1.7, CN server; 4 guides by YZ-月咒, 让你爱上学习, 大毛猴猴 (Bilibili, published 2026-12-02 to 2026-12-09; read 2026-12-10)"
-lastVerified: 2026-12-10
+appliesTo: "Version 1.7, CN server; 5 guides by YZ-月咒, 大毛猴猴, 让你爱上学习 (Bilibili, published 2026-12-02 to 2026-12-09; read 2026-12-10, 2026-12-14)"
+lastVerified: 2026-12-14
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略 (Bilibili, YZ-月咒, 2026-12-09)"
     url: https://www.bilibili.com/video/BV19VCezCEDc/
+  - title: "【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略 (Bilibili, 大毛猴猴, 2026-12-09)"
+    url: https://www.bilibili.com/video/BV1eQCezmE4r/
   - title: "影拓丰碑暴君武装满级镀层攻略：三位一体 (Bilibili, 让你爱上学习, 2026-12-03)"
     url: https://www.bilibili.com/video/BV1tLkyzFEqR/
   - title: "影拓豐碑暴君武裝滿級鍍層攻略：三位一體 (YouTube, 让你爱上学习, 2026-12-04)"
@@ -235,3 +237,50 @@ sources:
 | Si | — | Type 50 Yinglung | the Type 50 Yinglung set plus a slab (on screen the same LYNX Slab as Arcane's) |
 | Tangtang | — | Bonekrusha | the Bonekrusha set plus a slab (on screen the same LYNX Slab as Arcane's) |
 | Purrchena | — | LYNX | a full healing loadout: gloves with Will, Strength and Treatment Efficiency, both kits with Will and Treatment Efficiency, and a loose armor piece with Will and Treatment Efficiency; the LYNX 3-piece effect is active, for Treatment Efficiency +90.3% in all |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1eQCezmE4r/) |
+| --- | --- |
+| Tip | Ardelia is the top pick for this stage: here she is as good as a limited operator. |
+| Tip | Nefarith's flash slash is avoided with a dodge plus one jump. |
+| Tip | Every ground wave has to be jumped. |
+| Tip | After the left-right attacks, take off as soon as the fire wall appears and Dive Attack straight away to break the move. |
+| Tip | Against the triple slash, move a little left and jump, then a little further left and Dive Attack to interrupt it outright. |
+| Tip | Phase 1 is this loop over and over, about 3 minutes, with nothing that needs close attention. |
+| Tip | In phase 2, when that skill flashes red, Dive Attack to break its red circle. |
+| Tip | Every Ankhor here counts hits, and Ardelia breaks them especially fast. |
+| Tip | In this stage, always free the trapped teammate first. |
+| Tip | When Nefarith flaps her wings and gets ready to swoop down, jump and slam the ground at once to stop the move; it frees your teammate as well. |
+| Tip | When the boss's HP runs low at the end, be sure to switch control to Ardelia; never go into phase 3 controlling a member of the physical team, or you die very easily; the Ardelia shown has over 10,000 HP. |
+| Tip | Phase 3 is very simple: just watch for the red ground wave. |
+| Reason | Forget basic attacks in phase 3: they deal no damage; the creator says the point of bringing Ardelia is to waste less time. |
+| Tip | Phase 3 is actually the easiest: if the move falls short of range after you close in, don't worry, the cooldown is back almost at once. |
+| Tip | In phase 3, after breaking the red circle, a Dive Attack Finisher killed Nefarith outright; in the creator's run no damage had been dealt before it. |
+
+### budget ("refugee") team
+
+|  | 大毛猴猴 |
+| --- | --- |
+| Members | [Ardelia](/operators/ardelia/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | the difficulty Ⅷ clear shown, with no limited 6-star at all, which the creator calls a 100% win rate; the screens show Endministrator, Chen Qianyu and Pogranichnik at level 90 and Ardelia at level 80 |
+| Rotation | the opening and the basic loop: open with the R-key take-off, then a Dive Attack to bring Nefarith down; Chen Qianyu: Battle skill; Chen Qianyu: Combo skill; Endministrator: Combo skill; Endministrator: Battle skill; Pogranichnik: Combo skill; Endministrator: Basic attack; Ardelia: Combo skill. the creator says this is all there is to it |
+| Rotation | the phase 2 double red circle and burst: Pogranichnik: Ultimate (breaks the first red circle); Chen Qianyu: Battle skill (breaks the second red circle); Endministrator: puts an Originium Crystal on; Chen Qianyu: Ultimate (with the Crystal's DMG Taken increase); Endministrator: Ultimate (shatters the Crystal); Endministrator: one more Crush. in the demo this burst takes off about a sixth of the HP |
+| Rotation | the burst after stopping the swoop: Endministrator: puts an Originium Crystal on; a Finisher with the DMG Taken increase active; Chen Qianyu: shatters the Crystal; Combo skill (fill in); Chen Qianyu: Ultimate; Chen Qianyu: Battle skill (up to three stacks); Endministrator: one Crush; Pogranichnik: Combo skill |
+| Reason | Two rounds of Ardelia's basic attacks free the Ankhor, because an Ankhor counts basic attack hits. |
+| Tip | These are all standard base operators the creator expects you to max; in the demo Endministrator and Chen Qianyu are fully built, and that investment counts as very low for this stage. |
+| Tip | When basic attacks have triggered Ardelia's combo skill and Nefarith is standing still, add Ardelia's battle skill to heal and apply a DMG Taken increase on the way. |
+| Reason | The team's margin for error is huge, because Ardelia's healing is off the charts. |
+| Reason | For the sake of the success rate, the team has to give up some numbers. |
+| Tip | Break the double red circle with Chen Qianyu's battle skill plus combo skill. |
+| Reason | Chen Qianyu is the key to breaking double red circles, Endministrator the key to damage, and Pogranichnik restores SP to keep the loop running smoothly. |
+| Tip | Phase 3 is fought with Ardelia under your control, so she must not lose too much HP. |
+| Tip | With a well-built Ardelia at close to 20,000 HP, you can make her the controlled operator, for a much larger margin for error. |
+| Tip | When Chen Qianyu is trapped by an Ankhor, react fast: if her combo skill is not up, quickly cast two battle skills to interrupt, then go and free her. |
+| Tip | In phase 3, stop Nefarith's swoop as soon as she flaps her wings, then have Ardelia use her ultimate right away. |
+| Tip | In phase 3, once HP is topped up, follow with Ardelia's flying kick and then a Dive Attack straight down; the cooldown comes back more than fast enough. |
+| Tip | In phase 3, one R-key take-off plus one Ardelia flying kick breaks the red circle again. |
+| Reason | This team has no limited 6-star, plays very easily and poses no difficulty in actual play. |
+| Tip | If your Ardelia is well built and you want to control her, control her in phase 2; it plays very well. |
+
+| Operator | Weapon (大毛猴猴) | Gear set | Note |
+| --- | --- | --- | --- |
+| Ardelia | — | LYNX | the LYNX set built for HP; on screen the 3-piece effect is active and the gear adds HP +82.8% |

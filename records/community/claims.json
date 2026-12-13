@@ -51365,6 +51365,1667 @@
     "ja": "{op:庄方宜}を操作する。2周目も同じループを繰り返す：{op:庄方宜}は蒼雷剣9本を保てるので、投稿者の見方では2周目はチャージも少し速い",
     "ko": "{op:庄方宜}를 메인 컨트롤로 둔다. 두 번째 바퀴도 같은 루프를 반복한다. {op:庄方宜}가 청뢰검 9자루를 유지해, 제작자 말로는 두 번째 바퀴는 충전도 조금 더 빠르다"
    }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "gain",
+   "at": 149,
+   "item": {
+    "potential": 4
+   },
+   "value": {
+    "zh-tw": "解鎖她最強的循環性能：看似通用的終結技能量減免，到了她身上就是質變；潛能 4 前後的她幾乎不是同一個幹員",
+    "en": "unlocks her strongest cycling: a cut to Ultimate Energy that looks generic is a qualitative change for her; before and after Potential 4 she is practically a different operator",
+    "ja": "最も強い循環性能が解放される：ありふれて見える必殺技エネルギーの軽減が、彼女にとっては質的な変化になる。潜在4の前後でほとんど別のオペレーターである",
+    "ko": "가장 강한 순환 성능이 해금된다. 흔해 보이는 궁극기 에너지 감소가 그녀에게는 질적인 변화이며, 잠재 능력 4 전후의 그녀는 거의 다른 오퍼레이터다"
+   },
+   "cond": {
+    "zh-tw": "標為手感提升、普通提升",
+    "en": "marked better feel, ordinary gain",
+    "ja": "操作感の向上・通常の強化とされる",
+    "ko": "손맛 향상, 일반 상승으로 표시"
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "gain",
+   "at": 152,
+   "item": {
+    "potential": 5
+   },
+   "value": {
+    "zh-tw": "讓潛能 4 解鎖的循環性能進一步完善",
+    "en": "rounds out the cycling that Potential 4 unlocks",
+    "ja": "潜在4で解放される循環性能をさらに仕上げる",
+    "ko": "잠재 능력 4로 해금되는 순환 성능을 더 완성한다"
+   },
+   "cond": {
+    "zh-tw": "標為連攜提升、理論提升",
+    "en": "marked combo skill gain, theoretical gain",
+    "ja": "連携技の強化・理論上の強化とされる",
+    "ko": "연계 스킬 상승, 이론상 상승으로 표시"
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "build",
+   "at": 162,
+   "text": {
+    "zh-tw": "沒有潛能 4 的{op:洁尔佩塔}，仍然可以像增幅類輔助那樣攢終結技來玩。",
+    "en": "Without Potential 4, {op:洁尔佩塔} can still be played like the amplifying supporters, saving up her ultimate.",
+    "ja": "潜在4がなくても、{op:洁尔佩塔}は増幅型のサポーターと同じように必殺技をためて使える。",
+    "ko": "잠재 능력 4가 없어도 {op:洁尔佩塔}는 증폭형 서포터처럼 궁극기를 모아 쓰는 식으로 플레이할 수 있다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "play",
+   "at": 279,
+   "text": {
+    "zh-tw": "{op:洁尔佩塔}的戰鬥強度絕大部分來自{skill:洁尔佩塔:ultimate}，一部分來自{skill:洁尔佩塔:combo}；{skill:洁尔佩塔:battle}的出手前搖不穩定，所以占比不高。",
+    "en": "Most of {op:洁尔佩塔}'s combat strength comes from {skill:洁尔佩塔:ultimate}, part from {skill:洁尔佩塔:combo}; {skill:洁尔佩塔:battle} has an unreliable wind-up, so its share is low.",
+    "ja": "{op:洁尔佩塔}の戦闘力の大半は{skill:洁尔佩塔:ultimate}から、一部は{skill:洁尔佩塔:combo}から来る。{skill:洁尔佩塔:battle}は発動までの前隙が安定しないので、割合は高くない。",
+    "ko": "{op:洁尔佩塔}의 전투력은 대부분 {skill:洁尔佩塔:ultimate}에서, 일부는 {skill:洁尔佩塔:combo}에서 나온다. {skill:洁尔佩塔:battle}은 시전 선딜레이가 일정하지 않아 비중이 높지 않다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 330,
+   "text": {
+    "zh-tw": "她的資源需求少：一場戰鬥只要一個法術異常就能養活她，手搓的或直出的都行；20 秒內打出一次連攜技加上幾次戰技就能拉出終結技，充能裝備拉滿時是跑得最快的戰術終結技之一。",
+    "en": "She needs few resources: one Arts status effect per fight keeps her going, built by hand or applied directly; one combo skill within 20 s plus a few battle skills charges her ultimate, and with Ultimate charge gear maxed it is one of the fastest tactical ultimates.",
+    "ja": "必要なリソースが少ない：1回の戦闘でアーツ異常が1つあれば回り、手動で作っても直接付けてもよい。20秒以内に連携技1回と戦技数回で必殺技がたまり、チャージ装備を最大まで積めば最も速くたまる戦術的な必殺技の一つになる。",
+    "ko": "필요한 자원이 적다. 전투 한 번에 아츠 이상 하나면 충분하며, 직접 만들든 바로 걸든 상관없다. 20초 안에 연계 스킬 한 번과 배틀 스킬 몇 번이면 궁극기가 차고, 충전 장비를 최대로 맞추면 가장 빨리 차는 전술 궁극기 중 하나다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 357,
+   "text": {
+    "zh-tw": "相比其他限定輔助位：{op:梨诺}充滿終結技一般需要 2～4 個法術異常，有時還要負責消耗；{op:祀}作為隨動件充能也不慢，但終結技有獨一檔的 30 秒冷卻。",
+    "en": "Compared with the other limited supporters: {op:梨诺} usually needs two to four Arts status effects to fill her ultimate and must sometimes consume them too; {op:祀} charges fast as a follow-up piece, but her ultimate has a 30 s cooldown, the only one so long.",
+    "ja": "ほかの限定サポーターと比べると：{op:梨诺}は必殺技を満たすのに普通アーツ異常が2〜4個必要で、消費役も担うことがある。{op:祀}は追従役としてチャージは遅くないが、必殺技に唯一の30秒のクールタイムがある。",
+    "ko": "다른 한정 서포터와 비교하면, {op:梨诺}는 궁극기를 채우려면 보통 아츠 이상 2~4개가 필요하고 소모까지 맡아야 할 때도 있다. {op:祀}는 연동 역할로 충전이 느리지 않지만, 궁극기에 유일하게 30초 쿨타임이 있다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 373,
+   "text": {
+    "zh-tw": "開她的終結技不需要她專門做什麼：{op:庄方宜}隊看見導電、搓腐蝕的{op:诀}看見腐蝕、{op:伊冯}隊看見凍結（順便打個碎冰）、{op:莱万汀}隊看見燃燒，她都能上來湊熱鬧。",
+    "en": "Firing her ultimate asks nothing special of her: she joins in on Electrification in a {op:庄方宜} team, on Corrosion from a Corrosion-building {op:诀}, on Solidification in an {op:伊冯} team (adding a Shatter on the way), and on Combustion in a {op:莱万汀} team.",
+    "ja": "彼女の必殺技を撃つのに、彼女が特別なことをする必要はない：{op:庄方宜}チームなら感電、腐食を重ねる{op:诀}なら腐食、{op:伊冯}チームなら凍結（ついでに粉砕も）、{op:莱万汀}チームなら燃焼を見て加わればよい。",
+    "ko": "그녀의 궁극기를 쓰는 데 그녀가 따로 할 일은 없다. {op:庄方宜} 파티에서는 감전, 부식을 쌓는 {op:诀}와는 부식, {op:伊冯} 파티에서는 동결(겸사겸사 쇄빙도), {op:莱万汀} 파티에서는 연소를 보고 합류하면 된다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "play",
+   "at": 394,
+   "text": {
+    "zh-tw": "在這些隊伍裡她不太需要放戰技，就算是純色自然軸，{op:小刻}也能上個燃燒讓她上來；不過需要聚怪時，戰技該放還是要放。",
+    "en": "In these teams she hardly needs her battle skill; even in a pure Nature rotation {op:小刻} can apply Combustion to bring her in; but when you need enemies grouped, still use it.",
+    "ja": "これらのチームでは戦技はほとんど要らない。純自然のスキル回しでも{op:小刻}が燃焼を付けて彼女を呼び込める。ただし集敵が必要なら、戦技は使うべきである。",
+    "ko": "이런 파티에서는 배틀 스킬을 거의 쓸 필요가 없고, 순수 자연 순서라도 {op:小刻}가 연소를 걸어 그녀를 끌어들일 수 있다. 다만 적을 모아야 할 때는 배틀 스킬을 써야 한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 420,
+   "text": {
+    "zh-tw": "她的失衡高：連攜技 19 秒內產出 15 點失衡（一般幹員是 10 點），和{op:小刻}、{op:大潘}同一檔；帶{gear:点剑}套時打失衡會比其他人快得多。",
+    "en": "Her Stagger is high: her combo skill makes 15 Stagger per 19 s (10 for a usual operator), the same tier as {op:小刻} and {op:大潘}; with the {gear:点剑} set she builds Stagger far faster than others.",
+    "ja": "ブレイク値が高い：連携技は19秒でブレイク値15（普通のオペレーターは10）で、{op:小刻}や{op:大潘}と同じ水準である。{gear:点剑}セットならほかより格段に速くブレイク値を溜められる。",
+    "ko": "불균형치가 높다. 연계 스킬이 19초에 불균형치 15를 만들며(보통 오퍼레이터는 10), {op:小刻}, {op:大潘}과 같은 급이다. {gear:点剑} 세트를 입으면 다른 오퍼레이터보다 훨씬 빨리 불균형치를 쌓는다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 440,
+   "text": {
+    "zh-tw": "她的終結技產出的自然附著能頂替一個原本要花 100 點技力打出的附著，而開她的終結技不需要她專門做什麼、不占用技力資源，所以被稱作「0 費卡」。",
+    "en": "The Nature Infliction from her ultimate stands in for an Infliction that would otherwise cost 100 SP, and casting her ultimate asks nothing special of her and takes no SP, so she is called a \"zero-cost card\".",
+    "ja": "必殺技が付ける自然付着は、本来SP100を使って付ける付着の代わりになり、しかも必殺技を撃つために彼女が特別なことをする必要もSPを使う必要もないので、「0コストカード」と呼ばれる。",
+    "ko": "궁극기가 거는 자연 부착은 원래 스킬 게이지 100을 써서 거는 부착을 대신하고, 궁극기를 쓰는 데 그녀가 따로 할 일도 스킬 게이지도 필요 없어서 '0코스트 카드'라고 불린다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 457,
+   "text": {
+    "zh-tw": "她的輔助效果不限屬性且很有質量：從 30% 起步的法術脆弱和她攜帶的武器特效，任何屬性的法術隊都吃得到，在部分物法混接隊裡甚至能雙向受益。",
+    "en": "Her support is element-free and of high quality: her Arts Susceptibility starting at 30% and her weapon's effect serve an Arts team of any element, and in some physical–Arts mixed teams the benefit even runs both ways.",
+    "ja": "支援効果は属性を問わず質も高い：30%からのアーツ脆弱と携帯武器の効果はどの属性のアーツチームでも受けられ、一部の物理・アーツ混合チームでは双方が得をする。",
+    "ko": "지원 효과가 속성을 가리지 않고 질도 높다. 30%부터 시작하는 아츠 취약과 그녀가 든 무기 효과는 어느 속성의 아츠 파티든 받을 수 있고, 일부 물리·아츠 혼합 파티에서는 서로 이득을 본다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 518,
+   "text": {
+    "zh-tw": "帶{op:洁尔佩塔}的隊伍傾向一波爆發直接秒掉，適合能把出傷時間壓在 5 秒以內的輸出幹員；現有輸出幹員都能設法做到，只有{op:别礼}因為需要純寒冷附著而相對少見。",
+    "en": "Teams with {op:洁尔佩塔} lean toward one burst that kills outright, which suits damage dealers who can fit their damage into 5 s; every damage dealer can manage it, and only {op:别礼} pairs with her less often, as she needs pure Cryo Infliction.",
+    "ja": "{op:洁尔佩塔}入りのチームは一度のバーストで倒し切る形になりやすく、ダメージを5秒以内に収められるアタッカーに向く。アタッカーは誰でも工夫すればできるが、{op:别礼}だけは純粋な寒冷付着が必要なので比較的少ない。",
+    "ko": "{op:洁尔佩塔}가 있는 파티는 한 번의 폭딜로 끝내는 쪽으로 기울어, 딜 시간을 5초 안에 몰 수 있는 딜러에게 맞는다. 딜러는 누구나 방법을 찾을 수 있지만, {op:别礼}만은 순수 냉기 부착이 필요해 비교적 드물다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 576,
+   "text": {
+    "zh-tw": "往期的主流武器選擇包括{weapon:使命必达}、{weapon:作品：蚀迹}、{weapon:莫奈何}和{weapon:悼亡诗}；{weapon:悼亡诗}在低配的她身上比較常見，但別在輔助{op:提弗洛斯}時用（畫面標為低配泛用武器、不能在輔助自然主 C 時使用）。",
+    "en": "Her mainstream weapon choices so far have included {weapon:使命必达}, {weapon:作品：蚀迹}, {weapon:莫奈何} and {weapon:悼亡诗}; {weapon:悼亡诗} is common on a low-investment build, but do not use it with {op:提弗洛斯} (on screen: a budget all-round weapon, not for supporting a Nature main DPS).",
+    "ja": "これまでの主流の武器は{weapon:使命必达}、{weapon:作品：蚀迹}、{weapon:莫奈何}、{weapon:悼亡诗}。{weapon:悼亡诗}は低コスト育成でよく見られるが、{op:提弗洛斯}と組むときは使わないこと（画面では低コストの汎用武器、自然のメインアタッカー支援時は使えないとされる）。",
+    "ko": "지금까지의 주류 무기는 {weapon:使命必达}, {weapon:作品：蚀迹}, {weapon:莫奈何}, {weapon:悼亡诗}다. {weapon:悼亡诗}는 저투자 육성에서 흔하지만 {op:提弗洛斯}와 함께라면 쓰지 않는다(화면에는 저투자 범용 무기, 자연 메인 딜러 지원 시 사용 불가로 표시)."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 587,
+   "text": {
+    "zh-tw": "{weapon:使命必达}是高端局必備的武器；{weapon:骑士精神}也可用（畫面標為對群才有增益）。",
+    "en": "{weapon:使命必达} is a must for high-end play; {weapon:骑士精神} is also usable (on screen: its buff only works against groups).",
+    "ja": "{weapon:使命必达}は高難度で必須の武器である。{weapon:骑士精神}も使える（画面では集団相手でのみバフになるとされる）。",
+    "ko": "{weapon:使命必达}는 고난도 필수 무기다. {weapon:骑士精神}도 쓸 수 있다(화면에는 다수 상대일 때만 버프가 된다고 표시)."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 593,
+   "text": {
+    "zh-tw": "新的備選是{op:诀}的武器{weapon:四二式·肃阵}：結合了{weapon:使命必达}的終結技充能、和{weapon:爆破单元}同款的易傷增益，以及和{weapon:悼亡诗}同款的觸發方式（釋放終結技）。",
+    "en": "A new option is {op:诀}'s weapon {weapon:四二式·肃阵}: it combines {weapon:使命必达}'s Ultimate charge, a Susceptibility buff like {weapon:爆破单元}'s and {weapon:悼亡诗}'s trigger (casting the ultimate).",
+    "ja": "新しい候補は{op:诀}の武器{weapon:四二式·肃阵}：{weapon:使命必达}の必殺チャージ、{weapon:爆破单元}と同じ脆弱バフ、{weapon:悼亡诗}と同じ発動条件（必殺技の発動）を兼ねる。",
+    "ko": "새 후보는 {op:诀}의 무기 {weapon:四二式·肃阵}다. {weapon:使命必达}의 궁극기 충전, {weapon:爆破单元}과 같은 취약 버프, {weapon:悼亡诗}와 같은 발동 조건(궁극기 시전)을 합쳤다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 618,
+   "text": {
+    "zh-tw": "選{weapon:使命必达}還是{weapon:四二式·肃阵}，取決於你要輔助的幹員哪個乘區比較缺。",
+    "en": "Whether to pick {weapon:使命必达} or {weapon:四二式·肃阵} depends on which damage multiplier the operator she supports currently lacks.",
+    "ja": "{weapon:使命必达}と{weapon:四二式·肃阵}のどちらにするかは、支援する相手のオペレーターがいまどの乗算枠に欠けているかで決める。",
+    "ko": "{weapon:使命必达}와 {weapon:四二式·肃阵} 중 무엇을 쓸지는 지원할 오퍼레이터가 지금 어느 피해 배율 구간이 부족한지로 정한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 630,
+   "text": {
+    "zh-tw": "她的輔助性能不依賴屬性，大多數時候也不用當主 C，所以裝備選擇相當自由，只需關注兩點：終結技充能和源石技藝強度；充能不夠就堆充能，夠了再考慮換一部分成源石技藝強度。",
+    "en": "Her support does not depend on element and she rarely needs to be the main DPS, so her gear is quite free; only two things matter, Ultimate charge and Arts Intensity: add charge until it is enough, then consider trading part of it for Arts Intensity.",
+    "ja": "支援性能は属性に左右されず、ほとんどの場合メインアタッカーにもならないので、装備はかなり自由である。気にするのは必殺チャージとアーツ強度の2点だけで、チャージが足りなければチャージを積み、足りたら一部をアーツ強度に替えることを考える。",
+    "ko": "지원 성능이 속성에 좌우되지 않고 대부분 메인 딜러를 맡을 일도 없어 장비 선택이 꽤 자유롭다. 신경 쓸 것은 궁극기 충전과 오리지늄 아츠 강도 두 가지뿐이며, 충전이 부족하면 충전을 쌓고 충분하면 일부를 오리지늄 아츠 강도로 바꾸는 것을 고려한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 647,
+   "text": {
+    "zh-tw": "全充能的{gear:长息}套（{piece:长息轻护甲}、{piece:长息裹手}、{piece:长息辅助臂}、{piece:纾难印章}）是她較為常見的形態：多出的終結技最能發揮她的效能。",
+    "en": "The full-charge {gear:长息} loadout ({piece:长息轻护甲}, {piece:长息裹手}, {piece:长息辅助臂}, {piece:纾难印章}) is one of her more common forms: extra ultimates bring out her best.",
+    "ja": "フルチャージの{gear:长息}構成（{piece:长息轻护甲}、{piece:长息裹手}、{piece:长息辅助臂}、{piece:纾难印章}）は彼女の比較的よく見られる形で、必殺技が増えるほど力を発揮する。",
+    "ko": "풀 충전 {gear:长息} 구성({piece:长息轻护甲}, {piece:长息裹手}, {piece:长息辅助臂}, {piece:纾难印章})은 그녀의 비교적 흔한 형태이며, 궁극기를 더 쓸수록 성능을 가장 잘 낸다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 653,
+   "text": {
+    "zh-tw": "特化裝備另有：失衡特化的{gear:点剑}套（依實戰充能閾值自行調整源石技藝與充能特效的比例）、腐蝕與輸出特化的{gear:动火用}（{piece:动火用辅助骨骼}、{piece:动火用手套}、兩個{piece:动火用电力匣}），以及特殊用途要減冷卻的{gear:清波}；在有額外充能條件的環境下這些裝備會有奇效，請按需取用。",
+    "en": "Specialised options: a Stagger-focused {gear:点剑} set (set the ratio of Arts Intensity to charge effects by the charge threshold you need in practice), a Corrosion and damage-focused {gear:动火用} loadout ({piece:动火用辅助骨骼}, {piece:动火用手套}, two {piece:动火用电力匣}), and {gear:清波} where a special use needs shorter cooldowns; they work wonders where the setting grants extra charge; take them as needed.",
+    "ja": "特化装備として、ブレイク値特化の{gear:点剑}セット（実戦で必要なチャージ量に合わせてアーツ強度とチャージ効果の比率を自分で調整）、腐食と火力特化の{gear:动火用}（{piece:动火用辅助骨骼}、{piece:动火用手套}、{piece:动火用电力匣}2つ）、特殊な用途でクールタイムを縮めたいときの{gear:清波}がある。追加チャージがある環境では特に効くので、必要に応じて使う。",
+    "ko": "특화 장비로는 불균형치 특화 {gear:点剑} 세트(실전에서 필요한 충전 기준에 맞춰 오리지늄 아츠 강도와 충전 효과의 비율을 직접 조정), 부식·딜 특화 {gear:动火用}({piece:动火用辅助骨骼}, {piece:动火用手套}, {piece:动火用电力匣} 2개), 특수 용도로 쿨타임을 줄여야 할 때의 {gear:清波}가 있다. 추가 충전 조건이 있는 환경에서 특히 효과가 좋으니 필요에 따라 쓴다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 715,
+   "text": {
+    "zh-tw": "給{op:洁尔佩塔}配隊建議沒有意義，只有一個宗旨：隊伍有法術異常，她就可以來；有法術異常的隊伍也不該怕她的自然附著出問題。",
+    "en": "Team advice for {op:洁尔佩塔} is pointless beyond one rule: if the team has Arts status effects, she can join, and a team that has them should not fear trouble from her Nature Infliction.",
+    "ja": "{op:洁尔佩塔}に編成のアドバイスは意味がなく、原則は一つ：チームにアーツ異常があれば彼女を入れられる。アーツ異常のあるチームなら、彼女の自然付着が問題になることを恐れる必要もない。",
+    "ko": "{op:洁尔佩塔}에게 파티 조언은 의미가 없고 원칙은 하나다. 파티에 아츠 이상이 있으면 그녀를 넣을 수 있고, 아츠 이상이 있는 파티라면 그녀의 자연 부착이 문제를 일으킬까 걱정할 필요도 없다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "team",
+   "at": 727,
+   "key": "@727",
+   "label": {
+    "zh-tw": "{op:洁尔佩塔}與{op:小刻}組合",
+    "en": "{op:洁尔佩塔} and {op:小刻} pairing",
+    "ja": "{op:洁尔佩塔}と{op:小刻}の組み合わせ",
+    "ko": "{op:洁尔佩塔}·{op:小刻} 조합"
+   },
+   "members": [
+    [
+     "小刻"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "明河"
+    ],
+    [
+     "洛茜"
+    ]
+   ],
+   "note": {
+    "zh-tw": "新組合是{op:洁尔佩塔}與{op:小刻}；示範畫面中與{op:明河}、{op:洛茜}同隊，{op:明河}負責消耗溢出的自然附著",
+    "en": "the new pairing is {op:洁尔佩塔} with {op:小刻}; the footage plays them with {op:明河} and {op:洛茜}, {op:明河} using up the surplus Nature Infliction",
+    "ja": "新しい組み合わせは{op:洁尔佩塔}と{op:小刻}。実演では{op:明河}、{op:洛茜}と同じチームで、{op:明河}が余った自然付着を消費する",
+    "ko": "새 조합은 {op:洁尔佩塔}와 {op:小刻}이며, 시연 화면에서는 {op:明河}, {op:洛茜}와 한 파티로 {op:明河}가 남는 자연 부착을 소모한다"
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "reason",
+   "topic": "team:@727",
+   "at": 730,
+   "text": {
+    "zh-tw": "兩人在一個循環中最多提供 3 個自然附著，產出{op:洁尔佩塔}的法術脆弱、失衡與武器特效（畫面註明大概率是{weapon:四二式·肃阵}的法術易傷），以及{op:小刻}的法術增傷與武器特效。",
+    "en": "In one cycle the two apply up to three Nature Inflictions, yielding {op:洁尔佩塔}'s Arts Susceptibility, Stagger and weapon effect (on screen: most likely {weapon:四二式·肃阵}'s Arts Susceptibility) plus {op:小刻}'s Arts DMG buff and weapon effect.",
+    "ja": "2人で1回の循環に最大3つの自然付着を付け、{op:洁尔佩塔}のアーツ脆弱、ブレイク値、武器効果（画面ではおそらく{weapon:四二式·肃阵}のアーツ脆弱とされる）と、{op:小刻}のアーツダメージUPと武器効果を生む。",
+    "ko": "두 사람은 한 순환에 자연 부착을 최대 3개 걸어, {op:洁尔佩塔}의 아츠 취약, 불균형치, 무기 효과(화면에는 아마 {weapon:四二式·肃阵}의 아츠 취약이라고 표시)와 {op:小刻}의 아츠 피해 증가, 무기 효과를 만든다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "tip",
+   "topic": "team:@727",
+   "at": 742,
+   "text": {
+    "zh-tw": "外接例如{op:提弗洛斯}直出的法術爆發，可以少打一些附著；另需隊友把溢出的自然附著徹底消耗利用，例如{op:明河}把它變成導電。",
+    "en": "Adding a direct Arts Burst source such as {op:提弗洛斯} means fewer Inflictions to apply; teammates must also use up the surplus Nature Infliction, for example {op:明河} turning it into Electrification.",
+    "ja": "{op:提弗洛斯}のように直接アーツ爆発を起こせる味方を加えれば、付着を付ける回数を減らせる。また、余った自然付着を味方が使い切る必要があり、たとえば{op:明河}が感電に変える。",
+    "ko": "{op:提弗洛斯}처럼 아츠 폭발을 바로 일으키는 팀원을 붙이면 부착을 덜 걸어도 된다. 또 남는 자연 부착을 팀원이 완전히 소모해야 하며, 예를 들어 {op:明河}가 감전으로 바꾼다."
+   }
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "team",
+   "at": 760,
+   "key": "冰系洁哥队",
+   "label": {
+    "zh-tw": "冰系{op:洁尔佩塔}隊",
+    "en": "Cryo {op:洁尔佩塔} team",
+    "ja": "寒冷{op:洁尔佩塔}チーム",
+    "ko": "냉기 {op:洁尔佩塔} 파티"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "赛希"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ]
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "team",
+   "at": 760,
+   "key": "冰火法术队",
+   "label": {
+    "zh-tw": "冰火法術隊",
+    "en": "Cryo and Heat Arts team",
+    "ja": "寒冷・灼熱アーツチーム",
+    "ko": "냉기·열기 아츠 파티"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ]
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "team",
+   "at": 760,
+   "key": "庄方宜电队",
+   "label": {
+    "zh-tw": "{op:庄方宜}電隊",
+    "en": "{op:庄方宜} Electric team",
+    "ja": "{op:庄方宜}電磁チーム",
+    "ko": "{op:庄方宜} 전기 파티"
+   },
+   "members": [
+    [
+     "庄方宜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ]
+  },
+  {
+   "source": "aishangxuexi-gilberta-2",
+   "kind": "team",
+   "at": 760,
+   "key": "祀汤诀洁配队",
+   "label": {
+    "zh-tw": "{op:祀}、{op:汤汤}、{op:诀}、{op:洁尔佩塔}隊",
+    "en": "{op:祀}, {op:汤汤}, {op:诀} and {op:洁尔佩塔} team",
+    "ja": "{op:祀}・{op:汤汤}・{op:诀}・{op:洁尔佩塔}チーム",
+    "ko": "{op:祀}·{op:汤汤}·{op:诀}·{op:洁尔佩塔} 파티"
+   },
+   "members": [
+    [
+     "祀"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ]
+  },
+  {
+   "source": "aishangxuexi-rossi-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 180,
+   "text": {
+    "zh-tw": "{op:洛茜}實裝後解鎖了新用法：用法術異常觸發{op:洁尔佩塔}的連攜技，由它啟動物理端。",
+    "en": "{op:洛茜}'s arrival unlocked a new use: an Arts status effect readies {op:洁尔佩塔}'s combo skill, which starts the physical side.",
+    "ja": "{op:洛茜}の実装で新しい使い方が生まれた：アーツ異常で{op:洁尔佩塔}の連携技を発動させ、それで物理側を始動する。",
+    "ko": "{op:洛茜}가 나오면서 새 활용법이 열렸다. 아츠 이상으로 {op:洁尔佩塔}의 연계 스킬을 발동시키고, 그것으로 물리 쪽을 시동한다."
+   }
+  },
+  {
+   "source": "aishangxuexi-rossi-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 197,
+   "text": {
+    "zh-tw": "{op:洛茜}最大的意義是開創了物法混接隊，也讓{op:洁尔佩塔}和物理隊第一次互相受益。",
+    "en": "{op:洛茜}'s greatest significance is that she started physical–Arts mixed teams, and made {op:洁尔佩塔} and physical teams benefit each other for the first time.",
+    "ja": "{op:洛茜}の最大の意義は物理・アーツ混合チームを切り開いたことで、{op:洁尔佩塔}と物理チームが初めて互いに得をする関係になった。",
+    "ko": "{op:洛茜}의 가장 큰 의의는 물리·아츠 혼합 파티를 연 것이며, {op:洁尔佩塔}와 물리 파티가 처음으로 서로 이득을 보게 했다."
+   }
+  },
+  {
+   "source": "aishangxuexi-rossi-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 215,
+   "text": {
+    "zh-tw": "以前物理隊的破防在內部消耗，和法術隊之間隔著資源不通的鴻溝；{op:洛茜}、{op:明河}加上{op:洁尔佩塔}的附著與破防轉換能力打破了這道壁，物理隊和法術隊只要掛上這種轉接件就能接起來。",
+    "en": "Physical teams used to consume their Vulnerability among themselves, cut off from Arts teams' resources; the Infliction–Vulnerability conversion of {op:洛茜}, {op:明河} and {op:洁尔佩塔} breaks that wall, and with such an adapter a physical team and an Arts team link up.",
+    "ja": "以前の物理チームはクラッシュを内部で消費し、アーツチームとはリソースが通じない溝で隔てられていた。{op:洛茜}、{op:明河}、{op:洁尔佩塔}の付着とクラッシュの変換能力がこの壁を壊し、こうした仲介役を入れれば物理チームとアーツチームがつながる。",
+    "ko": "예전 물리 파티는 방어 불능을 내부에서 소모해, 아츠 파티와는 자원이 통하지 않는 골이 있었다. {op:洛茜}, {op:明河}, {op:洁尔佩塔}의 부착·방어 불능 변환 능력이 이 벽을 허물어, 이런 연결 역할만 넣으면 물리 파티와 아츠 파티가 이어진다."
+   }
+  },
+  {
+   "source": "aishangxuexi-rossi-2",
+   "kind": "tip",
+   "topic": "play",
+   "at": 254,
+   "text": {
+    "zh-tw": "在物法混接隊中，{op:洛茜}靠暴擊和吃增益擔任一招秒人的斬殺手：終結技能量足夠、又湊出破防與任意法術附著同時存在的環境時，她就能用一個終結技把目標秒掉；沒秒掉就很尷尬了。",
+    "en": "In a physical-Arts link team, {op:洛茜} uses her crits and the buffs she takes to be an executioner who kills with one move: with enough ultimate energy and Vulnerability plus any Arts Infliction present at once, one ultimate can delete the target; if it does not, that is awkward.",
+    "ja": "物理とアーツをつなぐチームでは、{op:洛茜}は会心と受けるバフで一撃で仕留める処刑役になる：必殺技エネルギーが足り、クラッシュと任意のアーツ付着が同時にある状況なら、必殺技1回で対象を倒し切れる。倒し切れなければ気まずいことになる。",
+    "ko": "물리·아츠 연결 파티에서 {op:洛茜}는 치명타와 받는 버프로 한 방에 끝내는 처형자 역할을 한다. 궁극기 에너지가 충분하고 방어 불능과 아무 아츠 부착이 동시에 있으면 궁극기 한 번으로 대상을 없앨 수 있지만, 못 끝내면 곤란해진다."
+   }
+  },
+  {
+   "source": "aishangxuexi-rossi-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 673,
+   "text": {
+    "zh-tw": "{op:洛茜}的武器和裝備沒有變化：{weapon:狼之绯}或{weapon:光荣记忆}；{piece:M.I.警用护甲·壹型}、{piece:M.I.警用手套·壹型}、{piece:M.I.警用瞄具·壹型}湊成暴擊套，第四件從主能力（{piece:生物辅助护板}）和終結技傷害加成（{piece:50式应龙雷达·壹型}）中選。",
+    "en": "{op:洛茜}'s weapons and gear are unchanged: {weapon:狼之绯} or {weapon:光荣记忆}; {piece:M.I.警用护甲·壹型}, {piece:M.I.警用手套·壹型} and {piece:M.I.警用瞄具·壹型} make the crit set, and the fourth piece is chosen for main attribute ({piece:生物辅助护板}) or Ultimate DMG Bonus ({piece:50式应龙雷达·壹型}).",
+    "ja": "{op:洛茜}の武器と装備は変わらない：{weapon:狼之绯}か{weapon:光荣记忆}。{piece:M.I.警用护甲·壹型}、{piece:M.I.警用手套·壹型}、{piece:M.I.警用瞄具·壹型}で会心セットを組み、4つ目はメイン能力（{piece:生物辅助护板}）か必殺技ダメージUP（{piece:50式应龙雷达·壹型}）から選ぶ。",
+    "ko": "{op:洛茜}의 무기와 장비는 변함없다. {weapon:狼之绯} 또는 {weapon:光荣记忆}이며, {piece:M.I.警用护甲·壹型}, {piece:M.I.警用手套·壹型}, {piece:M.I.警用瞄具·壹型}로 치명타 세트를 맞추고 네 번째는 주요 능력치({piece:生物辅助护板})나 궁극기 피해 보너스({piece:50式应龙雷达·壹型}) 중에서 고른다."
+   }
+  },
+  {
+   "source": "aishangxuexi-rossi-2",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 693,
+   "text": {
+    "zh-tw": "{op:洛茜}的基本配隊邏輯沒有變化，人選上新增了智識形態的{op:诀}、{op:明河}、{op:祀}和{op:小刻}。",
+    "en": "{op:洛茜}'s basic team logic is unchanged; new candidates are {op:诀} in the Intellect form, {op:明河}, {op:祀} and {op:小刻}.",
+    "ja": "{op:洛茜}の基本的な編成の考え方は変わらず、候補に知性形態の{op:诀}、{op:明河}、{op:祀}、{op:小刻}が加わった。",
+    "ko": "{op:洛茜}의 기본 파티 논리는 변함없고, 후보에 지능 형태의 {op:诀}, {op:明河}, {op:祀}, {op:小刻}가 추가됐다."
+   }
+  },
+  {
+   "source": "aishangxuexi-rossi-2",
+   "kind": "team",
+   "at": 700,
+   "key": "@700",
+   "label": {
+    "zh-tw": "{op:洛茜}與{op:洁尔佩塔}加橋接位",
+    "en": "{op:洛茜} and {op:洁尔佩塔} with a bridge",
+    "ja": "{op:洛茜}と{op:洁尔佩塔}に橋渡し役",
+    "ko": "{op:洛茜}·{op:洁尔佩塔}와 연결 역할"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "佩丽卡",
+     "艾尔黛拉",
+     "明河"
+    ]
+   ]
+  },
+  {
+   "source": "aishangxuexi-rossi-2",
+   "kind": "reason",
+   "topic": "team:@700",
+   "at": 700,
+   "text": {
+    "zh-tw": "{op:洛茜}和{op:洁尔佩塔}雖然是雙向受益的好隊友，但兩人之間仍需要一個產出法術異常的方法作為橋接。",
+    "en": "{op:洛茜} and {op:洁尔佩塔} are good teammates who benefit each other, but they still need a way to produce Arts status effects as a bridge between them.",
+    "ja": "{op:洛茜}と{op:洁尔佩塔}は互いに得をする良い仲間だが、2人の間にはアーツ異常を作る手段が橋渡しとして必要である。",
+    "ko": "{op:洛茜}와 {op:洁尔佩塔}는 서로 이득을 보는 좋은 팀원이지만, 둘 사이에는 아츠 이상을 만드는 수단이 연결 고리로 여전히 필요하다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "pull",
+   "at": 75,
+   "text": {
+    "zh-tw": "{op:小刻}的主定位是自然隊的回技力先鋒，尤其適配{op:提弗洛斯}；副定位是泛用的法術隊先鋒，可以進其他法術隊補位。",
+    "en": "{op:小刻}'s main role is the SP-restoring Vanguard of Nature teams, above all for {op:提弗洛斯}; her secondary role is a versatile Vanguard for Arts teams, able to fill a slot in other Arts teams.",
+    "ja": "{op:小刻}の主な役割は自然チームのSP回復役の先鋒で、とくに{op:提弗洛斯}に合う。副次的な役割は汎用的なアーツチームの先鋒で、ほかのアーツチームの穴埋めもできる。",
+    "ko": "{op:小刻}의 주 역할은 자연 파티의 스킬 게이지 회복 뱅가드로, 특히 {op:提弗洛斯}와 잘 맞는다. 보조 역할은 범용 아츠 파티 뱅가드로, 다른 아츠 파티의 빈자리를 채울 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 40,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{op:提弗洛斯}打出的傷害大部分是自然爆發：她飛天射箭觸發{op:小刻}的連攜技，連攜技命中後又強制打出一次自然爆發，正好觸發{op:提弗洛斯}的天賦獲得啟示點。",
+    "en": "Most of {op:提弗洛斯}'s damage is Nature Burst: her airborne arrows trigger {op:小刻}'s combo skill, whose hit forces another Nature Burst, which in turn triggers {op:提弗洛斯}'s talent for Sign points.",
+    "ja": "{op:提弗洛斯}のダメージの大半は自然爆発である。空中からの射撃が{op:小刻}の連携技を発動させ、連携技が命中するとさらに自然爆発が強制的に起き、ちょうど{op:提弗洛斯}の素質を発動させて啓示ポイントを得られる。",
+    "ko": "{op:提弗洛斯}가 내는 피해는 대부분 자연 폭발이다. 공중 사격이 {op:小刻}의 연계 스킬을 발동시키고, 연계 스킬이 명중하면 자연 폭발이 한 번 더 강제로 일어나 마침 {op:提弗洛斯}의 재능을 발동시켜 계시 포인트를 얻는다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 51,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "以前{op:提弗洛斯}在多波次的戰鬥裡轉火時，可能遇到箭打空、啟示跟不上的情況，隊伍也比較依賴{op:诀}；{op:小刻}加入後，這些問題都得到一定改善。",
+    "en": "In multi-wave fights {op:提弗洛斯} used to waste arrows and fall behind on Signs when switching targets, and her team leaned on {op:诀}; with {op:小刻} these problems ease to some degree.",
+    "ja": "以前の{op:提弗洛斯}は、複数ウェーブの戦闘で攻撃対象を切り替えると矢が空振りして啓示が追いつかないことがあり、チームも{op:诀}に頼りがちだった。{op:小刻}が入るとこれらの問題はある程度改善される。",
+    "ko": "예전의 {op:提弗洛斯}는 여러 웨이브 전투에서 대상을 바꿀 때 화살이 빗나가 계시가 따라가지 못하는 일이 있었고, 파티도 {op:诀}에 꽤 의존했다. {op:小刻}가 들어오면 이런 문제가 어느 정도 개선된다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 60,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "沒有{op:提弗洛斯}也能用{op:小刻}：她的連攜技冷卻很短、觸發條件寬鬆，在其他法術隊也能當穩定的回技力先鋒；天賦還能提高全隊法術傷害，武器和裝備也提供一定的增傷。",
+    "en": "{op:小刻} is still useful without {op:提弗洛斯}: her combo skill has a very short cooldown and a loose trigger, so she is a steady SP-restoring Vanguard in other Arts teams too; her talent also raises the team's Arts DMG, and her weapon and gear add some damage buffs.",
+    "ja": "{op:提弗洛斯}がいなくても{op:小刻}は使える。連携技のクールタイムが短く発動条件も緩いので、ほかのアーツチームでも安定したSP回復役の先鋒になれる。素質でチーム全体のアーツダメージも上がり、武器と装備も一定のダメージアップを与える。",
+    "ko": "{op:提弗洛斯}가 없어도 {op:小刻}는 쓸 수 있다. 연계 스킬 쿨타임이 짧고 발동 조건도 느슨해 다른 아츠 파티에서도 안정적인 스킬 게이지 회복 뱅가드가 된다. 재능으로 팀 전체 아츠 피해도 올리고, 무기와 장비도 어느 정도 피해 증가를 준다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "tip",
+   "at": 187,
+   "topic": "team:提弗洛斯队",
+   "text": {
+    "zh-tw": "在{op:提弗洛斯}隊裡用{op:小刻}替代{op:佩丽卡}時，要靠{op:小刻}的燃燒觸發{op:梨诺}或{op:洁尔佩塔}的連攜技：每一輪都先用三次{op:小刻}的連攜技丟出三把武器，再用戰技收回，疊滿三層熱切天性並給敵人上燃燒。",
+    "en": "When {op:小刻} replaces {op:佩丽卡} in a {op:提弗洛斯} team, her Combustion has to trigger {op:梨诺}'s or {op:洁尔佩塔}'s combo skill: each round, throw three weapons with three of her combo skills, then recall them with her battle skill, filling three stacks of Hot Edgy Naives and applying Combustion.",
+    "ja": "{op:提弗洛斯}チームで{op:佩丽卡}の代わりに{op:小刻}を入れる場合は、{op:小刻}の燃焼で{op:梨诺}か{op:洁尔佩塔}の連携技を発動させる。毎周、{op:小刻}の連携技を3回撃って武器を3本投げ、戦技で回収して熱き天性を3段階ためて敵に燃焼を付ける。",
+    "ko": "{op:提弗洛斯} 파티에서 {op:佩丽卡} 대신 {op:小刻}를 넣을 때는 {op:小刻}의 연소로 {op:梨诺}나 {op:洁尔佩塔}의 연계 스킬을 발동시켜야 한다. 매 바퀴 {op:小刻}의 연계 스킬 세 번으로 무기 세 개를 던진 뒤 배틀 스킬로 회수해, 뜨겁고 날카로운 천성 3스택을 채우고 적에게 연소를 건다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 203,
+   "topic": "team:提弗洛斯队",
+   "text": {
+    "zh-tw": "這也是{op:小刻}最適配{op:提弗洛斯}隊的原因：在這隊裡能很輕鬆地觸發三次連攜技、疊滿增益。",
+    "en": "This is also why a {op:提弗洛斯} team suits {op:小刻} best: it easily triggers her combo skill three times and fills the buff.",
+    "ja": "これが{op:小刻}に最も合うのが{op:提弗洛斯}チームである理由でもある。このチームなら連携技を3回発動させてバフを最大までためるのが簡単である。",
+    "ko": "이것이 {op:小刻}에게 가장 잘 맞는 파티가 {op:提弗洛斯} 파티인 이유이기도 하다. 이 파티에서는 연계 스킬을 세 번 발동시켜 버프를 가득 쌓기가 아주 쉽다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "team",
+   "at": 258,
+   "key": "提弗洛斯队",
+   "label": {
+    "zh-tw": "{op:提弗洛斯}隊",
+    "en": "{op:提弗洛斯} team",
+    "ja": "{op:提弗洛斯}チーム",
+    "ko": "{op:提弗洛斯} 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "诀",
+     "噗切娜",
+     "萤石"
+    ],
+    [
+     "梨诺",
+     "洁尔佩塔",
+     "赛希",
+     "艾尔黛拉",
+     "佩丽卡"
+    ]
+   ],
+   "note": {
+    "zh-tw": "優先推薦{op:提弗洛斯}、{op:小刻}、{op:诀}加{op:梨诺}或{op:洁尔佩塔}；{op:诀}用智識形態或意志形態都可以",
+    "en": "first choice: {op:提弗洛斯}, {op:小刻}, {op:诀} and {op:梨诺} or {op:洁尔佩塔}; {op:诀} may be in the Intellect or the Will form",
+    "ja": "第一候補は{op:提弗洛斯}、{op:小刻}、{op:诀}に{op:梨诺}か{op:洁尔佩塔}。{op:诀}は知性形態でも意志形態でもよい",
+    "ko": "1순위는 {op:提弗洛斯}, {op:小刻}, {op:诀}에 {op:梨诺} 또는 {op:洁尔佩塔}. {op:诀}은 지능 형태든 의지 형태든 된다"
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 267,
+   "topic": "team:提弗洛斯队",
+   "text": {
+    "zh-tw": "{op:小刻}大幅提高{op:提弗洛斯}射箭後的容錯：極短的連攜技每次都強制觸發自然爆發，替{op:提弗洛斯}補啟示點；戰技和終結技也都能上自然附著，降低對{op:诀}的依賴。",
+    "en": "{op:小刻} greatly widens {op:提弗洛斯}'s margin for error after her arrows: her very short combo skill forces a Nature Burst every time to top up {op:提弗洛斯}'s Sign points, and her battle skill and ultimate both apply Nature Infliction, lowering the reliance on {op:诀}.",
+    "ja": "{op:小刻}は{op:提弗洛斯}の射撃後の許容範囲を大きく広げる。ごく短い連携技が毎回自然爆発を強制的に起こして{op:提弗洛斯}の啓示ポイントを補い、戦技と必殺技も自然付着を付けられるので{op:诀}への依存が下がる。",
+    "ko": "{op:小刻}는 {op:提弗洛斯}가 화살을 쏜 뒤의 실수 여유를 크게 늘린다. 아주 짧은 연계 스킬이 매번 자연 폭발을 강제로 일으켜 {op:提弗洛斯}의 계시 포인트를 채워 주고, 배틀 스킬과 궁극기도 자연 부착을 걸 수 있어 {op:诀} 의존도를 낮춘다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "team",
+   "at": 280,
+   "key": "伊冯队（有诀）",
+   "label": {
+    "zh-tw": "{op:伊冯}隊（有{op:诀}）",
+    "en": "{op:伊冯} team (with {op:诀})",
+    "ja": "{op:伊冯}チーム（{op:诀}あり）",
+    "ko": "{op:伊冯} 파티({op:诀} 있음)"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "赛希",
+     "洁尔佩塔"
+    ]
+   ]
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 285,
+   "topic": "team:伊冯队（有诀）",
+   "text": {
+    "zh-tw": "{op:小刻}加{op:伊冯}可以走{op:伊冯}的自然路線：{op:小刻}的戰技和終結技都能上自然附著，疊多層自然附著的過程中能觸發{op:小刻}的連攜技，為隊伍提供少量拐力和額外的技力。",
+    "en": "{op:小刻} with {op:伊冯} opens {op:伊冯}'s Nature route: {op:小刻}'s battle skill and ultimate both apply Nature Infliction, and stacking Nature Infliction triggers her combo skill, giving the team a little support and extra SP.",
+    "ja": "{op:小刻}と{op:伊冯}なら{op:伊冯}の自然ルートを取れる。{op:小刻}の戦技と必殺技はどちらも自然付着を付けられ、自然付着を重ねる過程で{op:小刻}の連携技が発動し、チームに少しのバフ力と追加のSPを与える。",
+    "ko": "{op:小刻}와 {op:伊冯}라면 {op:伊冯}의 자연 루트를 탈 수 있다. {op:小刻}의 배틀 스킬과 궁극기 모두 자연 부착을 걸 수 있고, 자연 부착을 여러 겹 쌓는 동안 {op:小刻}의 연계 스킬이 발동해 파티에 약간의 버프 능력과 추가 스킬 게이지를 준다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "team",
+   "at": 297,
+   "key": "伊冯队（无诀）",
+   "label": {
+    "zh-tw": "{op:伊冯}隊（無{op:诀}）",
+    "en": "{op:伊冯} team (without {op:诀})",
+    "ja": "{op:伊冯}チーム（{op:诀}なし）",
+    "ko": "{op:伊冯} 파티({op:诀} 없음)"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "佩丽卡",
+     "噗切娜",
+     "萤石"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ]
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "tip",
+   "at": 303,
+   "topic": "team:伊冯队（无诀）",
+   "text": {
+    "zh-tw": "沒有{op:诀}時，{op:小刻}進隊最好搭配能額外上自然附著的隊友，或者用{op:佩丽卡}加{op:洁尔佩塔}的組合，由{op:佩丽卡}觸發{op:洁尔佩塔}的連攜技。",
+    "en": "Without {op:诀}, pair {op:小刻} with a teammate who adds more Nature Infliction, or use {op:佩丽卡} with {op:洁尔佩塔}, letting {op:佩丽卡} trigger {op:洁尔佩塔}'s combo skill.",
+    "ja": "{op:诀}がいない場合、{op:小刻}を入れるなら自然付着を追加で付けられる味方と組むのがよく、あるいは{op:佩丽卡}と{op:洁尔佩塔}の組み合わせにして、{op:佩丽卡}で{op:洁尔佩塔}の連携技を発動させる。",
+    "ko": "{op:诀}이 없을 때 {op:小刻}를 넣는다면 자연 부착을 추가로 걸 수 있는 팀원과 짝짓는 것이 좋고, 아니면 {op:佩丽卡}와 {op:洁尔佩塔} 조합으로 {op:佩丽卡}가 {op:洁尔佩塔}의 연계 스킬을 발동시킨다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 310,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{op:伊冯}自然隊不太適合帶{op:祀}：{op:祀}的連攜技要靠消耗寒冷或灼熱附著才能觸發，而{op:伊冯}自然隊很多時候消耗的是自然附著，{op:祀}的連攜技就不觸發；所以帶{op:祀}時，{op:伊冯}盡量還是走消耗寒冷的路線。",
+    "en": "{op:祀} fits poorly in a {op:伊冯} Nature team: her combo skill triggers only by consuming Cryo or Heat Infliction, while a {op:伊冯} Nature team mostly consumes Nature Infliction, so her combo skill does not fire; with {op:祀}, {op:伊冯} should keep to the Cryo-consuming route.",
+    "ja": "{op:伊冯}の自然チームに{op:祀}はあまり向かない。{op:祀}の連携技は寒冷か灼熱の付着を消費しないと発動しないが、{op:伊冯}の自然チームは自然付着を消費することが多く、{op:祀}の連携技が発動しない。だから{op:祀}を入れるときは、{op:伊冯}はできるだけ寒冷を消費するルートを取る。",
+    "ko": "{op:伊冯} 자연 파티에는 {op:祀}가 잘 맞지 않는다. {op:祀}의 연계 스킬은 냉기나 열기 부착을 소모해야 발동하는데, {op:伊冯} 자연 파티는 자연 부착을 소모하는 경우가 많아 {op:祀}의 연계 스킬이 발동하지 않는다. 그래서 {op:祀}를 넣을 때는 {op:伊冯}가 되도록 냉기를 소모하는 루트를 탄다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "team",
+   "at": 323,
+   "key": "智诀+祀队",
+   "label": {
+    "zh-tw": "智{op:诀}＋{op:祀}隊",
+    "en": "Intellect {op:诀} + {op:祀} team",
+    "ja": "知性{op:诀}＋{op:祀}チーム",
+    "ko": "지능 {op:诀} + {op:祀} 파티"
+   },
+   "members": [
+    [
+     "祀"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "小刻"
+    ]
+   ],
+   "note": {
+    "zh-tw": "智識形態的{op:诀}",
+    "en": "{op:诀} in the Intellect form",
+    "ja": "知性形態の{op:诀}",
+    "ko": "지능 형태 {op:诀}"
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 329,
+   "topic": "team:智诀+祀队",
+   "text": {
+    "zh-tw": "沒有{op:梨诺}時可以讓{op:小刻}補位，她能為隊伍提供少許拐力和額外的技力。",
+    "en": "Without {op:梨诺}, {op:小刻} can take the slot, giving the team a little support and extra SP.",
+    "ja": "{op:梨诺}がいなければ{op:小刻}で穴を埋められ、チームに少しのバフ力と追加のSPを与える。",
+    "ko": "{op:梨诺}가 없으면 {op:小刻}가 빈자리를 채울 수 있고, 파티에 약간의 버프 능력과 추가 스킬 게이지를 준다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "team",
+   "at": 338,
+   "key": "@338",
+   "label": {
+    "zh-tw": "{op:洛茜}隊（{op:佩丽卡}、{op:洁尔佩塔}）",
+    "en": "{op:洛茜} team ({op:佩丽卡}, {op:洁尔佩塔})",
+    "ja": "{op:洛茜}チーム（{op:佩丽卡}・{op:洁尔佩塔}）",
+    "ko": "{op:洛茜} 파티({op:佩丽卡}, {op:洁尔佩塔})"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ]
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "team",
+   "at": 341,
+   "key": "@341",
+   "label": {
+    "zh-tw": "{op:洛茜}隊（猛擊手）",
+    "en": "{op:洛茜} team (Striker)",
+    "ja": "{op:洛茜}チーム（突撃）",
+    "ko": "{op:洛茜} 파티(스트라이커)"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "管理员",
+     "弭弗"
+    ],
+    [
+     "骏卫"
+    ]
+   ],
+   "note": {
+    "zh-tw": "第三位是猛擊手：{op:管理员}（女）或{op:弭弗}",
+    "en": "the third slot is a Striker: {op:管理员} (female) or {op:弭弗}",
+    "ja": "3枠目は突撃：{op:管理员}（女性）か{op:弭弗}",
+    "ko": "세 번째 자리는 스트라이커: {op:管理员}(여) 또는 {op:弭弗}"
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 343,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{op:小刻}在{op:洛茜}隊也能運作：這兩隊裡{op:小刻}的位置原本是{op:卡缪}，沒有{op:卡缪}時可以用{op:小刻}替代。",
+    "en": "{op:小刻} also works in {op:洛茜} teams: in both of these teams her slot used to be {op:卡缪}'s, so she can stand in when you lack {op:卡缪}.",
+    "ja": "{op:小刻}は{op:洛茜}チームでも機能する。この2つの編成で{op:小刻}の枠はもともと{op:卡缪}のもので、{op:卡缪}がいなければ{op:小刻}で代えられる。",
+    "ko": "{op:小刻}는 {op:洛茜} 파티에서도 돌아간다. 이 두 파티에서 {op:小刻}의 자리는 원래 {op:卡缪}의 것이어서, {op:卡缪}가 없으면 {op:小刻}로 대신할 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "tip",
+   "at": 351,
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能升級優先級：連攜技＝終結技＞戰技＞普攻；連攜技和終結技一直到專精 3 都有技力提升，推薦優先升級。",
+    "en": "Skill priority: combo skill = ultimate > battle skill > basic attack; the combo skill and ultimate restore more SP at every level up to Mastery 3, so raise those first.",
+    "ja": "スキルの育成優先度は連携技＝必殺技＞戦技＞通常攻撃。連携技と必殺技は特化3までSP回復量が伸びるので、優先して上げるのがおすすめ。",
+    "ko": "스킬 육성 우선순위: 연계 스킬 = 궁극기 > 배틀 스킬 > 일반 공격. 연계 스킬과 궁극기는 마스터리 3까지 스킬 게이지 회복량이 오르므로 우선 올리는 것을 추천한다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 359,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:小刻}的戰技倍率很高，滿級有 600%，但在她自身技能傷害中戰技只占約 30%，連攜技觸發的法術爆發還高一點；她在隊伍整體傷害中只占 5%–10%，所以提升傷害倍率的技能可以放到後面升級。",
+    "en": "{op:小刻}'s battle skill multiplier is very high, 600% at max level, but it is only about 30% of her own skill damage, and the Arts Bursts her combo skill triggers count a bit more; she deals only 5%–10% of the team's damage, so the skills that raise damage multipliers can wait.",
+    "ja": "{op:小刻}の戦技倍率は非常に高く最大レベルで600%だが、彼女自身のスキルダメージに占める戦技の割合は約30%で、連携技が起こすアーツ爆発のほうが少し高い。チーム全体のダメージに占める彼女の割合は5%～10%なので、ダメージ倍率を上げるスキルは後回しでよい。",
+    "ko": "{op:小刻}의 배틀 스킬 배율은 매우 높아 최대 레벨에서 600%지만, 그녀 자신의 스킬 피해 중 배틀 스킬은 약 30%뿐이고 연계 스킬이 일으키는 아츠 폭발이 조금 더 높다. 파티 전체 피해에서 그녀의 비중은 5%~10%이므로, 피해 배율을 올리는 스킬은 나중에 올려도 된다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "tip",
+   "at": 375,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "專武{weapon:甜美交易}和通行證武器{weapon:突击流星}差距非常小，可以自行選擇。",
+    "en": "The signature weapon {weapon:甜美交易} and the pass weapon {weapon:突击流星} differ very little; pick either.",
+    "ja": "専用武器{weapon:甜美交易}とパス武器{weapon:突击流星}の差はごく小さいので、好きなほうを選べばよい。",
+    "ko": "전용 무기 {weapon:甜美交易}과 패스 무기 {weapon:突击流星}의 차이는 아주 작으니 마음대로 고르면 된다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "gain",
+   "at": 375,
+   "item": {
+    "weapon": "甜美交易"
+   },
+   "value": {
+    "zh-tw": "滿潛能時約為 105%–110%",
+    "en": "about 105%–110% at max potential",
+    "ja": "潜在最大で約105%～110%",
+    "ko": "최대 잠재에서 약 105%~110%"
+   },
+   "cond": {
+    "zh-tw": "隊伍強度的相對值，以 0 潛能的{weapon:甜美交易}為 100%；專屬武器",
+    "en": "team strength, relative: {weapon:甜美交易} at potential 0 counted as 100%; her signature weapon",
+    "ja": "チームの強さの相対値で、潜在0の{weapon:甜美交易}を100%とする。専用武器",
+    "ko": "파티 강도의 상대값이며, 잠재 0 {weapon:甜美交易}을 100%로 둔다. 전용 무기"
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "gain",
+   "at": 375,
+   "item": {
+    "weapon": "突击流星"
+   },
+   "value": {
+    "zh-tw": "0 潛能與滿潛能時都約為 90%–95%",
+    "en": "about 90%–95% at potential 0 and at max potential alike",
+    "ja": "潜在0でも潜在最大でも約90%～95%",
+    "ko": "잠재 0과 최대 잠재 모두 약 90%~95%"
+   },
+   "cond": {
+    "zh-tw": "同上基準；通行證武器",
+    "en": "same baseline; the pass weapon",
+    "ja": "同じ基準。パス武器",
+    "ko": "같은 기준. 패스 무기"
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "tip",
+   "at": 379,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "裝備選{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒多层钢板}加{piece:涉渊白刃}；精鍛順序為終結技充能效率＞力量＝敏捷。",
+    "en": "Gear: {piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板} and {piece:涉渊白刃}; artifice Ultimate Gain Efficiency first, then Strength and Agility equally.",
+    "ja": "装備は{piece:拓荒增重钢甲}・{piece:拓荒增重手甲}・{piece:拓荒多层钢板}に{piece:涉渊白刃}。精密加工の順は必殺チャージ効率＞筋力＝敏捷。",
+    "ko": "장비는 {piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板}에 {piece:涉渊白刃}. 정밀 단조 순서는 궁극기 충전 효율 > 힘 = 민첩."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "reason",
+   "at": 384,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "配件不選連攜技增傷的，是因為{op:小刻}的連攜技傷害倍率非常低，主要靠強制自然爆發打傷害。",
+    "en": "No kit that boosts combo skill damage, because {op:小刻}'s combo skill multiplier is very low; it deals its damage mainly through the forced Nature Burst.",
+    "ja": "連携技ダメージアップのアクセサリーを選ばないのは、{op:小刻}の連携技の倍率が非常に低く、主に強制的な自然爆発でダメージを出すからである。",
+    "ko": "연계 스킬 피해 증가 부품을 고르지 않는 것은 {op:小刻}의 연계 스킬 피해 배율이 매우 낮고, 주로 강제 자연 폭발로 피해를 내기 때문이다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "gain",
+   "at": 393,
+   "item": {
+    "potential": 1
+   },
+   "value": {
+    "zh-tw": "拐力提升比較明顯，隊伍整體輸出約提升 5%，與限定 6 星先鋒{op:卡缪}的提升相近",
+    "en": "a clear gain in support: the team's total damage rises by about 5%, close to the gain from the limited 6-star Vanguard {op:卡缪}",
+    "ja": "バフ力の伸びがはっきりしていて、チーム全体の火力が約5%上がり、限定星6先鋒{op:卡缪}の伸びに近い",
+    "ko": "버프 능력 상승이 뚜렷해 파티 전체 딜이 약 5% 오르며, 한정 6성 뱅가드 {op:卡缪}의 상승폭과 비슷하다"
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "pull",
+   "at": 400,
+   "text": {
+    "zh-tw": "{op:小刻}的潛能推薦到潛能 1 即可，後續潛能加起來的提升也只有約 5%。",
+    "en": "Potential 1 is enough for {op:小刻}; all her later potentials together add only about 5% more.",
+    "ja": "{op:小刻}の潜在は潜在1まででよく、それ以降の潜在を合わせても伸びは約5%にとどまる。",
+    "ko": "{op:小刻}의 잠재 능력은 잠재 능력 1까지면 충분하고, 그 뒤 잠재 능력을 모두 합쳐도 상승폭은 약 5%다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "pull",
+   "at": 406,
+   "text": {
+    "zh-tw": "已經有{op:提弗洛斯}的玩家，{op:小刻}的優先級很高，是實打實的補強；她的連攜技觸發條件簡單，泛用性也比較強，可以在其他法術隊補位。",
+    "en": "For players who already have {op:提弗洛斯}, {op:小刻} is a high priority and a real upgrade; her combo skill's easy trigger also makes her fairly versatile, able to fill a slot in other Arts teams.",
+    "ja": "すでに{op:提弗洛斯}がいるプレイヤーにとって{op:小刻}の優先度は高く、確かな補強になる。連携技の発動条件が簡単なので汎用性も比較的高く、ほかのアーツチームの穴埋めもできる。",
+    "ko": "이미 {op:提弗洛斯}가 있는 플레이어에게 {op:小刻}의 우선순위는 높고, 확실한 보강이다. 연계 스킬 발동 조건이 간단해 범용성도 비교적 높아 다른 아츠 파티의 빈자리를 채울 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "pull",
+   "at": 416,
+   "text": {
+    "zh-tw": "沒有{op:提弗洛斯}的話，可以考慮讓{op:小刻}在{op:诀}、{op:伊冯}、{op:洛茜}的隊伍中發揮。",
+    "en": "Without {op:提弗洛斯}, consider using {op:小刻} in {op:诀}, {op:伊冯} or {op:洛茜} teams.",
+    "ja": "{op:提弗洛斯}がいなければ、{op:诀}・{op:伊冯}・{op:洛茜}のチームで{op:小刻}を活かすことを考えるとよい。",
+    "ko": "{op:提弗洛斯}가 없다면 {op:诀}, {op:伊冯}, {op:洛茜} 파티에서 {op:小刻}를 쓰는 것을 고려할 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "pull",
+   "at": 423,
+   "text": {
+    "zh-tw": "第一推薦是 0+0：只抽本體，帶通行證武器，和帶專武的隊伍傷害差得很少。",
+    "en": "First recommendation: 0+0, pulling only the operator and giving her the pass weapon; the team's damage is very close to that with the signature weapon.",
+    "ja": "第一のおすすめは0+0：本体だけを引いてパス武器を持たせる。専用武器を持たせたチームとのダメージ差はごくわずか。",
+    "ko": "1순위 추천은 0+0: 본체만 뽑고 패스 무기를 들려 준다. 전용 무기를 든 파티와의 피해 차이가 아주 작다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "pull",
+   "at": 428,
+   "text": {
+    "zh-tw": "收集派或想要專武外觀的玩家可以考慮 0+1；想追求更高數值的可以考慮 1+1。",
+    "en": "Collectors, or players who want the signature weapon's look, can consider 0+1; those after higher numbers can consider 1+1.",
+    "ja": "図鑑を埋めたい人や専用武器の見た目が欲しい人は0+1を、より高い数値を求める人は1+1を検討するとよい。",
+    "ko": "도감 수집파나 전용 무기 외형을 원하는 플레이어는 0+1을, 더 높은 수치를 원한다면 1+1을 고려할 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-kay",
+   "kind": "pull",
+   "at": 434,
+   "text": {
+    "zh-tw": "潛能 1 是{op:小刻}唯一提升較大的潛能，再往上投入與回報就不成正比；特別喜歡{op:小刻}的玩家則請隨意。",
+    "en": "Potential 1 is {op:小刻}'s only potential with a large gain; beyond it the return no longer matches the investment, though players who especially love her may do as they like.",
+    "ja": "潜在1は{op:小刻}の潜在で唯一伸びが大きく、それ以上は投資と見返りが釣り合わない。{op:小刻}が特に好きな人はご自由に。",
+    "ko": "잠재 능력 1은 {op:小刻}의 잠재 능력 중 유일하게 상승폭이 큰 것이라, 그 이상은 투자 대비 보상이 맞지 않는다. {op:小刻}를 특히 좋아한다면 마음대로 해도 된다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "team",
+   "at": 20,
+   "key": "难民配队",
+   "stage": "indie_hard035",
+   "label": {
+    "zh-tw": "難民配隊",
+    "en": "budget (\"refugee\") team",
+    "ja": "難民編成",
+    "ko": "난민 파티"
+   },
+   "members": [
+    [
+     "艾尔黛拉"
+    ],
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "骏卫"
+    ]
+   ],
+   "note": {
+    "zh-tw": "難度 Ⅷ 的通關示範，隊中沒有任何限定六星，作者稱勝率百分之百；畫面上{op:管理员}、{op:陈千语}、{op:骏卫} 90 級，{op:艾尔黛拉} 80 級",
+    "en": "the difficulty Ⅷ clear shown, with no limited 6-star at all, which the creator calls a 100% win rate; the screens show {op:管理员}, {op:陈千语} and {op:骏卫} at level 90 and {op:艾尔黛拉} at level 80",
+    "ja": "難易度Ⅷのクリア実演で、限定★6は一人もいない。投稿者は勝率100%としている。画面では{op:管理员}、{op:陈千语}、{op:骏卫}がLv.90、{op:艾尔黛拉}がLv.80",
+    "ko": "난이도 Ⅷ 클리어 시연이며, 한정 6성은 한 명도 없다. 제작자는 승률 100%라고 한다. 화면상 {op:管理员}, {op:陈千语}, {op:骏卫}는 90레벨, {op:艾尔黛拉}는 80레벨"
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 25,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "這關首推{op:艾尔黛拉}：在這關她的地位就像限定幹員。",
+    "en": "{op:艾尔黛拉} is the top pick for this stage: here she is as good as a limited operator.",
+    "ja": "このステージのイチオシは{op:艾尔黛拉}で、ここでは限定オペレーター並みの存在である。",
+    "ko": "이 스테이지의 최우선 추천은 {op:艾尔黛拉}다. 여기서는 한정 오퍼레이터나 다름없다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "reason",
+   "at": 29,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "{op:艾尔黛拉}的普攻打兩輪就能解放錨點，因為錨點看的是普攻次數。",
+    "en": "Two rounds of {op:艾尔黛拉}'s basic attacks free the Ankhor, because an Ankhor counts basic attack hits.",
+    "ja": "{op:艾尔黛拉}の通常攻撃を2巡させればアンカーを解除できる。アンカーは通常攻撃の回数で決まるからである。",
+    "ko": "{op:艾尔黛拉}의 일반 공격 두 바퀴면 앵커를 풀 수 있다. 앵커는 일반 공격 횟수로 풀리기 때문이다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "build",
+   "at": 36,
+   "team": "难民配队",
+   "operator": "艾尔黛拉",
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "堆生命值的{gear:生物辅助}套裝；畫面中 3 件套效果生效，裝備加成生命值 +82.8%",
+    "en": "the {gear:生物辅助} set built for HP; on screen the 3-piece effect is active and the gear adds HP +82.8%",
+    "ja": "HPを積んだ{gear:生物辅助}セット。画面では3点セット効果が有効で、装備によるHP+82.8%",
+    "ko": "생명력을 쌓은 {gear:生物辅助} 세트. 화면상 3개 세트 효과가 적용되어 장비 보너스 생명력 +82.8%"
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 46,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "這幾位都是常駐的基礎角色，作者認為應該練滿；示範中{op:管理员}與{op:陈千语}是滿練，而這套練度對這關來說算非常低。",
+    "en": "These are all standard base operators the creator expects you to max; in the demo {op:管理员} and {op:陈千语} are fully built, and that investment counts as very low for this stage.",
+    "ja": "どれも恒常の基本キャラで、投稿者は育成しきるべきだとしている。実演では{op:管理员}と{op:陈千语}は育成済みで、この育成度はこのステージとしてはかなり低い。",
+    "ko": "모두 상시 기본 캐릭터라 제작자는 최대로 육성해야 한다고 본다. 시연에서 {op:管理员}와 {op:陈千语}는 최대 육성이며, 이 육성도는 이 스테이지 기준으로 매우 낮은 편이다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "rotation",
+   "at": 55,
+   "team": "难民配队",
+   "variant": {
+    "zh-tw": "開場與基本循環",
+    "en": "the opening and the basic loop",
+    "ja": "開幕と基本ループ",
+    "ko": "시작과 기본 루프"
+   },
+   "steps": [
+    {
+     "who": null,
+     "do": null,
+     "note": {
+      "zh-tw": "開場按 R 鍵起飛，接下墜攻擊把{enemy:聂菲斯}打下來",
+      "en": "open with the R-key take-off, then a Dive Attack to bring {enemy:聂菲斯} down",
+      "ja": "開幕はRキーで飛び上がり、落下攻撃で{enemy:聂菲斯}を叩き落とす",
+      "ko": "시작은 R 키로 날아오른 뒤 낙하 공격으로 {enemy:聂菲斯}를 끌어내린다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技"
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "战技"
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "普攻"
+    },
+    {
+     "who": "艾尔黛拉",
+     "do": "连携技"
+    }
+   ],
+   "note": {
+    "zh-tw": "作者說這就是全部的操作",
+    "en": "the creator says this is all there is to it",
+    "ja": "投稿者いわく、操作はこれで全部",
+    "ko": "제작자는 이것이 조작의 전부라고 한다"
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 73,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "{enemy:聂菲斯}的閃刀，用閃避加一次跳躍就能躲過。",
+    "en": "{enemy:聂菲斯}'s flash slash is avoided with a dodge plus one jump.",
+    "ja": "{enemy:聂菲斯}の閃刀は、回避とジャンプ1回でかわせる。",
+    "ko": "{enemy:聂菲斯}의 섬광 베기는 회피와 점프 한 번으로 피할 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 77,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "所有地波都要用跳躍躲。",
+    "en": "Every ground wave has to be jumped.",
+    "ja": "地面を走る波動はすべてジャンプでかわす。",
+    "ko": "모든 지면 파동은 점프로 피해야 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 82,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "左右來回的攻擊之後火牆一出來就起飛，直接下墜攻擊就能破招。",
+    "en": "After the left-right attacks, take off as soon as the fire wall appears and Dive Attack straight away to break the move.",
+    "ja": "左右に往復する攻撃の後、炎の壁が出たらすぐに飛び上がり、そのまま落下攻撃で技を潰す。",
+    "ko": "좌우로 오가는 공격 뒤 불벽이 나오면 바로 날아올라, 곧장 낙하 공격으로 기술을 끊는다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 91,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "普攻觸發了{op:艾尔黛拉}的連攜技、而{enemy:聂菲斯}站著不動時，還可以補一個{op:艾尔黛拉}的戰技回血，順便掛上易傷。",
+    "en": "When basic attacks have triggered {op:艾尔黛拉}'s combo skill and {enemy:聂菲斯} is standing still, add {op:艾尔黛拉}'s battle skill to heal and apply a DMG Taken increase on the way.",
+    "ja": "通常攻撃で{op:艾尔黛拉}の連携技が発動し、{enemy:聂菲斯}が動かずにいるなら、{op:艾尔黛拉}の戦技も足して回復し、ついでに被ダメージアップを付ける。",
+    "ko": "일반 공격으로 {op:艾尔黛拉}의 연계 스킬이 발동했고 {enemy:聂菲斯}가 가만히 서 있다면, {op:艾尔黛拉}의 배틀 스킬을 더해 회복하면서 받는 피해 증가도 건다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 103,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "三連刀：往左移一點起跳，再往左移一點下墜攻擊，就能直接打斷。",
+    "en": "Against the triple slash, move a little left and jump, then a little further left and Dive Attack to interrupt it outright.",
+    "ja": "三連撃は、少し左へ動いてジャンプし、さらに少し左へ動いて落下攻撃を出せばそのまま中断できる。",
+    "ko": "3연속 베기는 왼쪽으로 조금 움직여 점프하고, 다시 왼쪽으로 조금 움직여 낙하 공격을 하면 바로 끊을 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 113,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第一階段就一直重複這套流程，大約要 3 分鐘，沒有什麼需要集中注意力的地方。",
+    "en": "Phase 1 is this loop over and over, about 3 minutes, with nothing that needs close attention.",
+    "ja": "第1段階はこの流れを繰り返すだけで、約3分かかり、集中を要する場面は特にない。",
+    "ko": "1페이즈는 이 흐름을 계속 반복하면 되고, 약 3분 걸리며 특별히 집중할 부분은 없다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "reason",
+   "at": 119,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "這隊容錯太高了，因為{op:艾尔黛拉}的治療量爆表。",
+    "en": "The team's margin for error is huge, because {op:艾尔黛拉}'s healing is off the charts.",
+    "ja": "この編成は許容範囲が非常に広い。{op:艾尔黛拉}の回復量がずば抜けているからである。",
+    "ko": "이 파티는 실수 허용 폭이 매우 크다. {op:艾尔黛拉}의 회복량이 엄청나기 때문이다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "rotation",
+   "at": 124,
+   "team": "难民配队",
+   "variant": {
+    "zh-tw": "第二階段的雙層紅圈與爆發",
+    "en": "the phase 2 double red circle and burst",
+    "ja": "第2段階の二重の赤い円とバースト",
+    "ko": "2페이즈 이중 빨간 원과 폭딜"
+   },
+   "steps": [
+    {
+     "who": "骏卫",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "破第一層紅圈",
+      "en": "breaks the first red circle",
+      "ja": "1つ目の赤い円を破る",
+      "ko": "첫 번째 빨간 원을 깬다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "破第二層紅圈",
+      "en": "breaks the second red circle",
+      "ja": "2つ目の赤い円を破る",
+      "ko": "두 번째 빨간 원을 깬다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": null,
+     "note": {
+      "zh-tw": "打上源石結晶",
+      "en": "puts an Originium Crystal on",
+      "ja": "源石結晶を付ける",
+      "ko": "오리지늄 결정을 붙인다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "吃源石結晶的易傷",
+      "en": "with the Crystal's DMG Taken increase",
+      "ja": "源石結晶の被ダメージアップを乗せる",
+      "ko": "오리지늄 결정의 받는 피해 증가를 받는다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "砸碎源石結晶",
+      "en": "shatters the Crystal",
+      "ja": "源石結晶を砕く",
+      "ko": "오리지늄 결정을 깬다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": null,
+     "note": {
+      "zh-tw": "再打一次猛擊",
+      "en": "one more Crush",
+      "ja": "さらに猛撃を1回",
+      "ko": "강타를 한 번 더"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "示範中這一套打掉約六分之一血量",
+    "en": "in the demo this burst takes off about a sixth of the HP",
+    "ja": "実演ではこの一連でHPの約6分の1を削っている",
+    "ko": "시연에서는 이 한 세트로 생명력의 약 6분의 1을 깎는다"
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "reason",
+   "at": 142,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "為了成功率，這隊必須犧牲一些數值。",
+    "en": "For the sake of the success rate, the team has to give up some numbers.",
+    "ja": "成功率のために、この編成はある程度の数値を犠牲にせざるを得ない。",
+    "ko": "성공률을 위해 이 파티는 어느 정도 수치를 희생할 수밖에 없다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 149,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第二階段那招技能紅光一閃時，接下墜攻擊破紅圈。",
+    "en": "In phase 2, when that skill flashes red, Dive Attack to break its red circle.",
+    "ja": "第2段階のあの技が赤く光ったら、落下攻撃で赤い円を破る。",
+    "ko": "2페이즈에서 그 기술이 붉게 번쩍이면 낙하 공격으로 빨간 원을 깬다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 153,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "這裡的錨點全都看攻擊次數，{op:艾尔黛拉}解起來特別快。",
+    "en": "Every Ankhor here counts hits, and {op:艾尔黛拉} breaks them especially fast.",
+    "ja": "ここのアンカーはすべて攻撃回数で決まり、{op:艾尔黛拉}なら特に速く解除できる。",
+    "ko": "여기 앵커는 모두 공격 횟수로 풀리며, {op:艾尔黛拉}는 특히 빨리 푼다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 166,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "雙紅圈用{op:陈千语}的戰技加連攜技破除。",
+    "en": "Break the double red circle with {op:陈千语}'s battle skill plus combo skill.",
+    "ja": "二重の赤い円は{op:陈千语}の戦技と連携技で破る。",
+    "ko": "이중 빨간 원은 {op:陈千语}의 배틀 스킬과 연계 스킬로 깬다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 170,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "這關一定要先把被困的隊友救出來。",
+    "en": "In this stage, always free the trapped teammate first.",
+    "ja": "このステージでは、閉じ込められた仲間を必ず先に助け出す。",
+    "ko": "이 스테이지에서는 갇힌 동료를 반드시 먼저 구해 낸다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "reason",
+   "at": 173,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "{op:陈千语}是破雙紅圈的關鍵，{op:管理员}是輸出關鍵，{op:骏卫}回復技力、潤滑循環。",
+    "en": "{op:陈千语} is the key to breaking double red circles, {op:管理员} the key to damage, and {op:骏卫} restores SP to keep the loop running smoothly.",
+    "ja": "{op:陈千语}は二重の赤い円を破る要、{op:管理员}は火力の要で、{op:骏卫}はSPを回復してループを円滑にする。",
+    "ko": "{op:陈千语}는 이중 빨간 원을 깨는 핵심, {op:管理员}는 딜의 핵심이고, {op:骏卫}는 스킬 게이지를 회복해 루프를 매끄럽게 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 179,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "第三階段要主控{op:艾尔黛拉}打，所以她一定不能掉太多血。",
+    "en": "Phase 3 is fought with {op:艾尔黛拉} under your control, so she must not lose too much HP.",
+    "ja": "第3段階は{op:艾尔黛拉}を操作して戦うので、彼女のHPを減らしすぎてはいけない。",
+    "ko": "3페이즈는 {op:艾尔黛拉}를 직접 조작해 싸우므로, 그녀가 생명력을 너무 많이 잃어서는 안 된다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 188,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "{op:艾尔黛拉}練度高、生命值接近 2 萬時，可以讓她當主控，容錯率高很多。",
+    "en": "With a well-built {op:艾尔黛拉} at close to 20,000 HP, you can make her the controlled operator, for a much larger margin for error.",
+    "ja": "{op:艾尔黛拉}の育成度が高くHPが2万近くあるなら、彼女を操作キャラにしてよく、許容範囲がずっと広がる。",
+    "ko": "{op:艾尔黛拉}의 육성도가 높아 생명력이 2만에 가깝다면 그녀를 메인 컨트롤로 써도 되며, 실수 허용 폭이 훨씬 커진다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "reply": 326489259328,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "{op:艾尔黛拉}練度高、想主控她的話，第二階段就主控她打，體驗極好。",
+    "en": "If your {op:艾尔黛拉} is well built and you want to control her, control her in phase 2; it plays very well.",
+    "ja": "{op:艾尔黛拉}の育成度が高く操作したいなら、第2段階は彼女を操作して戦うと非常に快適である。",
+    "ko": "{op:艾尔黛拉}의 육성도가 높아 직접 조작하고 싶다면, 2페이즈는 그녀로 싸우면 아주 쾌적하다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 192,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "{op:陈千语}被錨點困住時要反應快：她的連攜技沒出來，就趕緊放兩次戰技打斷，再去解救她。",
+    "en": "When {op:陈千语} is trapped by an Ankhor, react fast: if her combo skill is not up, quickly cast two battle skills to interrupt, then go and free her.",
+    "ja": "{op:陈千语}がアンカーに閉じ込められたら素早く対応する。彼女の連携技が出ないなら、すぐ戦技を2回使って中断し、それから助けに行く。",
+    "ko": "{op:陈千语}가 앵커에 갇히면 빠르게 대응한다. 그녀의 연계 스킬이 나오지 않으면 서둘러 배틀 스킬을 두 번 써서 끊은 뒤 구하러 간다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 204,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "{enemy:聂菲斯}剛揮翼、準備往下飛時，直接起跳砸地就能打斷這招，順便還能把隊友救出來。",
+    "en": "When {enemy:聂菲斯} flaps her wings and gets ready to swoop down, jump and slam the ground at once to stop the move; it frees your teammate as well.",
+    "ja": "{enemy:聂菲斯}が翼を振って降下しようとしたら、すぐにジャンプして地面に叩きつければこの技を止められ、ついでに仲間も助け出せる。",
+    "ko": "{enemy:聂菲斯}가 날개를 휘둘러 내려오려 할 때 바로 점프해 땅을 내려찍으면 이 기술을 끊을 수 있고, 그러면서 동료도 구해 낼 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "rotation",
+   "at": 210,
+   "team": "难民配队",
+   "variant": {
+    "zh-tw": "打斷下飛後的爆發",
+    "en": "the burst after stopping the swoop",
+    "ja": "降下技を止めた後のバースト",
+    "ko": "강하 기술을 끊은 뒤의 폭딜"
+   },
+   "steps": [
+    {
+     "who": "管理员",
+     "do": null,
+     "note": {
+      "zh-tw": "打上源石結晶",
+      "en": "puts an Originium Crystal on",
+      "ja": "源石結晶を付ける",
+      "ko": "오리지늄 결정을 붙인다"
+     }
+    },
+    {
+     "who": null,
+     "do": null,
+     "note": {
+      "zh-tw": "吃著易傷處決",
+      "en": "a Finisher with the DMG Taken increase active",
+      "ja": "被ダメージアップを乗せて終撃",
+      "ko": "받는 피해 증가를 받으며 처형"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": null,
+     "note": {
+      "zh-tw": "打碎源石結晶",
+      "en": "shatters the Crystal",
+      "ja": "源石結晶を砕く",
+      "ko": "오리지늄 결정을 깬다"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "補上",
+      "en": "fill in",
+      "ja": "補う",
+      "ko": "채워 넣는다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技"
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "疊到三層",
+      "en": "up to three stacks",
+      "ja": "3段階まで",
+      "ko": "3스택까지"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": null,
+     "note": {
+      "zh-tw": "打一次猛擊",
+      "en": "one Crush",
+      "ja": "猛撃を1回",
+      "ko": "강타 한 번"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 227,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "最後血量不多時一定要換{op:艾尔黛拉}主控，千萬別主控物理隊成員進第三階段，不然非常容易死；示範中{op:艾尔黛拉}有一萬多點生命值。",
+    "en": "When the boss's HP runs low at the end, be sure to switch control to {op:艾尔黛拉}; never go into phase 3 controlling a member of the physical team, or you die very easily; the {op:艾尔黛拉} shown has over 10,000 HP.",
+    "ja": "終盤にHPが残り少なくなったら、必ず{op:艾尔黛拉}に操作を切り替える。物理チームのメンバーを操作したまま第3段階に入るととても倒れやすい。実演の{op:艾尔黛拉}のHPは1万以上。",
+    "ko": "마지막에 생명력이 얼마 남지 않으면 반드시 {op:艾尔黛拉}로 조작을 바꾼다. 물리 파티 멤버를 조작한 채 3페이즈에 들어가면 아주 쉽게 죽는다. 시연의 {op:艾尔黛拉}는 생명력이 1만이 넘는다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 263,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第三階段非常簡單，注意紅色地波就好。",
+    "en": "Phase 3 is very simple: just watch for the red ground wave.",
+    "ja": "第3段階はとても簡単で、赤い地面の波動に注意すればよい。",
+    "ko": "3페이즈는 매우 쉽다. 붉은 지면 파동만 조심하면 된다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 275,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "第三階段{enemy:聂菲斯}一揮翼就直接打斷那招下飛，打斷後{op:艾尔黛拉}趕緊開終結技。",
+    "en": "In phase 3, stop {enemy:聂菲斯}'s swoop as soon as she flaps her wings, then have {op:艾尔黛拉} use her ultimate right away.",
+    "ja": "第3段階では{enemy:聂菲斯}が翼を振ったらすぐに降下技を止め、止めたら{op:艾尔黛拉}の必殺技を急いで撃つ。",
+    "ko": "3페이즈에서는 {enemy:聂菲斯}가 날개를 휘두르면 바로 강하 기술을 끊고, 끊은 뒤 {op:艾尔黛拉}의 궁극기를 서둘러 쓴다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "reason",
+   "at": 280,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第三階段不用想著普攻，打了沒傷害；作者說帶{op:艾尔黛拉}的意思就是少浪費時間。",
+    "en": "Forget basic attacks in phase 3: they deal no damage; the creator says the point of bringing {op:艾尔黛拉} is to waste less time.",
+    "ja": "第3段階では通常攻撃は考えなくてよい。ダメージが入らないからである。投稿者いわく、{op:艾尔黛拉}を連れて行くのは時間を無駄にしないため。",
+    "ko": "3페이즈에서는 일반 공격을 생각하지 않아도 된다. 피해가 들어가지 않기 때문이다. 제작자는 {op:艾尔黛拉}를 데려가는 의미가 시간 낭비를 줄이는 데 있다고 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 286,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "第三階段把血補滿後，接{op:艾尔黛拉}的飛踹，再直接落地下墜攻擊；冷卻完全夠快。",
+    "en": "In phase 3, once HP is topped up, follow with {op:艾尔黛拉}'s flying kick and then a Dive Attack straight down; the cooldown comes back more than fast enough.",
+    "ja": "第3段階ではHPを満タンまで回復したら、{op:艾尔黛拉}の飛び蹴りから、そのまま落下攻撃につなぐ。クールタイムは十分に短い。",
+    "ko": "3페이즈에서 생명력을 가득 채운 뒤 {op:艾尔黛拉}의 날아차기에 이어 바로 낙하 공격을 한다. 쿨타임은 충분히 빠르다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 301,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第三階段其實最簡單：貼近後那一招範圍不夠沒打中也別怕，冷卻馬上又好了。",
+    "en": "Phase 3 is actually the easiest: if the move falls short of range after you close in, don't worry, the cooldown is back almost at once.",
+    "ja": "第3段階は実は一番簡単。近づいた後に技の範囲が足りず外しても心配ない。クールタイムはすぐまた明ける。",
+    "ko": "3페이즈는 사실 가장 쉽다. 붙은 뒤 기술 범위가 모자라 빗나가도 걱정할 필요 없다. 쿨타임이 금방 다시 돈다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 314,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "第三階段用一次 R 鍵起飛加一次{op:艾尔黛拉}的飛踹，就能再次破紅圈。",
+    "en": "In phase 3, one R-key take-off plus one {op:艾尔黛拉} flying kick breaks the red circle again.",
+    "ja": "第3段階では、Rキーでの飛び上がり1回と{op:艾尔黛拉}の飛び蹴り1回で、再び赤い円を破れる。",
+    "ko": "3페이즈에서는 R 키 날아오르기 한 번과 {op:艾尔黛拉}의 날아차기 한 번으로 다시 빨간 원을 깰 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "tip",
+   "at": 320,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第三階段破紅圈後用下墜攻擊處決，就秒殺了{enemy:聂菲斯}；作者示範時事先沒打任何傷害。",
+    "en": "In phase 3, after breaking the red circle, a Dive Attack Finisher killed {enemy:聂菲斯} outright; in the creator's run no damage had been dealt before it.",
+    "ja": "第3段階では、赤い円を破った後に落下攻撃で終撃を入れ、{enemy:聂菲斯}を即座に倒した。投稿者の実演では、それまでダメージを与えていない。",
+    "ko": "3페이즈에서 빨간 원을 깬 뒤 낙하 공격으로 처형해 {enemy:聂菲斯}를 단번에 쓰러뜨렸다. 제작자의 시연에서는 그 전에 피해를 전혀 주지 않았다."
+   }
+  },
+  {
+   "source": "damaohouhou-nephis",
+   "kind": "reason",
+   "at": 333,
+   "topic": "team:难民配队",
+   "text": {
+    "zh-tw": "這是一支沒有限定六星的隊伍，打起來非常輕鬆，實際操作沒有任何難度。",
+    "en": "This team has no limited 6-star, plays very easily and poses no difficulty in actual play.",
+    "ja": "限定★6のいない編成で、とても楽に戦え、実際の操作に難しさはまったくない。",
+    "ko": "한정 6성이 없는 파티로, 아주 편하게 싸울 수 있고 실제 조작에 어려움이 전혀 없다."
+   }
   }
  ]
 }

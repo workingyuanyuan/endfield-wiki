@@ -5,8 +5,8 @@ aliases:
   - "小刻攻略"
   - "ケーちゃん攻略"
   - "케르 공략"
-appliesTo: "Version 1.7, CN server; 4 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习, 春风满马 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05)"
-lastVerified: 2026-12-05
+appliesTo: "Version 1.7, CN server; 5 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习, 春风满马, YZ-月咒 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14)"
+lastVerified: 2026-12-14
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
@@ -19,6 +19,8 @@ sources:
     url: https://www.bilibili.com/video/BV1GXyBz4Ezv/
   - title: "【明日方舟终末地】蜜饼，好甜！小刻上手攻略一图流 提弗队标配先锋 含技能解析 武器装备 配队推荐 (Bilibili, 春风满马, 2026-11-25)"
     url: https://www.bilibili.com/video/BV11syBz1E55/
+  - title: "【小刻】全方位首发攻略| 角色定位/技能解析/配队推荐/装备养成/潜能提升/抽取建议 (Bilibili, YZ-月咒, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV15hyzzhECY/
 ---
 
 ## Pulls and potentials
@@ -53,6 +55,20 @@ sources:
 | Potential 4 ("Bonkie I Made") | mainly eases Ultimate charging | — |
 | Potential 5 ("Kwikker Smash") | a shorter combo skill cooldown, with higher damage multiplier and SP recovery | — |
 
+| Advice ([YZ-月咒](https://www.bilibili.com/video/BV15hyzzhECY/)) |
+| --- |
+| Kay's main role is the SP-restoring Vanguard of Nature teams, above all for Typhoeus; her secondary role is a versatile Vanguard for Arts teams, able to fill a slot in other Arts teams. |
+| Potential 1 is enough for Kay; all her later potentials together add only about 5% more. |
+| For players who already have Typhoeus, Kay is a high priority and a real upgrade; her combo skill's easy trigger also makes her fairly versatile, able to fill a slot in other Arts teams. |
+| Without Typhoeus, consider using Kay in Arcane, Yvonne or Rossi teams. |
+| First recommendation: 0+0, pulling only the operator and giving her the pass weapon; the team's damage is very close to that with the signature weapon. |
+| Collectors, or players who want the signature weapon's look, can consider 0+1; those after higher numbers can consider 1+1. |
+| Potential 1 is Kay's only potential with a large gain; beyond it the return no longer matches the investment, though players who especially love her may do as they like. |
+
+| Item | Gain (YZ-月咒) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Wildness Ignited) | a clear gain in support: the team's total damage rises by about 5%, close to the gain from the limited 6-star Vanguard Camille | — |
+
 ## Level and skills
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -75,6 +91,11 @@ sources:
 |  | [春风满马](https://www.bilibili.com/video/BV11syBz1E55/) |
 | --- | --- |
 | Tip | Skill order: "Really Sweet Combi-Bonker!" > "Really Kwik Smash" > "Really Heavy Bash" > Wild Wacky-Whack. |
+
+|  | [YZ-月咒](https://www.bilibili.com/video/BV15hyzzhECY/) |
+| --- | --- |
+| Tip | Skill priority: combo skill = ultimate > battle skill > basic attack; the combo skill and ultimate restore more SP at every level up to Mastery 3, so raise those first. |
+| Reason | Kay's battle skill multiplier is very high, 600% at max level, but it is only about 30% of her own skill damage, and the Arts Bursts her combo skill triggers count a bit more; she deals only 5%–10% of the team's damage, so the skills that raise damage multipliers can wait. |
 
 ## Weapons and gear
 
@@ -116,6 +137,17 @@ sources:
 | Tip | If it is only for charge, the Beacon of Duty you already have will do. |
 | Tip | For gear, the new charge-oriented Frontiers set plus a charge seal is enough: Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Redeemer Seal, practically made to measure for Kay. |
 | Tip | Redeemer Seal comes first for convenience, since the seal sees much everyday use and it saves Artificing Catalysts; on stats alone Rift Trekker Silver Blade fits better, but the two make almost no difference to overall damage, so pick either. |
+
+| Item | Gain ([YZ-月咒](https://www.bilibili.com/video/BV15hyzzhECY/)) | Conditions |
+| --- | --- | --- |
+| Sweet Deal | about 105%–110% at max potential | team strength, relative: Sweet Deal at potential 0 counted as 100%; her signature weapon |
+| Raid Comet | about 90%–95% at potential 0 and at max potential alike | same baseline; the pass weapon |
+
+|  | YZ-月咒 |
+| --- | --- |
+| Tip | The signature weapon Sweet Deal and the pass weapon Raid Comet differ very little; pick either. |
+| Tip | Gear: Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Rift Trekker Silver Blade; artifice Ultimate Gain Efficiency first, then Strength and Agility equally. |
+| Reason | No kit that boosts combo skill damage, because Kay's combo skill multiplier is very low; it deals its damage mainly through the forced Nature Burst. |
 
 ## Teams and rotations
 
@@ -307,6 +339,59 @@ sources:
 | Operator | Weapon (春风满马) | Gear set | Note |
 | --- | --- | --- | --- |
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | the same as in the Typhoeus main DPS team |
+
+|  | [YZ-月咒](https://www.bilibili.com/video/BV15hyzzhECY/) |
+| --- | --- |
+| Reason | Most of Typhoeus's damage is Nature Burst: her airborne arrows trigger Kay's combo skill, whose hit forces another Nature Burst, which in turn triggers Typhoeus's talent for Sign points. |
+| Reason | In multi-wave fights Typhoeus used to waste arrows and fall behind on Signs when switching targets, and her team leaned on Arcane; with Kay these problems ease to some degree. |
+| Reason | Kay is still useful without Typhoeus: her combo skill has a very short cooldown and a loose trigger, so she is a steady SP-restoring Vanguard in other Arts teams too; her talent also raises the team's Arts DMG, and her weapon and gear add some damage buffs. |
+| Reason | Si fits poorly in a Yvonne Nature team: her combo skill triggers only by consuming Cryo or Heat Infliction, while a Yvonne Nature team mostly consumes Nature Infliction, so her combo skill does not fire; with Si, Yvonne should keep to the Cryo-consuming route. |
+| Reason | Kay also works in Rossi teams: in both of these teams her slot used to be Camille's, so she can stand in when you lack Camille. |
+
+### Typhoeus team
+
+|  | YZ-月咒 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) or [Fluorite](/operators/fluorite/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) or [Xaihi](/operators/xaihi/) or [Ardelia](/operators/ardelia/) or [Perlica](/operators/perlica/) |
+| Note | first choice: Typhoeus, Kay, Arcane and Liino or Gilberta; Arcane may be in the Intellect or the Will form |
+| Tip | When Kay replaces Perlica in a Typhoeus team, her Combustion has to trigger Liino's or Gilberta's combo skill: each round, throw three weapons with three of her combo skills, then recall them with her battle skill, filling three stacks of Hot Edgy Naives and applying Combustion. |
+| Reason | This is also why a Typhoeus team suits Kay best: it easily triggers her combo skill three times and fills the buff. |
+| Reason | Kay greatly widens Typhoeus's margin for error after her arrows: her very short combo skill forces a Nature Burst every time to top up Typhoeus's Sign points, and her battle skill and ultimate both apply Nature Infliction, lowering the reliance on Arcane. |
+
+### Yvonne team (with Arcane)
+
+|  | YZ-月咒 |
+| --- | --- |
+| Members | [Yvonne](/operators/yvonne/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) + [Xaihi](/operators/xaihi/) or [Gilberta](/operators/gilberta/) |
+| Reason | Kay with Yvonne opens Yvonne's Nature route: Kay's battle skill and ultimate both apply Nature Infliction, and stacking Nature Infliction triggers her combo skill, giving the team a little support and extra SP. |
+
+### Yvonne team (without Arcane)
+
+|  | YZ-月咒 |
+| --- | --- |
+| Members | [Yvonne](/operators/yvonne/) + [Kay](/operators/kay/) + [Perlica](/operators/perlica/) or [Purrchena](/operators/purrchena/) or [Fluorite](/operators/fluorite/) + [Gilberta](/operators/gilberta/) |
+| Tip | Without Arcane, pair Kay with a teammate who adds more Nature Infliction, or use Perlica with Gilberta, letting Perlica trigger Gilberta's combo skill. |
+
+### Intellect Arcane + Si team
+
+|  | YZ-月咒 |
+| --- | --- |
+| Members | [Si](/operators/si/) + [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) + [Kay](/operators/kay/) |
+| Note | Arcane in the Intellect form |
+| Reason | Without Liino, Kay can take the slot, giving the team a little support and extra SP. |
+
+### Rossi team (Perlica, Gilberta)
+
+|  | YZ-月咒 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Kay](/operators/kay/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) |
+
+### Rossi team (Striker)
+
+|  | YZ-月咒 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Kay](/operators/kay/) + [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | the third slot is a Striker: Endministrator (female) or Mi Fu |
 
 ## Playing tips
 

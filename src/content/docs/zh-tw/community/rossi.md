@@ -6,10 +6,12 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "1.7 版，國服；愛畫畫的暮雨的 1 份攻略（Bilibili，2026-11-23 發布，2026-12-09 讀取）"
-lastVerified: 2026-12-09
+appliesTo: "1.7 版，國服；讓你愛上學習、愛畫畫的暮雨的 2 份攻略（Bilibili，2026-11-23 至 2026-12-12 發布，2026-12-09、2026-12-14 讀取）"
+lastVerified: 2026-12-14
 caveat: "每項數字都是創作者在該列條件下、於其所玩版本與伺服器的估算。"
 sources:
+  - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学（Bilibili，讓你愛上學習，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1uiyAzHE1Z/
   - title: "【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？（Bilibili，愛畫畫的暮雨，2026-11-23）"
     url: https://www.bilibili.com/video/BV1BJyDzqEmz/
 ---
@@ -27,11 +29,29 @@ sources:
 
 ## 武器與裝備
 
+|  | [讓你愛上學習](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| 技巧 | 洛西的武器和裝備沒有變化：狼之緋或光榮記憶；M. I.警用護甲·I、M. I.警用手套·I、M. I.警用瞄具·I湊成暴擊套，第四件從主能力（生物輔助護板）和終結技傷害加成（50式應龍雷達·I）中選。 |
+
 |  | [愛畫畫的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
 | 技巧 | 洛西其實不算依賴狼之緋，通行證武器光榮記憶也不弱；只是狼之緋實在太強，泛用性也很廣，所以推薦所有沒有專武的洛西玩家抽，武庫配額充裕的玩家也比較推薦抽一把。 |
 
 ## 配隊與出招順序
+
+|  | [讓你愛上學習](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| 理由 | 洛西實裝後解鎖了新用法：用法術異常觸發潔爾佩塔的連攜技，由它啟動物理端。 |
+| 理由 | 洛西最大的意義是開創了物法混接隊，也讓潔爾佩塔和物理隊第一次互相受益。 |
+| 理由 | 以前物理隊的破防在內部消耗，和法術隊之間隔著資源不通的鴻溝；洛西、明河加上潔爾佩塔的附著與破防轉換能力打破了這道壁，物理隊和法術隊只要掛上這種轉接件就能接起來。 |
+| 技巧 | 洛西的基本配隊邏輯沒有變化，人選上新增了智識形態的訣、明河、祀和小刻。 |
+
+### 洛西與潔爾佩塔加橋接位
+
+|  | 讓你愛上學習 |
+| --- | --- |
+| 成員 | [洛西](/zh-tw/operators/rossi/) + [潔爾佩塔](/zh-tw/operators/gilberta/) + [佩麗卡](/zh-tw/operators/perlica/)或[艾爾黛拉](/zh-tw/operators/ardelia/)或[明河](/zh-tw/operators/argent-flow/) |
+| 理由 | 洛西和潔爾佩塔雖然是雙向受益的好隊友，但兩人之間仍需要一個產出法術異常的方法作為橋接。 |
 
 |  | [愛畫畫的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
@@ -83,6 +103,10 @@ sources:
 | 成員 | [明河](/zh-tw/operators/argent-flow/) + [洛西](/zh-tw/operators/rossi/) + [弭弗](/zh-tw/operators/mi-fu/) + [陳千語](/zh-tw/operators/chen-qianyu/) |
 
 ## 操作技巧
+
+|  | [讓你愛上學習](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| 技巧 | 在物法混接隊中，洛西靠暴擊和吃增益擔任一招秒人的斬殺手：終結技能量足夠、又湊出破防與任意法術附著同時存在的環境時，她就能用一個終結技把目標秒掉；沒秒掉就很尷尬了。 |
 
 |  | [愛畫畫的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |

@@ -6,10 +6,12 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛西攻略"
-appliesTo: "1.7 版，国服；爱画画的暮雨的 1 份攻略（Bilibili，2026-11-23 发布，2026-12-09 读取）"
-lastVerified: 2026-12-09
+appliesTo: "1.7 版，国服；让你爱上学习、爱画画的暮雨的 2 份攻略（Bilibili，2026-11-23 至 2026-12-12 发布，2026-12-09、2026-12-14 读取）"
+lastVerified: 2026-12-14
 caveat: "每项数字都是创作者在该列条件下、于其所玩版本与服务器的估算。"
 sources:
+  - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学（Bilibili，让你爱上学习，2026-12-12）"
+    url: https://www.bilibili.com/video/BV1uiyAzHE1Z/
   - title: "【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？（Bilibili，爱画画的暮雨，2026-11-23）"
     url: https://www.bilibili.com/video/BV1BJyDzqEmz/
 ---
@@ -27,11 +29,29 @@ sources:
 
 ## 武器与装备
 
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| 技巧 | 洛茜的武器和装备没有变化：狼之绯或光荣记忆；M.I.警用护甲·壹型、M.I.警用手套·壹型、M.I.警用瞄具·壹型凑成暴击套，第四件从主能力（生物辅助护板）和终结技伤害加成（50式应龙雷达·壹型）中选。 |
+
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
 | 技巧 | 洛茜其实不算依赖狼之绯，通行证武器光荣记忆也不弱；只是狼之绯实在太强，泛用性也很广，所以推荐所有没有专武的洛茜玩家抽，武库配额充裕的玩家也比较推荐抽一把。 |
 
 ## 配队与出招顺序
+
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| 理由 | 洛茜实装后解锁了新用法：用法术异常触发洁尔佩塔的连携技，由它启动物理端。 |
+| 理由 | 洛茜最大的意义是开创了物法混接队，也让洁尔佩塔和物理队第一次互相受益。 |
+| 理由 | 以前物理队的破防在内部消耗，和法术队之间隔着资源不通的鸿沟；洛茜、明河加上洁尔佩塔的附着与破防转换能力打破了这道壁，物理队和法术队只要挂上这种转接件就能接起来。 |
+| 技巧 | 洛茜的基本配队逻辑没有变化，人选上新增了智识形态的诀、明河、祀和小刻。 |
+
+### 洛茜与洁尔佩塔加桥接位
+
+|  | 让你爱上学习 |
+| --- | --- |
+| 成员 | [洛茜](/zh-cn/operators/rossi/) + [洁尔佩塔](/zh-cn/operators/gilberta/) + [佩丽卡](/zh-cn/operators/perlica/)或[艾尔黛拉](/zh-cn/operators/ardelia/)或[明河](/zh-cn/operators/argent-flow/) |
+| 理由 | 洛茜和洁尔佩塔虽然是双向受益的好队友，但两人之间仍需要一个产出法术异常的方法作为桥接。 |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
@@ -83,6 +103,10 @@ sources:
 | 成员 | [明河](/zh-cn/operators/argent-flow/) + [洛茜](/zh-cn/operators/rossi/) + [弭弗](/zh-cn/operators/mi-fu/) + [陈千语](/zh-cn/operators/chen-qianyu/) |
 
 ## 操作技巧
+
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| 技巧 | 在物法混接队中，洛茜靠暴击和吃增益担任一招秒人的斩杀手：终结技能量足够、又凑出破防与任意法术附着同时存在的环境时，她就能用一个终结技把目标秒掉；没秒掉就很尴尬了。 |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |

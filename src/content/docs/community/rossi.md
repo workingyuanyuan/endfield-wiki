@@ -6,10 +6,12 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "Version 1.7, CN server; 1 guide by 爱画画的暮雨 (Bilibili, published 2026-11-23; read 2026-12-09)"
-lastVerified: 2026-12-09
+appliesTo: "Version 1.7, CN server; 2 guides by 让你爱上学习, 爱画画的暮雨 (Bilibili, published 2026-11-23 to 2026-12-12; read 2026-12-09, 2026-12-14)"
+lastVerified: 2026-12-14
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-12-12)"
+    url: https://www.bilibili.com/video/BV1uiyAzHE1Z/
   - title: "【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-11-23)"
     url: https://www.bilibili.com/video/BV1BJyDzqEmz/
 ---
@@ -27,11 +29,29 @@ sources:
 
 ## Weapons and gear
 
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| Tip | Rossi's weapons and gear are unchanged: Lupine Scarlet or Glorious Memory; MI Security Armor T1, MI Security Gloves T1 and MI Security Scope T1 make the crit set, and the fourth piece is chosen for main attribute (LYNX Slab) or Ultimate DMG Bonus (Type 50 Yinglung Radar T1). |
+
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
 | Tip | Rossi does not really depend on Lupine Scarlet, and the pass weapon Glorious Memory is not weak; but Lupine Scarlet is simply too strong and very versatile, so every Rossi player without it should pull it, and it is also recommended for players with plenty of arsenal quota. |
 
 ## Teams and rotations
+
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| Reason | Rossi's arrival unlocked a new use: an Arts status effect readies Gilberta's combo skill, which starts the physical side. |
+| Reason | Rossi's greatest significance is that she started physical–Arts mixed teams, and made Gilberta and physical teams benefit each other for the first time. |
+| Reason | Physical teams used to consume their Vulnerability among themselves, cut off from Arts teams' resources; the Infliction–Vulnerability conversion of Rossi, Argent Flow and Gilberta breaks that wall, and with such an adapter a physical team and an Arts team link up. |
+| Tip | Rossi's basic team logic is unchanged; new candidates are Arcane in the Intellect form, Argent Flow, Si and Kay. |
+
+### Rossi and Gilberta with a bridge
+
+|  | 让你爱上学习 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Gilberta](/operators/gilberta/) + [Perlica](/operators/perlica/) or [Ardelia](/operators/ardelia/) or [Argent Flow](/operators/argent-flow/) |
+| Reason | Rossi and Gilberta are good teammates who benefit each other, but they still need a way to produce Arts status effects as a bridge between them. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
@@ -83,6 +103,10 @@ sources:
 | Members | [Argent Flow](/operators/argent-flow/) + [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) |
 
 ## Playing tips
+
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| Tip | In a physical-Arts link team, Rossi uses her crits and the buffs she takes to be an executioner who kills with one move: with enough ultimate energy and Vulnerability plus any Arts Infliction present at once, one ultimate can delete the target; if it does not, that is awkward. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
