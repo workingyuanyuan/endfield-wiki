@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Arknights: Endfield player guides: advice on 33 operators and 3 topics from 55 guides on Bilibili and NGA."
+description: "Arknights: Endfield player guides: advice on 33 operators and 3 topics from 57 guides on Bilibili and NGA."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, CN server; 55 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组, bluemushoom, 流曳, 爱画画的暮雨, 春风满马, YZ-月咒, 大毛猴猴, Butterfly_Core (Bilibili and NGA, published 2026-01-20 to 2026-12-12; read 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, CN server; 57 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组, YZ-月咒, bluemushoom, 流曳, 爱画画的暮雨, 春风满马, 大毛猴猴, Butterfly_Core, 再见261 (Bilibili and NGA, published 2026-01-20 to 2026-12-13; read 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15)"
+lastVerified: 2026-12-15
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-07-16)"
@@ -30,6 +30,8 @@ sources:
     url: https://www.youtube.com/watch?v=-2QWpxQ38ps
   - title: "【终末地】明河 拒绝背轴攻略！养成作业+省心操作讲解 已更新：明河核爆队 物理猛击队 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-07)"
     url: https://www.bilibili.com/video/BV1tm4E6TEM6/
+  - title: "【小马核爆队】明河x意诀x洁尔佩塔x梨诺| 2级腐蚀核爆轴&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-30)"
+    url: https://www.bilibili.com/video/BV1zV1XzVEun/
   - title: "卡缪：三相之力，火队必练，干员实战讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-06-26)"
     url: https://www.bilibili.com/video/BV1dD756jESM/
   - title: "卡繆：三相之力，火隊必練，幹員實戰講解，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-06-27)"
@@ -80,6 +82,8 @@ sources:
     url: https://www.bilibili.com/video/BV1BJyDzqEmz/
   - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1uiyAzHE1Z/
+  - title: "【终末地】洛茜复刻，附着转换，极致爆发的红色大运，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-12-13)"
+    url: https://www.bilibili.com/video/BV1egC1zLEXd/
   - title: "祀：冰火第四人，锦上添花还是画龙点睛？干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-10-15)"
     url: https://www.bilibili.com/video/BV1rCpS6iESY/
   - title: "祀：冰火第四人，錦上添花還是畫龍點睛？幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-10-16)"
@@ -116,8 +120,8 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-06-26)"
     url: https://bbs.nga.cn/read.php?tid=46216467
-  - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-07-16)"
-    url: https://bbs.nga.cn/read.php?tid=46216467
+  - title: "【终末地出装2.0】赛希篇：还有高手，还有新玩法！ (Bilibili, 再见261, 2026-12-05)"
+    url: https://www.bilibili.com/video/BV1iLkaz6EkC/
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-07-16)"
     url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-11-05)"
@@ -202,6 +206,7 @@ sources:
 | 让你爱上学习 | [明河：物理猛击？殷雷核爆！干员实战攻略，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV14Mxd6vE1B/) ([YouTube](https://www.youtube.com/watch?v=m3jRclC6QcA)) | 2026-11-05 | CN server | Version 1.6 | [Argent Flow](/operators/argent-flow/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】明河首日攻略 电队大C&物理队大拐 队伍解析+养成推荐](https://www.bilibili.com/video/BV1HWxZ6AEqd/) ([YouTube](https://www.youtube.com/watch?v=-2QWpxQ38ps)) | 2026-11-05 | CN server | Version 1.6 | [Argent Flow](/operators/argent-flow/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】明河 拒绝背轴攻略！养成作业+省心操作讲解 已更新：明河核爆队 物理猛击队](https://www.bilibili.com/video/BV1tm4E6TEM6/) | 2026-11-07 | CN server | Version 1.6 | [Argent Flow](/operators/argent-flow/) |
+| YZ-月咒 | [【小马核爆队】明河x意诀x洁尔佩塔x梨诺／ 2级腐蚀核爆轴&装备养成推荐](https://www.bilibili.com/video/BV1zV1XzVEun/) | 2026-11-30 | CN server | Version 1.6 | [Argent Flow](/operators/argent-flow/) |
 | 让你爱上学习 | [卡缪：三相之力，火队必练，干员实战讲解，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV1dD756jESM/) ([YouTube](https://www.youtube.com/watch?v=gSJ1AVlGItY)) | 2026-06-26 | CN server | Version 1.3 | [Camille](/operators/camille/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】卡缪攻略 T0连击拐 最佳配队推荐+细节养成作业 莱万汀火队/物理混伤队](https://www.bilibili.com/video/BV161TT6gEnc/) | 2026-06-28 | CN server | Version 1.3 | [Camille](/operators/camille/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | CN server | Version 1.4 | [Ember](/operators/ember/) |
@@ -223,6 +228,7 @@ sources:
 | Butterfly_Core | [骏卫超级加强](https://www.bilibili.com/video/BV1QJykzvEq2/) | 2026-11-25 | CN server | Version 1.7 | [Pogranichnik](/operators/pogranichnik/) |
 | 爱画画的暮雨 | [【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？](https://www.bilibili.com/video/BV1BJyDzqEmz/) | 2026-11-23 | CN server | Version 1.7 | [Rossi](/operators/rossi/) |
 | 让你爱上学习 | [洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学](https://www.bilibili.com/video/BV1uiyAzHE1Z/) | 2026-12-12 | CN server | Version 1.7 | [Rossi](/operators/rossi/) |
+| 爱画画的暮雨 | [【终末地】洛茜复刻，附着转换，极致爆发的红色大运，是否值得抽取？](https://www.bilibili.com/video/BV1egC1zLEXd/) | 2026-12-13 | CN server | Version 1.7 | [Rossi](/operators/rossi/) |
 | 让你爱上学习 | [祀：冰火第四人，锦上添花还是画龙点睛？干员实战攻略，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV1rCpS6iESY/) ([YouTube](https://www.youtube.com/watch?v=FiamLbX05_s)) | 2026-10-15 | CN server | Version 1.6 | [Si](/operators/si/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】祀首日攻略 冰队火队两开花 队伍解析+养成推荐](https://www.bilibili.com/video/BV1ZRJk6PEq8/) ([YouTube](https://www.youtube.com/watch?v=tAKsr2XmygM)) | 2026-10-15 | CN server | Version 1.6 | [Si](/operators/si/) |
 | 让你爱上学习 | [汤汤复刻：先攻冰法，多队通用！复刻干员新装备配队与进阶教学](https://www.bilibili.com/video/BV14Jsd6PEop/) | 2026-10-29 | CN server | Version 1.6 | [Tangtang](/operators/tangtang/) |
@@ -238,7 +244,7 @@ sources:
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-09-02 | CN server | Version 1.5 | [Perlica](/operators/perlica/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | CN server | Version 1.4 | [Snowshine](/operators/snowshine/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-06-26 | CN server | Version 1.3 | [Wulfgard](/operators/wulfgard/) |
-| bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | CN server | Version 1.4 | [Xaihi](/operators/xaihi/) |
+| 再见261 | [【终末地出装2.0】赛希篇：还有高手，还有新玩法！](https://www.bilibili.com/video/BV1iLkaz6EkC/) | 2026-12-05 | CN server | Version 1.7 | [Xaihi](/operators/xaihi/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | CN server | Version 1.4 | [Akekuri](/operators/akekuri/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-11-05 | CN server | Version 1.6 | [Antal](/operators/antal/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-03-14 | CN server | Version 1.1 | [Estella](/operators/estella/) |

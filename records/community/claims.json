@@ -53026,6 +53026,1658 @@
     "ja": "限定★6のいない編成で、とても楽に戦え、実際の操作に難しさはまったくない。",
     "ko": "한정 6성이 없는 파티로, 아주 편하게 싸울 수 있고 실제 조작에 어려움이 전혀 없다."
    }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "tip",
+   "topic": "team:法术核爆队",
+   "at": 10,
+   "text": {
+    "zh-tw": "作者把這隊定位為打單體首領：對付成群敵人較弱，但認為單體傷害和爆發的爽快感足以彌補。",
+    "en": "The creator pitches this lineup at single bosses: it is weak against groups, but its single-target damage and satisfying burst are judged to make up for that.",
+    "ja": "投稿者はこの編成を単体ボス向けと位置づける。集団相手には弱いが、単体火力と爆発の爽快感で補えると見ている。",
+    "ko": "제작자는 이 편성을 단일 보스용으로 본다. 다수의 적에는 약하지만, 단일 대상 피해와 폭딜의 손맛으로 메울 수 있다고 본다."
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "team",
+   "at": 34,
+   "key": "法术核爆队",
+   "label": {
+    "zh-tw": "{op:明河}法術核爆隊",
+    "en": "{op:明河} Arts nuke team",
+    "ja": "{op:明河}アーツ核爆チーム",
+    "ko": "{op:明河} 아츠 핵폭 파티"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "梨诺"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:诀}為意志形態；以 2 級腐蝕加 10 層殷雷為核心的打法，流程分為兩輪充能軸和一輪爆發軸",
+    "en": "{op:诀} in the Will form; a play built on level-2 Corrosion and ten Sunderization stacks, in two charge rounds and one burst round",
+    "ja": "{op:诀}は意志形態。2段階の腐食と雷勢10段階を軸にした戦い方で、流れはチャージの回し2周とバーストの回し1周に分かれる",
+    "ko": "{op:诀}은 의지 형태. 2단계 부식과 우레 10스택을 축으로 한 운용이며, 충전 순서 두 바퀴와 폭딜 순서 한 바퀴로 나뉜다"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "tip",
+   "topic": "team:法术核爆队",
+   "at": 39,
+   "text": {
+    "zh-tw": "開打前把編隊順序排成{op:明河}、{op:诀}、{op:洁尔佩塔}、{op:梨诺}，在調整連攜技順序的設定裡開啟自訂優先級，把{op:洁尔佩塔}的連攜技放到第 4 位。",
+    "en": "Before the fight, order the squad {op:明河}, {op:诀}, {op:洁尔佩塔}, {op:梨诺}, then turn on custom priority in the combo skill order setting and put {op:洁尔佩塔}'s combo skill fourth.",
+    "ja": "戦闘前に編成順を{op:明河}・{op:诀}・{op:洁尔佩塔}・{op:梨诺}にし、連携技の順番調整で優先度のカスタムを有効にして、{op:洁尔佩塔}の連携技を4番目に置く。",
+    "ko": "전투 전에 편성 순서를 {op:明河}, {op:诀}, {op:洁尔佩塔}, {op:梨诺}로 하고, 연계 스킬 순서 조정에서 사용자 지정 우선순위를 켜 {op:洁尔佩塔}의 연계 스킬을 4번째에 둔다."
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "rotation",
+   "at": 46,
+   "team": "法术核爆队",
+   "variant": {
+    "zh-tw": "第一輪充能軸",
+    "en": "first charge round",
+    "ja": "チャージの回し1周目",
+    "ko": "충전 순서 첫 바퀴"
+   },
+   "steps": [
+    {
+     "who": "梨诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "the opener",
+      "ja": "開幕に撃つ",
+      "ko": "시작할 때 사용"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "觸發{op:明河}和{op:诀}的連攜技",
+      "en": "triggers {op:明河}'s and {op:诀}'s combo skills",
+      "ja": "{op:明河}と{op:诀}の連携技を発動させる",
+      "ko": "{op:明河}와 {op:诀}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技，觸發{op:梨诺}和{op:洁尔佩塔}的連攜技",
+      "en": "the enhanced battle skill, which triggers {op:梨诺}'s and {op:洁尔佩塔}'s combo skills",
+      "ja": "強化戦技で、{op:梨诺}と{op:洁尔佩塔}の連携技を発動させる",
+      "ko": "강화 배틀 스킬로, {op:梨诺}와 {op:洁尔佩塔}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "rotation",
+   "at": 72,
+   "team": "法术核爆队",
+   "variant": {
+    "zh-tw": "第二輪充能軸：給敵人掛上 2 級腐蝕",
+    "en": "second charge round: level-2 Corrosion on the enemy",
+    "ja": "チャージの回し2周目：敵に2段階の腐食を付ける",
+    "ko": "충전 순서 두 번째 바퀴: 적에게 2단계 부식을 건다"
+   },
+   "steps": [
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "觸發{op:明河}和{op:诀}的連攜技",
+      "en": "triggers {op:明河}'s and {op:诀}'s combo skills",
+      "ja": "{op:明河}と{op:诀}の連携技を発動させる",
+      "ko": "{op:明河}와 {op:诀}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "先把正在打的重擊收完，再從頭打一輪普攻接重擊；作者說這樣後面的腐蝕能撐滿整個爆發軸，失誤空間更大",
+      "en": "close out the current Final Strike, then start a new basic attack chain ending in a Final Strike; per the creator, the Corrosion that follows then lasts through the whole burst round with more room for mistakes",
+      "ja": "今の重攻撃を終えてから、通常攻撃を最初からやり直して重攻撃までつなぐ。投稿者はこれで後の腐食がバーストの回しの最後まで持ち、ミスの余地が広がると言う",
+      "ko": "진행 중인 강력한 일격을 마무리한 다음, 일반 공격을 처음부터 다시 이어 강력한 일격까지 친다. 제작자는 그래야 이후 부식이 폭딜 순서 끝까지 유지되고 실수할 여지가 커진다고 한다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "把 2 級電磁附著轉為腐蝕，之後會觸發{op:梨诺}和{op:洁尔佩塔}的連攜技",
+      "en": "turns the level-2 Electric Infliction into Corrosion, which then triggers {op:梨诺}'s and {op:洁尔佩塔}'s combo skills",
+      "ja": "2段階の電磁付着を腐食に変え、その後{op:梨诺}と{op:洁尔佩塔}の連携技が発動する",
+      "ko": "2단계 전기 부착을 부식으로 바꾸며, 이후 {op:梨诺}와 {op:洁尔佩塔}의 연계 스킬이 발동한다"
+     }
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "這裡只放{op:梨诺}的連攜技",
+      "en": "only {op:梨诺}'s combo skill here",
+      "ja": "ここでは{op:梨诺}の連携技だけを撃つ",
+      "ko": "여기서는 {op:梨诺}의 연계 스킬만 쓴다"
+     }
+    },
+    {
+     "who": "洁尔佩塔",
+     "note": {
+      "zh-tw": "她的連攜技直接放掉，不要用",
+      "en": "let her combo skill go unused",
+      "ja": "彼女の連携技は撃たずに見送る",
+      "ko": "그녀의 연계 스킬은 쓰지 않고 넘긴다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "等{op:明河}的連攜技冷卻好再開始，左下角小頭像的灰色進度條就是連攜技冷卻；作者說這是整套流程最難的地方",
+    "en": "start once {op:明河}'s combo skill is off cooldown (the grey bar on the small portraits at the lower left); the creator calls this the hardest part of the routine",
+    "ja": "{op:明河}の連携技のクールタイムが明けてから始める（左下の小さな顔アイコンの灰色のバーが連携技のクールタイム）。投稿者いわく流れ全体で最も難しいところ",
+    "ko": "{op:明河}의 연계 스킬 쿨타임이 끝나면 시작한다(왼쪽 아래 작은 초상화의 회색 막대가 연계 스킬 쿨타임). 제작자는 이것이 전체 흐름에서 가장 어려운 부분이라고 한다"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "rotation",
+   "at": 104,
+   "team": "法术核爆队",
+   "variant": {
+    "zh-tw": "爆發軸：最後四個終結技連開",
+    "en": "burst round: four ultimates in a row to finish",
+    "ja": "バーストの回し：最後に必殺技4連発",
+    "ko": "폭딜 순서: 마지막에 궁극기 4연속"
+   },
+   "steps": [
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技，觸發{op:梨诺}和{op:洁尔佩塔}的連攜技，接著也會觸發{op:明河}的連攜技",
+      "en": "the enhanced battle skill, which triggers {op:梨诺}'s and {op:洁尔佩塔}'s combo skills and then {op:明河}'s own",
+      "ja": "強化戦技で、{op:梨诺}と{op:洁尔佩塔}の連携技、続いて{op:明河}自身の連携技も発動させる",
+      "ko": "강화 배틀 스킬로, {op:梨诺}와 {op:洁尔佩塔}의 연계 스킬에 이어 {op:明河} 자신의 연계 스킬도 발동시킨다"
+     }
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "连携技"
+    },
+    {
+     "who": "明河",
+     "do": "连携技"
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技",
+      "en": "enhanced battle skill",
+      "ja": "強化戦技",
+      "ko": "강화 배틀 스킬"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技>连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "提供增幅",
+      "en": "for her amplification",
+      "ja": "増幅を与える",
+      "ko": "증폭을 준다"
+     }
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "掛附著和脆弱",
+      "en": "applies Infliction and Susceptibility",
+      "ja": "付着と脆弱を付ける",
+      "ko": "부착과 취약을 건다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "掛附著",
+      "en": "applies Infliction",
+      "ja": "付着を付ける",
+      "ko": "부착을 건다"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "引爆，打出巨額傷害",
+      "en": "detonates for huge damage",
+      "ja": "起爆して巨大なダメージを出す",
+      "ko": "폭발시켜 막대한 피해를 낸다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "目標還沒倒的話，再接一個吃滿增益的戰技",
+      "en": "if the target is still standing, follow with a battle skill that takes every buff",
+      "ja": "対象が倒れていなければ、バフを全部受けた戦技をもう一発つなぐ",
+      "ko": "대상이 쓰러지지 않았다면 버프를 모두 받은 배틀 스킬을 하나 더 잇는다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "等{op:明河}的連攜技冷卻轉好再開始",
+    "en": "start once {op:明河}'s combo skill is off cooldown",
+    "ja": "{op:明河}の連携技のクールタイムが明けてから始める",
+    "ko": "{op:明河}의 연계 스킬 쿨타임이 끝나면 시작한다"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "tip",
+   "topic": "team:法术核爆队",
+   "reply": 322028850945,
+   "text": {
+    "zh-tw": "爆發軸打完後，從第一輪充能軸重新開始循環。",
+    "en": "After the burst round, loop again from the first charge round.",
+    "ja": "バーストの回しが終わったら、チャージの回し1周目からまた繰り返す。",
+    "ko": "폭딜 순서가 끝나면 충전 순서 첫 바퀴부터 다시 반복한다."
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "build",
+   "at": 146,
+   "team": "法术核爆队",
+   "operator": "明河",
+   "weapons": [
+    "唤月",
+    "白夜新星",
+    "聚合工业"
+   ],
+   "gear": [
+    "脉冲式",
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "優先專武和{weapon:白夜新星}；{piece:脉冲式轻甲}、{piece:脉冲式轻护手}、{piece:脉冲式校准器}加{piece:生物辅助护板}，{gear:脉冲式}的配件要選加源石技藝強度的；精鍛除智識外全部鍛滿；技能優先級：連攜技＝戰技＝終結技＞普攻，作為主 C 盡量點滿",
+    "en": "the signature weapon and {weapon:白夜新星} come first; {piece:脉冲式轻甲}, {piece:脉冲式轻护手} and {piece:脉冲式校准器} plus {piece:生物辅助护板}, taking the {gear:脉冲式} kit with Arts Intensity; max every artifice stat except Intellect; skill priority: combo skill = battle skill = ultimate > basic attack, raised as far as possible since he is the main DPS",
+    "ja": "専用武器と{weapon:白夜新星}を優先。{piece:脉冲式轻甲}・{piece:脉冲式轻护手}・{piece:脉冲式校准器}に{piece:生物辅助护板}で、{gear:脉冲式}のアクセサリーはアーツ強度付きを選ぶ。精密加工は知性以外をすべて最大まで。スキル優先度は連携技＝戦技＝必殺技＞通常攻撃で、メインアタッカーなのでできるだけ上げ切る",
+    "ko": "전용 무기와 {weapon:白夜新星}를 우선. {piece:脉冲式轻甲}, {piece:脉冲式轻护手}, {piece:脉冲式校准器}에 {piece:生物辅助护板}이며, {gear:脉冲式} 부품은 오리지늄 아츠 강도가 붙은 것을 고른다. 정밀 단조는 지능을 빼고 모두 최대로. 스킬 우선순위는 연계 스킬 = 배틀 스킬 = 궁극기 > 일반 공격이며, 메인 딜러이므로 최대한 올린다"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "gain",
+   "at": 146,
+   "item": {
+    "weapon": "唤月"
+   },
+   "value": {
+    "zh-tw": "滿潛能時{op:明河}的 DPS 約為 0 潛能專武的 120%–125%",
+    "en": "at max potential, {op:明河}'s DPS is about 120%–125% of that with the signature weapon at potential 0",
+    "ja": "潜在最大で{op:明河}のDPSは潜在0の専用武器の約120%～125%",
+    "ko": "최대 잠재에서 {op:明河}의 DPS가 잠재 0 전용 무기의 약 120%~125%"
+   },
+   "cond": {
+    "zh-tw": "以 0 潛能的{weapon:唤月}為 100%；專屬武器",
+    "en": "relative: {weapon:唤月} at potential 0 counted as 100%; his signature weapon",
+    "ja": "潜在0の{weapon:唤月}を100%とする相対値。専用武器",
+    "ko": "잠재 0 {weapon:唤月}을 100%로 둔 상대값. 전용 무기"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "gain",
+   "at": 148,
+   "item": {
+    "weapon": "白夜新星"
+   },
+   "value": {
+    "zh-tw": "潛能 2 時約等於 0 潛能專武，潛能 3 時超過 0 潛能專武",
+    "en": "about equal to the signature weapon at potential 0 when at potential 2, and better than it at potential 3",
+    "ja": "潜在2で潜在0の専用武器とほぼ同等、潜在3でそれを上回る",
+    "ko": "잠재 2에서 잠재 0 전용 무기와 거의 같고, 잠재 3에서 그보다 높다"
+   },
+   "cond": {
+    "zh-tw": "同上基準；{op:明河}的武器",
+    "en": "same baseline; a weapon for {op:明河}",
+    "ja": "同じ基準。{op:明河}の武器",
+    "ko": "같은 기준. {op:明河}의 무기"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "gain",
+   "at": 146,
+   "item": {
+    "weapon": "聚合工业"
+   },
+   "value": {
+    "zh-tw": "潛能 0 時{op:明河}的 DPS 約為 0 潛能專武的 75%–80%，滿潛能時約 85%–90%",
+    "en": "{op:明河}'s DPS is about 75%–80% of that with the signature weapon at potential 0, and about 85%–90% at max potential",
+    "ja": "潜在0で{op:明河}のDPSは潜在0の専用武器の約75%～80%、潜在最大で約85%～90%",
+    "ko": "잠재 0에서 {op:明河}의 DPS가 잠재 0 전용 무기의 약 75%~80%, 최대 잠재에서 약 85%~90%"
+   },
+   "cond": {
+    "zh-tw": "同上基準；{op:明河}的武器",
+    "en": "same baseline; a weapon for {op:明河}",
+    "ja": "同じ基準。{op:明河}の武器",
+    "ko": "같은 기준. {op:明河}의 무기"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "reason",
+   "topic": "gear",
+   "reply": 321817812673,
+   "text": {
+    "zh-tw": "{op:明河}的配件帶{piece:脉冲式校准器}而不是其他{gear:脉冲式}配件，作者的理由是在法術隊裡傷害更高。",
+    "en": "{op:明河} carries {piece:脉冲式校准器} rather than another {gear:脉冲式} kit because, the creator says, it deals more damage in an Arts team.",
+    "ja": "{op:明河}のアクセサリーにほかの{gear:脉冲式}ではなく{piece:脉冲式校准器}を持たせるのは、投稿者いわくアーツチームではそのほうがダメージが高いからである。",
+    "ko": "{op:明河}의 부품으로 다른 {gear:脉冲式} 부품이 아닌 {piece:脉冲式校准器}를 쓰는 것은, 제작자 말로는 아츠 파티에서 피해가 더 높기 때문이다."
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "build",
+   "at": 158,
+   "team": "法术核爆队",
+   "operator": "诀",
+   "weapons": [
+    "四二式·肃阵",
+    "联结点",
+    "爆破单元"
+   ],
+   "gear": [
+    "动火用",
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "意志形態；{piece:长息轻护甲}加{piece:动火用手套}和兩個{piece:动火用电力匣}，詞條與精鍛優先堆源石技藝強度；沒有專武時可帶{weapon:爆破单元}，但這樣充能會不足，要多穿一件{gear:长息}的充能護手，或自行搭配；也可以穿三件{gear:动火用}加充能部件；技能優先級：連攜技（專精 3）＞終結技／戰技／普攻",
+    "en": "Will form; {piece:长息轻护甲} with {piece:动火用手套} and two {piece:动火用电力匣}, stats and artifice stacking Arts Intensity first; without the signature weapon {weapon:爆破单元} works, but charge then falls short, so add a {gear:长息} gauntlet with charge or mix your own; three {gear:动火用} pieces plus a charge piece is another option; skill priority: combo skill (Mastery 3) > ultimate / battle skill / basic attack",
+    "ja": "意志形態。{piece:长息轻护甲}に{piece:动火用手套}と{piece:动火用电力匣}2つで、サブステータスと精密加工はアーツ強度を優先。専用武器がなければ{weapon:爆破单元}でもよいが、チャージが足りなくなるので{gear:长息}のチャージ付き腕装備をもう一つ着けるか自分で組む。{gear:动火用}3点にチャージ部位を足す組み方もある。スキル優先度は連携技（特化3）＞必殺技／戦技／通常攻撃",
+    "ko": "의지 형태. {piece:长息轻护甲}에 {piece:动火用手套}와 {piece:动火用电力匣} 두 개이며, 옵션과 정밀 단조는 오리지늄 아츠 강도를 우선. 전용 무기가 없으면 {weapon:爆破单元}도 되지만 충전이 부족해지므로 충전이 붙은 {gear:长息} 보호 장갑을 하나 더 끼거나 직접 맞춘다. {gear:动火用} 3부위에 충전 부위를 더하는 방법도 있다. 스킬 우선순위는 연계 스킬(마스터리 3) > 궁극기 / 배틀 스킬 / 일반 공격"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "gain",
+   "at": 158,
+   "item": {
+    "weapon": "四二式·肃阵"
+   },
+   "value": {
+    "zh-tw": "滿潛能時約為 0 潛能的 115%",
+    "en": "about 115% of potential 0 at max potential",
+    "ja": "潜在最大で潜在0の約115%",
+    "ko": "최대 잠재에서 잠재 0의 약 115%"
+   },
+   "cond": {
+    "zh-tw": "以 0 潛能的{weapon:四二式·肃阵}為 100%；意志形態{op:诀}的專屬武器",
+    "en": "relative: {weapon:四二式·肃阵} at potential 0 counted as 100%; the signature weapon of {op:诀}, here in the Will form",
+    "ja": "潜在0の{weapon:四二式·肃阵}を100%とする相対値。意志形態の{op:诀}の専用武器",
+    "ko": "잠재 0 {weapon:四二式·肃阵}을 100%로 둔 상대값. 의지 형태 {op:诀}의 전용 무기"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "gain",
+   "at": 158,
+   "item": {
+    "weapon": "联结点"
+   },
+   "value": {
+    "zh-tw": "潛能 0 時約為 0 潛能專武的 85%，滿潛能時約 90%",
+    "en": "about 85% of the signature weapon at potential 0, and about 90% at max potential",
+    "ja": "潜在0で潜在0の専用武器の約85%、潜在最大で約90%",
+    "ko": "잠재 0에서 잠재 0 전용 무기의 약 85%, 최대 잠재에서 약 90%"
+   },
+   "cond": {
+    "zh-tw": "同上基準；{op:诀}的武器",
+    "en": "same baseline; a weapon for {op:诀}",
+    "ja": "同じ基準。{op:诀}の武器",
+    "ko": "같은 기준. {op:诀}의 무기"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "build",
+   "at": 175,
+   "team": "法术核爆队",
+   "operator": "洁尔佩塔",
+   "weapons": [
+    "使命必达",
+    "悼亡诗"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "這隊不穿{gear:点剑}，直接穿{gear:长息}四件套：{piece:长息轻护甲}、{piece:长息裹手}、兩個{piece:长息辅助臂}；精鍛隨意；技能只要終結技專精 1，其他不重要",
+    "en": "no {gear:点剑} in this team: the full {gear:长息} set of {piece:长息轻护甲}, {piece:长息裹手} and two {piece:长息辅助臂}; artifice as you like; only the ultimate needs Mastery 1, the rest does not matter",
+    "ja": "このチームでは{gear:点剑}を着けず、{gear:长息}の4点セット：{piece:长息轻护甲}・{piece:长息裹手}・{piece:长息辅助臂}2つ。精密加工は自由。スキルは必殺技を特化1にすれば十分で、ほかは重要ではない",
+    "ko": "이 파티에서는 {gear:点剑}을 입지 않고 {gear:长息} 4세트: {piece:长息轻护甲}, {piece:长息裹手}, {piece:长息辅助臂} 두 개. 정밀 단조는 자유. 스킬은 궁극기 마스터리 1이면 충분하고 나머지는 중요하지 않다"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "gain",
+   "at": 180,
+   "item": {
+    "weapon": "悼亡诗"
+   },
+   "value": {
+    "zh-tw": "滿潛能時強於 0 潛能專武",
+    "en": "better than the signature weapon at potential 0 when at max potential",
+    "ja": "潜在最大で潜在0の専用武器を上回る",
+    "ko": "최대 잠재에서 잠재 0 전용 무기보다 낫다"
+   },
+   "cond": {
+    "zh-tw": "{op:洁尔佩塔}的武器，與她的專屬武器{weapon:使命必达}相比",
+    "en": "a weapon for {op:洁尔佩塔}, against her signature weapon {weapon:使命必达}",
+    "ja": "{op:洁尔佩塔}の武器で、彼女の専用武器{weapon:使命必达}との比較",
+    "ko": "{op:洁尔佩塔}의 무기이며, 그녀의 전용 무기 {weapon:使命必达}와 비교"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "build",
+   "at": 184,
+   "team": "法术核爆队",
+   "operator": "梨诺",
+   "weapons": [
+    "曜夜的首演",
+    "黄金时代"
+   ],
+   "gear": [
+    "生物辅助",
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "因為{op:洁尔佩塔}已帶{gear:长息}，{op:梨诺}選{gear:生物辅助}提高生存：{piece:生物辅助胸甲·壹型}、{piece:生物辅助手甲·壹型}、{piece:生物辅助护板}加{piece:长息加固板·壹型}；精鍛：充能效率＝意志＝主能力＞敏捷；技能優先級：戰技＝終結技＞連攜技＞普攻",
+    "en": "since {op:洁尔佩塔} already wears {gear:长息}, {op:梨诺} takes {gear:生物辅助} for survivability: {piece:生物辅助胸甲·壹型}, {piece:生物辅助手甲·壹型} and {piece:生物辅助护板} plus {piece:长息加固板·壹型}; artifice: Ultimate Gain Efficiency = Will = main attribute > Agility; skill priority: battle skill = ultimate > combo skill > basic attack",
+    "ja": "{op:洁尔佩塔}がすでに{gear:长息}を着けているので、{op:梨诺}は生存力のために{gear:生物辅助}を選ぶ：{piece:生物辅助胸甲·壹型}・{piece:生物辅助手甲·壹型}・{piece:生物辅助护板}に{piece:长息加固板·壹型}。精密加工は必殺チャージ効率＝意志＝メイン能力＞敏捷。スキル優先度は戦技＝必殺技＞連携技＞通常攻撃",
+    "ko": "{op:洁尔佩塔}가 이미 {gear:长息}를 입었으므로 {op:梨诺}는 생존력을 위해 {gear:生物辅助}를 고른다: {piece:生物辅助胸甲·壹型}, {piece:生物辅助手甲·壹型}, {piece:生物辅助护板}에 {piece:长息加固板·壹型}. 정밀 단조는 궁극기 충전 효율 = 의지 = 주요 능력치 > 민첩. 스킬 우선순위는 배틀 스킬 = 궁극기 > 연계 스킬 > 일반 공격"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "gain",
+   "at": 184,
+   "item": {
+    "weapon": "曜夜的首演"
+   },
+   "value": {
+    "zh-tw": "滿潛能時隊伍強度約為 0 潛能專武的 110%",
+    "en": "at max potential, team strength is about 110% of that with the signature weapon at potential 0",
+    "ja": "潜在最大でチームの強さは潜在0の専用武器の約110%",
+    "ko": "최대 잠재에서 파티 강도가 잠재 0 전용 무기의 약 110%"
+   },
+   "cond": {
+    "zh-tw": "以 0 潛能的{weapon:曜夜的首演}為 100%；{op:梨诺}的專屬武器",
+    "en": "relative: {weapon:曜夜的首演} at potential 0 counted as 100%; {op:梨诺}'s signature weapon",
+    "ja": "潜在0の{weapon:曜夜的首演}を100%とする相対値。{op:梨诺}の専用武器",
+    "ko": "잠재 0 {weapon:曜夜的首演}을 100%로 둔 상대값. {op:梨诺}의 전용 무기"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "gain",
+   "at": 184,
+   "item": {
+    "weapon": "黄金时代"
+   },
+   "value": {
+    "zh-tw": "潛能 0 時隊伍強度約為 0 潛能專武的 84%，滿潛能時約 85%",
+    "en": "team strength is about 84% of that with the signature weapon at potential 0, and about 85% at max potential",
+    "ja": "潜在0でチームの強さは潜在0の専用武器の約84%、潜在最大で約85%",
+    "ko": "잠재 0에서 파티 강도가 잠재 0 전용 무기의 약 84%, 최대 잠재에서 약 85%"
+   },
+   "cond": {
+    "zh-tw": "同上基準；{op:梨诺}的武器",
+    "en": "same baseline; a weapon for {op:梨诺}",
+    "ja": "同じ基準。{op:梨诺}の武器",
+    "ko": "같은 기준. {op:梨诺}의 무기"
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "tip",
+   "topic": "team:法术核爆队",
+   "at": 190,
+   "text": {
+    "zh-tw": "終結技總是差一點才能開時，作者指出可能是潛能 1 的{op:梨诺}會返還技力、反而讓充能不夠；解法是在充能軸中把她的戰技開關一次。",
+    "en": "When the ultimate keeps falling just short, the creator points to a potential-1 {op:梨诺}'s SP refund as a possible cause of the missing charge; the remedy is to switch her battle skill on and off once during a charge round.",
+    "ja": "必殺技があと少しで撃てない状態が続くとき、投稿者は潜在1の{op:梨诺}のSP返還が原因でチャージが足りなくなる可能性を挙げる。対処はチャージの回しの中で彼女の戦技を一度オン・オフすること。",
+    "ko": "궁극기가 늘 조금 모자라 못 쓸 때, 제작자는 잠재 1 {op:梨诺}의 스킬 게이지 반환이 충전 부족의 원인일 수 있다고 짚는다. 해법은 충전 순서 중에 그녀의 배틀 스킬을 한 번 켰다 끄는 것이다."
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "tip",
+   "topic": "team:法术核爆队",
+   "reply": 321817824481,
+   "text": {
+    "zh-tw": "裝備相同卻在開終結技時充能不滿，和武器無關：潛能 1 的{op:梨诺}要在充能軸開關一次戰技；潛能 0 的話，應該是少放了技能。",
+    "en": "If charge is short at the ultimate despite identical gear, the weapon is not the cause: with a potential-1 {op:梨诺}, toggle her battle skill once in a charge round; at potential 0, a skill was probably missed.",
+    "ja": "装備が同じなのに必殺技を撃つときにチャージが足りないのは武器のせいではない。潜在1の{op:梨诺}ならチャージの回しで戦技を一度オンオフする。潜在0ならスキルの撃ち漏れだろう。",
+    "ko": "장비가 같은데도 궁극기를 쓸 때 충전이 모자란 것은 무기 탓이 아니다. 잠재 1 {op:梨诺}라면 충전 순서에서 배틀 스킬을 한 번 켰다 끄고, 잠재 0이라면 스킬을 덜 쓴 것일 가능성이 높다."
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "tip",
+   "topic": "team:法术核爆队",
+   "reply": 321906132337,
+   "text": {
+    "zh-tw": "終結技總是差一點充能時，另一個可能是戰技被連攜技打斷，沒給到充能。",
+    "en": "When the ultimate keeps falling just short of charge, another possible cause is a battle skill interrupted by a combo skill, which then gives no charge.",
+    "ja": "必殺技のチャージがいつもわずかに足りない場合、戦技が連携技に中断されてチャージが入らなかった可能性もある。",
+    "ko": "궁극기 충전이 늘 조금 모자랄 때는, 배틀 스킬이 연계 스킬에 끊겨 충전이 들어가지 않았을 가능성도 있다."
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "tip",
+   "topic": "team:法术核爆队",
+   "reply": 321877382737,
+   "text": {
+    "zh-tw": "這套軸和{op:诀}帶{gear:长息}的 12 層殷雷軸都可以用，依敵人的血量和失衡來選。",
+    "en": "Both this rotation and the twelve-stack Sunderization rotation with {op:诀} in {gear:长息} work; choose by the enemy's HP and Stagger.",
+    "ja": "この回しも、{gear:长息}の{op:诀}による雷勢12段階の回しもどちらも使える。敵の体力とブレイクで選ぶ。",
+    "ko": "이 순서와 {gear:长息}를 입은 {op:诀}의 우레 12스택 순서 모두 쓸 수 있으며, 적의 체력과 불균형에 따라 고른다."
+   }
+  },
+  {
+   "source": "yuezhou-argent-flow",
+   "kind": "reason",
+   "topic": "team:法术核爆队",
+   "reply": 321839607377,
+   "text": {
+    "zh-tw": "被問到這套軸為何比 12 層殷雷軸傷害還高時，作者的回答是它能對齊失衡，還有腐蝕。",
+    "en": "Asked why this rotation outdamages the twelve-stack Sunderization rotation, the creator answers that it can be lined up with Stagger and it has Corrosion.",
+    "ja": "この回しがなぜ雷勢12段階の回しよりダメージが高いのかと問われ、投稿者はブレイクに合わせられること、そして腐食があることを挙げる。",
+    "ko": "이 순서가 왜 우레 12스택 순서보다 피해가 높으냐는 질문에, 제작자는 불균형에 맞출 수 있고 부식도 있기 때문이라고 답한다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "build",
+   "at": 17,
+   "text": {
+    "zh-tw": "技能加點：{skill:赛希:ultimate}點滿；{skill:赛希:battle}升到 9 級就夠，材料充裕的話可以升到專精 3；另外兩個技能不用升級。",
+    "en": "Skills: max {skill:赛希:ultimate}; {skill:赛希:battle} at level 9 is enough, or Mastery 3 if you have materials to spare; the other two skills need no upgrades.",
+    "ja": "スキルは{skill:赛希:ultimate}を最大まで上げる。{skill:赛希:battle}はレベル9で十分で、素材に余裕があれば特化3まで。残り2つのスキルは上げなくてよい。",
+    "ko": "스킬은 {skill:赛希:ultimate}를 최대로 올린다. {skill:赛希:battle}는 9레벨이면 충분하고, 재료가 넉넉하면 마스터리 3까지 올린다. 나머지 두 스킬은 올리지 않아도 된다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "reason",
+   "topic": "build",
+   "at": 29,
+   "text": {
+    "zh-tw": "{op:赛希}的輔助價值主要在終結技的增幅，而增幅隨智識提高：照作者的例子，1000 智識時約 54%，滿潛再乘 1.1，接近 60%。",
+    "en": "{op:赛希}'s support value lies mainly in her ultimate's amplification, which rises with Intellect: in the creator's example, about 54% at 1000 Intellect, and close to 60% with the ×1.1 of full potential.",
+    "ja": "{op:赛希}のサポート価値は主に必殺技の増幅にあり、増幅は知性に応じて上がる。投稿者の例では知性1000で約54%、潜在最大の1.1倍を掛けると60%近くになる。",
+    "ko": "{op:赛希}의 서포트 가치는 주로 궁극기의 증폭에 있고, 증폭은 지능에 따라 오른다. 제작자의 예로는 지능 1000에서 약 54%, 최대 잠재의 1.1배를 곱하면 60%에 가깝다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 47,
+   "text": {
+    "zh-tw": "遊戲內推薦給她的武器不可盡信：{weapon:骑士精神}很不錯但不是最優解，其他三把（{weapon:布道自由}、{weapon:使命必达}、{weapon:莫奈何}）則是亂推薦。",
+    "en": "Do not trust the game's weapon recommendations for her: {weapon:骑士精神} is good but not the best, and the other three ({weapon:布道自由}, {weapon:使命必达}, {weapon:莫奈何}) are poor picks.",
+    "ja": "ゲーム内で彼女に推奨される武器は当てにならない：{weapon:骑士精神}は優秀だが最適解ではなく、残りの3本（{weapon:布道自由}、{weapon:使命必达}、{weapon:莫奈何}）は的外れな推奨である。",
+    "ko": "게임 안에서 그녀에게 추천하는 무기는 믿을 게 못 된다. {weapon:骑士精神}는 좋지만 최적은 아니고, 나머지 세 자루({weapon:布道自由}, {weapon:使命必达}, {weapon:莫奈何})는 엉뚱한 추천이다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 56,
+   "text": {
+    "zh-tw": "最好的武器要看隊伍：在有{op:提弗洛斯}與智識形態{op:诀}的自然隊裡輔助時，{weapon:悼亡诗}是最優解。",
+    "en": "The best weapon depends on the team: when she supports a Nature team with {op:提弗洛斯} and {op:诀} in the Intellect form, {weapon:悼亡诗} is the best choice.",
+    "ja": "最適な武器はチームによる：{op:提弗洛斯}と知性形態の{op:诀}がいる自然チームでサポートするなら、{weapon:悼亡诗}が最適解である。",
+    "ko": "최고의 무기는 파티에 따라 다르다. {op:提弗洛斯}와 지능 형태의 {op:诀}가 있는 자연 파티를 서포트할 때는 {weapon:悼亡诗}가 최적이다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 64,
+   "text": {
+    "zh-tw": "{weapon:悼亡诗}提供將近 20% 的攻擊力加成（畫面所示：給屬性與她不同的隊友），屬性上的智識也能強化她的終結技。",
+    "en": "{weapon:悼亡诗} gives nearly 20% ATK (per the screen, to teammates whose element differs from hers), and its Intellect stat strengthens her ultimate.",
+    "ja": "{weapon:悼亡诗}は20%近い攻撃力アップを与え（画面では、彼女と属性の異なる味方が対象）、ステータスの知性も彼女の必殺技を強化する。",
+    "ko": "{weapon:悼亡诗}는 20%에 가까운 공격력 증가를 주고(화면상 그녀와 속성이 다른 팀원 대상), 능력치의 지능도 그녀의 궁극기를 강화한다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 70,
+   "text": {
+    "zh-tw": "輔助冰隊時用不了{weapon:悼亡诗}，這時增益效果最好的武器是{weapon:爆破单元}。",
+    "en": "When she supports a Cryo team, {weapon:悼亡诗} is out; the weapon with the best buff there is {weapon:爆破单元}.",
+    "ja": "寒冷チームをサポートするときは{weapon:悼亡诗}は使えない。その場合バフ効果が最も高い武器は{weapon:爆破单元}である。",
+    "ko": "냉기 파티를 서포트할 때는 {weapon:悼亡诗}를 쓸 수 없다. 이때 버프 효과가 가장 좋은 무기는 {weapon:爆破单元}이다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 77,
+   "text": {
+    "zh-tw": "{weapon:爆破单元}的被動在 4 級時讓敵人受到的法術傷害提高 14.4%，並給 16% 副能力；副能力也會提高她的智識，對她的增益同樣有幫助。",
+    "en": "At passive level 4, {weapon:爆破单元} makes enemies take 14.4% more Arts damage and gives 16% secondary attribute, which also raises her Intellect and so helps her buff.",
+    "ja": "{weapon:爆破单元}のパッシブはレベル4で敵の受けるアーツダメージを14.4%上げ、サブ能力16%も与える。サブ能力は彼女の知性も上げるので、バフにも役立つ。",
+    "ko": "{weapon:爆破单元}의 패시브는 4레벨에서 적이 받는 아츠 피해를 14.4% 올리고 보조 능력치 16%도 준다. 보조 능력치는 그녀의 지능도 올리므로 버프에도 도움이 된다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 86,
+   "text": {
+    "zh-tw": "{weapon:爆破单元}要由裝備者造成法術爆發才會觸發：在冰隊裡，就是敵人已有一層寒冷附著時由{op:赛希}放出連攜技。",
+    "en": "{weapon:爆破单元} triggers only when its wielder causes an Arts Burst: in a Cryo team, that means {op:赛希} casts her combo skill while the enemy already has one stack of Cryo Infliction.",
+    "ja": "{weapon:爆破单元}は装備者がアーツ爆発を起こしたときにだけ発動する。寒冷チームなら、敵に寒冷付着が1段階ある状態で{op:赛希}が連携技を撃てばよい。",
+    "ko": "{weapon:爆破单元}는 장착자가 아츠 폭발을 일으켜야 발동한다. 냉기 파티라면 적에게 냉기 부착이 1스택 있을 때 {op:赛希}가 연계 스킬을 쓰면 된다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 94,
+   "text": {
+    "zh-tw": "第三個選擇是{weapon:骑士精神}：被動 4 級提供 14.4% 攻擊力，但沒有任何智識加成；效果在治療時發動，{op:赛希}每次放戰技都能滿足，所以比{weapon:爆破单元}容易觸發。",
+    "en": "The third choice is {weapon:骑士精神}: 14.4% ATK at passive level 4 but no Intellect at all; it triggers on healing, so whenever {op:赛希} uses her battle skill, a looser condition than {weapon:爆破单元}'s.",
+    "ja": "3つ目の選択肢は{weapon:骑士精神}：パッシブレベル4で攻撃力14.4%だが、知性は一切上がらない。回復で発動するので{op:赛希}が戦技を使えば発動し、{weapon:爆破单元}より条件が緩い。",
+    "ko": "세 번째 선택지는 {weapon:骑士精神}다. 패시브 4레벨에서 공격력 14.4%를 주지만 지능은 전혀 없다. 치유로 발동하므로 {op:赛希}가 배틀 스킬을 쓰기만 하면 발동해, {weapon:爆破单元}보다 조건이 느슨하다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 109,
+   "text": {
+    "zh-tw": "{weapon:爆破单元}和{weapon:骑士精神}差距很小，不必分出高下。",
+    "en": "{weapon:爆破单元} and {weapon:骑士精神} are very close; there is no need to rank them.",
+    "ja": "{weapon:爆破单元}と{weapon:骑士精神}の差はごく小さく、優劣をつける必要はない。",
+    "ko": "{weapon:爆破单元}와 {weapon:骑士精神}는 차이가 아주 작아 우열을 가릴 필요가 없다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 112,
+   "text": {
+    "zh-tw": "非常推薦{weapon:沧溟星梦}：它給的智識、治療效率和副能力都是{op:赛希}需要的；而且每位玩家都有一把，沒人和她搶，不用換來換去。",
+    "en": "{weapon:沧溟星梦} is highly recommended: its Intellect, Treatment Efficiency and secondary attribute are all things {op:赛希} needs; every player has one and no one else competes for it, so no swapping back and forth.",
+    "ja": "{weapon:沧溟星梦}は強くおすすめ：知性、回復効率、サブ能力のどれも{op:赛希}に必要なものである。しかも全プレイヤーが1本持っていて取り合う相手もいないので、付け替える必要がない。",
+    "ko": "{weapon:沧溟星梦}를 강력히 추천한다. 지능, 치유 효율, 보조 능력치 모두 {op:赛希}에게 필요한 것이다. 게다가 모든 플레이어가 한 자루씩 갖고 있고 함께 쓰려는 오퍼레이터도 없어 바꿔 낄 필요가 없다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "gain",
+   "at": 131,
+   "item": {
+    "weapon": "沧溟星梦"
+   },
+   "value": {
+    "zh-tw": "智識約多 400 點，相當於約 12% 的增幅效果",
+    "en": "about 400 more Intellect, worth about 12% amplification",
+    "ja": "知性が約400多く、増幅効果にして約12%",
+    "ko": "지능이 약 400 많아 증폭 효과로 약 12%"
+   },
+   "cond": {
+    "zh-tw": "與{weapon:骑士精神}相比；作者的角色裝{weapon:骑士精神}時智識 768，換成{weapon:沧溟星梦}將近 1200",
+    "en": "compared with {weapon:骑士精神}: the creator's {op:赛希} has 768 Intellect with {weapon:骑士精神} and nearly 1200 with {weapon:沧溟星梦}",
+    "ja": "{weapon:骑士精神}との比較。投稿者の{op:赛希}は{weapon:骑士精神}装備で知性768、{weapon:沧溟星梦}に替えると1200近い",
+    "ko": "{weapon:骑士精神}와 비교. 제작자의 {op:赛希}는 {weapon:骑士精神} 장착 시 지능 768, {weapon:沧溟星梦}로 바꾸면 1200 가까이"
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 140,
+   "text": {
+    "zh-tw": "{weapon:沧溟星梦}的增益不比前兩把差太多，而且沒有觸發條件，只要開終結技就能吃到效果。",
+    "en": "{weapon:沧溟星梦}'s buff is not far behind the previous two, and it has no trigger condition: casting her ultimate is enough.",
+    "ja": "{weapon:沧溟星梦}のバフは前の2本と大差なく、発動条件もない。必殺技を撃つだけで効果を得られる。",
+    "ko": "{weapon:沧溟星梦}의 버프는 앞의 두 자루와 큰 차이가 없고 발동 조건도 없어, 궁극기만 쓰면 효과를 받는다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 149,
+   "text": {
+    "zh-tw": "{weapon:联结点}也加智識，還給約 3% 攻擊力；它最大的好處是 46% 的終結技充能效率，能撐起一套特別的打法。",
+    "en": "{weapon:联结点} also adds Intellect and about 3% ATK; its biggest asset is 46% Ultimate Gain Efficiency, which supports an unusual playstyle.",
+    "ja": "{weapon:联结点}も知性を上げ、攻撃力も約3%与える。最大の長所は46%の必殺チャージ効率で、これで独特の戦い方ができる。",
+    "ko": "{weapon:联结点}도 지능을 올리고 공격력도 약 3% 준다. 가장 큰 장점은 46%의 궁극기 충전 효율로, 이것으로 독특한 플레이가 가능하다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 171,
+   "text": {
+    "zh-tw": "第一套裝備：穿{gear:长息}套，所有詞條都堆終結技充能效率，搭配{weapon:联结点}；畫面中是{piece:落潮轻甲·壹型}、{piece:长息护手·壹型}與兩件{piece:长息辅助臂}。",
+    "en": "First gear set: the {gear:长息} set with every stat on Ultimate Gain Efficiency, paired with {weapon:联结点}; on screen, {piece:落潮轻甲·壹型}, {piece:长息护手·壹型} and two {piece:长息辅助臂}.",
+    "ja": "1つ目の装備：{gear:长息}セットで、すべての数値を必殺チャージ効率に寄せ、{weapon:联结点}と組み合わせる。画面では{piece:落潮轻甲·壹型}、{piece:长息护手·壹型}、{piece:长息辅助臂}2つ。",
+    "ko": "첫 번째 장비: {gear:长息} 세트로 모든 옵션을 궁극기 충전 효율에 몰고 {weapon:联结点}와 함께 쓴다. 화면에서는 {piece:落潮轻甲·壹型}, {piece:长息护手·壹型}, {piece:长息辅助臂} 두 개."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 187,
+   "text": {
+    "zh-tw": "這套總共能堆到 250% 的充能，第一輪打完終結技就充滿；實戰測試接近每輪都能放終結技，但還差一點，終結技的傷害覆蓋率可達 80%–90%（作者沒有{weapon:联结点}，用{weapon:四二式·肃阵}模擬其充能效率）。",
+    "en": "This set reaches 250% charge in total, refilling her ultimate within the first round; in combat tests she casts it nearly every round but falls just short, for 80%–90% ultimate uptime (the creator lacks {weapon:联结点} and simulates its charge with {weapon:四二式·肃阵}).",
+    "ja": "このセットはチャージ効率が合計250%に達し、1周目が終わる頃には必殺技がたまる。実戦テストではほぼ毎周必殺技を撃てるがわずかに足りず、必殺技の効果時間のカバー率は80%～90%になる（投稿者は{weapon:联结点}を持っておらず、{weapon:四二式·肃阵}でチャージ効率を再現している）。",
+    "ko": "이 세트는 충전 효율이 총 250%에 이르러 첫 바퀴가 끝나면 궁극기가 가득 찬다. 실전 테스트에서는 거의 매 바퀴 궁극기를 쓰지만 조금 모자라며, 궁극기 효과 유지율은 80%~90%다(제작자는 {weapon:联结点}가 없어 {weapon:四二式·肃阵}로 충전 효율을 재현했다)."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "reply": 322245365681,
+   "text": {
+    "zh-tw": "作者回覆：近乎每輪都有終結技，指的是正常打出 3 次戰技、4 次連攜技的情況。",
+    "en": "The creator replies that an ultimate nearly every round assumes the usual three battle skills and four combo skills.",
+    "ja": "投稿者は返信で、ほぼ毎周必殺技を撃てるというのは通常どおり戦技3回・連携技4回を出した場合のことだと説明している。",
+    "ko": "제작자는 답글에서, 거의 매 바퀴 궁극기를 쓴다는 것은 평소처럼 배틀 스킬 3번, 연계 스킬 4번을 쓰는 경우라고 설명한다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 214,
+   "text": {
+    "zh-tw": "第二套裝備：全散件，護甲拿充能，其他都堆副能力，沒有套裝效果，極致堆智識；畫面中是{piece:纾难护甲}、{piece:集成实训缠带}與兩件{piece:拓荒增量供氧栓·壹型}。",
+    "en": "Second gear set: all standalone pieces, the armor for charge and the rest stacking secondary attribute, with no set effect, for maximum Intellect; on screen, {piece:纾难护甲}, {piece:集成实训缠带} and two {piece:拓荒增量供氧栓·壹型}.",
+    "ja": "2つ目の装備：すべてバラの装備で、胴でチャージ効率を取り、残りはサブ能力を積む。セット効果はなく、知性を極限まで積む。画面では{piece:纾难护甲}、{piece:集成实训缠带}、{piece:拓荒增量供氧栓·壹型}2つ。",
+    "ko": "두 번째 장비: 전부 낱개 장비로, 방어구로 충전 효율을 챙기고 나머지는 보조 능력치를 쌓는다. 세트 효과 없이 지능을 극한까지 쌓는다. 화면에서는 {piece:纾难护甲}, {piece:集成实训缠带}, {piece:拓荒增量供氧栓·壹型} 두 개."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 223,
+   "text": {
+    "zh-tw": "第二套只要{op:赛希}每輪都能觸發連攜技，3 個循環就能正常放出終結技；它主打智識拉滿、終結技的增益拉滿。",
+    "en": "With the second set, as long as {op:赛希} triggers her combo skill every round, her ultimate comes up within three cycles; it is all about maxing Intellect and the ultimate's buff.",
+    "ja": "2つ目の装備は、{op:赛希}が毎周連携技を発動できれば3サイクルで必殺技を撃てる。知性と必殺技のバフを最大にすることに特化している。",
+    "ko": "두 번째 장비는 {op:赛希}가 매 바퀴 연계 스킬을 발동하기만 하면 3사이클 만에 궁극기를 쓸 수 있다. 지능과 궁극기 버프를 최대로 끌어올리는 데 집중한 구성이다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 231,
+   "text": {
+    "zh-tw": "第三套是作者自己在用的：一件帶智識與充能的散件護甲（{piece:纾难护甲}），加三件{gear:长息}（{piece:长息护手·壹型}與兩件{piece:长息加固板}），副詞條依序是充能、副能力、副能力。",
+    "en": "The third set is the one the creator uses: a standalone armor with Intellect and charge ({piece:纾难护甲}) plus three {gear:长息} pieces ({piece:长息护手·壹型} and two {piece:长息加固板}), whose substats are charge, secondary attribute and secondary attribute.",
+    "ja": "3つ目は投稿者自身が使っている装備：知性とチャージ効率付きのバラの胴（{piece:纾难护甲}）に{gear:长息}3つ（{piece:长息护手·壹型}と{piece:长息加固板}2つ）。サブの数値はそれぞれチャージ効率、サブ能力、サブ能力。",
+    "ko": "세 번째는 제작자가 직접 쓰는 장비다. 지능과 충전 효율이 붙은 낱개 방어구({piece:纾难护甲})에 {gear:长息} 세 개({piece:长息护手·壹型}, {piece:长息加固板} 두 개)를 더하며, 부 옵션은 각각 충전 효율, 보조 능력치, 보조 능력치다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 241,
+   "text": {
+    "zh-tw": "第三套比全散件少了些許智識，但換來{gear:长息}套裝效果的 16% 增傷，兩相抵銷後，總增傷和第二套相當。",
+    "en": "Against the all-standalone set, the third has somewhat less Intellect but not much, and gains the {gear:长息} set's 16% DMG bonus, so the net damage gain is about the same as the second set's.",
+    "ja": "すべてバラの装備と比べると、3つ目は知性が少し減るがそれほどではなく、代わりに{gear:长息}のセット効果で与ダメージ16%アップが加わるので、差し引きのダメージ増加は2つ目とほぼ同じである。",
+    "ko": "전부 낱개 장비와 비교하면 세 번째는 지능이 조금 줄지만 많이 줄지는 않고, 대신 {gear:长息} 세트 효과의 피해 16% 증가가 붙어 결과적으로 피해 증가는 두 번째와 비슷하다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 254,
+   "text": {
+    "zh-tw": "第三套的充能略有富餘，等於留了容錯空間；它的意志也較高，作者說意志左右{op:赛希}戰技的治療量，因此回復更多。作者認為這套各方面最均衡，實際使用很滿意。",
+    "en": "The third set's charge overflows a little, which gives some margin for error; its Will is also higher, and Will sets how much her battle skill heals, so she heals more; overall it is a balanced set that the creator is happy with.",
+    "ja": "3つ目はチャージ効率が少しあふれるが、そのぶん余裕がある。意志も高く、意志は戦技の回復量を決めるので回復量も増える。全体としてバランスのよい装備で、投稿者自身も満足している。",
+    "ko": "세 번째는 충전 효율이 조금 넘치지만 그만큼 실수할 여유가 생긴다. 의지도 높은데, 의지가 배틀 스킬의 회복량을 정하므로 회복도 더 된다. 전체적으로 균형 잡힌 구성이며 제작자도 직접 써 보고 만족한다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "reply": 322244829153,
+   "text": {
+    "zh-tw": "智識要堆到 1000，需要主屬性是智識的武器；{weapon:骑士精神}做不到。",
+    "en": "Reaching 1000 Intellect takes a weapon whose main stat is Intellect; {weapon:骑士精神} cannot get there.",
+    "ja": "知性を1000まで積むには、メインの数値が知性の武器が必要で、{weapon:骑士精神}では届かない。",
+    "ko": "지능을 1000까지 쌓으려면 주 능력치가 지능인 무기가 필요하며, {weapon:骑士精神}로는 불가능하다."
+   }
+  },
+  {
+   "source": "zaijian261-xaihi",
+   "kind": "tip",
+   "topic": "gear",
+   "reply": 322251382881,
+   "text": {
+    "zh-tw": "作者回覆觀眾時同意，智識更高、充能剛好夠用的{gear:长息}配法更優化（觀眾是在有{op:祀}、{op:别礼}的隊伍裡，測得這樣的充能剛好能在爆發軸放出終結技）：充能只要正常玩時夠用就行。",
+    "en": "Replying to a viewer, the creator agrees that a {gear:长息} build with more Intellect and just enough charge is better optimised (the viewer found that charge just enough to cast her ultimate in the burst rotation of a team with {op:祀} and {op:别礼}): charge only needs to suffice in normal play.",
+    "ja": "投稿者は視聴者への返信で、知性がより高くチャージ効率がちょうど足りる{gear:长息}の組み方のほうが最適化されていると認めている（視聴者は{op:祀}と{op:别礼}のいるチームで、そのチャージ効率でバーストの回しにちょうど必殺技が間に合うと確かめている）。チャージ効率は普通に戦って足りれば十分だという。",
+    "ko": "제작자는 시청자에게 답하며, 지능이 더 높고 충전 효율은 딱 충분한 {gear:长息} 구성이 더 최적화되어 있다고 동의한다(시청자는 {op:祀}와 {op:别礼}가 있는 파티에서 그 충전 효율로 폭딜 순서에 궁극기를 딱 맞춰 쓸 수 있음을 확인했다). 충전 효율은 평소 플레이에서 충분하기만 하면 된다는 것이다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "pull",
+   "at": 15,
+   "text": {
+    "zh-tw": "{op:洛茜}無法像{op:明河}那樣獨自運轉，得湊齊合適的隊友才能發揮，作者建議手上角色不多的新手和回坑玩家跳過。",
+    "en": "{op:洛茜} cannot carry a loop alone the way {op:明河} can and needs a fairly complete team around her, so the creator advises new players with a thin roster and returning players to skip her.",
+    "ja": "{op:洛茜}は{op:明河}のように単独で回せず、チームの完成度への要求が高いので、投稿者は手持ちの少ない新規プレイヤーと復帰プレイヤーには見送りを勧める。",
+    "ko": "{op:洛茜}는 {op:明河}처럼 혼자 굴러가지 못하고 파티 완성도 요구가 높아서, 제작자는 보유 캐릭터가 적은 신규 플레이어와 복귀 플레이어에게 건너뛰기를 권한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "pull",
+   "at": 18,
+   "text": {
+    "zh-tw": "手上已有{op:洁尔佩塔}的玩家，作者推薦可以考慮抽{op:洛茜}。",
+    "en": "For players who already have {op:洁尔佩塔}, the creator recommends considering {op:洛茜}.",
+    "ja": "すでに{op:洁尔佩塔}を持っているプレイヤーには、投稿者は{op:洛茜}を検討してよいと勧める。",
+    "ko": "이미 {op:洁尔佩塔}가 있는 플레이어라면, 제작자는 {op:洛茜}를 고려해 볼 만하다고 추천한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "pull",
+   "at": 33,
+   "text": {
+    "zh-tw": "以上是從強度考慮；作者認為這款遊戲在強度上幾乎沒有壓力，喜歡就抽不會錯。",
+    "en": "That advice is about strength; in the creator's view the game puts almost no pressure on strength, so pulling her because you like her is never wrong.",
+    "ja": "以上は強さの面からの話で、投稿者はこのゲームは強さの面でほとんどプレッシャーがないので、好みで引いて間違いはないとする。",
+    "ko": "이상은 성능 측면의 이야기이고, 제작자는 이 게임이 성능 면에서 압박이 거의 없으니 마음에 들면 뽑아도 틀림없다고 한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 87,
+   "text": {
+    "zh-tw": "隨著新角色加入，純色隊有了較成型的隊伍，混傷隊也有了新的主C{op:明河}，{op:洛茜}因此不再那麼無可替代；作者強調她並沒有退環境，只是選擇變多了。",
+    "en": "As new operators arrived, single-element teams took proper shape and mixed teams gained a new main DPS in {op:明河}, so {op:洛茜} is no longer so irreplaceable; the creator stresses she has not fallen out of use, there are simply more options now.",
+    "ja": "新キャラの加入で単属性チームもまとまった編成になり、混合チームにも新たなメインアタッカー{op:明河}が来たので、{op:洛茜}は以前ほど替えのきかない存在ではなくなった。投稿者は、環境から外れたわけではなく選択肢が増えただけだと強調する。",
+    "ko": "새 캐릭터가 늘면서 단일 속성 파티도 제대로 갖춰졌고 혼합 파티에도 새 메인 딜러 {op:明河}가 생겨, {op:洛茜}는 예전만큼 대체 불가능하지 않다. 제작자는 그녀가 메타에서 밀려난 것이 아니라 선택지가 늘었을 뿐이라고 강조한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 101,
+   "text": {
+    "zh-tw": "{op:洛茜}的連攜技要隊友先上法術附著才能啟動，但不限灼熱附著，作者認為這個條件很好滿足。",
+    "en": "{op:洛茜}'s combo skill needs a teammate to apply Arts Infliction first, but it need not be Heat, so the creator finds the condition easy to meet.",
+    "ja": "{op:洛茜}の連携技は味方が先にアーツ付着を付けないと起動しないが、灼熱付着である必要はないので、投稿者はこの条件は満たしやすいとする。",
+    "ko": "{op:洛茜}의 연계 스킬은 팀원이 먼저 아츠 부착을 걸어야 발동하지만 열기 부착일 필요는 없어서, 제작자는 이 조건이 쉽게 충족된다고 본다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 107,
+   "text": {
+    "zh-tw": "作者認為與{op:洛茜}配合較好的是{op:祀}、{op:卡缪}和{op:佩丽卡}：{op:洛茜}連攜技消耗附著能觸發{op:祀}和{op:卡缪}的連攜技，{op:佩丽卡}則只要操控角色打出重擊就能觸發，還能提供增益。",
+    "en": "The creator names {op:祀}, {op:卡缪} and {op:佩丽卡} as the best partners for {op:洛茜}: her combo skill consuming the Infliction triggers {op:祀}'s and {op:卡缪}'s combo skills, while {op:佩丽卡}'s triggers off any Final Strike by the controlled operator and adds a buff.",
+    "ja": "投稿者は{op:洛茜}と相性が良いのは{op:祀}、{op:卡缪}、{op:佩丽卡}だとする。{op:洛茜}の連携技が付着を消費すると{op:祀}と{op:卡缪}の連携技が発動し、{op:佩丽卡}は操作キャラが重攻撃を出すだけで発動してバフも付ける。",
+    "ko": "제작자는 {op:洛茜}와 잘 맞는 팀원으로 {op:祀}, {op:卡缪}, {op:佩丽卡}를 꼽는다. {op:洛茜}의 연계 스킬이 부착을 소모하면 {op:祀}와 {op:卡缪}의 연계 스킬이 발동하고, {op:佩丽卡}는 조작 캐릭터가 강력한 일격만 넣으면 발동하며 버프도 준다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 119,
+   "text": {
+    "zh-tw": "作者認為{op:洛茜}很依賴增益：她缺少{op:明河}那樣的特殊機制，傷害幾乎都押在終結技收尾那一擊的暴擊上，因此隊伍要有人替她加成。",
+    "en": "The creator sees {op:洛茜} as heavily buff-dependent: lacking a special mechanic like {op:明河}'s, she stakes nearly all her damage on the crit of her ultimate's final hit, so someone in the team has to buff her.",
+    "ja": "投稿者は{op:洛茜}をバフへの依存度が高いキャラと見る。{op:明河}のような特殊な仕組みを持たず、火力のほぼすべてを必殺技の締めの一撃の会心に懸けているので、チームに強化役が要る。",
+    "ko": "제작자는 {op:洛茜}가 버프 의존도가 높다고 본다. {op:明河} 같은 특수 메커니즘이 없어 딜 대부분을 궁극기 마무리 일격의 치명타에 걸고 있으므로, 파티에 그녀를 강화해 줄 사람이 필요하다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 129,
+   "text": {
+    "zh-tw": "{op:洛茜}的戰技和連攜技都能高效疊破防，而{op:洁尔佩塔}的增益正好與破防層數相關，作者認為她無疑是{op:洛茜}的最佳隊友。",
+    "en": "{op:洛茜}'s battle skill and combo skill both stack Vulnerability efficiently, and {op:洁尔佩塔}'s buff scales with the Vulnerability stacks, so the creator sees her as {op:洛茜}'s best partner without question.",
+    "ja": "{op:洛茜}の戦技と連携技はどちらも効率よくクラッシュを重ねられ、{op:洁尔佩塔}のバフはちょうどクラッシュの段階数に関係するので、投稿者は彼女が{op:洛茜}の最適な相棒だとする。",
+    "ko": "{op:洛茜}의 배틀 스킬과 연계 스킬은 모두 방어 불능을 효율적으로 쌓고, {op:洁尔佩塔}의 버프는 마침 방어 불능 스택 수와 연관되므로, 제작자는 그녀가 {op:洛茜}의 최고의 파트너라고 본다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "pull",
+   "at": 134,
+   "text": {
+    "zh-tw": "作者個人還是推薦有了{op:洁尔佩塔}再考慮抽{op:洛茜}。",
+    "en": "The creator's own advice is still to get {op:洁尔佩塔} first and only then consider {op:洛茜}.",
+    "ja": "投稿者個人としては、やはり{op:洁尔佩塔}を持ってから{op:洛茜}を検討するのを勧める。",
+    "ko": "제작자 개인적으로는 역시 {op:洁尔佩塔}를 먼저 갖춘 뒤 {op:洛茜}를 고려하기를 추천한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "pull",
+   "at": 160,
+   "text": {
+    "zh-tw": "要抽{op:洛茜}的話，作者推薦先存到 120 抽再下池。",
+    "en": "If you go for {op:洛茜}, the creator recommends having 120 pulls saved before you start.",
+    "ja": "{op:洛茜}を引くなら、投稿者は120連分を貯めてから引き始めるのを勧める。",
+    "ko": "{op:洛茜}를 뽑는다면, 제작자는 120회분을 모아 둔 뒤 뽑기 시작하기를 추천한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "play",
+   "at": 198,
+   "text": {
+    "zh-tw": "{op:洛茜}的戰技打在已帶破防的敵人身上最划算，兩個天賦會同時生效；實戰裡那層破防通常也是她自己先上的。",
+    "en": "{op:洛茜}'s battle skill is best value on an enemy that already carries Vulnerability, as both her talents then take effect together; in practice she usually lays that stack down herself beforehand.",
+    "ja": "{op:洛茜}の戦技はクラッシュ済みの敵に当てるのが最もお得で、2つの才能が同時に働く。実戦ではそのクラッシュも普段は彼女が先に自分で付けている。",
+    "ko": "{op:洛茜}의 배틀 스킬은 이미 방어 불능이 걸린 적에게 쓸 때 가장 효율적이며, 두 재능이 함께 효과를 낸다. 실전에서는 그 방어 불능도 보통 그녀가 먼저 직접 건다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "play",
+   "at": 225,
+   "text": {
+    "zh-tw": "{op:洛茜}第二段連攜靠消耗附著來上破防；若附著已被其他技能先消耗（例如中途放了{op:明河}的強化戰技），這段就上不了任何破防。",
+    "en": "{op:洛茜}'s second combo sequence turns the Infliction into Vulnerability; if another skill has already used the Infliction up (say, {op:明河}'s enhanced battle skill cast in between), it adds no Vulnerability.",
+    "ja": "{op:洛茜}の連携技2段目は付着を消費してクラッシュに変える。別のスキルで付着が先に使われてしまうと（途中で{op:明河}の強化戦技を撃った場合など）、クラッシュは付かない。",
+    "ko": "{op:洛茜}의 연계 스킬 2단은 부착을 소모해 방어 불능으로 바꾼다. 다른 스킬이 부착을 먼저 써 버리면(예: 중간에 {op:明河}의 강화 배틀 스킬을 쓴 경우) 방어 불능을 전혀 걸지 못한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "play",
+   "at": 240,
+   "text": {
+    "zh-tw": "{op:洛茜}連攜技的精準銜接能多上 1 層破防，在偏物理的混傷隊裡比較重要，操作也簡單；其他情況不必太追求，更需要的是第二段連攜提供的增益。",
+    "en": "A precise follow-up on {op:洛茜}'s combo skill adds one more Vulnerability stack, which matters in physical-leaning mixed teams and is easy to do; otherwise don't chase it, as what counts more is the buff from the second combo sequence.",
+    "ja": "{op:洛茜}の連携技の精密なつなぎはクラッシュをもう1段階付け、物理寄りの混合チームでは比較的重要で、操作も簡単である。それ以外では無理に狙わなくてよく、より大事なのは連携技2段目のバフである。",
+    "ko": "{op:洛茜} 연계 스킬의 정확한 연결은 방어 불능을 1스택 더 붙여 물리 쪽 혼합 파티에서 비교적 중요하고 조작도 쉽다. 그 밖의 경우에는 굳이 노릴 필요가 없고, 더 필요한 것은 연계 스킬 2단이 주는 버프다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "play",
+   "at": 258,
+   "text": {
+    "zh-tw": "{op:洛茜}的終結技一般要在第二段連攜之後放，傷害才可觀；排軸排得好的話，還能先用戰技觸發天賦的爪印增益。",
+    "en": "{op:洛茜}'s ultimate should generally come after her second combo sequence for its damage to be worthwhile; with a well-planned rotation you can also trigger her talent's claw-mark buff with the battle skill first.",
+    "ja": "{op:洛茜}の必殺技は基本的に連携技2段目の後に撃たないとダメージが伸びない。ローテーションをうまく組めれば、戦技で才能の爪痕バフも先に発動できる。",
+    "ko": "{op:洛茜}의 궁극기는 보통 연계 스킬 2단 뒤에 써야 피해가 쓸 만하다. 로테이션을 잘 짜면 배틀 스킬로 재능의 발톱 자국 버프도 먼저 발동시킬 수 있다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "build",
+   "at": 266,
+   "text": {
+    "zh-tw": "{op:洛茜}的技能升級順序：終結技＞連攜技＞戰技＞普攻；資源多就直接全部拉滿，不多就優先把終結技和連攜技升到專精 3。",
+    "en": "{op:洛茜}'s skill order: ultimate > combo skill > battle skill > basic attack; with plenty of resources max them all, otherwise take the ultimate and the combo skill to Mastery 3 first.",
+    "ja": "{op:洛茜}のスキル強化順：必殺技＞連携技＞戦技＞通常攻撃。素材が多ければ全部最大まで、少なければ必殺技と連携技を優先して特化3にする。",
+    "ko": "{op:洛茜}의 스킬 강화 순서: 궁극기 > 연계 스킬 > 배틀 스킬 > 일반 공격. 자원이 많으면 전부 최대로, 적으면 궁극기와 연계 스킬을 우선 마스터리 3까지 올린다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 277,
+   "text": {
+    "zh-tw": "{op:洛茜}的武器推薦順序：專武{weapon:狼之绯}＞通行證武器{weapon:光荣记忆}＞五星備選{weapon:钢铁余音}。",
+    "en": "{op:洛茜}'s weapons in order: her signature {weapon:狼之绯} > the pass weapon {weapon:光荣记忆} > the 5-star fallback {weapon:钢铁余音}.",
+    "ja": "{op:洛茜}の武器のおすすめ順：専用武器{weapon:狼之绯}＞パス武器{weapon:光荣记忆}＞星5の代替{weapon:钢铁余音}。",
+    "ko": "{op:洛茜}의 무기 추천 순서: 전용 무기 {weapon:狼之绯} > 패스 무기 {weapon:光荣记忆} > 5성 대안 {weapon:钢铁余音}."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "pull",
+   "at": 282,
+   "text": {
+    "zh-tw": "{op:洛茜}的專武{weapon:狼之绯}強度很高，作者建議想玩{op:洛茜}隊的玩家抽一把。",
+    "en": "{op:洛茜}'s signature {weapon:狼之绯} is very strong, and the creator advises players who want to run {op:洛茜} teams to pull one copy.",
+    "ja": "{op:洛茜}の専用武器{weapon:狼之绯}は非常に強く、投稿者は{op:洛茜}チームを使いたいプレイヤーに1本引くよう勧める。",
+    "ko": "{op:洛茜}의 전용 무기 {weapon:狼之绯}는 성능이 매우 높아, 제작자는 {op:洛茜} 파티를 쓰고 싶은 플레이어에게 한 자루 뽑기를 권한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 289,
+   "text": {
+    "zh-tw": "{weapon:光荣记忆}滿潛能後表現也不差；若{op:洛茜}只拿來探索、不進主力隊，用它就夠了；兩把都沒有時再退而用{weapon:钢铁余音}。",
+    "en": "A max-potential {weapon:光荣记忆} holds up well too; for a {op:洛茜} who only explores and stays out of your main team it is enough; fall back on {weapon:钢铁余音} only when you own neither.",
+    "ja": "{weapon:光荣记忆}も潜在最大なら十分戦える。{op:洛茜}を探索用にして主力チームに入れないならそれで足り、両方とも持っていないときに{weapon:钢铁余音}に頼る。",
+    "ko": "{weapon:光荣记忆}도 최대 잠재라면 충분히 쓸 만하다. {op:洛茜}를 탐색용으로만 쓰고 주력 파티에 넣지 않는다면 그것으로 족하고, 둘 다 없을 때에야 {weapon:钢铁余音}로 대신한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 299,
+   "text": {
+    "zh-tw": "{op:洛茜}的通用配裝沒有變化：{piece:M.I.警用护甲·壹型}、兩個{piece:M.I.警用瞄具·壹型}，加上{piece:纾难护手}。",
+    "en": "{op:洛茜}'s general loadout is unchanged: {piece:M.I.警用护甲·壹型}, two {piece:M.I.警用瞄具·壹型}, plus {piece:纾难护手}.",
+    "ja": "{op:洛茜}の汎用装備は変わらない：{piece:M.I.警用护甲·壹型}、{piece:M.I.警用瞄具·壹型}2つに{piece:纾难护手}。",
+    "ko": "{op:洛茜}의 범용 장비는 변함없다. {piece:M.I.警用护甲·壹型}, {piece:M.I.警用瞄具·壹型} 두 개에 {piece:纾难护手}를 더한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 305,
+   "text": {
+    "zh-tw": "想追求上限可以換成三件{gear:M.I.警用}加主能力配件{piece:生物辅助护板}；不過作者個人還是推薦堆暴擊率，求穩定輸出。",
+    "en": "To chase the ceiling, switch to three {gear:M.I.警用} pieces plus the main-attribute kit {piece:生物辅助护板}; the creator personally still prefers stacking Crit Rate for steady damage.",
+    "ja": "上限を狙うなら{gear:M.I.警用}3つとメイン能力の部品{piece:生物辅助护板}に替えてよい。ただ投稿者個人としては、会心率を積んで安定した火力を出すほうを勧める。",
+    "ko": "상한을 노린다면 {gear:M.I.警用} 세 부위에 주요 능력치 부품 {piece:生物辅助护板}으로 바꿀 수 있다. 다만 제작자 개인적으로는 치명타 확률을 쌓아 안정적인 딜을 내는 쪽을 추천한다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "pull",
+   "at": 312,
+   "text": {
+    "zh-tw": "{op:洛茜}作者推薦有一隻就夠；真要追求潛能收益就得追到滿潛能，因為她的輸出基本都在終結技上。",
+    "en": "The creator finds one copy of {op:洛茜} enough; to get real value from potentials you would have to go all the way to max potential, since her damage sits almost entirely on her ultimate.",
+    "ja": "投稿者は{op:洛茜}は1体あれば十分だとする。潜在の恩恵を本気で狙うなら潜在最大まで追う必要があり、彼女の火力はほぼ必殺技にあるからである。",
+    "ko": "제작자는 {op:洛茜}는 한 명이면 충분하다고 본다. 잠재 이득을 제대로 노리려면 최대 잠재까지 가야 하는데, 그녀의 딜이 거의 궁극기에 몰려 있기 때문이다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "team",
+   "at": 330,
+   "key": "洛丽塔三人组",
+   "label": {
+    "zh-tw": "洛麗塔三人組",
+    "en": "'Lolita' trio",
+    "ja": "ロリータ三人組",
+    "ko": "롤리타 3인조"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "佩丽卡",
+     "小刻",
+     "祀",
+     "卡缪"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "管理员",
+     "弭弗",
+     "汤汤",
+     "诀",
+     "祀"
+    ]
+   ],
+   "note": {
+    "zh-tw": "作者說是最經典的組合；第二位是快速上附著的位置；第四位可選{op:管理员}、{op:弭弗}這類消耗破防的角色，或{op:汤汤}、智識形態的{op:诀}、{op:祀}這類泛用角色",
+    "en": "the classic line-up in the creator's words; the second slot is the fast Infliction applier; the fourth can be a Vulnerability consumer such as {op:管理员} or {op:弭弗}, or a versatile pick such as {op:汤汤}, {op:诀} in the Intellect form or {op:祀}",
+    "ja": "投稿者いわく最も定番の組み合わせ。2枠目は素早く付着を付ける役。4枠目は{op:管理员}、{op:弭弗}のようなクラッシュを消費する役か、{op:汤汤}、知性形態の{op:诀}、{op:祀}のような汎用キャラ",
+    "ko": "제작자 말로는 가장 대표적인 조합. 두 번째 자리는 부착을 빠르게 거는 역할. 네 번째는 {op:管理员}, {op:弭弗} 같은 방어 불능 소모 역할이나 {op:汤汤}, 지능 형태 {op:诀}, {op:祀} 같은 범용 캐릭터"
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "team",
+   "at": 343,
+   "key": "洛丽塔加管理员",
+   "label": {
+    "zh-tw": "洛麗塔三人組加{op:管理员}",
+    "en": "'Lolita' trio plus {op:管理员}",
+    "ja": "ロリータ三人組＋{op:管理员}",
+    "ko": "롤리타 3인조 + {op:管理员}"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "管理员"
+    ]
+   ],
+   "note": {
+    "zh-tw": "作者說造價相對很低，操作也簡單",
+    "en": "fairly cheap to build and simple to play, in the creator's words",
+    "ja": "投稿者いわくコストが比較的低く、操作も簡単",
+    "ko": "제작자 말로는 비용이 비교적 낮고 조작도 쉽다"
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "rotation",
+   "team": "洛丽塔加管理员",
+   "at": 346,
+   "steps": [
+    {
+     "who": "佩丽卡",
+     "do": "战技",
+     "note": {
+      "zh-tw": "上 1 層法術附著",
+      "en": "applies one Arts Infliction stack",
+      "ja": "アーツ付着を1段階付ける",
+      "ko": "아츠 부착 1스택"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "觸發{op:佩丽卡}的連攜技",
+      "en": "triggers {op:佩丽卡}'s combo skill",
+      "ja": "{op:佩丽卡}の連携技を発動させる",
+      "ko": "{op:佩丽卡}의 연계 스킬 발동"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "上 1 層破防",
+      "en": "one Vulnerability stack",
+      "ja": "クラッシュ1段階",
+      "ko": "방어 불능 1스택"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "兩段，再上 2 層破防",
+      "en": "both sequences, two more Vulnerability stacks",
+      "ja": "2段で、さらにクラッシュ2段階",
+      "ko": "2단으로 방어 불능 2스택 추가"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "上最後 1 層破防",
+      "en": "the last Vulnerability stack",
+      "ja": "最後のクラッシュ1段階",
+      "ko": "마지막 방어 불능 1스택"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "吃滿 4 層破防打出猛擊",
+      "en": "consumes all 4 Vulnerability stacks for a Crush burst",
+      "ja": "クラッシュ4段階を消費して猛撃",
+      "ko": "방어 불능 4스택을 모두 소모해 강타"
+     }
+    }
+   ]
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "tip",
+   "topic": "team:洛丽塔加管理员",
+   "at": 363,
+   "text": {
+    "zh-tw": "這隊的弱點只有一個：{op:管理员}的連攜技何時觸發難以掌握，戰技因此拿不到結晶增傷；不在意可以不管，想拿到這份增傷就改用{op:管理员}的終結技把結晶打碎。",
+    "en": "The team has one weak spot: {op:管理员}'s combo skill fires at hard-to-control moments, so the battle skill misses the crystal damage bonus; you can let it go, or break the crystals with {op:管理员}'s ultimate instead to collect the bonus.",
+    "ja": "このチームの弱点は一つだけで、{op:管理员}の連携技の発動タイミングが読みにくく、戦技が結晶のダメージ上昇を得られないこと。気にしなければ放っておけばよく、上昇分が欲しければ{op:管理员}の必殺技で結晶を割る。",
+    "ko": "이 파티의 약점은 하나뿐이다. {op:管理员}의 연계 스킬 발동 시점을 다루기 어려워 배틀 스킬이 결정 피해 증가를 얻지 못한다. 신경 쓰지 않아도 되고, 그 보너스를 원하면 {op:管理员}의 궁극기로 결정을 부순다."
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "rotation",
+   "team": "洛丽塔加管理员",
+   "at": 372,
+   "variant": {
+    "zh-tw": "爆發階段",
+    "en": "Burst phase",
+    "ja": "バースト段階",
+    "ko": "폭딜 단계"
+   },
+   "steps": [
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "在 4 層破防時",
+      "en": "at 4 Vulnerability stacks",
+      "ja": "クラッシュ4段階のとき",
+      "ko": "방어 불능 4스택일 때"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "note": {
+      "zh-tw": "最後消耗破防層數",
+      "en": "consumes the Vulnerability stacks last",
+      "ja": "最後にクラッシュを消費する",
+      "ko": "마지막으로 방어 불능 스택 소모"
+     }
+    }
+   ]
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "team",
+   "at": 378,
+   "key": "@378",
+   "label": {
+    "zh-tw": "{op:祀}、{op:诀}、{op:洛茜}、{op:洁尔佩塔}",
+    "en": "{op:祀}, {op:诀}, {op:洛茜}, {op:洁尔佩塔}",
+    "ja": "{op:祀}・{op:诀}・{op:洛茜}・{op:洁尔佩塔}",
+    "ko": "{op:祀}·{op:诀}·{op:洛茜}·{op:洁尔佩塔}"
+   },
+   "members": [
+    [
+     "祀"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洛茜"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "意志形態的{op:诀}；作者說這隊同樣好上手，技能亮起就按",
+    "en": "{op:诀} in the Will form; the creator finds this team just as easy to run: use each skill as soon as it is ready",
+    "ja": "意志形態の{op:诀}。投稿者はこのチームも扱いやすく、スキルが使えるようになったら押すだけだと言う",
+    "ko": "의지 형태 {op:诀}. 제작자는 이 파티도 다루기 쉬워, 스킬이 준비되면 바로 쓰면 된다고 한다"
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "rotation",
+   "team": "@378",
+   "at": 383,
+   "steps": [
+    {
+     "who": "祀",
+     "do": "战技"
+    },
+    {
+     "who": "诀",
+     "do": "战技"
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "四人的連攜技接連觸發",
+      "en": "all four combo skills trigger in a chain",
+      "ja": "4人の連携技が連鎖して発動",
+      "ko": "네 명의 연계 스킬이 연달아 발동"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "战技"
+    }
+   ],
+   "note": {
+    "zh-tw": "等大家的連攜技都轉好再打一輪",
+    "en": "wait until everyone's combo skill is ready, then run it again",
+    "ja": "全員の連携技が回復したらもう一巡する",
+    "ko": "모두의 연계 스킬이 준비되면 한 바퀴 더 돈다"
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "rotation",
+   "team": "@378",
+   "at": 390,
+   "variant": {
+    "zh-tw": "爆發階段",
+    "en": "Burst phase",
+    "ja": "バースト段階",
+    "ko": "폭딜 단계"
+   },
+   "steps": [
+    {
+     "who": "祀",
+     "do": "终结技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技"
+    },
+    {
+     "who": "洛茜",
+     "do": "终结技"
+    }
+   ],
+   "note": {
+    "zh-tw": "四人的終結技一起放",
+    "en": "all four ultimates together",
+    "ja": "4人の必殺技をまとめて撃つ",
+    "ko": "네 명의 궁극기를 한꺼번에 쓴다"
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "team",
+   "at": 397,
+   "key": "@397",
+   "label": {
+    "zh-tw": "{op:洛茜}、{op:明河}、{op:弭弗}、{op:洁尔佩塔}",
+    "en": "{op:洛茜}, {op:明河}, {op:弭弗}, {op:洁尔佩塔}",
+    "ja": "{op:洛茜}・{op:明河}・{op:弭弗}・{op:洁尔佩塔}",
+    "ko": "{op:洛茜}·{op:明河}·{op:弭弗}·{op:洁尔佩塔}"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "明河"
+    ],
+    [
+     "弭弗"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ]
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "rotation",
+   "team": "@397",
+   "at": 400,
+   "steps": [
+    {
+     "who": "明河",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "上 1 層破防",
+      "en": "one Vulnerability stack",
+      "ja": "クラッシュ1段階",
+      "ko": "방어 불능 1스택"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "兩段，上 2 層破防",
+      "en": "both sequences, two Vulnerability stacks",
+      "ja": "2段で、クラッシュ2段階",
+      "ko": "2단으로 방어 불능 2스택"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技",
+      "en": "the enhanced battle skill",
+      "ja": "強化戦技",
+      "ko": "강화 배틀 스킬"
+     }
+    },
+    {
+     "who": "弭弗",
+     "do": "连携技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "再上 1 層破防",
+      "en": "one more Vulnerability stack",
+      "ja": "さらにクラッシュ1段階",
+      "ko": "방어 불능 1스택 추가"
+     }
+    },
+    {
+     "who": "弭弗",
+     "do": "战技*2",
+     "note": {
+      "zh-tw": "吃掉 4 層破防",
+      "en": "consumes the 4 Vulnerability stacks",
+      "ja": "クラッシュ4段階を消費",
+      "ko": "방어 불능 4스택 소모"
+     }
+    }
+   ]
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "rotation",
+   "team": "@397",
+   "at": 411,
+   "variant": {
+    "zh-tw": "爆發階段",
+    "en": "Burst phase",
+    "ja": "バースト段階",
+    "ko": "폭딜 단계"
+   },
+   "steps": [
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "在{op:弭弗}吃掉破防層數之前，吃滿破防增幅",
+      "en": "before {op:弭弗} consumes the Vulnerability stacks, to get the full Vulnerability boost",
+      "ja": "{op:弭弗}がクラッシュを消費する前に撃ち、クラッシュ分の強化を最大で受ける",
+      "ko": "{op:弭弗}가 방어 불능 스택을 먹기 전에 써서 방어 불능 증폭을 최대로 받는다"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "终结技"
+    }
+   ]
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "team",
+   "at": 419,
+   "key": "@419",
+   "label": {
+    "zh-tw": "{op:卡缪}{op:洛茜}隊（無{op:洁尔佩塔}）",
+    "en": "{op:卡缪} and {op:洛茜} team (no {op:洁尔佩塔})",
+    "ja": "{op:卡缪}・{op:洛茜}チーム（{op:洁尔佩塔}なし）",
+    "ko": "{op:卡缪}·{op:洛茜} 파티({op:洁尔佩塔} 없음)"
+   },
+   "members": [
+    [
+     "卡缪"
+    ],
+    [
+     "洛茜"
+    ],
+    [
+     "弭弗",
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ]
+   ]
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "team",
+   "at": 422,
+   "key": "@422",
+   "label": {
+    "zh-tw": "{op:明河}{op:洛茜}隊（無{op:洁尔佩塔}）",
+    "en": "{op:明河} and {op:洛茜} team (no {op:洁尔佩塔})",
+    "ja": "{op:明河}・{op:洛茜}チーム（{op:洁尔佩塔}なし）",
+    "ko": "{op:明河}·{op:洛茜} 파티({op:洁尔佩塔} 없음)"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "弭弗"
+    ],
+    [
+     "洛茜"
+    ],
+    [
+     "诀"
+    ]
+   ],
+   "note": {
+    "zh-tw": "意志形態的{op:诀}",
+    "en": "{op:诀} in the Will form",
+    "ja": "意志形態の{op:诀}",
+    "ko": "의지 형태 {op:诀}"
+   }
+  },
+  {
+   "source": "muyu-rossi-2",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 425,
+   "text": {
+    "zh-tw": "沒有{op:洁尔佩塔}也能組隊，但這類隊伍一般以小循環為主，終結技的爆發能力確實弱一些。",
+    "en": "Teams without {op:洁尔佩塔} are possible, but they mostly run short loops, and their ultimate burst is indeed weaker.",
+    "ja": "{op:洁尔佩塔}なしでも編成は組めるが、そうしたチームは基本的に小さなループが中心で、必殺技の瞬間火力はやはり弱めになる。",
+    "ko": "{op:洁尔佩塔} 없이도 파티는 짤 수 있지만, 그런 파티는 대개 짧은 순환 위주라 궁극기 폭딜 능력이 확실히 약하다."
+   }
   }
  ]
 }

@@ -5,10 +5,12 @@ aliases:
   - "明河攻略"
   - "ミンホ攻略"
   - "명하 공략"
-appliesTo: "Version 1.6, CN server; 3 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-11-05 to 2026-11-07; read 2026-11-29, 2026-12-01, 2026-12-04)"
-lastVerified: 2026-12-04
+appliesTo: "Version 1.6, CN server; 4 guides by YZ-月咒, 叫我棉被, 终末协约攻略组, 让你爱上学习 (Bilibili, published 2026-11-05 to 2026-11-30; read 2026-11-29, 2026-12-01, 2026-12-04, 2026-12-15)"
+lastVerified: 2026-12-15
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【小马核爆队】明河x意诀x洁尔佩塔x梨诺| 2级腐蚀核爆轴&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-30)"
+    url: https://www.bilibili.com/video/BV1zV1XzVEun/
   - title: "【终末地】明河 拒绝背轴攻略！养成作业+省心操作讲解 已更新：明河核爆队 物理猛击队 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-07)"
     url: https://www.bilibili.com/video/BV1tm4E6TEM6/
   - title: "明河：物理猛击？殷雷核爆！干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-11-05)"
@@ -63,6 +65,21 @@ sources:
 
 ## Weapons and gear
 
+| Item | Gain ([YZ-月咒](https://www.bilibili.com/video/BV1zV1XzVEun/)) | Conditions |
+| --- | --- | --- |
+| Lunar Calling | at max potential, Argent Flow's DPS is about 120%–125% of that with the signature weapon at potential 0 | relative: Lunar Calling at potential 0 counted as 100%; his signature weapon |
+| Complexed Industry | Argent Flow's DPS is about 75%–80% of that with the signature weapon at potential 0, and about 85%–90% at max potential | same baseline; a weapon for Argent Flow |
+| White Night Nova | about equal to the signature weapon at potential 0 when at potential 2, and better than it at potential 3 | same baseline; a weapon for Argent Flow |
+| Type 42: Solemn Phalanx | about 115% of potential 0 at max potential | relative: Type 42: Solemn Phalanx at potential 0 counted as 100%; the signature weapon of Arcane, here in the Will form |
+| Junction Point | about 85% of the signature weapon at potential 0, and about 90% at max potential | same baseline; a weapon for Arcane |
+| Stanza of Memorials | better than the signature weapon at potential 0 when at max potential | a weapon for Gilberta, against her signature weapon Delivery Guaranteed |
+| Bedazzling Night Debut | at max potential, team strength is about 110% of that with the signature weapon at potential 0 | relative: Bedazzling Night Debut at potential 0 counted as 100%; Liino's signature weapon |
+| Golden Age | team strength is about 84% of that with the signature weapon at potential 0, and about 85% at max potential | same baseline; a weapon for Liino |
+
+|  | YZ-月咒 |
+| --- | --- |
+| Reason | Argent Flow carries Pulser Labs Calibrator rather than another Pulser Labs kit because, the creator says, it deals more damage in an Arts team. |
+
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1tm4E6TEM6/) |
 | --- | --- |
 | Tip | Supports in the nuke style need very little charge: Argent Flow needs none, nor does Arcane with her signature weapon, while with Detonation Unit she needs one charge piece; Liino needs charge pieces and Eternal Xiranite Light Armor to pile up Ultimate charge efficiency. |
@@ -100,6 +117,31 @@ sources:
 | Tip | These gear picks are an early estimate; finer rotation work and calculation will show whether they are best, so hold off on artificing. |
 
 ## Teams and rotations
+
+### Argent Flow Arts nuke team
+
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1zV1XzVEun/) |
+| --- | --- |
+| Members | [Argent Flow](/operators/argent-flow/) + [Arcane](/operators/arcane/) + [Gilberta](/operators/gilberta/) + [Liino](/operators/liino/) |
+| Note | Arcane in the Will form; a play built on level-2 Corrosion and ten Sunderization stacks, in two charge rounds and one burst round |
+| Rotation | first charge round: Liino: Battle skill (the opener); Argent Flow: Battle skill (triggers Argent Flow's and Arcane's combo skills); Argent Flow: Combo skill; Arcane: Combo skill; Argent Flow: Battle skill (the enhanced battle skill, which triggers Liino's and Gilberta's combo skills); Liino: Combo skill; Gilberta: Combo skill |
+| Rotation | second charge round: level-2 Corrosion on the enemy: Argent Flow: Battle skill (triggers Argent Flow's and Arcane's combo skills); Argent Flow: Combo skill; Arcane: Combo skill; Final Strike (close out the current Final Strike, then start a new basic attack chain ending in a Final Strike; per the creator, the Corrosion that follows then lasts through the whole burst round with more room for mistakes); Arcane: Battle skill (turns the level-2 Electric Infliction into Corrosion, which then triggers Liino's and Gilberta's combo skills); Liino: Combo skill (only Liino's combo skill here); Gilberta: let her combo skill go unused. start once Argent Flow's combo skill is off cooldown (the grey bar on the small portraits at the lower left); the creator calls this the hardest part of the routine |
+| Rotation | burst round: four ultimates in a row to finish: Argent Flow: Battle skill (the enhanced battle skill, which triggers Liino's and Gilberta's combo skills and then Argent Flow's own); Liino: Combo skill; Gilberta: Combo skill; Argent Flow: Combo skill; Argent Flow: Battle skill (enhanced battle skill); Arcane: Battle skill → Combo skill; Liino: Ultimate (for her amplification); Gilberta: Ultimate (applies Infliction and Susceptibility); Arcane: Ultimate (applies Infliction); Argent Flow: Ultimate (detonates for huge damage); Arcane: Battle skill (if the target is still standing, follow with a battle skill that takes every buff). start once Argent Flow's combo skill is off cooldown |
+| Tip | The creator pitches this lineup at single bosses: it is weak against groups, but its single-target damage and satisfying burst are judged to make up for that. |
+| Tip | Before the fight, order the squad Argent Flow, Arcane, Gilberta, Liino, then turn on custom priority in the combo skill order setting and put Gilberta's combo skill fourth. |
+| Tip | When the ultimate keeps falling just short, the creator points to a potential-1 Liino's SP refund as a possible cause of the missing charge; the remedy is to switch her battle skill on and off once during a charge round. |
+| Tip | After the burst round, loop again from the first charge round. |
+| Tip | If charge is short at the ultimate despite identical gear, the weapon is not the cause: with a potential-1 Liino, toggle her battle skill once in a charge round; at potential 0, a skill was probably missed. |
+| Tip | When the ultimate keeps falling just short of charge, another possible cause is a battle skill interrupted by a combo skill, which then gives no charge. |
+| Tip | Both this rotation and the twelve-stack Sunderization rotation with Arcane in Eternal Xiranite work; choose by the enemy's HP and Stagger. |
+| Reason | Asked why this rotation outdamages the twelve-stack Sunderization rotation, the creator answers that it can be lined up with Stagger and it has Corrosion. |
+
+| Operator | Weapon (YZ-月咒) | Gear set | Note |
+| --- | --- | --- | --- |
+| Argent Flow | Lunar Calling or White Night Nova or Complexed Industry | Pulser Labs or LYNX | the signature weapon and White Night Nova come first; Pulser Labs Light Armor, Pulser Labs Light Gauntlets and Pulser Labs Calibrator plus LYNX Slab, taking the Pulser Labs kit with Arts Intensity; max every artifice stat except Intellect; skill priority: combo skill = battle skill = ultimate > basic attack, raised as far as possible since he is the main DPS |
+| Arcane | Type 42: Solemn Phalanx or Junction Point or Detonation Unit | Hot Work or Eternal Xiranite | Will form; Eternal Xiranite Light Armor with Hot Work Gloves and two Hot Work Power Cartridge, stats and artifice stacking Arts Intensity first; without the signature weapon Detonation Unit works, but charge then falls short, so add a Eternal Xiranite gauntlet with charge or mix your own; three Hot Work pieces plus a charge piece is another option; skill priority: combo skill (Mastery 3) > ultimate / battle skill / basic attack |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials | Eternal Xiranite | no Swordmancer in this team: the full Eternal Xiranite set of Eternal Xiranite Light Armor, Eternal Xiranite Wraps and two Eternal Xiranite Auxiliary Arm; artifice as you like; only the ultimate needs Mastery 1, the rest does not matter |
+| Liino | Bedazzling Night Debut or Golden Age | LYNX or Eternal Xiranite | since Gilberta already wears Eternal Xiranite, Liino takes LYNX for survivability: LYNX Cuirass T1, LYNX Gauntlets T1 and LYNX Slab plus Eternal Xiranite Bracing Slab T1; artifice: Ultimate Gain Efficiency = Will = main attribute > Agility; skill priority: battle skill = ultimate > combo skill > basic attack |
 
 ### Argent Flow main DPS Arts nuke team
 
