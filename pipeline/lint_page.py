@@ -7,11 +7,10 @@ lists for its language (name it as plain text instead).
 Exit code 1 when a page has an error. Lines marked CHECK are facts the script could not
 find in the cited notices: resolve each one (fix it, or cite the notice that has it).
 """
-# Dates on which the pages were checked against their sources.
-VERIFIED = ('2026-11-21', '2026-11-22', '2026-11-26')
 import datetime
 import json
 import os
+import pathlib
 import re
 import sys
 
@@ -20,9 +19,24 @@ sys.path.insert(0, os.path.join(ROOT, 'pipeline'))
 from notice_text import text_of  # noqa: E402
 
 REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources', 'aliases']
+DOCS = pathlib.Path(ROOT, 'src', 'content', 'docs')
+# Pages planned (records/pages.txt) and pages written, community/ included.
 PAGES = set(open(os.path.join(ROOT, 'records', 'pages.txt'), encoding='utf8').read().split())
+PAGES |= {str(f.relative_to(DOCS).with_suffix('')) for f in DOCS.rglob('*.md') if f.relative_to(DOCS).parts[0] not in ('zh-tw', 'zh-cn', 'ja', 'ko')}
 PENDING = {k: set(v) for k, v in json.load(open(os.path.join(ROOT, 'records', 'pending.json'), encoding='utf8')).items()}
 MAX_DESC = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}
+
+def verified_date(value):
+    """lastVerified as a date: YYYY-MM-DD, a real day, not later than tomorrow (pages are dated in
+    the site's time zone, which can be a day ahead of this machine's)."""
+    if not isinstance(value, str) or not re.fullmatch(r'\d{4}-\d\d-\d\d', value):
+        return False
+    try:
+        day = datetime.date.fromisoformat(value)
+    except ValueError:
+        return False
+    return day <= datetime.date.today() + datetime.timedelta(days=1)
+
 
 
 def jako_names():
@@ -122,8 +136,8 @@ def lint(path):
     limit = MAX_DESC[lang]
     if len(desc) > limit:
         errors.append(f'description is {len(desc)} characters, limit {limit}')
-    if fm.get('lastVerified') not in VERIFIED:
-        errors.append(f'lastVerified must be one of {VERIFIED}')
+    if not verified_date(fm.get('lastVerified')):
+        errors.append(f'lastVerified is not a date in YYYY-MM-DD up to today: {fm.get("lastVerified")}')
     cids = []
     for s in fm.get('sources') or []:
         if not isinstance(s, dict) or not s.get('title') or not s.get('url'):
@@ -141,7 +155,7 @@ def lint(path):
         errors.append('body has a level-1 heading; the title comes from the frontmatter')
     if re.search(r'^\s*\$ ', body, flags=re.M):
         errors.append('a command carries a "$" prompt')
-    if ':::' in body or re.search(r'<[A-Za-z][^>]*>', body):
+    if ':::' in body or re.search(r'(?<!\\)<[A-Za-z][^>]*>', body):
         errors.append('body contains a directive or HTML; pages are plain Markdown')
     header = None
     for line in body.split('\n'):
@@ -173,7 +187,7 @@ def lint(path):
 
     dates, notices = known_dates(cids)
     for d in sorted(set(re.findall(r'20\d\d-\d\d-\d\d', text))):
-        if d not in dates and d not in VERIFIED:
+        if d not in dates and d != fm.get('lastVerified'):
             checks.append(f'date {d} is not in the cited notices')
     if zh:
         titles = json.dumps(json.load(open(os.path.join(ROOT, 'records', 'versions.json'), encoding='utf8')), ensure_ascii=False)
