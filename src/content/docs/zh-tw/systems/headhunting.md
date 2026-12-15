@@ -4,7 +4,7 @@ description: 《明日方舟：終末地》的尋訪：6 星基礎機率 0.8%，
 appliesTo: 《明日方舟：終末地》國際版，1.7 版
 caveat: 80 次的 6 星計數會從一期特許尋訪繼承到下一期；120 次的機率提升保底在每期特許尋訪結束時重置，重構尋訪則是同名的所有期合計只有一次。
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - Headhunting rates and pity
   - 寻访概率与保底
@@ -63,6 +63,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/5204
   - title: 「致每一個飄遊之願」重構尋訪#1與「飄行申領」重構申領#1開放
     url: https://endfield.gryphline.com/en-us/news/8992
+  - title: 「緋紅瑰寶」重構尋訪#1與「赤獠申領」重構申領#1開放
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: 「尋遺散記」版本更新說明
     url: https://endfield.gryphline.com/en-us/news/0758
   - title: "NGA 論壇討論串：基礎尋訪 300 次自選"
@@ -131,7 +133,7 @@ sources:
 
 ## 復刻武器池（重構申領）
 
-每場重構尋訪都有一個同時開啟、同時結束的重構申領，也就是同一次復刻的武器池。這兩期重構申領都沿用原申領的 7 把 6 星武器，其中一把為機率提升武器。它和一般武庫申領的規則差別在於哪些計數會繼承：
+每場重構尋訪都有一個同時開啟、同時結束的重構申領，也就是同一次復刻的武器池。到 1.7 版為止的每一期重構申領都沿用原申領的 7 把 6 星武器，其中一把為機率提升武器。它和一般武庫申領的規則差別在於哪些計數會繼承：
 
 | 規則 | 武庫申領 | 重構申領 |
 | --- | --- | --- |

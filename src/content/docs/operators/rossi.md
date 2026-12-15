@@ -4,7 +4,7 @@ description: "Rossi is a 6-star Physical Guard with a sword; limited, rate-up in
 appliesTo: "Arknights: Endfield, global service, Version 1.7; skill texts and stats from game data 1.7"
 caveat: "A limited operator stays in the pool of the two Chartered Headhunting banners after its own, without rate-up, then leaves the pool; limited operators are never added to Basic Headhunting. Rossi returned as the rate-up operator of RE-Factor Headhunting Precious Scarlet."
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "洛西"
   - "洛茜"
@@ -23,7 +23,7 @@ sources:
   - title: "Fists of No Regrets Chartered Headhunting"
     url: https://endfield.gryphline.com/en-us/news/0759
   - title: "Precious Scarlet RE-Factor Headhunting #1"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "Old Deep Water Dies, by Rising Tide It is Denied Version Update Notes"
     url: https://endfield.gryphline.com/en-us/news/8907
   - title: "Dreamscape of Wind and Snow Version Update Notes"

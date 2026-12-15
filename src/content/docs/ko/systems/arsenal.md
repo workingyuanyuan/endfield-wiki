@@ -4,7 +4,7 @@ description: "《명일방주: 엔드필드》의 무기 뽑기인 무기고 신
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전"
 caveat: "일반 무기고 신청은 개방 시점의 특별 허가 헤드헌팅부터 세어 3번째 특별 허가 헤드헌팅과 함께 종료되므로 여러 신청이 동시에 열린다. 무결 기질은 분해할 수 없으며, 기질이 2,000개에 도달하면 더는 주울 수 없다."
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - Arsenal and Essences
   - 武庫申領與基質
@@ -61,6 +61,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/2659
   - title: "「떠도는 모든 소망에게」 재구축 헤드헌팅#1 및 「표류 신청」 재구축 신청#1 개방"
     url: https://endfield.gryphline.com/en-us/news/8992
+  - title: "「붉은색의 진주」 재구축 헤드헌팅#1 및 「적아 신청」 재구축 신청#1 개방"
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "Endfield Talos Wiki, Arsenal Exchange(비용, 확률, 가격, 확정)"
     url: https://endfield.wiki.gg/wiki/Arsenal_Exchange
   - title: "Endfield Talos Wiki, Headhunting"

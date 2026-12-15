@@ -4,7 +4,7 @@ description: "ラストライトは大剣を使う星6・寒冷属性の突撃�
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。スキル説明と数値はゲームデータ 1.7 による"
 caveat: "ラストライトが出現率アップ対象になったことはない。ラストライトはすべての特別スカウトの対象に含まれる恒常の星6オペレーター5人の1人である。"
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "Last Rite"
   - "別禮"
@@ -23,7 +23,7 @@ sources:
   - title: "「ひらり漂うすべての願いへ」再現スカウト#1のお知らせ"
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: "「スカーレットパール」再現スカウト#1のお知らせ"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "「潮起ち、故淵離る」バージョンアップデートの説明"
     url: https://endfield.gryphline.com/en-us/news/8907
   - title: "「春の暁、訪れし時」バージョンアップデートの説明"
