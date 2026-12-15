@@ -11,14 +11,16 @@ aliases:
   - "影拓丰碑攻略"
   - "影拓豐碑攻略"
   - "Umbral Monument guide"
-appliesTo: "Version 1.7, CN server; 5 guides by YZ-月咒, 大毛猴猴, 让你爱上学习 (Bilibili, published 2026-12-02 to 2026-12-09; read 2026-12-10, 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.7, CN server; 6 guides by YZ-月咒, 大毛猴猴, 让你爱上学习 (Bilibili, published 2026-12-02 to 2026-12-09; read 2026-12-10, 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略 (Bilibili, YZ-月咒, 2026-12-09)"
     url: https://www.bilibili.com/video/BV19VCezCEDc/
   - title: "【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略 (Bilibili, 大毛猴猴, 2026-12-09)"
     url: https://www.bilibili.com/video/BV1eQCezmE4r/
+  - title: "影拓丰碑暴君武装满级镀层攻略：聂菲斯 (Bilibili, 让你爱上学习, 2026-12-09)"
+    url: https://www.bilibili.com/video/BV1RiCqzsEZd/
   - title: "影拓丰碑暴君武装满级镀层攻略：三位一体 (Bilibili, 让你爱上学习, 2026-12-03)"
     url: https://www.bilibili.com/video/BV1tLkyzFEqR/
   - title: "影拓豐碑暴君武裝滿級鍍層攻略：三位一體 (YouTube, 让你爱上学习, 2026-12-04)"
@@ -284,3 +286,41 @@ sources:
 | Operator | Weapon (大毛猴猴) | Gear set | Note |
 | --- | --- | --- | --- |
 | Ardelia | — | LYNX | the LYNX set built for HP; on screen the 3-piece effect is active and the gear adds HP +82.8% |
+
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1RiCqzsEZd/) |
+| --- | --- |
+| Tip | The creator finds difficulty Ⅷ of this stage a little easier than Nefarious Revealed: Triaggelos: it demands less survivability and little damage, so most teams don't find it hard. |
+| Tip | Nefarith opens with a cross-slash skill that first fires two rounds of energy waves: these cannot be dodged, so jump over them; the fire walls that follow cannot be jumped. |
+| Tip | The cross slash comes in many combinations of waves, directions and fire walls, but however it varies, the answer is the same: make good use of the R-key Xiranite support. |
+| Reason | The creator says that at difficulty 5 the Xiranite support is a heavily weakened version, with a much smaller range than the original and a 14 s cooldown, so every use has to be timed. |
+| Tip | When the first two rounds of the cross slash's energy waves are not fire walls, jump over them where you can and use the time to run toward Nefarith, since running covers ground faster than floating in the air. |
+| Tip | Wait until a fire wall is almost on you before taking off with R; near Nefarith, a green mark over her head means she is in range, and the attack button then gives a Dive Attack that interrupts her. |
+| Tip | Keep watching for vertical energy waves while airborne: they can knock you out of the air. |
+| Tip | While time is stopped, Nefarith teleports next to you and sets up one of two base variants: dodge the quick diagonal slash, and jump the one that leaves a sweep on your left and then on your right. |
+| Tip | From the moment time stops, press dodge as fast as you can; if the quick diagonal slash comes, the dodge fires the instant time resumes and avoids it cleanly. |
+| Tip | If it is the sweep, she takes longer to set it up: mash the space bar once she leaves the first sweep, and you jump the moment time resumes to avoid it. |
+| Tip | In 暴君武装 she may add a ranged attack before the close slash: jump the energy wave and dodge the projectiles; they come paired with the melee moves, so handle the first melee move before the ranged one. |
+| Tip | After Nefarith calls out the two lines that announce this skill, she rises into the air for a long red-circle charge, and unless interrupted she unleashes a huge-area attack that cannot be dodged. |
+| Reason | During the charge she sometimes sends out a mass of purple projectiles that look slow at first, then suddenly fly at you and take you down. |
+| Tip | Treat this aerial charge like the cross slash: close in a little, then fly up and interrupt Nefarith. |
+| Reason | The phase 2 shield comes up very often and is especially nasty for melee operators: while it is up, a controlled melee operator's basic attacks keep getting interrupted before even the second hit, though skills still cast normally. |
+| Tip | In 暴君武装, while shielded she intermittently targets the controlled operator with a red circle and a stream of projectiles; when you see a red circle following you underfoot, hold the sprint button and run. |
+| Tip | No buff icon marks the shield: look for clearly visible red-purple flames on Nefarith, or otherwise go in and find out. |
+| Tip | To end the shield, interrupt the red circle of any of Nefarith's skills; she puts up a new one once she recovers from the interrupt. |
+| Reason | The creator rates the move he calls the "double quake" the most dangerous: the first quake has no red circle and a wide area, a hit launches you so high that the second quake arrives as you land, so any hit means the full damage and can easily wipe the team. |
+| Tip | Against the double quake, take off first: as soon as Nefarith plants her sword and the ground cracks, fly up with R, hold in the air, and drop with a Dive Attack once her red circle appears. |
+| Reason | The rift-tearing move must be interrupted: otherwise, once she tears the rift open she stops time, charges in and spears the controlled operator, which cannot be avoided and takes about two thirds of their HP. |
+| Tip | The rift-tearing move starts by knocking everyone far back: get up at once, rush back to Nefarith and break her charge quickly with a battle skill followed by a combo skill. |
+| Tip | For an interrupt, skills come out faster than the Xiranite support. |
+| Tip | When the dragon form flies up, sends two dragon breaths at the ground and then charges an energy ball during a red-circle charge, handle it like the phase 1 energy waves: jump the two sweeps the breaths create, close in and interrupt with the Xiranite support. |
+| Reason | During the breath bombing the flying Nefarith carries a red circle, but she flies fast and the Xiranite support's range is small: interrupting her means reaching the middle of her flight path, getting airborne early and starting the Dive Attack half a second before she arrives, which takes some practice. |
+| Tip | The creator suggests not bothering with the breath bombing at all and simply leaving its area. |
+| Tip | Fighting up close with a melee operator, the controlled operator is sometimes seized by Nefarith's giant hand and cannot use skills; interrupt the red circle that appears on her at the same time with the other operators' skills. |
+| Tip | A mechanic added by the difficulty Ⅶ modifier: Nefarith periodically pins a random non-controlled operator with an Ankhor, which breaking a red circle does not undo; you have to deal enough damage to that Ankhor to free them. |
+| Tip | While hitting the Ankhor, keep an eye on Nefarith's moves, so she does not catch you out and finish you in one go. |
+| Tip | At difficulty Ⅷ, once phase 2 is below 15% HP a duel begins: the other three operators are pinned and her HP bar barely moves; you win by Staggering Nefarith and landing a Finisher, and only interrupting her red-circle charges builds that Stagger. |
+| Tip | In the duel, skills and Final Strikes build no Stagger on her; interrupted red-circle charges do, and after five of them you can finish her with a Finisher. |
+| Tip | In the duel the Xiranite support's cooldown is back to normal, about two or three seconds, so keep flying up with R and interrupt together with the controlled operator's battle skill. |
+| Tip | For the controlled operator in the final phase the creator recommends operators whose own battle skill triggers their own combo skill, such as Kay, Arcane and Argent Flow; or just roll over it with Ember. |
+| Tip | Players less sure of their control should bring an extra survival slot, or taking too many hits may let Combustion kill the controlled operator. |
+| Tip | In the creator's tests every team except the Typhoeus team clears it easily as long as it brings a healer and handles every red circle, so he gives no team recommendation. |

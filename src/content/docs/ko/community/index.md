@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "명일방주: 엔드필드 플레이어 공략: Bilibili, NGA 공략 57건이 오퍼레이터 33명과 주제 3개에 준 조언."
+description: "명일방주: 엔드필드 플레이어 공략: Bilibili, NGA 공략 56건이 오퍼레이터 33명과 주제 3개에 준 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "1.0 버전, 1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 중국 서버; 让你爱上学习, 叫我棉被, 终末协约攻略组, YZ-月咒, bluemushoom, 流曳, 爱画画的暮雨, 春风满马, 大毛猴猴, Butterfly_Core, 再见261의 공략 57건(Bilibili, NGA, 2026-01-20~2026-12-13 게시, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15 확인)"
-lastVerified: 2026-12-15
+appliesTo: "1.0 버전, 1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 중국 서버; 让你爱上学习, 叫我棉被, 终末协约攻略组, 再见261, bluemushoom, 流曳, 爱画画的暮雨, 春风满马, YZ-月咒, 大毛猴猴, Butterfly_Core의 공략 56건(Bilibili, NGA, 2026-01-20~2026-12-13 게시, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16 확인)"
+lastVerified: 2026-12-16
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-07-16)"
@@ -20,18 +20,8 @@ sources:
     url: https://www.bilibili.com/video/BV1Qt6YBCEci/
   - title: "瞭解你的艾爾黛拉：萌新之友！武裝&配隊&打法全面講解 (YouTube, 让你爱上学习, 2026-06-12)"
     url: https://www.youtube.com/watch?v=fWQhyLYgIgo
-  - title: "明河：物理猛击？殷雷核爆！干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV14Mxd6vE1B/
-  - title: "明河：物理猛擊？殷雷核爆！幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-11-06)"
-    url: https://www.youtube.com/watch?v=m3jRclC6QcA
-  - title: "【终末地】明河首日攻略 电队大C&物理队大拐 队伍解析+养成推荐 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-05)"
-    url: https://www.bilibili.com/video/BV1HWxZ6AEqd/
-  - title: "【終末地】明河首日攻略 電隊大C&物理隊大拐 隊伍解析+養成推薦 (YouTube, 叫我棉被, 终末协约攻略组, 2026-11-09)"
-    url: https://www.youtube.com/watch?v=-2QWpxQ38ps
-  - title: "【终末地】明河 拒绝背轴攻略！养成作业+省心操作讲解 已更新：明河核爆队 物理猛击队 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-07)"
-    url: https://www.bilibili.com/video/BV1tm4E6TEM6/
-  - title: "【小马核爆队】明河x意诀x洁尔佩塔x梨诺| 2级腐蚀核爆轴&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-30)"
-    url: https://www.bilibili.com/video/BV1zV1XzVEun/
+  - title: "【终末地出装2.0】明河的出装误区 (Bilibili, 再见261, 2026-12-07)"
+    url: https://www.bilibili.com/video/BV1vmkUzXE9a/
   - title: "卡缪：三相之力，火队必练，干员实战讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-06-26)"
     url: https://www.bilibili.com/video/BV1dD756jESM/
   - title: "卡繆：三相之力，火隊必練，幹員實戰講解，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-06-27)"
@@ -78,6 +68,8 @@ sources:
     url: https://www.bilibili.com/video/BV1UeE46zE99/
   - title: "骏卫超级加强 (Bilibili, Butterfly_Core, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1QJykzvEq2/
+  - title: "配上新装备后，骏卫直接变成终末地 2.0 的角色！ (Bilibili, 再见261, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV15AymzQESE/
   - title: "【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-11-23)"
     url: https://www.bilibili.com/video/BV1BJyDzqEmz/
   - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-12-12)"
@@ -110,8 +102,8 @@ sources:
     url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-07-16)"
     url: https://bbs.nga.cn/read.php?tid=46216467
-  - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-11-05)"
-    url: https://bbs.nga.cn/read.php?tid=46216467
+  - title: "【终末地出装2.0】小陈篇：三套选择各有千秋 (Bilibili, 再见261, 2026-12-04)"
+    url: https://www.bilibili.com/video/BV1tVkHzwERJ/
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-07-16)"
     url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-09-02)"
@@ -152,6 +144,8 @@ sources:
     url: https://www.bilibili.com/video/BV19VCezCEDc/
   - title: "【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略 (Bilibili, 大毛猴猴, 2026-12-09)"
     url: https://www.bilibili.com/video/BV1eQCezmE4r/
+  - title: "影拓丰碑暴君武装满级镀层攻略：聂菲斯 (Bilibili, 让你爱上学习, 2026-12-09)"
+    url: https://www.bilibili.com/video/BV1RiCqzsEZd/
 ---
 
 ## 오퍼레이터
@@ -203,10 +197,7 @@ sources:
 | 让你爱上学习 | [诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV1LfN669Ewt/) | 2026-07-16 | 중국 서버 | 1.4 버전 | [결](/ko/operators/arcane/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】诀 双形态最佳配队＋细节养成攻略 智诀主C队/伊冯诀冰队/别礼诀冰队](https://www.bilibili.com/video/BV1F5Kz6ZE4C/) | 2026-07-19 | 중국 서버 | 1.4 버전 | [결](/ko/operators/arcane/) |
 | 让你爱上学习 | [了解你的艾尔黛拉：萌新之友！武装&配队&打法全面讲解](https://www.bilibili.com/video/BV1Qt6YBCEci/)([YouTube](https://www.youtube.com/watch?v=fWQhyLYgIgo)) | 2026-01-30 | 중국 서버 | 1.0 버전 | [아델리아](/ko/operators/ardelia/) |
-| 让你爱上学习 | [明河：物理猛击？殷雷核爆！干员实战攻略，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV14Mxd6vE1B/)([YouTube](https://www.youtube.com/watch?v=m3jRclC6QcA)) | 2026-11-05 | 중국 서버 | 1.6 버전 | [명하](/ko/operators/argent-flow/) |
-| 叫我棉被, 终末协约攻略组 | [【终末地】明河首日攻略 电队大C&物理队大拐 队伍解析+养成推荐](https://www.bilibili.com/video/BV1HWxZ6AEqd/)([YouTube](https://www.youtube.com/watch?v=-2QWpxQ38ps)) | 2026-11-05 | 중국 서버 | 1.6 버전 | [명하](/ko/operators/argent-flow/) |
-| 叫我棉被, 终末协约攻略组 | [【终末地】明河 拒绝背轴攻略！养成作业+省心操作讲解 已更新：明河核爆队 物理猛击队](https://www.bilibili.com/video/BV1tm4E6TEM6/) | 2026-11-07 | 중국 서버 | 1.6 버전 | [명하](/ko/operators/argent-flow/) |
-| YZ-月咒 | [【小马核爆队】明河x意诀x洁尔佩塔x梨诺／ 2级腐蚀核爆轴&装备养成推荐](https://www.bilibili.com/video/BV1zV1XzVEun/) | 2026-11-30 | 중국 서버 | 1.6 버전 | [명하](/ko/operators/argent-flow/) |
+| 再见261 | [【终末地出装2.0】明河的出装误区](https://www.bilibili.com/video/BV1vmkUzXE9a/) | 2026-12-07 | 중국 서버 | 1.7 버전 | [명하](/ko/operators/argent-flow/) |
 | 让你爱上学习 | [卡缪：三相之力，火队必练，干员实战讲解，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV1dD756jESM/)([YouTube](https://www.youtube.com/watch?v=gSJ1AVlGItY)) | 2026-06-26 | 중국 서버 | 1.3 버전 | [카뮤](/ko/operators/camille/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】卡缪攻略 T0连击拐 最佳配队推荐+细节养成作业 莱万汀火队/物理混伤队](https://www.bilibili.com/video/BV161TT6gEnc/) | 2026-06-28 | 중국 서버 | 1.3 버전 | [카뮤](/ko/operators/camille/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 중국 서버 | 1.4 버전 | [엠버](/ko/operators/ember/) |
@@ -226,6 +217,7 @@ sources:
 | 让你爱上学习 | [弭弗：左拳伤害高，右拳高伤害！干员实战讲解，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV1cT7r6hEiy/)([YouTube](https://www.youtube.com/watch?v=K_9egebRkik)) | 2026-06-05 | 중국 서버 | 1.3 버전 | [미브](/ko/operators/mi-fu/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】弭弗攻略 新时代物理大C 最佳配队推荐+细节养成作业 物理队/物法混伤队/碎冰队](https://www.bilibili.com/video/BV1UeE46zE99/) | 2026-06-07 | 중국 서버 | 1.3 버전 | [미브](/ko/operators/mi-fu/) |
 | Butterfly_Core | [骏卫超级加强](https://www.bilibili.com/video/BV1QJykzvEq2/) | 2026-11-25 | 중국 서버 | 1.7 버전 | [포그라니치니크](/ko/operators/pogranichnik/) |
+| 再见261 | [配上新装备后，骏卫直接变成终末地 2.0 的角色！](https://www.bilibili.com/video/BV15AymzQESE/) | 2026-11-26 | 중국 서버 | 1.7 버전 | [포그라니치니크](/ko/operators/pogranichnik/) |
 | 爱画画的暮雨 | [【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？](https://www.bilibili.com/video/BV1BJyDzqEmz/) | 2026-11-23 | 중국 서버 | 1.7 버전 | [로시](/ko/operators/rossi/) |
 | 让你爱上学习 | [洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学](https://www.bilibili.com/video/BV1uiyAzHE1Z/) | 2026-12-12 | 중국 서버 | 1.7 버전 | [로시](/ko/operators/rossi/) |
 | 爱画画的暮雨 | [【终末地】洛茜复刻，附着转换，极致爆发的红色大运，是否值得抽取？](https://www.bilibili.com/video/BV1egC1zLEXd/) | 2026-12-13 | 중국 서버 | 1.7 버전 | [로시](/ko/operators/rossi/) |
@@ -239,7 +231,7 @@ sources:
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-03-14 | 중국 서버 | 1.1 버전 | [알레쉬](/ko/operators/alesh/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-08-09 | 중국 서버 | 1.4 버전 | [아크라이트](/ko/operators/arclight/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 중국 서버 | 1.4 버전 | [아비웨나](/ko/operators/avywenna/) |
-| bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-11-05 | 중국 서버 | 1.6 버전 | [진천우](/ko/operators/chen-qianyu/) |
+| 再见261 | [【终末地出装2.0】小陈篇：三套选择各有千秋](https://www.bilibili.com/video/BV1tVkHzwERJ/) | 2026-12-04 | 중국 서버 | 1.7 버전 | [진천우](/ko/operators/chen-qianyu/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 중국 서버 | 1.4 버전 | [판](/ko/operators/da-pan/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-09-02 | 중국 서버 | 1.5 버전 | [펠리카](/ko/operators/perlica/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 중국 서버 | 1.4 버전 | [스노우샤인](/ko/operators/snowshine/) |
@@ -257,3 +249,4 @@ sources:
 | 大毛猴猴 | [【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说](https://www.bilibili.com/video/BV1QTkyzeEN3/) | 2026-12-03 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
 | YZ-月咒 | [【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略](https://www.bilibili.com/video/BV19VCezCEDc/) | 2026-12-09 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
 | 大毛猴猴 | [【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略](https://www.bilibili.com/video/BV1eQCezmE4r/) | 2026-12-09 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
+| 让你爱上学习 | [影拓丰碑暴君武装满级镀层攻略：聂菲斯](https://www.bilibili.com/video/BV1RiCqzsEZd/) | 2026-12-09 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
