@@ -6,15 +6,38 @@ aliases:
   - "ポグラニチニク攻略"
   - "포그라니치니크 공략"
   - "骏卫攻略"
-appliesTo: "Version 1.7, CN server; 1 guide by Butterfly_Core (Bilibili, published 2026-11-25; read 2026-12-09)"
-lastVerified: 2026-12-09
+appliesTo: "Version 1.7, CN server; 2 guides by 再见261, Butterfly_Core (Bilibili, published 2026-11-25 to 2026-11-26; read 2026-12-09, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "配上新装备后，骏卫直接变成终末地 2.0 的角色！ (Bilibili, 再见261, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV15AymzQESE/
   - title: "骏卫超级加强 (Bilibili, Butterfly_Core, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1QJykzvEq2/
 ---
 
 ## Weapons and gear
+
+|  | [再见261](https://www.bilibili.com/video/BV15AymzQESE/) |
+| --- | --- |
+| Tip | The launch-era guides' gear for Pogranichnik is out of date, because gear made for him has just been released; the creator stresses this for new players. |
+| Reason | The newly released Frontiers pieces carry Will and Agility, which match Pogranichnik's two attributes (on screen: Frontiers LITE Armor Will +87, Agility +58, Ultimate Gain Efficiency +12.3%; Frontiers LITE Gloves Will +65, Agility +43, Ultimate Gain Efficiency +20.5%; Frontiers Compressed Slab Will +32, Agility +21, Arts Intensity +41). |
+| Tip | The Frontiers pieces Pogranichnik wore before had main stats and substats that did not suit him. |
+| Reason | The new Frontiers pieces have the right main stats and substats throughout: the armor and gloves bring charge efficiency and the kits bring Arts Intensity, which the creator sees as what Pogranichnik needs most. |
+| Tip | Three pieces complete the set, and there are two choices for the fourth; plan 1, for support, takes the piece with an Arts Intensity substat: on screen Frontiers LITE Armor, Frontiers LITE Gloves and two Frontiers Compressed Slab, for gear totals of Arts Intensity +82 and Ultimate Gain Efficiency +42.7%. |
+| Tip | Plan 2 takes a Eternal Xiranite piece with a charge substat as the fourth, on screen Eternal Xiranite Bracing Slab T1 (Ultimate Gain Efficiency +24.6%), for gear totals of Arts Intensity +41 and Ultimate Gain Efficiency +67.4%. |
+| Tip | Which plan to use depends on the weapon; Pogranichnik has four usable weapons: Never Rest, Thermite Cutter, Eminent Repute and Fortmaker. |
+| Tip | Of the four, only Fortmaker adds ultimate charge; in the creator's test, with it plan 1 gives enough charge: two cycles of the physical team fill the ultimate exactly. |
+| Reason | Fortmaker's drawback is its Intellect main stat, which leaves Pogranichnik with no damage at all; that used to be no problem since he had no damage anyway, but with the new set's main stats and substats right he can now deal some. |
+| Tip | So the weapon is better chosen from the other three (Thermite Cutter, Eminent Repute, Never Rest): they have the right main stat and stronger support; the creator recommends Thermite Cutter most. |
+| Tip | But none of those three gives charge: without Potential 4, plan 1 leaves Pogranichnik's ultimate just short after two cycles, so switch to plan 2 and give up some Arts Intensity to secure the charge. |
+| Tip | With Potential 4 (Shield of Talos-II), Pogranichnik can stay on plan 1 even with those three weapons; its charge is enough. |
+| Tip | The pinned comment gives another support-leaning build: a standalone Deep Rampart piece for the gloves (Deep Rampart Gauntlets) and substats piled onto Arts Intensity; in its picture the armor and the two kits have the same icons as Frontiers LITE Armor and Frontiers Compressed Slab in the video. |
+| Reason | Pinned comment: this set casts the ultimate once every 3 rounds; its Breach is especially strong because Arts Intensity reaches 152; the creator passes on a player's comment that with Potential 4 it can also cast it every 2 cycles. |
+| Tip | The creator agrees with a viewer's report that a Potential 4 Pogranichnik in the new Frontiers armor, two new Frontiers kits and Deep Rampart Gauntlets reaches 152 Arts Intensity with enough charge; the creator says that maxes out Arts Intensity. |
+| Tip | If the Deep Rampart Gauntlets build falls short of an ultimate every two cycles, that is fine: cast it every 3 cycles; on single-boss stages in particular, 3 cycles often just reach the Stagger, so the rotation lines up with one ultimate per 3 cycles. |
+| Tip | If you really want Pogranichnik's own damage, go straight for kits with the main attribute. |
+| Tip | Replying to a viewer whose gear picture shows a Eternal Xiranite kit and a Frontiers kit with Physical DMG, the creator says the kit is wrong: the Frontiers kit should be the one with Arts Intensity (Frontiers Compressed Slab in the video). |
 
 | Item | Gain ([Butterfly_Core](https://www.bilibili.com/video/BV1QJykzvEq2/)) | Conditions |
 | --- | --- | --- |
@@ -29,6 +52,13 @@ sources:
 | Reason | In the Argent Flow physical team, do not put Pogranichnik in Type 50 Yinglung for his own damage: the team-wide damage bonus he gives in Frontiers is worth far more than that small gain to himself. |
 
 ## Teams and rotations
+
+### physical team
+
+|  | [再见261](https://www.bilibili.com/video/BV15AymzQESE/) |
+| --- | --- |
+| Members | [Argent Flow](/operators/argent-flow/) + [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | the creator says new players are all advised to play the physical team; the team on screen is Argent Flow, Endministrator, Chen Qianyu and a level 80 Pogranichnik, with Mi Fu in place of Endministrator in the second combat test and at the end |
 
 |  | [Butterfly_Core](https://www.bilibili.com/video/BV1QJykzvEq2/) |
 | --- | --- |
