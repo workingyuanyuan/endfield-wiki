@@ -55894,6 +55894,1713 @@
     "ja": "投稿者の実測では、{op:提弗洛斯}編成を除き、どの編成でも回復役を1人入れて赤い円をすべて処理すれば楽に戦えるため、編成の推奨はしていない。",
     "ko": "제작자가 직접 시험해 보니 {op:提弗洛斯} 파티를 제외하면 어떤 파티든 치유 담당을 데려가고 빨간 원을 모두 처리하면 쉽게 싸울 수 있어, 파티 추천은 하지 않는다."
    }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "team",
+   "at": 9,
+   "key": "新自然队",
+   "label": {
+    "zh-tw": "新自然隊",
+    "en": "new Nature team",
+    "ja": "新自然チーム",
+    "ko": "새 자연 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "诀",
+     "佩丽卡",
+     "艾尔黛拉",
+     "噗切娜"
+    ],
+    [
+     "梨诺",
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:诀}為意志形態；沒有{op:诀}時可選{op:佩丽卡}、{op:艾尔黛拉}或{op:噗切娜}，沒有{op:梨诺}時可選{op:洁尔佩塔}；示範中四人皆為 90 級，1 分 25 秒通關",
+    "en": "{op:诀} in the Will form; without {op:诀}, take {op:佩丽卡}, {op:艾尔黛拉} or {op:噗切娜}, and without {op:梨诺}, {op:洁尔佩塔}; in the demo all four are level 90 and the clear takes 1 min 25 s",
+    "ja": "{op:诀}は意志形態。{op:诀}がいなければ{op:佩丽卡}・{op:艾尔黛拉}・{op:噗切娜}、{op:梨诺}がいなければ{op:洁尔佩塔}を選べる。実演では4人ともLv.90で、1分25秒でクリア",
+    "ko": "{op:诀}은 의지 형태. {op:诀}이 없으면 {op:佩丽卡}, {op:艾尔黛拉}, {op:噗切娜} 중에서, {op:梨诺}가 없으면 {op:洁尔佩塔}를 고를 수 있다. 시연에서는 네 명 모두 90레벨이며 1분 25초에 클리어"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "reason",
+   "at": 15,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "作者評估，跟舊的{op:提弗洛斯}隊比，這隊無論單體、群體，還是失誤空間與操作感，整體都更強。",
+    "en": "In the creator's view this team beats older {op:提弗洛斯} teams overall: on one target or many, and in forgiveness and feel.",
+    "ja": "投稿者の評価では、この編成は旧来の{op:提弗洛斯}チームより、単体・集団どちらでも、ミスへの強さと操作感でも全体的に上回る。",
+    "ko": "제작자가 보기에 이 파티는 예전 {op:提弗洛斯} 파티보다 단일·다수 어느 쪽이든, 실수에 대한 여유와 조작감에서도 전반적으로 낫다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "reason",
+   "at": 22,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "作者提醒要按的鍵比舊隊多：{op:梨诺}的連攜技靠{op:小刻}戰技帶來的燃燒觸發，因此一輪充能軸裡{op:小刻}得放三次連攜技。",
+    "en": "The creator warns it takes more input than the old team: {op:梨诺}'s combo skill fires off the Combustion from {op:小刻}'s battle skill, so {op:小刻} must use her combo skill three times per charge round.",
+    "ja": "投稿者は、旧編成より操作が増えると注意する。{op:梨诺}の連携技は{op:小刻}の戦技による燃焼で発動するので、チャージの回し1周で{op:小刻}は連携技を3回使う必要がある。",
+    "ko": "제작자는 예전 파티보다 조작이 늘어난다고 주의를 준다. {op:梨诺}의 연계 스킬은 {op:小刻}의 배틀 스킬이 건 연소로 발동하므로, 충전 순서 한 바퀴에 {op:小刻}가 연계 스킬을 세 번 써야 한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "at": 30,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "整套流程分為充能軸、充能軸、爆發軸三段，{op:提弗洛斯}分別射出 9 箭、5 箭、14 箭；三段都由{op:小刻}的戰技起手。",
+    "en": "The routine has three parts, a charge round, a second charge round and a burst round, in which {op:提弗洛斯} fires 9, 5 and 14 arrows; all three open with {op:小刻}'s battle skill.",
+    "ja": "流れはチャージの回し、チャージの回し、バーストの回しの3段で、{op:提弗洛斯}はそれぞれ9矢、5矢、14矢を撃つ。3段とも{op:小刻}の戦技から始める。",
+    "ko": "전체 흐름은 충전 순서, 충전 순서, 폭딜 순서의 세 단계이며, {op:提弗洛斯}가 각각 9발, 5발, 14발을 쏜다. 세 단계 모두 {op:小刻}의 배틀 스킬로 시작한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "at": 40,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "每輪充能軸的三次{op:小刻}連攜技，分別由{op:小刻}、{op:诀}、{op:提弗洛斯}各觸發一次。",
+    "en": "In each charge round, {op:小刻}'s three combo skills are triggered once each by {op:小刻}, {op:诀} and {op:提弗洛斯}.",
+    "ja": "チャージの回しごとの{op:小刻}の連携技3回は、{op:小刻}・{op:诀}・{op:提弗洛斯}がそれぞれ1回ずつ発動させる。",
+    "ko": "충전 순서마다 {op:小刻}의 연계 스킬 세 번은 {op:小刻}, {op:诀}, {op:提弗洛斯}가 각각 한 번씩 발동시킨다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "rotation",
+   "at": 55,
+   "team": "新自然队",
+   "variant": {
+    "zh-tw": "第一輪充能軸：飛天 9 箭",
+    "en": "first charge round: 9 arrows in the air",
+    "ja": "チャージの回し1周目：空中で9矢",
+    "ko": "충전 순서 첫 바퀴: 공중에서 9발"
+   },
+   "steps": [
+    {
+     "who": "梨诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "進入姿態",
+      "en": "enters her stance",
+      "ja": "構えに入る",
+      "ko": "자세에 들어간다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "觸發{op:小刻}的第一次連攜技和{op:诀}的連攜技",
+      "en": "triggers {op:小刻}'s first combo skill and {op:诀}'s combo skill",
+      "ja": "{op:小刻}の1回目の連携技と{op:诀}の連携技を発動させる",
+      "ko": "{op:小刻}의 첫 번째 연계 스킬과 {op:诀}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "等{op:小刻}的連攜技冷卻好再放，觸發{op:小刻}的第二次連攜技",
+      "en": "once {op:小刻}'s combo skill is off cooldown; triggers her second combo skill",
+      "ja": "{op:小刻}の連携技のクールタイムが明けてから撃ち、2回目の連携技を発動させる",
+      "ko": "{op:小刻}의 연계 스킬 쿨타임이 끝난 뒤 써서 두 번째 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>普攻",
+     "note": {
+      "zh-tw": "打完重擊後飛天，連射 4 箭",
+      "en": "after the Final Strike, take off and fire 4 arrows",
+      "ja": "重攻撃の後に飛び上がり、4矢連射",
+      "ko": "강력한 일격 후 날아올라 4발 연사"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "刷新空中普攻次數，同時觸發{op:小刻}的第三次連攜技",
+      "en": "resets the airborne basic attack count and triggers {op:小刻}'s third combo skill",
+      "ja": "空中通常攻撃の回数をリセットし、同時に{op:小刻}の3回目の連携技を発動させる",
+      "ko": "공중 일반 공격 횟수를 초기화하고 {op:小刻}의 세 번째 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "在空中繼續射出 5 箭",
+      "en": "5 more arrows in the air",
+      "ja": "空中でさらに5矢",
+      "ko": "공중에서 5발 더"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:小刻}的連攜技冷卻看左下角她頭像旁的灰色進度條",
+    "en": "{op:小刻}'s combo cooldown is the grey bar beside her portrait at the lower left",
+    "ja": "{op:小刻}の連携技のクールタイムは左下の顔アイコン横の灰色のバー",
+    "ko": "{op:小刻}의 연계 스킬 쿨타임은 왼쪽 아래 초상화 옆의 회색 막대"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "at": 88,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "第一輪充能軸結束時，{op:小刻}頭像前的圖示變黑，代表三把武器都丟出去了；之後用她的戰技收回，給敵人掛燃燒，觸發{op:梨诺}的連攜技。",
+    "en": "When the first charge round ends, the icon before {op:小刻}'s portrait turns black, meaning all three weapons are thrown; her battle skill then recalls them, applying Combustion to trigger {op:梨诺}'s combo skill.",
+    "ja": "チャージの回し1周目の終わりに{op:小刻}の顔アイコン前のアイコンが黒くなれば、武器3本を投げ終えた合図。その後戦技で回収すると敵に燃焼が付き、{op:梨诺}の連携技が発動する。",
+    "ko": "충전 순서 첫 바퀴가 끝날 때 {op:小刻} 초상화 앞 아이콘이 검게 변하면 무기 세 개를 모두 던졌다는 뜻이다. 이후 배틀 스킬로 회수하면 적에게 연소가 걸려 {op:梨诺}의 연계 스킬이 발동한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "rotation",
+   "at": 96,
+   "team": "新自然队",
+   "variant": {
+    "zh-tw": "第二輪充能軸：5 箭",
+    "en": "second charge round: 5 arrows",
+    "ja": "チャージの回し2周目：5矢",
+    "ko": "충전 순서 두 번째 바퀴: 5발"
+   },
+   "steps": [
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "觸發三個人的連攜技，這是{op:小刻}的第一次連攜技",
+      "en": "triggers three operators' combo skills, {op:小刻}'s first among them",
+      "ja": "3人の連携技を発動させる。これが{op:小刻}の1回目の連携技",
+      "ko": "세 명의 연계 스킬을 발동시키며, 이것이 {op:小刻}의 첫 번째 연계 스킬"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "等{op:小刻}的連攜技冷卻好再放，觸發她的第二次連攜技",
+      "en": "once {op:小刻}'s combo skill is off cooldown; triggers her second combo skill",
+      "ja": "{op:小刻}の連携技のクールタイムが明けてから撃ち、2回目の連携技を発動させる",
+      "ko": "{op:小刻}의 연계 스킬 쿨타임이 끝난 뒤 써서 두 번째 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "技力充足時放，把啟示點轉為強化箭",
+      "en": "once SP is sufficient; turns Sign points into enhanced arrows",
+      "ja": "SPが足りたら撃ち、啓示ポイントを強化矢に変える",
+      "ko": "스킬 게이지가 충분할 때 써서 계시 포인트를 강화 화살로 바꾼다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>普攻",
+     "note": {
+      "zh-tw": "飛天射出 5 箭",
+      "en": "take off and fire 5 arrows",
+      "ja": "飛び上がって5矢",
+      "ko": "날아올라 5발"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "第三次",
+      "en": "the third",
+      "ja": "3回目",
+      "ko": "세 번째"
+     }
+    }
+   ]
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "at": 122,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "爆發軸別急著開：要等{op:提弗洛斯}的連攜技冷卻好，傷害才能打滿；等待期間先打重擊回技力。",
+    "en": "Do not rush the burst round: wait for {op:提弗洛斯}'s combo skill to come off cooldown so the damage lands in full, and meanwhile use Final Strikes to recover SP.",
+    "ja": "バーストの回しは急がない。{op:提弗洛斯}の連携技のクールタイムが明けるのを待てばダメージを出し切れる。待つ間は重攻撃でSPを回復する。",
+    "ko": "폭딜 순서는 서두르지 않는다. {op:提弗洛斯}의 연계 스킬 쿨타임이 끝나기를 기다려야 피해를 다 낼 수 있고, 기다리는 동안 강력한 일격으로 스킬 게이지를 회복한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "rotation",
+   "at": 132,
+   "team": "新自然队",
+   "variant": {
+    "zh-tw": "第三輪爆發軸：14 箭",
+    "en": "third round, the burst: 14 arrows",
+    "ja": "3周目のバーストの回し：14矢",
+    "ko": "세 번째 바퀴 폭딜 순서: 14발"
+   },
+   "steps": [
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "觸發四個人的連攜技",
+      "en": "triggers all four operators' combo skills",
+      "ja": "4人の連携技を発動させる",
+      "ko": "네 명의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "飛天後連開三個終結技",
+      "en": "take off, then three ultimates in a row",
+      "ja": "飛び上がった後、必殺技を3連発",
+      "ko": "날아오른 뒤 궁극기 3연속"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "回技力",
+      "en": "restores SP",
+      "ja": "SPを回復",
+      "ko": "스킬 게이지 회복"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "掛脆弱和自然附著",
+      "en": "applies Susceptibility and Nature Infliction",
+      "ja": "脆弱と自然付着を付ける",
+      "ko": "취약과 자연 부착을 건다"
+     }
+    },
+    {
+     "who": "梨诺",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "提供增幅",
+      "en": "for her amplification",
+      "ja": "増幅を与える",
+      "ko": "증폭을 준다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "空中射出 5 箭",
+      "en": "5 arrows in the air",
+      "ja": "空中で5矢",
+      "ko": "공중에서 5발"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "亮了就按",
+      "en": "press it as soon as it lights up",
+      "ja": "光ったらすぐ押す",
+      "ko": "불이 들어오면 바로 누른다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "终结技>普攻",
+     "note": {
+      "zh-tw": "5 箭過後開終結技，空中射出 4 箭",
+      "en": "after the 5 arrows, her ultimate, then 4 arrows in the air",
+      "ja": "5矢の後に必殺技を撃ち、空中で4矢",
+      "ko": "5발 뒤 궁극기를 쓰고 공중에서 4발"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "在射第 4 箭時放，觸發{op:提弗洛斯}、{op:小刻}、{op:诀}的連攜技",
+      "en": "cast while the 4th arrow is fired; triggers {op:提弗洛斯}'s, {op:小刻}'s and {op:诀}'s combo skills",
+      "ja": "4矢目を撃つときに撃ち、{op:提弗洛斯}・{op:小刻}・{op:诀}の連携技を発動させる",
+      "ko": "4번째 화살을 쏠 때 써서 {op:提弗洛斯}, {op:小刻}, {op:诀}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "重置空中普攻次數",
+      "en": "resets the airborne basic attack count",
+      "ja": "空中通常攻撃の回数をリセット",
+      "ko": "공중 일반 공격 횟수를 초기화"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "繼續射出 5 箭",
+      "en": "5 more arrows",
+      "ja": "さらに5矢",
+      "ko": "5발 더"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "等{op:提弗洛斯}的連攜技亮了再開始",
+    "en": "start once {op:提弗洛斯}'s combo skill lights up",
+    "ja": "{op:提弗洛斯}の連携技が光ってから始める",
+    "ko": "{op:提弗洛斯}의 연계 스킬에 불이 들어오면 시작한다"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "at": 168,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "爆發軸打完首領還沒倒的話，開{op:诀}的二段終結技，再把{op:梨诺}的戰技關掉重開，這套循環才算打完；之後回到第二輪充能軸繼續循環。",
+    "en": "If the boss still stands after the burst round, use {op:诀}'s second-stage ultimate, then switch {op:梨诺}'s battle skill off and on again to close the loop; after that, go back to the second charge round and repeat.",
+    "ja": "バーストの回しの後もボスが倒れていなければ、{op:诀}の2段目の必殺技を撃ち、{op:梨诺}の戦技を一度オフにしてまたオンにすれば一巡が完了。その後はチャージの回し2周目に戻って繰り返す。",
+    "ko": "폭딜 순서 뒤에도 보스가 살아 있으면 {op:诀}의 2단 궁극기를 쓰고, {op:梨诺}의 배틀 스킬을 껐다가 다시 켜면 한 루프가 끝난다. 그 뒤 충전 순서 두 번째 바퀴로 돌아가 반복한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "at": 179,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "作者表示流程已整理成固定套路；爆發軸若記不得，隨意打也行，傷害綽綽有餘。",
+    "en": "The creator says the steps are already boiled down to a set routine; if the burst round will not stick, improvise, as there is damage to spare.",
+    "ja": "投稿者いわく、手順はすでに決まった型にまとめてある。バーストの回しを覚えきれなければ即興でもよく、火力は余るほどある。",
+    "ko": "제작자는 순서를 이미 정해진 틀로 정리해 두었다고 한다. 폭딜 순서가 외워지지 않으면 즉흥으로 해도 되며, 피해는 넉넉하다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "reply": 321373208449,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "潛能 1 的{op:梨诺}會因返還技力而讓終結技差一絲；解法有二：在充能軸中把她的戰技開關一次，或多穿一件充能裝備。",
+    "en": "A potential-1 {op:梨诺}'s SP refund leaves her ultimate a sliver short; there are two fixes: switch her battle skill on and off once during a charge round, or wear one more charge piece.",
+    "ja": "潜在1の{op:梨诺}はSP返還のせいで必殺技があとわずか足りなくなる。対処は2つ：チャージの回しの中で戦技を一度オン・オフするか、チャージ装備をもう1つ着ける。",
+    "ko": "잠재 1 {op:梨诺}는 스킬 게이지 반환 때문에 궁극기가 아주 조금 모자라게 된다. 해법은 두 가지로, 충전 순서 중에 배틀 스킬을 한 번 켰다 끄거나 충전 장비를 하나 더 입는다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "reply": 321404932993,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "被問到不是潛能 1 的{op:梨诺}第三輪仍差一點技力時，作者答：要等{op:提弗洛斯}飛天之後，她的終結技才能充滿。",
+    "en": "Asked why a {op:梨诺} not at potential 1 still falls a little short in the third round, the creator answers that her ultimate fills only after {op:提弗洛斯} has taken off.",
+    "ja": "潜在1ではない{op:梨诺}が3周目で少し足りないと問われ、投稿者は{op:提弗洛斯}が飛び上がった後でないと必殺技は満タンにならないと答える。",
+    "ko": "잠재 1이 아닌 {op:梨诺}가 세 번째 바퀴에서 여전히 조금 모자란다는 질문에, 제작자는 {op:提弗洛斯}가 날아오른 뒤에야 궁극기가 가득 찬다고 답한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "at": 186,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:提弗洛斯}的裝備不變：四件{gear:险关}，或三件{gear:险关}加{piece:生物辅助护板}；作為突擊主C，技能和裝備盡可能升滿。",
+    "en": "{op:提弗洛斯}'s gear is unchanged: four {gear:险关} pieces, or three plus {piece:生物辅助护板}; as the Striker main DPS, raise her skills and gear as far as you can.",
+    "ja": "{op:提弗洛斯}の装備は変わらず、{gear:险关}4点、または{gear:险关}3点に{piece:生物辅助护板}。突撃のメインアタッカーなので、スキルと装備はできるだけ上げ切る。",
+    "ko": "{op:提弗洛斯}의 장비는 그대로다. {gear:险关} 4부위, 또는 {gear:险关} 3부위에 {piece:生物辅助护板}. 스트라이커 메인 딜러이므로 스킬과 장비를 최대한 올린다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "build",
+   "at": 189,
+   "team": "新自然队",
+   "operator": "提弗洛斯",
+   "weapons": [
+    "寒夜幽影",
+    "苦难的尽头",
+    "爆破单元"
+   ],
+   "gear": [
+    "险关",
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "{piece:险关装甲}、{piece:险关手甲}、兩個{piece:险关通信器}，其中一個配件可換成{piece:生物辅助护板}；技能升級優先級：戰技＞連攜技＞終結技＝普攻；精鍛：源石技藝強度＝敏捷＞意志",
+    "en": "{piece:险关装甲}, {piece:险关手甲} and two {piece:险关通信器}, one kit swappable for {piece:生物辅助护板}; skill priority: battle skill > combo skill > ultimate = basic attack; artifice: Arts Intensity = Agility > Will",
+    "ja": "{piece:险关装甲}・{piece:险关手甲}・{piece:险关通信器}2つで、アクセサリー1つは{piece:生物辅助护板}に替えてもよい。スキル優先度は戦技＞連携技＞必殺技＝通常攻撃。精密加工はアーツ強度＝敏捷＞意志",
+    "ko": "{piece:险关装甲}, {piece:险关手甲}, {piece:险关通信器} 두 개이며, 부품 하나는 {piece:生物辅助护板}로 바꿔도 된다. 스킬 우선순위는 배틀 스킬 > 연계 스킬 > 궁극기 = 일반 공격. 정밀 단조는 오리지늄 아츠 강도 = 민첩 > 의지"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "gain",
+   "at": 189,
+   "item": {
+    "weapon": "寒夜幽影"
+   },
+   "value": {
+    "zh-tw": "滿潛能時隊伍強度約為 0 潛能專武的 125%–130%",
+    "en": "at max potential, team strength is about 125%–130% of that with the signature weapon at potential 0",
+    "ja": "潜在最大でチームの強さは潜在0の専用武器の約125%～130%",
+    "ko": "최대 잠재에서 파티 강도가 잠재 0 전용 무기의 약 125%~130%"
+   },
+   "cond": {
+    "zh-tw": "以 0 潛能的{weapon:寒夜幽影}為 100%；{op:提弗洛斯}的專屬武器",
+    "en": "relative: {weapon:寒夜幽影} at potential 0 counted as 100%; {op:提弗洛斯}'s signature weapon",
+    "ja": "潜在0の{weapon:寒夜幽影}を100%とする相対値。{op:提弗洛斯}の専用武器",
+    "ko": "잠재 0 {weapon:寒夜幽影}을 100%로 둔 상대값. {op:提弗洛斯}의 전용 무기"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "gain",
+   "at": 189,
+   "item": {
+    "weapon": "苦难的尽头"
+   },
+   "value": {
+    "zh-tw": "潛能 0 時隊伍強度約為 0 潛能專武的 75%–80%，滿潛能時約 85%–90%",
+    "en": "team strength is about 75%–80% of that with the signature weapon at potential 0, and about 85%–90% at max potential",
+    "ja": "潜在0でチームの強さは潜在0の専用武器の約75%～80%、潜在最大で約85%～90%",
+    "ko": "잠재 0에서 파티 강도가 잠재 0 전용 무기의 약 75%~80%, 최대 잠재에서 약 85%~90%"
+   },
+   "cond": {
+    "zh-tw": "同上基準；通行證（月卡）武器",
+    "en": "same baseline; the pass weapon",
+    "ja": "同じ基準。パス武器",
+    "ko": "같은 기준. 패스 무기"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "gain",
+   "at": 189,
+   "item": {
+    "weapon": "爆破单元"
+   },
+   "value": {
+    "zh-tw": "潛能 0 與滿潛能時隊伍強度都約為 0 潛能專武的 70%–75%",
+    "en": "team strength is about 70%–75% of that with the signature weapon at potential 0, at potential 0 and at max potential alike",
+    "ja": "潜在0でも潜在最大でもチームの強さは潜在0の専用武器の約70%～75%",
+    "ko": "잠재 0과 최대 잠재 모두 파티 강도가 잠재 0 전용 무기의 약 70%~75%"
+   },
+   "cond": {
+    "zh-tw": "同上基準",
+    "en": "same baseline",
+    "ja": "同じ基準",
+    "ko": "같은 기준"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "at": 189,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "作者在影片簡介補充：專武在潛能 3 以下（含潛能 3）時，{op:提弗洛斯}帶三件{gear:险关}加涉淵重護手會有一點提升。",
+    "en": "In the video description the creator adds that with the signature weapon at potential 3 or below, {op:提弗洛斯} gains a little from three {gear:险关} pieces plus the gauntlet the creator calls 涉渊重护手.",
+    "ja": "投稿者は動画の説明欄で、専用武器が潜在3以下なら、{op:提弗洛斯}は{gear:险关}3点に投稿者のいう「涉渊重护手」を足すと少し伸びると補足している。",
+    "ko": "제작자는 영상 설명란에서, 전용 무기가 잠재 3 이하일 때 {op:提弗洛斯}에게 {gear:险关} 3부위에 제작자가 말하는 '涉渊重护手'를 더하면 조금 오른다고 덧붙인다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "reply": 323143668001,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:提弗洛斯}的護手可以換成帶敏捷與自然傷害加成的散件護手。",
+    "en": "{op:提弗洛斯}'s gauntlet can be swapped for a non-set one with Agility and Nature DMG.",
+    "ja": "{op:提弗洛斯}の腕装備は、敏捷と自然ダメージアップの付いた単品に替えてもよい。",
+    "ko": "{op:提弗洛斯}의 보호 장갑은 민첩과 자연 피해 증가가 붙은 세트 외 장갑으로 바꿔도 된다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "build",
+   "at": 195,
+   "team": "新自然队",
+   "operator": "小刻",
+   "weapons": [
+    "甜美交易",
+    "突击流星",
+    "灯火使命"
+   ],
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "zh-tw": "{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒多层钢板}（可換{piece:拓荒分析仪}）加{piece:涉渊白刃}，把連攜技冷卻降到最低；專武滿潛時隊伍強度約為 0 潛專武的 105%–110%，通行證武器 0 潛與滿潛都約 90%–95%，沒有這兩把可帶{weapon:灯火使命}，{weapon:J.E.T.}無法滿足充能需求，但詞條可以觸發；技能升級優先級：連攜技＝終結技＞戰技＞普攻，連攜技優先專精 3（冷卻 6 秒）；精鍛：充能效率＞力量＝敏捷；畫面標示「充能最低要求　受{op:梨诺} 1 潛影響」：「0 潛」170.50%/173.71%，「4 潛」144.93%/147.65%（角色自身基礎 100% 充能加裝備提供的總和）",
+    "en": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板} (or {piece:拓荒分析仪}) and {piece:涉渊白刃}, cutting her combo cooldown to the minimum; at max potential the signature weapon gives about 105%–110% of the team strength with it at potential 0, the pass weapon about 90%–95% at potential 0 and max alike, {weapon:灯火使命} if you have neither, and {weapon:J.E.T.} cannot meet her charge needs, though its stat effect can trigger; skill priority: combo skill = ultimate > battle skill > basic attack, combo skill to Mastery 3 first (6 s cooldown); artifice: Ultimate Gain Efficiency > Strength = Agility; the screen's label reads \"charge minimum, affected by {op:梨诺} at potential 1\": \"potential 0\" 170.50%/173.71%, \"potential 4\" 144.93%/147.65% (own base 100% charge plus gear)",
+    "ja": "{piece:拓荒增重钢甲}・{piece:拓荒增重手甲}・{piece:拓荒多层钢板}（{piece:拓荒分析仪}でも可）に{piece:涉渊白刃}で、連携技のクールタイムを最小にする。専用武器は潜在最大で潜在0の専用武器を持つチームの強さの約105%～110%、パス武器は潜在0でも最大でも約90%～95%、どちらもなければ{weapon:灯火使命}、{weapon:J.E.T.}はチャージ要件を満たせないが、効果は発動できる。スキル優先度は連携技＝必殺技＞戦技＞通常攻撃で、連携技を先に特化3（クールタイム6秒）。精密加工は必殺チャージ効率＞筋力＝敏捷。画面の表示は「チャージ最低要件　{op:梨诺}の潜在1の影響あり」：「潜在0」170.50%/173.71%、「潜在4」144.93%/147.65%（自身の基礎100%と装備の合計）",
+    "ko": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板}({piece:拓荒分析仪}도 가능)에 {piece:涉渊白刃}로 연계 스킬 쿨타임을 최소로 줄인다. 전용 무기는 최대 잠재에서 잠재 0 전용 무기 파티 강도의 약 105%~110%, 패스 무기는 잠재 0과 최대 모두 약 90%~95%, 둘 다 없으면 {weapon:灯火使命}, {weapon:J.E.T.}는 충전 요구를 채우지 못하지만 옵션 효과는 발동할 수 있다. 스킬 우선순위는 연계 스킬 = 궁극기 > 배틀 스킬 > 일반 공격이며, 연계 스킬을 먼저 마스터리 3(쿨타임 6초)으로. 정밀 단조는 궁극기 충전 효율 > 힘 = 민첩. 화면 표기는 '충전 최소 요구치, {op:梨诺} 잠재 1의 영향': '잠재 0' 170.50%/173.71%, '잠재 4' 144.93%/147.65%(자신의 기본 100%와 장비 합계)"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "reason",
+   "at": 204,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "作者在影片簡介解釋{op:提弗洛斯}終結技差一絲的原因：{op:小刻}若帶{weapon:J.E.T.}穿{gear:动火用}打輸出，終結技會對不上軸，{op:提弗洛斯}就少吃一層自然附著；所以{op:小刻}要穿{gear:拓荒}、帶滿足充能的武器。",
+    "en": "In the video description the creator explains why {op:提弗洛斯}'s ultimate can fall a sliver short: if {op:小刻} goes for damage with {weapon:J.E.T.} and {gear:动火用}, her ultimate falls out of step and {op:提弗洛斯} gets one Nature Infliction fewer; so {op:小刻} wears {gear:拓荒} and a weapon that meets her charge needs.",
+    "ja": "投稿者は動画の説明欄で、{op:提弗洛斯}の必殺技があとわずか足りない理由を説明する。{op:小刻}が{weapon:J.E.T.}と{gear:动火用}で火力を狙うと必殺技が回しに合わず、{op:提弗洛斯}が受ける自然付着が1層減る。だから{op:小刻}は{gear:拓荒}を着け、チャージ要件を満たす武器を持たせる。",
+    "ko": "제작자는 영상 설명란에서 {op:提弗洛斯}의 궁극기가 조금 모자라는 이유를 설명한다. {op:小刻}가 {weapon:J.E.T.}와 {gear:动火用}로 딜을 노리면 궁극기가 순서에 맞지 않아 {op:提弗洛斯}가 받는 자연 부착이 한 겹 줄어든다. 그래서 {op:小刻}는 {gear:拓荒}를 입고 충전 요구를 채우는 무기를 든다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "tip",
+   "reply": 321497709745,
+   "topic": "team:新自然队",
+   "text": {
+    "zh-tw": "{op:提弗洛斯}爆發軸的終結技差一點時，作者指出是{op:小刻}沒開終結技，少了一層自然附著給{op:提弗洛斯}充能。",
+    "en": "When {op:提弗洛斯}'s ultimate falls a little short in the burst round, the creator points to {op:小刻} not having used her ultimate, leaving one Nature Infliction fewer to charge {op:提弗洛斯}.",
+    "ja": "バーストの回しで{op:提弗洛斯}の必殺技が少し足りないとき、投稿者は{op:小刻}が必殺技を撃っておらず、{op:提弗洛斯}のチャージに回る自然付着が1層少ないことを原因に挙げる。",
+    "ko": "폭딜 순서에서 {op:提弗洛斯}의 궁극기가 조금 모자랄 때, 제작자는 {op:小刻}가 궁극기를 쓰지 않아 {op:提弗洛斯}를 충전할 자연 부착이 한 겹 부족한 것을 원인으로 짚는다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "build",
+   "at": 206,
+   "team": "新自然队",
+   "operator": "诀",
+   "weapons": [
+    "四二式·肃阵",
+    "爆破单元",
+    "联结点"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "意志形態；{piece:长息轻护甲}、{piece:集成实训缠带}、{piece:长息辅助臂}、{piece:长息加固板}，意志可輕鬆超過 640；改帶{piece:长息裹手}時意志最多 616，但充能更高甚至完全溢出，打群體或自由軸時可以高頻率開終結技；精鍛：意志達到 640 即可；武器推薦專武或{weapon:爆破单元}（充能溢出，沒有專武時可考慮）；畫面所示專武滿潛約為 0 潛的 115%，{weapon:联结点} 0 潛約為 0 潛專武的 85%、滿潛約 90%；技能優先級：連攜技（專精 3）＞終結技／戰技／普攻；畫面標示「充能最低要求　受{op:梨诺} 1 潛影響」：「0 潛」120.52%/122.93%，「4 潛」102.44%/104.49%",
+    "en": "Will form; {piece:长息轻护甲}, {piece:集成实训缠带}, {piece:长息辅助臂} and {piece:长息加固板}, easily over 640 Will; with {piece:长息裹手} instead, Will tops out at 616 but charge is higher, even overflowing, allowing frequent ultimates against groups or in free play; artifice: 640 Will is enough; weapon: the signature weapon or {weapon:爆破单元} (charge overflows; an option without the signature weapon); on screen the signature weapon at max potential is about 115% of potential 0, and {weapon:联结点} about 85% of the signature weapon at potential 0, 90% at max; skill priority: combo skill (Mastery 3) > ultimate / battle skill / basic attack; the screen's label reads \"charge minimum, affected by {op:梨诺} at potential 1\": \"potential 0\" 120.52%/122.93%, \"potential 4\" 102.44%/104.49%",
+    "ja": "意志形態。{piece:长息轻护甲}・{piece:集成实训缠带}・{piece:长息辅助臂}・{piece:长息加固板}で意志は640を楽に超える。{piece:长息裹手}にすると意志は最大616だがチャージはさらに高く溢れるほどで、集団戦や自由な回しで必殺技を高頻度で撃てる。精密加工は意志640で十分。武器は専用武器か{weapon:爆破单元}（チャージが溢れる。専用武器がなければ検討）。画面では専用武器の潜在最大は潜在0の約115%、{weapon:联结点}は潜在0で潜在0の専用武器の約85%、最大で約90%。スキル優先度は連携技（特化3）＞必殺技／戦技／通常攻撃。画面の表示は「チャージ最低要件　{op:梨诺}の潜在1の影響あり」：「潜在0」120.52%/122.93%、「潜在4」102.44%/104.49%",
+    "ko": "의지 형태. {piece:长息轻护甲}, {piece:集成实训缠带}, {piece:长息辅助臂}, {piece:长息加固板}로 의지가 640을 쉽게 넘는다. {piece:长息裹手}로 바꾸면 의지는 최대 616이지만 충전이 더 높아 넘칠 정도라, 다수전이나 자유로운 순서에서 궁극기를 자주 쓸 수 있다. 정밀 단조는 의지 640이면 충분. 무기는 전용 무기나 {weapon:爆破单元}(충전이 넘침, 전용 무기가 없을 때 고려). 화면상 전용 무기는 최대 잠재에서 잠재 0의 약 115%, {weapon:联结点}는 잠재 0에서 잠재 0 전용 무기의 약 85%, 최대에서 약 90%. 스킬 우선순위는 연계 스킬(마스터리 3) > 궁극기 / 배틀 스킬 / 일반 공격. 화면 표기는 '충전 최소 요구치, {op:梨诺} 잠재 1의 영향': '잠재 0' 120.52%/122.93%, '잠재 4' 102.44%/104.49%"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus",
+   "kind": "build",
+   "at": 221,
+   "team": "新自然队",
+   "operator": "梨诺",
+   "weapons": [
+    "曜夜的首演",
+    "黄金时代"
+   ],
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "因為{op:诀}穿{gear:长息}，{op:梨诺}選{piece:生物辅助胸甲·壹型}、{piece:生物辅助手甲·壹型}、{piece:生物辅助护板}加{piece:长息加固板·壹型}；裝備優先滿足充能效率，然後是意志和主能力（精鍛：充能效率＝意志＝主能力＞敏捷）；專武滿潛時隊伍強度約為 0 潛專武的 110%，{weapon:黄金时代} 0 潛約 84%、滿潛約 85%；技能加點優先級：戰技＝終結技＞連攜技＞普攻，戰技和終結技專精 3，戰技的攻擊力加成與終結技的增幅都在專精 3 時達到最大；充能最低要求：潛能 0 為 172.09%，潛能 1 為 175.15%，潛能 4 為 146.28%",
+    "en": "since {op:诀} wears {gear:长息}, {op:梨诺} takes {piece:生物辅助胸甲·壹型}, {piece:生物辅助手甲·壹型} and {piece:生物辅助护板} plus {piece:长息加固板·壹型}; gear meets Ultimate Gain Efficiency first, then Will and the main attribute (artifice: Ultimate Gain Efficiency = Will = main attribute > Agility); at max potential the signature weapon gives about 110% of the team strength with it at potential 0, {weapon:黄金时代} about 84% at potential 0 and 85% at max; skill priority: battle skill = ultimate > combo skill > basic attack, battle skill and ultimate to Mastery 3, where the battle skill's ATK bonus and the ultimate's amplification peak; charge minimum: 172.09% at potential 0, 175.15% at potential 1, 146.28% at potential 4",
+    "ja": "{op:诀}が{gear:长息}を着けるので、{op:梨诺}は{piece:生物辅助胸甲·壹型}・{piece:生物辅助手甲·壹型}・{piece:生物辅助护板}に{piece:长息加固板·壹型}。装備はまず必殺チャージ効率を満たし、次に意志とメイン能力（精密加工は必殺チャージ効率＝意志＝メイン能力＞敏捷）。専用武器は潜在最大で潜在0の専用武器を持つチームの強さの約110%、{weapon:黄金时代}は潜在0で約84%、最大で約85%。スキル優先度は戦技＝必殺技＞連携技＞通常攻撃で、戦技と必殺技を特化3に。戦技の攻撃力アップと必殺技の増幅は特化3で最大になる。チャージ最低要件：潜在0で172.09%、潜在1で175.15%、潜在4で146.28%",
+    "ko": "{op:诀}이 {gear:长息}를 입으므로 {op:梨诺}는 {piece:生物辅助胸甲·壹型}, {piece:生物辅助手甲·壹型}, {piece:生物辅助护板}에 {piece:长息加固板·壹型}. 장비는 궁극기 충전 효율을 먼저 채우고 그다음 의지와 주요 능력치(정밀 단조는 궁극기 충전 효율 = 의지 = 주요 능력치 > 민첩). 전용 무기는 최대 잠재에서 잠재 0 전용 무기 파티 강도의 약 110%, {weapon:黄金时代}는 잠재 0에서 약 84%, 최대에서 약 85%. 스킬 우선순위는 배틀 스킬 = 궁극기 > 연계 스킬 > 일반 공격이며, 배틀 스킬과 궁극기를 마스터리 3으로. 배틀 스킬의 공격력 증가와 궁극기의 증폭은 마스터리 3에서 최대가 된다. 충전 최소 요구치: 잠재 0에서 172.09%, 잠재 1에서 175.15%, 잠재 4에서 146.28%"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "reason",
+   "at": 4,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者把{op:小刻}定位為回技力的先鋒，能在法術隊裡發揮作用。",
+    "en": "The creator casts {op:小刻} as an SP-restoring Vanguard who shines in Arts teams.",
+    "ja": "投稿者は{op:小刻}をSP回復役の先鋒と位置づけ、アーツチームで活躍できるとしている。",
+    "ko": "제작자는 {op:小刻}를 스킬 게이지를 회복시키는 뱅가드로 보고, 아츠 파티에서 활약할 수 있다고 한다."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "tip",
+   "at": 91,
+   "topic": "play",
+   "text": {
+    "zh-tw": "作者建議趁隊友上自然附著或觸發法術爆發時，讓{op:小刻}先把三把武器都留在場上，到爆發時再用戰技一次收回：熱切天性的增益不會提早結束，也不必手動去撿武器。",
+    "en": "The creator suggests having {op:小刻} leave all three weapons on the field while teammates apply Nature Infliction or trigger Arts Bursts, then recalling them together with her battle skill when the burst comes: the Hot Edgy Naives buff does not end too early, and no one has to pick weapons up by hand.",
+    "ja": "投稿者のおすすめは、味方が自然付着を付けたりアーツ爆発を起こしたりする間に{op:小刻}の武器3本をフィールドに残しておき、バーストのときに戦技でまとめて回収すること。熱き天性のバフが早く切れず、手で武器を拾いに行く必要もない。",
+    "ko": "제작자는 팀원이 자연 부착을 걸거나 아츠 폭발을 일으키는 동안 {op:小刻}의 무기 세 개를 필드에 남겨 두었다가, 폭딜 때 배틀 스킬로 한꺼번에 회수하라고 권한다. 뜨겁고 날카로운 천성 버프가 일찍 끝나지 않고, 무기를 직접 주우러 갈 필요도 없다."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "reason",
+   "at": 118,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者認為{op:小刻}的終結技與天賦都會掉落野餐點心，回復生命值與技力，所以她在隊裡也能當半個生存位，提高容錯。",
+    "en": "The creator notes that {op:小刻}'s ultimate and talent both drop picnic snacks that restore HP and SP, so she can also serve as half a survival slot and widen the team's margin for error.",
+    "ja": "投稿者は、{op:小刻}の必殺技と素質がどちらもHPとSPを回復するピクニックおやつを落とすので、チームの半分の生存枠にもなり、許容範囲を広げるとしている。",
+    "ko": "제작자는 {op:小刻}의 궁극기와 재능 모두 HP와 스킬 게이지를 회복하는 피크닉 간식을 떨어뜨리므로, 파티의 반쪽짜리 생존 담당도 되어 실수 여유를 늘려 준다고 본다."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "reason",
+   "at": 128,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者總結{op:小刻}是多面手的先鋒：戰技和終結技能上附著，連攜技和終結技能回技力，天賦還提供一定的容錯。",
+    "en": "The creator sums {op:小刻} up as an all-round Vanguard: her battle skill and ultimate apply Infliction, her combo skill and ultimate restore SP, and her talent adds some margin for error.",
+    "ja": "投稿者は{op:小刻}を多才な先鋒とまとめている。戦技と必殺技で付着を付け、連携技と必殺技でSPを回復し、素質も一定の許容範囲を与える。",
+    "ko": "제작자는 {op:小刻}를 다재다능한 뱅가드로 정리한다. 배틀 스킬과 궁극기로 부착을 걸고, 연계 스킬과 궁극기로 스킬 게이지를 회복시키며, 재능도 어느 정도 실수 여유를 준다."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "tip",
+   "at": 143,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "裝備推薦{gear:拓荒}：{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒多层钢板}加{piece:涉渊白刃}。",
+    "en": "Gear: the {gear:拓荒} set, with {piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板} and {piece:涉渊白刃}.",
+    "ja": "装備は{gear:拓荒}がおすすめ：{piece:拓荒增重钢甲}・{piece:拓荒增重手甲}・{piece:拓荒多层钢板}に{piece:涉渊白刃}。",
+    "ko": "장비는 {gear:拓荒}을 추천한다. {piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板}에 {piece:涉渊白刃}."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "tip",
+   "at": 151,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器首選專武{weapon:甜美交易}，其次是通行證武器{weapon:突击流星}。",
+    "en": "Weapon: her signature {weapon:甜美交易} first, then the pass weapon {weapon:突击流星}.",
+    "ja": "武器は専用武器{weapon:甜美交易}が第一候補、次がパス武器{weapon:突击流星}。",
+    "ko": "무기는 전용 무기 {weapon:甜美交易}이 1순위, 그다음이 패스 무기 {weapon:突击流星}."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "tip",
+   "at": 155,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "兩把都沒有時，可以帶{weapon:J.E.T.}打輸出。",
+    "en": "Without either, she can carry {weapon:J.E.T.} to deal damage.",
+    "ja": "どちらもなければ、{weapon:J.E.T.}を持たせて火力を出してもよい。",
+    "ko": "둘 다 없으면 {weapon:J.E.T.}를 들려 딜을 넣어도 된다."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "tip",
+   "at": 158,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "也可以帶{weapon:灯火使命}或{weapon:嵌合正义}堆充能效率，提高開終結技的頻率。",
+    "en": "Or carry {weapon:灯火使命} or {weapon:嵌合正义} to stack Ultimate Gain Efficiency and use her ultimate more often.",
+    "ja": "{weapon:灯火使命}か{weapon:嵌合正义}でチャージ効率を盛り、必殺技を撃つ頻度を上げるのもよい。",
+    "ko": "{weapon:灯火使命}이나 {weapon:嵌合正义}로 충전 효율을 쌓아 궁극기를 더 자주 쓰는 방법도 있다."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "tip",
+   "at": 163,
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能推薦：終結技專精 3＞連攜技專精 3＞戰技 9 級，普攻按需升級。",
+    "en": "Skills: ultimate to Mastery 3 > combo skill to Mastery 3 > battle skill to level 9; basic attack as needed.",
+    "ja": "スキルは必殺技特化3＞連携技特化3＞戦技レベル9、通常攻撃は必要に応じて。",
+    "ko": "스킬 추천: 궁극기 마스터리 3 > 연계 스킬 마스터리 3 > 배틀 스킬 9레벨, 일반 공격은 필요에 따라."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "reason",
+   "at": 170,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者認為{op:小刻}是能上自然附著的自然先鋒，所以可以作為{op:提弗洛斯}和{op:伊冯}的隊友入隊。",
+    "en": "As a Nature Vanguard who applies Nature Infliction, {op:小刻} can join {op:提弗洛斯}'s and {op:伊冯}'s teams, in the creator's view.",
+    "ja": "投稿者は、{op:小刻}は自然付着を付けられる自然の先鋒なので、{op:提弗洛斯}や{op:伊冯}の味方としてチームに入れるとしている。",
+    "ko": "제작자는 {op:小刻}가 자연 부착을 걸 수 있는 자연 뱅가드라서 {op:提弗洛斯}와 {op:伊冯}의 팀원으로 들어갈 수 있다고 본다."
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "team",
+   "at": 178,
+   "key": "提弗洛斯队",
+   "label": {
+    "zh-tw": "{op:提弗洛斯}隊",
+    "en": "{op:提弗洛斯} team",
+    "ja": "{op:提弗洛斯}チーム",
+    "ko": "{op:提弗洛斯} 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "梨诺",
+     "赛希"
+    ],
+    [
+     "诀",
+     "噗切娜",
+     "佩丽卡"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:梨诺}可換成{op:赛希}，{op:诀}可換成{op:噗切娜}或{op:佩丽卡}",
+    "en": "{op:梨诺} may be swapped for {op:赛希}, {op:诀} for {op:噗切娜} or {op:佩丽卡}",
+    "ja": "{op:梨诺}は{op:赛希}に、{op:诀}は{op:噗切娜}か{op:佩丽卡}に替えられる",
+    "ko": "{op:梨诺}는 {op:赛希}로, {op:诀}은 {op:噗切娜}나 {op:佩丽卡}로 바꿀 수 있다"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "team",
+   "at": 186,
+   "key": "伊冯队",
+   "label": {
+    "zh-tw": "{op:伊冯}隊",
+    "en": "{op:伊冯} team",
+    "ja": "{op:伊冯}チーム",
+    "ko": "{op:伊冯} 파티"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "祀",
+     "诀",
+     "赛希",
+     "佩丽卡",
+     "汤汤",
+     "艾尔黛拉",
+     "噗切娜"
+    ],
+    [
+     "洁尔佩塔",
+     "诀",
+     "赛希",
+     "佩丽卡",
+     "汤汤",
+     "艾尔黛拉",
+     "噗切娜"
+    ]
+   ],
+   "note": {
+    "zh-tw": "推薦{op:伊冯}、{op:小刻}、{op:祀}、{op:洁尔佩塔}；沒有{op:祀}和{op:洁尔佩塔}時，從{op:诀}、{op:赛希}、{op:佩丽卡}、{op:汤汤}、{op:艾尔黛拉}、{op:噗切娜}中任選兩位喜歡的",
+    "en": "recommended: {op:伊冯}, {op:小刻}, {op:祀}, {op:洁尔佩塔}; without {op:祀} and {op:洁尔佩塔}, pick any two you like from {op:诀}, {op:赛希}, {op:佩丽卡}, {op:汤汤}, {op:艾尔黛拉} and {op:噗切娜}",
+    "ja": "おすすめは{op:伊冯}・{op:小刻}・{op:祀}・{op:洁尔佩塔}。{op:祀}と{op:洁尔佩塔}がいなければ、{op:诀}・{op:赛希}・{op:佩丽卡}・{op:汤汤}・{op:艾尔黛拉}・{op:噗切娜}から好きな2人を選ぶ",
+    "ko": "추천은 {op:伊冯}, {op:小刻}, {op:祀}, {op:洁尔佩塔}. {op:祀}와 {op:洁尔佩塔}가 없으면 {op:诀}, {op:赛希}, {op:佩丽卡}, {op:汤汤}, {op:艾尔黛拉}, {op:噗切娜} 중 마음에 드는 두 명을 고른다"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 200,
+   "team": "提弗洛斯队",
+   "operator": "提弗洛斯",
+   "weapons": [
+    "寒夜幽影",
+    "苦难的尽头",
+    "爆破单元"
+   ],
+   "gear": [
+    "险关"
+   ],
+   "note": {
+    "zh-tw": "{piece:险关装甲}、{piece:险关手甲}、{piece:险关通信器}加{piece:生物辅助护板}；武器首選{weapon:寒夜幽影}，次選{weapon:苦难的尽头}和{weapon:爆破单元}",
+    "en": "{piece:险关装甲}, {piece:险关手甲}, {piece:险关通信器} and {piece:生物辅助护板}; {weapon:寒夜幽影} first, then {weapon:苦难的尽头} and {weapon:爆破单元}",
+    "ja": "{piece:险关装甲}・{piece:险关手甲}・{piece:险关通信器}に{piece:生物辅助护板}。武器は{weapon:寒夜幽影}が第一、次点は{weapon:苦难的尽头}と{weapon:爆破单元}",
+    "ko": "{piece:险关装甲}, {piece:险关手甲}, {piece:险关通信器}에 {piece:生物辅助护板}. 무기는 {weapon:寒夜幽影}이 1순위, 다음은 {weapon:苦难的尽头}과 {weapon:爆破单元}"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 209,
+   "team": "伊冯队",
+   "operator": "伊冯",
+   "weapons": [
+    "艺术暴君",
+    "楔子",
+    "领航者"
+   ],
+   "gear": [
+    "M.I.警用"
+   ],
+   "note": {
+    "zh-tw": "{piece:M.I.警用罩衣}、{piece:M.I.警用手环}、{piece:M.I.警用工具组}加{piece:生物辅助护板}；武器首選{weapon:艺术暴君}，次選{weapon:楔子}和{weapon:领航者}",
+    "en": "{piece:M.I.警用罩衣}, {piece:M.I.警用手环}, {piece:M.I.警用工具组} and {piece:生物辅助护板}; {weapon:艺术暴君} first, then {weapon:楔子} and {weapon:领航者}",
+    "ja": "{piece:M.I.警用罩衣}・{piece:M.I.警用手环}・{piece:M.I.警用工具组}に{piece:生物辅助护板}。武器は{weapon:艺术暴君}が第一、次点は{weapon:楔子}と{weapon:领航者}",
+    "ko": "{piece:M.I.警用罩衣}, {piece:M.I.警用手环}, {piece:M.I.警用工具组}에 {piece:生物辅助护板}. 무기는 {weapon:艺术暴君}이 1순위, 다음은 {weapon:楔子}와 {weapon:领航者}"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 220,
+   "team": "提弗洛斯队",
+   "operator": "梨诺",
+   "weapons": [
+    "曜夜的首演",
+    "黄金时代"
+   ],
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "重增益：{piece:长息轻护甲}、{piece:生物辅助手甲·壹型}和兩個{piece:生物辅助护板}；重治療：護甲換成{piece:生物辅助胸甲}，一個{piece:生物辅助护板}換成{piece:涉渊护甲板}；武器首選{weapon:曜夜的首演}，次選{weapon:黄金时代}",
+    "en": "for more buffing: {piece:长息轻护甲}, {piece:生物辅助手甲·壹型} and two {piece:生物辅助护板}; for more healing: {piece:生物辅助胸甲} as armor and one {piece:生物辅助护板} swapped for {piece:涉渊护甲板}; {weapon:曜夜的首演} first, then {weapon:黄金时代}",
+    "ja": "バフ重視：{piece:长息轻护甲}・{piece:生物辅助手甲·壹型}・{piece:生物辅助护板}2つ。回復重視：防具を{piece:生物辅助胸甲}に、{piece:生物辅助护板}1つを{piece:涉渊护甲板}に替える。武器は{weapon:曜夜的首演}が第一、次点は{weapon:黄金时代}",
+    "ko": "버프 우선: {piece:长息轻护甲}, {piece:生物辅助手甲·壹型}, {piece:生物辅助护板} 2개. 치유 우선: 방어구를 {piece:生物辅助胸甲}로, {piece:生物辅助护板} 하나를 {piece:涉渊护甲板}으로 바꾼다. 무기는 {weapon:曜夜的首演}이 1순위, 다음은 {weapon:黄金时代}"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 236,
+   "team": "伊冯队",
+   "operator": "祀",
+   "weapons": [
+    "玉中身",
+    "悠久传承",
+    "赫拉芬格"
+   ],
+   "gear": [
+    "50式应龙"
+   ],
+   "note": {
+    "zh-tw": "多打輸出：{piece:50式应龙软甲}、{piece:50式应龙手套}、{piece:50式应龙信标}加{piece:生物辅助护板}；想多些充能讓手感順暢，就把{piece:生物辅助护板}換成{piece:纾难印章}；武器首選{weapon:玉中身}，次選{weapon:悠久传承}和{weapon:赫拉芬格}",
+    "en": "for more damage: {piece:50式应龙软甲}, {piece:50式应龙手套}, {piece:50式应龙信标} and {piece:生物辅助护板}; for more charge and a smoother feel, swap {piece:生物辅助护板} for {piece:纾难印章}; {weapon:玉中身} first, then {weapon:悠久传承} and {weapon:赫拉芬格}",
+    "ja": "火力重視：{piece:50式应龙软甲}・{piece:50式应龙手套}・{piece:50式应龙信标}に{piece:生物辅助护板}。チャージを増やして操作感を滑らかにしたいなら{piece:生物辅助护板}を{piece:纾难印章}に替える。武器は{weapon:玉中身}が第一、次点は{weapon:悠久传承}と{weapon:赫拉芬格}",
+    "ko": "딜 우선: {piece:50式应龙软甲}, {piece:50式应龙手套}, {piece:50式应龙信标}에 {piece:生物辅助护板}. 충전을 늘려 손맛을 매끄럽게 하려면 {piece:生物辅助护板}을 {piece:纾难印章}으로 바꾼다. 무기는 {weapon:玉中身}이 1순위, 다음은 {weapon:悠久传承}과 {weapon:赫拉芬格}"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 252,
+   "team": "伊冯队",
+   "operator": "汤汤",
+   "weapons": [
+    "落草",
+    "望乡"
+   ],
+   "gear": [
+    "碾骨"
+   ],
+   "note": {
+    "zh-tw": "{piece:碾骨重护甲·贰型}、{piece:碾骨腕带·壹型}、{piece:碾骨面具·贰型}加{piece:生物辅助护板}；想讓終結技轉得更順，可把{piece:生物辅助护板}換成{piece:涉渊白刃}，作者說這件主能力是敏捷，不虧主能力；武器首選{weapon:落草}，次選{weapon:望乡}",
+    "en": "{piece:碾骨重护甲·贰型}, {piece:碾骨腕带·壹型}, {piece:碾骨面具·贰型} and {piece:生物辅助护板}; for a smoother ultimate cycle, swap {piece:生物辅助护板} for {piece:涉渊白刃}, whose main attribute the creator says is Agility, so nothing is lost there; {weapon:落草} first, then {weapon:望乡}",
+    "ja": "{piece:碾骨重护甲·贰型}・{piece:碾骨腕带·壹型}・{piece:碾骨面具·贰型}に{piece:生物辅助护板}。必殺技の回転を良くしたいなら{piece:生物辅助护板}を{piece:涉渊白刃}に替える。投稿者の説明ではこれはメイン能力が敏捷で損はない。武器は{weapon:落草}が第一、次点は{weapon:望乡}",
+    "ko": "{piece:碾骨重护甲·贰型}, {piece:碾骨腕带·壹型}, {piece:碾骨面具·贰型}에 {piece:生物辅助护板}. 궁극기 회전을 매끄럽게 하려면 {piece:生物辅助护板}을 {piece:涉渊白刃}으로 바꾼다. 제작자 설명으로는 이 장비는 주요 능력치가 민첩이라 손해가 없다. 무기는 {weapon:落草}이 1순위, 다음은 {weapon:望乡}"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 268,
+   "team": "提弗洛斯队",
+   "operator": "诀",
+   "weapons": [
+    "四二式·肃阵",
+    "爆破单元",
+    "悼亡诗"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "通用配裝（優先用自己已精鍛過的裝備，不必重複精鍛）：{piece:长息轻护甲}、{piece:集成实训缠带}、{piece:长息加固板}和{piece:长息辅助臂}，沒有{piece:集成实训缠带}就換成{piece:长息裹手}；作者說這套先滿足 640 意志的脆弱增益上限，再盡量堆充能；武器首選{weapon:四二式·肃阵}，次選{weapon:爆破单元}，帶{weapon:悼亡诗}時她的意志要比智識高",
+    "en": "a general set (use pieces you have already artificed first; no need to artifice again): {piece:长息轻护甲}, {piece:集成实训缠带}, {piece:长息加固板} and {piece:长息辅助臂}, with {piece:长息裹手} if you lack {piece:集成实训缠带}; the creator says it reaches the 640 Will cap of her Susceptibility buff and then stacks as much charge as it can; {weapon:四二式·肃阵} first, then {weapon:爆破单元}; {weapon:悼亡诗} only when her Will is higher than her Intellect",
+    "ja": "汎用構成（すでに精密加工した手持ちの装備を優先し、重ねて加工する必要はない）：{piece:长息轻护甲}・{piece:集成实训缠带}・{piece:长息加固板}・{piece:长息辅助臂}。{piece:集成实训缠带}がなければ{piece:长息裹手}。投稿者の説明では、意志640で脆弱バフの上限を満たしたうえでチャージをできるだけ盛る構成。武器は{weapon:四二式·肃阵}が第一、次点は{weapon:爆破单元}。{weapon:悼亡诗}を持たせるなら意志が知性より高いこと",
+    "ko": "범용 세팅(이미 정밀 단조한 장비를 우선 쓰고, 다시 단조할 필요는 없다): {piece:长息轻护甲}, {piece:集成实训缠带}, {piece:长息加固板}, {piece:长息辅助臂}. {piece:集成实训缠带}이 없으면 {piece:长息裹手}. 제작자 설명으로는 의지 640으로 취약 버프 상한을 채운 뒤 충전을 최대한 쌓는 세팅이다. 무기는 {weapon:四二式·肃阵}이 1순위, 다음은 {weapon:爆破单元}. {weapon:悼亡诗}을 들릴 때는 의지가 지능보다 높아야 한다"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 296,
+   "team": "伊冯队",
+   "operator": "洁尔佩塔",
+   "weapons": [
+    "使命必达",
+    "悼亡诗"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "{piece:长息轻护甲}、{piece:长息护手·壹型}、{piece:长息辅助臂}和{piece:纾难印章}；武器首選{weapon:使命必达}，進{op:伊冯}隊時也可以帶{weapon:悼亡诗}",
+    "en": "{piece:长息轻护甲}, {piece:长息护手·壹型}, {piece:长息辅助臂} and {piece:纾难印章}; {weapon:使命必达} first, or {weapon:悼亡诗} in an {op:伊冯} team",
+    "ja": "{piece:长息轻护甲}・{piece:长息护手·壹型}・{piece:长息辅助臂}・{piece:纾难印章}。武器は{weapon:使命必达}が第一、{op:伊冯}チームなら{weapon:悼亡诗}も可",
+    "ko": "{piece:长息轻护甲}, {piece:长息护手·壹型}, {piece:长息辅助臂}, {piece:纾难印章}. 무기는 {weapon:使命必达}이 1순위, {op:伊冯} 파티라면 {weapon:悼亡诗}도 된다"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 306,
+   "team": "伊冯队",
+   "operator": "艾尔黛拉",
+   "weapons": [
+    "沧溟星梦"
+   ],
+   "gear": [
+    "生物辅助",
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "治療拉滿以防暴斃：{piece:涉渊轻甲}、{piece:生物辅助手甲}和兩個{piece:生物辅助护盾针}，作者說影拓豐碑有一定的生存壓力；隊裡沒人帶{gear:长息}時，也可以用{piece:长息轻护甲}、{piece:长息裹手}和兩個{piece:长息蓄电核·壹型}；武器用人手一把的{weapon:沧溟星梦}",
+    "en": "maximum healing against sudden deaths: {piece:涉渊轻甲}, {piece:生物辅助手甲} and two {piece:生物辅助护盾针}, since in the creator's view Umbral Monument puts some pressure on survival; if no one else in the team wears {gear:长息}, {piece:长息轻护甲}, {piece:长息裹手} and two {piece:长息蓄电核·壹型} also work; weapon: {weapon:沧溟星梦}, which everyone has",
+    "ja": "急死を防ぐため回復を最大に：{piece:涉渊轻甲}・{piece:生物辅助手甲}・{piece:生物辅助护盾针}2つ。投稿者の説明では映像の記念碑には一定の生存の圧力がある。チームに{gear:长息}の使い手がいなければ{piece:长息轻护甲}・{piece:长息裹手}・{piece:长息蓄电核·壹型}2つでもよい。武器は誰でも持っている{weapon:沧溟星梦}",
+    "ko": "급사를 막도록 치유를 최대로: {piece:涉渊轻甲}, {piece:生物辅助手甲}, {piece:生物辅助护盾针} 2개. 제작자 설명으로는 그림자 이정표에는 어느 정도 생존 부담이 있다. 파티에 {gear:长息}을 쓰는 사람이 없으면 {piece:长息轻护甲}, {piece:长息裹手}, {piece:长息蓄电核·壹型} 2개도 된다. 무기는 누구나 가진 {weapon:沧溟星梦}"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 320,
+   "team": "提弗洛斯队",
+   "operator": "赛希",
+   "weapons": [
+    "骑士精神",
+    "爆破单元",
+    "悼亡诗"
+   ],
+   "gear": [],
+   "note": {
+    "zh-tw": "{piece:纾难护甲}、{piece:涉渊护手}和兩個{piece:拓荒增量供氧栓·壹型}，作者說這套較均衡地照顧到她需要的多種屬性；想要更多充能可把{piece:拓荒增量供氧栓·壹型}換成{piece:纾难印章}；武器首選{weapon:骑士精神}，次選{weapon:爆破单元}，在{op:提弗洛斯}單 C 隊也可以帶{weapon:悼亡诗}",
+    "en": "{piece:纾难护甲}, {piece:涉渊护手} and two {piece:拓荒增量供氧栓·壹型}, which the creator calls a balanced set covering the several attributes she needs; for more charge, swap {piece:拓荒增量供氧栓·壹型} for {piece:纾难印章}; {weapon:骑士精神} first, then {weapon:爆破单元}, and {weapon:悼亡诗} in a team with {op:提弗洛斯} as the single main DPS",
+    "ja": "{piece:纾难护甲}・{piece:涉渊护手}・{piece:拓荒增量供氧栓·壹型}2つ。投稿者の説明では必要な複数の能力をバランスよく満たす構成。チャージを増やすなら{piece:拓荒增量供氧栓·壹型}を{piece:纾难印章}に替える。武器は{weapon:骑士精神}が第一、次点は{weapon:爆破单元}、{op:提弗洛斯}単独アタッカーのチームなら{weapon:悼亡诗}も可",
+    "ko": "{piece:纾难护甲}, {piece:涉渊护手}, {piece:拓荒增量供氧栓·壹型} 2개. 제작자 설명으로는 그녀에게 필요한 여러 능력치를 고르게 챙기는 세팅이다. 충전을 더 원하면 {piece:拓荒增量供氧栓·壹型}을 {piece:纾难印章}으로 바꾼다. 무기는 {weapon:骑士精神}이 1순위, 다음은 {weapon:爆破单元}, {op:提弗洛斯} 원딜 파티라면 {weapon:悼亡诗}도 된다"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 341,
+   "team": "提弗洛斯队",
+   "operator": "佩丽卡",
+   "weapons": [
+    "悼亡诗",
+    "遗忘"
+   ],
+   "gear": [
+    "清波",
+    "脉冲式"
+   ],
+   "note": {
+    "zh-tw": "走輔助：{piece:清波轻甲}、{piece:轻超域护手}和兩個{piece:清波水罐}；打輸出：{piece:脉冲式干扰服}、{piece:脉冲式手套}、{piece:脉冲式校准器}加{piece:生物辅助护板}；武器首選{weapon:悼亡诗}，練度夠、要打輸出時也可以選{weapon:遗忘}",
+    "en": "as support: {piece:清波轻甲}, {piece:轻超域护手} and two {piece:清波水罐}; for damage: {piece:脉冲式干扰服}, {piece:脉冲式手套}, {piece:脉冲式校准器} and {piece:生物辅助护板}; {weapon:悼亡诗} first, or {weapon:遗忘} if she is well built and deals damage",
+    "ja": "支援型：{piece:清波轻甲}・{piece:轻超域护手}・{piece:清波水罐}2つ。火力型：{piece:脉冲式干扰服}・{piece:脉冲式手套}・{piece:脉冲式校准器}に{piece:生物辅助护板}。武器は{weapon:悼亡诗}が第一、育成が進んでいて火力を出すなら{weapon:遗忘}も可",
+    "ko": "서포트: {piece:清波轻甲}, {piece:轻超域护手}, {piece:清波水罐} 2개. 딜: {piece:脉冲式干扰服}, {piece:脉冲式手套}, {piece:脉冲式校准器}에 {piece:生物辅助护板}. 무기는 {weapon:悼亡诗}이 1순위, 육성이 충분해 딜을 넣는다면 {weapon:遗忘}도 된다"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "build",
+   "at": 352,
+   "team": "提弗洛斯队",
+   "operator": "噗切娜",
+   "weapons": [
+    "点心时刻"
+   ],
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "{piece:涉渊轻甲}、{piece:生物辅助手甲}和兩個{piece:生物辅助护盾针}；武器帶贈送的{weapon:点心时刻}即可",
+    "en": "{piece:涉渊轻甲}, {piece:生物辅助手甲} and two {piece:生物辅助护盾针}; the free {weapon:点心时刻} is enough as her weapon",
+    "ja": "{piece:涉渊轻甲}・{piece:生物辅助手甲}・{piece:生物辅助护盾针}2つ。武器は配布の{weapon:点心时刻}で十分",
+    "ko": "{piece:涉渊轻甲}, {piece:生物辅助手甲}, {piece:生物辅助护盾针} 2개. 무기는 무료로 받은 {weapon:点心时刻}이면 충분하다"
+   }
+  },
+  {
+   "source": "mengxuan-kay",
+   "kind": "reason",
+   "reply": 321263570001,
+   "topic": "team:提弗洛斯队",
+   "text": {
+    "zh-tw": "作者總結{op:小刻}在隊裡主要是一份保險：連攜技能額外產出啟示，避免丟箭、附著被吞等情況打斷{op:提弗洛斯}的啟示循環，對操作不熟練的玩家比較友好。",
+    "en": "The creator sums up {op:小刻}'s part in the team as insurance: her combo skill produces extra Signs, keeping wasted arrows or swallowed Infliction from breaking {op:提弗洛斯}'s Sign loop, which makes her kind to players with less precise hands.",
+    "ja": "投稿者のまとめでは、{op:小刻}はチームでおもに保険の役目を果たす。連携技が追加の啓示を生み、矢の空振りや付着が消されることで{op:提弗洛斯}の啓示ループが途切れるのを防ぐので、操作が苦手なプレイヤーにやさしい。",
+    "ko": "제작자의 요약으로는 {op:小刻}가 파티에서 주로 보험 역할을 한다. 연계 스킬이 추가 계시를 만들어 화살이 빗나가거나 부착이 먹히는 일로 {op:提弗洛斯}의 계시 순환이 끊기는 것을 막아 주므로, 조작이 서툰 플레이어에게 친절하다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "team",
+   "at": 6,
+   "key": "无诀自然队",
+   "label": {
+    "zh-tw": "無訣自然隊",
+    "en": "Nature team without Jue",
+    "ja": "訣なし自然チーム",
+    "ko": "결 없는 자연 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "梨诺",
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "沒有{op:梨诺}時第四位可換成{op:洁尔佩塔}；示範中四人皆為 90 級，1 分 49 秒通關",
+    "en": "without {op:梨诺}, the fourth slot can take {op:洁尔佩塔}; in the demo all four are level 90 and the clear takes 1 min 49 s",
+    "ja": "{op:梨诺}がいなければ4枠目は{op:洁尔佩塔}でもよい。実演では4人ともLv.90で、1分49秒でクリア",
+    "ko": "{op:梨诺}가 없으면 네 번째 자리를 {op:洁尔佩塔}로 바꿀 수 있다. 시연에서는 네 명 모두 90레벨이며 1분 49초에 클리어"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "tip",
+   "at": 12,
+   "topic": "team:无诀自然队",
+   "text": {
+    "zh-tw": "整套流程同樣是充能軸、充能軸、爆發軸三段，但{op:提弗洛斯}分別射出 9 箭、5 箭，爆發軸是 5 箭兩次。",
+    "en": "The routine again has a charge round, a second charge round and a burst round, but here {op:提弗洛斯} fires 9 arrows, then 5, then two sets of 5 in the burst.",
+    "ja": "流れは同じくチャージの回し、チャージの回し、バーストの回しの3段だが、{op:提弗洛斯}は9矢、5矢、そしてバーストで5矢を2回撃つ。",
+    "ko": "전체 흐름은 마찬가지로 충전 순서, 충전 순서, 폭딜 순서의 세 단계지만, {op:提弗洛斯}는 9발, 5발, 폭딜 순서에서 5발을 두 번 쏜다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "tip",
+   "at": 18,
+   "topic": "team:无诀自然队",
+   "text": {
+    "zh-tw": "爆發軸要在{op:梨诺}終結技 15 秒的增幅時間內射出 10 箭。",
+    "en": "In the burst round, fire 10 arrows within the 15 s of amplification from {op:梨诺}'s ultimate.",
+    "ja": "バーストの回しでは、{op:梨诺}の必殺技による15秒の増幅時間内に10矢を撃つ。",
+    "ko": "폭딜 순서에서는 {op:梨诺} 궁극기의 15초 증폭 시간 안에 화살 10발을 쏜다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "reason",
+   "at": 22,
+   "topic": "team:无诀自然队",
+   "text": {
+    "zh-tw": "作者指出這隊能用{op:佩丽卡}的連攜技觸發{op:梨诺}的連攜技，因此不必像有{op:诀}的隊伍那樣連打三次{op:小刻}的連攜技、再用燃燒觸發{op:梨诺}。",
+    "en": "The creator points out that this team can trigger {op:梨诺}'s combo skill with {op:佩丽卡}'s, so unlike the team with {op:诀} it need not chain three of {op:小刻}'s combo skills and then use Combustion to trigger {op:梨诺}.",
+    "ja": "投稿者の説明では、この編成は{op:佩丽卡}の連携技で{op:梨诺}の連携技を発動できるので、{op:诀}入りの編成のように{op:小刻}の連携技を3回続けて燃焼で{op:梨诺}を発動させる必要がない。",
+    "ko": "제작자는 이 파티가 {op:佩丽卡}의 연계 스킬로 {op:梨诺}의 연계 스킬을 발동할 수 있어서, {op:诀}이 있는 파티처럼 {op:小刻}의 연계 스킬을 세 번 이어 쓰고 연소로 {op:梨诺}를 발동시킬 필요가 없다고 짚는다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "rotation",
+   "at": 32,
+   "team": "无诀自然队",
+   "variant": {
+    "zh-tw": "第一輪充能軸：9 箭",
+    "en": "first charge round: 9 arrows",
+    "ja": "チャージの回し1周目：9矢",
+    "ko": "충전 순서 첫 바퀴: 9발"
+   },
+   "steps": [
+    {
+     "who": "梨诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "進入姿態",
+      "en": "enters her stance",
+      "ja": "構えに入る",
+      "ko": "자세에 들어간다"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "觸發{op:佩丽卡}和{op:梨诺}的連攜技，給敵人掛上導電易傷",
+      "en": "triggers {op:佩丽卡}'s and {op:梨诺}'s combo skills, which apply Electrification Susceptibility",
+      "ja": "{op:佩丽卡}と{op:梨诺}の連携技を発動させ、敵に感電脆弱を付ける",
+      "ko": "{op:佩丽卡}와 {op:梨诺}의 연계 스킬을 발동시켜 적에게 감전 취약을 건다"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>普攻",
+     "note": {
+      "zh-tw": "飛天連射 4 箭，空中射箭觸發{op:小刻}的第一次連攜技",
+      "en": "take off and fire 4 arrows; the airborne arrows trigger {op:小刻}'s first combo skill",
+      "ja": "飛び上がって4矢連射。空中射撃で{op:小刻}の1回目の連携技が発動する",
+      "ko": "날아올라 4발 연사하며, 공중 사격이 {op:小刻}의 첫 번째 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "在第 4 箭時放，重置空中普攻次數",
+      "en": "at the 4th arrow; resets the airborne basic attack count",
+      "ja": "4矢目で撃ち、空中通常攻撃の回数をリセット",
+      "ko": "4번째 화살 때 써서 공중 일반 공격 횟수를 초기화"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "普攻",
+     "note": {
+      "zh-tw": "再連射 5 箭，觸發{op:小刻}的第二次連攜技",
+      "en": "5 more arrows, triggering {op:小刻}'s second combo skill",
+      "ja": "さらに5矢連射し、{op:小刻}の2回目の連携技を発動させる",
+      "ko": "5발 더 연사해 {op:小刻}의 두 번째 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "tip",
+   "at": 55,
+   "topic": "team:无诀自然队",
+   "text": {
+    "zh-tw": "這隊只有{op:小刻}能掛自然附著，所以第二輪充能軸要用她的兩次戰技掛兩層自然附著，並觸發她自己的兩次連攜技；每次戰技都要等她的連攜技冷卻好再放。",
+    "en": "In this team only {op:小刻} applies Nature Infliction, so the second charge round uses her battle skill twice for two stacks and to trigger her own combo skill twice; wait for her combo cooldown before each battle skill.",
+    "ja": "この編成で自然付着を付けられるのは{op:小刻}だけなので、チャージの回し2周目は彼女の戦技2回で自然付着を2層付け、自身の連携技を2回発動させる。戦技は毎回、連携技のクールタイムが明けてから撃つ。",
+    "ko": "이 파티에서 자연 부착을 걸 수 있는 것은 {op:小刻}뿐이라, 충전 순서 두 번째 바퀴에서는 그녀의 배틀 스킬 두 번으로 자연 부착 두 겹을 걸고 자신의 연계 스킬을 두 번 발동시킨다. 배틀 스킬은 매번 연계 스킬 쿨타임이 끝난 뒤 쓴다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "rotation",
+   "at": 68,
+   "team": "无诀自然队",
+   "variant": {
+    "zh-tw": "第二輪充能軸：5 箭",
+    "en": "second charge round: 5 arrows",
+    "ja": "チャージの回し2周目：5矢",
+    "ko": "충전 순서 두 번째 바퀴: 5발"
+   },
+   "steps": [
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "掛自然附著，觸發她的第一次連攜技",
+      "en": "applies Nature Infliction and triggers her first combo skill",
+      "ja": "自然付着を付け、1回目の連携技を発動させる",
+      "ko": "자연 부착을 걸고 첫 번째 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "do": "普攻>重击",
+     "note": {
+      "zh-tw": "普攻接重擊不斷，觸發{op:佩丽卡}的連攜技後先留著不放",
+      "en": "keep up basic attacks into Final Strikes; once {op:佩丽卡}'s combo skill is ready, hold it",
+      "ja": "通常攻撃から重攻撃を続け、{op:佩丽卡}の連携技が発動可能になってもいったん温存する",
+      "ko": "일반 공격에서 강력한 일격으로 계속 이어 가고, {op:佩丽卡}의 연계 스킬이 준비되면 일단 아껴 둔다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第二次，觸發她的第二次連攜技",
+      "en": "the second; triggers her second combo skill",
+      "ja": "2回目。2回目の連携技を発動させる",
+      "ko": "두 번째. 두 번째 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": null,
+     "do": "普攻",
+     "note": {
+      "zh-tw": "{op:提弗洛斯}啟示點滿時普攻，觸發她的連攜技",
+      "en": "with {op:提弗洛斯}'s Sign points full, a basic attack triggers her combo skill",
+      "ja": "{op:提弗洛斯}の啓示ポイントが満タンのとき通常攻撃で彼女の連携技を発動させる",
+      "ko": "{op:提弗洛斯}의 계시 포인트가 가득 찼을 때 일반 공격으로 그녀의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "與{op:佩丽卡}、{op:提弗洛斯}的連攜技同時按，還會觸發{op:梨诺}的連攜技，四個一起放",
+      "en": "pressed together with {op:佩丽卡}'s and {op:提弗洛斯}'s, which also triggers {op:梨诺}'s: four combo skills at once",
+      "ja": "{op:佩丽卡}・{op:提弗洛斯}の連携技と同時に押すと{op:梨诺}の連携技も発動し、4つまとめて撃つ",
+      "ko": "{op:佩丽卡}, {op:提弗洛斯}의 연계 스킬과 동시에 누르면 {op:梨诺}의 연계 스킬도 발동해 네 개를 한꺼번에 쓴다"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>普攻",
+     "note": {
+      "zh-tw": "飛天射出 5 箭，觸發{op:小刻}的連攜技",
+      "en": "take off and fire 5 arrows, triggering {op:小刻}'s combo skill",
+      "ja": "飛び上がって5矢を撃ち、{op:小刻}の連携技を発動させる",
+      "ko": "날아올라 5발을 쏴 {op:小刻}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:小刻}的連攜技冷卻看左下角她小頭像的灰色進度條",
+    "en": "{op:小刻}'s combo cooldown is the grey bar on her small portrait at the lower left",
+    "ja": "{op:小刻}の連携技のクールタイムは左下の小さな顔アイコンの灰色のバー",
+    "ko": "{op:小刻}의 연계 스킬 쿨타임은 왼쪽 아래 작은 초상화의 회색 막대"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "rotation",
+   "at": 96,
+   "team": "无诀自然队",
+   "variant": {
+    "zh-tw": "第三輪爆發軸：5 箭兩次",
+    "en": "third round, the burst: two sets of 5 arrows",
+    "ja": "3周目のバーストの回し：5矢を2回",
+    "ko": "세 번째 바퀴 폭딜 순서: 5발 두 번"
+   },
+   "steps": [
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "等她的連攜技冷卻好再開始",
+      "en": "start once her combo skill is off cooldown",
+      "ja": "連携技のクールタイムが明けてから始める",
+      "ko": "그녀의 연계 스킬 쿨타임이 끝나면 시작한다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "do": "普攻>重击",
+     "note": {
+      "zh-tw": "{op:佩丽卡}的連攜技先留著",
+      "en": "hold {op:佩丽卡}'s combo skill",
+      "ja": "{op:佩丽卡}の連携技は温存",
+      "ko": "{op:佩丽卡}의 연계 스킬은 아껴 둔다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "战技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "與{op:佩丽卡}、{op:提弗洛斯}、{op:梨诺}的連攜技一起放",
+      "en": "together with {op:佩丽卡}'s, {op:提弗洛斯}'s and {op:梨诺}'s combo skills",
+      "ja": "{op:佩丽卡}・{op:提弗洛斯}・{op:梨诺}の連携技と一緒に撃つ",
+      "ko": "{op:佩丽卡}, {op:提弗洛斯}, {op:梨诺}의 연계 스킬과 함께 쓴다"
+     }
+    },
+    {
+     "who": "梨诺",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "提供增幅",
+      "en": "for her amplification",
+      "ja": "増幅を与える",
+      "ko": "증폭을 준다"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "觸發武器{weapon:悼亡诗}",
+      "en": "triggers her weapon {weapon:悼亡诗}",
+      "ja": "武器{weapon:悼亡诗}を発動させる",
+      "ko": "무기 {weapon:悼亡诗}를 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "回技力並掛附著",
+      "en": "restores SP and applies Infliction",
+      "ja": "SPを回復し付着を付ける",
+      "ko": "스킬 게이지를 회복하고 부착을 건다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>普攻",
+     "note": {
+      "zh-tw": "飛天連射 5 箭，最後一箭觸發{op:佩丽卡}的連攜技",
+      "en": "take off and fire 5 arrows; the last one triggers {op:佩丽卡}'s combo skill",
+      "ja": "飛び上がって5矢連射。最後の1矢で{op:佩丽卡}の連携技が発動する",
+      "ko": "날아올라 5발 연사하며, 마지막 화살이 {op:佩丽卡}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "do": "普攻",
+     "note": {
+      "zh-tw": "落地普攻，再次觸發{op:提弗洛斯}的連攜技",
+      "en": "a basic attack after landing triggers {op:提弗洛斯}'s combo skill again",
+      "ja": "着地して通常攻撃し、{op:提弗洛斯}の連携技を再び発動させる",
+      "ko": "착지 후 일반 공격으로 {op:提弗洛斯}의 연계 스킬을 다시 발동시킨다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "把啟示點轉為強化箭",
+      "en": "turns Sign points into enhanced arrows",
+      "ja": "啓示ポイントを強化矢に変える",
+      "ko": "계시 포인트를 강화 화살로 바꾼다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>普攻",
+     "note": {
+      "zh-tw": "再次飛天射出 5 箭",
+      "en": "take off again and fire 5 arrows",
+      "ja": "再び飛び上がって5矢",
+      "ko": "다시 날아올라 5발"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "開頭與第二輪充能軸相同；三個終結技的順序可依自己的習慣",
+    "en": "opens like the second charge round; the three ultimates can go in whatever order you are used to",
+    "ja": "序盤はチャージの回し2周目と同じ。必殺技3つの順番は自分の慣れでよい",
+    "ko": "시작은 충전 순서 두 번째 바퀴와 같다. 궁극기 세 개의 순서는 자기 습관대로 해도 된다"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "tip",
+   "at": 128,
+   "topic": "team:无诀自然队",
+   "text": {
+    "zh-tw": "三個終結技放完後，首領若進入失衡，可以先打處決再讓{op:提弗洛斯}飛天。",
+    "en": "After the three ultimates, if the boss is Staggered, land the Finisher first and only then have {op:提弗洛斯} take off.",
+    "ja": "必殺技3つの後、ボスがブレイク状態なら先に終撃を入れてから{op:提弗洛斯}を飛び上がらせる。",
+    "ko": "궁극기 세 개 뒤 보스가 불균형 상태라면 먼저 처형을 넣고 나서 {op:提弗洛斯}를 날아오르게 한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "reason",
+   "reply": 321580446081,
+   "topic": "team:无诀自然队",
+   "text": {
+    "zh-tw": "作者在置頂留言補充：{op:梨诺}潛能 1 時，她返還的技力會讓爆發軸裡{op:佩丽卡}和{op:小刻}的充能不夠；解法是把後面那次{op:提弗洛斯}的戰技提前放，為全隊提供 6 點能量，再連開三個終結技。",
+    "en": "In the pinned comment the creator adds that with {op:梨诺} at potential 1, her SP refund leaves {op:佩丽卡} and {op:小刻} short of charge in the burst round; the fix is to use {op:提弗洛斯}'s later battle skill early, giving the team 6 energy, then chain the three ultimates.",
+    "ja": "投稿者は固定コメントで、{op:梨诺}が潜在1だとSP返還のせいでバーストの回しで{op:佩丽卡}と{op:小刻}のチャージが足りなくなると補足する。対処は後の{op:提弗洛斯}の戦技を前倒しで撃ってチーム全体に6ポイントのエネルギーを与え、それから必殺技3つを連続で撃つこと。",
+    "ko": "제작자는 고정 댓글에서, {op:梨诺}가 잠재 1이면 스킬 게이지 반환 때문에 폭딜 순서에서 {op:佩丽卡}와 {op:小刻}의 충전이 모자라게 된다고 덧붙인다. 해법은 뒤에 쓸 {op:提弗洛斯}의 배틀 스킬을 앞당겨 써서 파티 전체에 에너지 6을 주고, 그다음 궁극기 세 개를 연달아 쓰는 것이다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "tip",
+   "at": 146,
+   "topic": "team:无诀自然队",
+   "text": {
+    "zh-tw": "爆發軸打完首領還沒倒，就回到第二輪 5 箭充能軸繼續循環，途中記得補一次{op:梨诺}的戰技；首領殘血時直接用{op:提弗洛斯}的終結技收尾。",
+    "en": "If the boss still stands after the burst round, go back to the second, 5-arrow charge round and repeat, remembering to recast {op:梨诺}'s battle skill along the way; when the boss is nearly dead, finish it with {op:提弗洛斯}'s ultimate.",
+    "ja": "バーストの回しの後もボスが倒れていなければ、5矢のチャージの回し2周目に戻って繰り返し、途中で{op:梨诺}の戦技をかけ直すのを忘れない。ボスが瀕死なら{op:提弗洛斯}の必殺技でそのまま仕留める。",
+    "ko": "폭딜 순서 뒤에도 보스가 살아 있으면 5발짜리 충전 순서 두 번째 바퀴로 돌아가 반복하고, 도중에 {op:梨诺}의 배틀 스킬을 다시 써 주는 것을 잊지 않는다. 보스 체력이 얼마 남지 않으면 {op:提弗洛斯}의 궁극기로 바로 마무리한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "reason",
+   "reply": 321643118897,
+   "topic": "team:无诀自然队",
+   "text": {
+    "zh-tw": "被問到和上一支有{op:诀}的隊伍哪個傷害更高時，作者答：有{op:诀}的厲害一點。",
+    "en": "Asked whether this or the earlier team with {op:诀} does more damage, the creator answers that the team with {op:诀} is somewhat stronger.",
+    "ja": "前回の{op:诀}入りの編成とどちらがダメージが高いかと問われ、投稿者は{op:诀}入りのほうが少し強いと答える。",
+    "ko": "앞선 {op:诀} 파티와 어느 쪽 피해가 더 높은지 묻자, 제작자는 {op:诀}이 있는 쪽이 조금 더 강하다고 답한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "tip",
+   "reply": 321721934177,
+   "topic": "team:无诀自然队",
+   "text": {
+    "zh-tw": "被問到{op:佩丽卡}能否換成{op:洁尔佩塔}時，作者答可以，但{op:洁尔佩塔}的戰技需要加入循環。",
+    "en": "Asked whether {op:洁尔佩塔} can replace {op:佩丽卡}, the creator says yes, but {op:洁尔佩塔}'s battle skill then has to be worked into the loop.",
+    "ja": "{op:佩丽卡}を{op:洁尔佩塔}に替えられるかと問われ、投稿者は可能だが{op:洁尔佩塔}の戦技を回しに組み込む必要があると答える。",
+    "ko": "{op:佩丽卡}를 {op:洁尔佩塔}로 바꿀 수 있느냐는 질문에, 제작자는 가능하지만 {op:洁尔佩塔}의 배틀 스킬을 순환에 넣어야 한다고 답한다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "tip",
+   "at": 179,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:提弗洛斯}的裝備有兩套：三件{gear:险关}加{piece:涉渊重手甲}，作者更推薦給 0+1 的低潛玩家，因為她自身的增傷區較少，這件護手的增傷區對她提升明顯；三件{gear:险关}加{piece:生物辅助护板}，適合專武潛能較高、已能提供增傷區的情況，此時護板收益更高。",
+    "en": "{op:提弗洛斯} has two gear sets: three {gear:险关} pieces plus {piece:涉渊重手甲}, which the creator recommends more for low-potential players at 0+1, since she has few damage-bonus multipliers of her own and the gauntlet's gives her a clear lift; or three {gear:险关} pieces plus {piece:生物辅助护板}, which gains more once her signature weapon's potential is high enough to supply that multiplier.",
+    "ja": "{op:提弗洛斯}の装備は2通り。{gear:险关}3点に{piece:涉渊重手甲}は、投稿者が0+1の低潜在プレイヤーにより勧める組み合わせで、彼女自身のダメージ乗算枠が少ないため、この腕装備の乗算枠による伸びが大きい。{gear:险关}3点に{piece:生物辅助护板}は、専用武器の潜在が高く乗算枠をすでに補えている場合に、プレートのほうが伸びる。",
+    "ko": "{op:提弗洛斯}의 장비는 두 가지다. {gear:险关} 3부위에 {piece:涉渊重手甲}는 제작자가 0+1의 저잠재 플레이어에게 더 추천하는 조합으로, 그녀 자신의 피해 증가 구간이 적어 이 장갑의 피해 증가 구간이 확실한 상승을 준다. {gear:险关} 3부위에 {piece:生物辅助护板}는 전용 무기 잠재가 높아 그 구간을 이미 채울 수 있을 때 보호판 쪽 이득이 더 크다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "build",
+   "at": 180,
+   "team": "无诀自然队",
+   "operator": "提弗洛斯",
+   "weapons": [
+    "寒夜幽影",
+    "苦难的尽头"
+   ],
+   "gear": [
+    "险关",
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "{piece:险关装甲}、{piece:涉渊重手甲}（可換{piece:险关手甲}）、兩個{piece:险关通信器}，其中一個可換{piece:生物辅助护板}；畫面所示專武滿潛時隊伍強度約為 0 潛專武的 125%–130%，通行證武器 0 潛約 75%–80%、滿潛約 85%–90%；技能升級優先級：戰技＞連攜技＞終結技＝普攻；精鍛：源石技藝強度＝敏捷＞意志",
+    "en": "{piece:险关装甲}, {piece:涉渊重手甲} (or {piece:险关手甲}) and two {piece:险关通信器}, one swappable for {piece:生物辅助护板}; on screen the signature weapon at max potential gives about 125%–130% of the team strength with it at potential 0, the pass weapon about 75%–80% at potential 0 and 85%–90% at max; skill priority: battle skill > combo skill > ultimate = basic attack; artifice: Arts Intensity = Agility > Will",
+    "ja": "{piece:险关装甲}・{piece:涉渊重手甲}（{piece:险关手甲}でも可）・{piece:险关通信器}2つで、1つは{piece:生物辅助护板}に替えてもよい。画面では専用武器が潜在最大で潜在0の専用武器を持つチームの強さの約125%～130%、パス武器は潜在0で約75%～80%、最大で約85%～90%。スキル優先度は戦技＞連携技＞必殺技＝通常攻撃。精密加工はアーツ強度＝敏捷＞意志",
+    "ko": "{piece:险关装甲}, {piece:涉渊重手甲}({piece:险关手甲}도 가능), {piece:险关通信器} 두 개이며, 하나는 {piece:生物辅助护板}로 바꿔도 된다. 화면상 전용 무기는 최대 잠재에서 잠재 0 전용 무기 파티 강도의 약 125%~130%, 패스 무기는 잠재 0에서 약 75%~80%, 최대에서 약 85%~90%. 스킬 우선순위는 배틀 스킬 > 연계 스킬 > 궁극기 = 일반 공격. 정밀 단조는 오리지늄 아츠 강도 = 민첩 > 의지"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "build",
+   "at": 196,
+   "team": "无诀自然队",
+   "operator": "小刻",
+   "weapons": [
+    "甜美交易",
+    "突击流星",
+    "灯火使命"
+   ],
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "zh-tw": "{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒多层钢板}（可換{piece:拓荒分析仪}）加{piece:涉渊白刃}，把連攜技冷卻降到最低，連攜技優先專精 3（冷卻 6 秒）；武器選專武或通行證武器，都沒有可帶{weapon:灯火使命}，{weapon:J.E.T.}無法滿足充能需求；畫面所示的充能最低要求（受{op:梨诺}潛能 1 影響，角色自身 100% 加裝備提供的總和）：潛能 0 為 201.82%/206.33%，潛能 4 為 171.54%/175.38%",
+    "en": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板} (or {piece:拓荒分析仪}) and {piece:涉渊白刃}, cutting her combo cooldown to the minimum, combo skill to Mastery 3 first (6 s cooldown); the signature or the pass weapon, {weapon:灯火使命} if you have neither, while {weapon:J.E.T.} cannot meet her charge needs; the charge minimum on screen (affected by {op:梨诺} at potential 1; her own 100% plus gear): 201.82%/206.33% at potential 0, 171.54%/175.38% at potential 4",
+    "ja": "{piece:拓荒增重钢甲}・{piece:拓荒增重手甲}・{piece:拓荒多层钢板}（{piece:拓荒分析仪}でも可）に{piece:涉渊白刃}で連携技のクールタイムを最小にし、連携技を先に特化3（クールタイム6秒）。武器は専用武器かパス武器、どちらもなければ{weapon:灯火使命}、{weapon:J.E.T.}ではチャージ要件を満たせない。画面のチャージ最低要件（{op:梨诺}の潜在1の影響あり、自身の100%と装備の合計）：潜在0で201.82%/206.33%、潜在4で171.54%/175.38%",
+    "ko": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板}({piece:拓荒分析仪}도 가능)에 {piece:涉渊白刃}로 연계 스킬 쿨타임을 최소로 줄이고, 연계 스킬을 먼저 마스터리 3(쿨타임 6초)으로. 무기는 전용 무기나 패스 무기, 둘 다 없으면 {weapon:灯火使命}, {weapon:J.E.T.}는 충전 요구를 채우지 못한다. 화면상 충전 최소 요구치({op:梨诺} 잠재 1의 영향, 자신의 100%와 장비 합계): 잠재 0에서 201.82%/206.33%, 잠재 4에서 171.54%/175.38%"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "build",
+   "at": 207,
+   "team": "无诀自然队",
+   "operator": "佩丽卡",
+   "weapons": [
+    "悼亡诗"
+   ],
+   "gear": [
+    "清波"
+   ],
+   "note": {
+    "zh-tw": "{piece:清波轻甲}、{piece:动火用手套}（可換{piece:轻超域护手}）、兩個{piece:清波水罐}；技能可以不升；精鍛優先源石技藝強度；充能最低要求（受{op:梨诺}潛能 1 影響，角色自身 100% 加裝備提供的總和）：潛能 0 為 115.40%/118.17%，潛能 2 為 100.00%/100.44%",
+    "en": "{piece:清波轻甲}, {piece:动火用手套} (or {piece:轻超域护手}) and two {piece:清波水罐}; her skills need not be raised; artifice: Arts Intensity first; charge minimum (affected by {op:梨诺} at potential 1; her own 100% plus gear): 115.40%/118.17% at potential 0, 100.00%/100.44% at potential 2",
+    "ja": "{piece:清波轻甲}・{piece:动火用手套}（{piece:轻超域护手}でも可）・{piece:清波水罐}2つ。スキルは上げなくてよい。精密加工はアーツ強度優先。チャージ最低要件（{op:梨诺}の潜在1の影響あり、自身の100%と装備の合計）：潜在0で115.40%/118.17%、潜在2で100.00%/100.44%",
+    "ko": "{piece:清波轻甲}, {piece:动火用手套}({piece:轻超域护手}도 가능), {piece:清波水罐} 두 개. 스킬은 올리지 않아도 된다. 정밀 단조는 오리지늄 아츠 강도 우선. 충전 최소 요구치({op:梨诺} 잠재 1의 영향, 자신의 100%와 장비 합계): 잠재 0에서 115.40%/118.17%, 잠재 2에서 100.00%/100.44%"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "reason",
+   "at": 209,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "作者認為{op:佩丽卡}的護手穿{piece:动火用手套}或{piece:轻超域护手}沒有差別，重點是疊源石技藝強度、提升導電效果。",
+    "en": "The creator sees no difference between {piece:动火用手套} and {piece:轻超域护手} for {op:佩丽卡}'s gauntlet; the point is to stack Arts Intensity to strengthen Electrification.",
+    "ja": "投稿者は、{op:佩丽卡}の腕装備は{piece:动火用手套}でも{piece:轻超域护手}でも差はなく、大事なのはアーツ強度を積んで感電の効果を上げることだと見ている。",
+    "ko": "제작자는 {op:佩丽卡}의 장갑으로 {piece:动火用手套}와 {piece:轻超域护手} 사이에 차이가 없고, 핵심은 오리지늄 아츠 강도를 쌓아 감전 효과를 높이는 것이라고 본다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "build",
+   "at": 214,
+   "team": "无诀自然队",
+   "operator": "梨诺",
+   "weapons": [
+    "曜夜的首演",
+    "黄金时代"
+   ],
+   "gear": [
+    "长息",
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "這隊改穿三件{gear:长息}加{piece:生物辅助护板}：{piece:长息轻护甲}、{piece:长息手套}、{piece:生物辅助护板}、{piece:长息加固板·壹型}；專武滿潛時隊伍強度約為 0 潛專武的 110%，{weapon:黄金时代} 0 潛約 84%、滿潛約 85%；技能加點優先級：戰技＝終結技＞連攜技＞普攻，戰技和終結技專精 3，攻擊力加成與增幅都在專精 3 時達到最大；精鍛：充能效率＝意志＝主能力＞敏捷；充能最低要求：潛能 0 為 161.09%，潛能 1 為 163.77%，潛能 4 為 136.92%",
+    "en": "in this team, three {gear:长息} pieces plus {piece:生物辅助护板}: {piece:长息轻护甲}, {piece:长息手套}, {piece:生物辅助护板} and {piece:长息加固板·壹型}; at max potential the signature weapon gives about 110% of the team strength with it at potential 0, {weapon:黄金时代} about 84% at potential 0 and 85% at max; skill priority: battle skill = ultimate > combo skill > basic attack, battle skill and ultimate to Mastery 3, where the ATK bonus and the amplification peak; artifice: Ultimate Gain Efficiency = Will = main attribute > Agility; charge minimum: 161.09% at potential 0, 163.77% at potential 1, 136.92% at potential 4",
+    "ja": "この編成では{gear:长息}3点に{piece:生物辅助护板}：{piece:长息轻护甲}・{piece:长息手套}・{piece:生物辅助护板}・{piece:长息加固板·壹型}。専用武器は潜在最大で潜在0の専用武器を持つチームの強さの約110%、{weapon:黄金时代}は潜在0で約84%、最大で約85%。スキル優先度は戦技＝必殺技＞連携技＞通常攻撃で、戦技と必殺技を特化3に。攻撃力アップと増幅は特化3で最大になる。精密加工は必殺チャージ効率＝意志＝メイン能力＞敏捷。チャージ最低要件：潜在0で161.09%、潜在1で163.77%、潜在4で136.92%",
+    "ko": "이 파티에서는 {gear:长息} 3부위에 {piece:生物辅助护板}: {piece:长息轻护甲}, {piece:长息手套}, {piece:生物辅助护板}, {piece:长息加固板·壹型}. 전용 무기는 최대 잠재에서 잠재 0 전용 무기 파티 강도의 약 110%, {weapon:黄金时代}는 잠재 0에서 약 84%, 최대에서 약 85%. 스킬 우선순위는 배틀 스킬 = 궁극기 > 연계 스킬 > 일반 공격이며, 배틀 스킬과 궁극기를 마스터리 3으로. 공격력 증가와 증폭은 마스터리 3에서 최대가 된다. 정밀 단조는 궁극기 충전 효율 = 의지 = 주요 능력치 > 민첩. 충전 최소 요구치: 잠재 0에서 161.09%, 잠재 1에서 163.77%, 잠재 4에서 136.92%"
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "reason",
+   "at": 216,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "作者指出{op:梨诺}的{gear:长息}和{op:小刻}的{gear:拓荒}都能為{op:提弗洛斯}提供增傷區，收益非常可觀。",
+    "en": "The creator points out that {op:梨诺}'s {gear:长息} and {op:小刻}'s {gear:拓荒} both give {op:提弗洛斯} a damage-bonus multiplier, a very sizeable gain.",
+    "ja": "投稿者の説明では、{op:梨诺}の{gear:长息}と{op:小刻}の{gear:拓荒}はどちらも{op:提弗洛斯}にダメージ乗算枠を与え、その伸びは非常に大きい。",
+    "ko": "제작자는 {op:梨诺}의 {gear:长息}와 {op:小刻}의 {gear:拓荒}가 모두 {op:提弗洛斯}에게 피해 증가 구간을 제공하며, 그 이득이 매우 크다고 짚는다."
+   }
+  },
+  {
+   "source": "yuezhou-typhoeus-2",
+   "kind": "tip",
+   "reply": 321638458673,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "以{op:洁尔佩塔}代替{op:梨诺}時，作者建議她穿{gear:长息}充能套配{weapon:爆破单元}或她的專武；也可穿{gear:点剑}（充能護甲加其他充能部件），同樣配{weapon:爆破单元}或專武。",
+    "en": "With {op:洁尔佩塔} in place of {op:梨诺}, the creator suggests the {gear:长息} charge set with {weapon:爆破单元} or her signature weapon; or {gear:点剑} (a charge armor and other charge pieces), again with {weapon:爆破单元} or the signature weapon.",
+    "ja": "{op:梨诺}の代わりに{op:洁尔佩塔}を入れる場合、投稿者は{gear:长息}のチャージセットに{weapon:爆破单元}か専用武器を勧める。{gear:点剑}（チャージの防具とほかのチャージ部位）に{weapon:爆破单元}か専用武器でもよい。",
+    "ko": "{op:梨诺} 대신 {op:洁尔佩塔}를 넣을 때, 제작자는 {gear:长息} 충전 세트에 {weapon:爆破单元} 또는 그녀의 전용 무기를 권한다. {gear:点剑}(충전 방어구와 다른 충전 부위)에 {weapon:爆破单元} 또는 전용 무기도 된다."
+   }
   }
  ]
 }

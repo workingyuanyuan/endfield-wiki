@@ -5,8 +5,8 @@ aliases:
   - "小刻攻略"
   - "ケーちゃん攻略"
   - "케르 공략"
-appliesTo: "Version 1.7, CN server; 5 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习, 春风满马, YZ-月咒 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14)"
-lastVerified: 2026-12-14
+appliesTo: "Version 1.7, CN server; 6 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
@@ -21,6 +21,8 @@ sources:
     url: https://www.bilibili.com/video/BV11syBz1E55/
   - title: "【小刻】全方位首发攻略| 角色定位/技能解析/配队推荐/装备养成/潜能提升/抽取建议 (Bilibili, YZ-月咒, 2026-11-25)"
     url: https://www.bilibili.com/video/BV15hyzzhECY/
+  - title: "【终末地】小刻首发攻略！法术队回点辅 提弗洛斯售后！技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 (Bilibili, 梦轩dada, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV1w5yzzGEYN/
 ---
 
 ## Pulls and potentials
@@ -97,6 +99,10 @@ sources:
 | Tip | Skill priority: combo skill = ultimate > battle skill > basic attack; the combo skill and ultimate restore more SP at every level up to Mastery 3, so raise those first. |
 | Reason | Kay's battle skill multiplier is very high, 600% at max level, but it is only about 30% of her own skill damage, and the Arts Bursts her combo skill triggers count a bit more; she deals only 5%–10% of the team's damage, so the skills that raise damage multipliers can wait. |
 
+|  | [梦轩dada](https://www.bilibili.com/video/BV1w5yzzGEYN/) |
+| --- | --- |
+| Tip | Skills: ultimate to Mastery 3 > combo skill to Mastery 3 > battle skill to level 9; basic attack as needed. |
+
 ## Weapons and gear
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -148,6 +154,13 @@ sources:
 | Tip | The signature weapon Sweet Deal and the pass weapon Raid Comet differ very little; pick either. |
 | Tip | Gear: Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Rift Trekker Silver Blade; artifice Ultimate Gain Efficiency first, then Strength and Agility equally. |
 | Reason | No kit that boosts combo skill damage, because Kay's combo skill multiplier is very low; it deals its damage mainly through the forced Nature Burst. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1w5yzzGEYN/) |
+| --- | --- |
+| Tip | Gear: the Frontiers set, with Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Rift Trekker Silver Blade. |
+| Tip | Weapon: her signature Sweet Deal first, then the pass weapon Raid Comet. |
+| Tip | Without either, she can carry JET to deal damage. |
+| Tip | Or carry Beacon of Duty or Chimeric Justice to stack Ultimate Gain Efficiency and use her ultimate more often. |
 
 ## Teams and rotations
 
@@ -393,6 +406,45 @@ sources:
 | Members | [Rossi](/operators/rossi/) + [Kay](/operators/kay/) + [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) + [Pogranichnik](/operators/pogranichnik/) |
 | Note | the third slot is a Striker: Endministrator (female) or Mi Fu |
 
+|  | [梦轩dada](https://www.bilibili.com/video/BV1w5yzzGEYN/) |
+| --- | --- |
+| Reason | The creator casts Kay as an SP-restoring Vanguard who shines in Arts teams. |
+| Reason | The creator notes that Kay's ultimate and talent both drop picnic snacks that restore HP and SP, so she can also serve as half a survival slot and widen the team's margin for error. |
+| Reason | The creator sums Kay up as an all-round Vanguard: her battle skill and ultimate apply Infliction, her combo skill and ultimate restore SP, and her talent adds some margin for error. |
+| Reason | As a Nature Vanguard who applies Nature Infliction, Kay can join Typhoeus's and Yvonne's teams, in the creator's view. |
+
+### Typhoeus team
+
+|  | 梦轩dada |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) or [Perlica](/operators/perlica/) |
+| Note | Liino may be swapped for Xaihi, Arcane for Purrchena or Perlica |
+| Reason | The creator sums up Kay's part in the team as insurance: her combo skill produces extra Signs, keeping wasted arrows or swallowed Infliction from breaking Typhoeus's Sign loop, which makes her kind to players with less precise hands. |
+
+| Operator | Weapon (梦轩dada) | Gear set | Note |
+| --- | --- | --- | --- |
+| Typhoeus | Umbra of Frigid Eventide or Suffering's End or Detonation Unit | Deep Rampart | Deep Rampart Armor, Deep Rampart Gauntlets, Deep Rampart Comms and LYNX Slab; Umbra of Frigid Eventide first, then Suffering's End and Detonation Unit |
+| Liino | Bedazzling Night Debut or Golden Age | LYNX | for more buffing: Eternal Xiranite Light Armor, LYNX Gauntlets T1 and two LYNX Slab; for more healing: LYNX Cuirass as armor and one LYNX Slab swapped for Rift Trekker Armor Slab; Bedazzling Night Debut first, then Golden Age |
+| Xaihi | Chivalric Virtues or Detonation Unit or Stanza of Memorials | — | Redeemer Armor, Rift Trekker Gloves and two Frontiers Extra O2 Tube T1, which the creator calls a balanced set covering the several attributes she needs; for more charge, swap Frontiers Extra O2 Tube T1 for Redeemer Seal; Chivalric Virtues first, then Detonation Unit, and Stanza of Memorials in a team with Typhoeus as the single main DPS |
+| Arcane | Type 42: Solemn Phalanx or Detonation Unit or Stanza of Memorials | Eternal Xiranite | a general set (use pieces you have already artificed first; no need to artifice again): Eternal Xiranite Light Armor, AIC Fieldwork Wraps, Eternal Xiranite Bracing Slab and Eternal Xiranite Auxiliary Arm, with Eternal Xiranite Wraps if you lack AIC Fieldwork Wraps; the creator says it reaches the 640 Will cap of her Susceptibility buff and then stacks as much charge as it can; Type 42: Solemn Phalanx first, then Detonation Unit; Stanza of Memorials only when her Will is higher than her Intellect |
+| Perlica | Stanza of Memorials or Oblivion | Qingbo or Pulser Labs | as support: Qingbo Light Armor, Æthertech Gloves and two Qingbo Cask; for damage: Pulser Labs Disruptor Suit, Pulser Labs Gloves, Pulser Labs Calibrator and LYNX Slab; Stanza of Memorials first, or Oblivion if she is well built and deals damage |
+| Purrchena | Dessert Moment | LYNX | Rift Trekker Light Armor, LYNX Gauntlets and two LYNX Aegis Injector; the free Dessert Moment is enough as her weapon |
+
+### Yvonne team
+
+|  | 梦轩dada |
+| --- | --- |
+| Members | [Yvonne](/operators/yvonne/) + [Kay](/operators/kay/) + [Si](/operators/si/) or [Arcane](/operators/arcane/) or [Xaihi](/operators/xaihi/) or [Perlica](/operators/perlica/) or [Tangtang](/operators/tangtang/) or [Ardelia](/operators/ardelia/) or [Purrchena](/operators/purrchena/) + [Gilberta](/operators/gilberta/) or [Arcane](/operators/arcane/) or [Xaihi](/operators/xaihi/) or [Perlica](/operators/perlica/) or [Tangtang](/operators/tangtang/) or [Ardelia](/operators/ardelia/) or [Purrchena](/operators/purrchena/) |
+| Note | recommended: Yvonne, Kay, Si, Gilberta; without Si and Gilberta, pick any two you like from Arcane, Xaihi, Perlica, Tangtang, Ardelia and Purrchena |
+
+| Operator | Weapon (梦轩dada) | Gear set | Note |
+| --- | --- | --- | --- |
+| Yvonne | Artzy Tyrannical or Wedge or Navigator | MI Security | MI Security Overalls, MI Security Hands PPE, MI Security Toolkit and LYNX Slab; Artzy Tyrannical first, then Wedge and Navigator |
+| Si | Jade Vessel or Long Heritage or Khravengger | Type 50 Yinglung | for more damage: Type 50 Yinglung Soft Armor, Type 50 Yinglung Hands PPE, Type 50 Yinglung Beacon and LYNX Slab; for more charge and a smoother feel, swap LYNX Slab for Redeemer Seal; Jade Vessel first, then Long Heritage and Khravengger |
+| Tangtang | Brigand's Calling or Home Longing | Bonekrusha | Bonekrusha Heavy Armor T2, Bonekrusha Wristband T1, Bonekrusha Mask T2 and LYNX Slab; for a smoother ultimate cycle, swap LYNX Slab for Rift Trekker Silver Blade, whose main attribute the creator says is Agility, so nothing is lost there; Brigand's Calling first, then Home Longing |
+| Ardelia | Dreams of the Starry Beach | LYNX or Eternal Xiranite | maximum healing against sudden deaths: Rift Trekker Light Armor, LYNX Gauntlets and two LYNX Aegis Injector, since in the creator's view Umbral Monument puts some pressure on survival; if no one else in the team wears Eternal Xiranite, Eternal Xiranite Light Armor, Eternal Xiranite Wraps and two Eternal Xiranite Power Core T1 also work; weapon: Dreams of the Starry Beach, which everyone has |
+| Gilberta | Delivery Guaranteed or Stanza of Memorials | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite Gloves T1, Eternal Xiranite Auxiliary Arm and Redeemer Seal; Delivery Guaranteed first, or Stanza of Memorials in an Yvonne team |
+
 ## Playing tips
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -419,3 +471,7 @@ sources:
 | Tip | No need to keep picking weapons up: the basic loop is three combo skills to throw the weapons, then "Really Heavy Bash" to recall them all at once, filling her Hot Edgy Naives and the team's Arts DMG buff. |
 | Tip | When Nature Infliction is needed, "Really Heavy Bash" can go out early, but without three Hot Edgy Naives to consume it adds no Combustion. |
 | Tip | Kay's honey cakes restore SP as well as HP, so they are all the more worth picking up. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1w5yzzGEYN/) |
+| --- | --- |
+| Tip | The creator suggests having Kay leave all three weapons on the field while teammates apply Nature Infliction or trigger Arts Bursts, then recalling them together with her battle skill when the burst comes: the Hot Edgy Naives buff does not end too early, and no one has to pick weapons up by hand. |

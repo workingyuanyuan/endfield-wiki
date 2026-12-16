@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Arknights: Endfield player guides: advice on 33 operators and 3 topics from 56 guides on Bilibili and NGA."
+description: "Arknights: Endfield player guides: advice on 33 operators and 3 topics from 58 guides on Bilibili and NGA."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,7 +8,7 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, CN server; 56 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组, 再见261, bluemushoom, 流曳, 爱画画的暮雨, 春风满马, YZ-月咒, 大毛猴猴, Butterfly_Core (Bilibili and NGA, published 2026-01-20 to 2026-12-13; read 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16)"
+appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, CN server; 58 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组, 再见261, bluemushoom, 流曳, 爱画画的暮雨, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, Butterfly_Core (Bilibili and NGA, published 2026-01-20 to 2026-12-13; read 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16)"
 lastVerified: 2026-12-16
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
@@ -46,6 +46,8 @@ sources:
     url: https://www.bilibili.com/video/BV11syBz1E55/
   - title: "【小刻】全方位首发攻略| 角色定位/技能解析/配队推荐/装备养成/潜能提升/抽取建议 (Bilibili, YZ-月咒, 2026-11-25)"
     url: https://www.bilibili.com/video/BV15hyzzhECY/
+  - title: "【终末地】小刻首发攻略！法术队回点辅 提弗洛斯售后！技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 (Bilibili, 梦轩dada, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV1w5yzzGEYN/
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1jL1TzLEyt/
   - title: "【终末地】开服回坑必看！莱万汀 原理攻略，火队全配队详解 (Bilibili, 大毛猴猴, 2026-10-21)"
@@ -86,10 +88,10 @@ sources:
     url: https://www.youtube.com/watch?v=tAKsr2XmygM
   - title: "汤汤复刻：先攻冰法，多队通用！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-10-29)"
     url: https://www.bilibili.com/video/BV14Jsd6PEop/
-  - title: "提弗洛斯：自然突击大C，但本质高手？干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-09-02)"
-    url: https://www.bilibili.com/video/BV1FVtE6sEnq/
-  - title: "提弗洛斯：自然突擊大C，但本質高手？幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-09-02)"
-    url: https://www.youtube.com/watch?v=MxrFdnKez1w
+  - title: "【新自然队】提弗洛斯x小刻x诀x梨诺| 懒人公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1zFySzaEFF/
+  - title: "【无诀自然队】提弗洛斯x小刻x佩丽卡x梨诺| 懒人公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1xo1KztEmF/
   - title: "了解你的伊冯：复杂核爆！武装&配队&打法全面讲解 (Bilibili, 让你爱上学习, 2026-02-22)"
     url: https://www.bilibili.com/video/BV1ScfFBZE4G/
   - title: "【终末地】伊冯攻略 超详细配队解析 细节养成作业+进阶技巧 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-02-24)"
@@ -208,6 +210,7 @@ sources:
 | 叫我棉被, 终末协约攻略组 | [【终末地】小刻首日攻略 提弗洛斯队全新搭档 回技增伤治疗三合一 队伍解析+养成推荐](https://www.bilibili.com/video/BV1GXyBz4Ezv/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 春风满马 | [【明日方舟终末地】蜜饼，好甜！小刻上手攻略一图流 提弗队标配先锋 含技能解析 武器装备 配队推荐](https://www.bilibili.com/video/BV11syBz1E55/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | YZ-月咒 | [【小刻】全方位首发攻略／ 角色定位/技能解析/配队推荐/装备养成/潜能提升/抽取建议](https://www.bilibili.com/video/BV15hyzzhECY/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
+| 梦轩dada | [【终末地】小刻首发攻略！法术队回点辅 提弗洛斯售后！技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地](https://www.bilibili.com/video/BV1w5yzzGEYN/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解](https://www.bilibili.com/video/BV1jL1TzLEyt/) | 2026-11-28 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 大毛猴猴 | [【终末地】开服回坑必看！莱万汀 原理攻略，火队全配队详解](https://www.bilibili.com/video/BV19eni67Eov/) | 2026-10-21 | CN server | Version 1.6 | [Laevatain](/operators/laevatain/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-10-15 | CN server | Version 1.6 | [Last Rite](/operators/last-rite/) |
@@ -224,7 +227,8 @@ sources:
 | 让你爱上学习 | [祀：冰火第四人，锦上添花还是画龙点睛？干员实战攻略，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV1rCpS6iESY/) ([YouTube](https://www.youtube.com/watch?v=FiamLbX05_s)) | 2026-10-15 | CN server | Version 1.6 | [Si](/operators/si/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】祀首日攻略 冰队火队两开花 队伍解析+养成推荐](https://www.bilibili.com/video/BV1ZRJk6PEq8/) ([YouTube](https://www.youtube.com/watch?v=tAKsr2XmygM)) | 2026-10-15 | CN server | Version 1.6 | [Si](/operators/si/) |
 | 让你爱上学习 | [汤汤复刻：先攻冰法，多队通用！复刻干员新装备配队与进阶教学](https://www.bilibili.com/video/BV14Jsd6PEop/) | 2026-10-29 | CN server | Version 1.6 | [Tangtang](/operators/tangtang/) |
-| 让你爱上学习 | [提弗洛斯：自然突击大C，但本质高手？干员实战攻略，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV1FVtE6sEnq/) ([YouTube](https://www.youtube.com/watch?v=MxrFdnKez1w)) | 2026-09-02 | CN server | Version 1.5 | [Typhoeus](/operators/typhoeus/) |
+| YZ-月咒 | [【新自然队】提弗洛斯x小刻x诀x梨诺／ 懒人公式化连招&装备养成推荐](https://www.bilibili.com/video/BV1zFySzaEFF/) | 2026-11-26 | CN server | Version 1.7 | [Typhoeus](/operators/typhoeus/) |
+| YZ-月咒 | [【无诀自然队】提弗洛斯x小刻x佩丽卡x梨诺／ 懒人公式化连招&装备养成推荐](https://www.bilibili.com/video/BV1xo1KztEmF/) | 2026-11-28 | CN server | Version 1.7 | [Typhoeus](/operators/typhoeus/) |
 | 让你爱上学习 | [了解你的伊冯：复杂核爆！武装&配队&打法全面讲解](https://www.bilibili.com/video/BV1ScfFBZE4G/) | 2026-02-22 | CN server | Version 1.0 | [Yvonne](/operators/yvonne/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】伊冯攻略 超详细配队解析 细节养成作业+进阶技巧](https://www.bilibili.com/video/BV1EJfCBvEfk/) | 2026-02-24 | CN server | Version 1.0 | [Yvonne](/operators/yvonne/) |
 | 大毛猴猴 | [【终末地】龙马精神！庄方宜与夜明河的奇妙化学反应](https://www.bilibili.com/video/BV1roWX67EET/) | 2026-11-12 | CN server | Version 1.6 | [Zhuang Fangyi](/operators/zhuang-fangyi/) |
