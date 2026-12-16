@@ -1,62 +1,74 @@
 ---
 title: "Endministrator guide"
-description: "NGA guide creators' advice on Endministrator: potentials, weapons and gear, teams and rotations."
+description: "Bilibili guide creators' advice on Endministrator: weapons and gear, teams and rotations."
 aliases:
   - "管理員攻略"
   - "管理人攻略"
   - "관리자 공략"
   - "管理员攻略"
-appliesTo: "Version 1.3, CN server; 1 guide by bluemushoom, 流曳 (NGA, published 2026-06-05; read 2026-11-30)"
-lastVerified: 2026-11-30
+appliesTo: "Version 1.7, CN server; 1 guide by 高蒯滇 (Bilibili, published 2026-12-05; read 2026-12-17)"
+lastVerified: 2026-12-17
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
-  - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-06-05)"
-    url: https://bbs.nga.cn/read.php?tid=46216467
+  - title: "【终末地】混伤大运！洛管明洁冷热启动轴分享 (Bilibili, 高蒯滇, 2026-12-05)"
+    url: https://www.bilibili.com/video/BV1Hiktz6EHN/
 ---
-
-## Pulls and potentials
-
-| Advice ([bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467)) |
-| --- |
-| Endministrator is the physical team's main damage slot, buffing the whole team while dealing damage. |
-
-| Item | Gain (bluemushoom, 流曳) | Conditions |
-| --- | --- | --- |
-| Potential 2 (Reflection of Authority) | once Originium Crystals shatter, teammates get ATK +15% for 15 s, worth more than the Crystals' own damage bonus, which is diluted and lasts only 4 s | — |
-
-## Level and skills
-
-|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
-| --- | --- |
-| Tip | Skill levels: Destructive Sequence 6, Constructive Sequence 9, Sealing Sequence 12, Bombardment Sequence 12; all talents unlocked. |
 
 ## Weapons and gear
 
-|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+|  | [高蒯滇](https://www.bilibili.com/video/BV1Hiktz6EHN/) |
 | --- | --- |
-| Tip | Weapons in order: Grand Vision (signature weapon), Sundering Steel. |
-| Tip | Grand Vision: Essence stat ATK first. |
-| Tip | Sundering Steel: Essence stat Agility first. |
-| Tip | Preferred set: Grizzled Edge Armor T1, Grizzled Edge Gauntlets T1 and Grizzled Edge Push Knife T1 ×2; artificing order: Agility on the armor and gloves → Arts Intensity on the gloves and Physical DMG on both kits → the other stats. |
-| Tip | Another set, also marked preferred: Swordmancer Heavy Armor, Æthertech Gloves and Swordmancer Flint ×2; artificing order: Agility on the armor and gloves → Arts Intensity on the gloves and Physical DMG on both kits → the other stats. |
+| Reason | The burst rotation applies one Corrosion, so Arts Intensity on Gilberta has some value. |
+| Reason | Apart from SP, the whole rotation waits on Argent Flow's combo skill cooldown to start, and Argent Flow needs a lot of Ultimate charge. |
+| Tip | On Argent Flow, the Qingbo set's main attributes do not match, so damage is lower. |
+| Tip | If Argent Flow casts his ultimate only twice, you can even switch to Frontiers Fiber Gloves, whose stats match fully, for maximum damage. |
+| Tip | If you can get only one signature weapon, take Argent Flow's: on Rossi, Glorious Memory is very close to her signature weapon at potential 0, though in this rotation Glorious Memory only reaches 2 stacks; Argent Flow's signature also buffs the team and helps more in multi-DPS teams. |
+| Tip | Argent Flow's signature weapon is recommended, Gilberta's is not needed; if Gilberta needs Ultimate charge, use Junction Point, and if weapon quota is really short Argent Flow can use White Night Nova. |
+| Tip | Gilberta uses Stanza of Memorials. |
+| Tip | Gilberta can also use her signature weapon; damage is a little lower, but the rotation is unaffected. |
+| Reason | On Gilberta, Eternal Xiranite's 16% damage bonus is worth more than the small extra resistance cut on Corrosion from Swordmancer, since this team applies only one Corrosion; Swordmancer shines in bursts on Staggered enemies, and this team already Staggers well. |
 
 ## Teams and rotations
 
-### High-end Physical team
-
-|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+|  | [高蒯滇](https://www.bilibili.com/video/BV1Hiktz6EHN/) |
 | --- | --- |
-| Members | [Endministrator](/operators/endministrator/) + [Pogranichnik](/operators/pogranichnik/) + [Lifeng](/operators/lifeng/) + [Chen Qianyu](/operators/chen-qianyu/) |
-| Note | Endministrator main DPS, Pogranichnik SP support, Lifeng and Chen Qianyu sub-DPS |
-| Rotation | without Lifeng's ultimate: Lifeng: Battle skill (opener); Final Strike (the controlled operator (Endministrator or Chen Qianyu), first chain); Combo skill (three combo skills in a row); Endministrator: Battle skill (consuming two Vulnerability stacks is enough); Endministrator: Ultimate (or Chen Qianyu, one of the two); Pogranichnik: Combo skill |
-| Rotation | with Lifeng's ultimate ready: Lifeng: Battle skill (opener); Final Strike (the controlled operator, first chain); Combo skill (three combo skills in a row); Lifeng: Ultimate; Endministrator: Battle skill (after the second hit of Lifeng's ultimate lands); Endministrator: Ultimate (or Chen Qianyu, one of the two); Pogranichnik: Combo skill |
-| Tip | When Lifeng's ultimate is available, Link has to go to Lifeng, so that ultimate is cast first and uses up the Originium Crystals along the way. |
-| Tip | Without Lifeng's ultimate there are two options: cast Endministrator's ultimate early to spend the Originium Crystals for the most damage, or spend them with the battle skill to trigger Potential 1's SP return. |
+| Reason | This team certainly out-damages the team of Rossi, Tangtang, Gilberta and Perlica, which wins on being simple to play. |
 
-### Physical Shatter team
+### Rossi, Endministrator, Argent Flow and Gilberta
 
-|  | bluemushoom, 流曳 |
+|  | 高蒯滇 |
 | --- | --- |
-| Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Estella](/operators/estella/) + [Alesh](/operators/alesh/) |
-| Note | Endministrator main DPS, Chen Qianyu sub-DPS, Estella Infliction support, Alesh SP support |
-| Rotation | Estella: Battle skill; Alesh: Battle skill (opening Solidification); Estella: Combo skill; Alesh: Combo skill; Estella: Ultimate; Chen Qianyu: Battle skill (adds Vulnerability); Chen Qianyu: Combo skill; Endministrator: Combo skill (applies Originium Crystals); Chen Qianyu: Ultimate; Endministrator: Ultimate; Endministrator: Battle skill (Crush). if Alesh's ultimate is charged, his ultimate and battle skill together open with Solidification, and the rest runs as usual |
+| Members | [Endministrator](/operators/endministrator/) + [Rossi](/operators/rossi/) + [Gilberta](/operators/gilberta/) + [Argent Flow](/operators/argent-flow/) |
+| Note | a mixed-damage team, shown with a cold-start and a warm-start rotation |
+| Rotation | cold start: first charge rotation: Argent Flow: Battle skill; Argent Flow: Combo skill; Endministrator: Combo skill; Rossi: Combo skill; Argent Flow: Battle skill move 2; Rossi: Combo skill (her second combo, cast together with Gilberta's combo skill); Gilberta: Combo skill. in the charge rotations the inflictions all go to Argent Flow; the first ends with Gilberta's combo skill, then wait for Argent Flow's combo skill to come off cooldown |
+| Rotation | cold start: second charge rotation: Rossi: Battle skill (opens with her enhanced battle skill); Argent Flow: Combo skill; Endministrator: Combo skill; Endministrator: Battle skill (after it, Argent Flow's ultimate is charged); Rossi: Combo skill; Argent Flow: Ultimate; Argent Flow: Battle skill move 2; Rossi: Combo skill (do not cast her second combo right away: as in the first round, wait until Argent Flow's second battle skill move triggers Gilberta's combo skill and cast them together); Gilberta: Combo skill. afterwards, wait for Argent Flow's combo skill to come off cooldown and go into the burst rotation |
+| Rotation | burst rotation: Rossi: Battle skill; Argent Flow: Combo skill; Endministrator: Combo skill; Gilberta: Ultimate (only after Argent Flow's combo skill has applied Electric Infliction, turning it into Corrosion); Rossi: Ultimate; Endministrator: Battle skill (Crush once Rossi's combo skill becomes available); Rossi: Combo skill. this lets level-3 Electrification cover Endministrator's ultimate, but very easily loses the ATK buff from shattering crystals |
+| Rotation | a steadier ending to the burst rotation: Rossi: Ultimate; Endministrator: Battle skill (Crush right after); Argent Flow: Battle skill move 2; Gilberta: Combo skill; Rossi: Combo skill (triggered by this) |
+| Rotation | charge rotation 1, variant: Rossi: Combo skill (hold her second combo until Argent Flow's and Endministrator's combo skills are ready; it consumes the Heat Infliction for Vulnerability and triggers both their combo skills); Argent Flow: Combo skill; Endministrator: Combo skill (once it hits, the ultimate is charged); Endministrator: Ultimate; Argent Flow: Battle skill move 2; Gilberta: Combo skill. after the cold start, loop charge rotation 2, the burst rotation and this variant of charge rotation 1 |
+| Rotation | warm start: first wave: Argent Flow: Ultimate; Argent Flow: Combo skill; Rossi: Combo skill; Endministrator: Combo skill; Endministrator: Ultimate (Endministrator's ultimate gains most when kept for this part (the variant of charge rotation 1)); Argent Flow: Battle skill; Rossi: Combo skill; Gilberta: Combo skill. the first wave needs adjusting; after it, loop starting from the burst rotation |
+| Rotation | a boss with phases, when its remaining HP is too low for a normal charge rotation 2: Rossi: Combo skill; Endministrator: Battle skill (Crush quickly after Rossi's combo skill); Argent Flow: Battle skill move 2 (after the phase change, to bring out Gilberta's combo skill); Gilberta: Combo skill; Argent Flow: Combo skill; Endministrator: Combo skill; Rossi: Combo skill; Endministrator: Battle skill (Crush after the combo skill hits); Rossi: Combo skill (cast her second combo straight away to waste it, without consuming this infliction). then wait for Argent Flow's combo skill and return to the opening rotation |
+| Reason | In this team Endministrator deals close to 50% of the damage, though the team is a little complex to play. |
+| Tip | Take care that Rossi does not consume Electric Infliction, and manage the Originium Crystals from Endministrator's combo skill. |
+| Reason | The rotation splits into three short rotations, two charge rotations and one burst rotation, each starting when Argent Flow's combo skill is off cooldown. |
+| Tip | For the most damage, keep the ATK buff from Endministrator shattering Originium Crystals up the whole time, though SP easily runs short; if you are not yet practised, do two Final Strikes first to build SP before starting. |
+| Tip | Just follow the rotation without chasing maximum damage: in the demonstration the last two Crushes missed the crystal-shatter ATK buff and the damage was still respectable. |
+| Reason | The stage shown has 20% Physical and 35% Electric Resistance, and the team still clears it easily. |
+| Reason | With a warm start Argent Flow no longer has to charge first, so the team deals more damage. |
+| Reason | Argent Flow is the support in this team: Vulnerability and Sunderization are kept for Endministrator, so he deals only about 10% of the damage; if you want Argent Flow as a damage dealer, swapping Endministrator for Antal or Arcane may be better. |
+| Tip | Argent Flow can be replaced by Arcane, Tangtang, Camille, Si or Perlica: Rossi, Endministrator and Gilberta run the loop by themselves, so the fourth only needs to apply inflictions and bring some buffs or damage. |
+| Tip | Do not swap Endministrator for Pogranichnik: Rossi gains little from Breach, so the damage disappears. |
+| Tip | Using Mi Fu instead of Endministrator gives little damage advantage in a mixed-damage team, though it is simpler to play; this rotation cannot take him as a straight swap, and forcing it works but costs more SP. |
+| Tip | Endministrator can be swapped for Da Pan, but the rotation has to change, and Da Pan brings few buffs, so overall damage drops somewhat. |
+| Tip | Without Gilberta, if you use Pogranichnik instead, swapping Endministrator for Mi Fu deals more damage; this rotation cannot take a straight swap, or each round has only three Vulnerability stacks. |
+| Reason | By SP use this rotation is 8 + 6 battle skills, but four of Endministrator's battle skills shatter crystals and return SP, so the real cost is 7 + 5. |
+| Tip | In the warm-start loop the first round needs special handling, the second is the cold start's burst rotation, and after that it loops like the cold start: charge rotation 1 variant, charge rotation 2, burst; for multi-phase enemies use the rotation in the video. |
+| Tip | If damage falls short, the key points are level-3 Electrification in the burst, the buff from Rossi's combo skill and the 16-stack signature weapon buff; cast Gilberta's ultimate only once Electric Infliction is on, or you lose Corrosion and level-3 Electrification and much damage. |
+| Tip | Endministrator can also Crush after Gilberta's ultimate and before Rossi's; shattering after Rossi's ultimate only keeps Vulnerability for her combo skill and squeezes out Corrosion's resistance cut, which normal play need not chase. |
+| Tip | Controlling Rossi instead does not cost much damage, but she builds SP more slowly and the rotation gets longer; do a few more Final Strikes to build SP before Argent Flow's first combo skill. |
+
+| Operator | Weapon (高蒯滇) | Gear set | Note |
+| --- | --- | --- | --- |
+| Endministrator | Grand Vision | Grizzled Edge or Swordmancer | the Grizzled Edge set plus a Swordmancer armor with Physical DMG Bonus |
+| Rossi | — | MI Security | for everyday play two Crit Rate kits, since crits are steadier; for maximum damage, Ultimate DMG Bonus kits from Type 50 Yinglung or Swordmancer |
+| Gilberta | — | Eternal Xiranite or Hot Work | three Eternal Xiranite pieces with Ultimate Gain Efficiency plus a Hot Work kit with Arts Intensity |
+| Argent Flow | Lunar Calling | Frontiers or Pulser Labs | the Frontiers set, two pieces with Ultimate Gain Efficiency and one with Arts Intensity; for a cold start the fourth piece is a Pulser Labs charge kit, and for a warm start it can be an Arts Intensity kit |

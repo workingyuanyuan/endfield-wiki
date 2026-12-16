@@ -5,8 +5,8 @@ aliases:
   - "小刻攻略"
   - "ケーちゃん攻略"
   - "케르 공략"
-appliesTo: "Version 1.7, CN server; 6 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.7, CN server; 7 guides by 叫我棉被, 终末协约攻略组, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16, 2026-12-17)"
+lastVerified: 2026-12-17
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
@@ -23,6 +23,8 @@ sources:
     url: https://www.bilibili.com/video/BV15hyzzhECY/
   - title: "【终末地】小刻首发攻略！法术队回点辅 提弗洛斯售后！技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 (Bilibili, 梦轩dada, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1w5yzzGEYN/
+  - title: "【终末地】小刻真不弱！小刻原理解析+实战攻略，看完轻松上手 (Bilibili, 大毛猴猴, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV1CSyzz7ED5/
 ---
 
 ## Pulls and potentials
@@ -71,6 +73,17 @@ sources:
 | --- | --- | --- |
 | Potential 1 (Wildness Ignited) | a clear gain in support: the team's total damage rises by about 5%, close to the gain from the limited 6-star Vanguard Camille | — |
 
+| Advice ([大毛猴猴](https://www.bilibili.com/video/BV1CSyzz7ED5/)) |
+| --- |
+| Players who already have the core members Typhoeus, Arcane and Liino or Purrchena should pull one Kay to try her. |
+| New players without a full roster should think carefully about Kay, though those who like her can still pull. |
+| If you pull Kay for your team, Wildness Ignited is a must. |
+| Players who enjoy Nature teams can pull one Kay; it is a good deal as long as you do not go all out for her signature weapon. |
+
+| Item | Gain (大毛猴猴) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Wildness Ignited) | doubles the support her talent gives | — |
+
 ## Level and skills
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -102,6 +115,10 @@ sources:
 |  | [梦轩dada](https://www.bilibili.com/video/BV1w5yzzGEYN/) |
 | --- | --- |
 | Tip | Skills: ultimate to Mastery 3 > combo skill to Mastery 3 > battle skill to level 9; basic attack as needed. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1CSyzz7ED5/) |
+| --- | --- |
+| Reason | "Really Kwik Smash" is Kay's most important skill: almost all of her support lies in it. |
 
 ## Weapons and gear
 
@@ -161,6 +178,11 @@ sources:
 | Tip | Weapon: her signature Sweet Deal first, then the pass weapon Raid Comet. |
 | Tip | Without either, she can carry JET to deal damage. |
 | Tip | Or carry Beacon of Duty or Chimeric Justice to stack Ultimate Gain Efficiency and use her ultimate more often. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1CSyzz7ED5/) |
+| --- | --- |
+| Tip | The pass weapon Raid Comet is highly recommended: cheap and effective. |
+| Tip | Her gear carries Ultimate Gain Efficiency throughout, so her ultimate comes up more often. |
 
 ## Teams and rotations
 
@@ -445,6 +467,30 @@ sources:
 | Ardelia | Dreams of the Starry Beach | LYNX or Eternal Xiranite | maximum healing against sudden deaths: Rift Trekker Light Armor, LYNX Gauntlets and two LYNX Aegis Injector, since in the creator's view Umbral Monument puts some pressure on survival; if no one else in the team wears Eternal Xiranite, Eternal Xiranite Light Armor, Eternal Xiranite Wraps and two Eternal Xiranite Power Core T1 also work; weapon: Dreams of the Starry Beach, which everyone has |
 | Gilberta | Delivery Guaranteed or Stanza of Memorials | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite Gloves T1, Eternal Xiranite Auxiliary Arm and Redeemer Seal; Delivery Guaranteed first, or Stanza of Memorials in an Yvonne team |
 
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1CSyzz7ED5/) |
+| --- | --- |
+| Reason | Kay's numbers are low and her signature weapon's are ordinary, but in a full Nature team with Typhoeus, Arcane and Liino or Purrchena, she makes the team play far better, from Stagger efficiency to SP cycling. |
+| Reason | In a Typhoeus team, Kay's combo skill counts as an Arts Burst and adds Signs for Typhoeus. |
+| Tip | Bringing Purrchena makes picking up weapons very safe, a good pairing. |
+| Reason | Even leaving her SP recovery aside, Kay greatly shortens a Nature team's damage cycle, a real change in kind, but only if you have the full Nature team. |
+| Reason | Recovering three or more weapons with her battle skill adds a Combustion, though it is of little use in 1.7 teams. |
+
+### Typhoeus team (with Arcane)
+
+|  | 大毛猴猴 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Purrchena](/operators/purrchena/) or [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) |
+| Note | Arcane in the Intellect form with Tide Surge damage gear; in the last slot Purrchena is the easiest, while Liino and Xaihi give more buffs and damage but are less forgiving and take practice |
+| Tip | For real fights the creator recommends Purrchena, Kay, Arcane and Typhoeus, a team that plays on autopilot. |
+| Tip | Play this team by using each skill as it comes up, and block hits with Purrchena's battle skill. |
+
+### Typhoeus team (without Arcane)
+
+|  | 大毛猴猴 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Purrchena](/operators/purrchena/) + [Xaihi](/operators/xaihi/) |
+| Note | its damage is decent too |
+
 ## Playing tips
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -475,3 +521,16 @@ sources:
 |  | [梦轩dada](https://www.bilibili.com/video/BV1w5yzzGEYN/) |
 | --- | --- |
 | Tip | The creator suggests having Kay leave all three weapons on the field while teammates apply Nature Infliction or trigger Arts Bursts, then recalling them together with her battle skill when the burst comes: the Hot Edgy Naives buff does not end too early, and no one has to pick weapons up by hand. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1CSyzz7ED5/) |
+| --- | --- |
+| Reason | Her combo skill throws out a weapon and recovering it grants a buff that stacks to three with her talent, so to fill the buff, find ways to trigger her combo skill three times quickly. |
+| Reason | Her combo skill cooldown is very short, 6 s at Mastery 3 and just over 5 s with Frontiers's 15% reduction, shorter than the window a teammate's combo skill stays lit; this matters a lot. |
+| Tip | Double combo trick: when the first Infliction stack lights up both Arcane's and Kay's combo skills, use only Kay's, then use Arcane's just before its window runs out to trigger Kay's once more. |
+| Tip | Add Fluorite and two Nature Infliction stacks trigger Fluorite's combo skill, then the same way a third Kay combo skill follows, three within 15 s; the creator would not field this team in practice and shows it for the principle, which is also her key practical technique. |
+| Reason | Playing Kay well is fairly demanding. |
+| Tip | In a fight, watch just two things: how many of the 8 pips beside Typhoeus's portrait are lit, and that Kay's triangles always keep some yellow. |
+| Tip | "Really Heavy Bash" pulls every weapon her combo skills dropped back to her, so you need not fetch them yourself. |
+| Tip | Kay cannot use her combo skill without a weapon in hand, so keep an eye on her yellow bar; if you cannot pick them up, cast her battle skill at once to pull the weapons back, or the damage that follows goes to waste. |
+| Tip | "Really Sweet Combi-Bonker!" brings Stagger, a little damage and plenty of SP and healing: use it whenever it is ready. |
+| Tip | To get the most from Kay's battle skill, time the loop: use three combo skills and cast the battle skill only once the triangles beside her portrait are all empty. |
