@@ -4,7 +4,7 @@ description: "Pogranichnik is a 6-star Physical Vanguard with a sword; in the st
 appliesTo: "Arknights: Endfield, global service, Version 1.7; skill texts and stats from game data 1.7"
 caveat: "Pogranichnik has never been the rate-up operator of a banner. Pogranichnik is one of five standard 6-star operators listed in every Chartered Headhunting pool."
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "駿衛"
   - "骏卫"
@@ -25,7 +25,7 @@ sources:
   - title: "To Every Wish Adrift RE-Factor Headhunting #1"
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: "Precious Scarlet RE-Factor Headhunting #1"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "warfarin.wiki, Pogranichnik (game data 1.7)"
     url: https://warfarin.wiki/en/operators/pogranichnik
   - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"

@@ -4,7 +4,7 @@ description: "Arknights: Endfield headhunting: 0.8% base 6-star rate, a 6-star w
 appliesTo: "Arknights: Endfield, global service, Version 1.7"
 caveat: "The 80-pull 6-star count carries over from one Chartered banner to the next; the 120-pull rate-up guarantee resets when each Chartered banner ends, while in RE-Factor Headhunting it counts once across all banners of one name."
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - 尋訪機率與保底
   - 寻访概率与保底
@@ -63,6 +63,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/5204
   - title: To Every Wish Adrift RE-Factor Headhunting #1 and Floaty Traveler Issue RE-Factor Issue #1
     url: https://endfield.gryphline.com/en-us/news/8992
+  - title: Precious Scarlet RE-Factor Headhunting #1 and Scarlet Claws Issue RE-Factor Issue #1 Available
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: Sketches of Lost Heirlooms Version Update Notes
     url: https://endfield.gryphline.com/en-us/news/0758
   - title: "NGA forum thread on the 300-pull operator of choice"
@@ -131,7 +133,7 @@ The 120-pull rate-up guarantee does not carry over from one Chartered banner to 
 
 ## Rerun weapon banners (RE-Factor Issues)
 
-Each RE-Factor Headhunting banner runs with a RE-Factor Issue, the weapon banner of the same rerun, which opens and closes with it. Both RE-Factor Issues brought back the seven 6-star weapons of the original Arsenal Issue, the rate-up weapon among them. Its rules differ from a regular Arsenal Issue in what carries over:
+Each RE-Factor Headhunting banner runs with a RE-Factor Issue, the weapon banner of the same rerun, which opens and closes with it. Every RE-Factor Issue up to Version 1.7 brought back the seven 6-star weapons of the original Arsenal Issue, the rate-up weapon among them. Its rules differ from a regular Arsenal Issue in what carries over:
 
 | Rule | Arsenal Issue | RE-Factor Issue |
 | --- | --- | --- |

@@ -4,7 +4,7 @@ description: "ロッシは片手剣を使う星6・物理属性の前衛オペ�
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。スキル説明と数値はゲームデータ 1.7 による"
 caveat: "限定オペレーターは自身のスカウトの後、続く2回の特別スカウトにも出現率アップなしで含まれ、その後は対象から外れる。限定オペレーターが通常スカウトに追加されることはない。ロッシは再現スカウト「スカーレットパール」で再び出現率アップ対象になった。"
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "Rossi"
   - "洛西"
@@ -23,7 +23,7 @@ sources:
   - title: "「拳に悔い無し」特別スカウトのお知らせ"
     url: https://endfield.gryphline.com/en-us/news/0759
   - title: "「スカーレットパール」再現スカウト#1のお知らせ"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "「潮起ち、故淵離る」バージョンアップデートの説明"
     url: https://endfield.gryphline.com/en-us/news/8907
   - title: "「雪氷の幽夢」バージョンアップデートの説明"

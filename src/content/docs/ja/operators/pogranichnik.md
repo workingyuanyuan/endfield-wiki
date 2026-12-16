@@ -4,7 +4,7 @@ description: "ポグラニチニクは片手剣を使う星6・物理属性の�
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。スキル説明と数値はゲームデータ 1.7 による"
 caveat: "ポグラニチニクが出現率アップ対象になったことはない。ポグラニチニクはすべての特別スカウトの対象に含まれる恒常の星6オペレーター5人の1人である。"
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "Pogranichnik"
   - "駿衛"
@@ -25,7 +25,7 @@ sources:
   - title: "「ひらり漂うすべての願いへ」再現スカウト#1のお知らせ"
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: "「スカーレットパール」再現スカウト#1のお知らせ"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "warfarin.wiki、ポグラニチニク（ゲームデータ 1.7）"
     url: https://warfarin.wiki/en/operators/pogranichnik
   - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"

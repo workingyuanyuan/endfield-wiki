@@ -4,7 +4,7 @@ description: "로시는 한손검을 사용하는 6성 물리 속성 가드 오�
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전. 스킬 설명과 수치는 게임 데이터 1.7 기준"
 caveat: "한정 오퍼레이터는 자신의 헤드헌팅 이후 다음 2회의 특별 허가 헤드헌팅에도 확률 증가 없이 포함되고, 그 뒤 명단에서 빠진다. 한정 오퍼레이터는 기초 헤드헌팅에 추가되지 않는다. 로시는 재구축 헤드헌팅 「붉은색의 진주」에서 다시 확률 증가 대상이 되었다."
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "Rossi"
   - "洛西"
@@ -23,7 +23,7 @@ sources:
   - title: "「후회 없는 주먹」 특별 허가 헤드헌팅 안내"
     url: https://endfield.gryphline.com/en-us/news/0759
   - title: "「붉은색의 진주」 재구축 헤드헌팅#1 안내"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "「몰아치는 새로운 물결, 과거와의 작별」 버전 업데이트 설명"
     url: https://endfield.gryphline.com/en-us/news/8907
   - title: "「눈꽃 속에 피어난 고요한 꿈」 버전 업데이트 설명"

@@ -4,7 +4,7 @@ description: "余烬是 6 星灼热重装干员，使用双手剑；在常驻寻
 appliesTo: "《明日方舟：终末地》国际版，1.7 版；技能文字与数值出自游戏数据 1.7"
 caveat: "余烬没有当过概率提升干员；余烬是 5 名常驻 6 星干员之一，每一期特许寻访的名单都有余烬。"
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "Ember"
   - "餘燼"
@@ -23,7 +23,7 @@ sources:
   - title: "「致每一个飘游之愿」重构寻访#1说明"
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: "「绯红瑰宝」重构寻访#1说明"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "「新潮起，故渊离」版本更新说明"
     url: https://endfield.gryphline.com/en-us/news/8907
   - title: "warfarin.wiki 余烬页（游戏数据 1.7）"

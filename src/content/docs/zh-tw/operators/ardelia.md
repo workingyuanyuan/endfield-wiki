@@ -4,7 +4,7 @@ description: "艾爾黛拉是 6 星自然輔助幹員，使用施術單元；在
 appliesTo: "《明日方舟：終末地》國際版，1.7 版；技能文字與數值出自遊戲資料 1.7"
 caveat: "艾爾黛拉沒有當過機率提升幹員；艾爾黛拉是 5 名常駐 6 星幹員之一，每一期特許尋訪的名單都有艾爾黛拉。"
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "Ardelia"
   - "艾尔黛拉"
@@ -25,7 +25,7 @@ sources:
   - title: "「致每一個飄遊之願」重構尋訪#1說明"
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: "「緋紅瑰寶」重構尋訪#1說明"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "warfarin.wiki 艾爾黛拉頁（遊戲資料 1.7）"
     url: https://warfarin.wiki/en/operators/ardelia
   - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-11-25）"

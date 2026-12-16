@@ -4,7 +4,7 @@ description: 《明日方舟：终末地》的武器抽卡武库申领，以及�
 appliesTo: 《明日方舟：终末地》国际版，1.7 版
 caveat: 一般武库申领在从开启时那一期起算的第 3 期特许寻访结束时关闭，因此同时会有数个申领开放；无瑕基质无法分解，基质达到 2,000 个后无法再拾取。
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - Arsenal and Essences
   - 武庫申領與基質
@@ -61,6 +61,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/2659
   - title: 「致每一个飘游之愿」重构寻访#1与「飘行申领」重构申领#1开放
     url: https://endfield.gryphline.com/en-us/news/8992
+  - title: 「绯红瑰宝」重构寻访#1与「赤獠申领」重构申领#1开放
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: Endfield Talos Wiki 的 Arsenal Exchange 页（花费、概率、价格、保底）
     url: https://endfield.wiki.gg/wiki/Arsenal_Exchange
   - title: "Endfield Talos Wiki 的 Headhunting 页"
