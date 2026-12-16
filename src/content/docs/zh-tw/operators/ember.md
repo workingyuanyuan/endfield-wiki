@@ -4,7 +4,7 @@ description: "餘燼是 6 星灼熱重裝幹員，使用雙手劍；在常駐尋
 appliesTo: "《明日方舟：終末地》國際版，1.7 版；技能文字與數值出自遊戲資料 1.7"
 caveat: "餘燼沒有當過機率提升幹員；餘燼是 5 名常駐 6 星幹員之一，每一期特許尋訪的名單都有餘燼。"
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "Ember"
   - "余烬"
@@ -23,7 +23,7 @@ sources:
   - title: "「致每一個飄遊之願」重構尋訪#1說明"
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: "「緋紅瑰寶」重構尋訪#1說明"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "「新潮起，故淵離」版本更新說明"
     url: https://endfield.gryphline.com/en-us/news/8907
   - title: "warfarin.wiki 餘燼頁（遊戲資料 1.7）"

@@ -4,7 +4,7 @@ description: "Arsenal Issues, the weapon gacha of Arknights: Endfield, and weapo
 appliesTo: "Arknights: Endfield, global service, Version 1.7"
 caveat: "A regular Arsenal Issue closes with the third Chartered Headhunting banner counted from the one it opened with, so several are open at once; Flawless Essences cannot be disassembled, and at 2,000 Essences no more can be picked up."
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - 武庫申領與基質
   - 武库申领与基质
@@ -61,6 +61,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/2659
   - title: To Every Wish Adrift RE-Factor Headhunting #1 and Floaty Traveler Issue RE-Factor Issue #1
     url: https://endfield.gryphline.com/en-us/news/8992
+  - title: Precious Scarlet RE-Factor Headhunting #1 and Scarlet Claws Issue RE-Factor Issue #1 Available
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: Endfield Talos Wiki, Arsenal Exchange (cost, rates, prices, guarantees)
     url: https://endfield.wiki.gg/wiki/Arsenal_Exchange
   - title: Endfield Talos Wiki, Headhunting

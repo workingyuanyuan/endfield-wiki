@@ -4,7 +4,7 @@ description: "骏卫是 6 星物理先锋干员，使用单手剑；在常驻寻
 appliesTo: "《明日方舟：终末地》国际版，1.7 版；技能文字与数值出自游戏数据 1.7"
 caveat: "骏卫没有当过概率提升干员；骏卫是 5 名常驻 6 星干员之一，每一期特许寻访的名单都有骏卫。"
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "Pogranichnik"
   - "駿衛"
@@ -25,7 +25,7 @@ sources:
   - title: "「致每一个飘游之愿」重构寻访#1说明"
     url: https://endfield.gryphline.com/en-us/news/8992
   - title: "「绯红瑰宝」重构寻访#1说明"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "warfarin.wiki 骏卫页（游戏数据 1.7）"
     url: https://warfarin.wiki/en/operators/pogranichnik
   - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-11-25）"

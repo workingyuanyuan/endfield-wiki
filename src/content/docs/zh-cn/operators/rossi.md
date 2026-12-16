@@ -4,7 +4,7 @@ description: "洛茜是 6 星物理近卫干员，使用单手剑；限定干员
 appliesTo: "《明日方舟：终末地》国际版，1.7 版；技能文字与数值出自游戏数据 1.7"
 caveat: "限定干员在自己那一期之后的 2 期特许寻访仍在名单内，但没有概率提升，之后移出名单；限定干员不会加入基础寻访。洛茜曾在重构寻访「绯红瑰宝」再次概率提升。"
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - "Rossi"
   - "洛西"
@@ -23,7 +23,7 @@ sources:
   - title: "「拳出无悔」特许寻访说明"
     url: https://endfield.gryphline.com/en-us/news/0759
   - title: "「绯红瑰宝」重构寻访#1说明"
-    url: https://endfield.gryphline.com/en-us/news/0740
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "「新潮起，故渊离」版本更新说明"
     url: https://endfield.gryphline.com/en-us/news/8907
   - title: "「雪淞幽梦」版本更新说明"

@@ -4,7 +4,7 @@ description: "『アークナイツ：エンドフィールド』の武器ガチ
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7"
 caveat: "通常の武庫申請は、開始時の特別スカウトから数えて3回目の特別スカウトとともに終了するため、同時に複数開催される。純粋基質は分解できず、基質が2,000個に達すると拾えなくなる。"
 lastVerified: 2026-11-26
-effectiveDate: 2026-11-25
+effectiveDate: 2026-12-15
 aliases:
   - Arsenal and Essences
   - 武庫申領與基質
@@ -61,6 +61,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/2659
   - title: "再現スカウト「ひらり漂うすべての願いへ」#1、再現申請「漂遊・申請」#1開催"
     url: https://endfield.gryphline.com/en-us/news/8992
+  - title: "再現スカウト「スカーレットパール」#1、再現申請「赤牙・申請」#1開催"
+    url: https://endfield.gryphline.com/en-us/news/0733
   - title: "Endfield Talos Wiki、Arsenal Exchange（費用、確率、価格、保証）"
     url: https://endfield.wiki.gg/wiki/Arsenal_Exchange
   - title: "Endfield Talos Wiki、Headhunting"
