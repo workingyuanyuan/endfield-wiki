@@ -59302,6 +59302,2181 @@
     "ja": "このチームの火力は{op:洛茜}、{op:汤汤}、{op:洁尔佩塔}、{op:佩丽卡}のチームより確実に高く、あちらの利点は操作の簡単さにある。",
     "ko": "이 파티의 딜은 {op:洛茜}, {op:汤汤}, {op:洁尔佩塔}, {op:佩丽卡} 파티보다 확실히 높으며, 그쪽은 조작이 쉬운 것이 장점이다."
    }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "pull",
+   "text": {
+    "zh-tw": "抽取建議：{op:小刻}抽到「0+0」或「1+0」即可。",
+    "en": "Pull advice: {op:小刻} at 0+0 or 1+0.",
+    "ja": "入手の目安：{op:小刻}は「0+0」か「1+0」でよい。",
+    "ko": "뽑기 권장: {op:小刻}는 '0+0' 또는 '1+0'이면 된다."
+   },
+   "at": 295
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "pull",
+   "text": {
+    "zh-tw": "{op:小刻}的定位是法術與自然隊的先鋒，負責回技力，也帶治療和自然、法術增傷；她會多觸發自然爆發，所以和{op:提弗洛斯}隊特別合拍。",
+    "en": "{op:小刻} is a Vanguard for Arts and Nature teams who refills SP and also brings healing and Nature and Arts damage buffs; because she sets off extra Nature Bursts, she suits the {op:提弗洛斯} team especially well.",
+    "ja": "{op:小刻}はアーツ・自然チームの先鋒で、SPを補給し、回復と自然・アーツのダメージバフも持つ。自然爆発を余分に起こすため、{op:提弗洛斯}チームとは特に相性が良い。",
+    "ko": "{op:小刻}는 아츠·자연 파티의 뱅가드로 스킬 게이지를 채워 주고 치유와 자연·아츠 피해 증가도 갖췄다. 자연 폭발을 추가로 일으키므로 {op:提弗洛斯} 파티와 특히 잘 맞는다."
+   },
+   "at": 20
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "pull",
+   "text": {
+    "zh-tw": "其他法術隊也用得上{op:小刻}，作為通用的技力補給輔助。",
+    "en": "Other Arts teams can use {op:小刻} too, as an all-round SP support.",
+    "ja": "ほかのアーツチームでも{op:小刻}は使え、汎用のSP補給役になる。",
+    "ko": "다른 아츠 파티에서도 {op:小刻}를 범용 스킬 게이지 보급 서포터로 쓸 수 있다."
+   },
+   "at": 30
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "gain",
+   "at": 331,
+   "item": {
+    "potential": 1
+   },
+   "value": {
+    "zh-tw": "天賦 1 的啟動、持續時間與增傷上限全面優化；實戰綜合收益甚至大於之後其他潛能的總和",
+    "en": "improves her talent 1 all round: start-up, duration and buff ceiling; its overall value in combat exceeds that of all her later potentials combined",
+    "ja": "素質1の立ち上がり・持続時間・バフ上限が全面的に良くなる。実戦での総合的な価値は以降の潜在すべての合計をも上回る",
+    "ko": "재능 1의 발동, 지속 시간, 피해 증가 상한이 전부 개선된다. 실전 종합 가치는 이후 잠재 전부를 합친 것보다도 크다"
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器由好到差：限定專武{weapon:甜美交易}（輸出、充能、全隊攻擊與法術增益），通行證武器{weapon:突击流星}（輸出、充能、全隊法術增益），通行證武器{weapon:灯火使命}（只有充能數值），過渡用{weapon:嵌合正义}（只有充能數值）。",
+    "en": "Weapons from best down: the limited signature {weapon:甜美交易} (damage, charge, team ATK and Arts buff), the pass weapon {weapon:突击流星} (damage, charge, team Arts buff), the pass weapon {weapon:灯火使命} (charge stats only) and {weapon:嵌合正义} as a stopgap (charge stats only).",
+    "ja": "武器の順位：限定専用武器{weapon:甜美交易}（火力・チャージ・チーム全体の攻撃とアーツのバフ）、パス武器{weapon:突击流星}（火力・チャージ・チーム全体のアーツバフ）、パス武器{weapon:灯火使命}（チャージの数値のみ）、つなぎの{weapon:嵌合正义}（チャージの数値のみ）。",
+    "ko": "무기 순서: 한정 전용 무기 {weapon:甜美交易}(딜, 충전, 파티 전체 공격·아츠 버프), 패스 무기 {weapon:突击流星}(딜, 충전, 파티 전체 아츠 버프), 패스 무기 {weapon:灯火使命}(충전 수치만), 임시용 {weapon:嵌合正义}(충전 수치만)."
+   },
+   "at": 455
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "build",
+   "team": "提弗洛斯队",
+   "operator": "小刻",
+   "weapons": [
+    "甜美交易",
+    "突击流星",
+    "灯火使命",
+    "嵌合正义"
+   ],
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "zh-tw": "{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒多层钢板}加{piece:涉渊白刃}",
+    "en": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板} and {piece:涉渊白刃}",
+    "ja": "{piece:拓荒增重钢甲}・{piece:拓荒增重手甲}・{piece:拓荒多层钢板}に{piece:涉渊白刃}",
+    "ko": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板}에 {piece:涉渊白刃}"
+   },
+   "at": 590
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "build",
+   "team": "其他法术队",
+   "operator": "小刻",
+   "weapons": [
+    "甜美交易",
+    "突击流星",
+    "灯火使命",
+    "嵌合正义"
+   ],
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "zh-tw": "{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒多层钢板}加{piece:涉渊白刃}",
+    "en": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板} and {piece:涉渊白刃}",
+    "ja": "{piece:拓荒增重钢甲}・{piece:拓荒增重手甲}・{piece:拓荒多层钢板}に{piece:涉渊白刃}",
+    "ko": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板}에 {piece:涉渊白刃}"
+   },
+   "at": 590
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "reply": 321272822833,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "精鍛目標：{piece:拓荒增重钢甲}和{piece:拓荒增重手甲}都是敏捷 1 以上、力量 1 以上、終結技充能效率 +3。",
+    "en": "Artificing targets: {piece:拓荒增重钢甲} and {piece:拓荒增重手甲} both at Agility 1+, Strength 1+ and Ultimate Gain Efficiency +3.",
+    "ja": "精密加工の目標：{piece:拓荒增重钢甲}と{piece:拓荒增重手甲}はどちらも敏捷1以上、筋力1以上、必殺技チャージ効率+3。",
+    "ko": "정밀 단조 목표: {piece:拓荒增重钢甲}와 {piece:拓荒增重手甲}는 둘 다 민첩 1 이상, 힘 1 이상, 궁극기 충전 효율 +3."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "reply": 321272822833,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "精鍛目標：{piece:拓荒多层钢板}是敏捷、力量、副能力各 1 以上；{piece:涉渊白刃}是敏捷 1 以上、終結技充能效率 +3。",
+    "en": "Artificing targets: {piece:拓荒多层钢板} at Agility, Strength and secondary attribute 1+ each; {piece:涉渊白刃} at Agility 1+ and Ultimate Gain Efficiency +3.",
+    "ja": "精密加工の目標：{piece:拓荒多层钢板}は敏捷・筋力・サブ能力がそれぞれ1以上、{piece:涉渊白刃}は敏捷1以上と必殺技チャージ効率+3。",
+    "ko": "정밀 단조 목표: {piece:拓荒多层钢板}는 민첩, 힘, 보조 능력치가 각각 1 이상, {piece:涉渊白刃}은 민첩 1 이상과 궁극기 충전 효율 +3."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "reason",
+   "topic": "gear",
+   "text": {
+    "zh-tw": "配裝不追求{op:小刻}自己的傷害：她的工作是回技力，所以只要終結技能循環、技力補得上，{gear:拓荒}的增傷又能穩定觸發就夠了。",
+    "en": "Her build does not chase {op:小刻}'s own damage: her job is refilling SP, so it is enough that her ultimate cycles, the SP keeps coming and {gear:拓荒}'s damage buff triggers reliably.",
+    "ja": "{op:小刻}の装備は自身の火力を追わない。役目はSP補給なので、必殺技が回ってSPを補え、{gear:拓荒}のダメージバフが安定して発動すれば足りる。",
+    "ko": "{op:小刻}의 장비는 자신의 딜을 노리지 않는다. 역할이 스킬 게이지 보급이므로 궁극기가 돌고 게이지를 채울 수 있으며 {gear:拓荒}의 피해 증가가 안정적으로 발동하면 충분하다."
+   },
+   "at": 541
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能等級：{skill:小刻:basic}和{skill:小刻:battle}升到 9 級以上，{skill:小刻:combo}和{skill:小刻:ultimate}專精 3；{skill:小刻:combo}專精 3 時冷卻減 1 秒。",
+    "en": "Skill levels: {skill:小刻:basic} and {skill:小刻:battle} at 9 or higher, {skill:小刻:combo} and {skill:小刻:ultimate} at Mastery 3; Mastery 3 cuts {skill:小刻:combo}'s cooldown by 1 s.",
+    "ja": "スキルレベル：{skill:小刻:basic}と{skill:小刻:battle}は9以上、{skill:小刻:combo}と{skill:小刻:ultimate}は特化3。{skill:小刻:combo}は特化3でクールタイムが1秒短くなる。",
+    "ko": "스킬 레벨: {skill:小刻:basic}와 {skill:小刻:battle}는 9 이상, {skill:小刻:combo}와 {skill:小刻:ultimate}는 마스터리 3. {skill:小刻:combo}는 마스터리 3에서 쿨타임이 1초 줄어든다."
+   },
+   "at": 242
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "reply": 321272822833,
+   "topic": "build",
+   "text": {
+    "zh-tw": "推薦把{op:小刻}養到精英化IV，等級 81／90。",
+    "en": "Recommended: take {op:小刻} to Promotion IV, level 81/90.",
+    "ja": "{op:小刻}は昇進・Ⅳ、レベル81／90までの育成がおすすめ。",
+    "ko": "{op:小刻}는 정예화 IV, 레벨 81/90까지 키우는 것을 추천한다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "team",
+   "key": "提弗洛斯队",
+   "label": {
+    "zh-tw": "{op:提弗洛斯}隊",
+    "en": "{op:提弗洛斯} team",
+    "ja": "{op:提弗洛斯}チーム",
+    "ko": "{op:提弗洛斯} 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "诀",
+     "萤石",
+     "噗切娜",
+     "安塔尔"
+    ],
+    [
+     "梨诺",
+     "艾尔黛拉",
+     "赛希",
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:提弗洛斯}打自然爆發與啟示獵矢，{op:小刻}當功能位；第三位協助疊自然附著：最便利、穩定、高效的是意志形態的{op:诀}，其次是疊層的{op:萤石}、兼顧生存的{op:噗切娜}或普通配置的{op:安塔尔}；第四位：{op:艾尔黛拉}（生存續航）、{op:梨诺}（加攻擊與自然增幅）、{op:赛希}（自然增幅）或{op:洁尔佩塔}（附著與增傷）",
+    "en": "{op:提弗洛斯} deals Nature Burst and Sign arrow damage, {op:小刻} is the utility slot; third slot helps stack Nature Infliction: {op:诀} in the Will form is the handiest, steadiest and most efficient, then {op:萤石} for stacks, {op:噗切娜} with survival, or {op:安塔尔} as the budget pick; fourth slot: {op:艾尔黛拉} (survival), {op:梨诺} (ATK buff and Nature amplification), {op:赛希} (Nature amplification) or {op:洁尔佩塔} (Infliction and damage buffs)",
+    "ja": "{op:提弗洛斯}は自然爆発と啓示の矢でダメージを出し、{op:小刻}は機能枠。3枠目は自然付着を重ねる補助役：最も手軽で安定して効率が良いのは意志形態の{op:诀}、次いで層を重ねる{op:萤石}、生存も担う{op:噗切娜}、手頃な{op:安塔尔}。4枠目：{op:艾尔黛拉}（生存）、{op:梨诺}（攻撃バフと自然増幅）、{op:赛希}（自然増幅）、{op:洁尔佩塔}（付着とダメージバフ）",
+    "ko": "{op:提弗洛斯}는 자연 폭발과 계시 화살로 딜을 넣고, {op:小刻}는 기능 자리다. 세 번째 자리는 자연 부착 쌓기 보조: 가장 간편하고 안정적이며 효율적인 것은 의지 형태 {op:诀}, 그다음은 중첩을 쌓는 {op:萤石}, 생존도 맡는 {op:噗切娜}, 무난한 {op:安塔尔}. 네 번째 자리: {op:艾尔黛拉}(생존), {op:梨诺}(공격력 버프·자연 증폭), {op:赛希}(자연 증폭) 또는 {op:洁尔佩塔}(부착·피해 증가)"
+   },
+   "at": 685
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "reason",
+   "topic": "team:提弗洛斯队",
+   "text": {
+    "zh-tw": "{op:小刻}自己也能上自然附著，但光靠她不夠快，要隊友幫忙疊。",
+    "en": "{op:小刻} applies Nature Infliction herself, but not fast enough alone; teammates have to help stack it.",
+    "ja": "{op:小刻}自身も自然付着を与えるが、単独では速さが足りず、味方が重ねるのを手伝う必要がある。",
+    "ko": "{op:小刻} 자신도 자연 부착을 걸지만 혼자서는 속도가 부족해 팀원이 쌓는 것을 도와야 한다."
+   },
+   "at": 715
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "reason",
+   "topic": "team:提弗洛斯队",
+   "text": {
+    "zh-tw": "{op:小刻}多觸發的自然爆發，讓{op:提弗洛斯}的啟示獵矢更容易循環起來。",
+    "en": "The extra Nature Bursts from {op:小刻} make it easier for {op:提弗洛斯}'s Sign arrows to keep cycling.",
+    "ja": "{op:小刻}が余分に起こす自然爆発のおかげで、{op:提弗洛斯}の啓示の矢が回りやすくなる。",
+    "ko": "{op:小刻}가 추가로 일으키는 자연 폭발 덕분에 {op:提弗洛斯}의 계시 화살이 더 쉽게 순환한다."
+   },
+   "at": 695
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "team",
+   "key": "其他法术队",
+   "label": {
+    "zh-tw": "其他法術隊（例：{op:伊冯}自然／寒冷隊）",
+    "en": "Other Arts teams (e.g. {op:伊冯} Nature/Cryo team)",
+    "ja": "その他のアーツチーム（例：{op:伊冯}の自然／寒冷チーム）",
+    "ko": "기타 아츠 파티(예: {op:伊冯} 자연/냉기 파티)"
+   },
+   "members": [
+    [
+     "伊冯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "诀",
+     "噗切娜",
+     "汤汤",
+     "安塔尔"
+    ],
+    [
+     "洁尔佩塔",
+     "艾尔黛拉",
+     "赛希",
+     "祀"
+    ]
+   ],
+   "note": {
+    "zh-tw": "第三位：{op:诀}（高效附著）、{op:噗切娜}（自然附著）、{op:汤汤}（寒冷附著）或平民四星{op:安塔尔}；第四位：{op:洁尔佩塔}（附著與增傷）、{op:艾尔黛拉}（生存與增傷）、{op:赛希}（寒冷增幅）或{op:祀}（附著與機制）",
+    "en": "third slot: {op:诀} (efficient Infliction), {op:噗切娜} (Nature Infliction), {op:汤汤} (Cryo Infliction) or the budget 4-star {op:安塔尔}; fourth slot: {op:洁尔佩塔} (Infliction and damage buffs), {op:艾尔黛拉} (survival and damage buffs), {op:赛希} (Cryo amplification) or {op:祀} (Infliction and mechanics)",
+    "ja": "3枠目：{op:诀}（効率的な付着）、{op:噗切娜}（自然付着）、{op:汤汤}（寒冷付着）、手頃な星4の{op:安塔尔}。4枠目：{op:洁尔佩塔}（付着とダメージバフ）、{op:艾尔黛拉}（生存とダメージバフ）、{op:赛希}（寒冷増幅）、{op:祀}（付着と仕組み）",
+    "ko": "세 번째 자리: {op:诀}(효율적인 부착), {op:噗切娜}(자연 부착), {op:汤汤}(냉기 부착) 또는 무난한 4성 {op:安塔尔}. 네 번째 자리: {op:洁尔佩塔}(부착·피해 증가), {op:艾尔黛拉}(생존·피해 증가), {op:赛希}(냉기 증폭) 또는 {op:祀}(부착·메커니즘)"
+   },
+   "at": 765
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "topic": "team:其他法术队",
+   "text": {
+    "zh-tw": "以其他法術角色為主 C 的隊伍也能帶{op:小刻}，例如智識形態的{op:诀}。",
+    "en": "Teams built around other Arts damage dealers can also take {op:小刻}, for example {op:诀} in the Intellect form.",
+    "ja": "ほかのアーツのアタッカーを軸にしたチームにも{op:小刻}を入れられる。たとえば知性形態の{op:诀}。",
+    "ko": "다른 아츠 딜러를 중심으로 한 파티에도 {op:小刻}를 넣을 수 있다. 예를 들면 지능 형태 {op:诀}."
+   },
+   "at": 652
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "topic": "teams",
+   "text": {
+    "zh-tw": "判斷能不能帶{op:小刻}：隊伍輸出時能引發法術爆發（同一種附著疊兩次），或者會上自然附著，就能帶她。",
+    "en": "Whether {op:小刻} fits: if the team's damage phase sets off an Arts Burst (the same Infliction applied twice) or applies Nature Infliction, she can join.",
+    "ja": "{op:小刻}を入れられるかの目安：チームの火力の流れでアーツ爆発（同じ付着の重ねがけ）が起きるか、自然付着を与えるなら入れられる。",
+    "ko": "{op:小刻}를 넣을 수 있는지의 기준: 파티의 딜 구간에서 아츠 폭발(같은 부착 중복)이 일어나거나 자연 부착을 걸면 넣을 수 있다."
+   },
+   "at": 635
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "reason",
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{op:小刻}放在自然隊最好，但其他法術隊也行，只要她的回技力和法術增傷有作用。",
+    "en": "{op:小刻} is at her best in Nature teams, yet other Arts teams also work as long as her SP refills and Arts damage buff are put to use.",
+    "ja": "{op:小刻}は自然チームが最適だが、SP補給とアーツダメージバフが活きるならほかのアーツチームでもよい。",
+    "ko": "{op:小刻}는 자연 파티에서 가장 좋지만, 스킬 게이지 보급과 아츠 피해 증가가 쓰이는 한 다른 아츠 파티도 괜찮다."
+   },
+   "at": 618
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "pull",
+   "at": 268,
+   "text": {
+    "zh-tw": "抽到{op:小刻}本體（「0+0」）即可：0 潛時她的角色機制就已經非常完整。",
+    "en": "The operator alone (0+0) is enough: at potential 0 {op:小刻}'s kit is already complete.",
+    "ja": "{op:小刻}は本体のみ（「0+0」）で十分。潜在0でキャラの仕組みはすでに完成している。",
+    "ko": "{op:小刻}는 본체만('0+0') 있으면 된다. 잠재 0에서도 캐릭터 메커니즘은 이미 완성되어 있다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "pull",
+   "at": 275,
+   "text": {
+    "zh-tw": "追求數值的話，拿到{potential:小刻:1}就算強度畢業。",
+    "en": "If you want higher numbers, {potential:小刻:1} completes her strength.",
+    "ja": "数値を求めるなら、{potential:小刻:1}まで取れば性能面は完成である。",
+    "ko": "수치를 원한다면 {potential:小刻:1}까지 얻으면 성능은 완성이다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "pull",
+   "at": 378,
+   "text": {
+    "zh-tw": "{potential:小刻:1}之後的其他潛能抽取成本太高，除非追求極致強度或出於喜愛，並不特別推薦抽。",
+    "en": "Potentials beyond {potential:小刻:1} cost too much to pull and are not especially recommended unless you chase maximum strength or pull out of fondness for her.",
+    "ja": "{potential:小刻:1}より先の潜在は入手コストが高すぎるため、最大限の性能を求めるか愛着で引く場合を除き、特におすすめはしない。",
+    "ko": "{potential:小刻:1} 이후의 잠재는 뽑기 비용이 너무 높아, 극한의 성능을 노리거나 애정으로 뽑는 경우가 아니면 딱히 추천하지 않는다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "gain",
+   "at": 344,
+   "item": {
+    "potential": 2
+   },
+   "value": {
+    "zh-tw": "不太重要：她自身的輸出並不是重點",
+    "en": "not very important, since her own damage is not the point",
+    "ja": "あまり重要ではない。彼女自身の火力は重視しないため",
+    "ko": "그다지 중요하지 않다. 그녀 자신의 딜은 중시하지 않기 때문이다"
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "gain",
+   "at": 366,
+   "item": {
+    "potential": 5
+   },
+   "value": {
+    "zh-tw": "有一定實戰價值：專精 3 時{skill:小刻:combo}的冷卻由 6 秒縮短到 5 秒",
+    "en": "some practical value: at Mastery 3 her {skill:小刻:combo} cooldown drops from 6 s to 5 s",
+    "ja": "実戦である程度の価値がある。特化3の{skill:小刻:combo}のクールタイムが6秒から5秒になる",
+    "ko": "실전에서 어느 정도 가치가 있다. 마스터리 3에서 {skill:小刻:combo} 쿨타임이 6초에서 5초가 된다"
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "gain",
+   "at": 283,
+   "item": {
+    "weapon": "突击流星"
+   },
+   "value": {
+    "zh-tw": "與 0 潛的{weapon:甜美交易}只差約 5%",
+    "en": "only about 5% behind {weapon:甜美交易} at potential 0",
+    "ja": "潜在0の{weapon:甜美交易}との差は約5%にすぎない",
+    "ko": "잠재 0 {weapon:甜美交易}과의 차이가 약 5%에 불과하다"
+   },
+   "cond": {
+    "zh-tw": "{weapon:突击流星}滿潛",
+    "en": "{weapon:突击流星} at max potential",
+    "ja": "{weapon:突击流星}は潜在最大",
+    "ko": "{weapon:突击流星}은 최대 잠재"
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 398,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器庫配額較緊張的話，可以不抽專武{weapon:甜美交易}，直接用{weapon:突击流星}。",
+    "en": "If your weapon pull budget is tight, skip her signature {weapon:甜美交易} and use {weapon:突击流星}.",
+    "ja": "武器ガチャの資源が厳しいなら、専用武器の{weapon:甜美交易}は引かずに{weapon:突击流星}を使えばよい。",
+    "ko": "무기 뽑기 재화가 빠듯하다면 전용 무기 {weapon:甜美交易}은 뽑지 말고 {weapon:突击流星}을 쓰면 된다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 298,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "想收集武器或喜歡專武外觀的話，可以考慮抽一把{weapon:甜美交易}。",
+    "en": "If you collect weapons or like its look, consider pulling one {weapon:甜美交易}.",
+    "ja": "武器を集めたい、または見た目が好きなら、{weapon:甜美交易}を1本引くのも検討してよい。",
+    "ko": "무기를 수집하거나 외형이 마음에 든다면 {weapon:甜美交易}을 하나 뽑는 것도 고려할 만하다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 55,
+   "topic": "play",
+   "text": {
+    "zh-tw": "{op:小刻}一般不是主控的首選角色，她的普攻模組不必細究。",
+    "en": "{op:小刻} is usually not the first choice for the operator you control, so her basic attack needs little attention.",
+    "ja": "{op:小刻}は普通は操作キャラの第一候補ではないので、通常攻撃は深く気にしなくてよい。",
+    "ko": "{op:小刻}는 보통 직접 조작할 캐릭터의 1순위가 아니므로 일반 공격은 크게 신경 쓰지 않아도 된다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "reason",
+   "at": 116,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{skill:小刻:combo}回復技力是她作為先鋒的核心功能，也用來觸發{gear:拓荒}和部分武器的全隊增傷效果。",
+    "en": "Restoring SP with {skill:小刻:combo} is her core job as a Vanguard, and it also triggers the team damage buffs of {gear:拓荒} and some weapons.",
+    "ja": "{skill:小刻:combo}によるSP回復は先鋒としての中核の役割で、{gear:拓荒}や一部の武器のチーム全体のダメージバフを発動させるのにも使う。",
+    "ko": "{skill:小刻:combo}로 스킬 게이지를 회복하는 것이 뱅가드로서 핵심 역할이며, {gear:拓荒}와 일부 무기의 파티 전체 피해 증가 효과를 발동시키는 데도 쓰인다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 170,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{skill:小刻:battle}消耗 3 層熱切天性時會強制施加燃燒，可用來滿足{op:梨诺}、{op:洁尔佩塔}等角色連攜技的觸發條件。",
+    "en": "When {skill:小刻:battle} consumes all three of her talent stacks it forces Combustion, which can meet the combo skill conditions of operators such as {op:梨诺} and {op:洁尔佩塔}.",
+    "ja": "{skill:小刻:battle}で素質の3層をすべて消費すると燃焼を強制的に付与し、{op:梨诺}や{op:洁尔佩塔}などの連携技の発動条件を満たすのに使える。",
+    "ko": "{skill:小刻:battle}로 재능 3중첩을 모두 소모하면 연소를 강제로 부여하며, {op:梨诺}, {op:洁尔佩塔} 등의 연계 스킬 발동 조건을 채우는 데 쓸 수 있다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 209,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "隊伍第四位缺少治療續航時，要確保主 C 存活，條件允許就把重點放在{op:小刻}的治療能力上，別太在意她自身的輸出。",
+    "en": "When the fourth slot lacks a healer, keep your main damage dealer alive: if you can, build {op:小刻} for healing and care less about her own damage.",
+    "ja": "4枠目に回復役がいないときはメインアタッカーの生存を確保する。できるなら{op:小刻}は回復力を重視し、自身の火力はあまり気にしない。",
+    "ko": "네 번째 자리에 치유 담당이 없을 때는 메인 딜러의 생존을 챙겨야 한다. 가능하면 {op:小刻}의 치유 능력에 중점을 두고 자신의 딜은 너무 신경 쓰지 않는다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 553,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:小刻}的副能力敏捷會影響{skill:小刻:ultimate}生成點心的治療量；與其追求輸出，更推薦多堆敏捷照顧治療續航。",
+    "en": "{op:小刻}'s secondary attribute, Agility, affects how much the snacks from {skill:小刻:ultimate} heal; rather than chasing damage, stack more Agility for sustain.",
+    "ja": "{op:小刻}のサブ能力である敏捷は{skill:小刻:ultimate}が生む軽食の回復量に影響する。火力を追うより、敏捷を多めに盛って継戦力を確保するのがおすすめ。",
+    "ko": "{op:小刻}의 보조 능력치 민첩은 {skill:小刻:ultimate}가 만드는 간식의 치유량에 영향을 준다. 딜을 좇기보다 민첩을 더 쌓아 치유 유지력을 챙기는 것을 추천한다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 511,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "加力量或技能傷害的其他{gear:拓荒}裝備或散件可以穿，但不推薦；只有隊伍輸出軸和手法都熟練穩定、對{op:小刻}充能回轉的需求不高時，才適合放棄一些充能去追求她的輸出或其他輔助表現。",
+    "en": "Other {gear:拓荒} pieces or loose pieces with Strength or skill damage can be worn but are not recommended; only once your team's rotation and execution are practised and steady, and {op:小刻} needs less charge, can you give up some charge for her damage or other support.",
+    "ja": "筋力やスキルダメージが付いたほかの{gear:拓荒}装備や単品装備も着られるが、おすすめしない。チームの回しと操作が熟練して安定し、{op:小刻}のチャージ回転の必要が下がってから、チャージを一部捨てて火力やほかの支援性能を求めればよい。",
+    "ko": "힘이나 스킬 피해가 붙은 다른 {gear:拓荒} 장비나 단품 장비도 입을 수는 있지만 추천하지 않는다. 파티의 딜 순환과 조작이 숙련되어 안정되고 {op:小刻}의 충전 회전 필요가 줄어든 뒤에야 충전을 일부 포기하고 딜이나 다른 지원 성능을 노릴 만하다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "reason",
+   "at": 584,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "在力量、敏捷相關的充能散件中，{piece:涉渊白刃}靠單一敏捷詞條和高充能效率，收益最穩定出色，所以標準配法是{gear:拓荒}三件加{piece:涉渊白刃}。",
+    "en": "Among charge loose pieces with Strength or Agility, {piece:涉渊白刃} gives the steadiest, best return through its single Agility stat and high charge efficiency, so the standard set is three {gear:拓荒} pieces plus {piece:涉渊白刃}.",
+    "ja": "筋力・敏捷系のチャージ単品装備の中で、{piece:涉渊白刃}は敏捷1本の効果と高いチャージ効率により最も安定して優秀なため、標準構成は{gear:拓荒}3点に{piece:涉渊白刃}である。",
+    "ko": "힘·민첩 계열 충전 단품 장비 중 {piece:涉渊白刃}이 민첩 단일 옵션과 높은 충전 효율로 가장 안정적이고 뛰어나므로, 표준 세팅은 {gear:拓荒} 3세트에 {piece:涉渊白刃}이다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 795,
+   "topic": "team:其他法术队",
+   "text": {
+    "zh-tw": "{op:伊冯}可消耗自然或寒冷附著，自然、寒冷兩種體系都能打；以{op:小刻}負責先手附著時打自然體系，三號位最推薦意志形態的{op:诀}，其次是其他自然附著角色。",
+    "en": "{op:伊冯} can consume Nature or Cryo Infliction, so both builds work; with {op:小刻} applying Infliction first, play the Nature version, with {op:诀} in the Will form as the first pick for the third slot and other Nature applicators next.",
+    "ja": "{op:伊冯}は自然付着も寒冷付着も消費できるため、自然・寒冷どちらの編成でもよい。{op:小刻}が先に付着を担うなら自然編成にし、3枠目は意志形態の{op:诀}が第一候補、次いでほかの自然付着役。",
+    "ko": "{op:伊冯}는 자연 부착과 냉기 부착을 모두 소모할 수 있어 자연·냉기 어느 쪽으로도 편성할 수 있다. {op:小刻}가 먼저 부착을 맡는다면 자연 쪽으로 가며, 세 번째 자리는 의지 형태 {op:诀}가 1순위, 그다음은 다른 자연 부착 캐릭터다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 812,
+   "topic": "team:其他法术队",
+   "text": {
+    "zh-tw": "三號位改放寒冷核心、打寒冷體系的{op:伊冯}隊時，掛寒冷附著的角色就能用上，{op:赛希}、{op:祀}也可以；疊寒冷附著時觸發的寒冷爆發同樣能觸發{op:小刻}的連攜技回復技力。",
+    "en": "With a Cryo core in the third slot for a Cryo {op:伊冯} team, Cryo applicators come into play, and {op:赛希} or {op:祀} work too; the Cryo Bursts set off while stacking Cryo Infliction also trigger {op:小刻}'s combo skill for SP.",
+    "ja": "3枠目を寒冷の中核にして寒冷編成の{op:伊冯}チームにするなら、寒冷付着役が使え、{op:赛希}や{op:祀}もよい。寒冷付着を重ねる途中で起きる寒冷爆発も{op:小刻}の連携技を発動させ、SPを回復できる。",
+    "ko": "세 번째 자리에 냉기 핵심을 넣어 냉기 {op:伊冯} 파티로 가면 냉기 부착 캐릭터를 쓸 수 있고, {op:赛希}나 {op:祀}도 된다. 냉기 부착을 쌓는 동안 일어나는 냉기 폭발도 {op:小刻}의 연계 스킬을 발동시켜 스킬 게이지를 회복할 수 있다."
+   }
+  },
+  {
+   "source": "maodong-kay",
+   "kind": "tip",
+   "at": 665,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "寒冷附著疊到兩、三層的寒冷隊，以及電磁爆發、灼熱爆發的隊伍也一樣：這些法術隊若缺一位回技力角色，{op:小刻}都能入隊。",
+    "en": "The same goes for Cryo teams that stack Cryo Infliction to two or three and for Electric Burst and Heat Burst teams: any of these Arts teams short of an SP restorer can take {op:小刻}.",
+    "ja": "寒冷付着を2〜3層重ねる寒冷チームや、電磁爆発・灼熱爆発のチームも同様で、これらのアーツチームにSP回復役が欠けていれば{op:小刻}を入れられる。",
+    "ko": "냉기 부착을 2~3중첩 쌓는 냉기 파티와 전기 폭발·열기 폭발 파티도 마찬가지로, 이런 아츠 파티에 스킬 게이지 회복 캐릭터가 없으면 {op:小刻}를 넣을 수 있다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "reason",
+   "at": 4,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{op:小刻}帶給{op:提弗洛斯}的不是傷害，而是更順的手感、更好操作和更大的失誤空間。",
+    "en": "{op:小刻} gives {op:提弗洛斯} no extra damage; what she brings is smoother play, easier control and more margin for mistakes.",
+    "ja": "{op:小刻}が{op:提弗洛斯}に与えるのは火力ではなく、より滑らかな操作、扱いやすさ、ミスへの余裕である。",
+    "ko": "{op:小刻}가 {op:提弗洛斯}에게 주는 것은 피해가 아니라 더 매끄러운 플레이, 쉬운 조작, 실수에 대한 여유다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "reason",
+   "at": 10,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "過去{op:提弗洛斯}即使有{op:诀}也要按軸打才順，少了{op:诀}更難受；加入{op:小刻}後，沒有{op:诀}也算好玩，有{op:诀}時隨手按也有可觀傷害。",
+    "en": "Before, {op:提弗洛斯} played smoothly only on a fixed rotation even with {op:诀}, and worse without her; with {op:小刻}, she is fairly pleasant without {op:诀}, and with {op:诀} even casual button presses deal good damage.",
+    "ja": "以前の{op:提弗洛斯}は{op:诀}がいても決まった回しでないと快適でなく、{op:诀}がいなければさらにつらかった。{op:小刻}が入ると{op:诀}なしでもそこそこ快適で、{op:诀}がいれば気軽に押してもしっかり火力が出る。",
+    "ko": "예전의 {op:提弗洛斯}는 {op:诀}이 있어도 정해진 순서대로 쳐야 매끄러웠고, {op:诀}이 없으면 더 힘들었다. {op:小刻}가 들어오면 {op:诀} 없이도 꽤 할 만하고, {op:诀}이 있으면 편하게 눌러도 좋은 피해가 나온다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "reason",
+   "at": 22,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{op:小刻}的失衡能力堪比{op:洁尔佩塔}，對{op:提弗洛斯}來說也是巨大的補強。",
+    "en": "{op:小刻}'s Stagger rivals {op:洁尔佩塔}'s, which is also a big boost for {op:提弗洛斯}.",
+    "ja": "{op:小刻}のブレイク能力は{op:洁尔佩塔}に匹敵し、{op:提弗洛斯}にとっても大きな補強である。",
+    "ko": "{op:小刻}의 불균형 능력은 {op:洁尔佩塔}에 맞먹어, {op:提弗洛斯}에게도 큰 보강이다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "at": 26,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{op:小刻}的拐力相對較低，{op:提弗洛斯}上限最高的軸仍是腐蝕軸；想追求更高的總傷、爆發與斬殺線，還是要研究{op:提弗洛斯}、{op:诀}、{op:赛希}、{op:梨诺}或{op:提弗洛斯}、{op:诀}、{op:小刻}、{op:赛希}的隊伍。",
+    "en": "{op:小刻}'s buffing is relatively low and {op:提弗洛斯}'s highest-ceiling rotation is still the Corrosion one; for more total damage, burst and kill thresholds, study the {op:提弗洛斯}–{op:诀}–{op:赛希}–{op:梨诺} or {op:提弗洛斯}–{op:诀}–{op:小刻}–{op:赛希} teams.",
+    "ja": "{op:小刻}のバフ力は比較的低く、{op:提弗洛斯}の上限が最も高いスキル回しは依然として腐食軸である。総ダメージ、瞬間火力、撃破ラインを求めるなら{op:提弗洛斯}・{op:诀}・{op:赛希}・{op:梨诺}か{op:提弗洛斯}・{op:诀}・{op:小刻}・{op:赛希}の編成を研究すべきである。",
+    "ko": "{op:小刻}의 버프 능력은 비교적 낮고, {op:提弗洛斯}의 상한이 가장 높은 순서는 여전히 부식 순서다. 더 높은 총 피해, 폭딜, 처치 기준선을 원하면 {op:提弗洛斯}·{op:诀}·{op:赛希}·{op:梨诺} 또는 {op:提弗洛斯}·{op:诀}·{op:小刻}·{op:赛希} 파티를 연구해야 한다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "team",
+   "at": 39,
+   "key": "提诀刻梨",
+   "label": {
+    "zh-tw": "提訣刻梨",
+    "en": "{op:提弗洛斯}–{op:诀}–{op:小刻}–{op:梨诺}",
+    "ja": "{op:提弗洛斯}・{op:诀}・{op:小刻}・{op:梨诺}",
+    "ko": "{op:提弗洛斯}·{op:诀}·{op:小刻}·{op:梨诺}"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "梨诺"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:诀}用意志形態時有簡化軸與優化軸，用智識形態時是進階軸",
+    "en": "with {op:诀} in the Will form there is a simplified and an optimized rotation; with {op:诀} in the Intellect form, an advanced rotation",
+    "ja": "{op:诀}が意志形態なら簡略版と最適化版のスキル回し、知性形態なら上級版のスキル回しがある",
+    "ko": "{op:诀}이 의지 형태면 간소화 순서와 최적화 순서, 지능 형태면 상급 순서가 있다"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "at": 46,
+   "topic": "team:提诀刻梨",
+   "text": {
+    "zh-tw": "意志形態{op:诀}的簡化軸是測過四五種流程後最簡單、最穩定的：傷害比優化軸低約 5%，但容錯高不少；唯一難點是{op:提弗洛斯}的連攜技不能亮了就按，要等她把箭射完再放。",
+    "en": "The simplified rotation with {op:诀} in the Will form was the simplest and steadiest of four or five tested: about 5% less damage than the optimized one but far more forgiving; its one hard part is holding {op:提弗洛斯}'s combo skill until she has fired her arrows.",
+    "ja": "意志形態{op:诀}の簡略版スキル回しは、4〜5通り試した中で最も簡単で安定している。最適化版より火力は約5%低いが許容範囲はずっと広い。唯一の難所は{op:提弗洛斯}の連携技を光ってすぐ押さず、矢を撃ち切ってから出すことである。",
+    "ko": "의지 형태 {op:诀}의 간소화 순서는 네다섯 가지를 시험한 것 중 가장 간단하고 안정적이다. 최적화 순서보다 피해는 약 5% 낮지만 실수 여유가 훨씬 크다. 유일한 난점은 {op:提弗洛斯}의 연계 스킬을 켜지자마자 누르지 않고 화살을 다 쏜 뒤 쓰는 것이다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "rotation",
+   "at": 64,
+   "team": "提诀刻梨",
+   "variant": {
+    "zh-tw": "意志形態{op:诀}的簡化軸：充能軸",
+    "en": "simplified rotation, {op:诀} in the Will form: charge phase",
+    "ja": "意志形態{op:诀}の簡略版：チャージ段階",
+    "ko": "의지 형태 {op:诀} 간소화 순서: 충전 단계"
+   },
+   "steps": [
+    {
+     "who": "梨诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "只在開局",
+      "en": "at the start only",
+      "ja": "開幕のみ",
+      "ko": "시작할 때만"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起飛射箭",
+      "en": "takes off and fires arrows",
+      "ja": "飛び上がって矢を撃つ",
+      "ko": "날아올라 화살을 쏜다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "等第四箭射完再放",
+      "en": "only after her fourth arrow",
+      "ja": "4本目の矢を撃ち切ってから",
+      "ko": "네 번째 화살을 다 쏜 뒤"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "{op:小刻}的連攜技冷卻好時",
+      "en": "once {op:小刻}'s combo skill is ready",
+      "ja": "{op:小刻}の連携技が使えるようになってから",
+      "ko": "{op:小刻}의 연계 스킬이 준비되면"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技，掛燃燒；同樣等她的連攜技冷卻好",
+      "en": "enhanced battle skill, applies Combustion; again once her combo skill is ready",
+      "ja": "強化戦技で燃焼を付ける。これも彼女の連携技が使えるようになってから",
+      "ko": "강화 배틀 스킬로 연소를 건다. 이것도 그녀의 연계 스킬이 준비된 뒤"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    }
+   ],
+   "note": {
+    "zh-tw": "卡著{op:小刻}的連攜技冷卻，依序放{op:提弗洛斯}、{op:诀}、{op:小刻}的戰技，各觸發一次{op:小刻}的連攜技；除了{op:提弗洛斯}的連攜技，其他亮了就按。重複一輪後{op:梨诺}的終結技也充滿，進入爆發軸",
+    "en": "timed to {op:小刻}'s combo cooldown, cast the battle skills of {op:提弗洛斯}, {op:诀} and {op:小刻} in that order, each triggering one {op:小刻} combo skill; every combo skill except {op:提弗洛斯}'s is pressed as soon as it lights up. After a second round {op:梨诺}'s ultimate is full too: go to the burst phase",
+    "ja": "{op:小刻}の連携技のクールタイムに合わせ、{op:提弗洛斯}、{op:诀}、{op:小刻}の戦技を順に撃ち、それぞれ{op:小刻}の連携技を1回発動させる。{op:提弗洛斯}以外の連携技は光ったらすぐ押す。2周目の後は{op:梨诺}の必殺技もたまるので瞬間火力段階に入る",
+    "ko": "{op:小刻}의 연계 스킬 쿨타임에 맞춰 {op:提弗洛斯}, {op:诀}, {op:小刻}의 배틀 스킬을 차례로 쓰고, 각각 {op:小刻}의 연계 스킬을 한 번씩 발동시킨다. {op:提弗洛斯}를 뺀 연계 스킬은 켜지면 바로 누른다. 두 바퀴째가 끝나면 {op:梨诺}의 궁극기도 차므로 폭딜 단계로 넘어간다"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "rotation",
+   "at": 144,
+   "team": "提诀刻梨",
+   "variant": {
+    "zh-tw": "意志形態{op:诀}的簡化軸：爆發軸",
+    "en": "simplified rotation, {op:诀} in the Will form: burst phase",
+    "ja": "意志形態{op:诀}の簡略版：瞬間火力段階",
+    "ko": "의지 형태 {op:诀} 간소화 순서: 폭딜 단계"
+   },
+   "steps": [
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "之後先不放戰技，對齊失衡",
+      "en": "hold her battle skill afterwards and line up with Stagger",
+      "ja": "その後すぐには戦技を撃たず、ブレイクに合わせる",
+      "ko": "그 뒤 배틀 스킬은 바로 쓰지 않고 불균형에 맞춘다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "疊第四層自然附著",
+      "en": "adds the fourth Nature Infliction stack",
+      "ja": "自然付着を4段階目まで重ねる",
+      "ko": "자연 부착 4스택째를 쌓는다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "把敵人打進失衡",
+      "en": "knocks the enemy into Stagger",
+      "ja": "敵をブレイク状態にする",
+      "ko": "적을 불균형 상태로 만든다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "處決後起飛",
+      "en": "takes off after the Finisher",
+      "ja": "終撃の後に飛び上がる",
+      "ko": "처형 뒤 날아오른다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "射箭時觸發就可以直接放",
+      "en": "can be cast as soon as her arrows trigger it",
+      "ja": "射撃中に発動したらすぐ出してよい",
+      "ko": "사격 중 발동되면 바로 써도 된다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "掛自然附著",
+      "en": "applies Nature Infliction",
+      "ja": "自然付着を付ける",
+      "ko": "자연 부착을 건다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "射完四箭後，一定不要提前放",
+      "en": "after four arrows, never earlier",
+      "ja": "4本撃ち切ってから。絶対に早く出さない",
+      "ko": "화살 네 발 뒤, 절대 일찍 쓰지 않는다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "第二段，補脆弱",
+      "en": "second stage, tops up Susceptibility",
+      "ja": "2段目で脆弱を補う",
+      "ko": "2단으로 취약을 보충한다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "有多餘技力時掛自然附著，別讓{op:小刻}的連攜技打斷戰技",
+      "en": "with spare SP, for Nature Infliction; do not let {op:小刻}'s combo skill interrupt it",
+      "ja": "SPに余裕があれば自然付着のために撃つ。{op:小刻}の連携技で戦技を中断させない",
+      "ko": "스킬 게이지에 여유가 있으면 자연 부착용으로 쓴다. {op:小刻}의 연계 스킬이 배틀 스킬을 끊지 않게 한다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "再射五箭後",
+      "en": "after five more arrows",
+      "ja": "さらに5本撃った後",
+      "ko": "화살 다섯 발을 더 쏜 뒤"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "有多餘技力時",
+      "en": "with spare SP",
+      "ja": "SPに余裕があれば",
+      "ko": "스킬 게이지에 여유가 있으면"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "最後射五箭落地收尾；還沒打死就回到充能軸開頭",
+    "en": "she fires five last arrows and lands to end the burst; if the enemy still stands, go back to the start of the charge phase",
+    "ja": "最後に5本撃って着地し瞬間火力段階を終える。倒しきれなければチャージ段階の最初に戻る",
+    "ko": "마지막 다섯 발을 쏘고 착지하면 폭딜 단계가 끝난다. 적이 살아 있으면 충전 단계 처음으로 돌아간다"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "build",
+   "at": 182,
+   "team": "提诀刻梨",
+   "operator": "提弗洛斯",
+   "weapons": [
+    "寒夜幽影",
+    "苦难的尽头"
+   ],
+   "gear": [
+    "险关"
+   ],
+   "note": {
+    "zh-tw": "{piece:险关装甲}、{piece:涉渊重手甲}和兩個{piece:险关通信器}；有專屬武器且潛能 4 以上時，改用{piece:险关装甲}、{piece:险关手甲}、{piece:险关通信器}加主能力的{piece:生物辅助护板}更好；技能專精 3：普攻、戰技、連攜技",
+    "en": "{piece:险关装甲}, {piece:涉渊重手甲} and two {piece:险关通信器}; with her signature weapon at Potential 4 or higher, {piece:险关装甲}, {piece:险关手甲}, {piece:险关通信器} and a main-attribute {piece:生物辅助护板} are better; Mastery 3: basic attack, battle skill, combo skill",
+    "ja": "{piece:险关装甲}・{piece:涉渊重手甲}・{piece:险关通信器}2つ。専用武器があり潜在4以上なら、{piece:险关装甲}・{piece:险关手甲}・{piece:险关通信器}にメイン能力の{piece:生物辅助护板}のほうが良い。特化3：通常攻撃・戦技・連携技",
+    "ko": "{piece:险关装甲}, {piece:涉渊重手甲}, {piece:险关通信器} 2개. 전용 무기가 있고 잠재 4 이상이면 {piece:险关装甲}, {piece:险关手甲}, {piece:险关通信器}에 주요 능력치 {piece:生物辅助护板}이 더 낫다. 마스터리 3: 일반 공격, 배틀 스킬, 연계 스킬"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "at": 183,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "0+1 的{op:提弗洛斯}帶獨立裝備{piece:涉渊重手甲}，傷害比帶主能力護板的那套高一些。",
+    "en": "For a 0+1 {op:提弗洛斯}, the standalone {piece:涉渊重手甲} deals somewhat more damage than the set with the main-attribute plate.",
+    "ja": "0+1の{op:提弗洛斯}なら、単品装備{piece:涉渊重手甲}のほうがメイン能力プレートの構成より火力が少し高い。",
+    "ko": "0+1 {op:提弗洛斯}라면 단품 장비 {piece:涉渊重手甲}이 주요 능력치 보호판 세팅보다 피해가 조금 높다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "build",
+   "at": 192,
+   "team": "提诀刻梨",
+   "operator": "诀",
+   "weapons": [
+    "四二式·肃阵",
+    "爆破单元",
+    "联结点"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "意志形態：{piece:长息轻护甲}、{piece:长息裹手}和兩個{piece:长息加固板}，堆到 640 意志，充能效率至少 45%；技能專精 3：連攜技",
+    "en": "Will form: {piece:长息轻护甲}, {piece:长息裹手} and two {piece:长息加固板}, up to 640 Will with at least 45% Ultimate Gain Efficiency; Mastery 3: combo skill",
+    "ja": "意志形態：{piece:长息轻护甲}・{piece:长息裹手}・{piece:长息加固板}2つで、意志640まで盛り、必殺チャージ効率は最低45%。特化3：連携技",
+    "ko": "의지 형태: {piece:长息轻护甲}, {piece:长息裹手}, {piece:长息加固板} 2개로 의지 640까지 쌓고 궁극기 충전 효율은 최소 45%. 마스터리 3: 연계 스킬"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "build",
+   "at": 196,
+   "team": "提诀刻梨",
+   "operator": "小刻",
+   "weapons": [
+    "甜美交易",
+    "J.E.T.",
+    "突击流星"
+   ],
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "zh-tw": "{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒压合板}加{piece:点剑定位信标}或{piece:涉渊白刃}，依充能需求選；技能專精 3：連攜技、終結技",
+    "en": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒压合板} plus {piece:点剑定位信标} or {piece:涉渊白刃}, chosen by how much charge you need; Mastery 3: combo skill, ultimate",
+    "ja": "{piece:拓荒增重钢甲}・{piece:拓荒增重手甲}・{piece:拓荒压合板}に{piece:点剑定位信标}か{piece:涉渊白刃}を、必要なチャージ量で選ぶ。特化3：連携技・必殺技",
+    "ko": "{piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒压合板}에 {piece:点剑定位信标} 또는 {piece:涉渊白刃}을 필요한 충전량에 따라 고른다. 마스터리 3: 연계 스킬, 궁극기"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "at": 199,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "在滿足充能需求的情況下，{op:小刻}帶{piece:点剑定位信标}能提高約 3% 的總傷；意志形態{op:诀}的軸可以用，智識形態{op:诀}的軸不行。",
+    "en": "With her charge needs met, {piece:点剑定位信标} raises total damage by about 3% on {op:小刻}; it works in the rotation with {op:诀} in the Will form, not in the Intellect-form one.",
+    "ja": "チャージの必要量を満たしていれば、{op:小刻}に{piece:点剑定位信标}を付けると総ダメージが約3%上がる。意志形態{op:诀}のスキル回しでは使えるが、知性形態{op:诀}では使えない。",
+    "ko": "충전 요구량을 채운다면 {op:小刻}에게 {piece:点剑定位信标}을 달면 총 피해가 약 3% 오른다. 의지 형태 {op:诀} 순서에서는 쓸 수 있지만 지능 형태 {op:诀} 순서에서는 안 된다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "at": 207,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "如果有返還技力的潛能，或想要更通用省心的配裝，{op:小刻}還是帶{piece:涉渊白刃}好一些。",
+    "en": "With a potential that returns SP, or for a more general, low-effort build, {piece:涉渊白刃} is the better choice on {op:小刻}.",
+    "ja": "SPを返還する潜在がある場合や、より汎用的で手間のかからない構成にしたい場合は、{op:小刻}には{piece:涉渊白刃}のほうが良い。",
+    "ko": "스킬 게이지를 돌려주는 잠재가 있거나 더 범용적이고 편한 세팅을 원하면 {op:小刻}에게는 {piece:涉渊白刃}이 낫다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "build",
+   "at": 213,
+   "team": "提诀刻梨",
+   "operator": "梨诺",
+   "weapons": [
+    "曜夜的首演",
+    "黄金时代"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "意志形態{op:诀}的軸要全堆充能：{piece:长息轻护甲}、{piece:长息手套}和兩個{piece:长息加固板·壹型}，保證兩次連攜技後能開終結技；智識形態{op:诀}的軸不需要全充能，可把一個{piece:长息加固板·壹型}換成主能力的{piece:生物辅助护板}；技能專精 3：戰技、終結技",
+    "en": "for the rotation with {op:诀} in the Will form, all charge: {piece:长息轻护甲}, {piece:长息手套} and two {piece:长息加固板·壹型}, so her ultimate is up after two combo skills; with {op:诀} in the Intellect form she needs less charge and may swap one {piece:长息加固板·壹型} for a main-attribute {piece:生物辅助护板}; Mastery 3: battle skill, ultimate",
+    "ja": "意志形態{op:诀}のスキル回しではチャージ全振り：{piece:长息轻护甲}・{piece:长息手套}・{piece:长息加固板·壹型}2つで、連携技2回の後に必殺技を撃てるようにする。知性形態{op:诀}ならチャージ全振りは不要で、{piece:长息加固板·壹型}1つをメイン能力の{piece:生物辅助护板}に替えてよい。特化3：戦技・必殺技",
+    "ko": "의지 형태 {op:诀} 순서에서는 충전 몰빵: {piece:长息轻护甲}, {piece:长息手套}, {piece:长息加固板·壹型} 2개로 연계 스킬 두 번 뒤 궁극기를 쓸 수 있게 한다. 지능 형태 {op:诀}이면 충전 몰빵이 필요 없어 {piece:长息加固板·壹型} 하나를 주요 능력치 {piece:生物辅助护板}으로 바꿔도 된다. 마스터리 3: 배틀 스킬, 궁극기"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "rotation",
+   "at": 218,
+   "team": "提诀刻梨",
+   "variant": {
+    "zh-tw": "意志形態{op:诀}的優化軸：充能軸",
+    "en": "optimized rotation, {op:诀} in the Will form: charge phase",
+    "ja": "意志形態{op:诀}の最適化版：チャージ段階",
+    "ko": "의지 형태 {op:诀} 최적화 순서: 충전 단계"
+   },
+   "steps": [
+    {
+     "who": "梨诺",
+     "do": "战技"
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "開局就放，順便觸發{op:小刻}的連攜技",
+      "en": "right at the start, also triggering {op:小刻}'s combo skill",
+      "ja": "開幕すぐに撃ち、ついでに{op:小刻}の連携技を発動させる",
+      "ko": "시작하자마자 써서 {op:小刻}의 연계 스킬도 발동시킨다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "重击",
+     "note": {
+      "zh-tw": "一次重擊，對齊{op:小刻}的連攜技冷卻",
+      "en": "one Final Strike to line up with {op:小刻}'s combo cooldown",
+      "ja": "重攻撃1回で{op:小刻}の連携技のクールタイムに合わせる",
+      "ko": "강력한 일격 한 번으로 {op:小刻}의 연계 스킬 쿨타임에 맞춘다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "觸發三次{op:小刻}的連攜技，也吃到部分{op:诀}的連攜技脆弱",
+      "en": "triggers {op:小刻}'s combo skill three times and partly benefits from {op:诀}'s combo Susceptibility",
+      "ja": "{op:小刻}の連携技を3回発動させ、{op:诀}の連携技による脆弱も一部受けられる",
+      "ko": "{op:小刻}의 연계 스킬을 세 번 발동시키고 {op:诀} 연계 스킬의 취약도 일부 받는다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "等{op:小刻}的連攜技冷卻好再放，掛燃燒",
+      "en": "once {op:小刻}'s combo skill is ready, applies Combustion",
+      "ja": "{op:小刻}の連携技が使えるようになってから撃ち、燃焼を付ける",
+      "ko": "{op:小刻}의 연계 스킬이 준비된 뒤 써서 연소를 건다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "稍等片刻，等到冷卻好",
+      "en": "wait a moment for its cooldown",
+      "ja": "少し待ってクールタイム明けに",
+      "ko": "쿨타임이 끝날 때까지 잠깐 기다린다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "吃滿增益射一輪",
+      "en": "one round of arrows with every buff up",
+      "ja": "バフを全部受けて1周撃つ",
+      "ko": "버프를 모두 받고 한 바퀴 쏜다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    }
+   ],
+   "note": {
+    "zh-tw": "簡化軸的充能軸裡{op:提弗洛斯}吃不到{op:诀}的連攜技脆弱，因此把戰技順序 1-2-3、1-2-3 改成 2-1-3、1-2-3；之後與簡化軸完全一樣，{op:小刻}的連攜技冷卻好再放{op:诀}的戰技",
+    "en": "in the simplified rotation's charge phase {op:提弗洛斯} misses {op:诀}'s combo Susceptibility, so the battle-skill order 1-2-3, 1-2-3 becomes 2-1-3, 1-2-3; after that it is the same as the simplified rotation, with {op:诀}'s battle skill once {op:小刻}'s combo skill is ready",
+    "ja": "簡略版のチャージ段階では{op:提弗洛斯}が{op:诀}の連携技による脆弱を受けられないため、戦技の順を1-2-3、1-2-3から2-1-3、1-2-3に変える。その後は簡略版と同じで、{op:小刻}の連携技が使えるようになってから{op:诀}の戦技を撃つ",
+    "ko": "간소화 순서의 충전 단계에서는 {op:提弗洛斯}가 {op:诀} 연계 스킬의 취약을 받지 못하므로, 배틀 스킬 순서 1-2-3, 1-2-3을 2-1-3, 1-2-3으로 바꾼다. 그 뒤는 간소화 순서와 같고, {op:小刻}의 연계 스킬이 준비되면 {op:诀}의 배틀 스킬을 쓴다"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "reason",
+   "at": 268,
+   "topic": "team:提诀刻梨",
+   "text": {
+    "zh-tw": "在示範的關卡裡智識形態{op:诀}比較吃虧：{op:提弗洛斯}配智識形態{op:诀}的技力消耗很大，{op:小刻}只能補上一部分，不過還不到不能玩。",
+    "en": "In the stage shown, the Intellect form of {op:诀} is at a disadvantage: {op:提弗洛斯} with Intellect-form {op:诀} uses a lot of SP and {op:小刻} makes up only part of it, though the team stays playable.",
+    "ja": "実演した関卡では知性形態{op:诀}が不利である。{op:提弗洛斯}と知性形態{op:诀}の組み合わせはSP消費が大きく、{op:小刻}が補えるのは一部だけだが、遊べないほどではない。",
+    "ko": "시연한 스테이지에서는 지능 형태 {op:诀}이 불리하다. {op:提弗洛斯}와 지능 형태 {op:诀} 조합은 스킬 게이지 소모가 크고 {op:小刻}는 그 일부만 채우지만, 못 쓸 정도는 아니다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "at": 280,
+   "topic": "team:提诀刻梨",
+   "text": {
+    "zh-tw": "智識形態{op:诀}的軸開局要讓{op:提弗洛斯}放慢射擊：她在空中會懸停一小段時間，不普攻就會落地，盡量拉長普攻間隔等{op:小刻}的連攜技冷卻，一次戰技觸發三次連攜；點滑鼠的節奏可以自己找手感。",
+    "en": "The Intellect-form rotation opens with {op:提弗洛斯} shooting slowly: she hovers briefly in the air and lands if she stops attacking, so space out her basic attacks to wait for {op:小刻}'s combo cooldown and get three combos from one battle skill; find your own clicking rhythm.",
+    "ja": "知性形態{op:诀}のスキル回しは{op:提弗洛斯}の射撃をゆっくりにして始める：彼女は空中で少しの間ホバリングし、通常攻撃をやめると着地するので、通常攻撃の間隔をできるだけ空けて{op:小刻}の連携技のクールタイムを待ち、戦技1回で連携技を3回発動させる。クリックのリズムは自分の手に合うものを探せばよい。",
+    "ko": "지능 형태 {op:诀} 순서는 {op:提弗洛斯}의 사격을 느리게 하며 시작한다. 그녀는 공중에서 잠깐 떠 있다가 일반 공격을 멈추면 착지하므로, 일반 공격 간격을 최대한 벌려 {op:小刻}의 연계 스킬 쿨타임을 기다리고 배틀 스킬 한 번에 연계를 세 번 발동시킨다. 클릭 리듬은 스스로 편한 것을 찾으면 된다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "rotation",
+   "at": 282,
+   "team": "提诀刻梨",
+   "variant": {
+    "zh-tw": "智識形態{op:诀}的進階軸：開局",
+    "en": "advanced rotation, {op:诀} in the Intellect form: opening",
+    "ja": "知性形態{op:诀}の上級版：開幕",
+    "ko": "지능 형태 {op:诀} 상급 순서: 시작"
+   },
+   "steps": [
+    {
+     "who": "梨诺",
+     "do": "战技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "放慢射擊，觸發三次{op:小刻}的連攜技",
+      "en": "slow shots, for three {op:小刻} combo skills",
+      "ja": "ゆっくり撃って{op:小刻}の連携技を3回発動させる",
+      "ko": "느리게 쏴서 {op:小刻}의 연계 스킬을 세 번 발동시킨다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "連攜技冷卻好就放，觸發{op:诀}的連攜技",
+      "en": "once her combo skill is ready; triggers {op:诀}'s combo skill",
+      "ja": "連携技が使えるようになったらすぐ撃ち、{op:诀}の連携技を発動させる",
+      "ko": "연계 스킬이 준비되면 바로 써서 {op:诀}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "rotation",
+   "at": 318,
+   "team": "提诀刻梨",
+   "variant": {
+    "zh-tw": "智識形態{op:诀}的進階軸：循環",
+    "en": "advanced rotation, {op:诀} in the Intellect form: the loop",
+    "ja": "知性形態{op:诀}の上級版：ループ",
+    "ko": "지능 형태 {op:诀} 상급 순서: 반복"
+   },
+   "steps": [
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技，{op:小刻}的連攜技快冷卻好時放，剛好卡在{op:诀}連攜技的末尾",
+      "en": "enhanced battle skill, when {op:小刻}'s combo skill is nearly ready, landing right at the end of {op:诀}'s combo skill",
+      "ja": "強化戦技。{op:小刻}の連携技がもうすぐ使えるときに撃ち、ちょうど{op:诀}の連携技の終わりに合わせる",
+      "ko": "강화 배틀 스킬. {op:小刻}의 연계 스킬이 곧 준비될 때 써서 {op:诀} 연계 스킬 끝에 딱 맞춘다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技",
+     "note": {
+      "zh-tw": "射一輪，{op:小刻}再攢滿三次連攜技",
+      "en": "one round of arrows; {op:小刻} gets her three combo skills again",
+      "ja": "1周撃ち、{op:小刻}は再び連携技を3回分ためる",
+      "ko": "한 바퀴 쏘고, {op:小刻}는 다시 연계 스킬 세 번을 채운다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技"
+    }
+   ],
+   "note": {
+    "zh-tw": "重複這個流程；{op:提弗洛斯}的戰技留到爆發軸再開",
+    "en": "repeat this loop; keep {op:提弗洛斯}'s battle skill for the burst phase",
+    "ja": "この流れを繰り返す。{op:提弗洛斯}の戦技は瞬間火力段階まで取っておく",
+    "ko": "이 흐름을 반복한다. {op:提弗洛斯}의 배틀 스킬은 폭딜 단계까지 아껴 둔다"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "rotation",
+   "at": 339,
+   "team": "提诀刻梨",
+   "variant": {
+    "zh-tw": "智識形態{op:诀}的進階軸：進入爆發",
+    "en": "advanced rotation, {op:诀} in the Intellect form: into the burst",
+    "ja": "知性形態{op:诀}の上級版：瞬間火力への移行",
+    "ko": "지능 형태 {op:诀} 상급 순서: 폭딜 진입"
+   },
+   "steps": [
+    {
+     "who": "诀",
+     "do": "战技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "之後先不放戰技",
+      "en": "do not follow with her battle skill yet",
+      "ja": "その後すぐには戦技を撃たない",
+      "ko": "그 뒤 배틀 스킬은 바로 쓰지 않는다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "等{op:诀}和{op:小刻}的連攜技快冷卻好時放，掛自然附著",
+      "en": "when {op:诀}'s and {op:小刻}'s combo skills are nearly ready; applies Nature Infliction",
+      "ja": "{op:诀}と{op:小刻}の連携技がもうすぐ使えるときに撃ち、自然付着を付ける",
+      "ko": "{op:诀}과 {op:小刻}의 연계 스킬이 곧 준비될 때 써서 자연 부착을 건다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "她的終結技也充滿了",
+      "en": "her ultimate is now full too",
+      "ja": "彼女の必殺技もたまる",
+      "ko": "그녀의 궁극기도 찬다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技打傷害",
+      "en": "enhanced battle skill for damage",
+      "ja": "強化戦技でダメージを出す",
+      "ko": "강화 배틀 스킬로 피해를 낸다"
+     }
+    },
+    {
+     "who": "梨诺",
+     "do": "终结技"
+    }
+   ]
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "build",
+   "at": 380,
+   "team": "提诀刻梨",
+   "operator": "诀",
+   "weapons": [
+    "四二式·肃阵",
+    "爆破单元",
+    "联结点"
+   ],
+   "gear": [
+    "潮涌"
+   ],
+   "note": {
+    "zh-tw": "智識形態：{piece:落潮轻甲·壹型}、{piece:沉水手套}、{piece:浊流切割炬·壹型}三件{gear:潮涌}加主能力的{piece:生物辅助护板}；其他人的裝備不變",
+    "en": "Intellect form: three {gear:潮涌} pieces, {piece:落潮轻甲·壹型}, {piece:沉水手套} and {piece:浊流切割炬·壹型}, plus a main-attribute {piece:生物辅助护板}; everyone else's gear stays the same",
+    "ja": "知性形態：{gear:潮涌}3点（{piece:落潮轻甲·壹型}・{piece:沉水手套}・{piece:浊流切割炬·壹型}）にメイン能力の{piece:生物辅助护板}。ほかのメンバーの装備は変えない",
+    "ko": "지능 형태: {gear:潮涌} 3부위({piece:落潮轻甲·壹型}, {piece:沉水手套}, {piece:浊流切割炬·壹型})에 주요 능력치 {piece:生物辅助护板}. 다른 멤버의 장비는 그대로"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "pull",
+   "reply": 325273073824,
+   "text": {
+    "zh-tw": "還沒抽{op:小刻}的專屬武器就不抽，用{weapon:J.E.T.}；已經抽了就用專屬武器。",
+    "en": "If you have not pulled {op:小刻}'s signature weapon, skip it and use {weapon:J.E.T.}; if you have, use the signature weapon.",
+    "ja": "{op:小刻}の専用武器を引いていないなら引かずに{weapon:J.E.T.}を使い、引いたなら専用武器を使う。",
+    "ko": "{op:小刻}의 전용 무기를 뽑지 않았다면 뽑지 말고 {weapon:J.E.T.}를 쓰고, 이미 뽑았다면 전용 무기를 쓴다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "gain",
+   "reply": 325276348784,
+   "item": {
+    "weapon": "J.E.T."
+   },
+   "value": {
+    "zh-tw": "滿潛能時是專屬武器之下的最佳選擇",
+    "en": "at max potential, the best choice after her signature weapon",
+    "ja": "潜在最大なら専用武器に次ぐ最良の選択",
+    "ko": "최대 잠재라면 전용 무기 다음으로 가장 좋은 선택"
+   },
+   "cond": {
+    "zh-tw": "{op:小刻}的武器；前提是滿足充能需求",
+    "en": "as {op:小刻}'s weapon, provided her charge needs are met",
+    "ja": "{op:小刻}の武器として。チャージの必要量を満たすことが前提",
+    "ko": "{op:小刻}의 무기로서, 충전 요구량을 채운다는 전제"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "reply": 325276164608,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:小刻}用專屬武器最舒服；高潛能的{weapon:J.E.T.}要靠{piece:涉渊白刃}補充能，連這樣也補不上就沒辦法用，因為{skill:小刻:ultimate}不能放棄。",
+    "en": "{op:小刻} is most comfortable with her signature weapon; a high-potential {weapon:J.E.T.} needs {piece:涉渊白刃} to make up charge, and if even that is not enough it will not do, because {skill:小刻:ultimate} cannot be given up.",
+    "ja": "{op:小刻}は専用武器が最も快適である。高潜在の{weapon:J.E.T.}は{piece:涉渊白刃}でチャージを補う必要があり、それでも足りなければ使えない。{skill:小刻:ultimate}は捨てられないからである。",
+    "ko": "{op:小刻}는 전용 무기가 가장 편하다. 고잠재 {weapon:J.E.T.}는 {piece:涉渊白刃}으로 충전을 채워야 하고, 그래도 부족하면 쓸 수 없다. {skill:小刻:ultimate}는 포기할 수 없기 때문이다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "reply": 325284681456,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "智識形態{op:诀}即使有潛能 1，{op:小刻}的充能也不夠，仍要帶充能配件：這個軸把{skill:小刻:ultimate}放在前面，想不穿充能就得調軸。",
+    "en": "Even with {op:诀} in the Intellect form at Potential 1, {op:小刻} still lacks charge and needs her charge pieces: this rotation casts {skill:小刻:ultimate} early, so dropping the charge gear means changing the rotation.",
+    "ja": "知性形態の{op:诀}が潜在1でも{op:小刻}のチャージは足りず、チャージ装備は必要である。このスキル回しは{skill:小刻:ultimate}を前倒しで撃つので、チャージ装備を外すならスキル回しを変える必要がある。",
+    "ko": "지능 형태 {op:诀}이 잠재 1이어도 {op:小刻}의 충전은 부족해 충전 장비가 필요하다. 이 순서는 {skill:小刻:ultimate}를 앞당겨 쓰므로, 충전 장비를 빼려면 순서를 바꿔야 한다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "reply": 325467436608,
+   "topic": "team:提诀刻梨",
+   "text": {
+    "zh-tw": "帶{weapon:J.E.T.}時還是建議放{skill:小刻:ultimate}；不放的話，就多攢些技力多打一個{op:诀}的戰技。",
+    "en": "With {weapon:J.E.T.}, still cast {skill:小刻:ultimate}; if you skip it, save up SP for one more {op:诀} battle skill.",
+    "ja": "{weapon:J.E.T.}を持たせても{skill:小刻:ultimate}は撃つほうがよい。撃たないなら、SPを多めにためて{op:诀}の戦技をもう1回撃つ。",
+    "ko": "{weapon:J.E.T.}를 들려도 {skill:小刻:ultimate}는 쓰는 편이 좋다. 쓰지 않는다면 스킬 게이지를 더 모아 {op:诀}의 배틀 스킬을 한 번 더 쓴다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "reply": 325273858352,
+   "topic": "team:提诀刻梨",
+   "text": {
+    "zh-tw": "以 0+3 的{op:提弗洛斯}來說，智識形態與意志形態{op:诀}的軸差不了太多：智識形態在對群時有優勢的場合，意志形態簡單一點。",
+    "en": "For a 0+3 {op:提弗洛斯}, the rotations with {op:诀} in the Intellect and the Will form are not far apart: the Intellect form has the edge in some fights against groups, the Will form is a bit simpler.",
+    "ja": "0+3の{op:提弗洛斯}なら、知性形態と意志形態の{op:诀}のスキル回しに大差はない：知性形態は集団戦で有利な場面があり、意志形態は少し簡単である。",
+    "ko": "0+3 {op:提弗洛斯}라면 지능 형태와 의지 형태 {op:诀} 순서는 큰 차이가 없다. 지능 형태는 다수전에서 유리한 구간이 있고, 의지 형태가 조금 더 쉽다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "reply": 325272894720,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "智識形態{op:诀}不打腐蝕就帶不了{gear:动火用}，不能拿它代替{gear:潮涌}。",
+    "en": "Without a Corrosion setup, {op:诀} in the Intellect form cannot use {gear:动火用} in place of {gear:潮涌}.",
+    "ja": "腐食を使わないなら、知性形態の{op:诀}は{gear:潮涌}の代わりに{gear:动火用}を使えない。",
+    "ko": "부식을 쓰지 않는다면 지능 형태 {op:诀}은 {gear:潮涌} 대신 {gear:动火用}을 쓸 수 없다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "reason",
+   "reply": 325273719600,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "裸測與實戰不同：實戰中還有{gear:长息}、{gear:拓荒}套效果，加上{op:小刻}的增傷與隊友增益的覆蓋率，會稀釋{piece:涉渊重手甲}的增傷收益。",
+    "en": "Bare tests differ from real fights: there the {gear:长息} and {gear:拓荒} set effects plus {op:小刻}'s damage bonus and the uptime of teammates' buffs dilute what {piece:涉渊重手甲}'s damage bonus adds.",
+    "ja": "素の検証と実戦は違う：実戦では{gear:长息}と{gear:拓荒}のセット効果、{op:小刻}の与ダメージ増加、味方のバフの覆い率があり、{piece:涉渊重手甲}の与ダメージ増加の効果が薄まる。",
+    "ko": "맨몸 측정과 실전은 다르다. 실전에서는 {gear:长息}, {gear:拓荒} 세트 효과와 {op:小刻}의 피해 증가, 아군 버프의 유지율이 더해져 {piece:涉渊重手甲}의 피해 증가 효과가 희석된다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "reason",
+   "reply": 325273884512,
+   "topic": "team:提诀刻梨",
+   "text": {
+    "zh-tw": "在這支隊伍裡{op:洁尔佩塔}的拐力差了一截，{op:梨诺}的拐力也比{op:艾尔黛拉}強不只一點。",
+    "en": "In this team {op:洁尔佩塔}'s buffing falls short, and {op:梨诺} buffs a good deal more than {op:艾尔黛拉}.",
+    "ja": "この編成では{op:洁尔佩塔}のバフ力は一段劣り、{op:梨诺}のバフ力も{op:艾尔黛拉}よりかなり上である。",
+    "ko": "이 파티에서 {op:洁尔佩塔}의 버프 능력은 한참 모자라고, {op:梨诺}의 버프 능력도 {op:艾尔黛拉}보다 꽤 강하다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "tip",
+   "reply": 325283838320,
+   "topic": "team:提诀刻梨",
+   "text": {
+    "zh-tw": "在示範的關卡裡，智識形態{op:诀}的爆發軸塞不進{skill:提弗洛斯:ultimate}；一般關卡有多餘技力時，讓{op:诀}的戰技多掛一層自然附著就能開。",
+    "en": "In the stage shown, {skill:提弗洛斯:ultimate} does not fit into the Intellect-form burst; in ordinary stages, with spare SP, one more Nature Infliction stack from {op:诀}'s battle skill lets you cast it.",
+    "ja": "実演した関卡では、知性形態{op:诀}の瞬間火力に{skill:提弗洛斯:ultimate}は入らない。通常の関卡でSPに余裕があれば、{op:诀}の戦技で自然付着をもう1段階付ければ撃てる。",
+    "ko": "시연한 스테이지에서는 지능 형태 {op:诀} 폭딜에 {skill:提弗洛斯:ultimate}를 넣을 수 없다. 일반 스테이지에서 스킬 게이지가 남으면 {op:诀}의 배틀 스킬로 자연 부착을 한 스택 더 걸어 쓸 수 있다."
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "team",
+   "reply": 325285837568,
+   "key": "祀诀汤刻",
+   "label": {
+    "zh-tw": "祀訣湯輸出刻",
+    "en": "{op:祀}–{op:诀}–{op:汤汤} with {op:小刻} on damage",
+    "ja": "{op:祀}・{op:诀}・{op:汤汤}とアタッカーの{op:小刻}",
+    "ko": "{op:祀}·{op:诀}·{op:汤汤}과 딜러 {op:小刻}"
+   },
+   "members": [
+    [
+     "祀"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "小刻"
+    ]
+   ],
+   "note": {
+    "zh-tw": "娛樂玩法，{op:小刻}負責輸出",
+    "en": "a for-fun team with {op:小刻} dealing the damage",
+    "ja": "遊び用の編成で、{op:小刻}がダメージを担う",
+    "ko": "재미용 파티로, {op:小刻}가 딜을 맡는다"
+   }
+  },
+  {
+   "source": "tanggui-kay",
+   "kind": "reason",
+   "reply": 325279571712,
+   "topic": "team:祀诀汤刻",
+   "text": {
+    "zh-tw": "{op:祀}、{op:汤汤}、{op:小刻}加意志形態{op:诀}的三 C 隊在娛樂隊伍裡算比較強的：有{op:祀}、{op:诀}、{op:汤汤}在，誰來都差不了。",
+    "en": "The three-carry team of {op:祀}, {op:汤汤}, {op:小刻} and {op:诀} in the Will form is fairly strong among fun teams: with {op:祀}, {op:诀} and {op:汤汤} in it, whoever joins does fine.",
+    "ja": "{op:祀}・{op:汤汤}・{op:小刻}に意志形態{op:诀}を加えた3アタッカー編成は、遊び用の中では比較的強い：{op:祀}・{op:诀}・{op:汤汤}がいれば誰が入っても悪くない。",
+    "ko": "{op:祀}, {op:汤汤}, {op:小刻}에 의지 형태 {op:诀}을 더한 3딜러 파티는 재미용 중에서는 꽤 강하다. {op:祀}, {op:诀}, {op:汤汤}이 있으면 누가 들어와도 괜찮다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 20,
+   "text": {
+    "zh-tw": "同樣的 60 秒爆發軸下，{op:明河}、{op:诀}、{op:洁尔佩塔}、{op:梨诺}總傷期望 787 萬、淨消耗 685 技力；{op:洛茜}、{op:祀}、{op:诀}、{op:洁尔佩塔}總傷期望 600 萬（最後一刀暴擊為 622 萬）、淨消耗 630 技力。",
+    "en": "Over the same 60-second burst rotation, {op:明河}, {op:诀}, {op:洁尔佩塔} and {op:梨诺} have an expected total of 7.87 million damage for a net 685 SP; {op:洛茜}, {op:祀}, {op:诀} and {op:洁尔佩塔} expect 6 million (6.22 million if the last hit crits) for a net 630 SP.",
+    "ja": "同じ60秒のバーストローテーションで、{op:明河}・{op:诀}・{op:洁尔佩塔}・{op:梨诺}は総ダメージ期待値787万、正味のSP消費685である。{op:洛茜}・{op:祀}・{op:诀}・{op:洁尔佩塔}は総ダメージ期待値600万（最後の一撃が会心なら622万）、正味のSP消費630である。",
+    "ko": "같은 60초 폭딜 순서에서 {op:明河}, {op:诀}, {op:洁尔佩塔}, {op:梨诺}는 총 피해 기댓값 787만, 순소모 스킬 게이지 685다. {op:洛茜}, {op:祀}, {op:诀}, {op:洁尔佩塔}는 총 피해 기댓값 600만(마지막 일격이 치명타면 622만), 순소모 스킬 게이지 630이다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 33,
+   "text": {
+    "zh-tw": "單看傷害，{op:明河}單主C隊操作更簡單、總傷更高，還能進一步堆暴擊提高上限。",
+    "en": "On damage alone, the {op:明河} single main DPS team is simpler to play and deals more in total, and stacking more Crit can raise its ceiling further.",
+    "ja": "ダメージだけで見れば、{op:明河}のシングルメインアタッカーチームのほうが操作が簡単で総ダメージも高く、会心をさらに盛れば上限も伸ばせる。",
+    "ko": "피해만 보면 {op:明河} 단독 메인 딜러 파티가 조작이 더 쉽고 총 피해도 높으며, 치명타를 더 쌓으면 상한도 더 올릴 수 있다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 44,
+   "text": {
+    "zh-tw": "兩隊傷害的差別在資源：{op:明河}要耗更多附著去疊殷雷與導電，{op:洛茜}不需要附著層數，連攜第二段既不耗附著也不影響充能，所以幾乎不花資源就有不錯的爆發。",
+    "en": "The gap between the two teams is about resources: {op:明河} spends more Infliction to stack Sunderization and Electrification, while {op:洛茜} needs no Infliction stacks, and her second combo sequence neither consumes Infliction nor affects energy gain, so she bursts well at almost no cost.",
+    "ja": "両チームの差はリソースにある。{op:明河}は雷勢と感電を積むためにより多くの付着を使うが、{op:洛茜}は付着の段階数を必要とせず、連携技2段目は付着を消費せずチャージにも影響しないので、ほぼコストなしで十分な瞬間火力が出る。",
+    "ko": "두 파티의 차이는 자원에 있다. {op:明河}는 우레와 감전을 쌓느라 부착을 더 많이 쓰지만, {op:洛茜}는 부착 스택이 필요 없고 연계 스킬 2단은 부착을 소모하지 않으며 충전에도 영향을 주지 않아 거의 비용 없이 괜찮은 폭딜을 낸다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 72,
+   "text": {
+    "zh-tw": "附著多疊三四層，對{op:明河}是更多殷雷與導電，對{op:洛茜}只是錦上添花；日後若有更合適的隊友，{op:洛茜}還可能更強。",
+    "en": "Three or four extra Infliction stacks give {op:明河} more Sunderization and Electrification but are only a bonus for {op:洛茜}; better-suited teammates later on could make {op:洛茜} stronger still.",
+    "ja": "付着が3〜4段階増えると{op:明河}には雷勢と感電が増えるが、{op:洛茜}にはおまけにすぎない。今後より合う仲間が出れば、{op:洛茜}はさらに強くなりうる。",
+    "ko": "부착이 3~4스택 더 쌓이면 {op:明河}에게는 우레와 감전이 늘지만 {op:洛茜}에게는 덤일 뿐이다. 나중에 더 잘 맞는 팀원이 나오면 {op:洛茜}는 더 강해질 수 있다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 82,
+   "text": {
+    "zh-tw": "{op:明河}要打出理論總傷，需要單體打樁的環境；面對群體、多波次或轉階段的敵人，{op:明河}都處理不了，所以不能說實戰中{op:明河}一定更強。",
+    "en": "{op:明河} reaches the theoretical total only against a single stationary target; against groups, multiple waves or enemies that change phases {op:明河} cannot cope, so {op:明河} is not necessarily stronger in real fights.",
+    "ja": "{op:明河}が理論上の総ダメージを出すには単体の的を殴り続ける環境が必要で、集団や複数ウェーブ、段階が変わる敵には{op:明河}は対応できない。そのため実戦で{op:明河}が必ず強いとは言えない。",
+    "ko": "{op:明河}가 이론상 총 피해를 내려면 단일 대상을 계속 치는 환경이 필요하고, 무리나 여러 웨이브, 단계가 바뀌는 적은 {op:明河}가 감당하지 못한다. 그래서 실전에서 {op:明河}가 꼭 더 강하다고 할 수 없다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 92,
+   "text": {
+    "zh-tw": "以全隊 01 打{enemy:三位一体}比較：{op:明河}單主C每階段都得重新攢殷雷和終結技，第二階段的小怪也不好清，要 2 分 50 秒；{op:洛茜}每階段輕鬆攢出一次終結技，{op:洛茜}、{op:祀}、{op:诀}、{op:洁尔佩塔}約 2 分 20 秒。",
+    "en": "Against {enemy:三位一体} with the whole team at 01: a {op:明河} single main DPS has to rebuild Sunderization and an ultimate each phase and finds the phase-2 small enemies hard to clear, taking 2 min 50 s; {op:洛茜} readily builds one ultimate per phase, and {op:洛茜}, {op:祀}, {op:诀} and {op:洁尔佩塔} take about 2 min 20 s.",
+    "ja": "全員01で{enemy:三位一体}を比べると、{op:明河}のシングルメインアタッカーは段階ごとに雷勢と必殺技を溜め直し、第2段階の雑魚処理も難しく2分50秒かかる。{op:洛茜}は段階ごとに必殺技1回分を楽に溜め、{op:洛茜}・{op:祀}・{op:诀}・{op:洁尔佩塔}で約2分20秒。",
+    "ko": "파티 전원 01로 {enemy:三位一体}를 비교하면, {op:明河} 단독 메인 딜러는 단계마다 우레와 궁극기를 다시 모아야 하고 2단계 잡몹 처리도 어려워 2분 50초가 걸린다. {op:洛茜}는 단계마다 궁극기 하나를 쉽게 모으며, {op:洛茜}, {op:祀}, {op:诀}, {op:洁尔佩塔}로 약 2분 20초다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 116,
+   "text": {
+    "zh-tw": "啟動速度和靈活性是{op:洛茜}最大的優勢。",
+    "en": "Start-up speed and flexibility are {op:洛茜}'s greatest strengths.",
+    "ja": "立ち上がりの速さと柔軟性が{op:洛茜}の最大の強みである。",
+    "ko": "빠른 시동과 유연성이 {op:洛茜}의 가장 큰 장점이다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 122,
+   "text": {
+    "zh-tw": "{op:洛茜}最能展現這款遊戲的配隊自由度：幾乎每個版本都有新配隊，只要隊友能產出法術附著或破防就能放進隊伍試試；數值和適配度有差異，但照喜好玩完全沒問題。",
+    "en": "{op:洛茜} shows the game's team-building freedom best: nearly every version brings new teams for her, and any teammate that produces Arts Infliction or Vulnerability is worth trying; numbers and fit differ, but playing her for fun is no problem at all.",
+    "ja": "{op:洛茜}はこのゲームの編成の自由度を最もよく示すキャラで、ほぼバージョンごとに新しい編成があり、アーツ付着かクラッシュを生み出せる仲間なら試しに入れられる。数値や相性には差があるが、好みで遊ぶ分にはまったく問題ない。",
+    "ko": "{op:洛茜}는 이 게임의 파티 구성 자유도를 가장 잘 보여 준다. 거의 버전마다 새 파티가 있고, 아츠 부착이나 방어 불능을 만드는 팀원이라면 넣어 볼 만하다. 수치와 궁합에는 차이가 있지만 취향대로 즐기기에는 전혀 문제없다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 134,
+   "text": {
+    "zh-tw": "{op:洛茜}的運轉邏輯：敵人身上有一層破防與一層附著就觸發連攜技充能，敵人失衡就開終結技爆發；她的戰技自己能上破防，所以只要帶一個能產出法術附著的隊友。",
+    "en": "How {op:洛茜} runs: one Vulnerability stack plus one Infliction stack on the enemy triggers her combo skill and charges energy, and when the enemy is Staggered she bursts with her ultimate; her battle skill applies Vulnerability itself, so she only needs one teammate who produces Arts Infliction.",
+    "ja": "{op:洛茜}の回し方：敵にクラッシュ1段階と付着1段階があれば連携技が発動してチャージが溜まり、敵がブレイクしたら必殺技で瞬間火力を出す。戦技で自らクラッシュを付けられるので、アーツ付着を生み出す仲間が1人いればよい。",
+    "ko": "{op:洛茜}의 운용: 적에게 방어 불능 1스택과 부착 1스택이 있으면 연계 스킬이 발동해 충전되고, 적이 불균형에 빠지면 궁극기로 폭딜한다. 배틀 스킬로 직접 방어 불능을 걸 수 있으니 아츠 부착을 만드는 팀원 한 명만 있으면 된다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 146,
+   "text": {
+    "zh-tw": "另外兩位隊友可選擇輔助{op:洛茜}的角色：通用輔助{op:洁尔佩塔}、{op:佩丽卡}，提供灼熱增幅的{op:祀}，以及批量觸發連擊的{op:卡缪}。",
+    "en": "The other two slots can go to operators who support {op:洛茜}: the all-round supporters {op:洁尔佩塔} and {op:佩丽卡}, {op:祀} for Heat amplification, and {op:卡缪} for combos in bulk.",
+    "ja": "残り2枠は{op:洛茜}を支えるキャラを選べる：汎用サポートの{op:洁尔佩塔}と{op:佩丽卡}、灼熱増幅を与える{op:祀}、連撃をまとめて出す{op:卡缪}である。",
+    "ko": "나머지 두 자리는 {op:洛茜}를 돕는 캐릭터로 고를 수 있다. 범용 서포터 {op:洁尔佩塔}와 {op:佩丽卡}, 열기 증폭을 주는 {op:祀}, 연격을 대량으로 내는 {op:卡缪}다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 154,
+   "text": {
+    "zh-tw": "也可以帶廉價的破防手幫忙運轉，例如猛擊手{op:弭弗}或{op:管理员}，消耗破防打小爆發。",
+    "en": "Cheap Vulnerability users can also help the loop, such as the Crush dealers {op:弭弗} or {op:管理员}, who consume Vulnerability for small bursts.",
+    "ja": "安価なクラッシュ役を入れて回すのもよく、たとえば猛撃役の{op:弭弗}や{op:管理员}がクラッシュを消費して小さな瞬間火力を出す。",
+    "ko": "저렴한 방어 불능 담당을 넣어 순환을 도울 수도 있다. 예를 들어 강타 담당 {op:弭弗}나 {op:管理员}가 방어 불능을 소모해 작은 폭딜을 낸다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "team",
+   "at": 162,
+   "key": "洛祀诀洁",
+   "label": {
+    "zh-tw": "{op:洛茜}、{op:祀}、{op:诀}、{op:洁尔佩塔}",
+    "en": "{op:洛茜}, {op:祀}, {op:诀}, {op:洁尔佩塔}",
+    "ja": "{op:洛茜}・{op:祀}・{op:诀}・{op:洁尔佩塔}",
+    "ko": "{op:洛茜}·{op:祀}·{op:诀}·{op:洁尔佩塔}"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:洛茜}最強的配隊",
+    "en": "{op:洛茜}'s strongest team",
+    "ja": "{op:洛茜}の最強編成",
+    "ko": "{op:洛茜}의 최강 파티"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "team",
+   "at": 166,
+   "key": "洛明诀洁",
+   "label": {
+    "zh-tw": "{op:洛茜}、{op:明河}、{op:诀}、{op:洁尔佩塔}",
+    "en": "{op:洛茜}, {op:明河}, {op:诀}, {op:洁尔佩塔}",
+    "ja": "{op:洛茜}・{op:明河}・{op:诀}・{op:洁尔佩塔}",
+    "ko": "{op:洛茜}·{op:明河}·{op:诀}·{op:洁尔佩塔}"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "明河"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "強度僅次於{op:洛茜}、{op:祀}、{op:诀}、{op:洁尔佩塔}",
+    "en": "second only to {op:洛茜}, {op:祀}, {op:诀}, {op:洁尔佩塔}",
+    "ja": "{op:洛茜}・{op:祀}・{op:诀}・{op:洁尔佩塔}に次ぐ",
+    "ko": "{op:洛茜}·{op:祀}·{op:诀}·{op:洁尔佩塔} 다음"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "team:洛明诀洁",
+   "at": 168,
+   "text": {
+    "zh-tw": "{op:明河}連攜技免費給的附著對{op:洛茜}幫助不小，{op:明河}自身也能打出爆炸傷害。",
+    "en": "The free Infliction from {op:明河}'s combo skill helps {op:洛茜} a lot, and {op:明河} deals huge damage too.",
+    "ja": "{op:明河}の連携技が無償で付ける付着は{op:洛茜}に大きく役立ち、{op:明河}自身も爆発的なダメージを出せる。",
+    "ko": "{op:明河}의 연계 스킬이 공짜로 거는 부착은 {op:洛茜}에게 큰 도움이 되고, {op:明河} 자신도 폭발적인 피해를 낸다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "team",
+   "at": 172,
+   "key": "洛祀卡洁",
+   "label": {
+    "zh-tw": "{op:洛茜}、{op:祀}、{op:卡缪}、{op:洁尔佩塔}（無{op:诀}）",
+    "en": "{op:洛茜}, {op:祀}, {op:卡缪}, {op:洁尔佩塔} (no {op:诀})",
+    "ja": "{op:洛茜}・{op:祀}・{op:卡缪}・{op:洁尔佩塔}（{op:诀}なし）",
+    "ko": "{op:洛茜}·{op:祀}·{op:卡缪}·{op:洁尔佩塔}({op:诀} 없음)"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "卡缪"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "沒有{op:诀}時",
+    "en": "when you lack {op:诀}",
+    "ja": "{op:诀}がいない場合",
+    "ko": "{op:诀}가 없을 때"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "team:洛祀诀洁",
+   "at": 186,
+   "text": {
+    "zh-tw": "這隊的雙噴軸只要學會這套爆發手法，就能讓{op:洛茜}隊的輸出大幅提升。",
+    "en": "Learning just this team's double-spray burst technique raises your {op:洛茜} team's damage a lot.",
+    "ja": "この編成の「双噴」ローテーションは、そのバーストの手順を覚えるだけで{op:洛茜}チームの火力が大きく上がる。",
+    "ko": "이 파티의 '쌍분사' 순서는 그 폭딜 방법만 익혀도 {op:洛茜} 파티의 딜이 크게 오른다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "rotation",
+   "team": "洛明诀洁",
+   "at": 196,
+   "steps": [
+    {
+     "who": "洛茜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "上破防，觸發{op:明河}的連攜技",
+      "en": "applies Vulnerability, readying {op:明河}'s combo skill",
+      "ja": "クラッシュを付け、{op:明河}の連携技を発動させる",
+      "ko": "방어 불능을 걸어 {op:明河}의 연계 스킬 발동"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "上電磁附著，觸發{op:诀}的連攜技",
+      "en": "applies Electric Infliction, readying {op:诀}'s combo skill",
+      "ja": "電磁付着を付け、{op:诀}の連携技を発動させる",
+      "ko": "전기 부착을 걸어 {op:诀}의 연계 스킬 발동"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技"
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強制導電，觸發{op:洁尔佩塔}的連攜技",
+      "en": "forced Electrification, readying {op:洁尔佩塔}'s combo skill",
+      "ja": "強制感電で{op:洁尔佩塔}の連携技を発動させる",
+      "ko": "강제 감전으로 {op:洁尔佩塔}의 연계 스킬 발동"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "连携技"
+    },
+    {
+     "who": "洛茜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "有技力時補上，掛爪印",
+      "en": "when SP allows, to apply the claw mark",
+      "ja": "SPがあれば追加して爪痕を付ける",
+      "ko": "스킬 게이지가 있으면 추가해 발톱 자국을 건다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "這個小循環打兩遍",
+    "en": "run this short loop twice",
+    "ja": "この小ループを2回回す",
+    "ko": "이 짧은 순환을 두 번 돈다"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "team:洛明诀洁",
+   "at": 210,
+   "text": {
+    "zh-tw": "第二輪仍由{op:洛茜}起手；正常情況下破防不會掉，{op:洛茜}能觸發強化戰技延續爪印；若破防掉了，之後多補一個戰技就好。",
+    "en": "The second loop again opens with {op:洛茜}; normally the Vulnerability has not dropped, so she can trigger her enhanced battle skill to extend the claw mark; if it has dropped, just add one more battle skill later.",
+    "ja": "2周目も{op:洛茜}から始める。通常はクラッシュが切れていないので、{op:洛茜}は強化戦技を発動して爪痕を延長できる。切れていたら、後で戦技を1回足せばよい。",
+    "ko": "두 번째 바퀴도 {op:洛茜}로 시작한다. 보통은 방어 불능이 사라지지 않아 {op:洛茜}가 강화 배틀 스킬로 발톱 자국을 이어 갈 수 있고, 사라졌다면 나중에 배틀 스킬을 한 번 더 넣으면 된다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "team:洛明诀洁",
+   "at": 220,
+   "text": {
+    "zh-tw": "全隊終結技都充滿後，就不用再補{op:洛茜}的戰技了。",
+    "en": "Once the whole team's ultimates are charged, you no longer need the extra {op:洛茜} battle skill.",
+    "ja": "全員の必殺技が溜まったら、{op:洛茜}の戦技を追加する必要はない。",
+    "ko": "파티 전원의 궁극기가 다 차면 {op:洛茜}의 배틀 스킬을 더 넣을 필요가 없다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "rotation",
+   "team": "洛明诀洁",
+   "at": 226,
+   "variant": {
+    "zh-tw": "爆發階段",
+    "en": "Burst phase",
+    "ja": "バースト段階",
+    "ko": "폭딜 단계"
+   },
+   "steps": [
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "先墊一層自然附著",
+      "en": "lays down one Nature Infliction stack first",
+      "ja": "先に自然付着を1段階付けておく",
+      "ko": "먼저 자연 부착 1스택을 깔아 둔다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "终结技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技"
+    },
+    {
+     "who": "明河",
+     "do": "终结技"
+    },
+    {
+     "who": "洛茜",
+     "do": "终结技"
+    }
+   ],
+   "note": {
+    "zh-tw": "一般情況下四個終結技連開即可，盡量把傷害打在失衡期間",
+    "en": "normally just chain the four ultimates, landing the damage within the Stagger as far as possible",
+    "ja": "通常は必殺技4つを続けて撃てばよく、なるべくブレイク中にダメージを入れる",
+    "ko": "보통은 궁극기 넷을 연달아 쓰면 되고, 되도록 불균형 동안 피해를 넣는다"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "team:洛明诀洁",
+   "at": 240,
+   "text": {
+    "zh-tw": "打{enemy:三位一体}或其他多階段戰鬥時，可以只開{op:明河}的終結技、把{op:洛茜}的終結技留到後面：殷雷帶不到下一階段，現在用掉，之後再疊新的就行。",
+    "en": "Against {enemy:三位一体} or other multi-phase fights, you can fire only {op:明河}'s ultimate and keep {op:洛茜}'s for later: Sunderization does not carry over, so spend it now and stack new ones afterwards.",
+    "ja": "{enemy:三位一体}など段階のある戦闘では、{op:明河}の必殺技だけを撃って{op:洛茜}の必殺技は後に残してよい。雷勢は次の段階に持ち越せないので、今使ってから新しく積めばよい。",
+    "ko": "{enemy:三位一体}나 다른 여러 단계 전투에서는 {op:明河}의 궁극기만 쓰고 {op:洛茜}의 궁극기는 뒤로 남겨도 된다. 우레는 다음 단계로 가져갈 수 없으니 지금 쓰고 나중에 새로 쌓으면 된다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "pull",
+   "at": 252,
+   "text": {
+    "zh-tw": "武器方面，有條件的話建議盡量補{weapon:狼之绯}。",
+    "en": "For her weapon, get {weapon:狼之绯} if you can.",
+    "ja": "武器は、余裕があればできるだけ{weapon:狼之绯}を入手するのがおすすめである。",
+    "ko": "무기는 여건이 되면 되도록 {weapon:狼之绯}를 갖추기를 권한다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 276,
+   "text": {
+    "zh-tw": "{weapon:光荣记忆}雖然很強，但吃滿三個詞條的增益需要{op:洛茜}掛 3 層破防；隨著排軸深入，很多軸要讓{op:洛茜}連攜不吃附著，也就打不出破防，戰技又只打一個來續爪印，很難吃滿，所以有些軸帶{weapon:光荣记忆}效果會差一點，{weapon:狼之绯}更好用。",
+    "en": "{weapon:光荣记忆} is strong, but its full three-stat buff needs {op:洛茜} to apply 3 Vulnerability stacks; as rotations have developed, many have her combo skill skip the Infliction and so apply no Vulnerability, and she casts only one battle skill to extend the claw mark, so the buff is hard to fill; in some rotations {weapon:光荣记忆} does a little worse, and {weapon:狼之绯} works better.",
+    "ja": "{weapon:光荣记忆}は強いが、3つの効果を最大まで受けるには{op:洛茜}がクラッシュを3段階付ける必要がある。ローテーションの研究が進み、多くのローテーションで{op:洛茜}の連携技に付着を消費させないためクラッシュが付かず、戦技も爪痕の延長に1回撃つだけなので最大まで受けにくい。そのため一部のローテーションでは{weapon:光荣记忆}の効果がやや落ち、{weapon:狼之绯}のほうが使いやすい。",
+    "ko": "{weapon:光荣记忆}는 강하지만 세 옵션의 버프를 다 받으려면 {op:洛茜}가 방어 불능 3스택을 걸어야 한다. 순서 연구가 진행되면서 많은 순서가 {op:洛茜}의 연계 스킬이 부착을 소모하지 않게 해 방어 불능이 걸리지 않고, 배틀 스킬도 발톱 자국 연장용으로 한 번만 쓰므로 다 받기 어렵다. 그래서 일부 순서에서는 {weapon:光荣记忆}의 효과가 조금 떨어지고 {weapon:狼之绯}가 더 쓰기 좋다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "build",
+   "at": 290,
+   "text": {
+    "zh-tw": "{op:洛茜}的戰技、連攜技與終結技都升到專精 3。",
+    "en": "Take {op:洛茜}'s battle skill, combo skill and ultimate to Mastery 3.",
+    "ja": "{op:洛茜}の戦技・連携技・必殺技を特化3にする。",
+    "ko": "{op:洛茜}의 배틀 스킬, 연계 스킬, 궁극기를 마스터리 3까지 올린다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 294,
+   "text": {
+    "zh-tw": "{op:洛茜}的裝備仍是三件{gear:M.I.警用}（{piece:M.I.警用护甲·壹型}、{piece:M.I.警用手套·壹型}、{piece:M.I.警用瞄具·壹型}），第四件用{gear:50式应龙}的雷達或主能力配件{piece:生物辅助护板}都行。",
+    "en": "{op:洛茜}'s gear is still three {gear:M.I.警用} pieces ({piece:M.I.警用护甲·壹型}, {piece:M.I.警用手套·壹型}, {piece:M.I.警用瞄具·壹型}), with either the {gear:50式应龙} radar or the main-attribute kit {piece:生物辅助护板} as the fourth.",
+    "ja": "{op:洛茜}の装備は引き続き{gear:M.I.警用}3つ（{piece:M.I.警用护甲·壹型}、{piece:M.I.警用手套·壹型}、{piece:M.I.警用瞄具·壹型}）で、4つ目は{gear:50式应龙}のレーダーでもメイン能力の{piece:生物辅助护板}でもよい。",
+    "ko": "{op:洛茜}의 장비는 여전히 {gear:M.I.警用} 세 부위({piece:M.I.警用护甲·壹型}, {piece:M.I.警用手套·壹型}, {piece:M.I.警用瞄具·壹型})이고, 네 번째는 {gear:50式应龙}의 레이더나 주요 능력치 부품 {piece:生物辅助护板} 모두 된다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 300,
+   "text": {
+    "zh-tw": "01 的{op:洛茜}帶雷達比主能力配件略強 2%，隨武器潛能提升，主能力配件會反超；滿配時主能力配件更強；不追求分數就直接帶{piece:生物辅助护板}。",
+    "en": "At 01, {op:洛茜} does about 2% better with the radar than with the main-attribute kit, but as her weapon's potential rises the kit overtakes it, and fully built the kit is stronger; if you are not chasing scores, just use {piece:生物辅助护板}.",
+    "ja": "01の{op:洛茜}はレーダーのほうがメイン能力の部品より2%ほど強いが、武器の潜在が上がるとメイン能力の部品が逆転し、完全育成では部品のほうが強い。スコアを狙わないなら{piece:生物辅助护板}をそのまま付ければよい。",
+    "ko": "01의 {op:洛茜}는 레이더가 주요 능력치 부품보다 약 2% 강하지만, 무기 잠재가 오르면 부품이 역전하고 완전 육성에서는 부품이 더 강하다. 점수를 노리지 않는다면 그냥 {piece:生物辅助护板}을 쓰면 된다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 310,
+   "text": {
+    "zh-tw": "想打兩連攜一強化的縮軸，第四件可改用充能散件{piece:涉渊白刃}，但傷害會低不少。",
+    "en": "For a shortened rotation of two combo skills and one enhanced skill, the fourth piece can be the energy-gain standalone {piece:涉渊白刃}, though damage drops a good deal.",
+    "ja": "連携技2回と強化1回の短縮ローテーションにするなら、4つ目をチャージ用の単品{piece:涉渊白刃}にしてもよいが、ダメージはかなり下がる。",
+    "ko": "연계 스킬 두 번과 강화 한 번의 단축 순서를 쓰려면 네 번째를 충전용 단품 {piece:涉渊白刃}으로 바꿔도 되지만, 피해가 꽤 낮아진다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "pull",
+   "reply": 327260458512,
+   "text": {
+    "zh-tw": "玩{op:洛茜}、{op:祀}、{op:诀}、{op:洁尔佩塔}的話，即使{weapon:光荣记忆}已滿潛能，仍建議補{weapon:狼之绯}。",
+    "en": "If you play {op:洛茜}, {op:祀}, {op:诀}, {op:洁尔佩塔}, getting {weapon:狼之绯} is still recommended even with a max-potential {weapon:光荣记忆}.",
+    "ja": "{op:洛茜}・{op:祀}・{op:诀}・{op:洁尔佩塔}で遊ぶなら、{weapon:光荣记忆}が潜在最大でも{weapon:狼之绯}の入手を勧める。",
+    "ko": "{op:洛茜}, {op:祀}, {op:诀}, {op:洁尔佩塔}로 플레이한다면 {weapon:光荣记忆}가 최대 잠재여도 {weapon:狼之绯}를 갖추기를 권한다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "gain",
+   "reply": 327238561312,
+   "item": {
+    "weapon": "光荣记忆"
+   },
+   "value": {
+    "zh-tw": "比{weapon:狼之绯}少：{op:洛茜}自身傷害差 15%、全隊傷害差 8%",
+    "en": "behind {weapon:狼之绯} by 15% in {op:洛茜}'s own damage and 8% in team damage",
+    "ja": "{weapon:狼之绯}より{op:洛茜}自身のダメージで15%、チーム全体で8%劣る",
+    "ko": "{weapon:狼之绯}보다 {op:洛茜} 자신의 피해가 15%, 파티 전체 피해가 8% 뒤진다"
+   },
+   "cond": {
+    "zh-tw": "滿潛能的{weapon:光荣记忆}；{op:洛茜}、{op:祀}、{op:诀}、{op:洁尔佩塔}照一般腐蝕雙噴軸、不改軸；要吃滿{weapon:光荣记忆}得調整軸",
+    "en": "{weapon:光荣记忆} at max potential; {op:洛茜}, {op:祀}, {op:诀}, {op:洁尔佩塔} on the usual Corrosion double-spray rotation, unchanged; getting {weapon:光荣记忆}'s full buff needs an adjusted rotation",
+    "ja": "{weapon:光荣记忆}は潜在最大。{op:洛茜}・{op:祀}・{op:诀}・{op:洁尔佩塔}で通常の腐食「双噴」ローテーションを変えずに使った場合。{weapon:光荣记忆}の効果を最大まで受けるにはローテーションの調整が要る",
+    "ko": "{weapon:光荣记忆}은 최대 잠재. {op:洛茜}, {op:祀}, {op:诀}, {op:洁尔佩塔}로 일반 부식 '쌍분사' 순서를 바꾸지 않고 쓴 경우. {weapon:光荣记忆}의 버프를 다 받으려면 순서를 조정해야 한다"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "teams",
+   "reply": 327274659200,
+   "text": {
+    "zh-tw": "{op:小刻}只要能上法術附著，就能湊合和{op:洛茜}同隊。",
+    "en": "{op:小刻} can make do alongside {op:洛茜} as long as she applies Arts Infliction.",
+    "ja": "{op:小刻}もアーツ付着を付けられれば、{op:洛茜}と一緒に間に合わせで使える。",
+    "ko": "{op:小刻}도 아츠 부착을 걸 수 있다면 {op:洛茜}와 그럭저럭 함께 쓸 수 있다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "team",
+   "reply": 327238741824,
+   "key": "@reply-327238741824",
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "明河"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "沒有{op:诀}時也可以這樣組",
+    "en": "also works without {op:诀}",
+    "ja": "{op:诀}がいなくてもこの編成でよい",
+    "ko": "{op:诀}가 없을 때도 이렇게 짤 수 있다"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "team",
+   "reply": 327239069664,
+   "key": "@reply-327239069664",
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "明河"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "梨诺"
+    ]
+   ],
+   "note": {
+    "zh-tw": "有{op:明河}、{op:诀}但沒有{op:洁尔佩塔}和{op:祀}時，補上{op:梨诺}",
+    "en": "with {op:明河} and {op:诀} but neither {op:洁尔佩塔} nor {op:祀}, add {op:梨诺}",
+    "ja": "{op:明河}と{op:诀}はいるが{op:洁尔佩塔}も{op:祀}もいない場合、{op:梨诺}を入れる",
+    "ko": "{op:明河}와 {op:诀}는 있지만 {op:洁尔佩塔}와 {op:祀}가 없을 때 {op:梨诺}를 넣는다"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "tip",
+   "topic": "team:@reply-327239069664",
+   "reply": 327243474608,
+   "text": {
+    "zh-tw": "{op:梨诺}帶充能裝，爆發時開{op:梨诺}的終結技就行。",
+    "en": "Give {op:梨诺} energy-gain gear and just fire her ultimate during the burst.",
+    "ja": "{op:梨诺}にはチャージ装備を付け、バースト時に{op:梨诺}の必殺技を撃てばよい。",
+    "ko": "{op:梨诺}에게 충전 장비를 끼우고, 폭딜 때 {op:梨诺}의 궁극기를 쓰면 된다."
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "team",
+   "reply": 327246630256,
+   "key": "@reply-327246630256",
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "佩丽卡"
+    ]
+   ],
+   "note": {
+    "zh-tw": "剛入坑、只練了{op:管理员}、{op:陈千语}、{op:佩丽卡}時，這三位就行",
+    "en": "for a new player who has only built {op:管理员}, {op:陈千语} and {op:佩丽卡}, those three are fine",
+    "ja": "始めたばかりで{op:管理员}・{op:陈千语}・{op:佩丽卡}しか育てていない場合、その3人でよい",
+    "ko": "막 시작해 {op:管理员}, {op:陈千语}, {op:佩丽卡}만 키웠다면 그 셋이면 된다"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "build",
+   "reply": 327238852336,
+   "team": "洛明诀洁",
+   "operator": "明河",
+   "gear": [
+    "脉冲式"
+   ],
+   "note": {
+    "zh-tw": "三件{gear:脉冲式}加一件主能力配件",
+    "en": "three {gear:脉冲式} pieces plus one main-attribute kit",
+    "ja": "{gear:脉冲式}3つとメイン能力の部品1つ",
+    "ko": "{gear:脉冲式} 세 부위와 주요 능력치 부품 하나"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "build",
+   "reply": 327238852336,
+   "team": "洛明诀洁",
+   "operator": "诀",
+   "gear": [
+    "动火用",
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "上腐蝕時帶{gear:动火用}；不上腐蝕就用{gear:长息}，全選充能",
+    "en": "{gear:动火用} when {op:诀} applies Corrosion; otherwise {gear:长息} with all energy gain",
+    "ja": "腐食を付けるなら{gear:动火用}、付けないなら{gear:长息}でチャージ全振り",
+    "ko": "부식을 걸 때는 {gear:动火用}, 걸지 않으면 {gear:长息}에 전부 충전"
+   }
+  },
+  {
+   "source": "tanggui-rossi",
+   "kind": "build",
+   "reply": 327238852336,
+   "team": "洛明诀洁",
+   "operator": "洁尔佩塔",
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "一般用{gear:长息}，全選充能，盡量選屬性對的",
+    "en": "usually {gear:长息} with all energy gain, picking pieces with the right attributes where possible",
+    "ja": "通常は{gear:长息}でチャージ全振り、できるだけ能力値の合うものを選ぶ",
+    "ko": "보통 {gear:长息}에 전부 충전, 되도록 능력치가 맞는 것을 고른다"
+   }
   }
  ]
 }

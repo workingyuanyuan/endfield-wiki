@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Arknights: Endfield player guides: advice on 33 operators and 3 topics from 59 guides on Bilibili and NGA."
+description: "Arknights: Endfield player guides: advice on 33 operators and 3 topics from 62 guides on Bilibili and NGA."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, CN server; 59 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组, 再见261, 安格的A卡, 高蒯滇, 爱画画的暮雨, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, bluemushoom, 流曳, Butterfly_Core (Bilibili and NGA, published 2026-01-20 to 2026-12-13; read 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17)"
-lastVerified: 2026-12-17
+appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, CN server; 62 guides by 让你爱上学习, 叫我棉被, 终末协约攻略组, 再见261, 安格的A卡, 高蒯滇, 爱画画的暮雨, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 唐傀, bluemushoom, 流曳, Butterfly_Core (Bilibili and NGA, published 2026-01-20 to 2026-12-16; read 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-07-16)"
@@ -50,6 +50,10 @@ sources:
     url: https://www.bilibili.com/video/BV1w5yzzGEYN/
   - title: "【终末地】小刻真不弱！小刻原理解析+实战攻略，看完轻松上手 (Bilibili, 大毛猴猴, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1CSyzz7ED5/
+  - title: "【明日方舟·终末地】小刻·角色攻略·武器/装备/配装/配队 一图流 (Bilibili, 猫冬MT, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV1tpy6zREoj/
+  - title: "【小刻】飞升轮椅境！最简单好玩的提弗自然队 从轮椅到进阶 排轴与实战教学 (Bilibili, 唐傀, 2026-11-27)"
+    url: https://www.bilibili.com/video/BV1oC1WzFEmV/
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1jL1TzLEyt/
   - title: "【终末地】开服回坑必看！莱万汀 原理攻略，火队全配队详解 (Bilibili, 大毛猴猴, 2026-10-21)"
@@ -80,6 +84,8 @@ sources:
     url: https://www.bilibili.com/video/BV1uiyAzHE1Z/
   - title: "【终末地】洛茜复刻，附着转换，极致爆发的红色大运，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-12-13)"
     url: https://www.bilibili.com/video/BV1egC1zLEXd/
+  - title: "【洛茜复刻攻略】尚能饭否？最能体现终末地配队自由度的红色大运！ (Bilibili, 唐傀, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1pVmUzyEcb/
   - title: "祀：冰火第四人，锦上添花还是画龙点睛？干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-10-15)"
     url: https://www.bilibili.com/video/BV1rCpS6iESY/
   - title: "祀：冰火第四人，錦上添花還是畫龍點睛？幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-10-16)"
@@ -214,6 +220,8 @@ sources:
 | YZ-月咒 | [【小刻】全方位首发攻略／ 角色定位/技能解析/配队推荐/装备养成/潜能提升/抽取建议](https://www.bilibili.com/video/BV15hyzzhECY/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 梦轩dada | [【终末地】小刻首发攻略！法术队回点辅 提弗洛斯售后！技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地](https://www.bilibili.com/video/BV1w5yzzGEYN/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 大毛猴猴 | [【终末地】小刻真不弱！小刻原理解析+实战攻略，看完轻松上手](https://www.bilibili.com/video/BV1CSyzz7ED5/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
+| 猫冬MT | [【明日方舟·终末地】小刻·角色攻略·武器/装备/配装/配队 一图流](https://www.bilibili.com/video/BV1tpy6zREoj/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
+| 唐傀 | [【小刻】飞升轮椅境！最简单好玩的提弗自然队 从轮椅到进阶 排轴与实战教学](https://www.bilibili.com/video/BV1oC1WzFEmV/) | 2026-11-27 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解](https://www.bilibili.com/video/BV1jL1TzLEyt/) | 2026-11-28 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 大毛猴猴 | [【终末地】开服回坑必看！莱万汀 原理攻略，火队全配队详解](https://www.bilibili.com/video/BV19eni67Eov/) | 2026-10-21 | CN server | Version 1.6 | [Laevatain](/operators/laevatain/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-10-15 | CN server | Version 1.6 | [Last Rite](/operators/last-rite/) |
@@ -227,6 +235,7 @@ sources:
 | 爱画画的暮雨 | [【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？](https://www.bilibili.com/video/BV1BJyDzqEmz/) | 2026-11-23 | CN server | Version 1.7 | [Rossi](/operators/rossi/) |
 | 让你爱上学习 | [洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学](https://www.bilibili.com/video/BV1uiyAzHE1Z/) | 2026-12-12 | CN server | Version 1.7 | [Rossi](/operators/rossi/) |
 | 爱画画的暮雨 | [【终末地】洛茜复刻，附着转换，极致爆发的红色大运，是否值得抽取？](https://www.bilibili.com/video/BV1egC1zLEXd/) | 2026-12-13 | CN server | Version 1.7 | [Rossi](/operators/rossi/) |
+| 唐傀 | [【洛茜复刻攻略】尚能饭否？最能体现终末地配队自由度的红色大运！](https://www.bilibili.com/video/BV1pVmUzyEcb/) | 2026-12-16 | CN server | Version 1.7 | [Rossi](/operators/rossi/) |
 | 让你爱上学习 | [祀：冰火第四人，锦上添花还是画龙点睛？干员实战攻略，武器装备潜能配队全面测评](https://www.bilibili.com/video/BV1rCpS6iESY/) ([YouTube](https://www.youtube.com/watch?v=FiamLbX05_s)) | 2026-10-15 | CN server | Version 1.6 | [Si](/operators/si/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】祀首日攻略 冰队火队两开花 队伍解析+养成推荐](https://www.bilibili.com/video/BV1ZRJk6PEq8/) ([YouTube](https://www.youtube.com/watch?v=tAKsr2XmygM)) | 2026-10-15 | CN server | Version 1.6 | [Si](/operators/si/) |
 | 让你爱上学习 | [汤汤复刻：先攻冰法，多队通用！复刻干员新装备配队与进阶教学](https://www.bilibili.com/video/BV14Jsd6PEop/) | 2026-10-29 | CN server | Version 1.6 | [Tangtang](/operators/tangtang/) |

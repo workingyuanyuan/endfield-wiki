@@ -6,10 +6,12 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "Version 1.7, CN server; 3 guides by 爱画画的暮雨, 让你爱上学习 (Bilibili, published 2026-11-23 to 2026-12-13; read 2026-12-09, 2026-12-14, 2026-12-15)"
-lastVerified: 2026-12-15
+appliesTo: "Version 1.7, CN server; 4 guides by 唐傀, 爱画画的暮雨, 让你爱上学习 (Bilibili, published 2026-11-23 to 2026-12-16; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18)"
+lastVerified: 2026-12-18
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【洛茜复刻攻略】尚能饭否？最能体现终末地配队自由度的红色大运！ (Bilibili, 唐傀, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1pVmUzyEcb/
   - title: "【终末地】洛茜复刻，附着转换，极致爆发的红色大运，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-12-13)"
     url: https://www.bilibili.com/video/BV1egC1zLEXd/
   - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-12-12)"
@@ -19,6 +21,11 @@ sources:
 ---
 
 ## Pulls and potentials
+
+| Advice ([唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/)) |
+| --- |
+| For her weapon, get Lupine Scarlet if you can. |
+| If you play Rossi, Si, Arcane, Gilberta, getting Lupine Scarlet is still recommended even with a max-potential Glorious Memory. |
 
 | Advice ([爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/)) |
 | --- |
@@ -41,11 +48,26 @@ sources:
 
 ## Level and skills
 
+|  | [唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/) |
+| --- | --- |
+| Tip | Take Rossi's battle skill, combo skill and ultimate to Mastery 3. |
+
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
 | Tip | Rossi's skill order: ultimate > combo skill > battle skill > basic attack; with plenty of resources max them all, otherwise take the ultimate and the combo skill to Mastery 3 first. |
 
 ## Weapons and gear
+
+| Item | Gain ([唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/)) | Conditions |
+| --- | --- | --- |
+| Glorious Memory | behind Lupine Scarlet by 15% in Rossi's own damage and 8% in team damage | Glorious Memory at max potential; Rossi, Si, Arcane, Gilberta on the usual Corrosion double-spray rotation, unchanged; getting Glorious Memory's full buff needs an adjusted rotation |
+
+|  | 唐傀 |
+| --- | --- |
+| Reason | Glorious Memory is strong, but its full three-stat buff needs Rossi to apply 3 Vulnerability stacks; as rotations have developed, many have her combo skill skip the Infliction and so apply no Vulnerability, and she casts only one battle skill to extend the claw mark, so the buff is hard to fill; in some rotations Glorious Memory does a little worse, and Lupine Scarlet works better. |
+| Tip | Rossi's gear is still three MI Security pieces (MI Security Armor T1, MI Security Gloves T1, MI Security Scope T1), with either the Type 50 Yinglung radar or the main-attribute kit LYNX Slab as the fourth. |
+| Tip | At 01, Rossi does about 2% better with the radar than with the main-attribute kit, but as her weapon's potential rises the kit overtakes it, and fully built the kit is stronger; if you are not chasing scores, just use LYNX Slab. |
+| Tip | For a shortened rotation of two combo skills and one enhanced skill, the fourth piece can be the energy-gain standalone Rift Trekker Silver Blade, though damage drops a good deal. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
@@ -63,6 +85,77 @@ sources:
 | Tip | Rossi does not really depend on Lupine Scarlet, and the pass weapon Glorious Memory is not weak; but Lupine Scarlet is simply too strong and very versatile, so every Rossi player without it should pull it, and it is also recommended for players with plenty of arsenal quota. |
 
 ## Teams and rotations
+
+|  | [唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/) |
+| --- | --- |
+| Reason | Over the same 60-second burst rotation, Argent Flow, Arcane, Gilberta and Liino have an expected total of 7.87 million damage for a net 685 SP; Rossi, Si, Arcane and Gilberta expect 6 million (6.22 million if the last hit crits) for a net 630 SP. |
+| Reason | On damage alone, the Argent Flow single main DPS team is simpler to play and deals more in total, and stacking more Crit can raise its ceiling further. |
+| Reason | The gap between the two teams is about resources: Argent Flow spends more Infliction to stack Sunderization and Electrification, while Rossi needs no Infliction stacks, and her second combo sequence neither consumes Infliction nor affects energy gain, so she bursts well at almost no cost. |
+| Reason | Three or four extra Infliction stacks give Argent Flow more Sunderization and Electrification but are only a bonus for Rossi; better-suited teammates later on could make Rossi stronger still. |
+| Reason | Argent Flow reaches the theoretical total only against a single stationary target; against groups, multiple waves or enemies that change phases Argent Flow cannot cope, so Argent Flow is not necessarily stronger in real fights. |
+| Reason | Against Triaggelos with the whole team at 01: a Argent Flow single main DPS has to rebuild Sunderization and an ultimate each phase and finds the phase-2 small enemies hard to clear, taking 2 min 50 s; Rossi readily builds one ultimate per phase, and Rossi, Si, Arcane and Gilberta take about 2 min 20 s. |
+| Reason | Start-up speed and flexibility are Rossi's greatest strengths. |
+| Reason | Rossi shows the game's team-building freedom best: nearly every version brings new teams for her, and any teammate that produces Arts Infliction or Vulnerability is worth trying; numbers and fit differ, but playing her for fun is no problem at all. |
+| Tip | How Rossi runs: one Vulnerability stack plus one Infliction stack on the enemy triggers her combo skill and charges energy, and when the enemy is Staggered she bursts with her ultimate; her battle skill applies Vulnerability itself, so she only needs one teammate who produces Arts Infliction. |
+| Tip | The other two slots can go to operators who support Rossi: the all-round supporters Gilberta and Perlica, Si for Heat amplification, and Camille for combos in bulk. |
+| Tip | Cheap Vulnerability users can also help the loop, such as the Crush dealers Mi Fu or Endministrator, who consume Vulnerability for small bursts. |
+| Tip | Kay can make do alongside Rossi as long as she applies Arts Infliction. |
+
+### Rossi, Si, Arcane, Gilberta
+
+|  | 唐傀 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Si](/operators/si/) + [Arcane](/operators/arcane/) + [Gilberta](/operators/gilberta/) |
+| Note | Rossi's strongest team |
+| Tip | Learning just this team's double-spray burst technique raises your Rossi team's damage a lot. |
+
+### Rossi, Argent Flow, Arcane, Gilberta
+
+|  | 唐傀 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Argent Flow](/operators/argent-flow/) + [Arcane](/operators/arcane/) + [Gilberta](/operators/gilberta/) |
+| Note | second only to Rossi, Si, Arcane, Gilberta |
+| Rotation | Rossi: Battle skill (applies Vulnerability, readying Argent Flow's combo skill); Argent Flow: Combo skill (applies Electric Infliction, readying Arcane's combo skill); Arcane: Combo skill; Rossi: Combo skill; Argent Flow: Battle skill (forced Electrification, readying Gilberta's combo skill); Rossi: Combo skill; Gilberta: Combo skill; Rossi: Battle skill (when SP allows, to apply the claw mark). run this short loop twice |
+| Rotation | Burst phase: Arcane: Battle skill (lays down one Nature Infliction stack first); Arcane: Ultimate; Gilberta: Ultimate; Argent Flow: Ultimate; Rossi: Ultimate. normally just chain the four ultimates, landing the damage within the Stagger as far as possible |
+| Reason | The free Infliction from Argent Flow's combo skill helps Rossi a lot, and Argent Flow deals huge damage too. |
+| Tip | The second loop again opens with Rossi; normally the Vulnerability has not dropped, so she can trigger her enhanced battle skill to extend the claw mark; if it has dropped, just add one more battle skill later. |
+| Tip | Once the whole team's ultimates are charged, you no longer need the extra Rossi battle skill. |
+| Tip | Against Triaggelos or other multi-phase fights, you can fire only Argent Flow's ultimate and keep Rossi's for later: Sunderization does not carry over, so spend it now and stack new ones afterwards. |
+
+| Operator | Weapon (唐傀) | Gear set | Note |
+| --- | --- | --- | --- |
+| Argent Flow | — | Pulser Labs | three Pulser Labs pieces plus one main-attribute kit |
+| Arcane | — | Hot Work or Eternal Xiranite | Hot Work when Arcane applies Corrosion; otherwise Eternal Xiranite with all energy gain |
+| Gilberta | — | Eternal Xiranite | usually Eternal Xiranite with all energy gain, picking pieces with the right attributes where possible |
+
+### Rossi, Si, Camille, Gilberta (no Arcane)
+
+|  | 唐傀 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Si](/operators/si/) + [Camille](/operators/camille/) + [Gilberta](/operators/gilberta/) |
+| Note | when you lack Arcane |
+
+### Rossi, Si, Argent Flow, Gilberta
+
+|  | 唐傀 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Si](/operators/si/) + [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) |
+| Note | also works without Arcane |
+
+### Rossi, Argent Flow, Arcane, Liino
+
+|  | 唐傀 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Argent Flow](/operators/argent-flow/) + [Arcane](/operators/arcane/) + [Liino](/operators/liino/) |
+| Note | with Argent Flow and Arcane but neither Gilberta nor Si, add Liino |
+| Tip | Give Liino energy-gain gear and just fire her ultimate during the burst. |
+
+### Rossi, Endministrator, Chen Qianyu, Perlica
+
+|  | 唐傀 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Perlica](/operators/perlica/) |
+| Note | for a new player who has only built Endministrator, Chen Qianyu and Perlica, those three are fine |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
