@@ -1,154 +1,94 @@
 ---
 title: "Typhoeus guide"
-description: "Bilibili guide creators' advice on Typhoeus: potentials, weapons and gear, teams and rotations."
+description: "Bilibili guide creators' advice on Typhoeus: weapons and gear, teams and rotations."
 aliases:
   - "提弗洛斯攻略"
   - "ティフォロス攻略"
   - "티프로스 공략"
-appliesTo: "Version 1.5, CN server; 1 guide by 让你爱上学习 (Bilibili, published 2026-09-02; read 2026-11-29)"
-lastVerified: 2026-11-29
+appliesTo: "Version 1.7, CN server; 2 guides by YZ-月咒 (Bilibili, published 2026-11-26 to 2026-11-28; read 2026-12-16)"
+lastVerified: 2026-12-16
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
-  - title: "提弗洛斯：自然突击大C，但本质高手？干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-09-02)"
-    url: https://www.bilibili.com/video/BV1FVtE6sEnq/
-  - title: "提弗洛斯：自然突擊大C，但本質高手？幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-09-02)"
-    url: https://www.youtube.com/watch?v=MxrFdnKez1w
+  - title: "【无诀自然队】提弗洛斯x小刻x佩丽卡x梨诺| 懒人公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1xo1KztEmF/
+  - title: "【新自然队】提弗洛斯x小刻x诀x梨诺| 懒人公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1zFySzaEFF/
 ---
-
-## Pulls and potentials
-
-| Advice ([让你爱上学习](https://www.bilibili.com/video/BV1FVtE6sEnq/)) |
-| --- |
-| About 90% of Typhoeus's damage is Nature Burst; her numbers on paper are high, but how much of that she shows in combat depends heavily on the player's skill, and her strength varies widely between players' setups. |
-| Typhoeus's potentials mainly affect damage and hardly change the rotation: Potentials 1 and 5 are both decent gains, and Potential 3 makes the rotation run more smoothly. |
-| With Arcane you can consider pulling Typhoeus; without her, think carefully: Typhoeus is fairly hard going without Arcane. |
-| Typhoeus is a skill-heavy operator: her numbers on paper are frightening, and with both sides given full support her Nature Burst can rival Zhuang Fangyi, but she has more fine control than many Strikers, and in real content her damage is about T1 level. |
-| Typhoeus does not suit players with a shallow grasp of the game who only want an easy fixed rotation: she demands improvisation, her ideal rotation breaks easily, and you must learn to manage resources from the status bar; deeper players can give her a try. |
-| If your grasp of the game is average and you have neither Arcane nor Liino, so that only a makeshift team is possible, Typhoeus cannot show her full strength and is not the best choice, unless you badly need a main damage dealer or are collecting every operator; if you already have Arcane or Liino, you can pull one Typhoeus as an investment in the future. |
-| If you have Arcane at max potential and want Typhoeus but cannot choose between Array Arcana: WILL and Array Arcana: INT, choose INT: with Arcane at max potential, not using her INT form is a bit of a waste. |
-| If you already have Typhoeus but no suitable teammates, no need to worry: her need for outside resources is not picky, and with any operator who applies Nature Infliction she can usually get by. |
-| The comparison in which a fully supported Typhoeus rivals Zhuang Fangyi assumes both have their full support. |
-
-| Item | Gain (让你爱上学习) | Conditions |
-| --- | --- | --- |
-| Potential 1 (Samifjod Fletching) | ATK +18% while Hovering, Aerial Basic Attack damage ×1.2, and the Protective Barrier back 3 s sooner: the largest gain, mostly from the ATK, about +10% overall, comparable to Zhuang Fangyi's Potential 1, not a waste to pull; marked damage gain, large | — |
-| Potential 2 (Huntress's Stride) | Agility +20 and Arts Intensity +16; marked stat gain, small | — |
-| Potential 3 (Thorny Trap) | Rampant Thorns cooldown −2 s, from 19 s to 17 s, and the effect of the Nature Burst damage taken by enemies in the Barrage Array +6%: it affects the loop, a decent gain; marked combo gain, cycle gain | 19 s is the Rampant Thorns cooldown at Mastery 3 |
-| Potential 4 (No Escape) | Call of Ice Mountain Ultimate Energy cost −15%; marked cycle gain | — |
-| Potential 5 (Fatal Shot) | Call of Ice Mountain grants one more Hunting Arrow, three instead of two, ultimate damage ×1.2, and the Nature Burst from Power Shots gets a separate ×1.1 multiplier: the other large gain besides Potential 1; marked skill gain, large | — |
-
-## Level and skills
-
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1FVtE6sEnq/) |
-| --- | --- |
-| Tip | At least Promotion IV, level 80: as a new Nature main damage dealer she needs Mastery in several skills. |
-| Tip | Raise Piercing Arrows of the Woods first, then Rampant Thorns, and Call of Ice Mountain and Wildlands Huntress last. |
-| Tip | Piercing Arrows of the Woods to Mastery 3: her ultimate is like a bigger battle skill, but only the battle skill's level raises the multipliers of Aerial Basic Attacks and Nature Burst. |
-| Tip | Rampant Thorns to Mastery 3, or at least Mastery 1, the best value: its cooldown is 21 s at level 9, 20 s at Mastery 1 and 19 s at Mastery 3, and the Nature Burst damage bonus against enemies in its Barrage Array up to 8% without Mastery, 9% at Mastery 1 and 10% at Mastery 3; she uses it frequently in her resource loop, and when Arcane supplies more Infliction than needed, this cooldown is the main limit on the loop's speed. |
-| Tip | No Mastery for Call of Ice Mountain and Wildlands Huntress, level 9 is about enough: both only gain plain multiplier with almost nothing for Nature Burst, so Mastery gives little. |
 
 ## Weapons and gear
 
-| Item | Gain ([让你爱上学习](https://www.bilibili.com/video/BV1FVtE6sEnq/)) | Conditions |
-| --- | --- | --- |
-| Umbra of Frigid Eventide | potential 0: 100%; max potential: about 132% | personal DPS, relative: Typhoeus with Umbra of Frigid Eventide at potential 0 counted as 100%; her signature weapon, with a slightly larger potential gain than usual |
-| Suffering's End | potential 0: about 77%; max potential: about 83% | against the personal DPS of Typhoeus with Umbra of Frigid Eventide at potential 0 as 100%; a pass weapon |
-| Detonation Unit | max potential: about 72%; not recommended | against the personal DPS of Typhoeus with Umbra of Frigid Eventide at potential 0 as 100%; a permanent weapon |
-
-|  | 让你爱上学习 |
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1xo1KztEmF/) |
 | --- | --- |
-| Tip | Version 1.5 offers three 6-star weapons: the signature Umbra of Frigid Eventide, the pass weapon Suffering's End and the permanent Detonation Unit; Essences for all three can be farmed at Energy Alluvium: The Hub by selecting Agility, Main Attribute and Detonate together. |
-| Reason | The rotation is essentially the same with all three weapons, and Detonation Unit does not change her role; they differ in numbers: the signature weapon adds ATK and more Arts Intensity, the pass weapon more Arts DMG; its Arts Intensity may be diluted by the large amount from gear, but the signature weapon's big ATK makes it clearly stronger overall, a normal level for a signature weapon. |
-| Tip | Only Deep Rampart is recommended: armor, gloves and both kits from Deep Rampart. |
-| Reason | Deep Rampart gives nothing but Arts Intensity: Typhoeus deals her damage through Nature Burst, which gets no skill DMG bonuses but does get Arts Intensity, 1% more Arts Burst damage per point, so stack it as high as you can; the 3-piece effect stacks from the start of a fight, practically made for her. |
-| Tip | Whether to take one Ultimate charge piece is personal, and it is seen as unnecessary: it costs 40 to 50 Arts Intensity, about 15% of her damage; her ultimate is essentially a bigger battle skill, so charge only saves SP; and her rotation breaks so easily that chasing a charge threshold is pointless. |
-| Tip | To steady the loop with one charge piece, swap one Deep Rampart kit for the new Eternal Xiranite kit. |
-| Tip | With her signature weapon, one Deep Rampart kit can be swapped for a main-attribute plate kit: it performs about the same, and somewhat better at high investment. |
-| Reason | On armor that boosts basic attacks: Typhoeus's damage comes from Nature Burst, and the aerial attacks of her battle skill have a low multiplier even with her talent. |
+| Tip | Typhoeus has two gear sets: three Deep Rampart pieces plus Rift Trekker HVY Gauntlets, which the creator recommends more for low-potential players at 0+1, since she has few damage-bonus multipliers of her own and the gauntlet's gives her a clear lift; or three Deep Rampart pieces plus LYNX Slab, which gains more once her signature weapon's potential is high enough to supply that multiplier. |
+| Reason | The creator sees no difference between Hot Work Gloves and Æthertech Gloves for Perlica's gauntlet; the point is to stack Arts Intensity to strengthen Electrification. |
+| Reason | The creator points out that Liino's Eternal Xiranite and Kay's Frontiers both give Typhoeus a damage-bonus multiplier, a very sizeable gain. |
+| Tip | With Gilberta in place of Liino, the creator suggests the Eternal Xiranite charge set with Detonation Unit or her signature weapon; or Swordmancer (a charge armor and other charge pieces), again with Detonation Unit or the signature weapon. |
+
+| Item | Gain ([YZ-月咒](https://www.bilibili.com/video/BV1zFySzaEFF/)) | Conditions |
+| --- | --- | --- |
+| Umbra of Frigid Eventide | at max potential, team strength is about 125%–130% of that with the signature weapon at potential 0 | relative: Umbra of Frigid Eventide at potential 0 counted as 100%; Typhoeus's signature weapon |
+| Suffering's End | team strength is about 75%–80% of that with the signature weapon at potential 0, and about 85%–90% at max potential | same baseline; the pass weapon |
+| Detonation Unit | team strength is about 70%–75% of that with the signature weapon at potential 0, at potential 0 and at max potential alike | same baseline |
+
+|  | YZ-月咒 |
+| --- | --- |
+| Tip | Typhoeus's gear is unchanged: four Deep Rampart pieces, or three plus LYNX Slab; as the Striker main DPS, raise her skills and gear as far as you can. |
+| Tip | In the video description the creator adds that with the signature weapon at potential 3 or below, Typhoeus gains a little from three Deep Rampart pieces plus the gauntlet the creator calls 涉渊重护手. |
+| Tip | Typhoeus's gauntlet can be swapped for a non-set one with Agility and Nature DMG. |
 
 ## Teams and rotations
 
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1FVtE6sEnq/) |
+### Nature team without Jue
+
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1xo1KztEmF/) |
 | --- | --- |
-| Reason | Every Typhoeus team does just two things: once her Hunting Arrows are full she takes to the air and shoots; while Signs and arrows are not full, the others keep applying Nature Infliction and setting off Nature Bursts to build Signs. |
-| Reason | There are two team logics, one or two Infliction slots: with one, only Arcane or Fluorite applies Nature Infliction; with two, two operators do, chosen from Fluorite, Antal, Gilberta and Purrchena, which in effect swaps a buffer of the one-slot team for a second applier, mainly because Fluorite's Infliction lands with a delay, at the cost of buffs; with Arcane, two slots are hardly considered. |
-| Reason | For two Infliction slots, Fluorite plus Gilberta is preferred: Gilberta's buffs are top-tier and she applies Infliction too; without her, Fluorite plus Purrchena is more common; Antal is very awkward and not recommended. |
-| Reason | A one-slot team is 2+2: Typhoeus plus a strong Infliction applier, best Arcane in Array Arcana: WILL, then Array Arcana: INT, and Fluorite last; plus two supports from Gilberta, Ardelia, Liino, Perlica, Xaihi and Akekuri, with Xaihi and Akekuri as budget second choices when nothing else is available. |
-| Reason | Unless it is a warm-start instant kill, Gilberta and Liino do not go together: both combo skills are vital to the loop and cannot be skipped, and both need an Arts Reaction to trigger, so they are paired with Perlica or Ardelia, who cause Arts Reactions easily: Perlica with Gilberta or Ardelia with Liino are best; without Liino, Ardelia with Xaihi, or even Xaihi with Akekuri, a very budget lineup. |
-| Reason | Choosing between Array Arcana: WILL and INT: the more Nature Infliction the team makes, the steadier her loop; their ceilings are close, WILL slightly higher and more comfortable (more Infliction, Typhoeus's combo skill without gaps), but INT has the higher floor: when resources run short, WILL applies Infliction with three skills and is stronger at it overall, yet on her own she sets off Nature Bursts barely more efficiently than INT, while INT's battle skill deals real damage. |
-| Reason | Typhoeus's damage is fairly even, spread over short cycles set by her combo cooldown, so as a support Liino may suit her better. |
-| Reason | Typhoeus needs a lot from outside: as a Striker she cannot produce Infliction or Arts Reactions at all and relies on teammates for Nature Infliction, Arcane suiting her best; each of Arcane, Liino and Gilberta you own raises her teams a lot, though one of Liino and Gilberta is enough; Arcane improves how she plays the most. |
-| Reason | Perlica fits so many teams because a heavy attack can trigger her combo skill, her combo skill applies Electrification and her battle skill also applies an infliction: very handy and versatile. |
-| Tip | A team of Typhoeus with Rossi feels like an early forced dream team, but its hot start should be strong; worth exploring. |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Perlica](/operators/perlica/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) |
+| Note | without Liino, the fourth slot can take Gilberta; in the demo all four are level 90 and the clear takes 1 min 49 s |
+| Rotation | first charge round: 9 arrows: Liino: Battle skill (enters her stance); Final Strike (triggers Perlica's and Liino's combo skills, which apply Electrification Susceptibility); Perlica: Combo skill; Liino: Combo skill; Typhoeus: Battle skill → Basic attack (take off and fire 4 arrows; the airborne arrows trigger Kay's first combo skill); Kay: Combo skill; Typhoeus: Combo skill (at the 4th arrow; resets the airborne basic attack count); Typhoeus: Basic attack (5 more arrows, triggering Kay's second combo skill); Kay: Combo skill |
+| Rotation | second charge round: 5 arrows: Kay: Battle skill (applies Nature Infliction and triggers her first combo skill); Kay: Combo skill; Basic attack → Final Strike (keep up basic attacks into Final Strikes; once Perlica's combo skill is ready, hold it); Kay: Battle skill (the second; triggers her second combo skill); Basic attack (with Typhoeus's Sign points full, a basic attack triggers her combo skill); Kay: Combo skill (pressed together with Perlica's and Typhoeus's, which also triggers Liino's: four combo skills at once); Perlica: Combo skill; Typhoeus: Combo skill; Liino: Combo skill; Typhoeus: Battle skill → Basic attack (take off and fire 5 arrows, triggering Kay's combo skill); Kay: Combo skill. Kay's combo cooldown is the grey bar on her small portrait at the lower left |
+| Rotation | third round, the burst: two sets of 5 arrows: Kay: Battle skill (start once her combo skill is off cooldown); Kay: Combo skill; Basic attack → Final Strike (hold Perlica's combo skill); Kay: Battle skill; Kay: Combo skill (together with Perlica's, Typhoeus's and Liino's combo skills); Liino: Ultimate (for her amplification); Perlica: Ultimate (triggers her weapon Stanza of Memorials); Kay: Ultimate (restores SP and applies Infliction); Typhoeus: Battle skill → Basic attack (take off and fire 5 arrows; the last one triggers Perlica's combo skill); Perlica: Combo skill; Basic attack (a basic attack after landing triggers Typhoeus's combo skill again); Typhoeus: Combo skill (turns Sign points into enhanced arrows); Typhoeus: Battle skill → Basic attack (take off again and fire 5 arrows). opens like the second charge round; the three ultimates can go in whatever order you are used to |
+| Tip | The routine again has a charge round, a second charge round and a burst round, but here Typhoeus fires 9 arrows, then 5, then two sets of 5 in the burst. |
+| Tip | In the burst round, fire 10 arrows within the 15 s of amplification from Liino's ultimate. |
+| Reason | The creator points out that this team can trigger Liino's combo skill with Perlica's, so unlike the team with Arcane it need not chain three of Kay's combo skills and then use Combustion to trigger Liino. |
+| Tip | In this team only Kay applies Nature Infliction, so the second charge round uses her battle skill twice for two stacks and to trigger her own combo skill twice; wait for her combo cooldown before each battle skill. |
+| Tip | After the three ultimates, if the boss is Staggered, land the Finisher first and only then have Typhoeus take off. |
+| Tip | If the boss still stands after the burst round, go back to the second, 5-arrow charge round and repeat, remembering to recast Liino's battle skill along the way; when the boss is nearly dead, finish it with Typhoeus's ultimate. |
+| Reason | In the pinned comment the creator adds that with Liino at potential 1, her SP refund leaves Perlica and Kay short of charge in the burst round; the fix is to use Typhoeus's later battle skill early, giving the team 6 energy, then chain the three ultimates. |
+| Reason | Asked whether this or the earlier team with Arcane does more damage, the creator answers that the team with Arcane is somewhat stronger. |
+| Tip | Asked whether Gilberta can replace Perlica, the creator says yes, but Gilberta's battle skill then has to be worked into the loop. |
 
-### Typhoeus–Arcane–Ardelia–Liino
-
-|  | 让你爱上学习 |
-| --- | --- |
-| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Ardelia](/operators/ardelia/) + [Liino](/operators/liino/) |
-| Note | Arcane in Array Arcana: WILL; the support pairs Ardelia plus Liino and Perlica plus Gilberta are interchangeable |
-| Rotation | the four-to-nine opening, used for almost every opening; with Array Arcana: WILL there is a craftier but slightly harder option: Typhoeus: Battle skill (cast at once, ignoring everything else); Typhoeus: four Aerial Basic Attacks: the starting four Hunting Arrows set off four Nature Bursts and Signs go from 4 to 8; hold the fifth; Typhoeus: Combo skill (8 Signs become four Hunting Arrows, and her Aerial Basic Attacks reset); Typhoeus: five Aerial Basic Attacks: four arrows plus the free Power Shot of the last hit set off five Nature Bursts for 5 Signs. for only 100 SP and the starting four Hunting Arrows, she gets nine Aerial Basic Attacks |
-| Rotation | the full opening: Liino: Battle skill; Typhoeus: Battle skill; Typhoeus: four Aerial Basic Attacks, four Nature Bursts, Signs from 4 to 8; Typhoeus: Combo skill (all 8 Signs become four Hunting Arrows); Arcane: Battle skill (quickly, during Typhoeus's combo animation; one Nature Infliction stack, triggering Arcane's combo skill); Arcane: Combo skill (at once; the second Nature stack sets off a Nature Burst and Typhoeus gains 1 Sign); Typhoeus: the second round of Aerial Basic Attacks: the first two consume Nature Infliction, so those Nature Bursts deal 1.3× their damage to the targets whose Infliction was consumed, and give extra Signs and extra Ultimate Energy; by the end Signs are back at 8; Ardelia: Combo skill (triggered when, of the two enemies the last aerial Final Strike hits, either one has neither Infliction nor Vulnerability; applies Corrosion); Liino: Combo skill (triggered again by the Corrosion). afterwards keep casting Arcane's battle and combo skills to put Nature Infliction on more and more enemies, with Ardelia's battle skill in between to turn Corrosion into Susceptibility; when Typhoeus's combo skill is ready, turn Signs into arrows and cast her battle skill to reap |
-| Tip | In the ultimate phase, cast Liino's and Arcane's ultimates just as Typhoeus reaches four Hunting Arrows, and hers after she has fired them; this is an ideal rotation, and real fights often stray from it. |
-
-| Operator | Weapon (让你爱上学习) | Gear set | Note |
+| Operator | Weapon (YZ-月咒) | Gear set | Note |
 | --- | --- | --- | --- |
-| Typhoeus | Umbra of Frigid Eventide or Suffering's End | Deep Rampart |  |
-| Arcane | Type 42: Solemn Phalanx | Eternal Xiranite | as in the previous version, with her signature weapon |
-| Ardelia | Dreams of the Starry Beach | Eternal Xiranite or LYNX | the rotation leaves Arcane no room for Corrosion, so no Arts Intensity is needed; Eternal Xiranite or LYNX, either is fine |
-| Liino | Bedazzling Night Debut | LYNX | the maximum-Will build recommended in the previous version |
+| Typhoeus | Umbra of Frigid Eventide or Suffering's End | Deep Rampart or LYNX | Deep Rampart Armor, Rift Trekker HVY Gauntlets (or Deep Rampart Gauntlets) and two Deep Rampart Comms, one swappable for LYNX Slab; on screen the signature weapon at max potential gives about 125%–130% of the team strength with it at potential 0, the pass weapon about 75%–80% at potential 0 and 85%–90% at max; skill priority: battle skill > combo skill > ultimate = basic attack; artifice: Arts Intensity = Agility > Will |
+| Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA (or Frontiers Analyzer) and Rift Trekker Silver Blade, cutting her combo cooldown to the minimum, combo skill to Mastery 3 first (6 s cooldown); the signature or the pass weapon, Beacon of Duty if you have neither, while JET cannot meet her charge needs; the charge minimum on screen (affected by Liino at potential 1; her own 100% plus gear): 201.82%/206.33% at potential 0, 171.54%/175.38% at potential 4 |
+| Perlica | Stanza of Memorials | Qingbo | Qingbo Light Armor, Hot Work Gloves (or Æthertech Gloves) and two Qingbo Cask; her skills need not be raised; artifice: Arts Intensity first; charge minimum (affected by Liino at potential 1; her own 100% plus gear): 115.40%/118.17% at potential 0, 100.00%/100.44% at potential 2 |
+| Liino | Bedazzling Night Debut or Golden Age | Eternal Xiranite or LYNX | in this team, three Eternal Xiranite pieces plus LYNX Slab: Eternal Xiranite Light Armor, Eternal Xiranite Hands, LYNX Slab and Eternal Xiranite Bracing Slab T1; at max potential the signature weapon gives about 110% of the team strength with it at potential 0, Golden Age about 84% at potential 0 and 85% at max; skill priority: battle skill = ultimate > combo skill > basic attack, battle skill and ultimate to Mastery 3, where the ATK bonus and the amplification peak; artifice: Ultimate Gain Efficiency = Will = main attribute > Agility; charge minimum: 161.09% at potential 0, 163.77% at potential 1, 136.92% at potential 4 |
 
-### Typhoeus–Arcane–Perlica–Gilberta
+### new Nature team
 
-|  | 让你爱上学习 |
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1zFySzaEFF/) |
 | --- | --- |
-| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) |
-| Note | Arcane in Array Arcana: INT; pairing INT with Perlica and Gilberta is mainly for Gilberta's ultimate, for a stronger burst |
-| Rotation | the regular loop: Typhoeus: Battle skill (the four-to-nine opening); Typhoeus: four Aerial Basic Attacks; Typhoeus: Combo skill (all Signs into Hunting Arrows); Typhoeus: five Aerial Basic Attacks; the last Final Strike triggers Perlica's combo skill; Perlica: Combo skill (Electrification); Gilberta: Combo skill (Signs should now be 5, three Nature Bursts short); Arcane: Battle skill (or first pull enemies together with Gilberta's battle skill; one Nature stack, triggering Arcane's combo skill); Arcane: Combo skill (Imprisonment); Arcane: Battle skill (ends Imprisonment early for extra damage, adds the second Nature stack and sets off a Nature Burst); Arcane: Battle skill → Combo skill → Battle skill (repeat battle skill, combo skill, battle skill for the third and fourth Nature stacks; split the four battle skills (Arcane's or Gilberta's) into two rounds and wait for two bars of SP each time); Typhoeus: Combo skill (Signs into Hunting Arrows); Typhoeus: Battle skill (spends her Hunting Arrows and the enemies' Nature Infliction, and Signs are back at 8). full Signs: combo skill; full Hunting Arrows: battle skill; the rest of the time keep casting Arcane's battle skill for Nature Infliction |
-| Rotation | burst phase: Arcane: Ultimate (once Typhoeus's arrows are full and the ultimates of Arcane and Gilberta are charged, regardless of Typhoeus's own charge; applies Corrosion and triggers Gilberta's combo skill); Gilberta: Combo skill; Arcane: Battle skill (fitted in, when there is a chance, during two heavy attacks; triggers Arcane's combo skill); Arcane: Combo skill; Arcane: Battle skill (sets off the combo skill's extra damage); Gilberta: Ultimate (after the two heavy attacks, once Arcane's ultimate has turned into Gloompurge Arcana); Arcane: Ultimate (Gloompurge Arcana); Typhoeus: Battle skill (fires her arrows); Typhoeus: 4 aerial basic attacks; Typhoeus: Combo skill. the damage is considerable; compared with the Array Arcana: WILL team, the INT team adds Arcane's ultimate to the burst |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Perlica](/operators/perlica/) or [Ardelia](/operators/ardelia/) or [Purrchena](/operators/purrchena/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) |
+| Note | Arcane in the Will form; without Arcane, take Perlica, Ardelia or Purrchena, and without Liino, Gilberta; in the demo all four are level 90 and the clear takes 1 min 25 s |
+| Rotation | first charge round: 9 arrows in the air: Liino: Battle skill (enters her stance); Kay: Battle skill (triggers Kay's first combo skill and Arcane's combo skill); Kay: Combo skill; Arcane: Combo skill; Arcane: Battle skill (once Kay's combo skill is off cooldown; triggers her second combo skill); Kay: Combo skill; Typhoeus: Battle skill → Basic attack (after the Final Strike, take off and fire 4 arrows); Typhoeus: Combo skill (resets the airborne basic attack count and triggers Kay's third combo skill); Kay: Combo skill; Typhoeus: Basic attack (5 more arrows in the air). Kay's combo cooldown is the grey bar beside her portrait at the lower left |
+| Rotation | second charge round: 5 arrows: Kay: Battle skill (triggers three operators' combo skills, Kay's first among them); Kay: Combo skill; Arcane: Combo skill; Liino: Combo skill; Arcane: Battle skill (once Kay's combo skill is off cooldown; triggers her second combo skill); Kay: Combo skill; Typhoeus: Combo skill (once SP is sufficient; turns Sign points into enhanced arrows); Typhoeus: Battle skill → Basic attack (take off and fire 5 arrows); Kay: Combo skill (the third) |
+| Rotation | third round, the burst: 14 arrows: Kay: Battle skill (triggers all four operators' combo skills); Typhoeus: Combo skill; Kay: Combo skill; Arcane: Combo skill; Liino: Combo skill; Typhoeus: Battle skill (take off, then three ultimates in a row); Kay: Ultimate (restores SP); Arcane: Ultimate (applies Susceptibility and Nature Infliction); Liino: Ultimate (for her amplification); Typhoeus: Basic attack (5 arrows in the air); Kay: Combo skill (press it as soon as it lights up); Typhoeus: Ultimate → Basic attack (after the 5 arrows, her ultimate, then 4 arrows in the air); Arcane: Battle skill (cast while the 4th arrow is fired; triggers Typhoeus's, Kay's and Arcane's combo skills); Typhoeus: Combo skill (resets the airborne basic attack count); Kay: Combo skill; Arcane: Combo skill; Typhoeus: Basic attack (5 more arrows). start once Typhoeus's combo skill lights up |
+| Reason | In the creator's view this team beats older Typhoeus teams overall: on one target or many, and in forgiveness and feel. |
+| Reason | The creator warns it takes more input than the old team: Liino's combo skill fires off the Combustion from Kay's battle skill, so Kay must use her combo skill three times per charge round. |
+| Tip | The routine has three parts, a charge round, a second charge round and a burst round, in which Typhoeus fires 9, 5 and 14 arrows; all three open with Kay's battle skill. |
+| Tip | In each charge round, Kay's three combo skills are triggered once each by Kay, Arcane and Typhoeus. |
+| Tip | When the first charge round ends, the icon before Kay's portrait turns black, meaning all three weapons are thrown; her battle skill then recalls them, applying Combustion to trigger Liino's combo skill. |
+| Tip | Do not rush the burst round: wait for Typhoeus's combo skill to come off cooldown so the damage lands in full, and meanwhile use Final Strikes to recover SP. |
+| Tip | If the boss still stands after the burst round, use Arcane's second-stage ultimate, then switch Liino's battle skill off and on again to close the loop; after that, go back to the second charge round and repeat. |
+| Tip | The creator says the steps are already boiled down to a set routine; if the burst round will not stick, improvise, as there is damage to spare. |
+| Reason | In the video description the creator explains why Typhoeus's ultimate can fall a sliver short: if Kay goes for damage with JET and Hot Work, her ultimate falls out of step and Typhoeus gets one Nature Infliction fewer; so Kay wears Frontiers and a weapon that meets her charge needs. |
+| Tip | A potential-1 Liino's SP refund leaves her ultimate a sliver short; there are two fixes: switch her battle skill on and off once during a charge round, or wear one more charge piece. |
+| Tip | Asked why a Liino not at potential 1 still falls a little short in the third round, the creator answers that her ultimate fills only after Typhoeus has taken off. |
+| Tip | When Typhoeus's ultimate falls a little short in the burst round, the creator points to Kay not having used her ultimate, leaving one Nature Infliction fewer to charge Typhoeus. |
 
-| Operator | Weapon (让你爱上学习) | Gear set | Note |
+| Operator | Weapon (YZ-月咒) | Gear set | Note |
 | --- | --- | --- | --- |
-| Typhoeus | Umbra of Frigid Eventide or Suffering's End | Deep Rampart |  |
-| Arcane | Type 42: Solemn Phalanx | Tide Surge | in Typhoeus's rotation she can hardly apply Corrosion and sets off more Nature Bursts, so she switches to the new Tide Surge, with one Hot Work kit; still her signature weapon; in this team clearly stronger than the Hot Work set |
-| Perlica | Stanza of Memorials | Qingbo | mainly for Perlica's combo skill to apply Electrification and trigger Gilberta's combo skill; Qingbo's shorter combo cooldown and Arts Intensity both help |
-| Gilberta | Delivery Guaranteed | Eternal Xiranite |  |
-
-### budget Typhoeus–Fluorite–Ardelia–Xaihi
-
-|  | 让你爱上学习 |
-| --- | --- |
-| Members | [Typhoeus](/operators/typhoeus/) + [Fluorite](/operators/fluorite/) + [Ardelia](/operators/ardelia/) + [Xaihi](/operators/xaihi/) |
-| Note | a straight downgrade of the Typhoeus–Arcane–Ardelia–Liino team: Arcane is the better Fluorite and Liino the better Xaihi; played much like the Array Arcana: INT team, but clearly weaker |
-| Rotation | Typhoeus: Battle skill (four-to-nine); Typhoeus: four Aerial Basic Attacks; Typhoeus: Combo skill; Typhoeus: five Aerial Basic Attacks; the last Final Strike triggers Ardelia's combo skill; Ardelia: Combo skill (Signs are at 5 and three more Nature Bursts are needed, that is four Nature stacks from zero); Fluorite: Battle skill (wait for the bomb to explode for one Nature stack); Fluorite: Battle skill (only one bomb can exist at a time, so wait for the first to explode; second stack); Fluorite: Combo skill (third stack); Fluorite: Battle skill (fourth stack; Signs reach 8); Typhoeus: Combo skill; Typhoeus: Battle skill (keeps shooting). ultimates have no strict timing: Fluorite's can go when the enemy has two Nature stacks, and Xaihi's together with Typhoeus's battle skill |
-| Reason | Fluorite's Infliction is only just enough: all three of her skills apply it, but her battle skill's lands late over a small area and her combo cooldown is 40 s; as the applier she cannot go for Corrosion, and when resources run short she deals no damage either. If you can pull Arcane, either form of Arcane is the best answer. |
-| Tip | Building four Nature stacks with Fluorite alone costs much SP and time for little damage; in a hurry, cast Typhoeus's battle skill at two stacks: Signs are at 6 because a Nature Burst has already gone off, the first two Aerial Basic Attacks turn those stacks into 2 Signs, and if her combo skill is ready she casts it in the air and fires all four arrows; but those Power Shots miss part of their buffs, since without consuming Nature Infliction they lose a separate 30% multiplier, which is a real loss. |
-
-| Operator | Weapon (让你爱上学习) | Gear set | Note |
-| --- | --- | --- | --- |
-| Typhoeus | Umbra of Frigid Eventide or Suffering's End | Deep Rampart |  |
-| Fluorite | OBJ Velocitous | Frontiers | as the applier she needs no damage gear, only shorter combo cooldown and Ultimate charge; the SP part of Frontiers's 3-piece effect does nothing for Fluorite and is there only for −15% combo cooldown, with Main and Secondary Attributes swapped, awkward but the best available; the weapon is mainly for Ultimate charge |
-| Ardelia | Dreams of the Starry Beach | LYNX | much as before; this rotation gives her little chance to use her battle skill on Corrosion |
-| Xaihi | Stanza of Memorials | — | her only job in this rotation is her ultimate; stack Ultimate charge on her gear and use Stanza of Memorials for more buffing |
-
-### Typhoeus, Fluorite, Ardelia, Liino
-
-|  | 让你爱上学习 |
-| --- | --- |
-| Members | [Typhoeus](/operators/typhoeus/) + [Fluorite](/operators/fluorite/) + [Ardelia](/operators/ardelia/) + [Liino](/operators/liino/) |
-| Note | this team is playable |
-
-## Playing tips
-
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1FVtE6sEnq/) |
-| --- | --- |
-| Tip | Hovering dodges most attacks, but some large bosses still hit her, and the barrier of Huntress's Focus only works against the first hit; against long combos it can hardly keep her from being knocked down, so Purrchena may be needed for stronger interrupt resistance, or the skill timing adjusted. |
-| Tip | The camera of Aerial Basic Attacks is sluggish, poor against mobile enemies and especially ones that move vertically: the fifth Aerial Basic Attack is a fixed-camera Final Strike that misses if no enemy is at the center of the screen; this is a key reason the theoretical rotation cannot be reproduced. |
-| Tip | Once her battle skill puts her Hovering, hold basic attack without stopping, even if the field is empty and the next wave is coming: about two seconds without an attack and she lands and the skill ends, which mostly wastes it. |
-| Tip | What limits her Sign and arrow loop is not slow Sign gain but the long combo cooldown; cast Typhoeus's combo skill the moment it is ready, since a resource skill gains more the earlier it is used. |
-| Tip | Her combo skill resets the Aerial Basic Attacks, saving the 100 SP of another battle skill; but only before the fifth hit, the Final Strike, goes out, or she lands first and then casts the combo skill. |
-| Tip | Missing the combo window is fine: with full Signs, any damage the controlled operator deals triggers Typhoeus's combo skill again at once, as does setting off a Nature Burst; still, just cast it as soon as it is ready. |
-| Reason | All of Typhoeus's skill multipliers are very low and nearly all her damage comes from the Nature Bursts of Power Shots; her ultimate matters mainly for two free Hunting Arrows and taking to the air without SP. |
-| Tip | Her ideal fight is three or four elite enemies at once: they neither die too fast and lose their Nature stacks nor have many skills that hit an operator in the air; most fights are a single boss or one elite plus small fry, and when resources run short you must force Nature Infliction stacks to set off Nature Bursts. |
-| Tip | Spending a Typhoeus battle skill without Hunting Arrows to eat Nature Infliction for Signs is a big loss and not recommended, unless there are more stacks than can be used. |
-| Reason | Why open with four-into-nine: opening with only 5 shots, landing and then using the combo skill takes one more battle skill to get airborne than four-into-nine. |
+| Typhoeus | Umbra of Frigid Eventide or Suffering's End or Detonation Unit | Deep Rampart or LYNX | Deep Rampart Armor, Deep Rampart Gauntlets and two Deep Rampart Comms, one kit swappable for LYNX Slab; skill priority: battle skill > combo skill > ultimate = basic attack; artifice: Arts Intensity = Agility > Will |
+| Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA (or Frontiers Analyzer) and Rift Trekker Silver Blade, cutting her combo cooldown to the minimum; at max potential the signature weapon gives about 105%–110% of the team strength with it at potential 0, the pass weapon about 90%–95% at potential 0 and max alike, Beacon of Duty if you have neither, and JET cannot meet her charge needs, though its stat effect can trigger; skill priority: combo skill = ultimate > battle skill > basic attack, combo skill to Mastery 3 first (6 s cooldown); artifice: Ultimate Gain Efficiency > Strength = Agility; the screen's label reads "charge minimum, affected by Liino at potential 1": "potential 0" 170.50%/173.71%, "potential 4" 144.93%/147.65% (own base 100% charge plus gear) |
+| Arcane | Type 42: Solemn Phalanx or Detonation Unit or Junction Point | Eternal Xiranite | Will form; Eternal Xiranite Light Armor, AIC Fieldwork Wraps, Eternal Xiranite Auxiliary Arm and Eternal Xiranite Bracing Slab, easily over 640 Will; with Eternal Xiranite Wraps instead, Will tops out at 616 but charge is higher, even overflowing, allowing frequent ultimates against groups or in free play; artifice: 640 Will is enough; weapon: the signature weapon or Detonation Unit (charge overflows; an option without the signature weapon); on screen the signature weapon at max potential is about 115% of potential 0, and Junction Point about 85% of the signature weapon at potential 0, 90% at max; skill priority: combo skill (Mastery 3) > ultimate / battle skill / basic attack; the screen's label reads "charge minimum, affected by Liino at potential 1": "potential 0" 120.52%/122.93%, "potential 4" 102.44%/104.49% |
+| Liino | Bedazzling Night Debut or Golden Age | LYNX | since Arcane wears Eternal Xiranite, Liino takes LYNX Cuirass T1, LYNX Gauntlets T1 and LYNX Slab plus Eternal Xiranite Bracing Slab T1; gear meets Ultimate Gain Efficiency first, then Will and the main attribute (artifice: Ultimate Gain Efficiency = Will = main attribute > Agility); at max potential the signature weapon gives about 110% of the team strength with it at potential 0, Golden Age about 84% at potential 0 and 85% at max; skill priority: battle skill = ultimate > combo skill > basic attack, battle skill and ultimate to Mastery 3, where the battle skill's ATK bonus and the ultimate's amplification peak; charge minimum: 172.09% at potential 0, 175.15% at potential 1, 146.28% at potential 4 |
