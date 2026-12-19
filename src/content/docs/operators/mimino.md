@@ -56,7 +56,7 @@ sources:
 
 ## How to obtain
 
-Workers' Guards: Roll Call runs from 2026-12-16 12:00 to the end of Version 1.7. After unlocking the Event Center, players can log in and play different modes during the event to claim Mimino and the 5-star weapon Star of Tomorrow (Handcannon), both at max potential.
+The rewards for Workers' Guards: Roll Call (2026-12-16 12:00 to the end of Version 1.7) are Mimino and the 5-star weapon Star of Tomorrow (Handcannon), both at max potential. Earning them requires unlocking the Event Center, then logging in and playing different modes during the event.
 
 ## Recommended weapons
 

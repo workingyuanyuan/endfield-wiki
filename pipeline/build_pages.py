@@ -337,10 +337,11 @@ def obtain(op, st, lang):
         start, end = st['opens']['at'], point(st['closes'], lang)
         v = st['version']
         if st.get('maxPotential'):
-            return [{EN: f"{ev} runs from {start} to the {end[0].lower() + end[1:]}. After unlocking the Event Center, players can log in and play different modes during the event to claim {n} and the 5-star weapon {extra}, both at max potential.",
+            until = end.replace('End of ', 'the end of ', 1) if end.startswith('End of ') else end
+            return [{EN: f"The rewards for {ev} ({start} to {until}) are {n} and the 5-star weapon {extra}, both at max potential. Earning them requires unlocking the Event Center, then logging in and playing different modes during the event.",
                      ZH: f'「{ev}」的活動時間為 {start} 至 {end}。解鎖活動中心後，在活動期間登入並參與各類玩法，可領取{n}與 5 星武器{extra}，兩者皆為滿潛能。',
-                     JA: f'「{ev}」の開催期間は{start}から{end}まで。イベント参加解放後、期間中にログインして各種コンテンツをプレイすると、{n}と星5武器{extra}をどちらも潜在MAXで入手できる。',
-                     KO: f'「{ev}」 기간은 {start}부터 {end}까지다. 이벤트 센터를 잠금 해제한 뒤 기간 중에 접속해 각종 콘텐츠를 플레이하면 {josa(n, AND)} 5성 무기 {josa(extra, OBJ)} 모두 잠재 능력 최대치로 받을 수 있다.'}[lang]]
+                     JA: f'「{ev}」（{start}から{end}まで）の報酬は、{n}と星5武器{extra}で、どちらも潜在MAX。獲得条件は、イベント参加解放後、期間中にログインして各種コンテンツをプレイすること。',
+                     KO: f'「{ev}」({start}부터 {end}까지)의 보상은 {josa(n, AND)} 5성 무기 {extra}이며, 둘 다 잠재 능력이 최대치다. 획득 조건은 이벤트 센터를 잠금 해제한 뒤 기간 중에 접속해 각종 콘텐츠를 플레이하는 것이다.'}[lang]]
         return [{EN: f'{n} was given by {ev}, a giveaway event of Version {v} that ran from {start} to the {end}. Logging in and playing the game modes during the event gave {n}, {extra}.',
                  ZH: f'{n}由 {v} 版的饋贈活動「{ev}」贈送，活動時間為 {start} 至 {end}。活動期間登入並參與各類玩法，可領取{n}、{extra}。',
                  JA: f'{n}はバージョン{v}の配布イベント「{ev}」でもらえた。開催期間は{start}から{end}までだった。期間中にログインして各モードを遊ぶと、{n}、{extra}が手に入った。',
