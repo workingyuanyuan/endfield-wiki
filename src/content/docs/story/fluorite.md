@@ -3,15 +3,15 @@ title: "Fluorite's file"
 description: "Fluorite's 6 operator files, 80 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "螢石的檔案"
   - "萤石的档案"
   - "フローライトのプロファイル"
   - "플루라이트의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,19 +24,19 @@ sources:
 > DOB: June 21 \
 > RACE: Phidia \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive (infected), based on medical examination reports. 
+> Oripathy positive (infected), based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
 > COMBAT SKILL: Excellent \
 > TACTICAL ACUMEN: Standard \
-> ORIGINIUM ARTS ASSIMILATION: Normal 
+> ORIGINIUM ARTS ASSIMILATION: Normal
 >
 > We would like to remind Miss Fluorite to regard our regular physical examinations as an official requirement and attend a session. If she finds yet another excuse for her absence, we shall escalate this situation to Miss Akekuri.
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Fluorite once encouraged local civilians to violently resist a criminal organization and helped an Endfield field operations team escape certain threats. Operator Akekuri thus endorsed Fluorite's employment with Endfield Industries. She is now a member of Operations Team Z7. No new criminal records have been filed against the Operator since then. 
+> Operator Fluorite once encouraged local civilians to violently resist a criminal organization and helped an Endfield field operations team escape certain threats. Operator Akekuri thus endorsed Fluorite's employment with Endfield Industries. She is now a member of Operations Team Z7. No new criminal records have been filed against the Operator since then.
 >
 > Pay particular attention to Fluorite in social settings. Her "personal grudges" are usually not as significant as we make them, but conversations with her may take unexpected turns. Fortunately, Fluorite is not averse to being a listener. Since we place greater importance on an operator's combat capabilities, her peculiarity is not particularly difficult to handle. \
 > However, she seized the initiative and answered every question on the list before I formally delivered it to her. In fact, she even started laughing before I could complete my engaging answers. This situation was not predicted by my algorithms. Hence, this interview has been added to the archives of unique case studies for further analysis. \
@@ -61,9 +61,9 @@ sources:
 > BOUNTY: 300,000 T-Creds \
 > UPDATE: 450,000 T-Creds \
 > UPDATE: 800,000 T-Creds (Payer's request: Another 200,000 T-Creds if captured alive!) \
-> UPDATE: 1,200,000 T-Creds 
+> UPDATE: 1,200,000 T-Creds
 >
-> (Handwritten scribbles) That "certain" spokesperson is Powell. He deserved it. 
+> (Handwritten scribbles) That "certain" spokesperson is Powell. He deserved it.
 >
 > SOW Notes: After much persuasion from our side, Operator Fluorite voluntarily submitted this bounty poster. As of now, we can verify that no copies furnished with her handwriting can be found. The Human Resources Division has already conferred with Operator Fluorite regarding the public attack on the spokesperson. Please direct your inquiries to the said division if you need to peruse the relevant records. \
 > Spokesperson Powell did not suffer serious physical injuries, but his public image took a significant blow. This was due not only to his exaggerated and undignified reactions to the intense pain, but also due to the fact that he revealed a malicious demeanor (upon finding Fluorite), which sharply contrasted with the public persona he had built throughout the days. Our investigations further revealed that Spokesperson Powell's early political activities were primarily centered around several free cities near the frontiers. Records indicate frequent interactions with leaders of various minor criminal organizations. One such example is "Weird Neck" Logan, who once dominated the town of Oriron Screw and is a potential suspect in illicit crop trading and the use of forced labor in hazardous environments. Logan has, on multiple occasions, granted Powell monetary benefits in exchange for protection. \

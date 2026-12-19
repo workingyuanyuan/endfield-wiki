@@ -10,8 +10,8 @@ aliases:
   - 戦闘システム
   - 전투 메커니즘
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "NGA forum guide 终末地数据机制导论 (player tests, Version 1.0)"
     url: https://bbs.nga.cn/read.php?tid=46094556
   - title: "warfarin.wiki, combat terms in game data 1.7"
@@ -38,6 +38,8 @@ sources:
     url: https://warfarin.wiki/en/tutorials/wiki_tut_bat_team
   - title: "warfarin.wiki, operators (element, skill costs and cooldowns in game data 1.7)"
     url: https://warfarin.wiki/en/operators
+  - title: "warfarin.wiki, Mimino (element and skill costs, game data 1.7)"
+    url: https://warfarin.wiki/en/operators/mimino
   - title: "Endfield Talos Wiki, Operator (team size)"
     url: https://endfield.wiki.gg/wiki/Operator
   - title: Meeting You in the World o'Shrooms Version Update Notes
@@ -112,14 +114,14 @@ Physical Statuses, Arts Reactions and Arts Bursts that operators trigger use the
 
 | Damage type | Kind | Operators with this element (game data 1.7) |
 | --- | --- | --- |
-| Physical | Physical | 9 |
+| Physical | Physical | 10 |
 | Heat | Arts | 5 |
 | Electric | Arts | 7 |
 | Cryo | Arts | 8 |
 | Nature | Arts | 6 |
 | Æther | Æther | 0 |
 
-Each of the 35 operators in game data 1.7 has Physical or one of the four Arts elements as its element; none has Æther.
+Each of the 36 operators in game data 1.7 has Physical or one of the four Arts elements as its element; none has Æther.
 
 ## Arts Inflictions, Arts Bursts and Arts Reactions
 
@@ -168,7 +170,7 @@ Crush and Breach have a Status Level, as Arts Reactions do: the number of Vulner
 | Skill | Cost | Cooldown | Notes |
 | --- | --- | --- | --- |
 | Basic attack | None | None | Teammates who are not controlled attack on their own |
-| Battle skill | SP | None | 100 SP for 34 of 35 operators; 25 SP for [Liino](/operators/liino/) |
+| Battle skill | SP | — | The first cast costs 100 SP for 35 of 36 operators and 25 SP for [Liino](/operators/liino/). [Mimino](/operators/mimino/) gets 50 SP back and can spend 50 SP on the second move. |
 | Combo skill | None | Yes | Cast only when the operator's own trigger is met; cooldown 3 s to 40 s at skill level 1 |
 | Ultimate | All Ultimate Energy | Short, after the cast | Needs a full gauge: 70 to 300 Ultimate Energy by operator; cooldown 10, 15, 20 or 30 s |
 
@@ -209,7 +211,7 @@ States that belong to one operator:
 
 | Element | 6-star | 5-star | 4-star |
 | --- | --- | --- | --- |
-| Physical | [Endministrator](/operators/endministrator/), [Lifeng](/operators/lifeng/), [Mi Fu](/operators/mi-fu/), [Pogranichnik](/operators/pogranichnik/), [Rossi](/operators/rossi/) | [Chen Qianyu](/operators/chen-qianyu/), [Da Pan](/operators/da-pan/), [Purrchena](/operators/purrchena/) | [Catcher](/operators/catcher/) |
+| Physical | [Endministrator](/operators/endministrator/), [Lifeng](/operators/lifeng/), [Mi Fu](/operators/mi-fu/), [Pogranichnik](/operators/pogranichnik/), [Rossi](/operators/rossi/) | [Chen Qianyu](/operators/chen-qianyu/), [Da Pan](/operators/da-pan/), [Mimino](/operators/mimino/), [Purrchena](/operators/purrchena/) | [Catcher](/operators/catcher/) |
 | Heat | [Camille](/operators/camille/), [Ember](/operators/ember/), [Laevatain](/operators/laevatain/) | [Wulfgard](/operators/wulfgard/) | [Akekuri](/operators/akekuri/) |
 | Electric | [Argent Flow](/operators/argent-flow/), [Liino](/operators/liino/), [Zhuang Fangyi](/operators/zhuang-fangyi/) | [Arclight](/operators/arclight/), [Avywenna](/operators/avywenna/), [Perlica](/operators/perlica/) | [Antal](/operators/antal/) |
 | Cryo | [Last Rite](/operators/last-rite/), [Si](/operators/si/), [Tangtang](/operators/tangtang/), [Yvonne](/operators/yvonne/) | [Alesh](/operators/alesh/), [Snowshine](/operators/snowshine/), [Xaihi](/operators/xaihi/) | [Estella](/operators/estella/) |

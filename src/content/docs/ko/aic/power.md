@@ -52,9 +52,9 @@ sources:
   - title: "「단청도」 버전 업데이트 설명"
     url: https://endfield.gryphline.com/en-us/news/9560
   - title: "연료 표 FactoryFuelItemTable(게임 데이터 1.7): 대용량 무릉 배터리"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFuelItemTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFuelItemTable.json
   - title: "제작법 표 FactoryMachineCraftTable(게임 데이터 1.7): 대용량 무릉 배터리"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryMachineCraftTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryMachineCraftTable.json
 ---
 
 ## 공장에 전력이 부족해지는 이유

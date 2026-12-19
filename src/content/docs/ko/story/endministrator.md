@@ -3,15 +3,15 @@ title: "관리자의 파일"
 description: "관리자의 오퍼레이터 파일 3개, 음성 55개."
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스. 게임 데이터 1.7의 한국어 텍스트"
 caveat: "각 언어의 텍스트는 게임의 해당 언어판이며, 문장 단위로 일치하지 않을 수 있다."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "Endministrator's file"
   - "管理員的檔案"
   - "管理员的档案"
   - "管理人のプロファイル"
 sources:
-  - title: "rmxlinux/EndfieldData 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## 오퍼레이터 파일

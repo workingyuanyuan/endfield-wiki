@@ -1,0 +1,571 @@
+{
+ "slug": "mimino",
+ "gameId": "chr_0039_mimino",
+ "gameDataVersion": "1.7",
+ "gameDataPage": "https://warfarin.wiki/en/operators/mimino",
+ "officialKey": "mimino",
+ "lastVerified": "2026-12-19",
+ "portrait": "https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/mimino.ccea0d7a.png",
+ "name": {
+  "en": "Mimino",
+  "zh-TW": "米米諾",
+  "zh-CN": "米米诺"
+ },
+ "rarity": 5,
+ "class": {
+  "en": "Supporter",
+  "zh-TW": "輔助",
+  "zh-CN": "辅助"
+ },
+ "element": {
+  "en": "Physical",
+  "zh-TW": "物理",
+  "zh-CN": "物理"
+ },
+ "weapon": {
+  "en": "Handcannon",
+  "zh-TW": "手銃",
+  "zh-CN": "手铳"
+ },
+ "mainAttr": {
+  "en": "Strength",
+  "zh-TW": "力量",
+  "zh-CN": "力量"
+ },
+ "subAttr": {
+  "en": "Will",
+  "zh-TW": "意志",
+  "zh-CN": "意志"
+ },
+ "faction": {
+  "en": "United Workers' Syndicates of Talos II",
+  "zh-TW": "聯盟工團",
+  "zh-CN": "联盟工团"
+ },
+ "race": {
+  "en": "Feline",
+  "zh-TW": "菲林",
+  "zh-CN": "菲林"
+ },
+ "voice": {
+  "en": {
+   "chi": "Chen Zhang",
+   "eng": "Elizaveta Sheikh",
+   "jap": "Hishikawa Hana",
+   "kor": "Yeryeong Kim"
+  },
+  "zh-TW": {
+   "chi": "陳章",
+   "eng": "Elizaveta Sheikh",
+   "jap": "菱川花菜",
+   "kor": "金藝玲"
+  },
+  "zh-CN": {
+   "chi": "陈章",
+   "eng": "Elizaveta Sheikh",
+   "jap": "菱川花菜",
+   "kor": "金艺玲"
+  }
+ },
+ "skills": [
+  {
+   "kind": "basic",
+   "name": {
+    "en": "CQB Tactics",
+    "zh-TW": "近身距離戰術",
+    "zh-CN": "近身距离战术"
+   },
+   "cost": 0,
+   "cooldown": [
+    0,
+    0
+   ],
+   "levels": 12,
+   "values": [
+    {
+     "name": {
+      "en": "BATK SEQ 1 Multiplier",
+      "zh-TW": "普攻第一段倍率"
+     },
+     "first": "13%",
+     "last": "30%"
+    },
+    {
+     "name": {
+      "en": "BATK SEQ 2 Multiplier",
+      "zh-TW": "普攻第二段倍率"
+     },
+     "first": "20%",
+     "last": "44%"
+    },
+    {
+     "name": {
+      "en": "BATK SEQ 3 Multiplier",
+      "zh-TW": "普攻第三段倍率"
+     },
+     "first": "23%",
+     "last": "51%"
+    },
+    {
+     "name": {
+      "en": "BATK SEQ 4 Multiplier",
+      "zh-TW": "普攻第四段倍率"
+     },
+     "first": "42%",
+     "last": "96%"
+    },
+    {
+     "name": {
+      "en": "BATK SEQ 5 Multiplier",
+      "zh-TW": "普攻第五段倍率"
+     },
+     "first": "47%",
+     "last": "106%"
+    },
+    {
+     "name": {
+      "en": "Finisher ATK Multiplier",
+      "zh-TW": "處決攻擊倍率"
+     },
+     "first": "400%",
+     "last": "900%"
+    },
+    {
+     "name": {
+      "en": "Dive ATK Multiplier",
+      "zh-TW": "下墜攻擊倍率"
+     },
+     "first": "80%",
+     "last": "180%"
+    }
+   ]
+  },
+  {
+   "kind": "battle",
+   "name": {
+    "en": "Counter-Assault Tactic",
+    "zh-TW": "抗敵突擊戰術",
+    "zh-CN": "抗敌突击战术"
+   },
+   "cost": 100,
+   "initialCostOnly": true,
+   "cooldown": [
+    1,
+    1
+   ],
+   "levels": 12,
+   "values": [
+    {
+     "name": {
+      "en": "Portable Defender DMG Multiplier",
+      "zh-TW": "便攜式守備單元傷害倍率"
+     },
+     "first": "44%",
+     "last": "100%"
+    },
+    {
+     "name": {
+      "en": "Portable Defender Stagger",
+      "zh-TW": "便攜式守備單元失衡值"
+     },
+     "first": "10",
+     "last": "10"
+    },
+    {
+     "name": {
+      "en": "Base Protection",
+      "zh-TW": "基礎庇護效果"
+     },
+     "first": "5%",
+     "last": "8%"
+    },
+    {
+     "name": {
+      "en": "Base Physical Amp",
+      "zh-TW": "基礎物理增幅效果"
+     },
+     "first": "5%",
+     "last": "7%"
+    },
+    {
+     "name": {
+      "en": "Enhanced Portable Defender DMG Multiplier",
+      "zh-TW": "強化便攜式守備單元傷害倍率"
+     },
+     "first": "89%",
+     "last": "200%"
+    },
+    {
+     "name": {
+      "en": "Enhanced Portable Defender Protection",
+      "zh-TW": "強化便攜式守備單元庇護效果"
+     },
+     "first": "12%",
+     "last": "24%"
+    },
+    {
+     "name": {
+      "en": "Enhanced Portable Defender Physical Amp",
+      "zh-TW": "強化便攜式守備單元物理增幅效果"
+     },
+     "first": "7.5%",
+     "last": "10%"
+    },
+    {
+     "name": {
+      "en": "TEMP DEF-Zone Duration (s)",
+      "zh-TW": "臨時守備區持續時間（秒）"
+     },
+     "first": "3",
+     "last": "3"
+    },
+    {
+     "name": {
+      "en": "Armed DEF-Zone Duration (s)",
+      "zh-TW": "武裝守備區持續時間（秒）"
+     },
+     "first": "10",
+     "last": "10"
+    }
+   ]
+  },
+  {
+   "kind": "combo",
+   "name": {
+    "en": "Concentrating Fusillade",
+    "zh-TW": "逐次集中射擊",
+    "zh-CN": "逐次集中射击"
+   },
+   "cost": 0,
+   "cooldown": [
+    23,
+    21
+   ],
+   "levels": 12,
+   "values": [
+    {
+     "name": {
+      "en": "DMG Multiplier",
+      "zh-TW": "傷害倍率"
+     },
+     "first": "142.2%",
+     "last": "320%"
+    },
+    {
+     "name": {
+      "en": "Stagger",
+      "zh-TW": "失衡值"
+     },
+     "first": "5",
+     "last": "5"
+    },
+    {
+     "name": {
+      "en": "Ultimate Energy Gain",
+      "zh-TW": "獲得終結技能量"
+     },
+     "first": "10",
+     "last": "10"
+    }
+   ]
+  },
+  {
+   "kind": "ultimate",
+   "name": {
+    "en": "Direct LoS Firing",
+    "zh-TW": "直接瞄準射擊",
+    "zh-CN": "直接瞄准射击"
+   },
+   "cost": 130,
+   "cooldown": [
+    20,
+    20
+   ],
+   "levels": 12,
+   "values": [
+    {
+     "name": {
+      "en": "DMG Multiplier",
+      "zh-TW": "傷害倍率"
+     },
+     "first": "586.7%",
+     "last": "1320%"
+    },
+    {
+     "name": {
+      "en": "Stagger",
+      "zh-TW": "失衡值"
+     },
+     "first": "15",
+     "last": "15"
+    },
+    {
+     "name": {
+      "en": "Base Physical Susceptibility",
+      "zh-TW": "基礎物理脆弱效果"
+     },
+     "first": "7%",
+     "last": "10%"
+    },
+    {
+     "name": {
+      "en": "Duration (s)",
+      "zh-TW": "持續時間（秒）"
+     },
+     "first": "12",
+     "last": "12"
+    },
+    {
+     "name": {
+      "en": "Susceptibility Increase per Will",
+      "zh-TW": "每點意志提升的脆弱效果"
+     },
+     "first": "0.02%",
+     "last": "0.02%"
+    },
+    {
+     "name": {
+      "en": "Max Susceptibility from Will",
+      "zh-TW": "意志提升的脆弱上限"
+     },
+     "first": "12%",
+     "last": "12%"
+    }
+   ]
+  }
+ ],
+ "talents": [
+  {
+   "name": {
+    "en": "Pre-Ops Mobilization",
+    "zh-TW": "行動前動員",
+    "zh-CN": "行动前动员"
+   },
+   "promotions": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": {
+    "en": "Expertise Honing",
+    "zh-TW": "改良專精",
+    "zh-CN": "改良专精"
+   },
+   "promotions": [
+    2,
+    3
+   ]
+  }
+ ],
+ "potentials": [
+  {
+   "level": 1,
+   "name": {
+    "en": "Armament Prep",
+    "zh-TW": "武裝整備",
+    "zh-CN": "武装整备"
+   }
+  },
+  {
+   "level": 2,
+   "name": {
+    "en": "Military Training",
+    "zh-TW": "軍事訓練",
+    "zh-CN": "军事训练"
+   }
+  },
+  {
+   "level": 3,
+   "name": {
+    "en": "Parametric Correction",
+    "zh-TW": "參數校準",
+    "zh-CN": "参数校准"
+   }
+  },
+  {
+   "level": 4,
+   "name": {
+    "en": "Artillery Scheduling",
+    "zh-TW": "火力規劃",
+    "zh-CN": "火力规划"
+   }
+  },
+  {
+   "level": 5,
+   "name": {
+    "en": "Continuous Suppression",
+    "zh-TW": "持續壓制",
+    "zh-CN": "持续压制"
+   }
+  }
+ ],
+ "stats": {
+  "1": {
+   "str": 20,
+   "agi": 9,
+   "int": 9,
+   "will": 13,
+   "atk": 30,
+   "hp": 500
+  },
+  "90": {
+   "str": 171,
+   "agi": 91,
+   "int": 91,
+   "will": 112,
+   "atk": 294,
+   "hp": 5495
+  }
+ },
+ "promotions": [
+  {
+   "stage": 1,
+   "name": {
+    "en": "Promotion I",
+    "zh-TW": "精英化I",
+    "zh-CN": "精英化·一"
+   },
+   "levelCap": 40,
+   "items": [
+    {
+     "name": {
+      "en": "Protodisk",
+      "zh-TW": "協議圓盤",
+      "zh-CN": "协议圆盘"
+     },
+     "count": 8
+    },
+    {
+     "name": {
+      "en": "Pink Bolete",
+      "zh-TW": "輕紅柱狀菌",
+      "zh-CN": "轻红柱状菌"
+     },
+     "count": 3
+    },
+    {
+     "name": {
+      "en": "T-Creds",
+      "zh-TW": "折金票",
+      "zh-CN": "折金票"
+     },
+     "count": 1600
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": {
+    "en": "Promotion II",
+    "zh-TW": "精英化II",
+    "zh-CN": "精英化·二"
+   },
+   "levelCap": 60,
+   "items": [
+    {
+     "name": {
+      "en": "Protodisk",
+      "zh-TW": "協議圓盤",
+      "zh-CN": "协议圆盘"
+     },
+     "count": 25
+    },
+    {
+     "name": {
+      "en": "Red Bolete",
+      "zh-TW": "中紅柱狀菌",
+      "zh-CN": "中红柱状菌"
+     },
+     "count": 5
+    },
+    {
+     "name": {
+      "en": "T-Creds",
+      "zh-TW": "折金票",
+      "zh-CN": "折金票"
+     },
+     "count": 6500
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "name": {
+    "en": "Promotion III",
+    "zh-TW": "精英化III",
+    "zh-CN": "精英化·三"
+   },
+   "levelCap": 80,
+   "items": [
+    {
+     "name": {
+      "en": "Protoset",
+      "zh-TW": "協議圓盤組",
+      "zh-CN": "协议圆盘组"
+     },
+     "count": 24
+    },
+    {
+     "name": {
+      "en": "Ruby Bolete",
+      "zh-TW": "重紅柱狀菌",
+      "zh-CN": "重红柱状菌"
+     },
+     "count": 5
+    },
+    {
+     "name": {
+      "en": "T-Creds",
+      "zh-TW": "折金票",
+      "zh-CN": "折金票"
+     },
+     "count": 18000
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": {
+    "en": "Promotion IV",
+    "zh-TW": "精英化IV",
+    "zh-CN": "精英化·四"
+   },
+   "levelCap": 90,
+   "items": [
+    {
+     "name": {
+      "en": "Protoset",
+      "zh-TW": "協議圓盤組",
+      "zh-CN": "协议圆盘组"
+     },
+     "count": 36
+    },
+    {
+     "name": {
+      "en": "Warp Plasma-Coated Slide",
+      "zh-TW": "躍遷漿體塗片",
+      "zh-CN": "跃迁浆体涂片"
+     },
+     "count": 20
+    },
+    {
+     "name": {
+      "en": "Talos Cap",
+      "zh-TW": "塔羅斯菌",
+      "zh-CN": "塔罗斯菌"
+     },
+     "count": 8
+    },
+    {
+     "name": {
+      "en": "T-Creds",
+      "zh-TW": "折金票",
+      "zh-CN": "折金票"
+     },
+     "count": 100000
+    }
+   ]
+  }
+ ]
+}

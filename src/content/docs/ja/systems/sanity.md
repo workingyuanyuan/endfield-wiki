@@ -3,8 +3,8 @@ title: "理性と協約空間"
 description: "理性は協約空間と重度超域活性点で使うスタミナで、1日200回復し、上限は125〜360。"
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。数値はゲームデータ 1.7 による"
 caveat: "協約空間のレベル3・4・5は探索レベル3・5・6で開放される。重度超域活性点には探索レベル4が必要で、危境演習と危境再現で理性を使う唯一の方法である深潜モードには探索レベル5が必要である。"
-lastVerified: 2026-12-09
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Sanity and Protocol Spaces"
   - "理智與協議空間"
@@ -12,9 +12,9 @@ aliases:
   - "이성과 프로토콜 공간"
 sources:
   - title: "ゲーム内チュートリアル「理性」「協約空間」「重度超域活性点」、WikiTutorialPageTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "「向淵行」バージョンアップデートの説明"
     url: https://endfield.gryphline.com/en-us/news/5200
   - title: "「丹青渡」 バージョンアップデートについて"
@@ -262,6 +262,7 @@ sources:
 | 合理的決別 | 筋力UP、灼熱ダメージUP、追襲 | 中枢エリア、エネルギー高地、首礎、蔵剣谷、北部封鎖区域、スーの絵、廃ダム |
 | 探龍 | 筋力UP、必殺技効率UP、噴発 | 中枢エリア、武陵城、清波砦、雪松林、スーの絵 |
 | 弔いの詩 | 知性UP、攻撃力UP、夜幕 | 武陵城、首礎、雪松林 |
+| ライジングスター | 筋力UP、必殺技効率UP、強攻 | 中枢エリア、武陵城、首礎、雪松林、廃ダム |
 | 鋼鉄余音 | 敏捷UP、物理ダメージUP、巧技 | 源石研究パーク、鉱山エリア、清波砦、蔵剣谷、応龍関、スーの絵 |
 | 十二問 | 敏捷UP、攻撃力UP、付術 | 源石研究パーク、エネルギー高地、首礎、応龍関、スーの絵 |
 | 荒野迷走 | 知性UP、電磁ダメージUP、付術 | 源石研究パーク、首礎、実験区域、応龍関 |

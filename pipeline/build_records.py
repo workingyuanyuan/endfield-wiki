@@ -15,6 +15,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WF = os.path.join(ROOT, 'cache', 'third', 'wf', 'json')
 LANGS = {'en': 'en', 'tc': 'zh-TW', 'cn': 'zh-CN'}
 SLUGS = {'mifu': 'mi-fu'}
+# Additional provenance for cards checked against the operator list.
+CARDS = {
+    'mimino': {'lastVerified': '2026-12-19', 'portrait': 'https://web-static.hg-cdn.com/endfield/official-v4/_next/static/media/mimino.ccea0d7a.png'},
+}
 
 
 def tri(src, pick):
@@ -48,6 +52,7 @@ def main():
             'gameDataVersion': en['version'],
             'gameDataPage': f'https://warfarin.wiki/en/operators/{wf_slug}',
             'officialKey': off['key'] if off else None,
+            **CARDS.get(slug, {}),
             'name': tri(src, lambda d: d['name']),
             'rarity': en['rarity'],
             'class': tri(src, lambda d: d['class']),
@@ -73,10 +78,13 @@ def main():
                     if key not in seen:
                         seen.add(key)
                         values.append({'name': {'en': r['name'], 'zh-TW': q['name']}, 'first': r['first'], 'last': r['last']})
+            # A battle skill can be replaced by another move with its own SP cost.
+            has_other_cost = any(a['cost'][0] not in (0, main['cost'][0]) for a in s['parts'][1:])
             record['skills'].append({
                 'kind': s['kind'],
                 'name': tri(src, lambda d: d['skills'][i]['name']),
                 'cost': main['cost'][0],
+                **({'initialCostOnly': True} if s['kind'] == 'battle' and has_other_cost else {}),
                 'cooldown': main['cooldown'],
                 'levels': main['levels'],
                 'values': values,

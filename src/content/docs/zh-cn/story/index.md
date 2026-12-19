@@ -1,17 +1,17 @@
 ---
 title: "干员档案"
-description: "《明日方舟：终末地》35 名干员的档案、语音与聊天。"
+description: "《明日方舟：终末地》36 名干员的档案、语音与聊天。"
 appliesTo: "《明日方舟：终末地》；游戏资料 1.7 的文字"
 caveat: "各语言是游戏各自的版本，句子不一定逐句对应。"
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "Operator files"
   - "幹員檔案"
   - "プロファイル"
   - "오퍼레이터 파일"
 sources:
-  - title: "rmxlinux/EndfieldData 游戏资料表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData 游戏资料表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 | 干员 | 档案 | 语音 | 聊天 |
@@ -39,6 +39,7 @@ sources:
 | [黎风的档案](/zh-cn/story/lifeng/) | 6 | 83 | 4 |
 | [梨诺的档案](/zh-cn/story/liino/) | 6 | 81 | 3 |
 | [弭弗的档案](/zh-cn/story/mi-fu/) | 6 | 81 | 0 |
+| [米米诺的档案](/zh-cn/story/mimino/) | 6 | 81 | 0 |
 | [佩丽卡的档案](/zh-cn/story/perlica/) | 6 | 84 | 13 |
 | [骏卫的档案](/zh-cn/story/pogranichnik/) | 6 | 82 | 3 |
 | [噗切娜的档案](/zh-cn/story/purrchena/) | 6 | 81 | 0 |

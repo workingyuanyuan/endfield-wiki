@@ -10,8 +10,8 @@ aliases:
   - 战斗机制
   - 전투 메커니즘
 sources:
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "NGAフォーラム攻略「终末地数据机制导论」（プレイヤー検証、バージョン1.0）"
     url: https://bbs.nga.cn/read.php?tid=46094556
   - title: "warfarin.wiki、戦闘用語（ゲームデータ 1.7）"
@@ -38,6 +38,8 @@ sources:
     url: https://warfarin.wiki/en/tutorials/wiki_tut_bat_team
   - title: "warfarin.wiki、オペレーター（ゲームデータ 1.7の属性、スキル消費とクールダウン）"
     url: https://warfarin.wiki/en/operators
+  - title: "warfarin.wiki、ミミノ（属性とスキル消費、ゲームデータ 1.7）"
+    url: https://warfarin.wiki/en/operators/mimino
   - title: "Endfield Talos Wiki、Operator（チーム人数）"
     url: https://endfield.wiki.gg/wiki/Operator
   - title: "「キノコ菌グ！？君との大冒険！」 バージョンアップデートについて"
@@ -112,14 +114,14 @@ sources:
 
 | ダメージ種類 | 分類 | 該当属性のオペレーター数（ゲームデータ 1.7） |
 | --- | --- | --- |
-| 物理 | 物理 | 9 |
+| 物理 | 物理 | 10 |
 | 灼熱 | アーツ | 5 |
 | 電磁 | アーツ | 7 |
 | 寒冷 | アーツ | 8 |
 | 自然 | アーツ | 6 |
 | 超域 | 超域 | 0 |
 
-ゲームデータ 1.7のオペレーター35人は全員、物理または4種のアーツ属性のいずれかを持ち、超域属性のオペレーターはいない。
+ゲームデータ 1.7のオペレーター36人は全員、物理または4種のアーツ属性のいずれかを持ち、超域属性のオペレーターはいない。
 
 ## アーツ付着、アーツ爆発、アーツ異常
 
@@ -168,7 +170,7 @@ sources:
 | スキル | 消費 | クールダウン | 備考 |
 | --- | --- | --- | --- |
 | 通常攻撃 | なし | なし | 操作中でない味方は自動で攻撃する |
-| 戦技 | SP | なし | 35人中34人は100 SP、[リーノ](/ja/operators/liino/)のみ25 SP |
+| 戦技 | SP | — | 初回の消費は36人中35人が100 SP、[リーノ](/ja/operators/liino/)のみ25 SP。[ミミノ](/ja/operators/mimino/)は1段目の発動後に50 SPが返還され、2段目で50 SPを消費する。 |
 | 連携技 | なし | あり | 各オペレーター固有の発動条件を満たしたときのみ発動可能。スキルレベル1のクールダウンは3〜40秒 |
 | 必殺技 | 必殺チャージ全消費 | 発動後に短いクールダウン | 満タンのゲージが必要。オペレーターにより必殺チャージ70〜300、クールダウンは10、15、20、30秒のいずれか |
 
@@ -209,7 +211,7 @@ sources:
 
 | 属性 | 星6 | 星5 | 星4 |
 | --- | --- | --- | --- |
-| 物理 | [管理人](/ja/operators/endministrator/)、[リーフォン](/ja/operators/lifeng/)、[ミ・フ](/ja/operators/mi-fu/)、[ポグラニチニク](/ja/operators/pogranichnik/)、[ロッシ](/ja/operators/rossi/) | [チェン・センユー](/ja/operators/chen-qianyu/)、[ダパン](/ja/operators/da-pan/)、[プチエナ](/ja/operators/purrchena/) | [キャッチャー](/ja/operators/catcher/) |
+| 物理 | [管理人](/ja/operators/endministrator/)、[リーフォン](/ja/operators/lifeng/)、[ミ・フ](/ja/operators/mi-fu/)、[ポグラニチニク](/ja/operators/pogranichnik/)、[ロッシ](/ja/operators/rossi/) | [チェン・センユー](/ja/operators/chen-qianyu/)、[ダパン](/ja/operators/da-pan/)、[ミミノ](/ja/operators/mimino/)、[プチエナ](/ja/operators/purrchena/) | [キャッチャー](/ja/operators/catcher/) |
 | 灼熱 | [カミーユ](/ja/operators/camille/)、[エンバー](/ja/operators/ember/)、[レーヴァテイン](/ja/operators/laevatain/) | [ウルフガード](/ja/operators/wulfgard/) | [アケクリ](/ja/operators/akekuri/) |
 | 電磁 | [ミンホ](/ja/operators/argent-flow/)、[リーノ](/ja/operators/liino/)、[ゾアン・ファンイ](/ja/operators/zhuang-fangyi/) | [アークライト](/ja/operators/arclight/)、[アイビーエナ](/ja/operators/avywenna/)、[ペリカ](/ja/operators/perlica/) | [アンタル](/ja/operators/antal/) |
 | 寒冷 | [ラストライト](/ja/operators/last-rite/)、[スー](/ja/operators/si/)、[タンタン](/ja/operators/tangtang/)、[イヴォンヌ](/ja/operators/yvonne/) | [アレッシュ](/ja/operators/alesh/)、[スノーシャイン](/ja/operators/snowshine/)、[ザイヒ](/ja/operators/xaihi/) | [エステーラ](/ja/operators/estella/) |

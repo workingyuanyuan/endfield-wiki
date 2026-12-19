@@ -12,19 +12,19 @@ aliases:
   - "간편 제작"
 sources:
   - title: "ゲーム内の道具製作・製作手帳・戦闘補助アイテム・携帯アイテムのチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "レシピ、FactoryManualCraftTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryManualCraftTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryManualCraftTable.json
   - title: "製作手帳の報酬、FactoryManualCraftFormulaUnlockTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryManualCraftFormulaUnlockTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryManualCraftFormulaUnlockTable.json
   - title: "アイテムの使用効果、UseItemTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/UseItemTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/UseItemTable.json
   - title: "戦闘補助アイテムの発動条件と回数、EquipItemTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/EquipItemTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/EquipItemTable.json
   - title: "携帯アイテム、ItemPortableDeviceTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/ItemPortableDeviceTable.json
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/ItemPortableDeviceTable.json
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki、Crafting/Crafting Manual"
     url: https://endfield.wiki.gg/wiki/Crafting/Crafting_Manual
 ---

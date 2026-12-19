@@ -3,15 +3,15 @@ title: "Pogranichnik's file"
 description: "Pogranichnik's 6 operator files, 82 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "駿衛的檔案"
   - "骏卫的档案"
   - "ポグラニチニクのプロファイル"
   - "포그라니치니크의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: July 23 \
 > RACE: Liberi \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Pogranichnik (ID name: Khorsyn) is a Rhodes Island liaison and a Banner Commander for the Order of Steel Oath. He spent years at the Polar Circle front in the north of Talos-II. Given the needs of the current situation, Pogranichnik joined Endfield Industries to provide relevant combat support. 
+> Pogranichnik (ID name: Khorsyn) is a Rhodes Island liaison and a Banner Commander for the Order of Steel Oath. He spent years at the Polar Circle front in the north of Talos-II. Given the needs of the current situation, Pogranichnik joined Endfield Industries to provide relevant combat support.
 >
 > Pogranichnik uncompromising looks of a professional soldier left me quite an impression when I first met him. He acts with great decisiveness and alacrity, and never with doubt nor hesitation. Once he promises to take upon a task, no matter how small or severe, he would see it through to the best of his abilities. \
 > Although Pogranichnik displayed no obvious preferences for the Big Three of the Band Accord, he exhibited a special emotional connection to the Mat' Gorodov of the UWST. He would not mind talking to crew mates seeking shade in the city plate construction yards. There were even occasions when he met UWST crew mates confused about life or suffering through the pain of shattered dreams. Pogranichnik is exceptional at boosting morale, even for commoners faraway from the battlefield. He always found a way to instill confidence back into people's hearts. Oathkeepers and UWST crew mates who knew Pogranichnik often highlight his cold, sharp, yet endearing sense of humor. \
@@ -43,19 +43,19 @@ sources:
 ### FILE 1
 
 > DOCUMENT: Two Photographs\
-> An old photograph with yellowing edges, featuring Pogranichnik standing amongst a diverse crew of various races. The group stood before a fortified defense works forged of steel and covered by snow. Two Oathkeeper scouts stood atop the defenses, gazing into the far distance with binoculars. BACKGROUND: Contours of a fort could be seen in the slightly blurred horizon, along with large caliber cannons pointing at the skies. CHARACTERS OF NOTE: A particular crew mate standing next to Pogranichnik wore an expression of pride that stood out from the others. The man pointed at the skies where a giant vessel floated above everything. This photograph does not show the entirety of the said vessel. 
+> An old photograph with yellowing edges, featuring Pogranichnik standing amongst a diverse crew of various races. The group stood before a fortified defense works forged of steel and covered by snow. Two Oathkeeper scouts stood atop the defenses, gazing into the far distance with binoculars. BACKGROUND: Contours of a fort could be seen in the slightly blurred horizon, along with large caliber cannons pointing at the skies. CHARACTERS OF NOTE: A particular crew mate standing next to Pogranichnik wore an expression of pride that stood out from the others. The man pointed at the skies where a giant vessel floated above everything. This photograph does not show the entirety of the said vessel.
 >
-> A photograph of a great hall within a fort, taken from above. Soldiers of the Order of Steel Oath who stood in the middle of the hall raised their cups into the air at Pogranichnik who stood on the stage. UPPER LEFT: Progranichnik placing a fist on the massive map behind him. UPPER RIGHT: A long dining table. A silvery haired old man with a chiseled face, though the features were obscured as he faced the other way. All those seated at the table wore badges and sashes of banner commanders, and like the soldiers, they also raised their glasses. LOWER LEFT: Young recruits rubbing shoulders with each other. One of them played an accordion and those nearby seemed to be singing and cheering loudly with their mouths open. NOTE: The hall is filled with plenty of individuals in festive spirits, but Pogranichnik never showed the picture to anyone, and neither did he frame it. 
+> A photograph of a great hall within a fort, taken from above. Soldiers of the Order of Steel Oath who stood in the middle of the hall raised their cups into the air at Pogranichnik who stood on the stage. UPPER LEFT: Progranichnik placing a fist on the massive map behind him. UPPER RIGHT: A long dining table. A silvery haired old man with a chiseled face, though the features were obscured as he faced the other way. All those seated at the table wore badges and sashes of banner commanders, and like the soldiers, they also raised their glasses. LOWER LEFT: Young recruits rubbing shoulders with each other. One of them played an accordion and those nearby seemed to be singing and cheering loudly with their mouths open. NOTE: The hall is filled with plenty of individuals in festive spirits, but Pogranichnik never showed the picture to anyone, and neither did he frame it.
 >
 > DOCUMENT: Three Recipes\
 > Entrée Recipe C5: Primal Cut Burdenbeast Steak Set. Courtesy of UWST. A primal cut of burdenbeast shank, nutrient-fortified, smoked. Standard UWST Guards military fare. Winner of the United Workers' Syndicates of Talos II Central Production Planning Committee Awards for 20 consecutive years. \
-> "The Shieldguards are still getting used to the unique taste of the fortifying agents. Besides that, this is most impeccable as field rations. It offers sufficient calories, nutrition, and the fillet has been prepared to provide an excellent texture — I remember tasting something similar before, something from Ursus." 
+> "The Shieldguards are still getting used to the unique taste of the fortifying agents. Besides that, this is most impeccable as field rations. It offers sufficient calories, nutrition, and the fillet has been prepared to provide an excellent texture — I remember tasting something similar before, something from Ursus."
 >
 > Entrée Recipe C8: Metal Crab Doria Set. Courtesy of TGCC. La Fantoma metal crabs and Kjersch cheese come together in this preparation by master chefs of Neo Tsukushi. This is designed to create explosions of freshness that blend the Talosian hills and oceans. A gastronomic experience fitting for the indomitable Oathkeepers. \
-> "A culinary wonder rarely seen in self-cooking rations. They are quite effective in maintaining the morale of the fighting banners. However, caloric content of this particular item is currently incapable of meeting the Shieldguards' requirements. Please improve upon it." 
+> "A culinary wonder rarely seen in self-cooking rations. They are quite effective in maintaining the morale of the fighting banners. However, caloric content of this particular item is currently incapable of meeting the Shieldguards' requirements. Please improve upon it."
 >
 > Entrée Recipe C12: Instant Shangshu Hot Pot. Courtesy of HAS. These words were messily scribbled on the back of the rations crate: "Khorsyn, your soldiers are battle-hardened veterans. And what do you feed them with? Trough slop so stale that they're crying FOWL! Since you've been most respectful to this tianshi, this entire crate is on me. Guranteed to dispel the cold and put heat in your guts. Don't forget to warm the burdo-tallow for the grease dip." \
-> "This entrée has utterly decimated my warriors. Half of the Shieldguards in the entire banner cried out for painkillers. A number of them managed to find strength to crawl on the ground and stuff handfuls of snow in their mouths. However, no one in the banner complained about the cold in the 30-klick foot march." 
+> "This entrée has utterly decimated my warriors. Half of the Shieldguards in the entire banner cried out for painkillers. A number of them managed to find strength to crawl on the ground and stuff handfuls of snow in their mouths. However, no one in the banner complained about the cold in the 30-klick foot march."
 >
 > DOCUMENT: A Map \
 > A massive map illustrated on massive piece of tanned cystybeast hide. It was made just in case all instruments and machinery running on Originium technology fail. \

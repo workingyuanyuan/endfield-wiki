@@ -3,8 +3,8 @@ title: "객잔 운영"
 description: "객잔 운영은 무릉 사의 그림의 인연 마을 객잔에서 식당을 운영하는 모드이며, 식재료는 목장과 밭에서 얻는다."
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준"
 caveat: "객잔 평가 등급 3과 4에는 객잔 운영 경험치 외에 객잔 총성급 수가 각각 10, 25 필요하며, 성급은 테마 운영에서 얻는다."
-lastVerified: 2026-12-10
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Innkeeping"
   - "客棧經營"
@@ -12,15 +12,15 @@ aliases:
   - "宿屋営業"
 sources:
   - title: "게임 내 객잔 운영·목장·재배 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "게임 내 객잔 운영·목장 규칙 설명, InstructionBook(게임 데이터 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/InstructionBook.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/InstructionBook.json
   - title: "농업 자동화 설비 칸당 보관 상한, FactorySoilConst(게임 데이터 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactorySoilConst.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactorySoilConst.json
   - title: "농업 자동화 설비 기능 설명, SoilMgrFeatureTable(게임 데이터 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/SoilMgrFeatureTable.json
-  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/SoilMgrFeatureTable.json
+  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Innkeeping"
     url: https://endfield.wiki.gg/wiki/Innkeeping
   - title: "Endfield Talos Wiki, Innkeeping/Theme"
@@ -229,6 +229,7 @@ sources:
 | [아비웨나](/ko/operators/avywenna/) | 생활: 사이드 조리 속도 +10%, 패션: 디저트 조리 속도 +10%, 전기: [단맛] 요리의 조리 속도와 진수성찬 확률 +5% |
 | [진천우](/ko/operators/chen-qianyu/) | 공익: 메인 조리 속도 +10%, 문화: 수프 조리 속도 +10%, 물리: [짠맛] 요리의 조리 속도와 진수성찬 확률 +5% |
 | [판](/ko/operators/da-pan/) | 공익: 메인 조리 속도 +10%, 생활: 사이드 조리 속도 +10%, 물리: [짠맛] 요리의 조리 속도와 진수성찬 확률 +5% |
+| [미미노](/ko/operators/mimino/) | 운동: 메인 조리 속도 +10%, 과학기술: 디저트 조리 속도 +10%, 물리: [짠맛] 요리의 조리 속도와 진수성찬 확률 +5% |
 | [펠리카](/ko/operators/perlica/) | 생활: 사이드 조리 속도 +10%, 창의: 진수성찬 확률 +5%, 전기: [단맛] 요리의 조리 속도와 진수성찬 확률 +5% |
 | [푸치나](/ko/operators/purrchena/) | 공익: 메인 조리 속도 +10%, 예술: 사이드 조리 속도 +10%, 물리: [짠맛] 요리의 조리 속도와 진수성찬 확률 +5% |
 | [스노우샤인](/ko/operators/snowshine/) | 운동: 메인 조리 속도 +10%, 공익: 메인 조리 속도 +10%, 냉기: [감칠맛] 요리의 조리 속도와 진수성찬 확률 +5% |

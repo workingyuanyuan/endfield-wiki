@@ -12,21 +12,21 @@ aliases:
   - "티프로스의 활터"
 sources:
   - title: "In-game tutorials of Typhoeus's Archery Range, WikiTutorialPageTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "Levels, TyphoeaArcheryLevelTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TyphoeaArcheryLevelTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TyphoeaArcheryLevelTable.json
   - title: "Arrow Chips, TyphoeaArcheryChipTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TyphoeaArcheryChipTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TyphoeaArcheryChipTable.json
   - title: "Simulation stages, TyphoeaArcherySimulateTrainTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TyphoeaArcherySimulateTrainTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TyphoeaArcherySimulateTrainTable.json
   - title: "Daily Exercise stages, TyphoeaArcheryDailyTrainTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TyphoeaArcheryDailyTrainTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TyphoeaArcheryDailyTrainTable.json
   - title: "Targets of each stage, DungeonTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/DungeonTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/DungeonTable.json
   - title: "1st Clear Rewards, RewardTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/RewardTable.json
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/RewardTable.json
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Typhoeus's Archery Range"
     url: https://endfield.wiki.gg/wiki/Typhoeus%27s_Archery_Range
 ---

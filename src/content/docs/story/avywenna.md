@@ -3,15 +3,15 @@ title: "Avywenna's file"
 description: "Avywenna's 6 operator files, 80 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "艾維文娜的檔案"
   - "艾维文娜的档案"
   - "アイビーエナのプロファイル"
   - "아비웨나의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: October 25 \
 > RACE: Cautus \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Avywenna is an Armed Messenger of the Special Logistics Module under the Endfield Industries Specialist Tech Division. 
+> Avywenna is an Armed Messenger of the Special Logistics Module under the Endfield Industries Specialist Tech Division.
 >
 > Sweet as a sugar carrot, but armed with a big lance — this summarizes my evaluation of Avywenna. If she intends to get something done, she would do so with the most honeyed approach and most merciless of measures. Of course, if Avy was found out she had indulged in the latter, she would treat it as a lapse in performance. Avy has confessed to us: "To get things done in the wildlands, even the kindest soul must put on the most vicious mask." She has exhibited child-like innocence, acted like a mercenary, and negotiated like a professional fraud — We do not know which of these best represents the true profile of Avywenna. Perhaps this might be the reason for her excellent mission performance. \
 > — Martin Marvin Malen, Assistant, HR Division, Endfield Industries
@@ -84,16 +84,16 @@ sources:
 > If you read this letter of recommendation, I implore you to help an old friend out. Get that woman seated before you OUT of my mail depot. There's a reason why I chose Shaynwood, a place where the fowlbeasts don't ever roost, to enjoy my peace, quiet, and retirement. I do not intend to contend with cartel agents or corpo-rats who keep showing up armed and eager to settle some debt or score or whatever they call it. That's right. My peaceful retirement home of Shaynwood has turned into a carnival in less than a year! A bunch of ambulances came through, and the Originium charging post in town actually made a decent pile of creds. I don't know what Avy did to them, but from the looks of it, it's probably nothing good. \
 > And I got pretty simple reasons for sending her your way. This tunnel-crawling Rim Billygal knows nothing about milking cystybeasts. In fact, my cysty-herd is now morbidly afraid of her because she keeps squeezing too hard with those miner hands of hers. Also, she sorted out the mailing system and got it working like an oiled machine. Now all the lucky bastards in Shaynwood are going to receive their presents ahead of holiday season! Just to let you know, I have been paying her peanuts! But judging from the way she eats, dresses, and acts, and that bespoke customized outdoor rig, she probably worked in a private security detail in the Band. My money's on Sloan Security, and that's one of the biggest family business in the Free City of Alloycarrot. Which means she was getting one helluva paycheck. And since she chose Shaynwood as her hideout, I'm fully convinced that she has a serious mental issue. \
 > Oh, and there's one more thing. She's super interested in our Endministrator. After she found my cert of resignation I've kept hidden in my drawers, she started making dinner for us, hoping that I could share something about the Endmin. This is incredibly unsettling. Truth be told, a generation had already passed since I worked with the Endmin. Let's keep these words between us (and I'm trying to be nice and positive here): It takes a nutcase to handle another. \
-> Best wishes, 
+> Best wishes,
 >
-> Laine 
+> Laine
 >
 > DOCUMENT: A reply to another letter \
 > Laine: \
 > Candidate Avywenna has successfully passed a series of tests and is now formally working at Endfield as an operator. Thank you for your recommendation. We shall mail to you one Endfield Rewards Supply Crate as a token of our appreciation. \
 > ............ \
 > Given our safety considerations, I wonder if you can share with us the origins of the polearm that Miss Avywenna carries around with her. She seems very attached to this weapon, but the only thing she told us about it was that the lance was something from her grandmother. Miss Avywenna is armed with far more weapons than we expected. It would take her five to six minutes to fully disarm herself to pass security checkpoints. She even has razor blades hidden in the soles of her shoes. And those two long straps dangling behind her were not merely cosmetic. We learned what they actually do during security training. Sweet as a sugar carrot, but armed with a big lance — this is one unique combo. \
-> Miss Avywenna, an operator hailing from the residential zones of Rim Billiton, has demonstrated that powerful offensive capabilities also come in a slim and lithe package. We now have positive views regarding the retention of certain cultural traditions and ecology amongst the residents in this section of the Band. 
+> Miss Avywenna, an operator hailing from the residential zones of Rim Billiton, has demonstrated that powerful offensive capabilities also come in a slim and lithe package. We now have positive views regarding the retention of certain cultural traditions and ecology amongst the residents in this section of the Band.
 >
 > Martin Marvin Malen
 
@@ -107,16 +107,16 @@ sources:
 > I know our argument at Arlirye left quite a bad taste in the mouth. Mama still doesn't support your choice but when I got back home and sat down, I suddenly remembered that trip I had planned when I was a young gal like you. My bag was already packed and leaning right against the wall. I was that close to picking it up and marching through the door to get somewhere far away when I heard you. You were in your baby feeding chair and smiling at me with a baby knife and fork in your hands. And I stayed. I'm sharing this story with you because I wish to tell you that your hope of leaving home might be an inherited habit. \
 > Though your great granny likes to talk about it, the scenes that our pioneering ancestors witnessed after crossing the Cosmic Gate had already faded away into patches of mold on the wall. They were part of the gigantic convoy column, a great wall of vehicles that stretched all the way to the edge of the horizon. The truckers kept driving, up till the very eve of Severance. That was how we found our first pot of gold, the starting capital upon which we built our logistics business in Alloycarrot. However, as we spent longer and longer time chasing after mineral veins, our kin no longer felt at home when placed behind the wheel. \
 > Watch out for enemies on the road. Your TGCC job wasn't exactly low profile and we had a share of visitors. Rest assured, no one's going to hurt my darling baby doll. \
-> I'll handle the rest of our family for you. Don't forget to send us pictures from your traveling. 
+> I'll handle the rest of our family for you. Don't forget to send us pictures from your traveling.
 >
-> Mama 
+> Mama
 >
 > DOCUMENT: A private letter \
 > Mama: \
 > Finding network connection in the wildlands is no easy task. But a solo journey is everything I dreamed of. Sweet and beautiful. \
 > I stopped by New Wrankwood right after leaving home. They tried to recreate the scene to heal trauma, but it ended up quite disappointing, since no one was interested in the horror genre. And the place just wouldn't stop raining. I didn't like it. \
 > The Northern Corridor is my next destination, and I'll soon be reaching the edge of the Band. Just yesterday, a painter at the motel told me about the breathtaking natural landscapes waiting for me once I leave the Band cities. I intend to explore the old frontiers of the north. People say there are ruins that date back before the collapse of the Cosmic Gate. They're the things that great granny kept talking about, right? Don't worry about me getting into dangerous situations. I've been traveling with a group of Hannabit Circuit Songseekers. Once I find decent connection, I'll send you photos of me riding a burdenbeast. \
-> FYI, someone just piqued my interest. Whenever I found a place to rest my legs and talk to the locals, I would hear a name called the "Endministrator". Coincidentally, my itinerary basically matched this "Endministrator's" northward expedition. Is it possible that I've found my match in Talos-II in the field of professional traveling? 
+> FYI, someone just piqued my interest. Whenever I found a place to rest my legs and talk to the locals, I would hear a name called the "Endministrator". Coincidentally, my itinerary basically matched this "Endministrator's" northward expedition. Is it possible that I've found my match in Talos-II in the field of professional traveling?
 >
 > Lamp
 

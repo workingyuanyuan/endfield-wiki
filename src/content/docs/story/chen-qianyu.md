@@ -3,15 +3,15 @@ title: "Chen Qianyu's file"
 description: "Chen Qianyu's 6 operator files, 79 voice lines and 15 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "陳千語的檔案"
   - "陈千语的档案"
   - "チェン・センユーのプロファイル"
   - "진천우의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: August 18 \
 > RACE: Lung \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Chen Qianyu was a native of Hongshan City and once served at the Wuling Scientific Developmental District. Supervisor Perlica later recruited her, via a private channel, to Endfield Industries. She is now a core member of the Crisis Team. Given her outstanding capabilities and mobility, Operator Chen Qianyu is an indispensable component of the Team. 
+> Operator Chen Qianyu was a native of Hongshan City and once served at the Wuling Scientific Developmental District. Supervisor Perlica later recruited her, via a private channel, to Endfield Industries. She is now a core member of the Crisis Team. Given her outstanding capabilities and mobility, Operator Chen Qianyu is an indispensable component of the Team.
 >
 > Those seeking to join Endfield have demonstrated a wide range of literary skills when describing their motives. However, the HR Division has yet to establish basic standards for reviewing the \[Personal Motivations\] section. If this section were completed in a manner that is too curt and/or straightforward, I will ask the operator to re-write their motivations in a style that they are comfortable with. However, despite being given five standard days to revise this section, Operator Chen Qianyu still persisted in writing: "I just wanna join. It's fate." Reading this, I realized the need to reflect upon our current review standards and establish a new framework, while paying extra attention to the two blades that Operator Chen Qianyu placed on my table (though she claimed that she did not do so to threaten me). \
 > Operator Chen Qianyu's inner thoughts and feelings are not as casual as she makes them out to be. Taking into consideration of her relatively rich past experiences, it is obvious that the extremely brief and terse description of her personal motives was a conclusion she arrived at after an extended period of self-contemplation. \
@@ -46,7 +46,7 @@ sources:
 
 > Results of Operator Chen Qianyu's background checks are not complicated. The operator is as consistent, simple, and straightforward as she appears. \
 > Operator Chen Qianyu grew up in the Hongshan Crater and studied swordmancy at Tanjian Hall. Prior to joining Endfield, she has interned at various organizations and served different individual employers. Hence, in spite of her young age, Operator Chen has years of solo combat experiences. After a period of adjustment, she has now grown used to team-based combat. \
-> Unlike many youths who lost their parents in pioneering operations in the unforgiving and disaster-ridden lands of Talos-II, Chen Qianyu grew up in a wholesome and happy family. Her relatively simple childhood also gave her unshakable optimism. She is often praised for her excellent teamwork and sunny personality in multiple instances of team-based operations. Many key collaborators, including Chief Engineer Andre, have high hopes for Operator Chen and believe that she is a poster child for a certain facet of Endfield: Young, positive, friendly, and eager to intercede and solve any problem that needs to be solved. 
+> Unlike many youths who lost their parents in pioneering operations in the unforgiving and disaster-ridden lands of Talos-II, Chen Qianyu grew up in a wholesome and happy family. Her relatively simple childhood also gave her unshakable optimism. She is often praised for her excellent teamwork and sunny personality in multiple instances of team-based operations. Many key collaborators, including Chief Engineer Andre, have high hopes for Operator Chen and believe that she is a poster child for a certain facet of Endfield: Young, positive, friendly, and eager to intercede and solve any problem that needs to be solved.
 >
 > \[ADDITIONAL NOTES\] \
 > During early contact, we realized that Operator Chen Qianyu has, without question or doubt, earned stellar performance reviews at multiple employers. However, many are still curious why she never stayed at any particular employer for extended periods of time. To date, Operator Chen has spent the longest period of time working for Endfield. We asked her this question during a regular interview and her answers are provided below: \
@@ -81,7 +81,7 @@ sources:
 > The first sword of her memories was a stick carefully trimmed and sanded to remove all the thorns, barbs, and bark. \
 > The first reward of her memories was a gentle kiss on her head, awarded after she disarmed the wielder of another stick. \
 > The first time she understood things in her memories was when the grown-ups announced the Aggeloi had arrived. Her mother suddenly opened a door hidden within the wardrobe and took out a blade she never seen before, and rushed out of their home. \
-> The first sad moment in her memories was after her tenth birthday party. Her father called her and she went over. He wiped the cream off her cheeks, told her the news, and she never saw her mother ever since. 
+> The first sad moment in her memories was after her tenth birthday party. Her father called her and she went over. He wiped the cream off her cheeks, told her the news, and she never saw her mother ever since.
 >
 > "I thought it was no big deal." Chen Qianyu said. She had just met a Liberi this afternoon — One that called herself Perlica. Though she resembled a TGCC heiress, she claimed she came from a place called Endfield. The two shared a Mo bun besides a mud trail. Although Chen was the one who put in a great deal more effort to push that burdenbeast cart, the quiet and well-behaved Perlica ate way more than she did. Then again, Chen got a smaller share because she spent most of that afternoon sharing moments from the first twenty years of her life. \
 > "So it means —" Perlica said, "that was the day when she suddenly disappeared from your life." \

@@ -3,15 +3,15 @@ title: "Lifeng's file"
 description: "Lifeng's 6 operator files, 83 voice lines and 4 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "黎風的檔案"
   - "黎风的档案"
   - "リーフォンのプロファイル"
   - "여풍의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: July 16 \
 > RACE: Anasa \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive (infected), based on medical examination reports. 
+> Oripathy positive (infected), based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
@@ -50,7 +50,7 @@ sources:
 > After a brief, noisy moment, the lance made a few random slashes on the lighting module. Three fluid inlets and outlets of the control module were split open. They saw the youth fumbling to get back to his feet to wave off the white, billowing smoke around him. The youth then stood at attention: "I'm so sorry! I thought nobody was using this place!" \
 > They realized he was just a boy, but their realizations quickly gave way to confusion: "How do you look so young and old at the same time?!" \
 > Lifeng looked confused. "Because ... the Anasas are an old and wise race, but I'm still a little young...?" \
-> It was an enlightening answer — Meaningful in some way, but also wholly incapable of answering the question! 
+> It was an enlightening answer — Meaningful in some way, but also wholly incapable of answering the question!
 >
 > Lifeng the Young Master (or Young Warrior) gave off an aura of rarely observed contradiction. He was ancient yet young, stiff yet flexible. These quirks were further verified as people started to befriend him. \
 > The first to notice Lifeng's ability was provisional combat instructor Lil' Dodge. The instructor gave nothing but praise about Operator Lifeng's spear fighting skills after a friendly spar. The instructor (notorious for strictness) lavished extremely rare praises in Operator Lifeng's multi-dimensional assessment report. Things like: "Lance strikes way faster than the average"; "Hits with just the right force"; "A warrior of rare quality"; and — "I really wanna know where he learned how to fight!" \
@@ -68,49 +68,49 @@ sources:
 
 > DOCUMENT: Endfield Industries Intranet Forum Records \[1\] \
 > Anonymous User 981902#8090 23:15 \
-> TOPIC: Anyone knows where to get a new toothbrush? 
+> TOPIC: Anyone knows where to get a new toothbrush?
 >
 > RE: Anonymous User 891107#3319 23:16 \
-> Everything's in the dorm bathrooms. Might be in the drawers. 
+> Everything's in the dorm bathrooms. Might be in the drawers.
 >
 > RE: Anonymous User 981902#8090 23:19 \
-> Yeah, I should've clarified my question. I got enough for myself, but I need another to brush the fuzzball plants at the Growth Chamber. I think they like how it feels. 
+> Yeah, I should've clarified my question. I got enough for myself, but I need another to brush the fuzzball plants at the Growth Chamber. I think they like how it feels.
 >
 > DOCUMENT: Endfield Industries Intranet Forum Records \[2\] \
 > Anonymous User 981902#8090 00:19 \
 > TOPIC: Help! Can't sleep but gotta train tomorrow morning.\
-> ORIGINAL POST: Everyone's running around Talos-II all day and carrying out all sorts of missions. How do you deal with the drop lags? I'm so impressed. Maybe it's a problem with the bed. I just can't fall asleep on pillows that smell too fresh... 
+> ORIGINAL POST: Everyone's running around Talos-II all day and carrying out all sorts of missions. How do you deal with the drop lags? I'm so impressed. Maybe it's a problem with the bed. I just can't fall asleep on pillows that smell too fresh...
 >
 > RE: Anonymous User 18003#65137 00:25 \
-> Energetic, aren't we? You the one who can't stop mumbling behind my back all morning? 
+> Energetic, aren't we? You the one who can't stop mumbling behind my back all morning?
 >
 > RE: Anonymous User 981902#8090 00:26 \
-> Oh man, that's actually ... possible! I'm so sorry. I hope I didn't bother you. 
+> Oh man, that's actually ... possible! I'm so sorry. I hope I didn't bother you.
 >
 > RE: Anonymous User 18003#65137 00:33 \
-> Great Chain O'er the River... Embrace the Moon... The Lotus Question the Heavens... Sounds really exhausting... Good job... 
+> Great Chain O'er the River... Embrace the Moon... The Lotus Question the Heavens... Sounds really exhausting... Good job...
 >
 > RE: Anonymous User 55698#2466 01:45 \
-> Woot! Just got back from the mission and this is the first post I saw! Dude, you gotta voice your moves in combat. Goes without saying. 
+> Woot! Just got back from the mission and this is the first post I saw! Dude, you gotta voice your moves in combat. Goes without saying.
 >
 > DOCUMENT: Endfield Industries Intranet Forum Records \[3\] \
 > Anonymous User 41572#8828 12:38 \
 > TOPIC: My friend lost a body part in an accident \
-> ORIGINAL POST: I don't really know how to comfort her. Can anyone help? She keeps telling me she's alright but everyone's really worried. Losing a body part is definitely not alright. But how should we approach it without making her sad? 
+> ORIGINAL POST: I don't really know how to comfort her. Can anyone help? She keeps telling me she's alright but everyone's really worried. Losing a body part is definitely not alright. But how should we approach it without making her sad?
 >
 > RE: Anonymous User 981902#8090 12:50 \
-> Speaking from experience, if people around me act as though everything is fine, I would know they're trying to keep their views to themselves. And that would make me sad. But if people really focused on it and do what they can to help me, I would also feel sad since I'd keep focusing on my missing part. So I guess this is a really tough situation to handle. The most important thing should be the fact that you and your friend care for each other. Just be honest with your feelings. 
+> Speaking from experience, if people around me act as though everything is fine, I would know they're trying to keep their views to themselves. And that would make me sad. But if people really focused on it and do what they can to help me, I would also feel sad since I'd keep focusing on my missing part. So I guess this is a really tough situation to handle. The most important thing should be the fact that you and your friend care for each other. Just be honest with your feelings.
 >
 > DOCUMENT: Endfield Industries Intranet Forum Records \[4\] \
 > Anonymous User 601330#5207 10:01 \
 > TOPIC: There are 3 versions of Martial Codex in circulation and certain parts contradict each other. Which one is closer to the OG? \
-> ORIGINAL POST: And MOST importantly, none of the 3 versions have the official HAS seal of approval. And the differences are humongous. 
+> ORIGINAL POST: And MOST importantly, none of the 3 versions have the official HAS seal of approval. And the differences are humongous.
 >
 > RE: Anonymous User 981902#8090 10:26 \
-> I happen to have personal experience in the practice and field use of the spear. Here are my two cents. All 3 versions published by TGCC are fake, and contain plenty of ridiculous and misleading errors. Every version of the Martial Codex includes records of Yanese spearmancy such as Spear of Empyrean Return and Pear Blossom Spear of Wuling. But one of the versions made a super exaggerated claim that ancient Tianshi could flick the sun and moon with their spears. They even furnished this section with great warriors of questionable authenticity flying all over the place (for details, refer to the Wrankwood movie industry during the Age of Terra, plenty of their stuff is based on false fantasies). The Martial Codex we have in the EFDB might be a dry and boring read, but it contains detailed records and identities of the practitioners and masters of various spearmancy schools. The Codex even has commentaries and suggestions written by the practitioners themselves. The Codex has detailed descriptions of everything from folk martial artists to Imperial Guards of Yan, Silverlance Pegasi of Kazimierz, wielders of Victorian piledriver spears, and even Kazdelian mercenaries. The author is truly admirable for being able to secure such a huge range of resources while giving off the vibe of being on equal standing of numerous legends! The commentaries were also written in a concise yet vivid style. It takes great conviction to achieve this. Hence, I truly believe that the Martial Codex in the EFDB is the original from the Age of Terra. The others that we can easily buy are just crude and exaggerated copies. A true shame, if you ask me. 
+> I happen to have personal experience in the practice and field use of the spear. Here are my two cents. All 3 versions published by TGCC are fake, and contain plenty of ridiculous and misleading errors. Every version of the Martial Codex includes records of Yanese spearmancy such as Spear of Empyrean Return and Pear Blossom Spear of Wuling. But one of the versions made a super exaggerated claim that ancient Tianshi could flick the sun and moon with their spears. They even furnished this section with great warriors of questionable authenticity flying all over the place (for details, refer to the Wrankwood movie industry during the Age of Terra, plenty of their stuff is based on false fantasies). The Martial Codex we have in the EFDB might be a dry and boring read, but it contains detailed records and identities of the practitioners and masters of various spearmancy schools. The Codex even has commentaries and suggestions written by the practitioners themselves. The Codex has detailed descriptions of everything from folk martial artists to Imperial Guards of Yan, Silverlance Pegasi of Kazimierz, wielders of Victorian piledriver spears, and even Kazdelian mercenaries. The author is truly admirable for being able to secure such a huge range of resources while giving off the vibe of being on equal standing of numerous legends! The commentaries were also written in a concise yet vivid style. It takes great conviction to achieve this. Hence, I truly believe that the Martial Codex in the EFDB is the original from the Age of Terra. The others that we can easily buy are just crude and exaggerated copies. A true shame, if you ask me.
 >
 > RE: Anonymous User 601330#5207 10:28 \
-> No way! I think I ran into a true master. Maybe we should meet offline! 
+> No way! I think I ran into a true master. Maybe we should meet offline!
 >
 > RE: Anonymous User 981902#8090 10:31 \
 > Ah, yeah, maybe some other time! I'm just a small-time fan and got a bit carried away mashing out the last answer. Don't mean to offend! Really sorry about that!
@@ -142,7 +142,7 @@ sources:
 > "But everyone's feet get bigger when they get older, right?" \
 > "Stupid kids! You get new shoes to travel to other places!" \
 > "KYAA! Captain Mi is so loud and so mean..." \
-> "...Just remember. People leave to better themselves before coming back. You should feel happy for him." 
+> "...Just remember. People leave to better themselves before coming back. You should feel happy for him."
 >
 > The decision to visit a brand new place came suddenly to Lifeng. When the Blight Tide surged forth, Lifeng realized his proud spear was as fragile as a rolled paper. \
 > He witnessed the massive Protocol Automation-Core breaking through the clouds and landing right in front of him. And in an instant, it deployed all sorts of machines before him. Lifeng realized how small he was, and smallness meant that he could not protect everything. He then realized that he was getting older. He always thought he could protect everyone by simply staying put. It felt as though someone scooped him out from a pond and cast him into the sea. Then he remembered that he had never seen the oceans before. There are no beaches at Wuling. \
@@ -168,13 +168,13 @@ sources:
 > (Scribbled comments) Take a step backward to make a good advance? This is so difficult. \
 > ...... \
 > Must get the basics down. 100 rounds for the lance and spear. EACH. Meihuazhuang and Liuhequan routines must be done daily. Skip 3 days of training and your body will notice. Skip 7 days and your foe will exploit it. MUST REMEMBER THIS! \
-> ...... 
+> ......
 >
 > DOCUMENT: Things Posted on a Dorm Room Wall \
 > Semi-finalist, 5th Endfield Office Hand Game Competition \
 > Best Partner of the Intern Division, 24th Commendable Endfielders Evaluations \
 > 1st Runner-Up, Hongshan Punch Up Martial Arts Contest - Endfield Industries (number of contenders: 2) \
-> Member of Excellence, 2nd Wuling Watchguard Reservist Summer Training Camp (to date, only 3 trainees have received this award) 
+> Member of Excellence, 2nd Wuling Watchguard Reservist Summer Training Camp (to date, only 3 trainees have received this award)
 >
 > DOCUMENT: Random Records in a Notebook \
 > Not sure if I can cool my arm in the fridge (gets a little hot when I use it too much). Should try asking that senior employee at the Logistics Division. \

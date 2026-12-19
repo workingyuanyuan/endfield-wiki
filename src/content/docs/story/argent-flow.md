@@ -3,15 +3,15 @@ title: "Argent Flow's file"
 description: "Argent Flow's 6 operator files, 81 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "明河的檔案"
   - "明河的档案"
   - "ミンホのプロファイル"
   - "명하의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,13 +24,13 @@ sources:
 > DOB: October 23 \
 > RACE: Lung \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
 > COMBAT SKILL: Outstanding \
 > TACTICAL ACUMEN: Excellent \
-> ORIGINIUM ARTS ASSIMILATION: Standard 
+> ORIGINIUM ARTS ASSIMILATION: Standard
 >
 > Operator Argent Flow, despite having excellent physical health, extremely healthy daily routines, and zero bad habits (only drinks in moderation), remains highly cooperative when sharing his history of illnesses and injuries... I am formally applying for the public disclosure of this set of data. Bratty youths who kept screeching how "THERE MUST BE SACRIFICES TO ACQUIRE POWER" should take a look at a true professional and learn something about taking responsibility for their well-being. \
 > — Comment is made by a medic operator bearing a deep grudge
@@ -56,10 +56,10 @@ sources:
 > Micro-Gravity Office Chair Racing. 2nd Place. NOTE: Only 0.4s behind best record. \
 > CHUG DA KOHL! 1st Place in Division. NOTE: Ignored the rules and joined the Durin Division. \
 > Tofu Courier with Chopsticks. 1st Place. NOTE: Carried 36.5 pieces. \
-> No Blinking. 2nd Place. NOTE: 928s without blinking. Defeated by Operator Xaihi. 
+> No Blinking. 2nd Place. NOTE: 928s without blinking. Defeated by Operator Xaihi.
 >
 > Gotta remind you all. These are unofficial events designed for fun. Stop dragging people in because you see words like "Arena". And I thought this is the guy's day 1 at Endfield. How did you convince him to compete in so many events? \
-> — Lil' Dodge 
+> — Lil' Dodge
 >
 > Convince? Naww Dodge. Dude just saw a crowd having fun and joined in... So who's this "day 1 at Endfield guy" anyways? \
 > — Logistics Operator (obviously having too much fun)
@@ -73,19 +73,19 @@ sources:
 > Woodcarving, of a gallopbeast. Wax-coated. Finely made. \
 > NOTES BY CLAIMANT: \
 > A small gift from a Hannabit Circuit Songseeker. Some Sandreavers were chasing him. I happened to be passing by and decided to help him out. Before we departed, he gave me this. He described it as a special keepsake for a heroine. \
-> Why did he carve Nuli? My galloper was the one who did the real work and crushed one Sandreaver ship after another. Without her aid, it would have been a drawn-out affair. So I accept it on her behalf. Speaking of this incident, I do have my own personal regrets. Well, it has nothing to do with the fact that I didn't get a gift. It's about the Songseeker. With his wisdom and courage, he got his people into a safe hiding spot in the dunes and fought the Sandreavers alone for several days. I should have been the one who gave him something. 
+> Why did he carve Nuli? My galloper was the one who did the real work and crushed one Sandreaver ship after another. Without her aid, it would have been a drawn-out affair. So I accept it on her behalf. Speaking of this incident, I do have my own personal regrets. Well, it has nothing to do with the fact that I didn't get a gift. It's about the Songseeker. With his wisdom and courage, he got his people into a safe hiding spot in the dunes and fought the Sandreavers alone for several days. I should have been the one who gave him something.
 >
 > ITEM CLAIM (2): \
 > A list of names and addresses written out on paper. The owner agreed to allow us to inspect its contents. Most of the names have matching entries in the various personal identity management systems of the Civilization Band. \
 > NOTES BY CLAIMANT: \
 > Yeah, they're just a few kids. Promising ones, too. I met them when handling a rift rupture event. Some of the survivors were completely trapped in the mountain. I spent too much time borrowing a flying vehicle and creating a path. I was pessimistic, but what I found surprised me. Barely a dozen kids and teenagers kept over a hundred survivors together and on the move for safety, while picking up the wounded they found along the way. The kids even made a rudimentary energy warning device that helped me pinpoint the rift's location. \
-> When we parted ways, some of them were already back in school. I jotted down their names and information, hoping that if they were to apply to HAS, I'd be honored to vouch for them as their official recommender. How about directing them to Endfield? Hah. That will be their choice to make. 
+> When we parted ways, some of them were already back in school. I jotted down their names and information, hoping that if they were to apply to HAS, I'd be honored to vouch for them as their official recommender. How about directing them to Endfield? Hah. That will be their choice to make.
 >
 > ITEM CLAIM (3): \
 > A worn camera. \
 > NOTES BY CLAIMANT: \
 > It used to belong to an old journalist. I have it because of ... a promise. Just because of a promise. \
-> It was an unlikely friendship during an Aggeloi clean-up operation. Though far from being a competent medic, I do have experience in battlefield first-aid and escorted her across a large swamp. We failed to save her legs ... but she gave me this camera that she carried with her throughout the harrowing affair. I often send her pictures. Like she said, nobody knew if an Æther rift or some other accident would suddenly strike a beautiful place. Since I travel a lot, I could use her camera to see the world for her. Fate brought us together, and I have no reason to refuse. 
+> It was an unlikely friendship during an Aggeloi clean-up operation. Though far from being a competent medic, I do have experience in battlefield first-aid and escorted her across a large swamp. We failed to save her legs ... but she gave me this camera that she carried with her throughout the harrowing affair. I often send her pictures. Like she said, nobody knew if an Æther rift or some other accident would suddenly strike a beautiful place. Since I travel a lot, I could use her camera to see the world for her. Fate brought us together, and I have no reason to refuse.
 >
 > I traveled far and met many people after leaving the village named Pan'an... And I was glad that my blade managed to defend them. I used the camera and recorded many memorable moments. The world may be vast, but fate is a rare thing. That's it. \
 > I've given my signature. I won't get in the way of other lost-and-found claimants. Farewell.
@@ -109,15 +109,15 @@ sources:
 > My first mentor was my instructor of swordmancy. \
 > I was just a young boy. My father was busy with official duties and invited him from Tanjian Hall to help with my fundamentals. But I learned too quickly, and he officially concluded the lessons and left in a few months. \
 > Before we parted, he told me that I had only taken a single season to learn everything he had spent a lifetime mastering. He confided how he had many things to regret about in life. If I could surpass him, I would face the same challenges without grief. And should I continue to hone my martial skills, I would have other mentors and instructors. When that day comes, he wanted me to remember their achievements as well as their failures, for I might be the one who could avenge their grief. \
-> That was when I realized that I must seek my purpose. The Aggeloi destroyed the home of my swordmancy instructor. A lone blade could not protect everyone. The times were dark, and this was not an isolated tale. With skill comes responsibility and duty. 
+> That was when I realized that I must seek my purpose. The Aggeloi destroyed the home of my swordmancy instructor. A lone blade could not protect everyone. The times were dark, and this was not an isolated tale. With skill comes responsibility and duty.
 >
 > My second mentor was my partner, Nuli. \
 > I was a lad of fourteen and encountered her in the wilderness. Both of us wanted to hunt down the same prey, but the chase quickly turned into a competition. We fought for a day and a night, tearing down almost half the trees on the hill slope. I was too stubborn to lose, and so was she. \
-> Nuli and I collapsed by the river at almost the same time. She, ever the stiff-necked beast, got back to her hooves, staggered towards me, and tried to ram me with her horn ... before she ultimately passed out. It was her victory. She wanted to win and fulfilled her wish to the detriment of her own safety. The bearer of duty and authority must be armed with such mental fortitude. 
+> Nuli and I collapsed by the river at almost the same time. She, ever the stiff-necked beast, got back to her hooves, staggered towards me, and tried to ram me with her horn ... before she ultimately passed out. It was her victory. She wanted to win and fulfilled her wish to the detriment of her own safety. The bearer of duty and authority must be armed with such mental fortitude.
 >
 > You definitely know my third mentor. She is Tianshi Tan. \
 > I actually met her soon after I joined the army. She swaggered into our camp during our R&R. I was at first confused and thought someone accidentally let a brat into our camp. But when the "brat" kicked the high-ranking officers away when they tried to stop her, I suddenly realized that she was Old Tianshi Tan, the one-girl army who stood watch over the Polar North. \
-> Tianshi Tan kept asking me all sorts of questions during that encounter. She probably kept HAS off my back during the several occasions when I acted out of recklessness... I later conversed with Tianshi Tan about our first encounter, and she told me that she saw, at first glance, that I was burning with impatience. She described me as fine steel that could not be forged into a proper blade. I was the problem, and I needed proper grinding and polishing. The only thing she could do was to get me into the battlefield where I might find my answers. 
+> Tianshi Tan kept asking me all sorts of questions during that encounter. She probably kept HAS off my back during the several occasions when I acted out of recklessness... I later conversed with Tianshi Tan about our first encounter, and she told me that she saw, at first glance, that I was burning with impatience. She described me as fine steel that could not be forged into a proper blade. I was the problem, and I needed proper grinding and polishing. The only thing she could do was to get me into the battlefield where I might find my answers.
 >
 > "Enough! Sheesh! It was a simple question, but you kept rambling on and on and on. How many mentors did you have anyway?" \
 > "Quite a few, Lady Si. A youth from Pan'an Village taught me how to raise burdenbeasts. A vendor of Luoyi gave me lessons on improving my incense mix. An Aldertone in the wildlands taught me how to sing. An Asphalt Roundabout trucker taught me to brew sweet kohl with bitter fruits... From a group of three, one can most certainly find a mentor." \

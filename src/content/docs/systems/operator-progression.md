@@ -1,7 +1,7 @@
 ---
 title: Operator progression
 description: "Arknights: Endfield operators reach level 90 in four promotions; only Promotion IV costs vary by operator."
-appliesTo: "Arknights: Endfield, global service, Version 1.7; all 35 operators"
+appliesTo: "Arknights: Endfield, global service, Version 1.7; all 36 operators"
 caveat: "Promotions I to III cost the same for every operator. Promotion IV differs only in which rare material and which fungus it takes, and that follows the operator, not the rarity: a 4-star pays the same 100,000 T-Creds and 36 Protosets as a 6-star."
 lastVerified: 2026-11-26
 effectiveDate: 2026-11-25
@@ -13,6 +13,10 @@ aliases:
 sources:
   - title: "warfarin.wiki, operator pages (promotions, talents, skills, potentials in game data 1.7)"
     url: https://warfarin.wiki/en/operators
+  - title: "warfarin.wiki, Mimino (promotions, talents and skill values, game data 1.7)"
+    url: https://warfarin.wiki/en/operators/mimino
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "warfarin.wiki, Laevatain (attribute texts and skill multipliers, game data 1.7)"
     url: https://warfarin.wiki/en/operators/laevatain
   - title: "warfarin.wiki, tutorial Operator Upgrades (game data 1.7)"
@@ -41,7 +45,7 @@ sources:
 
 ## Levels and promotion
 
-An operator reaches level 90 through four promotions, which raise the level cap to 40, 60, 80 and 90. Promotions I to III take the same materials for all 35 operators; Promotion IV takes Protoset ×36, T-Creds ×100,000, 20 of one rare material and 8 of one fungus, and only those two items change from operator to operator. Rarity changes none of the costs.
+An operator reaches level 90 through four promotions, which raise the level cap to 40, 60, 80 and 90. Promotions I to III take the same materials for all 36 operators; Promotion IV takes Protoset ×36, T-Creds ×100,000, 20 of one rare material and 8 of one fungus, and only those two items change from operator to operator. Rarity changes none of the costs.
 
 ## Level caps and promotion materials
 
@@ -69,7 +73,7 @@ Level 1 to 90 with all four promotions therefore takes 1,792,290 EXP and T-Creds
 
 ## Promotion IV materials of every operator
 
-Six rare materials and three fungi share out the 35 operators. Metadiastima Photoemission Tube serves 9 operators, Triphasic Nanoflake 7, Tachyon Screening Lattice, Quadrant Fitting Fluid and D96 Steel Sample 4 six each, and Warp Plasma-Coated Slide only Si. Cosmagaric serves 15, Bloodcap 15 and Talos Cap 5. Talos Cap came with Version 1.4 as a new promotion material, and Warp Plasma-Coated Slide with Version 1.6 as a new rare progression material.
+Six rare materials and three fungi share out the 36 operators. Metadiastima Photoemission Tube serves 9 operators, Triphasic Nanoflake 7, Tachyon Screening Lattice, Quadrant Fitting Fluid and D96 Steel Sample 4 six each, and Warp Plasma-Coated Slide 2 (Mimino and Si). Cosmagaric serves 15, Bloodcap 15 and Talos Cap 6. Talos Cap came with Version 1.4 as a new promotion material, and Warp Plasma-Coated Slide with Version 1.6 as a new rare progression material.
 
 | Operator | Rarity | Rare material ×20 | Fungus ×8 |
 | --- | --- | --- | --- |
@@ -98,6 +102,7 @@ Six rare materials and three fungi share out the 35 operators. Metadiastima Phot
 | [Avywenna](/operators/avywenna/) | 5-star | Tachyon Screening Lattice | Bloodcap |
 | [Chen Qianyu](/operators/chen-qianyu/) | 5-star | Quadrant Fitting Fluid | Cosmagaric |
 | [Da Pan](/operators/da-pan/) | 5-star | Triphasic Nanoflake | Bloodcap |
+| [Mimino](/operators/mimino/) | 5-star | Warp Plasma-Coated Slide | Talos Cap |
 | [Perlica](/operators/perlica/) | 5-star | Tachyon Screening Lattice | Bloodcap |
 | [Purrchena](/operators/purrchena/) | 5-star | D96 Steel Sample 4 | Talos Cap |
 | [Snowshine](/operators/snowshine/) | 5-star | Quadrant Fitting Fluid | Bloodcap |
@@ -133,7 +138,7 @@ Levels 2 to 9 also take one or two of a plant material, and Mastery levels take 
 What a level changes:
 
 - Damage multipliers rise; Laevatain's battle skill Smouldering Fire goes from 62% to 140% for its base explosion between level 1 and level 12.
-- No SP cost, Ultimate Energy cost or ultimate cooldown changes with level. Only combo skill cooldowns do: at level 12 they are 1 s shorter for 23 operators and 2 s shorter for 10; [Arclight](/operators/arclight/)'s stays at 3 s.
+- No SP cost, Ultimate Energy cost or ultimate cooldown changes with level. Only combo skill cooldowns do: at level 12 they are 1 s shorter for 24 operators and 2 s shorter for 11; [Arclight](/operators/arclight/)'s stays at 3 s.
 
 ## Talents and the Ability Matrix
 
@@ -143,9 +148,9 @@ Every operator has two talents, unlocked and upgraded by promotion:
 
 | First talent | Second talent | Operators |
 | --- | --- | --- |
-| Promotion I, upgraded at II | Promotion II, upgraded at III | 27 operators |
+| Promotion I, upgraded at II | Promotion II, upgraded at III | 28 operators |
 | Promotion I, upgraded at II | Promotion III | [Akekuri](/operators/akekuri/), [Perlica](/operators/perlica/), [Xaihi](/operators/xaihi/) |
-| From the start, upgraded at I and III | Promotion II, upgraded at III | [Laevatain](/operators/laevatain/), [Typhoeus](/operators/typhoeus/) |
+| From the start, upgraded at I and III | Promotion II, upgraded at III | [Kay](/operators/kay/), [Laevatain](/operators/laevatain/), [Typhoeus](/operators/typhoeus/) |
 | From the start, upgraded at II | Promotion I, upgraded at III | [Arcane](/operators/arcane/) |
 | From the start, upgraded at I and II | Promotion II | [Ardelia](/operators/ardelia/) |
 
@@ -159,7 +164,7 @@ Every operator has four attributes. Each raises one stat; on top of that, the op
 
 | Attribute | Raises | Main attribute of |
 | --- | --- | --- |
-| Strength | Base HP | 9 operators |
+| Strength | Base HP | 11 operators |
 | Agility | Physical Resistance | 10 operators |
 | Intellect | Arts Resistance | 7 operators |
 | Will | Treatment received | 8 operators |

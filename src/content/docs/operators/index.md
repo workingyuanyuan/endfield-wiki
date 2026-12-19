@@ -64,7 +64,7 @@ The Chinese column gives the Traditional Chinese name, then the Simplified Chine
 | [Avywenna](/operators/avywenna/) | 艾維文娜 / 艾维文娜 | 5 | Striker | Electric |
 | [Chen Qianyu](/operators/chen-qianyu/) | 陳千語 / 陈千语 | 5 | Guard | Physical |
 | [Da Pan](/operators/da-pan/) | 大潘 | 5 | Striker | Physical |
-| Mimino | 米米諾 / 米米诺 | 5 | Supporter | Physical |
+| [Mimino](/operators/mimino/) | 米米諾 / 米米诺 | 5 | Supporter | Physical |
 | [Perlica](/operators/perlica/) | 佩麗卡 / 佩丽卡 | 5 | Caster | Electric |
 | [Purrchena](/operators/purrchena/) | 噗切娜 | 5 | Defender | Physical |
 | [Snowshine](/operators/snowshine/) | 晝雪 / 昼雪 | 5 | Defender | Cryo |

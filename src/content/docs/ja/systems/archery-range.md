@@ -12,21 +12,21 @@ aliases:
   - "티프로스의 활터"
 sources:
   - title: "ゲーム内のティフォロスの射場のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "レベル、TyphoeaArcheryLevelTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TyphoeaArcheryLevelTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TyphoeaArcheryLevelTable.json
   - title: "矢のチップ、TyphoeaArcheryChipTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TyphoeaArcheryChipTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TyphoeaArcheryChipTable.json
   - title: "模擬訓練のステージ、TyphoeaArcherySimulateTrainTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TyphoeaArcherySimulateTrainTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TyphoeaArcherySimulateTrainTable.json
   - title: "日常訓練のステージ、TyphoeaArcheryDailyTrainTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TyphoeaArcheryDailyTrainTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TyphoeaArcheryDailyTrainTable.json
   - title: "各ステージの的、DungeonTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/DungeonTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/DungeonTable.json
   - title: "初回報酬、RewardTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/RewardTable.json
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/RewardTable.json
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki、Typhoeus's Archery Range"
     url: https://endfield.wiki.gg/wiki/Typhoeus%27s_Archery_Range
 ---

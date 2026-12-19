@@ -1,10 +1,10 @@
 ---
 title: "武器一覧"
-description: "『アークナイツ：エンドフィールド』のバージョン1.7の武器は86種。"
+description: "『アークナイツ：エンドフィールド』のバージョン1.7の武器は87種。"
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。一覧はゲームデータ 1.7 による"
 caveat: "オペレーターのスカウトでは武器は出ない。1回引くごとに武庫配給がもらえ、武庫申請に使う。星6武器は武庫申請と武庫交換所で手に入る。"
-lastVerified: 2026-12-12
-effectiveDate: 2026-11-04
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Weapons list"
   - "武器列表"
@@ -14,8 +14,8 @@ sources:
     url: https://warfarin.wiki/en/weapons
   - title: "「人煙の牽く天河」特別スカウトのお知らせ（武庫配給）"
     url: https://endfield.gryphline.com/en-us/news/7012
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 
@@ -25,7 +25,7 @@ sources:
 | --- | --- | --- | --- | --- | --- |
 | アーツユニット | 12 | 5 | 2 | 1 | 20 |
 | 大剣 | 9 | 4 | 2 | 1 | 16 |
-| 拳銃 | 6 | 3 | 2 | 1 | 12 |
+| 拳銃 | 6 | 4 | 2 | 1 | 13 |
 | 長柄武器 | 9 | 3 | 2 | 1 | 15 |
 | 片手剣 | 13 | 7 | 2 | 1 | 23 |
 
@@ -108,10 +108,11 @@ sources:
 | 同類共食 | Clannibal | 6 | 50 → 490 | メイン能力UP、アーツダメージUP、付術 | ウルフガード |
 | 望郷 | Home Longing | 6 | 50 → 490 | 敏捷UP、寒冷ダメージUP、圧制 | タンタン |
 | ナビゲーター | Navigator | 6 | 50 → 490 | 知性UP、寒冷ダメージUP、付術 | フローライト、タンタン、イヴォンヌ |
-| 楔 | Wedge | 6 | 51 → 500 | メイン能力UP、会心率UP、付術 | ウルフガード、イヴォンヌ |
-| O.B.J.迅速 | OBJ Velocitous | 5 | 42 → 411 | 敏捷UP、必殺技効率UP、噴発 | フローライト |
+| 楔 | Wedge | 6 | 51 → 500 | メイン能力UP、会心率UP、付術 | ミミノ、ウルフガード、イヴォンヌ |
+| O.B.J.迅速 | OBJ Velocitous | 5 | 42 → 411 | 敏捷UP、必殺技効率UP、噴発 | フローライト、ミミノ |
 | 作品：衆生 | Opus: The Living | 5 | 42 → 411 | 敏捷UP、アーツダメージUP、付術 | フローライト、タンタン、イヴォンヌ |
 | 合理的決別 | Rational Farewell | 5 | 42 → 411 | 筋力UP、灼熱ダメージUP、追襲 | ウルフガード |
+| ライジングスター | Star of Tomorrow | 5 | 42 → 411 | 筋力UP、必殺技効率UP、強攻 | ミミノ |
 | ロアーガード | Howling Guard | 4 | 34 → 341 | 知性UP、攻撃力UP、圧制 |  |
 | 長路 | Long Road | 4 | 34 → 341 | 筋力UP、アーツダメージUP、追襲 | ウルフガード |
 | ペッコ5 | Peco 5 | 3 | 29 → 283 | なし |  |

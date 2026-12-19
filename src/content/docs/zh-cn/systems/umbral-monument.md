@@ -12,19 +12,19 @@ aliases:
   - "그림자 이정표"
 sources:
   - title: "系列，DungeonSeriesTable（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/DungeonSeriesTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/DungeonSeriesTable.json
   - title: "关卡、敌人与机制，DungeonTable（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/DungeonTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/DungeonTable.json
   - title: "各关卡的解锁条件，GameMechanicConditionTable（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/GameMechanicConditionTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/GameMechanicConditionTable.json
   - title: "玩法的解锁条件，ActivityTable（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/ActivityTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/ActivityTable.json
   - title: "首通奖励，RewardTable（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/RewardTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/RewardTable.json
   - title: "敌人名称，EnemyTemplateDisplayInfoTable（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/EnemyTemplateDisplayInfoTable.json
-  - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/EnemyTemplateDisplayInfoTable.json
+  - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "「新潮起，故渊离」版本更新说明"
     url: https://endfield.gryphline.com/en-us/news/8907
   - title: "「春晓时」版本更新说明"
@@ -42,11 +42,11 @@ sources:
   - title: "Endfield Talos Wiki 的 Umbral Monument 页"
     url: https://endfield.wiki.gg/wiki/Umbral_Monument
   - title: "每次失衡的攻击力提升，buff_eny_0045_agtrinit_poisebreak_hdg034（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_poisebreak_hdg034.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/Json/BuffData/buff_eny_0045_agtrinit_poisebreak_hdg034.json
   - title: "每次重组的最大生命值与失衡值上限提升，buff_eny_0045_agtrinit_hdg034_changebuff（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_changebuff.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/Json/BuffData/buff_eny_0045_agtrinit_hdg034_changebuff.json
   - title: "便捷工具冷却时间，buff_eny_0045_agtrinit_hdg034_createtree（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/Json/BuffData/buff_eny_0045_agtrinit_hdg034_createtree.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/Json/BuffData/buff_eny_0045_agtrinit_hdg034_createtree.json
 ---
 
 ## 规则

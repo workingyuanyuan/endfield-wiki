@@ -39,7 +39,7 @@ NPC = ['shop_common_map01_lv001_1', 'shop_common_map01_lv001_2', 'shop_common_ma
 OTHER = {'domainshop_map01', 'domainshop_map02', 'shop_spaceship_credit', 'shop_trstar', 'shop_inn_management', 'shop_pay_token'}
 ELSEWHERE = {'shop_pay_weapon'}   # Arsenal Exchange: systems/arsenal
 OUT = {'shop_activity_contingency_contract_0', 'shop_activity_contingency_contract_1',   # event shops
-       'shop_activity_limited_formula_1', 'shop_activity_limited_formula_2',
+       'shop_activity_limited_formula_1', 'shop_activity_limited_formula_2', 'shop_activity_card_v1d7',
        'shop_pay_gift_pack', 'shop_pay_originium_recharge', 'shop_pay_recommend'}        # real money, no goods here
 STOCK_TAGS = ['household', 'industry', 'crafts']
 TERMS = ['Stock Redistribution', 'Staple Goods', 'Elastic Goods', 'Arsenal Exchange', 'Dijiang', 'Innkeeping']

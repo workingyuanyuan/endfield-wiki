@@ -1,17 +1,17 @@
 ---
 title: "Operator files"
-description: "The files, voice lines and chats of the 35 operators of Arknights: Endfield."
+description: "The files, voice lines and chats of the 36 operators of Arknights: Endfield."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7"
 caveat: "Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "幹員檔案"
   - "干员档案"
   - "プロファイル"
   - "오퍼레이터 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 | Operator | Files | Voice lines | Chats |
@@ -39,6 +39,7 @@ sources:
 | [Lifeng's file](/story/lifeng/) | 6 | 83 | 4 |
 | [Liino's file](/story/liino/) | 6 | 81 | 3 |
 | [Mi Fu's file](/story/mi-fu/) | 6 | 81 | 0 |
+| [Mimino's file](/story/mimino/) | 6 | 81 | 0 |
 | [Perlica's file](/story/perlica/) | 6 | 84 | 13 |
 | [Pogranichnik's file](/story/pogranichnik/) | 6 | 82 | 3 |
 | [Purrchena's file](/story/purrchena/) | 6 | 81 | 0 |

@@ -3,15 +3,15 @@ title: "Antal's file"
 description: "Antal's 6 operator files, 80 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "安塔爾的檔案"
   - "安塔尔的档案"
   - "アンタルのプロファイル"
   - "안탈의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: April 10 \
 > RACE: Savra \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Normal \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Antal is a member of Operations Team Z7. He was previously involved in Endfield Industries' Originium machine automation research project. Antal later transferred to the Specialist Tech Division following Operator Akekuri's special recommendations. 
+> Operator Antal is a member of Operations Team Z7. He was previously involved in Endfield Industries' Originium machine automation research project. Antal later transferred to the Specialist Tech Division following Operator Akekuri's special recommendations.
 >
 > Antal never hides his thoughts. When I asked him about his academic background as part of my routine inquiry process, he provided a comprehensive list of courses he took in every semester as well as his academic achievements... Nevertheless, this proves that Antal is passionate about his field of expertise and solemnly responds to various questions. \
 > As I was preparing to conclude the interview, which Antal had extended to nearly three hours, he curiously asked me if I have a humor-appreciation system. He also offered to test the system for me, if I did not mind. \
@@ -56,7 +56,7 @@ sources:
 > If we only look at Antal's current performance in training sessions, I have reasons to believe that he lacks direct combat capabilities. \
 > He is skilled at offering fire support for his teammates with his self-customized staff and orbiters. However, he seldom casts his own Originium Arts. \
 > Perhaps we can continue to monitor his performance in actual field battles. \
-> — An instructor's notes 
+> — An instructor's notes
 >
 > DOCUMENT: A certain log that requires sufficient authority level \
 > According to reports by members of Operations Team Z7, Antal is exceptionally skilled in Originium Arts. His ability to cast the Arts far exceeds that of other operators in his cohort. When conducting a certain operation, Op Team Z7 members witnessed how Antal, in a crucial moment, positioned himself before the hostage. The operator used his Originium Arts to instantly disintegrate the greatsword swung by the attacking Landbreaker, and saved both himself and the hostage. \
@@ -71,10 +71,10 @@ sources:
 > Antal was born in a normal household in the Free City of New Wrankwood. He spent most of his childhood growing up in a household Originium appliance repair shop belonging to his grandmother. \
 > Although Antal lived in a place known for its entertainment industry, he had no interest in the movies or performance industries. Instead, he preferred lying on the table and looking at his grandmother work — Her jobs include repairing a faulty refrigerator and swapping out its Originium starter component, or restoring a television with a shattered screen and severely damaged mainboard to mint conditions... The old repairlady had jobs everyday, but she never neglected her grandson. When she had time, she would personally design and make various toys such as mini sports cars and powered combo-puzzle cubes for the lad. Hence, Antal grew up very much loved and never felt lonely. Years of influence from his grandmother gave Antal an outstanding talent for assembling and taking apart Originium devices. He successfully secured a full scholarship in an academy and chose a major related to applications of Originium automation. \
 > The academy where Antal studied at was known for its conservative atmosphere. The youth, however, was not an adherent to the rules. When his novel inventions failed to acquire the favor of his professors, he chose to continue his project in private. For his academic excellence, Antal became the valedictorian for the graduation ceremony. He mounted his latest invention on his back — an automated Originium-powered robot arm, and enthusiastically used it to wave at the professors who once scoffed at the idea. And then suddenly, the open hand of the robot lowered four of its fingers, save for one that remained still and fully extended. \
-> Although the incident left quite a psychological trauma to members of the academy's administration, Antal was still able to graduate. However, no one in the academy was willing to offer letters of recommendation to his potential employers. Endfield Industries initiated a talent recruitment drive in cities near New Wrankwood a while later. The advanced technologies and pioneering spirit of the company seized Antal by his heart. He then submitted his resume to Endfield. After the interview, Antal was chosen by Operator Akekuri who was setting up an operations team of her own. He later became a formal member of Operations Team Z7. 
+> Although the incident left quite a psychological trauma to members of the academy's administration, Antal was still able to graduate. However, no one in the academy was willing to offer letters of recommendation to his potential employers. Endfield Industries initiated a talent recruitment drive in cities near New Wrankwood a while later. The advanced technologies and pioneering spirit of the company seized Antal by his heart. He then submitted his resume to Endfield. After the interview, Antal was chosen by Operator Akekuri who was setting up an operations team of her own. He later became a formal member of Operations Team Z7.
 >
 > Oh... I only realized this after special training. The guy is pretty close to a true genius. \
-> — Maze 
+> — Maze
 >
 > Pretty close? \
 > — Caster operator in the same training cohort
@@ -88,7 +88,7 @@ sources:
 > I know you've sent plushes of movie characters, outfits of classic movie stars, and other limited edition movie posters so that I can use these to befriend other individuals. You have been doing this since I was attending the academy — However, those classmates of mine simply stashed the collectibles they received inside their closets and never showed them again. Your following letter told me not to be sad. I really wasn't, grandmother. It is just like what I've told you. Their reactions and responses will not influence my attitude towards them. \
 > My colleagues at Endfield are not like the classmates I have in the academy. The Endfielders never turned me down nor rejected my ideas. Life is here is good, and I enjoy more liberties. There is something else that I intend to tell you. My communication skills have vastly improved thanks to the instructions provided by my Z7 teammates and constant side-by-side training offered by the Endministrator. \
 > You once worried that my personality might start to conflict with my superior, but my current situation proves your worries are unnecessary. Our meetings have been enjoyable and the Endmin happily accepts everything I share. This also explains why I have been writing less to you. You no longer need to be concerned about my lack of friends. It is not about taking and giving, but mutual sincerity to explore and discuss everything about each other... I believe I have completely understood the true meaning of "friendship". \
-> Also, your request for passing on a message to the Endministrator has been carried out by me. The Endmin is enthusiastic and even said that the meeting with you should have taken place much earlier. 
+> Also, your request for passing on a message to the Endministrator has been carried out by me. The Endmin is enthusiastic and even said that the meeting with you should have taken place much earlier.
 >
 > Antal
 

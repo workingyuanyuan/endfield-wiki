@@ -3,15 +3,15 @@ title: "Catcher's file"
 description: "Catcher's 6 operator files, 80 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "卡契爾的檔案"
   - "卡契尔的档案"
   - "キャッチャーのプロファイル"
   - "카치르의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,19 +24,19 @@ sources:
 > DOB: August 16 \
 > RACE: Perro \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive (infected), based on medical examination reports. 
+> Oripathy positive (infected), based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
 > COMBAT SKILL: Standard \
 > TACTICAL ACUMEN: Standard \
-> ORIGINIUM ARTS ASSIMILATION: Standard 
+> ORIGINIUM ARTS ASSIMILATION: Standard
 >
 > Given Operator Catcher's medical history, his test results actually astounded us. We could hardly imagine how he managed to raise his physiological strength to his current levels despite his health disadvantages. Having reviewed numerous concerns, the Medical Division shall closely monitor Operator Catcher's regular health examinations in the future.
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Catcher (ID name: Ruy van Catcher) was born to a military family in the Civilization Band. Following Operator Akekuri's applications, Catcher is now a member of Operations Team Z7. 
+> Operator Catcher (ID name: Ruy van Catcher) was born to a military family in the Civilization Band. Following Operator Akekuri's applications, Catcher is now a member of Operations Team Z7.
 >
 > Existing operational feedback reports indicate that Mr. Catcher is the most reliable operator of Z7. He has never been absent from duty, always hands in his reports on time, does not engage in habits of vice, and is an exceptional team player. \
 > However, we have noticed that Mr. Catcher has a tendency to place extremely severe demands on himself (which may be a result of his childhood influences). Simply put, he often forces himself to take on operational duties and goals that were not originally assigned to him. When assigning tasks to Mr. Catcher, we advise referencing, where possible, the recommendations of Op Team Z7 Captain Akekuri. \
@@ -44,16 +44,16 @@ sources:
 
 ### FILE 1
 
-> Catcher is, without a doubt, the most trusted member of Op Z7. Though he seemed more comfortable hanging back in silence and appeared disinterested in the chatter around him, Catcher would immediately provide a fitting response whenever he was mentioned in conversation. We have reason to believe that he heard everything, from start to finish. 
+> Catcher is, without a doubt, the most trusted member of Op Z7. Though he seemed more comfortable hanging back in silence and appeared disinterested in the chatter around him, Catcher would immediately provide a fitting response whenever he was mentioned in conversation. We have reason to believe that he heard everything, from start to finish.
 >
 > That's right. You can't pick a bone with our omni-butler. Sometimes I suspect he writes a review report after every operation — and even reads the ones he wrote earlier. Why? Because I don't think any ordinary person could remember that they forgot to bring a flashlight three operations ago. I know I couldn't. \
-> — Fluorite 
+> — Fluorite
 >
 > Catcher is so simple and straightforward that he felt kinda unreal... He's got control over his face, just as good as Antal. His expressions hardly change... Yeah, except for that time when I accidentally threw some cream cake onto his greatsword. It was a cream cake I left lying around for a week... I saw Catcher frowning at me for the first time. He's incredibly restrained and controlled. \
-> — Estella 
+> — Estella
 >
 > He is an expert in solving difficult issues and appreciates the importance of being a listener. However, he is a human of few words, and his social skills are potentially worrying. Fortunately, he knows how to roast fowl fillets, and the flavor in on par with those roasted by my own grandmother. Hence, there is nothing to worry about — people who can roast fowl properly can handle anything that comes their way. \
-> — Antal 
+> — Antal
 >
 > Everyone thinks that Catcher is the "Z7 teammate that I'm least worried about", but I disagree. He has a habit of putting the feelings and needs of others before his own, both in business and in private ... and that's definitely not something I like to see as the Z7 team captain. So, whenever I see Catcher taking on extra work without being asked to, I adjust his subsequent task assignments. I don't want him overworking himself. \
 > — Akekuri
@@ -106,7 +106,7 @@ sources:
 > "So please pay close attention to your health. Don't forget the promise you made to me and our broder. And don't forget what Papa and Mama told you, k?" \
 > "Finally, happy birthday, Ruy. You're the baby broder I am always worried about." \
 > "Your sister will always keep you in my heart." \
-> (End of recorded audio file) 
+> (End of recorded audio file)
 >
 > "Turns out to be my birthday gift this year... Ugh. Forget it. At least it's better than the Octo-Herbal Tisane Mega Giftpack last year."
 
@@ -119,17 +119,17 @@ sources:
 > AGE: 4 yo \
 > ADMISSION DATE: Aug 15 \
 > INSTITUTION: Browning Hospital, Free City of Alloycarrot \
-> ATTENDING PHYSICIAN: Raman Harrent 
+> ATTENDING PHYSICIAN: Raman Harrent
 >
-> PRESENT ILLNESS: Patient was injured by an accidental Originium device failure 3 hours ago, resulting in minor injuries to the cervical vertebrae. Patient symptoms 1 hour after admission include: dizziness, hyperhidrosis, weakness of the lower limbs, and nausea. Patient also exhibits giddiness and reduced consciousness after onset of symptoms. Tests reveal continuous reduction in muscle strength. Recommend immediate hospitalization and surgical treatment. 
+> PRESENT ILLNESS: Patient was injured by an accidental Originium device failure 3 hours ago, resulting in minor injuries to the cervical vertebrae. Patient symptoms 1 hour after admission include: dizziness, hyperhidrosis, weakness of the lower limbs, and nausea. Patient also exhibits giddiness and reduced consciousness after onset of symptoms. Tests reveal continuous reduction in muscle strength. Recommend immediate hospitalization and surgical treatment.
 >
-> DIAGNOSIS: Acute Oripathy with accompanying complications. Continue monitoring. 
+> DIAGNOSIS: Acute Oripathy with accompanying complications. Continue monitoring.
 >
 > DOCUMENT: Medical logs from 10 years ago \
-> "Young Master Catcher, as your attending physician, I believe I am obliged to give you these reminders. Conclusions based on our current medical monitoring tell us that your Oripathy is now under control. However, your physical strength and fortitude are now far below average. You might need to spend quite a bit of time in bed. I'll also advise against getting off bed or moving around. Any action that unnecessarily stresses your body might endanger your life... I hope you can pay attention to that, you and your family." 
+> "Young Master Catcher, as your attending physician, I believe I am obliged to give you these reminders. Conclusions based on our current medical monitoring tell us that your Oripathy is now under control. However, your physical strength and fortitude are now far below average. You might need to spend quite a bit of time in bed. I'll also advise against getting off bed or moving around. Any action that unnecessarily stresses your body might endanger your life... I hope you can pay attention to that, you and your family."
 >
 > DOCUMENT: Medical logs from 6 years ago \
-> "Once again I must emphasize, Young Master... Okay. Perhaps you prefer it that I address you as Mr. Catcher. Well then, Mr. Catcher, though there is no sign that your sickness has worsened, your physical exercises have far exceeded the levels I've recommended for your case. It is with my strongest advice that you attend at least 3 rounds of full physical examinations and my personal inquiries at the hospital in the coming months. And ... if you decide to persist in rehabilitative exercises of such excessive nature, please make sure you do so in the presence of a family member or professional caretaker within ten yards of yourself. I am also prescribing you another list of medication. But also keep in mind that given the state of your health, even the most effective pharmaceutical products would have limited use... 
+> "Once again I must emphasize, Young Master... Okay. Perhaps you prefer it that I address you as Mr. Catcher. Well then, Mr. Catcher, though there is no sign that your sickness has worsened, your physical exercises have far exceeded the levels I've recommended for your case. It is with my strongest advice that you attend at least 3 rounds of full physical examinations and my personal inquiries at the hospital in the coming months. And ... if you decide to persist in rehabilitative exercises of such excessive nature, please make sure you do so in the presence of a family member or professional caretaker within ten yards of yourself. I am also prescribing you another list of medication. But also keep in mind that given the state of your health, even the most effective pharmaceutical products would have limited use...
 >
 > DOCUMENT: Medical logs from 2 years ago \
 > "Okay. I am now forced to admit there are certain things ... certain accidents in the world that go against medical norms. Mr. Catcher, it is by 'miracle' ... but also primarily your personal force of will and determination, that you have molded your body to its current standards... I did not expect to see a second case of such phenomenal and dramatic recovery as yours. Of course, as your attending physician, I still hope you'll come in for your semiannual examinations, just to be on the safe side."

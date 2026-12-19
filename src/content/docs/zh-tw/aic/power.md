@@ -52,9 +52,9 @@ sources:
   - title: 「丹青渡」版本更新說明
     url: https://endfield.gryphline.com/en-us/news/9560
   - title: "燃料表 FactoryFuelItemTable（遊戲資料 1.7）：高容量武陵電池"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFuelItemTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFuelItemTable.json
   - title: "配方表 FactoryMachineCraftTable（遊戲資料 1.7）：高容量武陵電池"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryMachineCraftTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryMachineCraftTable.json
 ---
 
 ## 工廠為什麼沒電

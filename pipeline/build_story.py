@@ -20,16 +20,16 @@ import build_pages as bp  # noqa: E402
 
 ROOT = bp.ROOT
 DOCS = bp.DOCS
-TODAY = '2026-11-26'
+TODAY = '2026-12-19'
 EN, ZH, CN, JA, KO = 'en', 'zh-TW', 'zh-CN', 'ja', 'ko'
 LANGS = (EN, ZH, CN, JA, KO)
 FOLDER = {EN: '', ZH: 'zh-tw', CN: 'zh-cn', JA: 'ja', KO: 'ko'}
 PRE = {lang: ('/' + f if f else '') for lang, f in FOLDER.items()}
 MAX_DESC = {EN: 110, ZH: 70, CN: 70, JA: 70, KO: 90}
 TERMS = json.load(open(os.path.join(ROOT, 'records', 'story', 'terms.json'), encoding='utf8'))
-SOURCE_TITLE = {EN: 'rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)', ZH: 'rmxlinux/EndfieldData 遊戲資料表（1.7，2026-11-25）',
-                CN: 'rmxlinux/EndfieldData 游戏资料表（1.7，2026-11-25）', JA: 'rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）',
-                KO: 'rmxlinux/EndfieldData 게임 데이터 테이블(1.7, 2026-11-25)'}
+SOURCE_TITLE = {EN: 'rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)', ZH: 'rmxlinux/EndfieldData 遊戲資料表（1.7，2026-12-16）',
+                CN: 'rmxlinux/EndfieldData 游戏资料表（1.7，2026-12-16）', JA: 'rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）',
+                KO: 'rmxlinux/EndfieldData 게임 데이터 테이블(1.7, 2026-12-16)'}
 
 
 def L(lang, en, zh, cn, ja, ko):
@@ -52,7 +52,7 @@ def quoted(s):
     """Game text as a block quote, its line breaks kept."""
     out = []
     for para in s.split('\n\n'):
-        lines = [x for x in esc(para).split('\n')]
+        lines = esc(para.rstrip(' ')).split('\n')
         out.append('\n'.join('> ' + x + ('\\' if k < len(lines) - 1 and x else '') for k, x in enumerate(lines)))
     return '\n>\n'.join(out)
 

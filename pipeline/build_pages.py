@@ -134,8 +134,8 @@ RECOMMEND = load('recommend.json')
 BASE = load('base-skills.json')
 ESSENCE = load('weapon-essence.json')
 WEAPON = {w['id']: w for w in load('weapons.json')}
-GAME_TABLES = (RECOMMEND['source'], {EN: 'rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)', ZH: 'rmxlinux/EndfieldData 遊戲資料表（1.7，2026-11-25）',
-                                     JA: 'rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）', KO: 'rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)'})
+GAME_TABLES = (RECOMMEND['source'], {EN: 'rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)', ZH: 'rmxlinux/EndfieldData 遊戲資料表（1.7，2026-12-16）',
+                                     JA: 'rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）', KO: 'rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)'})
 ATTR_KEY = {'Strength': 'str', 'Agility': 'agi', 'Intellect': 'int', 'Will': 'will'}
 def percent(v):
     return f"{round(v * 100, 2):g}%"
@@ -176,7 +176,7 @@ def point(p, lang):
     v = LATEST if p['version'] == 'next' else p['version']
     if p['kind'] == 'release' and v == '1.0':
         return {EN: 'Release, 2026-01-22', ZH: '公測，2026-01-22', JA: '正式リリース（2026-01-22）', KO: '정식 출시(2026-01-22)'}[lang]
-    if p['kind'] != 'release' and p['version'] == 'next':
+    if p['kind'] == 'versionEnd' or (p['kind'] != 'release' and p['version'] == 'next'):
         return {EN: f'End of Version {v}', ZH: f'{v} 版結束', JA: f'バージョン{v}終了', KO: f'{v} 버전 종료'}[lang]
     d = VERSIONS[v]['asia']
     return {EN: f"Version {v} update, {d}", ZH: f"{v} 版更新，{d}", JA: f"バージョン{v}アップデート（{d}）", KO: f"{v} 버전 업데이트({d})"}[lang]
@@ -230,11 +230,12 @@ def describe(op, st, lang):
                 JA: f"「{own[JA]}」で{J('UP')}対象となった限定オペレーターである", KO: f"「{own[KO]}」에서 {K('UP')} 대상이었던 한정 오퍼레이터이다"}[lang]
     else:
         key = 'starting' if st.get('starting') else st['kind']
+        v = st.get('version')
         tail = {
             'standard6': {EN: 'in the standard headhunting roster', ZH: '在常駐尋訪名單內', JA: f"恒常の{J('Headhunting')}対象である", KO: f"상시 {K('Headhunting')} 명단에 있다"},
             'standard': {EN: 'in the standard headhunting roster', ZH: '在常駐尋訪名單內', JA: f"恒常の{J('Headhunting')}対象である", KO: f"상시 {K('Headhunting')} 명단에 있다"},
             'starting': {EN: 'every account starts with this operator', ZH: '每個帳號開局就擁有', JA: 'どのアカウントも最初から所持している', KO: '모든 계정이 처음부터 보유한다'},
-            'reward': {EN: 'given by a Version 1.5 event', ZH: '1.5 版活動贈送的幹員', JA: 'バージョン1.5のイベントで配布された', KO: '1.5 버전 이벤트에서 지급되었다'},
+            'reward': {EN: f'given by a Version {v} event', ZH: f'{v} 版活動贈送的幹員', JA: f'バージョン{v}のイベントで配布された', KO: f'{v} 버전 이벤트에서 지급되었다'},
         }[key][lang]
     out = {EN: f'{n} is a {r}-star {el} {cl} with {we}; {tail}.', ZH: f'{n}是 {r} 星{el}{cl}幹員，使用{w}；{tail}。',
            JA: f'{n}は{ja_who}で、{tail}。', KO: f'{josa(n, TOPIC)} {ko_who}로, {tail}.'}[lang]
@@ -335,6 +336,11 @@ def obtain(op, st, lang):
         ev, extra = st['event'][lang], st['with'][lang]
         start, end = st['opens']['at'], point(st['closes'], lang)
         v = st['version']
+        if st.get('maxPotential'):
+            return [{EN: f"{ev} runs from {start} to the {end[0].lower() + end[1:]}. After unlocking the Event Center, players can log in and play different modes during the event to claim {n} and the 5-star weapon {extra}, both at max potential.",
+                     ZH: f'「{ev}」的活動時間為 {start} 至 {end}。解鎖活動中心後，在活動期間登入並參與各類玩法，可領取{n}與 5 星武器{extra}，兩者皆為滿潛能。',
+                     JA: f'「{ev}」の開催期間は{start}から{end}まで。イベント参加解放後、期間中にログインして各種コンテンツをプレイすると、{n}と星5武器{extra}をどちらも潜在MAXで入手できる。',
+                     KO: f'「{ev}」 기간은 {start}부터 {end}까지다. 이벤트 센터를 잠금 해제한 뒤 기간 중에 접속해 각종 콘텐츠를 플레이하면 {josa(n, AND)} 5성 무기 {josa(extra, OBJ)} 모두 잠재 능력 최대치로 받을 수 있다.'}[lang]]
         return [{EN: f'{n} was given by {ev}, a giveaway event of Version {v} that ran from {start} to the {end}. Logging in and playing the game modes during the event gave {n}, {extra}.',
                  ZH: f'{n}由 {v} 版的饋贈活動「{ev}」贈送，活動時間為 {start} 至 {end}。活動期間登入並參與各類玩法，可領取{n}、{extra}。',
                  JA: f'{n}はバージョン{v}の配布イベント「{ev}」でもらえた。開催期間は{start}から{end}までだった。期間中にログインして各モードを遊ぶと、{n}、{extra}が手に入った。',
@@ -387,6 +393,9 @@ def skill_cost(skill, lang):
     k = skill['kind']
     if k == 'battle' and skill['cost']:
         c = skill['cost']
+        if skill.get('initialCostOnly'):
+            return {EN: f'First cast: {c} SP', ZH: f'首次施放消耗 {c} 點技力',
+                    JA: f"初回の{J('SP Cost')} {c}", KO: f"첫 시전 시 {K('SP Cost')} {c}"}[lang]
         return {EN: f"{c} SP", ZH: f"{c} 點技力", JA: f"{J('SP Cost')} {c}", KO: f"{K('SP Cost')} {c}"}[lang]
     if k == 'ultimate' and skill['cost']:
         c = skill['cost']
@@ -472,9 +481,12 @@ def page(op, lang):
                                   f"《明日方舟：終末地》國際版，1.7 版；技能文字與數值出自遊戲資料 {gv}",
                                   f"『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。スキル説明と数値はゲームデータ {gv} による",
                                   f"《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전. 스킬 설명과 수치는 게임 데이터 {gv} 기준")),
-          f'caveat: {quote(caveat(op, st, lang))}', f'lastVerified: {TODAY}', f'effectiveDate: {max(dates)}', 'aliases:']
+          f'caveat: {quote(caveat(op, st, lang))}', f'lastVerified: {op.get("lastVerified", TODAY)}', f'effectiveDate: {max(dates)}', 'aliases:']
     fm += [f'  - {quote(a)}' for a in aliases]
-    fm += ['art:', '  - title: ' + L('Operator list', '幹員列表', 'オペレーター一覧', '오퍼레이터 목록'), '    url: https://endfield.gryphline.com/en-us/operator', 'sources:']
+    fm += ['art:', '  - title: ' + L('Operator list', '幹員列表', 'オペレーター一覧', '오퍼레이터 목록'), '    url: https://endfield.gryphline.com/en-us/operator']
+    if op.get('portrait'):
+        fm += ['  - title: ' + L('Card art', '卡面圖', 'カードイラスト', '카드 일러스트'), '    url: ' + op['portrait']]
+    fm.append('sources:')
     for title, url in sources:
         fm += [f'  - title: {quote(title)}', f'    url: {url}']
     fm.append('---')

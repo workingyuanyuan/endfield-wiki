@@ -64,7 +64,7 @@ Rossi 的繁體中文名是洛西，簡體中文名是洛茜，用字不同，�
 | [艾維文娜](/zh-tw/operators/avywenna/) | Avywenna | 5 | 突擊 | 電磁 |
 | [陳千語](/zh-tw/operators/chen-qianyu/) | Chen Qianyu | 5 | 近衛 | 物理 |
 | [大潘](/zh-tw/operators/da-pan/) | Da Pan | 5 | 突擊 | 物理 |
-| 米米諾 | Mimino | 5 | 輔助 | 物理 |
+| [米米諾](/zh-tw/operators/mimino/) | Mimino | 5 | 輔助 | 物理 |
 | [佩麗卡](/zh-tw/operators/perlica/) | Perlica | 5 | 術師 | 電磁 |
 | [噗切娜](/zh-tw/operators/purrchena/) | Purrchena | 5 | 重裝 | 物理 |
 | [晝雪](/zh-tw/operators/snowshine/) | Snowshine | 5 | 重裝 | 寒冷 |

@@ -3,8 +3,8 @@ title: "Sanity and Protocol Spaces"
 description: "Sanity is the stamina spent on Protocol Spaces and Severe Energy Alluvium: 200 a day, a cap of 125 to 360."
 appliesTo: "Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7"
 caveat: "Protocol Space Levels 3, 4 and 5 open only at Exploration Level 3, 5 and 6. Severe Energy Alluvium needs Exploration Level 4; Deep Dive Mode, the only way to spend Sanity on Crisis Drills and RE-Crisis, needs Exploration Level 5."
-lastVerified: 2026-12-09
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "理智與協議空間"
   - "理智与协议空间"
@@ -12,9 +12,9 @@ aliases:
   - "이성과 프로토콜 공간"
 sources:
   - title: "In-game tutorials Sanity, Protocol Space and Energy Alluvium, WikiTutorialPageTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "[Homecoming] Version Update Notes"
     url: https://endfield.gryphline.com/en-us/news/5200
   - title: "[Sanctuary of Ink] Version Update Notes"
@@ -262,6 +262,7 @@ An Essence fits a weapon fully when it carries all three of the weapon's Essence
 | Rational Farewell | Strength, Heat DMG, Pursuit | The Hub, Power Plateau, Marker Stone, Sword Vault Dale, North Wuling EZ, Si's Painting, Old Dam |
 | Seeker of Dark Lung | Strength, ULT Efficiency, Detonate | The Hub, Wuling City, Qingbo Stockade, Snowy Forest, Si's Painting |
 | Stanza of Memorials | Intellect, ATK, Twilight | Wuling City, Marker Stone, Snowy Forest |
+| Star of Tomorrow | Strength, ULT Efficiency, Assault | The Hub, Wuling City, Marker Stone, Snowy Forest, Old Dam |
 | Sundering Steel | Agility, Physical DMG, Combative | Originium Science Park, Origin Lodespring, Qingbo Stockade, Sword Vault Dale, Yinglung Pass, Si's Painting |
 | Twelve Questions | Agility, ATK, Infliction | Originium Science Park, Power Plateau, Marker Stone, Yinglung Pass, Si's Painting |
 | Wild Wanderer | Intellect, Electric DMG, Infliction | Originium Science Park, Marker Stone, Test Area, Yinglung Pass |

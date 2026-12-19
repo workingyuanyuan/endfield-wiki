@@ -3,24 +3,24 @@ title: "帝江号"
 description: "『アークナイツ：エンドフィールド』の拠点となる船、帝江号の船室、強化費用、製造計画と培養計画、配属スキル。"
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。チュートリアル、船室のレベル、計画、配属スキルはゲームデータ 1.7 による"
 caveat: "配属されたオペレーターは時間とともに体力を消耗する。体力が0になると中央ホールで休み、体力が満タンに戻るまで効果を出さない。配属スキルは昇進で解放されるため、昇進・Ⅰ未満のオペレーターには配属スキルがない。"
-lastVerified: 2026-11-26
-effectiveDate: 2026-11-26
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Dijiang"
   - "帝江號"
   - "제강호"
 sources:
   - title: "ゲーム内チュートリアル「帝江号」、WikiTutorialPageTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki、OMV Dijiang"
     url: https://endfield.wiki.gg/wiki/OMV_Dijiang
 ---
 
 ## 船室
 
-帝江号の船室に配属されたオペレーターは、プレイヤーが他の場所にいる間も育成素材を作り、植物・菌類・鉱物を培養し、手がかりを集め、信頼度を積み上げる。各船室が稼働するには1人以上の配属が必要で、配属する人数が増えるほど生産量が上がる。35人のオペレーターのうち34人は、いずれかの船室を強化する配属スキルを持つ。管理人は持たない。
+帝江号の船室に配属されたオペレーターは、プレイヤーが他の場所にいる間も育成素材を作り、植物・菌類・鉱物を培養し、手がかりを集め、信頼度を積み上げる。各船室が稼働するには1人以上の配属が必要で、配属する人数が増えるほど生産量が上がる。36人のオペレーターのうち35人は、いずれかの船室を強化する配属スキルを持つ。管理人は持たない。
 
 | 船室 | 役割 | ここで効果を発揮する配属スキル |
 | --- | --- | --- |
@@ -132,6 +132,7 @@ sources:
 | 全オペレーターの体力回復 | [フローライト](/ja/operators/fluorite/) | 心の透視 | +12%、昇進・Ⅱ | +16%、昇進・Ⅳ |
 | 全オペレーターの体力回復 | [リーフォン](/ja/operators/lifeng/) | 少年の心意気 | +12%、昇進・Ⅰ | +16%、昇進・Ⅲ |
 | 全オペレーターの体力回復 | [リーノ](/ja/operators/liino/) | ライブの余韻 | +12%、昇進・Ⅱ | +16%、昇進・Ⅳ |
+| 全オペレーターの体力回復 | [ミミノ](/ja/operators/mimino/) | 団結こそ勝利 | +12%、昇進・Ⅱ | +16%、昇進・Ⅳ |
 | 全オペレーターの体力回復 | [スノーシャイン](/ja/operators/snowshine/) | 楽天家 | +12%、昇進・Ⅱ | +16%、昇進・Ⅳ |
 | 全オペレーターの体力回復 | [アレッシュ](/ja/operators/alesh/) | のんびり釣り日和 | +8%、昇進・Ⅰ | +12%、昇進・Ⅲ |
 | 全オペレーターの体力回復 | [アイビーエナ](/ja/operators/avywenna/) | 暮らしのアドバイザー | +8%、昇進・Ⅰ | +12%、昇進・Ⅲ |
@@ -188,6 +189,7 @@ sources:
 | 船室内の体力消耗の軽減 | [キャッチャー](/ja/operators/catcher/) | 実用的 | −14%、昇進・Ⅱ | −18%、昇進・Ⅳ |
 | 船室内の体力消耗の軽減 | [タンタン](/ja/operators/tangtang/) | 大親分 | −14%、昇進・Ⅰ | −18%、昇進・Ⅲ |
 | 船室内の体力消耗の軽減 | [イヴォンヌ](/ja/operators/yvonne/) | ファッショニスタ | −14%、昇進・Ⅱ | −18%、昇進・Ⅳ |
+| 船室内の体力消耗の軽減 | [ミミノ](/ja/operators/mimino/) | 労働者の誉れ | −10%、昇進・Ⅰ | −14%、昇進・Ⅲ |
 
 ### 応接室
 

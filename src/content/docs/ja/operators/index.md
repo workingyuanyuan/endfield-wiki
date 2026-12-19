@@ -64,7 +64,7 @@ sources:
 | [アイビーエナ](/ja/operators/avywenna/) | 艾維文娜 / 艾维文娜 | 5 | 突撃 | 電磁 |
 | [チェン・センユー](/ja/operators/chen-qianyu/) | 陳千語 / 陈千语 | 5 | 前衛 | 物理 |
 | [ダパン](/ja/operators/da-pan/) | 大潘 | 5 | 突撃 | 物理 |
-| ミミノ | 米米諾 / 米米诺 | 5 | 補助 | 物理 |
+| [ミミノ](/ja/operators/mimino/) | 米米諾 / 米米诺 | 5 | 補助 | 物理 |
 | [ペリカ](/ja/operators/perlica/) | 佩麗卡 / 佩丽卡 | 5 | 術師 | 電磁 |
 | [プチエナ](/ja/operators/purrchena/) | 噗切娜 | 5 | 重装 | 物理 |
 | [スノーシャイン](/ja/operators/snowshine/) | 晝雪 / 昼雪 | 5 | 重装 | 寒冷 |

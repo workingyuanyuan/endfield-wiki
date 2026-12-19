@@ -10,8 +10,8 @@ aliases:
   - 戦闘システム
   - 전투 메커니즘
 sources:
-  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: NGA 論壇攻略「终末地数据机制导论」（玩家實測，1.0 版）
     url: https://bbs.nga.cn/read.php?tid=46094556
   - title: "warfarin.wiki 戰鬥用語（遊戲資料 1.7）"
@@ -38,6 +38,8 @@ sources:
     url: https://warfarin.wiki/en/tutorials/wiki_tut_bat_team
   - title: "warfarin.wiki 幹員頁（遊戲資料 1.7 的屬性、技能消耗與冷卻）"
     url: https://warfarin.wiki/en/operators
+  - title: "warfarin.wiki 米米諾（屬性與技能消耗，遊戲資料 1.7）"
+    url: https://warfarin.wiki/en/operators/mimino
   - title: "Endfield Talos Wiki 的 Operator 頁（小隊人數）"
     url: https://endfield.wiki.gg/wiki/Operator
   - title: 「穿越甚大蘑境與你相逢」版本更新說明
@@ -112,14 +114,14 @@ sources:
 
 | 傷害類型 | 分類 | 該屬性的幹員數（遊戲資料 1.7） |
 | --- | --- | --- |
-| 物理 | 物理 | 9 |
+| 物理 | 物理 | 10 |
 | 灼熱 | 法術 | 5 |
 | 電磁 | 法術 | 7 |
 | 寒冷 | 法術 | 8 |
 | 自然 | 法術 | 6 |
 | 超域 | 超域 | 0 |
 
-遊戲資料 1.7 的 35 名幹員，屬性都是物理或四種法術屬性之一，沒有幹員的屬性是超域。
+遊戲資料 1.7 的 36 名幹員，屬性都是物理或四種法術屬性之一，沒有幹員的屬性是超域。
 
 ## 法術附著、法術爆發與法術異常
 
@@ -168,7 +170,7 @@ sources:
 | 技能 | 消耗 | 冷卻 | 說明 |
 | --- | --- | --- | --- |
 | 普通攻擊 | 無 | 無 | 非主控的隊友會自動普通攻擊 |
-| 戰技 | 技力 | 無 | 35 名幹員中 34 名消耗 100 點技力；[梨諾](/zh-tw/operators/liino/) 消耗 25 點 |
+| 戰技 | 技力 | — | 首次施放時，36 名幹員中有 35 名消耗 100 點技力，[梨諾](/zh-tw/operators/liino/)消耗 25 點。[米米諾](/zh-tw/operators/mimino/)施放第一段後返還 50 點技力，第二段消耗 50 點。 |
 | 連攜技 | 無 | 有 | 達成該幹員自己的觸發條件才能施放；技能等級 1 時冷卻 3 至 40 秒 |
 | 終結技 | 全部終結技能量 | 施放後短暫冷卻 | 能量需充滿：依幹員為 70 至 300 點；冷卻 10、15、20 或 30 秒 |
 
@@ -209,7 +211,7 @@ sources:
 
 | 屬性 | 6 星 | 5 星 | 4 星 |
 | --- | --- | --- | --- |
-| 物理 | [管理員](/zh-tw/operators/endministrator/)、[黎風](/zh-tw/operators/lifeng/)、[弭弗](/zh-tw/operators/mi-fu/)、[駿衛](/zh-tw/operators/pogranichnik/)、[洛西](/zh-tw/operators/rossi/) | [陳千語](/zh-tw/operators/chen-qianyu/)、[大潘](/zh-tw/operators/da-pan/)、[噗切娜](/zh-tw/operators/purrchena/) | [卡契爾](/zh-tw/operators/catcher/) |
+| 物理 | [管理員](/zh-tw/operators/endministrator/)、[黎風](/zh-tw/operators/lifeng/)、[弭弗](/zh-tw/operators/mi-fu/)、[駿衛](/zh-tw/operators/pogranichnik/)、[洛西](/zh-tw/operators/rossi/) | [陳千語](/zh-tw/operators/chen-qianyu/)、[大潘](/zh-tw/operators/da-pan/)、[米米諾](/zh-tw/operators/mimino/)、[噗切娜](/zh-tw/operators/purrchena/) | [卡契爾](/zh-tw/operators/catcher/) |
 | 灼熱 | [卡繆](/zh-tw/operators/camille/)、[餘燼](/zh-tw/operators/ember/)、[萊萬汀](/zh-tw/operators/laevatain/) | [狼衛](/zh-tw/operators/wulfgard/) | [秋栗](/zh-tw/operators/akekuri/) |
 | 電磁 | [明河](/zh-tw/operators/argent-flow/)、[梨諾](/zh-tw/operators/liino/)、[莊方宜](/zh-tw/operators/zhuang-fangyi/) | [弧光](/zh-tw/operators/arclight/)、[艾維文娜](/zh-tw/operators/avywenna/)、[佩麗卡](/zh-tw/operators/perlica/) | [安塔爾](/zh-tw/operators/antal/) |
 | 寒冷 | [別禮](/zh-tw/operators/last-rite/)、[祀](/zh-tw/operators/si/)、[湯湯](/zh-tw/operators/tangtang/)、[伊馮](/zh-tw/operators/yvonne/) | [阿列什](/zh-tw/operators/alesh/)、[晝雪](/zh-tw/operators/snowshine/)、[賽希](/zh-tw/operators/xaihi/) | [埃特拉](/zh-tw/operators/estella/) |

@@ -3,15 +3,15 @@ title: "Wulfgard's file"
 description: "Wulfgard's 6 operator files, 79 voice lines and 6 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "狼衛的檔案"
   - "狼卫的档案"
   - "ウルフガードのプロファイル"
   - "울프가드의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -36,7 +36,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Wulfgard, full name Catello Wulfgard Luppino, hails from a Landbreaker clan known as the Pack. As their appointed representative, he established a partnership with Endfield Industries. Recommended by Supervisor Perlica, he joined the Specialist Tech Division and now serves on the Crisis Team. 
+> Operator Wulfgard, full name Catello Wulfgard Luppino, hails from a Landbreaker clan known as the Pack. As their appointed representative, he established a partnership with Endfield Industries. Recommended by Supervisor Perlica, he joined the Specialist Tech Division and now serves on the Crisis Team.
 >
 > Wulfgard possesses exceptional observational skills and adaptability. As far as I know, he can handle most high-risk environments with ease. \
 > He clearly prefers to operate alone and excels at covert operations. However, he seems reluctant to engage in interpersonal matters, so for missions requiring teamwork, it's recommended that he be given as much autonomy as possible. \
@@ -49,7 +49,7 @@ sources:
 > When Wulfgard first arrived at Endfield, his Landbreaker background raised a few eyebrows. Some operators suspected he had hidden motives. But as the years passed, they discovered that behind the cold exterior and sharp tongue was someone surprisingly easy to get along with. \
 > He's always punctual, efficient, responsible, and thorough with cleanup. In many ways, he checks every box of the "ideal teammate." Unfortunately, he doesn't seem to enjoy working with others. Whenever he's required to submit a report, he always requests to be assigned to solo operations instead. \
 > On the other hand, Wulfgard has never been shy about sharing his insights into weapon modifications, which has caused headaches for Endfield's Arsenal Engineers. Many operators first met Wulfgard during one of the regular new weapon testing sessions, where they'd watch him coolly tweak a weapon right in front of its designer, then say, "It works better this way." This often left the engineers on the verge of losing their composure. \
-> Though this earned him a spot on the arsenal team's "unwelcome" list, Wulfgard didn't care. He kept modifying every new weapon he got until it felt right to him. 
+> Though this earned him a spot on the arsenal team's "unwelcome" list, Wulfgard didn't care. He kept modifying every new weapon he got until it felt right to him.
 >
 > "Experienced hunters always select their best hunting tools or modify them until they become the best."
 

@@ -3,15 +3,15 @@ title: "Gilberta's file"
 description: "Gilberta's 6 operator files, 81 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "潔爾佩塔的檔案"
   - "洁尔佩塔的档案"
   - "ギルベルタのプロファイル"
   - "질베르타의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: November 28 \
 > RACE: Vulpo \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Recommended by Rhodes Island, Gilberta now serves under the Endfield Industries Specialist Tech Division. 
+> Recommended by Rhodes Island, Gilberta now serves under the Endfield Industries Specialist Tech Division.
 >
 > Before reporting in at Endfield, Operator Gilberta had spent two years roaming Talos-II. As a Messenger, she offered kind-hearted help to many across the land. In her words, "That journey shaped who I am today." Then again, don't all our journeys shape the people we become? \
 > Operator Gilberta truly believes in "sharing is caring," and that's something I really appreciate about her. Almost everyone on the Dijiang has received a little gift from her. As for mine ... it was an electronic music record — perfect for playing while writing up HR summaries. \
@@ -95,7 +95,7 @@ sources:
 > SUBJECT: Gilberta \
 > RECORDER: Lil' Dodge \
 > Gilberta's training performance exceeded all benchmarks. For her Arts specialization, we modified the chamber with gravity field generators and tactical release nodes, anticipating a lengthy adjustment period. Yet her combat instincts proved sharper than projected: mission accomplished in 1/3 the estimated time, with notably restrained collateral damage (a rarity for these fragile systems, as you know). Her gravitational control hints at paradigm-shifting potential: a tactician who warps the battlefield itself, or perhaps a one-woman armada-breaker. With this being said, I'm sure every commander will vie for her deployment. \
-> Our next step is clear: help Gilberta unlock her full potential and refine her tactical instincts. Her abilities can turn the tide under any condition — and that's thrilling. 
+> Our next step is clear: help Gilberta unlock her full potential and refine her tactical instincts. Her abilities can turn the tide under any condition — and that's thrilling.
 >
 > TRAINING LOG VI \
 > ENVIRONMENT: Setting S\

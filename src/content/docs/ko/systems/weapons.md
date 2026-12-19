@@ -1,10 +1,10 @@
 ---
 title: "무기 목록"
-description: "《명일방주: 엔드필드》 1.7 버전의 무기는 86종이다."
+description: "《명일방주: 엔드필드》 1.7 버전의 무기는 87종이다."
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전. 목록은 게임 데이터 1.7 기준"
 caveat: "오퍼레이터 헤드헌팅에서는 무기가 나오지 않는다. 1회 뽑을 때마다 무기고 징표를 받으며, 무기고 신청에 사용한다. 6성 무기는 무기고 신청과 무기고 거래소에서 얻는다."
-lastVerified: 2026-12-12
-effectiveDate: 2026-11-04
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Weapons list"
   - "武器列表"
@@ -14,8 +14,8 @@ sources:
     url: https://warfarin.wiki/en/weapons
   - title: "「은하수를 부르는 불꽃」 특별 허가 헤드헌팅 안내(무기고 징표)"
     url: https://endfield.gryphline.com/en-us/news/7012
-  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 
@@ -25,7 +25,7 @@ sources:
 | --- | --- | --- | --- | --- | --- |
 | 아츠 유닛 | 12 | 5 | 2 | 1 | 20 |
 | 양손검 | 9 | 4 | 2 | 1 | 16 |
-| 권총 | 6 | 3 | 2 | 1 | 12 |
+| 권총 | 6 | 4 | 2 | 1 | 13 |
 | 장병기 | 9 | 3 | 2 | 1 | 15 |
 | 한손검 | 13 | 7 | 2 | 1 | 23 |
 
@@ -108,10 +108,11 @@ sources:
 | 클래니벌 | Clannibal | 6 | 50 → 490 | 주요 능력치 증가, 아츠 피해 증가, 고통 | 울프가드 |
 | 향수 | Home Longing | 6 | 50 → 490 | 민첩 증가, 냉기 피해 증가, 억제 | 탕탕 |
 | 항로의 개척자 | Navigator | 6 | 50 → 490 | 지능 증가, 냉기 피해 증가, 고통 | 플루라이트, 탕탕, 이본 |
-| 쐐기 | Wedge | 6 | 51 → 500 | 주요 능력치 증가, 치명타 확률 증가, 고통 | 울프가드, 이본 |
-| O.B.J. 벨로시투스 | OBJ Velocitous | 5 | 42 → 411 | 민첩 증가, 궁극기 충전 효율 증가, 방출 | 플루라이트 |
+| 쐐기 | Wedge | 6 | 51 → 500 | 주요 능력치 증가, 치명타 확률 증가, 고통 | 미미노, 울프가드, 이본 |
+| O.B.J. 벨로시투스 | OBJ Velocitous | 5 | 42 → 411 | 민첩 증가, 궁극기 충전 효율 증가, 방출 | 플루라이트, 미미노 |
 | 작품: 중생 | Opus: The Living | 5 | 42 → 411 | 민첩 증가, 아츠 피해 증가, 고통 | 플루라이트, 탕탕, 이본 |
 | 이성적인 작별 | Rational Farewell | 5 | 42 → 411 | 힘 증가, 열기 피해 증가, 추격 | 울프가드 |
+| 떠오르는 별 | Star of Tomorrow | 5 | 42 → 411 | 힘 증가, 궁극기 충전 효율 증가, 강공 | 미미노 |
 | 하울링 가드 | Howling Guard | 4 | 34 → 341 | 지능 증가, 공격력 증가, 억제 |  |
 | 끝없는 여정 | Long Road | 4 | 34 → 341 | 힘 증가, 아츠 피해 증가, 추격 | 울프가드 |
 | 페코 5 | Peco 5 | 3 | 29 → 283 | 없음 |  |

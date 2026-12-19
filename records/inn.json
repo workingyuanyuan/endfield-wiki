@@ -1,5 +1,5 @@
 {
- "source": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg",
  "inn": {
   "session": 60,
   "regenSeconds": 360,
@@ -3451,14 +3451,6 @@
  },
  "operators": [
   {
-   "slug": "xaihi",
-   "bonuses": [
-    "inn_management_category_pastry_speed_up_skill_2",
-    "inn_management_rare_rate_bonus_skill_2",
-    "inn_management_affix_umami_bonus_skill_1"
-   ]
-  },
-  {
    "slug": "endministrator",
    "bonuses": [
     "inn_management_affix_salty_bonus_skill_1"
@@ -3470,38 +3462,6 @@
     "inn_management_category_cuisine_speed_up_skill_1",
     "inn_management_rare_rate_bonus_skill_1",
     "inn_management_affix_sweet_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "chen-qianyu",
-   "bonuses": [
-    "inn_management_category_staple_speed_up_skill_2",
-    "inn_management_category_soup_speed_up_skill_2",
-    "inn_management_affix_salty_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "purrchena",
-   "bonuses": [
-    "inn_management_category_staple_speed_up_skill_2",
-    "inn_management_category_cuisine_speed_up_skill_2",
-    "inn_management_affix_salty_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "wulfgard",
-   "bonuses": [
-    "inn_management_category_soup_speed_up_skill_1",
-    "inn_management_rare_rate_bonus_skill_1",
-    "inn_management_affix_spicy_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "estella",
-   "bonuses": [
-    "inn_management_category_cuisine_speed_up_skill_2",
-    "inn_management_rare_rate_bonus_skill_2",
-    "inn_management_affix_umami_bonus_skill_1"
    ]
   },
   {
@@ -3521,6 +3481,38 @@
    ]
   },
   {
+   "slug": "chen-qianyu",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_category_soup_speed_up_skill_2",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "wulfgard",
+   "bonuses": [
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_spicy_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "arcane",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_sour_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "xaihi",
+   "bonuses": [
+    "inn_management_category_pastry_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_2",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
    "slug": "rossi",
    "bonuses": [
     "inn_management_category_staple_speed_up_skill_1",
@@ -3537,34 +3529,10 @@
    ]
   },
   {
-   "slug": "da-pan",
-   "bonuses": [
-    "inn_management_category_staple_speed_up_skill_2",
-    "inn_management_category_cuisine_speed_up_skill_1",
-    "inn_management_affix_salty_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "camille",
-   "bonuses": [
-    "inn_management_category_pastry_speed_up_skill_2",
-    "inn_management_rare_rate_bonus_skill_1",
-    "inn_management_affix_spicy_bonus_skill_1"
-   ]
-  },
-  {
    "slug": "gilberta",
    "bonuses": [
     "inn_management_category_soup_speed_up_skill_2",
     "inn_management_category_pastry_speed_up_skill_1",
-    "inn_management_affix_sour_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "arcane",
-   "bonuses": [
-    "inn_management_category_staple_speed_up_skill_2",
-    "inn_management_category_soup_speed_up_skill_1",
     "inn_management_affix_sour_bonus_skill_1"
    ]
   },
@@ -3585,27 +3553,19 @@
    ]
   },
   {
+   "slug": "alesh",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_2",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
    "slug": "laevatain",
    "bonuses": [
     "inn_management_category_cuisine_speed_up_skill_1",
     "inn_management_rare_rate_bonus_skill_1",
     "inn_management_affix_spicy_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "akekuri",
-   "bonuses": [
-    "inn_management_category_staple_speed_up_skill_1",
-    "inn_management_category_staple_speed_up_skill_2",
-    "inn_management_affix_spicy_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "fluorite",
-   "bonuses": [
-    "inn_management_category_soup_speed_up_skill_1",
-    "inn_management_rare_rate_bonus_skill_1",
-    "inn_management_affix_sour_bonus_skill_1"
    ]
   },
   {
@@ -3617,6 +3577,46 @@
    ]
   },
   {
+   "slug": "da-pan",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "akekuri",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_affix_spicy_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "camille",
+   "bonuses": [
+    "inn_management_category_pastry_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_spicy_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "liino",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_sweet_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "mimino",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_pastry_speed_up_skill_2",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
    "slug": "catcher",
    "bonuses": [
     "inn_management_category_staple_speed_up_skill_1",
@@ -3625,19 +3625,27 @@
    ]
   },
   {
+   "slug": "estella",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_2",
+    "inn_management_rare_rate_bonus_skill_2",
+    "inn_management_affix_umami_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "fluorite",
+   "bonuses": [
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_rare_rate_bonus_skill_1",
+    "inn_management_affix_sour_bonus_skill_1"
+   ]
+  },
+  {
    "slug": "antal",
    "bonuses": [
     "inn_management_rare_rate_bonus_skill_1",
     "inn_management_rare_rate_bonus_skill_2",
     "inn_management_affix_sweet_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "alesh",
-   "bonuses": [
-    "inn_management_category_staple_speed_up_skill_1",
-    "inn_management_category_soup_speed_up_skill_2",
-    "inn_management_affix_umami_bonus_skill_1"
    ]
   },
   {
@@ -3665,6 +3673,14 @@
    ]
   },
   {
+   "slug": "mi-fu",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_1",
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_affix_salty_bonus_skill_1"
+   ]
+  },
+  {
    "slug": "pogranichnik",
    "bonuses": [
     "inn_management_category_soup_speed_up_skill_2",
@@ -3681,10 +3697,26 @@
    ]
   },
   {
-   "slug": "mi-fu",
+   "slug": "typhoeus",
    "bonuses": [
-    "inn_management_category_staple_speed_up_skill_1",
     "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_sour_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "argent-flow",
+   "bonuses": [
+    "inn_management_category_cuisine_speed_up_skill_1",
+    "inn_management_category_soup_speed_up_skill_1",
+    "inn_management_affix_sweet_bonus_skill_1"
+   ]
+  },
+  {
+   "slug": "purrchena",
+   "bonuses": [
+    "inn_management_category_staple_speed_up_skill_2",
+    "inn_management_category_cuisine_speed_up_skill_2",
     "inn_management_affix_salty_bonus_skill_1"
    ]
   },
@@ -3694,30 +3726,6 @@
     "inn_management_category_cuisine_speed_up_skill_1",
     "inn_management_category_soup_speed_up_skill_1",
     "inn_management_affix_sour_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "typhoeus",
-   "bonuses": [
-    "inn_management_category_cuisine_speed_up_skill_1",
-    "inn_management_category_soup_speed_up_skill_1",
-    "inn_management_affix_sour_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "liino",
-   "bonuses": [
-    "inn_management_category_cuisine_speed_up_skill_2",
-    "inn_management_rare_rate_bonus_skill_1",
-    "inn_management_affix_sweet_bonus_skill_1"
-   ]
-  },
-  {
-   "slug": "argent-flow",
-   "bonuses": [
-    "inn_management_category_cuisine_speed_up_skill_1",
-    "inn_management_category_soup_speed_up_skill_1",
-    "inn_management_affix_sweet_bonus_skill_1"
    ]
   }
  ],

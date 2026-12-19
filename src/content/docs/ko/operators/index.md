@@ -64,7 +64,7 @@ sources:
 | [아비웨나](/ko/operators/avywenna/) | 艾維文娜 / 艾维文娜 | 5 | 스트라이커 | 전기 |
 | [진천우](/ko/operators/chen-qianyu/) | 陳千語 / 陈千语 | 5 | 가드 | 물리 |
 | [판](/ko/operators/da-pan/) | 大潘 | 5 | 스트라이커 | 물리 |
-| 미미노 | 米米諾 / 米米诺 | 5 | 서포터 | 물리 |
+| [미미노](/ko/operators/mimino/) | 米米諾 / 米米诺 | 5 | 서포터 | 물리 |
 | [펠리카](/ko/operators/perlica/) | 佩麗卡 / 佩丽卡 | 5 | 캐스터 | 전기 |
 | [푸치나](/ko/operators/purrchena/) | 噗切娜 | 5 | 디펜더 | 물리 |
 | [스노우샤인](/ko/operators/snowshine/) | 晝雪 / 昼雪 | 5 | 디펜더 | 냉기 |

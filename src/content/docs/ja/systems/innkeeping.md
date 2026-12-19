@@ -3,8 +3,8 @@ title: "宿屋営業"
 description: "宿屋営業は武陵のスーの絵にある宿屋・縁縁荘で店を切り盛りするモードで、食材は牧場と畑で育てる。"
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。数値はゲームデータ 1.7 による"
 caveat: "宿屋評価3と4には宿屋営業経験のほか、総格付け★数がそれぞれ10と25必要で、★はテーマ営業で得る。"
-lastVerified: 2026-12-10
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Innkeeping"
   - "客棧經營"
@@ -12,15 +12,15 @@ aliases:
   - "객잔 운영"
 sources:
   - title: "ゲーム内の宿屋営業・牧場・栽培のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "ゲーム内の宿屋営業・牧場のルール説明、InstructionBook（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/InstructionBook.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/InstructionBook.json
   - title: "自動農業マシンの1枠あたりの保管上限、FactorySoilConst（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactorySoilConst.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactorySoilConst.json
   - title: "自動農業マシンの機能説明、SoilMgrFeatureTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/SoilMgrFeatureTable.json
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/SoilMgrFeatureTable.json
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki、Innkeeping"
     url: https://endfield.wiki.gg/wiki/Innkeeping
   - title: "Endfield Talos Wiki、Innkeeping/Theme"
@@ -229,6 +229,7 @@ sources:
 | [アイビーエナ](/ja/operators/avywenna/) | 生活: 副食の調理速度 +10%、ファッション: デザートの調理速度 +10%、電磁: 「甘」の料理の調理速度と極上の確率 +5% |
 | [チェン・センユー](/ja/operators/chen-qianyu/) | 社会貢献: 主食の調理速度 +10%、文化: スープの調理速度 +10%、物理: 「塩」の料理の調理速度と極上の確率 +5% |
 | [ダパン](/ja/operators/da-pan/) | 社会貢献: 主食の調理速度 +10%、生活: 副食の調理速度 +10%、物理: 「塩」の料理の調理速度と極上の確率 +5% |
+| [ミミノ](/ja/operators/mimino/) | 運動: 主食の調理速度 +10%、科学技術: デザートの調理速度 +10%、物理: 「塩」の料理の調理速度と極上の確率 +5% |
 | [ペリカ](/ja/operators/perlica/) | 生活: 副食の調理速度 +10%、創造性: 極上の確率 +5%、電磁: 「甘」の料理の調理速度と極上の確率 +5% |
 | [プチエナ](/ja/operators/purrchena/) | 社会貢献: 主食の調理速度 +10%、芸術: 副食の調理速度 +10%、物理: 「塩」の料理の調理速度と極上の確率 +5% |
 | [スノーシャイン](/ja/operators/snowshine/) | 運動: 主食の調理速度 +10%、社会貢献: 主食の調理速度 +10%、寒冷: 「旨」の料理の調理速度と極上の確率 +5% |

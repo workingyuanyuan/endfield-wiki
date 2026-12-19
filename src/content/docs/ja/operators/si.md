@@ -27,8 +27,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0740
   - title: "warfarin.wiki、スー（ゲームデータ 1.7）"
     url: https://warfarin.wiki/en/operators/si
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki、Si"
     url: https://endfield.wiki.gg/wiki/Si
 ---
@@ -85,7 +85,7 @@ sources:
 | 枠 | 名称 | コスト・クールタイム |
 | --- | --- | --- |
 | 通常攻撃 | 卒意 | — |
-| 戦技 | 山河を映して | SP消費 100 |
+| 戦技 | 山河を映して | 初回のSP消費 100 |
 | 連携技 | 胸中に成竹在り | クールタイム 16秒（レベル12で15秒） |
 | 必殺技 | 白けさせるでない！ | 必殺チャージ消費 80 |
 

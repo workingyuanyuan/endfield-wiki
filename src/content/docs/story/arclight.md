@@ -3,15 +3,15 @@ title: "Arclight's file"
 description: "Arclight's 6 operator files, 81 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "弧光的檔案"
   - "弧光的档案"
   - "アークライトのプロファイル"
   - "아크라이트의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: January 3 \
 > RACE: Kuranta \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive (infected), based on medical examination reports. 
+> Oripathy positive (infected), based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Arclight is a Songseeker from the Hannabit Circuit, and she has joined Endfield Industries as a field operator with recommendations from Aldertone Orisha. Arclight also provides support for various Endfield operations as well as maintenance and repairs for Endfield machinery and vehicles. 
+> Arclight is a Songseeker from the Hannabit Circuit, and she has joined Endfield Industries as a field operator with recommendations from Aldertone Orisha. Arclight also provides support for various Endfield operations as well as maintenance and repairs for Endfield machinery and vehicles.
 >
 > To Arclight, the motorcycle is more than just a transport vehicle. She regards them as a companion that "grows" with her. Every dismantling and modification achieved more than just simple repairs — they brought transformation and new life. Perhaps the need to protect both machinery and life gave Arclight her excellent understanding of mechanical engineering and aesthetics. \
 > Also, since Arclight hails from the Hannabit Circuit, she is more than eager to share everything she knows with those in need. Although the phrases and words she uses are full of metaphors, they also reflect her unique and in-depth knowledge of the wildlands. \

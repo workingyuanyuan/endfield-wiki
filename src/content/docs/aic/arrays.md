@@ -32,17 +32,17 @@ sources:
   - title: warfarin.wiki, in-game tutorial Efficient Lucidolite Production (game data 1.7)
     url: https://warfarin.wiki/en/tutorials/wiki_tut_fac_copper_bright_cube
   - title: "Array tables FactoryFormationTable, FactoryFormationLevelTable and FactoryFormationTransTable (game data 1.7): array kinds, tiers and infusion chances"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFormationTransTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFormationTransTable.json
   - title: "Forge table FactoryFormationStakeTable (game data 1.7): Xiragen and array areas"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFormationStakeTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFormationStakeTable.json
   - title: "Facility table FactoryBuildingTable (game data 1.7): power use, ports and footprint"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryBuildingTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryBuildingTable.json
   - title: "Recipe table FactoryMachineCraftTable (game data 1.7): Forge of Equilibrium and rebuilding materials"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryMachineCraftTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryMachineCraftTable.json
   - title: "AIC Factory Plan table FacSTTNodeTable (game data 1.7): array technologies"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FacSTTNodeTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FacSTTNodeTable.json
   - title: "Rebuilding table WonderStageTable (game data 1.7): phases and materials"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WonderStageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WonderStageTable.json
 ---
 
 ## Facilities

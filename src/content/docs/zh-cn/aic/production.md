@@ -12,7 +12,7 @@ aliases:
   - 생산과 물류
 sources:
   - title: "配方表 FactoryMachineCraftTable（游戏数据 1.7）：配方数"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryMachineCraftTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryMachineCraftTable.json
   - title: warfarin.wiki 游戏内教学「设备加工」「设备配方」（游戏数据 1.7）
     url: https://warfarin.wiki/en/tutorials/wiki_tut_fac_formula
   - title: warfarin.wiki 游戏内教学「输入口与取货口」（游戏数据 1.7）

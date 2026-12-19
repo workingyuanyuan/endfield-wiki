@@ -10,7 +10,7 @@ Reads (none of it is committed):
 - cache/third/ed-lsd/Json/: LevelScriptData and the mission parts of LevelData
   (<map>_lv_data_sub_e*) of the same commit (a sparse checkout);
 - cache/third/bgd/<BGD>/json/mission/: the dialogue trees (Beyond.Gameplay.DialogTree) of
-  github.com/555me/beyondGameData at BGD, a build of the same day as ED.
+  github.com/555me/beyondGameData at BGD, the 1.7 build of 2026-11-25.
 
 What the record holds, and what it rests on:
 - steps: the mission's steps in the order of their predecessors (prevQuestIdList; ties by step
@@ -42,7 +42,7 @@ import sys
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ED = '887923b9e56e132f2570a25e8c2cf5e971508736'
+ED = '54b0ea00fc2f4b005b2017b95047385deb9a9755'
 BGD = '95c0c97b73ca4d978182eb460efaab8c7707b9f8'
 TABLES = os.path.join(ROOT, 'cache', 'third', 'ed', ED)
 JSON = os.path.join(ROOT, 'cache', 'third', 'ed-lsd', 'Json')

@@ -1,10 +1,10 @@
 ---
 title: "Weapons list"
-description: "Arknights: Endfield has 86 weapons in Version 1.7."
+description: "Arknights: Endfield has 87 weapons in Version 1.7."
 appliesTo: "Arknights: Endfield, global service, Version 1.7; list from game data 1.7"
 caveat: "Operator headhunting gives no weapons. Each pull gives Arsenal Tickets, which are spent on Arsenal Issues; 6-star weapons come from Arsenal Issues and the Arsenal Exchange."
-lastVerified: 2026-12-12
-effectiveDate: 2026-11-04
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "武器列表"
   - "武器一覧"
@@ -14,8 +14,8 @@ sources:
     url: https://warfarin.wiki/en/weapons
   - title: "The Hearth Fire Beckons the Starry Flow Chartered Headhunting (Arsenal Tickets)"
     url: https://endfield.gryphline.com/en-us/news/7012
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 
@@ -25,7 +25,7 @@ sources:
 | --- | --- | --- | --- | --- | --- |
 | Arts Unit | 12 | 5 | 2 | 1 | 20 |
 | Greatsword | 9 | 4 | 2 | 1 | 16 |
-| Handcannon | 6 | 3 | 2 | 1 | 12 |
+| Handcannon | 6 | 4 | 2 | 1 | 13 |
 | Polearm | 9 | 3 | 2 | 1 | 15 |
 | Sword | 13 | 7 | 2 | 1 | 23 |
 
@@ -108,10 +108,11 @@ Handcannon is 手銃 in Traditional Chinese and 手铳 in Simplified Chinese.
 | Clannibal | 同類相食 | 同类相食 | 6 | 50 → 490 | Main Attribute, Arts DMG, Infliction | Wulfgard |
 | Home Longing | 望鄉 | 望乡 | 6 | 50 → 490 | Agility, Cryo DMG, Suppression | Tangtang |
 | Navigator | 領航者 | 领航者 | 6 | 50 → 490 | Intellect, Cryo DMG, Infliction | Fluorite, Tangtang, Yvonne |
-| Wedge | 楔子 | 楔子 | 6 | 51 → 500 | Main Attribute, Critical Rate, Infliction | Wulfgard, Yvonne |
-| OBJ Velocitous | O.B.J.迅極 | O.B.J.迅极 | 5 | 42 → 411 | Agility, ULT Efficiency, Detonate | Fluorite |
+| Wedge | 楔子 | 楔子 | 6 | 51 → 500 | Main Attribute, Critical Rate, Infliction | Mimino, Wulfgard, Yvonne |
+| OBJ Velocitous | O.B.J.迅極 | O.B.J.迅极 | 5 | 42 → 411 | Agility, ULT Efficiency, Detonate | Fluorite, Mimino |
 | Opus: The Living | 作品：眾生 | 作品：众生 | 5 | 42 → 411 | Agility, Arts DMG, Infliction | Fluorite, Tangtang, Yvonne |
 | Rational Farewell | 理性告別 | 理性告别 | 5 | 42 → 411 | Strength, Heat DMG, Pursuit | Wulfgard |
+| Star of Tomorrow | 明日之星 | 明日之星 | 5 | 42 → 411 | Strength, ULT Efficiency, Assault | Mimino |
 | Howling Guard | 呼嘯守衛 | 呼啸守卫 | 4 | 34 → 341 | Intellect, ATK, Suppression |  |
 | Long Road | 長路 | 长路 | 4 | 34 → 341 | Strength, Arts DMG, Pursuit | Wulfgard |
 | Peco 5 | 佩科5 | 佩科5 | 3 | 29 → 283 | None |  |

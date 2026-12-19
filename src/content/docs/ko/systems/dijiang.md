@@ -3,24 +3,24 @@ title: "제강호"
 description: "《명일방주: 엔드필드》의 기지 함선 제강호: 선실, 업그레이드 비용, 제작 계획과 육성 계획, 인프라 스킬."
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전. 튜토리얼, 선실 레벨, 계획, 인프라 스킬은 게임 데이터 1.7 기준"
 caveat: "배치된 오퍼레이터는 시간이 지나면 컨디션을 소모한다. 컨디션이 0이 되면 중앙 홀에서 쉬며, 컨디션이 가득 찰 때까지 효과를 주지 않는다. 인프라 스킬은 정예화로 잠금 해제되므로, 정예화 I 미만인 오퍼레이터에게는 인프라 스킬이 없다."
-lastVerified: 2026-11-26
-effectiveDate: 2026-11-26
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Dijiang"
   - "帝江號"
   - "帝江号"
 sources:
   - title: "게임 내 튜토리얼 「제강호」, WikiTutorialPageTable(게임 데이터 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
-  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
+  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, OMV Dijiang"
     url: https://endfield.wiki.gg/wiki/OMV_Dijiang
 ---
 
 ## 선실
 
-제강호의 선실에 배치된 오퍼레이터는 플레이어가 다른 곳에 있는 동안에도 육성 재료를 만들고, 식물·버섯·광물을 육성하며, 단서를 모으고 신뢰도를 쌓는다. 각 선실은 1명 이상 배치되어야 가동되며, 배치된 인원이 늘수록 생산량이 오른다. 오퍼레이터 35명 중 34명은 특정 선실을 강화하는 인프라 스킬을 가지고 있다. 관리자는 없다.
+제강호의 선실에 배치된 오퍼레이터는 플레이어가 다른 곳에 있는 동안에도 육성 재료를 만들고, 식물·버섯·광물을 육성하며, 단서를 모으고 신뢰도를 쌓는다. 각 선실은 1명 이상 배치되어야 가동되며, 배치된 인원이 늘수록 생산량이 오른다. 오퍼레이터 36명 중 35명은 특정 선실을 강화하는 인프라 스킬을 가지고 있다. 관리자는 없다.
 
 | 선실 | 역할 | 여기서 효과가 있는 인프라 스킬 |
 | --- | --- | --- |
@@ -132,6 +132,7 @@ sources:
 | 모든 오퍼레이터의 컨디션 회복 | [플루라이트](/ko/operators/fluorite/) | 통찰의 기술 | +12%, 정예화 II | +16%, 정예화 IV |
 | 모든 오퍼레이터의 컨디션 회복 | [여풍](/ko/operators/lifeng/) | 소년의 기개 | +12%, 정예화 I | +16%, 정예화 III |
 | 모든 오퍼레이터의 컨디션 회복 | [리노](/ko/operators/liino/) | 무대의 여운 | +12%, 정예화 II | +16%, 정예화 IV |
+| 모든 오퍼레이터의 컨디션 회복 | [미미노](/ko/operators/mimino/) | 단결의 승리 | +12%, 정예화 II | +16%, 정예화 IV |
 | 모든 오퍼레이터의 컨디션 회복 | [스노우샤인](/ko/operators/snowshine/) | 긍정파 | +12%, 정예화 II | +16%, 정예화 IV |
 | 모든 오퍼레이터의 컨디션 회복 | [알레쉬](/ko/operators/alesh/) | 여유로운 낚시 | +8%, 정예화 I | +12%, 정예화 III |
 | 모든 오퍼레이터의 컨디션 회복 | [아비웨나](/ko/operators/avywenna/) | 가정 상담사 | +8%, 정예화 I | +12%, 정예화 III |
@@ -188,6 +189,7 @@ sources:
 | 선실 내 컨디션 소모 감소 | [카치르](/ko/operators/catcher/) | 실용적 사고 | −14%, 정예화 II | −18%, 정예화 IV |
 | 선실 내 컨디션 소모 감소 | [탕탕](/ko/operators/tangtang/) | 대당가 | −14%, 정예화 I | −18%, 정예화 III |
 | 선실 내 컨디션 소모 감소 | [이본](/ko/operators/yvonne/) | 패션 피플 | −14%, 정예화 II | −18%, 정예화 IV |
+| 선실 내 컨디션 소모 감소 | [미미노](/ko/operators/mimino/) | 영광의 노동자 | −10%, 정예화 I | −14%, 정예화 III |
 
 ### 응접실
 

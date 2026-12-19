@@ -1,10 +1,10 @@
 ---
 title: "Names in three scripts"
-description: "Arknights: Endfield's 35 operators and their classes, elements, weapons, factions and races in three scripts."
+description: "Arknights: Endfield's 36 operators and their classes, elements, weapons, factions and races in three scripts."
 appliesTo: "Arknights: Endfield, global service, Version 1.7; names from game data 1.7 in three languages"
 caveat: "Rossi is 洛西 in Traditional Chinese and 洛茜 in Simplified Chinese: a different character, not a conversion between scripts."
-lastVerified: 2026-11-26
-effectiveDate: 2026-11-26
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "名稱對照"
   - "名称对照"
@@ -47,6 +47,7 @@ sources:
 | [Lifeng](/operators/lifeng/) | 黎風 | 黎风 |
 | [Liino](/operators/liino/) | 梨諾 | 梨诺 |
 | [Mi Fu](/operators/mi-fu/) | 弭弗 | 弭弗 |
+| [Mimino](/operators/mimino/) | 米米諾 | 米米诺 |
 | [Perlica](/operators/perlica/) | 佩麗卡 | 佩丽卡 |
 | [Pogranichnik](/operators/pogranichnik/) | 駿衛 | 骏卫 |
 | [Purrchena](/operators/purrchena/) | 噗切娜 | 噗切娜 |

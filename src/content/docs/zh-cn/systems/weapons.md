@@ -1,10 +1,10 @@
 ---
 title: "武器列表"
-description: "《明日方舟：终末地》1.7 版共有 86 把武器。"
+description: "《明日方舟：终末地》1.7 版共有 87 把武器。"
 appliesTo: "《明日方舟：终末地》国际版，1.7 版；列表出自游戏数据 1.7"
 caveat: "干员寻访不会出武器。每次寻访会给武库配额，用于武库申领；6 星武器来自武库申领与兑换。"
-lastVerified: 2026-12-12
-effectiveDate: 2026-11-04
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Weapons list"
   - "武器一覧"
@@ -14,8 +14,8 @@ sources:
     url: https://warfarin.wiki/en/weapons
   - title: "「烟火邀星河」特许寻访说明（武库配额）"
     url: https://endfield.gryphline.com/en-us/news/7012
-  - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 
@@ -25,7 +25,7 @@ sources:
 | --- | --- | --- | --- | --- | --- |
 | 施术单元 | 12 | 5 | 2 | 1 | 20 |
 | 双手剑 | 9 | 4 | 2 | 1 | 16 |
-| 手铳 | 6 | 3 | 2 | 1 | 12 |
+| 手铳 | 6 | 4 | 2 | 1 | 13 |
 | 长柄武器 | 9 | 3 | 2 | 1 | 15 |
 | 单手剑 | 13 | 7 | 2 | 1 | 23 |
 
@@ -108,10 +108,11 @@ sources:
 | Clannibal | 同類相食 | 同类相食 | 6 | 50 → 490 | 主能力提升、法術傷害提升、附術 | 狼衛 |
 | Home Longing | 望鄉 | 望乡 | 6 | 50 → 490 | 敏捷提升、寒冷傷害提升、壓制 | 湯湯 |
 | Navigator | 領航者 | 领航者 | 6 | 50 → 490 | 智識提升、寒冷傷害提升、附術 | 螢石、湯湯、伊馮 |
-| Wedge | 楔子 | 楔子 | 6 | 51 → 500 | 主能力提升、暴擊率提升、附術 | 狼衛、伊馮 |
-| OBJ Velocitous | O.B.J.迅極 | O.B.J.迅极 | 5 | 42 → 411 | 敏捷提升、終結技蓄能效率提升、迸發 | 螢石 |
+| Wedge | 楔子 | 楔子 | 6 | 51 → 500 | 主能力提升、暴擊率提升、附術 | 米米諾、狼衛、伊馮 |
+| OBJ Velocitous | O.B.J.迅極 | O.B.J.迅极 | 5 | 42 → 411 | 敏捷提升、終結技蓄能效率提升、迸發 | 螢石、米米諾 |
 | Opus: The Living | 作品：眾生 | 作品：众生 | 5 | 42 → 411 | 敏捷提升、法術傷害提升、附術 | 螢石、湯湯、伊馮 |
 | Rational Farewell | 理性告別 | 理性告别 | 5 | 42 → 411 | 力量提升、灼熱傷害提升、追襲 | 狼衛 |
+| Star of Tomorrow | 明日之星 | 明日之星 | 5 | 42 → 411 | 力量提升、終結技蓄能效率提升、強攻 | 米米諾 |
 | Howling Guard | 呼嘯守衛 | 呼啸守卫 | 4 | 34 → 341 | 智識提升、攻擊提升、壓制 |  |
 | Long Road | 長路 | 长路 | 4 | 34 → 341 | 力量提升、法術傷害提升、追襲 | 狼衛 |
 | Peco 5 | 佩科5 | 佩科5 | 3 | 29 → 283 | 無 |  |

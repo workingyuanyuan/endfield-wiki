@@ -1,0 +1,1628 @@
+{
+ "slug": "mimino",
+ "gameId": "chr_0039_mimino",
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg",
+ "files": [
+  {
+   "id": "CN_01",
+   "title": {
+    "en": "BASIC INFO",
+    "zh-TW": "基礎檔案",
+    "zh-CN": "基础档案",
+    "ja": "基礎情報",
+    "ko": "기본 파일"
+   },
+   "text": {
+    "en": "CODENAME: Mimino \nGENDER: Female \nAUTHENTICATION: United Workers' Syndicates of Talos II \nDOB: March 29 \nRACE: Feline \n[ORIPATHY INFECTION STATUS] \nOripathy negative, based on medical examination reports. \n\n[INTEGRATED PHYSICAL EXAMINATION] \nPHYSIOLOGICAL STRENGTH: Normal \nCOMBAT SKILL: Excellent \nTACTICAL ACUMEN: Excellent \nORIGINIUM ARTS ASSIMILATION: Normal",
+    "zh-TW": "【代號】米米諾\n【性別】女\n【身分認證】聯盟工團\n【生日】3月29日\n【種族】菲林\n【礦石病感染情況】\n參照醫學檢測報告，確認為非感染者。\n\n【綜合體檢測試】\n生理強度：普通\n作戰技巧：優良\n戰術規劃：優良\n源石技藝適應性：普通",
+    "zh-CN": "【代号】米米诺\n【性别】女\n【身份认证】联盟工团\n【生日】3月29日\n【种族】菲林\n【矿石病感染情况】\n参照医学检测报告，确认为非感染者。\n\n【综合体检测试】\n生理强度：普通\n作战技巧：优良\n战术规划：优良\n源石技艺适应性：普通",
+    "ja": "【コードネーム】ミミノ\n【性別】女\n【身分証明】工業団連盟\n【誕生日】3月29日\n【種族】フェリーン\n【鉱石病感染状況】\nメディカルチェックの結果、非感染者に認定。\n\n【能力測定】\n物理強度：普通\n戦闘技術：優秀\n戦術立案：優秀\nアーツ適性：普通",
+    "ko": "[코드네임] 미미노\n[성별] 여\n[신분 인증] 연맹 공단\n[생일] 3월 29일\n[종족] 필라인\n[광석병 감염 상황]\n의학 검사 보고서를 참조한 결과, 비감염자로 확인됨.\n\n[종합 신체검사 평가]\n신체 강도: 보통\n작전 기술: 우수\n전술 계획: 우수\n오리지늄 아츠 적응성: 보통"
+   },
+   "unlock": null
+  },
+  {
+   "id": "CN_02",
+   "title": {
+    "en": "HUMAN RESOURCES SUMMARY",
+    "zh-TW": "人事簡述",
+    "zh-CN": "人事简述",
+    "ja": "人事評価",
+    "ko": "인사 요약서"
+   },
+   "text": {
+    "en": "Mimino, real name Magdaline Kryukova, affiliated with the Workers' Guards of the United Workers' Syndicates of Talos II, is currently approved by the Central Ministerial Committee to intern at Endfield Industries, assisting relevant personnel in security vigilance and special combat operations. \n\nMimino was born in Valley IV, and later moved back with her architect parents to \"Mat' Gorodov\", Simonch of the UWST. She was a top student with excellent grades and conduct from a young age, and later became one of the youngest elites of the Workers' Guards. Although she was later not selected during her practical training before heading to the Northern Front, she did not give up on herself. Instead, she proactively requested to return to Valley IV to participate in and assist with the internship work at Endfield. During conversations, we discovered that Mimino had clearly known the Endministrator's stories since childhood. Although these stories are somewhat ... exaggerated, they seem to have become her greatest motivation for learning and growth. Perhaps her mindset when handling daily work and social interactions is not as mature as what she displays during exams and combat. Apart from that, Mimino is a warrior and activity organizer with great potential. As long as everyone can tolerate her simple, somewhat stubborn personality and her overly serious approach to doing things, she will be a good companion. \n— Martin Marvin Malen, Assistant, HR Division, Endfield Industries",
+    "zh-TW": "米米諾，本名瑪德琳·克留科娃，隸屬於聯盟工團的工人衛隊，目前經工團中央批准，在終末地工業實習，協助相關人員參加安全警戒和特種作戰等工作。\n\n米米諾出生在四號谷地，後來跟隨建築師父母搬回聯盟工團的「城市母親」塞夢珂。她從小就是品學兼優的資優生，後來更是成為了工人衛隊最年輕的精英之一。雖然之後她在前往北方前線的實訓中落選，但她沒有自暴自棄，反而主動請求回到四號谷地，參與協助終末地的實習工作。在交談過程中我們發現，米米諾很顯然從小就瞭解管理員的故事，這些故事雖然有點……浮誇，但這似乎成為了她學習成長的最大動力。也許她平常處理日常工作和社交時的心智，並沒有她在考試和戰鬥時表現出的那麼成熟。除此之外，米米諾是一個極具潛力的戰士和活動組織者，只要大家能容忍她單純到有點頑固的性格，以及過於較真的行事作風，她會是一個不錯的同伴。\n——終末地人事助理 馬丁·馬文·馬倫",
+    "zh-CN": "米米诺，本名玛德琳·克留科娃，隶属于联盟工团的工人卫队，目前经工团中央批准，在终末地工业实习，协助相关人员参加安全警戒和特种作战等工作。\n\n米米诺出生在四号谷地，后来跟随建筑师父母搬回联盟工团的“城市母亲”塞梦珂。她从小就是品学兼优的尖子生，后来更是成为了工人卫队最年轻的精英之一。虽然之后她在前往北方前线的实训中落选，但她没有自暴自弃，反而主动请求回到四号谷地，参与协助终末地的实习工作。在交谈过程中我们发现，米米诺很显然从小就了解管理员的故事，这些故事虽然有些……浮夸，但这似乎成为了她学习成长的最大动力。也许她平日处理日常工作和社交时的心智，并没有她在考试和战斗时表现出的那么成熟。除此之外，米米诺是一个极具潜力的战士和活动组织者，只要大家能容忍她单纯到有些顽固的性格，以及过于较真的行事作风，她会是一个不错的同伴。\n——终末地人事助理 马丁·马文·马伦",
+    "ja": "ミミノ、本名はマグダリーナ・クリュコワ。工業団連盟の衛兵隊に所属している。現在は中央の承認を得てエンドフィールドで実習中であり、警備や特殊作戦などにあたる担当者の支援を行っている。\n\n「ミミノさんは四号谷地で生まれ、その後、建築家である両親とともに工業団の『マーチ・ゴロドーフ』、シモンクへ移り住みました。幼少期から成績も品行も良い優等生で、のちに衛兵隊で特に若い精鋭の一人となりました。その後、北方前線へ向かうための実地訓練では選抜から漏れたものの、そこで諦めることなく自ら四号谷地へ戻ることを願い出て、エンドフィールドでの実習任務に参加しています。本人と話したところ、どうやら昔から管理人にまつわる数々の逸話を聞いてきたようです。内容はいささか……誇張されているものではありますが、彼女にとって学び成長するうえで最大の原動力となっているのでしょう。もっとも、試験や戦闘で見せる姿とは違い、日常業務や人付き合いに関してはまだ未熟なところもあるのかもしれません。とはいえ、ミミノさんが戦士としても、催しの企画・運営役としても非常に大きな素質を備えていることは間違いありません。多少頑固なくらい純粋な性格や、何事にもつい熱が入りすぎるところを受け入れられれば、頼れる仲間になってくれるはずです。」\n――エンドフィールド人事アシスタント　マーティン・マーヴィン・マーレン",
+    "ko": "미미노, 본명 매그덜린 크류코바. 연맹 공단 노동자 위병대 소속으로, 현재 공단 중앙의 승인을 받아 엔드필드 공업에서 인턴으로 일하며 경계 근무와 특수 작전 등의 업무를 지원하고 있다.\n\n미미노는 4번 협곡에서 태어났으며, 이후 건축가인 부모를 따라 연맹 공단의 '맛 고로도프' 사이몬크로 이주했다. 어릴 때부터 품행이 바르고 학업 성적도 뛰어난 우등생이었으며, 훗날 노동자 위병대의 최연소 정예 대원 중 한 명이 되었다. 이후 북쪽 전선 훈련에서는 탈락했지만, 자포자기하지 않고 오히려 4번 협곡으로 돌아가 엔드필드를 지원하는 인턴이 되겠다고 자청했다. 면담을 진행하던 중, 미미노는 어릴 때부터 관리자의 이야기를 듣고 자란 것이 명확해졌다. 그 이야기들은 전부... 다소 과장되어 있었지만, 그녀가 배우고 성장하는 데 가장 큰 원동력이 된 듯하다. 미루어보아 어쩌면 평소 업무나 사교 활동을 대할 때의 정신연령은 시험이나 전투에서 보여 주는 모습만큼 성숙하지는 않은 것인지도 모른다. 이런 점을 제외하면 미미노는 전사로서도, 활동을 기획하고 이끄는 사람으로서도 잠재력이 매우 크다. 다소 순진하다 못해 고집스러운 성격과 지나치게 원칙을 따지는 행동 방식을 주변에서 조금만 이해해 준다면, 훌륭한 동료가 될 수 있을 것이다.\n- 엔드필드 인사 보조 마틴 마빈 말렌"
+   },
+   "unlock": null
+  },
+  {
+   "id": "CN_03",
+   "title": {
+    "en": "FILE 1",
+    "zh-TW": "檔案資料·一",
+    "zh-CN": "档案资料·一",
+    "ja": "第一資料",
+    "ko": "파일 자료 1"
+   },
+   "text": {
+    "en": "[A record tucked into Mimino's personnel file] \nInstructor: Relax, kid... This is just a simple inquiry. No need to be so stiff. \nMagdaline: It's a habit of mine, Captain. \nInstructor: There's no need to call me Captain either. I'm just a teacher who got called in to work overtime on short notice, and you're not a member of the Workers' Guards either. I know you've submitted an application, but at least for now, nothing's set in stone. \nMagdaline: Yes, sir. \nInstructor: And I even have to take the notes myself... Alright, come on, state your name, age, identity, and what you did. \nMagdaline: Magdaline Kryukova, sixteen years old, student. During this festival event ... I assisted the Security Bureau in maintaining order. \nInstructor: I shouldn't have even bothered asking. After all, you're pretty famous at school. What you did during the day already made the headlines... \"Maintaining order\", huh? You've got a way with words. \nMagdaline: Sir, I only did what the student handbook encourages us to do when someone was being bullied. \nInstructor: The handbook doesn't encourage you to beat the three of them into a pulp, Magdaline. Some of them might end up with a permanent disability! \nMagdaline: School didn't teach me to try to avoid injuring the other side in a fight, sir. \nInstructor: But violence doesn't solve problems. \nMagdaline: Promoting education is what can solve this problem. I will wait, sir. \nInstructor: So can you tell me why you resorted to violence, Magdaline? \nMagdaline: Yes, sir. Those people who were being bullied, they had all come from out of town specifically to attend this fest event. Then those two guys went up to pick a fight with them, they had clearly drunk a lot. As for the other one, did you see her hairstyle and outfit? \nInstructor: You can't judge people by their appearance, Magdaline. \nMagdaline: But wasn't this event explicitly prohibiting people with improper behavior and untidy appearance from entering? \nInstructor: Then do you know who those three are? \nMagdaline: Am I allowed to know, sir? \nInstructor: Never mind. Knowing might just make you proud of it. \nMagdaline: I definitely would, sir. Wearing this school uniform, people can recognize at a glance that I'm a local student, so I must set a good example. \nInstructor: Then let me put it another way. Were you really acting to help others, or were you taking the opportunity to vent and enjoying it? Frankly, in my position, I've seen quite a few good students like you, repressing themselves, full of violent tendencies, some even more dangerous. \nMagdaline: You can check my psychological test scores, sir. But I have to admit, I really hate that kind of situation. I hate that everyone around was silent at first, I hate that the kids being bullied didn't dare to fight back, and I hate that when those three thugs said, \"Outsiders just eat Simonch's grain, now it's our turn to collect some tax,\" there were still people nearby laughing along. \nInstructor: So you weren't just beating up those three people, were you? \nMagdaline: Yes... I hope they understand whose side I am on. \nInstructor: Who do you think you were standing up for? \nMagdaline: On behalf of every one of them, on behalf of the \"good\" part within them. Whether out of conscience or fear, by doing this I will awaken the \"good\" part within them. Only when this part is united together can it represent the spirit of the UWST. \nInstructor: Where are you from again? \nMagdaline: Valley IV, sir. \nInstructor: Seems our education really has been promoted quite well. Or maybe Valley IV really is a remarkable place, I've had firsthand experience with that for a long time. Alright, that's enough questions for today. Go back to your dorm and wait for news. And remember to keep a low profile on the way. \nMagdaline: But shouldn't my punishment be issued immediately according to regulations? \nInstructor: Punishment? Did I ever say this was a disciplinary hearing? Oh, I didn't introduce myself... I'm an instructor with the Workers' Guards. You submitted an application earlier, and since you happened to make the news, I was sent to see what kind of person you really are. \nMagdaline: I... I'm honored. \nInstructor: This is the first time I've seen you react like a normal person, Magdaline. Or I could call you by the codename you submitted to us, \"Mimino\". \nMagdaline: Not a problem! \nInstructor: Do well, Mimino. There's a very special opportunity next year. If you perform well enough, you might get to go to the Northern Front and train alongside the Order of Steel Oath... Wait, is that good news to you? \nMagdaline: There's hardly any news better than that, Instructor. \nInstructor: You might die, you know. A lot of people don't even dare to go. \nMagdaline: That makes it even better news, Instructor.",
+    "zh-TW": "【一份夾在米米諾人事檔案裡的紀錄】\n教官：……放鬆點，孩子，這只是一次簡單的詢問，沒必要坐這麼直。\n瑪德琳：這是我的習慣，長官。\n教官：也沒必要叫我長官，我只是個被臨時叫來加班的老師，而你也不是工人衛隊的成員——我知道你提交過申請，但起碼目前八字還沒一撇。\n瑪德琳：好的，老師。\n教官：我還要自己來做筆錄……來吧，說說你的姓名、年齡、身分，還有做了什麼吧。\n瑪德琳：瑪德琳·克留科娃，十六歲，學生，我在這次節日的活動現場……協助安全局維持了秩序。\n教官：我問這些都多餘，畢竟你在學校還蠻有名的，而你白天的事蹟也上了頭條了……好一個「維持秩序」，你還真會說。\n瑪德琳：老師，我只是在有人被欺負時，做了學生守則上倡導我們做的。\n教官：守則沒有倡導你把他們三個的臉打成皮球，瑪德琳，其中有人可能會落下終身殘疾！\n瑪德琳：學校裡沒教我戰鬥時要儘量避免對方受傷，老師。\n教官：但暴力解決不了問題。\n瑪德琳：推廣教育才能解決這個問題，我可以等，老師。\n教官：所以能告訴我動手的理由嗎，瑪德琳？\n瑪德琳：好的，老師。那些被欺負的人，他們都是外地專門趕來參加這次慶祝活動的，結果那兩個傢伙就上去找碴——他們明顯喝了很多酒，至於另一個，您看到她那個髮型和服裝了嗎？\n教官：你不能以貌取人，瑪德琳。\n瑪德琳：但這次活動不是明令禁止舉止不雅和儀表不整的人入場嗎？\n教官：那你知道他們三個是誰嗎？\n瑪德琳：我被允許知道嗎，老師？\n教官：算了，說不定你知道了，只會以此為榮呢。\n瑪德琳：我一定會，老師，我穿著這件校服，大家一眼就能認出我是當地學生，所以我必須做好表率。\n教官：那麼我換個問法。你到底是在見義勇為，還是在藉機發洩，樂在其中？容我直言，我這個職位，見過不少像你這樣的好學生，壓抑自我，充滿著暴力傾向，甚至有更危險的。\n瑪德琳：您可以查看我的心理測驗分數，老師。不過我得承認，我很討厭那種場合。我討厭周圍的人一開始都默不作聲，也討厭被欺負的孩子不敢反抗，更討厭那三個混混說「外地人光吃塞夢珂的糧食，現在該輪到我們收點稅了」的時候，旁邊還有人跟著一起笑。\n教官：所以你不只是在毆打那三個人，對嗎？\n瑪德琳：……是。我希望兩邊的人都知道，我們是站在哪邊的。\n教官：你覺得你代表誰在站隊？\n瑪德琳：代表他們每個人，代表他們心中「好」的那部分。無論出於良知還是恐懼，我這樣做都會喚醒他們「好」的那部分。只有這部分凝聚在一起，才能代表工團的精神。\n教官：你老家是哪裡來著？\n瑪德琳：四號谷地，老師。\n教官：看來我們的教育的確推廣得不錯，也可能四號谷地真的是個神奇的地方，對此我早有體會——行吧，今天就問到這裡了，先回宿舍等消息吧，記得路上低調點。\n瑪德琳：可是，關於我的處罰，按規定不應該立刻下達嗎？\n教官：處罰？我說過這是什麼審訊大會嗎？哦，我沒做自我介紹……我是工人衛隊的教官，你之前提交了申請，剛好又上了新聞，我就被派來看看你到底是個什麼樣的人。\n瑪德琳：我……我很榮幸。\n教官：這是我第一次看到你的反應像個正常人，瑪德琳，或者我可以用你提交給我們的代號稱呼你——「米米諾」。\n瑪德琳：沒有問題！\n教官：好好表現吧，米米諾，明年有個很特別的機會，表現夠好的話，你說不定能去北方前線，和鐵誓軍一起實訓呢……等等，這對你來說算是好消息嗎？\n瑪德琳：沒有多少消息比這個更好了，教官。\n教官：可能會死喔，很多人都說不敢去。\n瑪德琳：那這就是更好的消息，教官。",
+    "zh-CN": "【一份夹在米米诺人事档案里的记录】\n教官：……放松点，孩子，这只是次简单的询问，没必要坐这么直。\n玛德琳：这是我的习惯，长官。\n教官：也没必要叫我长官，我只是个被临时叫来加班的老师，而你也不是工人卫队的成员——我知道你提交过申请，但起码目前还八字没一撇。\n玛德琳：好的，老师。\n教官：我还要自己来做笔录……来吧，说说你的姓名、年龄、身份，还有干了什么吧。\n玛德琳：玛德琳·克留科娃，十六岁，学生，我在这次节日的活动现场……协助安全局维持了秩序。\n教官：我都多余问这些，毕竟你在学校还挺有名的，而你白天的事迹也上了头条了……好一个“维持秩序”，你还真会说。\n玛德琳：老师，我只是在有人被欺负时，做了学生守则上倡导我们做的。\n教官：守则可没倡导你把他们三个的脸打成皮球，玛德琳，其中有人可能会落下终身残疾！\n玛德琳：学校里没教我战斗时要尽量避免对方受伤，老师。\n教官：可暴力解决不了问题。\n玛德琳：推广教育才能解决这个问题，我可以等，老师。\n教官：所以能告诉我动手的理由吗，玛德琳？\n玛德琳：好的，老师。那些被欺负的人，他们都是外地专门赶来参加这次庆祝活动的，结果那两个家伙就上去找茬——他们明显喝了很多酒，至于另一个，您看到她那个发型和服装了吗？\n教官：你不能以貌取人，玛德琳。\n玛德琳：可这次活动不是明令禁止举止不雅和仪表不整的人入场吗？\n教官：那你知道他们三个是谁吗？\n玛德琳：我被允许知道吗，老师？\n教官：算了，没准你知道了，只会以此为荣呢。\n玛德琳：我一定会，老师，我穿着这件校服，大家一眼就能认出我是本地学生，所以我必须做好表率。\n教官：那么我换个问法。你到底是在见义勇为，还是在借机发泄，乐在其中？容我直言，我这个岗位，见过不少像你这样的好学生，压抑自我，充满着暴力倾向，甚至有更危险的。\n玛德琳：您可以查看我的心理测验分数，老师。不过我得承认，我很讨厌那种场合。我讨厌周围的人一开始都默不作声，也讨厌被欺负的孩子不敢反抗，更讨厌那三个混混说“外地人光吃塞梦珂的粮食，现在该轮到我们收点税了”的时候，旁边还有人跟着一起笑。\n教官：所以你不只是在殴打那三个人，对吗？\n玛德琳：……是。我希望两边的人都知道，我们是站在哪边的。\n教官：你觉得你代表谁在站队？\n玛德琳：代表他们每个人，代表他们心中“好”的那部分。无论出于良知还是恐惧，我这么做都会唤醒他们“好”的那部分。只有这部分凝聚在一起，才能代表工团的精神。\n教官：你老家是哪儿的来着？\n玛德琳：四号谷地，老师。\n教官：看来我们的教育确实推广得不错，也可能四号谷地确实是个神奇的地方，对此我可早有体会——行吧，今天就问到这里了，先回宿舍等消息吧，记得路上低调点。\n玛德琳：可是，关于我的处罚，按规定不应该立刻下达吗？\n教官：处罚？我说过这是什么审讯大会吗？哦，我没做自我介绍……我是工人卫队的教官，你之前提交了申请，正好又上了新闻，我就被派来看看你到底是个什么样的人。\n玛德琳：我……我很荣幸。\n教官：这是我头一次见到你的反应像个正常人，玛德琳，或者我可以用你提交给我们的代号称呼你——“米米诺”。\n玛德琳：没有问题！\n教官：好好表现吧，米米诺，明年有个很特别的机会，表现够好的话，你没准能去北方前线，和铁誓军一起实训呢……等等，这对你算是好消息吗？\n玛德琳：没有多少消息比这个更好了，教官。\n教官：可能会死哦，很多人都说不敢去。\n玛德琳：那这就是更好的消息，教官。",
+    "ja": "【ミミノの人事ファイルに挟まれていた記録】\n教官：……そう緊張するな。簡単な聞き取りだ、肩肘張らずとも良い。\nマグダリーナ：いつもの癖なのです、長官。\n教官：長官と呼ぶ必要もない。私は急に呼び出されて残業する羽目になった、ただの教師なのだから。それに君はまだ衛兵隊の隊員でもない。申請を出したのは知っているが、少なくとも今は何も決まっていない。\nマグダリーナ：はい、先生。\n教官：記録まで自分で取らねばならんのか……まあいい。名前、年齢、身分。それと何をしたのか、話してもらおう。\nマグダリーナ：マグダリーナ・クリュコワ、16歳、学生です。今回の祝典会場で……治安維持のため、保安局に協力しました。\n教官：聞くだけ無駄だったな。君は学校でも有名だし、昼間の件ももうニュースになっている……よくも「治安維持」なんて言えたものだ。\nマグダリーナ：先生、私はいじめを発見したので、学生規則で推奨されている行動を取っただけです。\n教官：なら、規則に3人の顔が腫れ上がるまで殴れと書いてあったのか？マグダリーナ、後遺症が残る可能性だってあるんだぞ！\nマグダリーナ：学校では、戦闘中に相手ができるだけ怪我をしないようにしろと教わってはいませんが、先生。\n教官：それでも、暴力で問題は解決しない。\nマグダリーナ：教育を広めれば解決できると思います。私はそれまで待てます、先生。\n教官：では、手を出した理由を聞かせてもらおうか、マグダリーナ。\nマグダリーナ：承知しました、先生。今回被害に遭った人たちは全員、祝典に参加するために外から来た人たちでした。ですが、明らかにお酒を飲んだ状態であの2人がつっかかって行ったんです。それからもう1人は……先生も、髪型や服装はご覧になっていると思いますが。\n教官：見た目で人を判断してはいけない、マグダリーナ。\nマグダリーナ：しかし、今回の祝典では「品位を欠く振る舞いをする者」そして「場にふさわしくない身なりの者」は入場禁止という決まりだったはずです。\n教官：……あの3人が誰か、知っているか？\nマグダリーナ：私が知ってもよいことなのでしょうか、先生？\n教官：いや、いい。君の場合、知ったらかえって誇りに思ってしまうかもしれない。\nマグダリーナ：もちろん誇りに思うでしょう、先生。この制服を着ていれば、私が地元の学生だとひと目でわかります。だからこそ、模範となる行動を取らないといけません。\n教官：聞き方を変えよう。君は本当に人助けのために動いたのか？それとも、鬱憤を晴らす口実にして楽しんでいただけか？率直に言わせてもらうが、私はこの仕事をしてきて、君のような優等生を何人も見てきた。自分を抑え込んで、強い暴力衝動を抱えている者たちのことだ。中にはもっと危険なケースもあった。\nマグダリーナ：心理検査の結果をご確認いただいて構いません、先生。ただ、ああいった状況が許せなかったことは認めます。周りにいた人たちが初めは何も言わなかったことも、いじめられていた人たちが反抗しなかったことも許せませんでした。何より、あの3人が「よそ者にシモンクの飯を食わせてやっているんだから、そろそろ俺たちが税を取ってもいい頃だろ」と言ったとき、一緒になって笑う人がいたことは本当に許せませんでした。\n教官：つまり君は、あの3人をただ殴ったわけじゃない。そういうことか？\nマグダリーナ：……はい。双方に、私たちがどちらに立つのかを分かってほしいと思っていました。\n教官：「私たち」と言うが、誰のことを指している？\nマグダリーナ：その場にいた全員です。正確には、一人ひとりの中にある「善い部分」を指しています。良心からであれ、恐怖からであれ、私が行動すればその「善い部分」を呼び起こせます。そうしたものが1つに集まって初めて、工業団の精神を体現できるのだと思います。\n教官：……君の故郷はどこだったかな？\nマグダリーナ：四号谷地です、先生。\n教官：どうやら、我々の教育もきちんと行き届いているらしい。いや、四号谷地という場所がよほど特別なのかもしれんな。そこについては、私にも心当たりがある……よし、今日はここまでだ。寮に戻って連絡を待て。帰り道では目立つことをするなよ。\nマグダリーナ：ですが、私への処分は規定上、すぐに言い渡されるのではないでしょうか？\n教官：処分？取り調べだなんて言ったか？ああ、そういえば自己紹介がまだだったな。私は工業団衛兵隊の教官だ。君は以前、入隊申請を出していただろう？そんなときに今回の件が起こって、君がどんな人間なのか見てこいと派遣されたんだ。\nマグダリーナ：それは……光栄であります。\n教官：君が普通の反応をしたのを初めて見たよ、マグダリーナ。いや、申請書に書いてあったコードネームで呼んでも良いだろうか――「ミミノ」。\nマグダリーナ：問題ありません！\n教官：期待しているよ、ミミノ。来年、特別なチャンスがある。十分な成績を残せば、北方前線へ行って鉄誓軍との合同実習に参加できるかもしれない……いや、これは君にとって朗報なのか？\nマグダリーナ：これ以上ない朗報です、教官。\n教官：死ぬかもしれないぞ。危険を恐れて行きたくないという者も大勢いる。\nマグダリーナ：それなら、なおさら朗報であります、教官。",
+    "ko": "[미미노의 인사 파일에 끼워져 있던 기록]\n교관: ...긴장 풀어. 그냥 몇 가지 물어보려는 거니까 그렇게 꼿꼿하게 앉아 있을 필요 없어.\n매그덜린: 습관입니다, 상관님.\n교관: 상관이라고 부를 것도 없다. 난 오늘 갑자기 야근에 불려 나온 선생일 뿐이고, 넌 아직 노동자 위병대 대원도 아니잖아... 지원서를 낸 건 알고 있다. 하지만 어떻게 될지는 모르는 일이니까.\n매그덜린: 알겠습니다, 선생님.\n교관: 기록도 내가 직접 해야 하네... 자, 이름, 나이, 신분, 그리고 무슨 일을 했는지 말해 봐.\n매그덜린: 매그덜린 크류코바, 열여섯 살, 학생입니다. 이번 축제 행사장에서... 안전국을 도와 질서를 유지했습니다.\n교관: 이런 건 물을 필요도 없었겠네. 학교에서도 꽤 유명한 데다, 낮에 벌인 일은 뉴스 헤드라인까지 장식했으니... '질서 유지'라니, 말 한번 잘하는구나.\n매그덜린: 선생님, 누군가 괴롭힘을 당하길래 학생 수칙에서 권장하는 대로 행동했을 뿐입니다.\n교관: 학생 수칙 어디에도 그 세 사람의 얼굴을 퉁퉁 붓도록 두들겨 패라는 말은 없어, 매그덜린! 잘못하다 누군가 평생 장애를 안고 살 수도 있다고!\n매그덜린: 싸울 때 상대가 다치지 않도록 최대한 조심해야 한다고는 학교에서 배우지 않았습니다, 선생님.\n교관: 하지만 폭력으로는 문제를 해결할 수 없어.\n매그덜린: 더 많은 사람이 교육받아야 해결될 문제입니다. 저는 얼마든지 기다릴 수 있습니다, 선생님.\n교관: 그래서, 이제 주먹을 휘두른 이유를 말해 줄 수 있겠니, 매그덜린?\n매그덜린: 네, 선생님. 괴롭힘을 당하던 사람들은 모두 이번 축제에 참가하려고 다른 지역에서 찾아온 사람들이었습니다. 그런데 그 두 녀석이 다가가 시비를 걸었습니다. 딱 봐도 술을 많이 마신 상태였죠. 나머지 한 명은... 그 머리 모양과 옷차림을 보셨습니까?\n교관: 겉모습만 보고 사람을 판단해선 안 돼, 매그덜린.\n매그덜린: 하지만 이번 행사에서는 부적절한 행동을 하거나 옷차림이 단정하지 않은 사람은 입장할 수 없다고 명시하지 않았습니까?\n교관: 그럼 그 세 사람이 누군지는 아니?\n매그덜린: 제가 알아도 되는 겁니까, 선생님?\n교관: 됐다. 누군지 알면 오히려 자랑스러워할지도 모르겠네.\n매그덜린: 분명 그럴 겁니다, 선생님. 제 이 교복만 봐도 제가 이곳 학생이라는 걸 누구나 알 수 있습니다. 그러니 모범을 보이는 게 당연합니다.\n교관: 그러면 다르게 물어보마. 정말 남을 도우려고 나선 거야, 아니면 이참에 화풀이도 하고 즐기려던 거야? 솔직히 말해서, 이 일을 하면서 너 같은 모범생을 꽤 많이 봤어. 자신을 억누르면서도 폭력적인 성향이 강한 아이들 말이야. 그보다 더 위험한 경우도 있었지.\n매그덜린: 제 심리 검사 점수를 확인해 보셔도 상관없습니다, 선생님. 저도 솔직하게 인정할 건 인정하겠습니다. 저는 그런 상황이 정말 싫습니다. 처음에 주변 사람들이 다 입을 다물고 있던 것도, 괴롭힘을 당하던 아이들이 맞설 엄두조차 내지 못하던 것도 싫었습니다. 무엇보다 그 세 불량배가 '외지인들은 사이몬크 식량만 축내잖아. 이제 우리도 세금 좀 걷어야지'라고 했을 때, 옆에 있던 사람들이 따라 웃던 모습이 제일 싫었습니다.\n교관: 그러니까 그 셋을 때리는 것 말고도 다른 의도가 있었다는 거지?\n매그덜린: ...네. 양쪽 모두 본인이 어느 편에 서 있는지 깨닫길 바랐습니다.\n교관: 넌 누구를 대표해서 편을 든 거라고 생각하니?\n매그덜린: 그 사람들 모두를 대표했습니다. 그들 마음속의 '선한' 부분을요. 양심 때문이든 두려움 때문이든, 제 행동은 그들 안의 '선한' 부분을 깨울 겁니다. 그 부분들이 하나로 모여야 비로소 공단의 정신을 대변할 수 있습니다.\n교관: 네 고향이 어디랬지?\n매그덜린: 4번 협곡입니다, 선생님.\n교관: 교육이 구석구석 잘 이루어지고 있는 모양이네. 아니면 4번 협곡이 정말 신기한 곳이든가. 그건 나도 예전부터 느껴 왔거든... 좋아, 오늘은 여기까지 하자. 일단 기숙사로 돌아가서 연락을 기다려. 가는 길에는 눈에 띄지 않게 조용히 가고.\n매그덜린: 그런데 제 징계는 규정대로라면 바로 내려져야 하는 것 아닙니까?\n교관: 징계? 내가 언제 널 심문하겠다고 했니? 아, 내 소개를 안 했구나... 난 노동자 위병대 교관이야. 네가 전에 지원서도 냈고, 마침 뉴스에도 나왔길래 어떤 아이인지 한번 보고 오라고 해서 온 거야.\n매그덜린: 영... 영광입니다.\n교관: 이제야 평범한 사람 같은 반응을 보이는구나, 매그덜린. 아니, 네가 제출한 코드네임으로 부르는 게 좋으려나? '미미노'?\n매그덜린: 물론입니다!\n교관: 잘해 봐, 미미노. 내년에 특별한 기회가 있을 거거든. 좋은 모습을 보여 주면 북쪽 전선에 가서 철의 서약군과 함께 훈련할 수도 있어... 잠깐, 이게 너한테 좋은 소식이 맞나?\n매그덜린: 이보다 더 좋은 소식은 없을 겁니다, 교관님.\n교관: 죽을 수도 있어. 무서워서 못 가겠다는 사람도 많아.\n매그덜린: 그렇다면 더 좋은 소식이 되겠네요, 교관님."
+   },
+   "unlock": null
+  },
+  {
+   "id": "CN_04",
+   "title": {
+    "en": "FILE 2",
+    "zh-TW": "檔案資料·二",
+    "zh-CN": "档案资料·二",
+    "ja": "第二資料",
+    "ko": "파일 자료 2"
+   },
+   "text": {
+    "en": "You've probably heard that in places like our \"Mat' Gorodov\", Simonch, the biggest obstacle to enjoying your youth isn't accents or class, it's inconsistent card game rules. Many dormitories would argue over this for ages, and in the end never even play a single game before graduation. That was, until Mimino stepped in. She always had that nickname, which led many people to never call her by her real name. In the name of a student council officer, she gathered several card game experts. Like holding a meeting, they listed out all the playstyles from across Terra and compared them one by one: Ursus, Victoria, and so on. Then they optimized and integrated the rules. After that, everyone played by this new set of rules, and it caught on across the entire middle school. But Mimino herself completely doesn't know how to play cards. According to her, it's because she \"doesn't like the feeling of gambling,\" and she can't experience the fun of fighting against people. In fact, the ones who really designed this set of rules were those few experts. Yes, I was one of them. \nAs for why someone like me, ranked at the bottom and loafing around all day, would agree to it? First, no one could out-argue her. Second, no one could out-fight her. I'm pretty sure a lot of teachers wouldn't necessarily be able to beat her either, at least the PE teacher couldn't. We all witnessed it in class. And yes, two years later, her feat of beating up a supervisor's son at a fest event made the headlines of the year. Totally reasonable. \nAfter graduating from middle school, I took over my old man's job and went to work at the factory. I heard from the brothers who joined the factory later that the rules are still popular at school even now. So being dragged by Mimino to teach everyone how to play cards was one of the few not-so-bad things I did during my adolescence. After that, she and I lost touch. She doesn't care much about classmate relationships. No matter what kind of classmate, they all seem about the same to her. I'm not about to feel grateful to her over such a trivial matter, but at least using your best strength to leave something behind in a group really isn't bad. \n— Annie, Mimino's middle school classmate",
+    "zh-TW": "你一定聽說過，像我們的「城市母親」塞夢珂這種地方，要想享受青春，最大的麻煩不是口音和階級，而是玩牌規則不統一。很多宿舍都會為了這個吵很久，結果到畢業也沒玩過一次牌，直到米米諾——她一直有這麼個外號，導致很多人不去叫她的真名——出手。她以學生會幹部的名義召集了幾個玩牌高手，像開會一樣，把源自泰拉各地的玩法全都列了出來，一一對照，烏薩斯、維多利亞……然後優化整合規則，之後大家就按這套規則來玩了，再然後整個國中都開始流行。不過米米諾自己完全不會打牌，據她說是「不喜歡賭的感覺」，而且體驗不到和人戰鬥的樂趣。實際上，真正設計這套規則的是那幾個高手，對，我就是其中之一。\n至於我這種排名墊底，整天遊手好閒的人為什麼會答應呢？首先沒人說得過她，再者沒人打得過她……我確信很多老師都不一定打得過，起碼教體育的不行，我們在課上都見識過。對的，兩年後，她那個在節日慶典毆打一位主管員兒子的事蹟就上了年度頭條，合情合理。\n國中畢業後，我就接了老爸的班去工廠了，我聽後來進廠的弟兄說，那套規則直到現在都還在學校流行。所以被米米諾抓去教大家玩牌，是我在青春期做過的少數不太爛的事。我和她之後就沒什麼聯繫了，她不太在乎同學關係，無論什麼樣的同學，在她眼裡都差不多。我也不至於為了這點破事感激她，但起碼，用自己最得意的長處在集體中留點什麼，確實不賴。\n——安妮，米米諾的國中同學",
+    "zh-CN": "你肯定听说过，像我们的“城市母亲”塞梦珂这种地方，要想享受青春，最大的麻烦不是口音和阶级，而是玩牌规则不统一。很多宿舍都会为了这个吵上好久，结果到毕业也没玩过一场牌，直到米米诺——她一直有这么个外号，导致很多人不去叫她的真名——出手。她以学生会干部的名义召集来了几个玩牌高手，像开会一样，把源自泰拉各地的玩法全都列了出来，一一对照，乌萨斯、维多利亚……然后优化整合规则，之后大家就按这套规则来玩了，再然后整个初中都开始流行。不过米米诺自己完全不会打牌，据她说是“不喜欢赌的感觉”，而且体验不到和人战斗的乐趣。实际上，真正设计这套规则的是那几个高手，对，我就是其中之一。\n至于我这种排名垫底，整天游手好闲的人为什么会答应呢？首先没人说得过她，再者没人打得过她……我确信很多老师都不一定打得过，起码教体育的不行，我们在课上都见识过。对的，两年后，她那个在节日庆典殴打一位主管员儿子的事迹就上了年度头条，合情合理。\n初中毕业后，我就接了老爸的班去工厂了，我听后来进厂的弟兄说，那套规则直到现在都还在学校流行。所以被米米诺抓去教大家玩牌，是我在青春期干过的少数不太烂的事。我和她之后就没什么联系了，她不太在乎同学关系，无论什么样的同学，在她眼里都差不多。我也不至于为了这点破事感激她，但起码，用自己最得意的长处在集体中留点什么，确实不赖。\n——安妮，米米诺的初中同学",
+    "ja": "聞いたことがあると思うけど、「マーチ・ゴロドーフ」シモンクで青春を楽しもうと思ったら、一番困るのは訛りでも階級の違いでもなくて、カードゲームのルールが統一されてないこと。寮ごとにルールが違うせいでずっと揉め続けて、結局卒業まで一回もまともに遊べなかった……なんて人もいたくらいだよ。そんなときにミミノが現れた。そうそう、昔からずっと「ミミノ」って呼ばれてたから、本名で呼ばない人も多かったんだよね。ミミノは生徒会役員としてカードゲームに詳しい子を何人か集めて、会議をするみたいにテラ各地の遊び方を全部洗い出して、比べ始めた。ウルサス式とか、ヴィクトリア式とか……一つずつ整理して、ルールをまとめ直していった。それからみんなそのルールで遊ぶようになって、最後には中等部全体に広まったんだよ。でも、ミミノはカードゲームが全然できなくてね。本人いわく「賭け事みたいで好きじゃない」し、人と戦う楽しさも感じないんだって。実は、ルールを考えたのはあのとき集められた人たちだったんだよ。私もその一人なんだ。\n成績はいつも下の方で毎日適当に過ごしてた私が、なんであの子の頼みを聞いたのかって？まず、ミミノに口で勝てる人がいなかった。それに、喧嘩で勝てる人もいなかった。先生たちだって、あの子に勝てないって人は結構いたと思う。少なくとも体育の先生は無理。授業で私たちも見てたから、そこは間違いない。そうしたら2年後、祝典で主任の息子を殴った事件が、その年のトップニュースになったんだよね。まあ、あの子ならって思ったよ。\n中等部を卒業してから、私は父さんの跡を継いで工場で働き始めた。あとから入ってきた子たちに聞いたんだけど、あのルール、今でも学校で使われてるらしいんだ。だから、ミミノに捕まってみんなにカードゲームを教えたことは、私の青春時代の中じゃ数少ない「やって悪くなかった」って思えることの一つかな。卒業してから、ミミノとは特に連絡を取ってない。同級生との付き合いにはあんまり興味なさそうだったし、誰が相手でも同じように接してたから。別に、こんなことであの子に感謝してるわけじゃないけど。ただ、自分が一番得意だったことで、みんなの中に何か一つ残せたっていうのは――なかなかよかったなって思うんだよね。\n――アニー　ミミノの中等部時代の同級生",
+    "ko": "아마 들어 보셨을 거예요. 우리의 '맛 고로도프' 사이몬크 같은 곳에서 청춘을 즐기려면, 말하는 억양이나 계급 차이보다 더 큰 문제부터 해결해야 하거든요. 바로 제각각인 카드 게임 규칙이죠. 기숙사에선 이 문제로 하도 싸우느라 졸업할 때까지 카드 한 판 못 쳐 본 애들이 많았어요. 그러다 미미노가 나섰죠. 아, 미미노는 예전부터 있던 별명인데, 본명 대신 그렇게 부르는 사람들이 많았어요. 미미노가 학생회 간부 자격으로 카드 게임 고수 몇 명을 불러 모았어요. 그러더니 무슨 회의라도 하듯 테라 각지의 게임 방식을 전부 정리해서 하나하나 비교했죠. 우르수스, 빅토리아... 그렇게 규칙을 다듬고 하나로 합쳤어요. 그 뒤로 다들 그 규칙대로 게임을 하기 시작했고, 나중엔 중학교 전체로 퍼졌어요. 그런데 정작 미미노는 카드 게임을 전혀 할 줄 몰랐어요. 본인 말로는 '도박하는 느낌이 싫다'고 하더라고요. 그리고 그 속에서 싸우는 재미도 못 느끼겠다고 했고요. 사실 그 규칙을 만든 건 몇몇 고수들이었어요. 네, 저도 그중 한 명이었고요.\n성적은 바닥이고 맨날 빈둥거리던 제가 왜 도와줬냐고요? 일단 그 친구를 말로 이길 사람이 없었어요. 싸워서 이길 사람도 없었고요... 웬만한 선생님도 미미노를 이길 수 있다고 장담 못 할걸요. 적어도 체육 선생님은 못 이겼어요. 수업 시간에 다들 직접 봤거든요. 그리고 정확히 2년 뒤에는 축제에서 관리직 직원의 아들을 두들겨 팬 일로 그해 헤드라인까지 장식했죠. 딱히 놀랄 일도 아니었어요.\n중학교를 졸업한 후 저는 아버지 뒤를 이어 공장에서 일하기 시작했어요. 나중에 공장에 들어온 동료들한테 들으니, 그 카드 게임 규칙은 아직도 학교에서 유행하고 있다고 하더라고요. 그러니 미미노한테 붙잡혀 가서 애들한테 카드 게임을 가르친 건, 그 시절 제가 한 몇 안 되는 괜찮은 일이었던 셈이죠. 그 뒤로는 걔랑 별로 연락하지 않았어요. 워낙 학교 친구들과의 관계에 별로 연연하지 않았던 애였으니까요. 어떤 친구든 미미노한테는 다 비슷했을 거예요. 뭐, 그 정도 일로 걔한테 고마워할 것까지야 없겠지만, 그래도 제가 제일 잘 하는 일로 모두에게 뭔가를 남길 수 있었다는 건 확실히 나쁘지 않은 것 같네요.\n- 미미노의 중학교 동창, 애니"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 300
+   }
+  },
+  {
+   "id": "CN_05",
+   "title": {
+    "en": "FILE 3",
+    "zh-TW": "檔案資料·三",
+    "zh-CN": "档案资料·三",
+    "ja": "第三資料",
+    "ko": "파일 자료 3"
+   },
+   "text": {
+    "en": "Memorandum on the Review of the Workers' Guards Frontline Practical Training Applicant List\nSubject: Mimino \nConclusion: Recommend temporarily withholding approval of her practical training qualification, but retain a slot for focused training of her. \nThe Workers' Guards intern codenamed \"Mimino\", Magdaline Kryukova, achieved outstanding overall results in this round of qualification tests, with especially remarkable performance in physical fitness and combat will. In the final live-fire test segment, while carrying two heavy-firepower weapons, she was still able to maintain steady suppression of the simulated enemies, which was deeply impressive. \nAt the same time, Mimino's attitude is earnest and responsible. She remembers assignments clearly and is never late for waking up, gearing up, or reporting in. She obeys orders, follows command, and never leaves the unit without authorization. During the test period, she never showed any behavior of mocking or complaining about teammates, and she sincerely respected and trusted every temporary comrade-in-arms. This allows her to quickly achieve coordination with unfamiliar teammates at any time. Therefore, judging purely by combat performance, Mimino is unquestionably the standout in this practical training selection test. Even within the Order of Steel Oath, she would undoubtedly be a promising rising star. \nHowever, based on my personal experience, I still recommend temporarily withholding approval of her qualification to participate in this practical training. The reason is the personality flaws she displayed in her test performance, which have already formed repetitive mistakes during the test. Mimino behaved too rigidly during the test operations. This rigidity is not harshness, but \"stubbornness\" (I apologize for using such a blunt word). Although she is smart and quick-witted, she trusts too much in \"persistence is victory\" and is not very adaptable. Once she decides during drills that a certain route is \"the most correct,\" it is very hard for her to think of adjusting midway. Rather than adapting to circumstances, she would rather grit her teeth and hold firm, relying on willpower to tough out an unfavorable situation. When encountering a crisis, her first reaction is always to add more firepower and charge to the very front, rather than assess the situation and change her approach. \nTherefore, although in this test she was able to rely on her physical condition to help her team pull through the crisis and seize victory, the real battlefield will not give her this kind of opportunity every time. Although many students stumble in this regard because of youth, based on my observations of Mimino during the test, this is clearly a habit formed from her childhood experiences (though the review did not find any trauma in her background). It cannot be completely corrected in one or two operations. \nI have no doubt whatsoever about Mimino's combat ability and will. She even displays these two aspects too powerfully, so much so that she longs to treat self-sacrifice as a kind of answer to life. I am very worried that for her, the north is not a danger, but a temptation. She truly has astonishing talent and enormous potential in combat, but at present someone needs to correct the personality flaws she developed from childhood before we can feel at ease letting her contribute to the Civilization Band through fighting. \nThe above are my reasons for proposing to temporarily withhold approval of Mimino's participation in the practical training in the north. This is not a denial of her abilities, but rather a matter of further cultivating her and having longer-term expectations for her. Mimino of the Workers' Guards should still continue to receive training and observation as a key cultivation subject, only the direction of cultivation should be appropriately adjusted. She needs to learn that not all victories must be pursued, and not every battle must be fought regardless of cost. The true enemies on Talos-II have not left us many opportunities, so she should learn how to cherish them. \nI look forward to the next time she participates in the selection, when, without losing her ability and will, she can learn to act by relying on the collective, and thereby achieve the most brilliant victory.",
+    "zh-TW": "《關於工人衛隊前線實訓申請人名單的評審備忘錄》\n對象：米米諾\n結論：建議暫緩批准其實訓資格，但保留對其重點培養的名額。\n代號「米米諾」的工人衛隊學員瑪德琳·克留科娃，本輪資格測試綜合成績十分出眾，在體能與作戰意志方面的表現尤為突出。在最終的實彈測試環節，負載兩門重火力武器時，仍能維持對演習敵人的穩定壓制，令人印象深刻。\n同時，米米諾的態度認真負責，布置的事情記得清清楚楚，起床、整備、報到從不拖延。她服從命令，聽從指揮，從不擅自離隊。在測試期間，她從未表現出任何取笑或埋怨隊友的舉動，且發自內心地尊重和信賴每個臨時戰友，這令她可以隨時與陌生隊友迅速達成配合。故單從作戰成績而言，米米諾毫無疑問是本次實訓選拔測試的佼佼者，即使放在鐵誓軍中，也無疑是充滿希望的新星。\n然而我以個人經驗，依然建議暫緩批准其參加本次實訓的資格，理由是其在測試表現中展現的性格缺陷，且已在測試中形成重複性失誤。米米諾在測試行動中表現得過於強硬，這種強硬並非是刻薄，而是「頑固」（我對使用這樣直白的詞彙感到抱歉）。她雖然聰明機敏，但過於相信「堅持就是勝利」，不太會變通，演練中一旦認定某條路線「最為正確」，就很難想到中途調整。比起隨機應變，她更願意咬牙頂住，靠意志把不利局面硬扛過去。當遭遇危機時，她的第一反應永遠是火力加碼，衝在最前面，而非審時度勢，轉變思路。\n所以，儘管這次測試中的危機，她能靠身體條件幫自己的小隊扛過去，並且奪得勝利，但真正的戰場不會每次都給她這種機會。雖然很多學生在這方面栽跟頭是由於年輕，但依據我在測試中對米米諾的觀察，這顯然是她從小的經歷使她養成的習慣（不過在評審中並未發現她有什麼經歷上的創傷），不可能在一兩次行動中被完全糾正。\n我絲毫不懷疑米米諾的作戰能力和意志，她甚至在這兩方面表現得過於強大——強大到渴望把自我犧牲當成一種對人生的答案。我很擔心，北方對她來說不是危險，而是誘惑。她在作戰方面的確有著驚人的天賦和巨大的潛力，但目前需要有人為她糾正從小養成的性格缺陷，我們才能放心讓她用戰鬥的方式為文明環帶做出貢獻。\n以上便是我提議暫緩批准米米諾前往北方參加實訓的理由。這不是對她能力的否定，而是對她的進一步培養和更長遠的期待。工人衛隊的米米諾仍應作為重點培養對象繼續接受訓練和觀察，只是培養方向應適當調整——她需要學會，不是所有勝利都必須爭取，不是每一場戰鬥都要不計代價。塔衛二真正的敵人並沒有留給我們太多機會，所以她應當學會如何珍惜。\n我期待她下次參加選拔時，在不失其能力和意志的同時，能學會依靠集體去行動，並以此獲得最輝煌的勝利。",
+    "zh-CN": "《关于工人卫队前线实训申请人名单的评审备忘录》\n对象：米米诺\n结论：建议暂缓批准其实训资格，但保留对其重点培养的名额。\n代号“米米诺”的工人卫队学员玛德琳·克留科娃，本轮资格测试综合成绩十分出众，在体能与作战意志方面的表现尤为突出。在最终的实弹测试环节，负载两门重火力武器时，仍能维持对演习敌人的稳定压制，令人印象深刻。\n同时，米米诺的态度认真负责，布置的事情记得清清楚楚，起床、整备、报到从不拖延。她服从命令，听从指挥，从不擅自离队。在测试期间，她从未表现出任何取笑或埋怨队友的举动，且发自内心地尊重和信赖每个临时战友，这令她可以随时与陌生队友迅速达成配合。故单从作战成绩而言，米米诺毫无疑问是本次实训选拔测试的佼佼者，即使放在铁誓军中，也无疑是充满希望的新星。\n然而我以个人经验，依然建议暂缓批准其参加本次实训的资格，理由是其在测试表现中展现的性格缺陷，且已在测试中形成重复性失误。米米诺在测试行动中表现得过于强硬，这种强硬并非是刻薄，而是“顽固”（我对使用这样直白的词汇感到抱歉）。她虽然聪明机敏，但过于相信“坚持就是胜利”，不太会变通，演练中一旦认定某条路线“最为正确”，就很难想到中途调整。比起随机应变，她更愿意咬牙顶住，靠意志把不利局面硬扛过去。当遭遇危机时，她的第一反应永远是火力加码，冲在最前，而非审时度势，转变思路。\n所以，尽管这次测试中的危机，她能靠身体条件帮自己的小队扛过去，并且夺得胜利，可真正的战场不会每次都给她这种机会。虽然很多学生在这方面栽跟头是由于年轻，但依据我在测试中对米米诺的观察，这显然是她从小的经历使她养成的习惯（不过在评审中并未发现她有什么经历上的创伤），不可能在一两次行动中被完全纠正。\n我丝毫不怀疑米米诺的作战能力和意志，她甚至在这两方面表现得过于强大——强大到渴望把自我牺牲当成一种对人生的答案。我很担心，北方对她来说不是危险，而是诱惑。她在作战方面的确有着惊人的天赋和巨大的潜力，但目前需要有人为她纠正从小养成的性格缺陷，我们才能放心让她用战斗的方式为文明环带做出贡献。\n以上便是我提议暂缓批准米米诺前往北方参加实训的理由。这不是对她能力的否定，而是对她的进一步培养和更长远的期待。工人卫队的米米诺仍应作为重点培养对象继续接受训练和观察，只是培养方向应适当调整——她需要学会，不是所有胜利都必须争取，不是每一场战斗都要不计代价。塔卫二真正的敌人并没有留给我们太多机会，所以她应当学会如何珍惜。\n我期待她下次参加选拔时，在不失其能力和意志的同时，能学会依靠集体去行动，并以此获得最辉煌的胜利。",
+    "ja": "『工業団衛兵隊・前線実習申請者名簿に関する審査メモ』\n対象：ミミノ\n結論：今回の実習参加資格については承認を見送り、重点育成対象としての枠は維持することを提案する。\nコードネーム「ミミノ」こと、工業団衛兵隊訓練生マグダリーナ・クリュコワは、今回の資格試験において非常に優秀な総合成績を収めた。中でも、身体能力と戦闘意志の面での評価は際立っている。最終の実弾試験では、重火力兵器2つを携行しながらも、演習中の敵を安定して制圧し続ける姿が非常に印象的であった。\nまた、ミミノは極めて真面目で責任感が強く、指示された内容も正確に記憶している。起床、準備、集合のいずれにも遅れることはない。命令や指揮には忠実で、無断で隊列を離れることもなかった。試験中、仲間を嘲笑したり、不満をぶつけたりする様子は一度も見られなかった。それどころか、臨時で組んだ仲間であっても心から尊重し、信頼していた。そのため、初対面の相手とも短期間で連携を取ることができていた。したがって、純粋に戦闘成績だけを見るなら、ミミノは間違いなく今回の実習選抜試験における最優秀者の1人である。鉄誓軍に配属したとしても、将来有望な人材であることにも疑いはない。\nしかし、私自身の経験から判断するに、今回の実習参加資格については承認を見送るべきだと考える。理由は、試験を通して見られた彼女の性格上の弱点が、繰り返し同じ失敗につながっているためだ。ミミノは、作戦行動においてあまりにも強硬であった。これは、他人に対しての「強硬さ」ではなく、彼女自身の「頑固さ」を表している（このように直接的な言葉を用いることについては、あらかじめお詫びしておく）。頭の回転も速く、状況を把握する力もある。しかしその一方で、「諦めなければ勝てる」という考えを信じすぎる傾向がある。柔軟な対応力に欠け、演習中に一度「この方法が最も正しい」と判断すると、途中で方針を変更するという発想に至りにくい。状況に応じて対処することよりも、歯を食いしばって踏みとどまり、不利な状況そのものを意志の強さで押し切ろうとする。危機に直面した際は常に火力の増強と自らが先陣を切ることを最初に選ぶ。立ち止まって状況を見極め、別の手段を探すことはしない。\n今回の試験では、彼女の優れた身体能力によって小隊の危機を乗り切り、結果として勝利を収めることができた。だが、実際の戦場において、毎回同じ結果になるとは限らない。若い訓練生がこの点で失敗すること自体は珍しくない。しかし、今回ミミノを観察した限りでは、これは単なる若さによるものではなく、幼少期からの経験によって身についた行動パターンであると考えられる（なお審査では、過去の経験に何らかの重大な心的外傷があった事実は確認されていない）。そのため、一度や二度の作戦で完全に矯正できるものではないと判断した。\n私はミミノの戦闘能力と意志の強さには、一切疑いを持っていない。しかしそのために、彼女は自己犠牲を自分の人生に対する一つの答えとして求めかねない。私が懸念しているのは、北方が彼女にとって「危険」ではなく、「誘惑」になることである。彼女が戦闘における驚異的な才能と可能性を持っていることは間違いない。だが今は、幼い頃からの性質を矯正するために、誰かがそばで導く必要があると考える。それが終わって初めて、我々は安心して彼女に戦闘という形で文明地帯へ貢献してもらうことができるだろう。\n以上が、今回の北方実習への参加を見送るべきと考える理由である。これは能力の否定ではなく、長期的な成長に期待してのことだ。ミミノについては、今後も引き続き重点育成対象として訓練と観察を続けるべきではあるが、育成方針は適切に調整しなければならない。すべての勝利を掴み取る必要も、すべての戦いで代償を顧みずに戦う必要もないということを学ぶべきだ。タロⅡの本当の敵は、そう何度もチャンスを与えてはくれない。だからこそ、限られた機会を無駄にしてはいけない。\n次の試験では、彼女がその能力と意志の強さを失うことなく、仲間を頼り、集団として行動する意識を身につけていることを期待する。そしてその先で、最も輝かしい勝利を手にすることを願っている。",
+    "ko": "<노동자 위병대 전선 훈련 지원자 명단 심사 메모>\n대상: 미미노\n결론: 훈련 참가 승인은 잠시 보류하되, 중점 육성 대상 자격은 유지할 것을 권고함.\n'미미노'라는 코드네임을 사용하는 노동자 위병대 훈련생 매그덜린 크류코바는 이번 자격 평가에서 매우 우수한 종합 성적을 거두었다. 특히 체력과 전투 의지 면에서 두각을 나타냈다. 최종 실탄 평가에서는 중화력 무기 두 개를 장비한 상태에서도 가상의 적을 상대로 안정적인 제압 사격을 이어가 깊은 인상을 남겼다.\n또한 미미노는 성실하고 책임감이 강하다. 맡은 일을 빠짐없이 기억하고, 기상과 준비, 집합 시간도 철저히 지킨다. 명령과 지시에 따르며, 허락 없이 부대를 이탈하는 일도 없다. 평가 기간 내내 동료를 비웃거나 탓하는 모습을 한 번도 보이지 않았다. 잠시 함께하는 전우라고 해도 한 사람 한 사람을 진심으로 존중하고 신뢰했으며, 덕분에 처음 만난 동료와도 언제든 빠르게 호흡을 맞출 수 있었다. 따라서 전투 평가 성적만 놓고 보면 미미노는 이번 훈련 선발 평가에서 단연 돋보이는 인재라 할 수 있다. 철의 서약군에서도 장래가 촉망되는 신예로 평가받을 만하다.\n그러나 개인적인 경험에 비추어 볼 때, 이번 훈련의 참가 승인은 보류할 것을 권고한다. 평가 과정에서 드러난 성격상의 문제점이 반복적인 실수로 이어졌기 때문이다. 미미노는 평가 중 지나치게 강경한 태도를 보였다. 이는 남을 모질게 대한다는 뜻이 아니라, '고집이 세다'는 뜻이다(이처럼 직설적인 표현을 쓰는 점은 양해를 바란다). 영리하고 판단이 빠르지만, '끝까지 버티면 이긴다'는 믿음이 지나쳐 융통성을 발휘하지 못한다. 훈련 중 어떤 방식이 '가장 옳다'고 판단되면, 도중에 이를 수정할 생각을 좀처럼 하지 못한다. 상황에 맞춰 대응하기보다는 이를 악물고 버티며 의지로 불리한 상황을 이겨 내려 한다. 위기에 처했을 때 가장 먼저 하는 일도 상황을 살피고 접근 방식을 바꾸는 것이 아니라, 화력을 더 쏟아부으며 맨 앞에 나서는 것이었다.\n이번 평가에서는 뛰어난 신체 능력으로 자신의 팀을 위기에서 구하고 승리까지 이끌었지만, 실제 전장에서도 매번 그렇게 순조롭게 해결되리란 법은 없다. 많은 훈련생은 나이가 어려 이런 실수를 저지르곤 한다. 하지만 평가 중 미미노를 관찰한 바로는, 이는 어린 시절부터 겪어 온 일들로 굳어진 습관임이 분명했으며(다만 심사 과정에서 과거 경험으로 인한 트라우마는 확인되지 않았다), 한두 번의 작전만으로 바로잡을 수 있는 문제는 아니었다.\n미미노의 전투 능력과 의지를 놓고 보자면 한 치의 의심도 없다. 오히려 두 가지 모두 지나치게 강해, 자기희생을 삶의 해답으로 삼고 싶어 할 정도다. 그녀에게 북쪽은 위험이 아니라 유혹으로 다가올까 몹시 우려된다. 전투에 놀라운 재능과 막대한 잠재력을 지닌 것은 분명하다. 그러나 지금은 누군가가 어릴 때부터 굳어진 성격상의 문제점을 바로잡도록 도와야 한다. 그래야 우리로서도 안심하고 그녀가 전투를 통해 문명 밴드에 기여하도록 할 수 있다.\n이상이 미미노의 북쪽 훈련 참가 승인 보류를 제안하는 이유다. 이는 그녀의 능력을 부정하는 것이 아니라, 그녀를 더 성장시키고자 하며, 더 먼 미래에 기대를 걸고 있기 때문이다. 노동자 위병대의 미미노는 앞으로도 중점 육성 대상으로서 훈련과 관찰을 계속 받을 것이다. 다만 육성 방향은 적절히 조정할 필요가 있다. 모든 승리를 반드시 쟁취해야 하는 것은 아니며, 모든 전투에서 대가를 개의치 않고 싸워야 하는 것도 아니라는 사실을 배워야 한다. 탈로스 II의 진정한 적들은 우리에게 몇 번이고 기회를 주지 않는다. 그러니 주어진 기회를 소중히 여기는 법을 배워야 한다.\n다음 선발 평가에 참가할 때는 지금의 능력과 의지를 잃지 않으면서도, 동료들에게 의지하며 함께 행동하는 법을 익혀 빛나는 승리를 거두기를 기대한다."
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 300
+   }
+  },
+  {
+   "id": "CN_06",
+   "title": {
+    "en": "FILE 4",
+    "zh-TW": "檔案資料·四",
+    "zh-CN": "档案资料·四",
+    "ja": "第四資料",
+    "ko": "파일 자료 4"
+   },
+   "text": {
+    "en": "The first time I remember crying my eyes out was when I was six years old. Before that, I had always thought I was the bravest kid in all of Valley IV. \nMy parents are both architects, and the bookshelves at home are piled with blueprints, manuals, and professional books. Under their influence, I understood a bit more than other kids my age from an early age, and I also loved showing off in front of everyone. Later, by learning just enough to pass off some industrial terms that weren't very practical in the valley and were unlikely to be exposed by kids back then, I gained temporary status as the one who could lead the children on outdoor adventures whenever Aleeza wasn't around. \nSo I began to exercise that authority. That day I led everyone to a factory far away to play hide-and-seek. I crawled deep into a pile of pipes and soon got lost. My hands and feet slipped, and I fell into a workshop I didn't recognize, landing face-first. Even now, I still can't recall whether I cried because my nose kept stinging from the impact, because I was afraid I'd be lost forever and never get home, or because I was afraid of losing at hide-and-seek and being laughed at by the other kids. Anyway, I just cried. I cried so hard I could barely breathe. \nAt that moment, a figure came shakily from the other side of the corridor. I vaguely recognized her as \"the old lady who watches the gate\". The kids used to whisper behind her back about how terrifying she was, that any child who trespassed without permission would be locked by her in an iron cage, and that inside there was said to be a fierce tuskbeast. In fact, there wasn't. There was just a long-ear. I had just thought of getting up to run when she reached out, scooped me up in one arm, and carried me to the little gatehouse where she watched the door. She brushed the dust off me. Some of that dust was from that very room, which smelled musty and was especially choking. \n\"You're the child of that architect family that came from Simonch, aren't you? How did you end up here?\" She looked at me. Although her face was uncomfortable to look at, there was not the slightest bit of the terrifying look from the legends in her eyes. \nSeeing that I didn't answer, she pulled a piece of candy out of her pocket and pressed it into my hand. I should have refused, but I saw the UWST emblem on her worn-out coat. Mom and Dad had said that this emblem meant she was one of us. So I accepted the candy. When the sweetness melted in my mouth, I realized my nose had stopped stinging. \nIn the heat rising from the red-hot coal stove, she smiled. \"Do you want to hear a story? About the Endministrator.\" \nIt wasn't the first time I had heard the name \"Endministrator\". At the time, I was trying to figure out where I had heard it before. Seeing that I still didn't answer, she just started telling the story on her own. She told how, more than a hundred years ago, the peace and bustle of the Civilization Band was shattered by the Aggeloi, and how the Endministrator led those heroic warriors on that expedition like a blade drawn from its sheath, ultimately exchanging their own sacrifice for the peace of today. She told it earnestly and passionately, and I was slowly drawn in. These weren't things you could read in fairy tales, they were realities that had truly happened on this land! It wasn't until the very end that I couldn't help but nitpick, because I knew how big an Ankhor was, so I thought no one could take out two thousand Ankhors with a single punch. I was smart back then, but that's also why I did this stupid thing. \nShe didn't argue with me at the time. She just looked at me quietly for a while, then said she was tired and wanted to rest. By then the stove had grown warmer, and my parents also came looking for me and took me away. \nTwo more years passed. My parents' work in the valley came to an end. Before leaving, after saying goodbye to Aleeza and the others, I thought of that old lady. I secretly ran to the factory alone to find her, and found that the little room was already empty. Wind passed through the broken window, and only that familiar musty smell rushed into my nose. I knew no one would answer anymore. \nOne day after returning to Simonch, I happened to mention this little incident to my parents. They silently exchanged a glance, and then my mother slowly said that the old lady had a child named \"Mimino\", who had died in the previous \"Astarron\" attack. At the time, the child had probably been about my age. I thought about it for a long time back then, and found that there were many things I couldn't understand. School wouldn't test these things, but I was still pretty bummed I couldn't come up with an answer. \nBut I won't cry anymore. Even as I now hold the notice that I was not selected in the northern practical training selection. After all, this world is very big, and everything has plenty of time ahead. Perhaps one day, after the Endministrator regains their power, they really will be able to kick over two or three thousand Ankhors in one go. Or maybe I, and many others, can help make that feat happen together. And I will have the chance to tell the children of later generations: That's right. It's true. Because I was there at the time. One day, history will turn into legend, and I only hope to be part of it, for those who did not survive and for those who long to survive.",
+    "zh-TW": "我記憶中的第一次大哭是在我六歲的時候，在那之前，我一直認為我是整個四號谷地最勇敢的孩子。\n我的父母都是建築師，家裡的書架堆滿了圖紙、手冊和專業書籍。耳濡目染之下，我從小就比同齡孩子懂得多一點，也更愛在大家面前表現。隨後，透過現學現賣一些在谷地不怎麼實用、也不太可能被當時小孩戳穿的工業名詞，我擁有了艾萊札不在的時候，可以帶領孩子們戶外冒險的臨時地位。\n於是我開始行使這項權力。那天我帶著大家來到一個很遠的工廠裡玩捉迷藏，我鑽進了一堆管道的深處，然後很快就迷路了，我當時手腳一滑，掉進一個我不認識的廠房裡，臉朝下摔了下去。事到如今我也回想不起來，自己當時哭了，是因為鼻子被撞得一直發酸，還是因為怕迷路再也回不了家，還是因為怕輸掉捉迷藏，被其他孩子取笑呢？總之我就是哭了，甚至哭得喘不過氣。\n這時，有個人影從走廊對面顫顫巍巍地走過來，我依稀認得是「看大門的老奶奶」。孩子們當時背地裡講過她有多可怕，擅自亂闖的孩子，都會被她關進鐵籠子裡，裡面聽說還有一條凶猛的牙獸——事實上並沒有，倒是有一隻長耳獸。我剛想起身逃跑，她卻伸手過來，一把將我抱起，帶我來到她看大門的小屋裡，拍掉我身上的灰——其中有一部分灰塵就是那間小屋裡的，有一股霉味，非常刺鼻。\n「你是塞夢珂來的那家建築師的孩子吧，怎麼跑到這裡？」她看著我，儘管面相令人不舒服，但眼神卻沒有傳說中的半點可怕。\n看我沒有回答，她從口袋裡掏出一塊糖果塞到我手裡。我本應該拒絕，但我看到了她那件破外套上的工團標誌。爸媽說過，這個標誌就是自己人。於是我收下了糖果，甜味在我嘴巴裡化開時，我才發現自己鼻子不酸了。\n她在燒得通紅的煤爐瀰漫出的熱氣中，露出笑容。「你想聽故事嗎？管理員的。」\n這不是我第一次聽到「管理員」這個名字，我當時在想自己之前是從哪裡聽到的。看我依然沒有回答，她就自顧自地開始講，講一百多年前文明環帶的和平與喧囂如何被天使們打破，講管理員如何帶著那些英勇的戰士進行那場利刃出鞘般的遠征，最終以自己的犧牲換來如今的安寧。她講得認真又激動，我慢慢被吸引住了，那些可不是童話裡能讀到的，而是實實在在發生在這片土地上的現實！直到我聽到最後，忍不住挑刺——因為我知道錨點有多大，所以我認為沒人可以一拳幹掉兩千個錨點。我當時很聰明，但也因此做了這件蠢事。\n她當時沒有反駁我，只是安靜地看了我一下，然後說自己累了，想休息一下。這時煤爐燒得更暖，我爸媽也找了過來，把我接走。\n又過了兩年，爸媽在谷地的工作結束了，我臨行前和艾萊札他們道別後，想起了這位老奶奶，我一個人偷偷跑到工廠找她，發現那個小屋已經空了，風從破窗裡穿過去，只剩下那股熟悉的霉味撲鼻而來。我知道，沒人會回應了。\n回到塞夢珂後的某天，我偶然跟父母提起這件小事，他們沉默著互相對視了一眼，然後媽媽緩緩地說，那位老奶奶有個孩子叫「米米諾」，在之前那次「星體」的襲擊中去世了，當時大概跟我差不多大。那時的我想了很久，發現自己想不明白很多事，學校不會考這些，但我還是因為想不出答案而難過。\n不過我不會再哭了，即使我此刻拿著自己在北方實訓選拔中落選的通知，畢竟這個世界很大，一切都來日方長。也許有一天管理員恢復力量後真的能一腳踹翻兩三千個錨點，或者我，還有很多人可以一起幫忙實現這件壯舉，而我也將有機會對之後的小孩子說：沒錯，這是真的，因為我當時就在那裡。終有一日，歷史會化為傳說，我只希望能參與其中，為了那些沒能活下來和渴望活下來的人。",
+    "zh-CN": "我记忆中的第一次大哭是在我六岁的时候，在那之前，我一直认为我是整个四号谷地最勇敢的孩子。\n我的父母都是建筑师，家里的书架堆满了图纸、手册和专业书籍。耳濡目染之下，我从小就比同龄孩子懂得多一点，也更爱在大家面前表现。随后，通过现学现卖一些在谷地不怎么实用，也不太可能被当时小孩戳穿的工业名词，我拥有了艾莱扎不在的时候，可以带领孩子们户外冒险的临时地位。\n于是我开始行使这项权力。那天我带着大家来到一个很远的工厂里捉迷藏，我钻进了一堆管道的深处，然后很快迷路了，我当时手脚一滑，掉进一个我不认识的厂房里，脸朝下栽了下去。事到如今我也回想不起来，自己当时哭了，是因为鼻子被撞得一直发酸，还是因为怕迷路再也回不了家，还是因为怕输掉捉迷藏，被其他孩子笑话呢？总之我就是哭了，哭得甚至喘不过气。\n这时候，有个人影从走廊对面颤颤巍巍地走过来，我依稀认得是“看大门的老奶奶”。孩子们当时背地里讲过她有多可怕，擅自乱闯的孩子，都会被她关进铁笼子里，里面听说还有一条凶猛的牙兽——事实上并没有，倒是有一只长耳兽。我刚想起身逃跑，她却伸过手来，一把将我抱起，带我来到她看大门的小屋里，拍掉我身上的灰——其中有一部分灰尘就是那间屋子里的，有股霉味，格外熏人。\n“你是塞梦珂来的那家建筑师的孩子吧，怎么跑到这里？”她看着我，尽管面相令人不舒服，但眼神却没有传说中的半点可怕。\n看我没有回答，她从口袋里摸出一块糖果塞到我手里。我本应该拒绝，但我看到了她那件破大衣上的工团标志。爸妈说过，这个标志就是自己人。于是我收下了糖果，甜味在我嘴巴里化开时，我才发现自己鼻子不酸了。\n她在烧得通红的煤炉弥漫出的热气中，露出笑容。“你想听故事吗？管理员的。”\n这不是我第一次听到“管理员”这个名字，我当时在想自己之前是从哪里听到的。看我依然没有回答，她就自顾自地开始讲，讲一百多年前文明环带的和平与喧嚣如何被天使们打破，讲管理员如何带着那些英勇的战士进行那场利刃出鞘般的远征，最终以自己的牺牲换来如今的安宁。她讲得认真又激动，我慢慢被吸引住了，那些可不是童话里能读到的，而是实实在在发生在这片土地上的现实！直到我听到最后，忍不住挑刺——因为我知道锚点有多大，所以我认为没人可以一拳干掉两千个锚点。我当时很聪明，但也因此干了这件蠢事。\n她当时没有反驳我，只是安静地看了我一会儿，然后说自己累了，想歇一歇。这时炉子烧得更暖，我爸妈也找了过来，把我接走。\n又过了两年，爸妈在谷地的工作结束了，我临行前和艾莱扎他们道别后，想起了这位老奶奶，我一个人偷偷跑到工厂找她，发现那个小屋已经空了，风从破窗里穿过去，只剩下那股熟悉的霉味扑鼻而来。我知道，没人会应声了。\n回到塞梦珂后的某天，我偶然跟父母提起这件小事，他们沉默着互相对视了一眼，然后妈妈缓缓地说，那位老奶奶有个孩子叫“米米诺”，在之前那次“星体”的袭击中去世了，当时大概和我差不多大。那时的我想了很久，发现自己想不明白很多事，学校不会考这些，但我还是因为想不出答案而难过。\n不过我不会再哭了，即使我此刻拿着自己在北方实训选拔中落选的通知，毕竟这个世界很大，一切都来日方长。也许有一天管理员恢复力量后真的能一脚踹翻两三千个锚点，或者我，还有很多人可以一起帮忙实现这件壮举，而我也将有机会对之后的小孩子说：没错，这是真的，因为我当时就在那里。终有一日，历史会化为传说，我只希望能参与其中，为了那些没能活下来和渴望活下来的人。",
+    "ja": "私が初めて大泣きしたのは、6歳のときでした。それまでは、自分こそが四号谷地で最も勇敢な子どもだと思っていたんです。\n両親は2人とも建築家で、家には図面やマニュアル、専門書が山ほどありました。その影響もあって、私は幼い頃から同い年の子より少し物知りでしたし、その知識を人前で披露することも好きでした。四号谷地では大して役に立たない工業用語も、子ども相手なら十分だったんです。覚えたての言葉を得意げに並べていると、いつの間にか私はアリーザがいないときだけみんなを冒険に連れていく役になっていました。\nあの日、私はみんなを連れて遠くの工場まで行って、かくれんぼをしていました。配管の奥に潜り込んだ私は、気づいたときには迷子になっていました。しかも足を滑らせて、知らない作業場へ顔から落ちてしまったんです。 あのとき、何が悲しくて泣いたのかはもう覚えていません。ぶつけた鼻が痛かったのか、家に帰れなくなるのが怖かったのか。それとも、かくれんぼに負けて笑われるのが嫌だったのか。とにかく、息もできなくなるほど泣きました。\nすると廊下の向こうから、おばあさんがよろよろと歩いてきました。子どもたちの間ではとても怖い人だと噂されていた、工場の門番です。勝手に入り込んだ子を鉄の檻に、しかも凶暴な牙獣も一緒に入れて閉じ込めるのだ、と言われていました。実際には牙獣なんていなくて、そこにいたのは長耳獣1匹だけ。逃げようとした私をおばあさんはひょいと抱き上げて、そのまま門番小屋へ連れていきました。そして、服についた埃を払ってくれました。まあ、その小屋もすごく埃っぽくて、カビ臭かったんですが。\n「シモンクから来た建築家の子だろう？こんなところで何してるんだい？」決して愛想のいい顔ではありませんでした。でも、その目は噂で聞くほど怖くありませんでした。\n私が黙っていると、おばあさんはポケットから飴を1つ取り出して、手に握らせてくれました。知らない人から物をもらうべきではないとわかっていました。ですが、破れたコートに工業団の印がついているのが見えたんです。両親から、この印をつけた人は仲間だと聞いていましたから。それで、私は飴を受け取りました。口の中に甘さが広がる頃には、鼻の痛みもすっかり忘れていました。\n真っ赤に燃えるストーブの前で、おばあさんが笑ってこう言いました――「お話を聞きたいかい？管理人の話だ。」\n「管理人」という名前には聞き覚えがありました。どこで聞いたんだろうと考えているうちに、おばあさんの話は始まっていました。100年以上前、文明地帯の平和がアンゲロスによって破られたこと。管理人が勇敢な戦士たちを率いて遠征へ向かったこと。そして、自らを犠牲にして今の平穏を残してくれたこと。おばあさんは熱を込めて話してくれました。私も、いつの間にかすっかり夢中になって聞き入ってしまいました。童話なんかじゃない、この土地で本当に起きた話だったんですから。ただ、話の最後につい文句を言ってしまいました。アンカーがどれほど大きいかを知っていたので、「拳一発で2000個も壊せるわけがない」と。あの頃の私は、頭のいい子どもでした。だからこそ、そんな馬鹿なことを言ってしまったんです。\nおばあさんは何も言い返しませんでした。そしてしばらく私を見つめたあと、「疲れたから少し休むよ」とだけ言いました。そのうち両親が迎えに来て、私は家へ帰りました。\nそれから2年後、両親は四号谷地での仕事を終えました。出発前、アリーザたちに別れを告げたあと、ふとおばあさんのことが頭をよぎりました。私は1人で工場へ向かいました。けれど、あの小屋はもう空っぽでした。割れた窓から風が吹き込み、あのカビ臭さだけが残っていました。もう誰も返事をしない。それくらいは、私にも分かりました。\nシモンクに戻ってから、両親に何気なくこの話をしました。すると2人はしばらく黙って顔を見合わせたあと、お母さんが教えてくれました。あのおばあさんには、「ミミノ」という子どもがいたこと。その子は昔の「アスタロン」の襲撃で亡くなったこと。当時の私と、同じくらいの年だったこと――私は、長い間考えました。でも、わからないことばかりでした。学校の試験に出るようなことではありません。それでも、答えが見つからないことがなぜかとても悲しかった。\nでも、私はもう泣きません。北方実習の選抜に落ちたという通知を手にしても。世界は広く、先はまだ長いんです。いつか管理人が力を取り戻して、本当に一蹴りで2、3000個のアンカーを吹き飛ばすかもしれません。あるいは、私もみんなと一緒に、その偉業を成し遂げる力になれるかもしれない。そうしたら、いつか子どもたちに言えます。「本当だ、私もそこにいたのだから」と。歴史はいつか、伝説になります。私もその一部になりたい。生きられなかった人たちのために。そして、生きたいと願う人たちのために。",
+    "ko": "제가 기억하기로, 처음으로 펑펑 운 건 여섯 살 때였습니다. 그전까지는 제가 4번 협곡에서 가장 용감한 아이라고 믿었습니다.\n부모님은 두 분 다 건축가셨고, 집 책장에는 도면과 각종 매뉴얼, 전문 서적이 가득했습니다. 어릴 때부터 그런 것들을 보고 자란 덕에 또래보다 아는 게 조금 많았고, 아이들 앞에서 뽐내는 것도 좋아했습니다. 갓 배운 공업 용어들을 아는 척 늘어놓기도 했죠. 협곡에서는 별로 쓸모도 없는 말들이었지만, 당시 아이들이 제 허세를 알아채기는 어려웠습니다. 덕분에 알리자가 없을 때면 아이들을 데리고 밖으로 모험을 떠나는 임시 대장 자리를 맡게 됐습니다.\n저는 그렇게 얻은 권력을 곧바로 써먹었습니다. 그날은 아이들을 데리고 멀리 떨어진 공장으로 가서 숨바꼭질을 했습니다. 배관 사이로 깊숙이 숨어들었다가 금세 길을 잃었고, 그러다 그만 미끄러져 낯선 작업장으로 떨어졌습니다. 얼굴을 바닥에 부딪치고 말았죠. 지금 생각하면 왜 울었는지 기억나지도 않습니다. 부딪힌 코가 계속 시큰거려서였을까요? 길을 잃어 영영 집에 못 돌아갈까 봐서였을까요? 아니면 숨바꼭질에서 져서 아이들에게 놀림을 받을까 봐 그랬던 걸까요? 어쨌든 저는 그저 하염없이 울었습니다. 숨도 제대로 못 쉴 만큼요.\n그때 복도 저편에서 누군가가 천천히 다가왔습니다. 어렴풋이 보니 '문지기 할머니'였습니다. 아이들은 늘 뒤에서 그 할머니가 얼마나 무서운 사람인지 쑥덕거리곤 했습니다. 멋대로 들어온 아이들을 철창에 가둬 버린다느니, 그 안에는 사나운 터스크비스트도 한 마리 있다느니... 하지만 실제로 터스크비스트는 없었습니다. 큰 귀 토끼 한 마리가 있었을 뿐이죠. 제가 일어나 도망치려는 순간, 할머니는 손을 뻗어 저를 번쩍 안아 드셨습니다. 그러고는 문을 지키며 지내던 작은 방으로 데려가 몸에 묻은 먼지를 털어 주셨습니다. 사실 그 먼지 중 일부는 그 방에서 묻은 거였습니다. 코를 찌르는 퀴퀴한 곰팡내가 났죠.\n\"사이몬크에서 온 건축가 부부네 아이구나? 어쩌다 여기까지 왔니?\" 할머니는 저를 바라보셨습니다. 인상은 썩 좋지 않았지만, 눈빛만큼은 소문과 달리 전혀 무섭지 않았습니다.\n제가 대답하지 않자 할머니는 주머니에서 사탕 하나를 꺼내 제 손에 쥐여 주셨습니다. 거절해야 했지만, 그때 해진 외투에 달린 공단의 표식이 눈에 들어왔습니다. 부모님은 그 표식이 있는 사람은 우리 편이라고 하셨습니다. 그래서 사탕을 받았습니다. 입안에 달콤한 맛이 퍼지고 나서야 어느새 코가 더는 시큰거리지 않았죠.\n빨갛게 달아오른 석탄 난로에서 뜨거운 기운이 피어오르는 가운데, 할머니가 미소를 지으셨습니다. \"이야기나 들려줄까? 관리자님 이야기.\"\n'관리자'라는 이름을 들은 건 처음이 아니었습니다. 저는 전에 어디서 그 이름을 들었는지 생각했습니다. 제가 계속 말이 없자, 할머니는 혼자 이야기를 풀어놓기 시작하셨습니다. 백여 년 전 아겔로스가 문명 밴드의 평화와 활기를 무너뜨렸다는 이야기. 관리자가 용맹한 전사들을 이끌고 원정을 떠났던 이야기. 그리고 끝내 자신을 희생해 지금의 평화를 가져왔다는 이야기였습니다. 할머니는 진지하면서도 열띤 목소리로 말씀하셨고, 저는 조금씩 빠져들었습니다. 동화책 속 이야기가 아니라, 바로 이 땅에서 실제로 있었던 일이었으니까요! 하지만 이야기를 끝까지 듣고 나서는 참지 못하고 토를 달았습니다. 앵커가 얼마나 큰지 알고 있었기에, 누구도 주먹 한 번으로 앵커 2천 개를 없앨 수는 없다고 생각했기 때문이죠. 그때 저는 똑똑한 아이였지만, 바로 그 때문에 그런 어리석은 짓을 하고 말았습니다.\n할머니는 반박하지 않으셨습니다. 그저 잠시 저를 가만히 바라보다가 피곤하니 좀 쉬고 싶다고 하셨습니다. 그사이 난로의 열기는 한층 더 따뜻해졌고, 부모님이 찾아와 저를 집으로 데려갔습니다.\n그로부터 2년 뒤, 부모님은 협곡에서 하시던 일을 마치셨습니다. 떠나기 전 알리자와 친구들에게 작별 인사를 하고 나니 그 할머니가 생각났습니다. 혼자 몰래 공장을 찾아갔지만, 그 작은 방은 이미 텅 비어 있었습니다. 깨진 창문으로 바람이 드나들고, 익숙한 곰팡내만 코를 찔렀습니다. 이젠 불러도 대답해 줄 사람이 없다는 걸 깨달았습니다.\n사이몬크로 돌아온 뒤 어느 날, 문득 부모님께 그 일을 이야기했습니다. 두 분은 말없이 눈빛을 주고받으셨고, 어머니가 천천히 입을 열었습니다. 할머니에게는 '미미노'라는 아이가 있었는데, 이전 '별체'의 습격으로 세상을 떠났다고 하셨습니다. 떠났을 때 당시의 나이는 저와 비슷했을 거라고 했죠. 저는 한참을 생각했지만, 그래도 이해할 수 없는 일이 너무 많았습니다. 학교 시험에는 나오지도 않을 문제들이었지만, 답을 찾을 수 없다는 게 슬펐습니다.\n하지만 전 이제 더 이상 울지 않습니다. 북쪽 훈련 선발에서 탈락했다는 통지서를 손에 쥔 지금도요. 세상은 넓고, 앞으로의 기회는 충분하니까요. 어쩌면 언젠가 관리자님이 힘을 되찾으시면, 정말 발길질 한 번으로 앵커 2~3천 개를 넘어뜨릴 수 있을지도 모르죠. 또 어쩌면 저와 많은 사람들이 힘을 보태 그 대단한 일을 함께 이룰 수도 있고요. 그러면 저도 훗날 아이들에게 이렇게 말할 기회가 생길 겁니다. \"그래, 정말이야. 그때 내가 거기 있었거든.\"이라고요. 언젠가 역사는 전설이 될 겁니다. 저는 그 역사의 일부가 되고 싶을 뿐입니다. 살아남지 못한 이들, 그리고 살아남기를 간절히 바라는 이들을 위해서요."
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 1500
+   }
+  }
+ ],
+ "voice": [
+  {
+   "id": "chr_0039_mimino_chrbark_squad_01",
+   "title": {
+    "en": "Operation Prep 1",
+    "zh-TW": "行動準備1",
+    "zh-CN": "行动准备1",
+    "ja": "作戦準備1",
+    "ko": "작전 준비 1"
+   },
+   "text": {
+    "en": "For our next operation, I got a feeling that I'll be your best pick, right?",
+    "zh-TW": "接下來的行動，我猜我會是最佳人選，對吧？",
+    "zh-CN": "接下来的行动，我猜我会是最佳人选，对吧？",
+    "ja": "次の作戦、私が1番の適任！そうでありますね！",
+    "ko": "다음 작전의 적임자라면 저밖에 없지 않겠습니까? 그렇죠?"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_chrbark_squad_02",
+   "title": {
+    "en": "Operation Prep 2",
+    "zh-TW": "行動準備2",
+    "zh-CN": "行动准备2",
+    "ja": "作戦準備2",
+    "ko": "작전 준비 2"
+   },
+   "text": {
+    "en": "Did someone call for fire support?! Ah... Okay. Maybe I misheard it.",
+    "zh-TW": "誰在呼叫火力支援！……啊？我聽錯了？",
+    "zh-CN": "谁在呼叫火力支援！……啊？我听错了？",
+    "ja": "火力支援の要請を確認！……え？聞き間違い？",
+    "ko": "누가 화력 지원을 요청했습니까! ...응? 제가 잘못 들은 겁니까?"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_chrbark_join_01",
+   "title": {
+    "en": "Adding to Team 1",
+    "zh-TW": "編入隊伍1",
+    "zh-CN": "编入队伍1",
+    "ja": "編成1",
+    "ko": "팀 가입 1"
+   },
+   "text": {
+    "en": "You must have waited a long time for this! Please let me show you what I've been training for!",
+    "zh-TW": "為了這一刻您等很久了吧？我這段時間的進步，請拭目以待！",
+    "zh-CN": "为了这一刻您等很久了吧？我这段时间的进步，请拭目以待！",
+    "ja": "随分お待たせしてしまいました。鍛錬の成果、ご覧に入れましょう！",
+    "ko": "이 순간만 기다리셨다는 거 다 압니다! 그동안 얼마나 성장했는지, 똑똑히 지켜봐 주십쇼!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_chrbark_join_02",
+   "title": {
+    "en": "Adding to Team 2",
+    "zh-TW": "編入隊伍2",
+    "zh-CN": "编入队伍2",
+    "ja": "編成2",
+    "ko": "팀 가입 2"
+   },
+   "text": {
+    "en": "A super wise choice! In the name of the United Syndicates, I shall give unto you JUSTICE!",
+    "zh-TW": "明智之舉！我將以聯盟工團的名義，親手為您奉上正義！",
+    "zh-CN": "明智之举！我将以联盟工团的名义，亲手为您奉上正义！",
+    "ja": "賢明なご判断であります！工業団連盟の名にかけて、正義を実現してみせます！",
+    "ko": "현명한 판단입니다! 연맹 공단의 이름을 걸고, 제 손으로 직접 정의를 실현하겠습니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_chrbark_weap_01",
+   "title": {
+    "en": "Switching Weapon",
+    "zh-TW": "更換武器",
+    "zh-CN": "更换武器",
+    "ja": "武器取替",
+    "ko": "무기 변경"
+   },
+   "text": {
+    "en": "I can tweak this on my own. Trust me. I got a perfect score for my weapons tuning course!",
+    "zh-TW": "調試工作我自己來吧，別擔心，這門課我得過滿分！",
+    "zh-CN": "调试工作我自己来吧，别担心，这门课我得过满分！",
+    "ja": "調整作業は私にお任せを！本科目は最高評価であります！",
+    "ko": "조정 작업은 제가 직접 하겠습니다. 걱정하지 마십쇼. 이 과목은 만점이었으니까요!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_chrbark_gear_01",
+   "title": {
+    "en": "Switching Gear",
+    "zh-TW": "更換裝備",
+    "zh-CN": "更换装备",
+    "ja": "装備取替",
+    "ko": "장비 변경"
+   },
+   "text": {
+    "en": "Your products are actually tougher than they look... That means I don't need to go easy on them! GRRREAT!",
+    "zh-TW": "你們的產品確實比看上去的結實多了……很好，那我就不客氣了！",
+    "zh-CN": "你们的产品确实比看上去的结实多了……很好，那我就不客气了！",
+    "ja": "確かに、見た目よりもずっと耐久性が高い……では、遠慮なく頂戴いたします！",
+    "ko": "여러분의 제품은 보기보다 훨씬 튼튼하군요... 좋습니다, 그러면 사양하지 않도록 하죠!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_chrup_skill_01",
+   "title": {
+    "en": "Talent Node Activation",
+    "zh-TW": "解鎖天賦陣列",
+    "zh-CN": "激活天赋阵列",
+    "ja": "素質・配属スキル解放",
+    "ko": "재능 배열 활성화"
+   },
+   "text": {
+    "en": "Mat' Gorodov, I have taken another step to completing your grand enterprise!",
+    "zh-TW": "城市母親，我向著您的宏偉藍圖又邁進了一步！",
+    "zh-CN": "城市母亲，我向着您的宏伟蓝图又迈进了一步！",
+    "ja": "マーチ・ゴロドーフ……また1歩、偉大な理想に近づいたのであります！",
+    "ko": "맛 고로도프님, 당신의 위대한 청사진을 향해 또 한 걸음 나아갔습니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_chrup_level_01",
+   "title": {
+    "en": "Watching Combat Records",
+    "zh-TW": "觀看作戰紀錄",
+    "zh-CN": "观看作战记录",
+    "ja": "経験値素材を使用",
+    "ko": "작전 기록 관찰"
+   },
+   "text": {
+    "en": "Hmm... Interesting. The academy never taught this tactic before. I gotta take this chance and learn all I can.",
+    "zh-TW": "嗯……還有這種戰術，學校裡可不會教這些東西，我要利用這個機會好好學習一下。",
+    "zh-CN": "嗯……还有这种战术，学校里可不会教这些东西，我要利用这个机会好好学习一下。",
+    "ja": "ふむ……こんな戦術が……学校では教わらない内容です……この機会に学ばせていただきたく！",
+    "ko": "음... 이런 전술도 있군요. 학교 과정에는 없던 건데... 이 기회에 제대로 익혀둬야겠습니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_chrup_promt01_01",
+   "title": {
+    "en": "Operator Promotion 1",
+    "zh-TW": "精英化晉升1",
+    "zh-CN": "精英化晋升1",
+    "ja": "昇進1",
+    "ko": "정예화 돌파 1"
+   },
+   "text": {
+    "en": "I've won plenty of honors at the school, but this is my first promotion at Endfield. Time to share the news with my friends. They'll definitely let my haters know and make them explode!",
+    "zh-TW": "我在學校得過不少獎，在這倒是第一次。我現在就告訴朋友，他們會想辦法讓嫉妒我的人知道！",
+    "zh-CN": "我在学校得过不少奖，在这儿倒是第一次。我现在就告诉朋友，他们会想办法让嫉妒我的人知道！",
+    "ja": "学生の時分は何度も表彰された経験がありますが、ここでは初。すぐに学友に知らせます。私を妬んでいた人たちにも伝えてもらえるでしょう！",
+    "ko": "학교에선 상도 꽤 많이 받았는데, 여기선 처음이군요. 당장 친구들한테 알려줘야겠습니다. 그럼 친구들이 절 질투하는 애들 귀에 들어갈 방법을 찾아주겠죠!"
+   },
+   "unlock": {
+    "kind": "promotion",
+    "value": 1
+   }
+  },
+  {
+   "id": "chr_0039_mimino_chrup_promt02_01",
+   "title": {
+    "en": "Operator Promotion 2",
+    "zh-TW": "精英化晉升2",
+    "zh-CN": "精英化晋升2",
+    "ja": "昇進2",
+    "ko": "정예화 돌파 2"
+   },
+   "text": {
+    "en": "This is my second official commendation from you, right? Gotta toast my family about this, or they'll think that I'm making brag posts again.",
+    "zh-TW": "這是我第二次接受您的表彰，對吧？我這就把這個好消息告訴家裡的人，不然他們又以為我在通訊裡說的都是大話了！",
+    "zh-CN": "这是我第二次接受您的表彰，对吧？我这就把这个好消息告诉家里人，不然他们又以为我在通信里说的都是大话了！",
+    "ja": "管理人に表彰を受けるのはこれで2回目！今すぐ家族に報告し、通信で語っていたことが決して大げさではないとわかってもらえるはずです！",
+    "ko": "이번이 두 번째로 받는 상인 것 같은데, 맞습니까? 이 기쁜 소식을 당장 가족들한테 알려야겠습니다. 안 그러면 또 허풍이나 떤다고 생각할 테니 말이죠!"
+   },
+   "unlock": {
+    "kind": "promotion",
+    "value": 2
+   }
+  },
+  {
+   "id": "chr_0039_mimino_chrup_promt03_01",
+   "title": {
+    "en": "Operator Promotion 3",
+    "zh-TW": "精英化晉升3",
+    "zh-CN": "精英化晋升3",
+    "ja": "昇進3",
+    "ko": "정예화 돌파 3"
+   },
+   "text": {
+    "en": "Awesome! I'm gonna write up a report to Simonch and tell everyone I've earned three official promotions at your place! My superiors will let them know what this means!",
+    "zh-TW": "太好了！我這就寫報告給塞夢珂，讓大家都知道我在您這裡晉升過三次，長官會替我解釋這意味著什麼！",
+    "zh-CN": "太好了！我这就给塞梦珂写报告，让大家都知道我在您这里晋升过三次，领导会替我解释这意味着什么！",
+    "ja": "これは快挙であります！すぐにシモンクへ報告書を書きます！3度も昇進したと知れば、上官が功績として同志たちに知らしめてくれることでしょう！",
+    "ko": "감사합니다! 지금 당장 사이몬크로 보고서를 써서 보내야겠군요! 제가 여기서 세 번이나 승진했다는 걸 빨리 알려야 합니다. 그게 무슨 의미인지는... 어쨌든 윗분들이 알아서 설명해 주실 겁니다!"
+   },
+   "unlock": {
+    "kind": "promotion",
+    "value": 3
+   }
+  },
+  {
+   "id": "chr_0039_mimino_chrup_promt04_01",
+   "title": {
+    "en": "Operator Promotion 4",
+    "zh-TW": "精英化晉升4",
+    "zh-CN": "精英化晋升4",
+    "ja": "昇進4",
+    "ko": "정예화 돌파 4"
+   },
+   "text": {
+    "en": "Endmin, these great honors you've given me symbolize your trust and expectations... Good. Let us fight shoulder-to-shoulder for the next expedition. No one else will know, to you alone I make this promise! Please be my witness as I make it happen!",
+    "zh-TW": "管理員，我深知這份殊榮代表著您對我的期許……嗯，那就在下一次遠征並肩作戰吧。我不會告訴其他人，因為這是唯獨在您面前許下的約定，敬請見證吧！",
+    "zh-CN": "管理员，我深知这份殊荣代表着您对我的期许……嗯，那就在下一次远征并肩作战吧。我不会告诉其他人，因为这是唯独在您面前许下的约定，敬请见证吧！",
+    "ja": "この栄誉は、管理人の期待の表れ……わかっています、次の遠征には必ず自分も参加させてください。これは管理人の前で誓った約束ですから、誰にも言いません。では、どうか見届けてください、であります！",
+    "ko": "관리자님, 이 영예에는 절 향한 기대가 담겨 있다는 걸 잘 알고 있습니다... 다음 원정 때 절 같이 싸울 수 있도록 해주십쇼. 관리자님과의 약속은 절대 다른 사람한테 말하지 않겠습니다. 꼭 지켜봐 주십쇼!"
+   },
+   "unlock": {
+    "kind": "promotion",
+    "value": 4
+   }
+  },
+  {
+   "id": "chr_0039_mimino_introduce_01",
+   "title": {
+    "en": "Operator Reporting for Duty",
+    "zh-TW": "幹員報到",
+    "zh-CN": "干员报到",
+    "ja": "入職会話",
+    "ko": "오퍼레이터 첫인사"
+   },
+   "text": {
+    "en": "Mimino from the United Workers' Syndicates of Talos II officially reporting to duty, Comrade Endministrator. As per the letters of recommendation, I look forward to the combat assignment you have prepared for... What? You haven't received the letters? What the... Ugh. Just show me the nastiest enemy and leave it to me!",
+    "zh-TW": "管理員同志，聯盟工團米米諾，正式向您報到。您之前應該收到過介紹信，我很期待您為我準備的作戰任務……啊？信還沒送到？真是的……總之，請把最麻煩的敵人交給我吧！",
+    "zh-CN": "管理员同志，联盟工团米米诺，正式向您报到。您之前应该收到过介绍信，我很期待您为我准备的作战任务……啊？信还没送到？真是的……总之，请把最麻烦的敌人交给我吧！",
+    "ja": "管理人同志、工業団連盟ミミノ、着任の報告であります！紹介状は受領済みかと存じますが、どんな任務をいただけるのか楽しみに……まだ届いてない？なんと……ともかく、厄介な敵は私にお任せを！",
+    "ko": "관리자님, 연맹 공단 미미노, 정식으로 신고합니다. 소개장은 미리 받으신 걸로 알고 있는데, 혹시 어떤 임무를 준비하셨나요? 네? 소개장을 아직 못 받으셨습니까? 정말이지... 어쨌든 가장 까다로운 적은 저한테 맡겨주십시오."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_switch_01",
+   "title": {
+    "en": "Standing By 1",
+    "zh-TW": "待命1",
+    "zh-CN": "待命1",
+    "ja": "待機1",
+    "ko": "명령 대기 1"
+   },
+   "text": {
+    "en": "Assignment complete. Requesting permission for the next combat operation!",
+    "zh-TW": "我的作業做完了，可以參加下次作戰了嗎？",
+    "zh-CN": "我的作业做完了，可以参加下次作战了吗？",
+    "ja": "課題はすべて完了！次の作戦への参加許可を願います！",
+    "ko": "숙제는 다 끝냈습니다. 이제 다음 작전에 참여해도 되겠습니까?"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_switch_02",
+   "title": {
+    "en": "Standing By 2",
+    "zh-TW": "待命2",
+    "zh-CN": "待命2",
+    "ja": "待機2",
+    "ko": "명령 대기 2"
+   },
+   "text": {
+    "en": "What's my tally from the last operation? Hope someone kept tracking.",
+    "zh-TW": "上次我的戰績是多少來著？有人幫我數過嗎？",
+    "zh-CN": "上次我的战绩是多少来着？有人帮我数过吗？",
+    "ja": "前回の戦績はどれくらいでしょうか。どなたか、数えていませんか？",
+    "ko": "지난번 내 전적이 어떻게 됐더라... 혹시 세어 주신 분 계십니까?"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_sim_assign_work_01",
+   "title": {
+    "en": "Assigning to Facility",
+    "zh-TW": "進駐設施",
+    "zh-CN": "进驻设施",
+    "ja": "船室配属",
+    "ko": "시설 배치"
+   },
+   "text": {
+    "en": "Once I finish all this work, you'll drop me into an actual battle. And we have a deal!",
+    "zh-TW": "如果我把這些都做完，您可要安排我儘快上戰場，一言為定！",
+    "zh-CN": "如果我把这些都干完，您可要安排我尽快上战场，一言为定！",
+    "ja": "完了次第、すぐに前線への派遣を希望するであります！約束ですよ！",
+    "ko": "이거 다 끝나면 전장에 보내주시는 겁니까? 약속하신 겁니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_sim_hello_lower_01",
+   "title": {
+    "en": "Greeting 1",
+    "zh-TW": "打招呼1",
+    "zh-CN": "打招呼1",
+    "ja": "挨拶1",
+    "ko": "인사 1"
+   },
+   "text": {
+    "en": "Thank you for your hard work, Endministrator!",
+    "zh-TW": "管理員，您辛苦了！",
+    "zh-CN": "管理员，您辛苦了！",
+    "ja": "管理人、お疲れ様であります！",
+    "ko": "수고하셨습니다, 관리자님!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_sim_hello_max_01",
+   "title": {
+    "en": "Greeting 2",
+    "zh-TW": "打招呼2",
+    "zh-CN": "打招呼2",
+    "ja": "挨拶2",
+    "ko": "인사 2"
+   },
+   "text": {
+    "en": "Endmin, where are you striking next? Can I tag along?",
+    "zh-TW": "管理員，接下來打哪裡？要帶上我嗎？",
+    "zh-CN": "管理员，接下来打哪里？要带上我吗？",
+    "ja": "管理人、次はどちらを潰しますか？私も同行可能でしょうか？",
+    "ko": "관리자님, 다음 작전은 어디로 가십니까? 저도 데려가 주십시오!"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 300
+   }
+  },
+  {
+   "id": "chr_0039_mimino_sim_talk_lv01_01",
+   "title": {
+    "en": "Dijiang Idle Chatter 1",
+    "zh-TW": "帝江號閒聊1",
+    "zh-CN": "帝江号闲聊1",
+    "ja": "帝江号雑談1",
+    "ko": "제강호 잡담 1"
+   },
+   "text": {
+    "en": "Endmin, how's my recent performance...? Oh ... yeah. I know. It's a new department for me, but you can rest easy. I've been following Estella around, learning everyone's names and faces. I won't make those silly mistakes again. You're welcome to give me a pop quiz anytime!",
+    "zh-TW": "管理員，我近期的表現怎麼樣？……嗯，我知道，部門交接這塊還不熟嘛。放心吧，為了不再認錯同事，我最近都會跟著埃特拉記大家的臉喔，歡迎隨時抽查！",
+    "zh-CN": "管理员，我近期的表现怎么样？……嗯，我知道，部门交接这块还不熟嘛。放心吧，为了不再认错同事，我最近都会跟着埃特拉记大家的脸哦，欢迎随时抽查！",
+    "ja": "管理人、最近の勤務評定を……はい、仰る通り、部署間の調整は苦手分野でして……でも、ご安心ください！同志を間違えないよう、最近はエステーラと一緒にみなさんの顔を覚えています。抜き打ちテストも歓迎します！",
+    "ko": "관리자님, 최근 제 업무에 대해 어떻게 생각하십니까? ...네, 알고 있습니다. 아직 다른 부서랑 협업하는 건 익숙하지가 않아서요. 하지만 걱정하지 않으셔도 됩니다. 앞으로는 동료분들을 헷갈리지 않도록 요즘은 에스텔라 씨를 따라다니면서 얼굴을 익히는 중이니까요. 언제든지 테스트해 보셔도 좋습니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_sim_talk_lv02_01",
+   "title": {
+    "en": "Dijiang Idle Chatter 2",
+    "zh-TW": "帝江號閒聊2",
+    "zh-CN": "帝江号闲聊2",
+    "ja": "帝江号雑談2",
+    "ko": "제강호 잡담 2"
+   },
+   "text": {
+    "en": "Working here isn't like school. There's no courses, or mid-terms, or finals, or aced exams to show off... I think I'm slowing down already. Thankfully, I can still earn combat achievements, and those are far more impressive than good grades. So please give me more combat missions!",
+    "zh-TW": "在這裡工作，和在學校還是有區別的，不用上課，也沒有考試，連成績也曬不了……搞得我幹勁都變少了。好在這個地方，戰績比成績更有說服力！所以，請您多為我安排作戰任務吧！",
+    "zh-CN": "在这里工作，和在学校还是有区别的，不用上课，也没有考试，连成绩也晒不了……搞得我干劲都变少了。好在这个地方，战绩比成绩更有说服力！所以，请您多给我安排作战任务吧！",
+    "ja": "学校とここはやはり違います。授業も試験もありませんから、成績を自慢することもできず……少しやる気が落ちた時期もありました。でも、ここでは成績ではなく戦績こそがものを言います！どうか、自分にもっと任務を割り当ててください！",
+    "ko": "여기서 일하는 건 역시 학교랑 다르군요. 수업도 없고, 시험도 없고, 성적을 자랑할 수도 없고... 이러니 좀 의욕이 떨어지는 건 어쩔 수 없는 것 같습니다. 그래도 여긴 성적보다 전적이 조금 더 인정받는 곳이라는 게 다행이군요. 그러니까, 관리자님! 작전 임무를 더 많이 맡겨 주십시오!"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 300
+   }
+  },
+  {
+   "id": "chr_0039_mimino_sim_talk_lv02_02",
+   "title": {
+    "en": "Dijiang Idle Chatter 3",
+    "zh-TW": "帝江號閒聊3",
+    "zh-CN": "帝江号闲聊3",
+    "ja": "帝江号雑談3",
+    "ko": "제강호 잡담 3"
+   },
+   "text": {
+    "en": "The decks of Dijiang are the only place we can walk around after leaving the surface... Maybe the universe doesn't like us very much... Hey, what do you mean? I'm a Bander too. I do think about deep questions every now and then!",
+    "zh-TW": "一旦離開地面，我們能活動的空間就只有帝江號這麼大了……也許這個宇宙真的不太喜歡我們吧……啊？怎麼，我好歹也是文明環帶的一員，偶爾也會想想這些吧！",
+    "zh-CN": "一旦离开地面，我们能活动的空间就只有帝江号这么大了……也许这个宇宙真的不太喜欢我们吧……啊？怎么，我好歹也是文明环带的一员，偶尔也会想想这些吧！",
+    "ja": "地上を離れてしまえば、私たちが動き回れる場所は帝江号の中だけ……もしかすると、この宇宙は私たちをあまり歓迎していないのかもしれません……え？何ですか、私だって文明地帯の一員。たまにはこういうことだって考えますよ！",
+    "ko": "일단 지면을 떠나면 우리가 움직일 수 있는 공간은 제강호가 전부군요... 어쩌면 이 우주는 정말 우릴 별로 안 좋아하는 걸지도... 네? 왜 그런... 저도 문명 밴드의 일원으로서 이런 생각도 가끔 할 수 있는 거 아닙니까!?"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 300
+   }
+  },
+  {
+   "id": "chr_0039_mimino_sim_talk_max_01",
+   "title": {
+    "en": "Dijiang Idle Chatter 4",
+    "zh-TW": "帝江號閒聊4",
+    "zh-CN": "帝江号闲聊4",
+    "ja": "帝江号雑談4",
+    "ko": "제강호 잡담 4"
+   },
+   "text": {
+    "en": "Please don't worry! I'm accustomed to life aboard Dijiang now. I've made many friends here, and even mastered new tactics. I'll ask Chen to come along and show you what we can do...! Nyet! It won't be a Workers' Cultural Concert! We're giving a tactical demo! For actual combat!",
+    "zh-TW": "請您放心，我已經基本上適應在帝江號的生活了。和同事混熟了之後，我還學到了各種新戰術。下次我就帶上陳千語，一起給您露一手！……不是什麼工團匯演，是真正的戰術！戰術！",
+    "zh-CN": "请您放心，我已经基本适应在帝江号上的生活了。和同事混熟了之后，我还学到了各种新战术。下次我就带上陈千语，一起给您露一手！……不是什么工团汇演，是真正的战术！战术！",
+    "ja": "どうかご安心を！帝江号の生活には概ね慣れましたし、同志たちとも打ち解けて新戦術も複数習得しました。次はチェン・センユーも連れてきて、腕前を披露させていただきます！……工業団の出し物ではなく、戦術。戦術であります！",
+    "ko": "걱정하지 않으셔도 됩니다. 제강호의 생활에는 거의 다 적응했으니까요. 동료분들이랑 친해진 뒤로는 새로운 전술도 잔뜩 배웠고요. 다음에는 진천우 씨랑 같이 새로운 기술을 보여드리겠습니다! ...아니, 장기자랑이 아니라 진짜 전술입니다, 전술!"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 1500
+   }
+  },
+  {
+   "id": "chr_0039_mimino_sim_talk_max_02",
+   "title": {
+    "en": "Dijiang Idle Chatter 5",
+    "zh-TW": "帝江號閒聊5",
+    "zh-CN": "帝江号闲聊5",
+    "ja": "帝江号雑談5",
+    "ko": "제강호 잡담 5"
+   },
+   "text": {
+    "en": "Endmin, I just invited some friends to the gym for sparring. Want to come and watch? Organizing this isn't easy. I only invite strong people who can accept defeat, and know how to keep their victory celebration in check... HEY! What's with that look? I always keep my flex in check!",
+    "zh-TW": "管理員，我剛剛約了同事們去訓練室對練，您要來參觀嗎？能湊到這些人可不容易，不僅實力要硬，性格還要輸得起，當然，贏了也不能太囂張……啊，您這表情什麼意思？我向來見好就收！",
+    "zh-CN": "管理员，我刚刚约了同事们去训练室对练，您要来参观吗？能凑到这些人可不容易，不仅实力要硬，性格还要输得起，当然，赢了也不能太嚣张……啊，您这表情什么意思？我向来见好就收！",
+    "ja": "管理人、同志たちと訓練室で模擬戦を行うのですが、視察に来ませんか？これほどの面々が集まることは珍しいんですよ。実力はもちろん、敗北を潔く認める姿勢も必要ですし、勝利に驕るわけにも……ええと、何か言いたいことがあるんですか……？もちろん、私は節度をわきまえていますけどね！",
+    "ko": "관리자님, 방금 동료분들이랑 훈련실에서 대련하기로 했는데 구경하러 오시겠습니까? 이만한 사람들을 모으는 게 쉬운 일이 아닙니다. 실력도 확실해야 하고, 패배도 인정할 줄 알아야 하고, 이겼다고 너무 으스대지 않는 사람만... 어, 표정이 왜 그러십니까? 전 적당할 때 빠질 줄 아는 그런 사람입니다만?!"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 1500
+   }
+  },
+  {
+   "id": "chr_0039_mimino_sim_talk_max_03",
+   "title": {
+    "en": "Dijiang Idle Chatter 6",
+    "zh-TW": "帝江號閒聊6",
+    "zh-CN": "帝江号闲聊6",
+    "ja": "帝江号雑談6",
+    "ko": "제강호 잡담 6"
+   },
+   "text": {
+    "en": "I feel sentimental every time I look at Talos-II through the window... The Band is so tiny and life is not easy. But when we are united, we could build wonders like this ship, where we get to enjoy such breathtaking views... Oh, I should write this thoughtful reflection down and submit it to the writers' section!",
+    "zh-TW": "從舷窗去觀賞塔衛二，無論多少次都令人感慨……文明環帶這麼渺小，我們的生存這麼不容易。但是只要能團結所有人，就能建造出這樣的奇蹟，欣賞到這樣的風景……嗯，這次的心得還不錯吧，我等一下拿去投稿！",
+    "zh-CN": "从舷窗去观赏塔卫二，无论多少次都令人感慨……文明环带这么渺小，我们的生存这么不容易。但是只要能团结所有人，就能建造出这样的奇迹，欣赏到这样的风景……嗯，这次的心得还不错吧，我过会儿拿去投稿！",
+    "ja": "窓から眺めるタロⅡは、何度見ても胸に響きます……文明地帯はこんなにも小さく、私たちが生き延びることはこんなにも難しい。それでも、人々が団結すれば、奇跡を築き上げ、こんな景色を見ることができる……うん、今回の感想はなかなかいい出来ですね。あとで投稿してきます！",
+    "ko": "창밖으로 탈로스 II를 바라보고 있으면 참 감회가 새롭습니다... 문명 밴드는 이렇게 작고, 우리가 살아남는 건 이렇게나 힘든데, 모두가 하나로 뭉치기만 하면 기적을 만들 수 있고, 이런 풍경도 볼 수 있다는 게... 음, 방금 소감, 꽤 괜찮지 않았습니까? 이따가 공모전에 내야겠습니다!"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 1500
+   }
+  },
+  {
+   "id": "chr_0039_mimino_sim_gift_give_01",
+   "title": {
+    "en": "Offering Gifts",
+    "zh-TW": "贈送禮物",
+    "zh-CN": "赠送礼物",
+    "ja": "プレゼントを贈る",
+    "ko": "선물 증정"
+   },
+   "text": {
+    "en": "Endmin, I got this for you for all your hard work...! Just open it! I have a strong feeling I got you the right present this time!",
+    "zh-TW": "管理員，最近您辛苦了，這個給您！……現在就拆開看看吧？我覺得這次我肯定送對了！",
+    "zh-CN": "管理员，最近您辛苦了，这个给您！……现在就拆开看看吧？我觉得这次我肯定送对了！",
+    "ja": "管理人、最近業務でお疲れではないでしょうか。では、こちらを！……すぐに開封はされないのでしょうか？今回は、絶対にご期待に沿えるものと確信しています！",
+    "ko": "관리자님, 요즘 많이 힘들어 보이시네요. 이건... 제가 관리자님을 위해 고른 선물인데, 지금 열어보셔도 좋습니다! 분명 마음에 드실 겁니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_sim_gift_recv_01",
+   "title": {
+    "en": "Accepting Gifts",
+    "zh-TW": "接收禮物",
+    "zh-CN": "接收礼物",
+    "ja": "プレゼントを受け取る",
+    "ko": "선물 수락"
+   },
+   "text": {
+    "en": "Wha ... th-thank you, Endmin! I-I'll ... I'll get you something in return... Huh? You're alright? Okay then, I'll treasure this one well.",
+    "zh-TW": "感……感謝您，管理員！我……我會回禮的……咦？不用嗎？好吧，那我會好好珍惜的！",
+    "zh-CN": "感……感谢您，管理员！我……我会还礼的……咦？不用吗？好吧，那我会好好珍惜的！",
+    "ja": "あ……ありがたく頂戴します。管理人、わ、私も何か……え、お返しはいらない？そうですか……では、大切に保管させていただきます！",
+    "ko": "가, 감사합니다... 저도 꼭 답례하겠습니다... 네? 안 해도 된다고요? 알겠습니다! 그럼 소중히 간직하겠습니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_self_line01",
+   "title": {
+    "en": "Trust Dialog 1",
+    "zh-TW": "信賴對話1",
+    "zh-CN": "信赖对话1",
+    "ja": "信頼上昇後会話1",
+    "ko": "신뢰 대화 1"
+   },
+   "text": {
+    "en": "My parents are native to Simonch. After Astarron attacked Valley IV, they were deployed to Valley IV as architects for the lengthy rebuilding project. And then ... I was born in the Valley. I grew up listening to your legend. It's also why my parents allowed me to work at your place... Ugh. It doesn't matter how many rock-buggers I kill, Endmin. Papa and Mama always think I'll get badly hurt if I go into battle.",
+    "zh-TW": "我的父母都是塞夢珂本地人，當年「星體」襲擊四號谷地後，他們作為建築師被派到那邊參與了漫長的重建，後來……我在谷地出生，一直聽著您的傳說長大。也正因如此，我的父母才會允許我來您這裡工作……唉，您要知道，不管我幹掉過多少天使，他們總覺得我一上戰場就會受傷。",
+    "zh-CN": "我的父母都是塞梦珂本地人，当年“星体”袭击四号谷地后，他们作为建筑师被派到那边参与了漫长的重建，后来……我在谷地出生，一直听着您的传说长大。也正因如此，我的父母才会允许我来您这里工作……唉，您要知道，不管我干掉过多少天使，他们总觉得我一上战场就会受伤。",
+    "ja": "私の両親は2人ともシモンクの出身です。「アスタロン」が四号谷地を襲撃した後、建築士として長期復興事業に派遣されました。それから……私は谷地で生まれ、ずっと管理人の伝説を聞いて育ったのです。だからこそ両親も、私が管理人のもとで働くことを許してくれたんです……ですが、ご存知でしょうか？私がどれだけアンゲロスを倒そうと、両親はいまだに私が戦場で負傷ばかりしていると思っているんですよ。",
+    "ko": "저희 부모님은 두 분 다 사이몬크 토박이십니다. 예전에 '별체'가 4번 협곡을 덮친 뒤, 건축가로 파견되어 기나긴 재건 작업에 참여하셨죠. 그러다... 제가 그곳에서 태어났고, 전 관리자님의 전설을 들으며 자랐습니다. 부모님께서 이곳에서 일하는 걸 허락해 주신 것도 그 때문이고요... 근데... 하, 제가 아겔로스 몇 마리를 잡든 두 분은 제가 전장에 나가기만 하면 다칠 거라고 생각하시는 거 아니겠습니까?"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_self_line02",
+   "title": {
+    "en": "Trust Dialog 2",
+    "zh-TW": "信賴對話2",
+    "zh-CN": "信赖对话2",
+    "ja": "信頼上昇後会話2",
+    "ko": "신뢰 대화 2"
+   },
+   "text": {
+    "en": "Getting on the battlefield isn't that hard. But whenever I said I wanted to be a War Hero of Talos-II, my instructor would say it was too early to decide. I thought about other ways to make the Band a better place, but in the end, I did all this work so I could fight alongside legends like you, Endmin. I'll never give up this foundation of my faith... What? Of course I don't wake up early just because I enjoy it.",
+    "zh-TW": "只是上戰場並不難，但每當我說想朝著塔衛二的戰鬥英雄去努力，我的教官就會說，現在下決心還太早。我也不是沒想過其他建設文明環帶的方式，但我努力到今天，就是為了有朝一日能與您和先輩們並肩作戰，我不希望拋棄鑄造我信仰的根基……嗯？對啊，總不能真的是因為我喜歡早起吧？",
+    "zh-CN": "只是上战场并不难，但每当我说想朝着塔卫二的战斗英雄去努力，我的教官就会说，现在下决心还太早。我也不是没想过其它建设文明环带的方式，但我努力到今天，就是为了有朝一日能与您和先辈们并肩作战，我不希望抛弃铸造我信仰的根基……嗯？对啊，总不能真是因为我喜欢早起吧？",
+    "ja": "戦場に立つだけなら難しくはありません。でも、「タロⅡの英雄を目指す」と言うたび、教官からはよく考えるようにと言われ続けてきました。文明地帯に貢献する道が他にもあることはわかっています。それでも今日まで努力を重ねてきたのは、いつの日か管理人や先輩方と肩を並べて戦うためです。私の信念の礎を、捨てるわけには……え？そうですよ。まさかただ早起きが趣味だと思っていたわけではないですよね？",
+    "ko": "전장에 나가는 것 자체는 별로 어렵지 않습니다. 하지만 제가 탈로스 II의 영웅이 되겠다고 말할 때마다 교관님은 지금 결심하기엔 너무 이르다고 하셨죠. 문명 밴드에 이바지할 다른 길을 생각해 보지 않은 건 아닙니다. 하지만 제가 오늘날까지 뼈를 깎는 노력을 해온 건, 언젠가 관리자님, 그리고 선배분들과 함께 싸우기 위해서였습니다. 제 신념을 만들어준 뿌리를 버리고 싶진 않거든요. ...네? 당연하죠, 설마 제가 진짜로 일찍 일어나는 걸 좋아해서 이러는 줄 아셨습니까?"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 300
+   }
+  },
+  {
+   "id": "chr_0039_mimino_mono_self_line03",
+   "title": {
+    "en": "Trust Dialog 3",
+    "zh-TW": "信賴對話3",
+    "zh-CN": "信赖对话3",
+    "ja": "信頼上昇後会話3",
+    "ko": "신뢰 대화 3"
+   },
+   "text": {
+    "en": "Doesn't matter if it's Simonch or Dijiang. There are always people who dislike me. I don't care, as long as they don't get in my way. What matters is getting people to learn about me from books, inscriptions, databases, poetry, or songs one or two hundred years down the road. I've made this wish when I was a little girl in the Valley listening to the legends of the great heroes.",
+    "zh-TW": "無論是塞夢珂還是帝江號，不喜歡我的人一直都有，只要別妨礙我就沒關係。畢竟一兩百年後，我的名字會留在紙上、石碑上、數據庫裡，還是透過一首詩歌口口相傳，這才是最重要的。我從小一直都是這麼想的，從我在谷地裡聽英雄們的故事時就這麼想了。",
+    "zh-CN": "无论是塞梦珂还是帝江号，不喜欢我的人一直都有，只要别妨碍我就没关系。毕竟一两百年后，我的名字会留在纸上、石碑上、数据库里，还是通过一首诗歌口口相传，这才是最重要的。我从小一直都是这么想的，从我在谷地里听英雄们的故事时就这么想了。",
+    "ja": "シモンクでも帝江号でも、私を快く思わない人は昔からいます。でも邪魔さえされなければ構いません。100年、200年後、自分の名が紙に残るのか、石碑に刻まれるのか、データベースに記録されるのか、それとも詩として語り継がれるのか……大事なのはそこです。谷地で英雄の物語を聞いていた子どもの頃から、ずっとそう思ってきました。",
+    "ko": "사이몬크에서든 제강호에서든 절 아니꼽게 보는 사람은 늘 있었습니다. 방해만 안 하면 상관없죠. 어차피 백 년, 이백 년 뒤에 제 이름이 종이에 남든, 비석에 새겨지든, 데이터베이스에 남든, 아니면 시 한 편이 되어 입에서 입으로 전해지든... 기록된다는 것 자체가 가장 중요한 거 아니겠습니까. 전 협곡에서 영웅들의 이야기를 듣던 어린 시절부터 줄곧 이렇게 생각해 왔거든요."
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 300
+   }
+  },
+  {
+   "id": "chr_0039_mimino_mono_self_line04",
+   "title": {
+    "en": "Trust Dialog 4",
+    "zh-TW": "信賴對話4",
+    "zh-CN": "信赖对话4",
+    "ja": "信頼上昇後会話4",
+    "ko": "신뢰 대화 4"
+   },
+   "text": {
+    "en": "I just got another commendation, Endmin! It doesn't matter how many medals I earn, I'm super happy about every one of them, because it means I'm one step closer to the Expedition...! I believe you're fair to everyone, me included, and I trust that you know what I really want. Yes, Comrade Endministrator. Everything I do isn't because I understand you, but because I have faith in you.",
+    "zh-TW": "管理員，我最近又受到表彰了！不管多少次，我都會很開心，因為這意味著我離踏上遠征又近了一步……請放心，我相信您一定不會對我有所偏袒，因為我相信您瞭解我真正想要的是什麼。是的，管理員同志，我為您所做的一切，不是因為我有多瞭解您，而是因為我相信您。",
+    "zh-CN": "管理员，我最近又受到表彰了！不管多少次，我都会很开心，因为这意味着我离踏上远征又近了一步……请放心，我相信您一定不会对我有所偏袒，因为我相信您了解我真正想要的是什么。是的，管理员同志，我为您所做的一切，不是因为我有多了解您，而是因为我相信您。",
+    "ja": "管理人、また表彰を受けました！遠征に一歩近づけたということですから……何度いただいても、やはり嬉しいものです。ご安心を、私を特別扱いしないことは承知しています。本当に望んでいるものを理解してくれているということも。そうです、管理人同志……私が尽くすのは、管理人をよく知っているからではありません。信じているからなんです。",
+    "ko": "관리자님, 저 최근에 또 상을 받았습니다! 역시 상은 몇 번을 받아도 기쁘군요. 원정에 나설 날이 한 걸음 더 가까워졌다는 뜻이니까요... 아, 안심하셔도 됩니다. 제가 진짜 원하는 게 뭔지 알고 계시는 관리자님이라면, 가까운 사이라고 해서 저만 특별히 봐주시진 않으실 거라 믿거든요. 제가 하는 모든 것도, 관리자님을 잘 알아서가 아니라, 관리자님을 믿기 때문 아니겠습니까?"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 1500
+   }
+  },
+  {
+   "id": "chr_0039_mimino_mono_self_line05",
+   "title": {
+    "en": "Trust Dialog 5",
+    "zh-TW": "信賴對話5",
+    "zh-CN": "信赖对话5",
+    "ja": "信頼上昇後会話5",
+    "ko": "신뢰 대화 5"
+   },
+   "text": {
+    "en": "I, uh ... got a favor to ask. Can I invite you to a tour of Valley IV when you're free? It's ... a way to get to know you better. You're not just a legendary hero I totally admire, you're also my most trusted friend! I just want to learn more about you so we could go even further in the upcoming Expedition... Ah! That all came straight from the bottom of my heart! I didn't write a script so it's a little... Well, it's a deal, then. I am ready when you are!",
+    "zh-TW": "我……有個不情之請，希望有時間，能請您一起去遊覽一下四號谷地。就當作是……重新認識您一下吧？畢竟您現在不僅是我景仰的英雄，更是我最信任的摯友，我想更好地瞭解現在的您，這樣才能在未來的遠征中一起走得更遠……啊，這都是有感而發！沒寫稿子所以有點……嗯，總之說好了喔，我隨時可以！",
+    "zh-CN": "我……有个不情之请，希望有时间，能请您一起去游览一下四号谷地。就当作是……重新认识您一下吧？毕竟您现在不仅是我景仰的英雄，更是我最信任的挚友，我想更好地了解现在的您，这样才能在未来的远征中一起走得更远……啊，这都是有感而发！没写稿子所以有点……嗯，总之说好了哦，我随时可以！",
+    "ja": "……ひとつお願いが。お時間があるときに、一緒に四号谷地を回ってもらえませんか？あの……改めて管理人のことを知りたいのです。今の管理人は、憧れの英雄であるだけでなく、私が最も信頼する友でもあります。もっと知ることができれば、今後の遠征でもより遠くまで共に歩めると思い……あっ、つい思ったことをそのまま言ってしまいました！原稿を用意しているわけでもないので、少し……と、とにかく、約束です。いつでも同行可能であります！",
+    "ko": "저... 어려운 부탁일 수 있습니다만, 시간 나실 때 4번 협곡으로 같이 산책을 가 주실 수 있으십니까? 그... 관리자님을 다시 한번 알아가고 싶습니다. 제가 우러러보는 영웅일 뿐만 아니라, 가장 신뢰하는 전우이기도 하니까요. 지금의 관리자님을 더 깊이 알아야, 앞으로의 원정에서도 더 멀리 나아갈 수 있지 않겠습니까? ...아! 방금 한 말은 전부 다 진심입니다. 원고라도 만들어 놨으면 좋았을 텐데, 지금 그냥 말하려니 조금... 아무튼 약속하신 겁니다. 전 언제든 좋습니다!"
+   },
+   "unlock": {
+    "kind": "trust",
+    "value": 1500
+   }
+  },
+  {
+   "id": "chr_0039_mimino_mono_chat_line01",
+   "title": {
+    "en": "Chat 1",
+    "zh-TW": "交談1",
+    "zh-CN": "交谈1",
+    "ja": "会話1",
+    "ko": "대화 1"
+   },
+   "text": {
+    "en": "Endmin, I hope Aleeza didn't say any bad things about me. That Collins never stops bragging and even got me fooled when I was a little girl. Swore she'd treat me like her baby sis but I ended up being forced to support her bluffs! Well, she did save me a few times back when I ran around in the Valley. Saved me from what? Well, you can ask her that.",
+    "zh-TW": "管理員，艾萊札那傢伙，沒偷偷跟您說什麼吧？我是怕她胡說八道，我小時候沒少被她騙過，說什麼要像親妹妹一樣對我，結果就是拿我當吹牛的聽眾！雖然說在谷地玩的時候，她確實救過我幾次，但我是怎麼遇上麻煩的呢？這您可要好好問問她！",
+    "zh-CN": "管理员，艾莱扎那家伙，没偷偷给您说什么吧？我是怕她满嘴跑火车，我小时候没少被她骗过，说什么要像亲妹妹一样对我，结果就是拿我当吹牛的听众！虽说在谷地玩的时候，她确实救过我几次，但我是怎么遇上麻烦的呢？这您可要好好问问她！",
+    "ja": "管理人。アリーザから、何か変なことを吹き込まれていませんか？口から出まかせばかり言う人ですから、心配なんです。子どもの頃も何度も騙されました。本当の妹みたいに可愛がるなんて言いながら、結局は自慢話の聞き役が欲しかっただけなんですよ！谷地で遊んでいたときに何度か助けてもらったことはありますけど、そもそもどうして私が巻き込まれてしまったのか――ぜひ本人に聞いてみてください！",
+    "ko": "관리자님, 혹시 알리자가 이상한 소리를 하진 않았습니까? 워낙 허풍이 심해서 말입니다. 어릴 때도 절 친동생처럼 아껴주겠다더니, 결국 자기 허풍을 들어 줄 관객으로만 썼단 말입니다! 물론 협곡에서 놀 때 절 몇 번 구해준 적은 있지만, 애초에 제가 위험해진 것도 다...! 하, 나중에 녀석을 만나면 꼭 한번 물어보십시오!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_chat_line02",
+   "title": {
+    "en": "Chat 2",
+    "zh-TW": "交談2",
+    "zh-CN": "交谈2",
+    "ja": "会話2",
+    "ko": "대화 2"
+   },
+   "text": {
+    "en": "Endmin, do you know much about Terran history? I learned mine from textbooks and reading lists provided by the school. I know they say how ... how anyone can write history and tell it the way they want. But I believe that a great spirit endured the darkest of times, and it was that spirit that built the home we live in today. The ideals and fervor were once real, and I'm honored to be the inheritor of the great spirit! I'm proud to be a Terran on Talos-II.",
+    "zh-TW": "管理員，您對泰拉的歷史瞭解多少呢？我都是從課本和學校指定的課外書裡學到的。雖然……我也聽過歷史會任人打扮的說法，但我始終相信，是那些偉大的精神跨過了最黑暗的時代，建設出我們今天的家園，那些理想和熱情都是真實存在過的，所以，我會以繼承那些精神為榮，以身為塔衛二的泰拉人為榮。",
+    "zh-CN": "管理员，您对泰拉的历史了解多少呢？我都是从课本和学校指定的课外书里学到的。虽然……我也听过历史会任人打扮的说法，但我始终相信，是那些伟大的精神跨过了最黑暗的时代，建设出我们今天的家园，那些理想和热情都是真实存在过的，所以，我会以继承那些精神为荣，以身为塔卫二的泰拉人为荣。",
+    "ja": "管理人は、テラの歴史をどれくらいご存じですか？私は教科書や学校指定の書籍で学びました。もちろん……歴史は都合よく書き換えられるものだという話も聞いたことはあります。でも私は、あの暗黒の時代を乗り越え、今の故郷を築き上げた偉大な精神が確かに存在したと信じています。その理想も情熱も本物であると。だから私は、その精神を受け継ぐことを、タロⅡのテラ人であることを誇りに思っています。",
+    "ko": "관리자님은 테라의 역사에 대해 얼마나 알고 계십니까? 전 전부 교과서랑 학교 지정 도서로만 배웠거든요. 물론 역사는 마음먹기에 따라 얼마든지 거짓으로 꾸며낼 수 있다는 말도 있지만... 그래도 전 믿습니다. 가장 어두운 암흑기를 이겨낸 건 위대한 의지들이었다는 걸... 그 덕분에 지금 우리의 터전이 세워진 거고, 그 이상과 열정은 분명 실제로 존재했다고... 그래서 전 그 의지를 계승하는 것을, 탈로스 II의 테라인이라는 사실을 전부 자랑스럽게 생각합니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_chat_line03",
+   "title": {
+    "en": "Chat 3",
+    "zh-TW": "交談3",
+    "zh-CN": "交谈3",
+    "ja": "会話3",
+    "ko": "대화 3"
+   },
+   "text": {
+    "en": "Ah? I'm so sorry, I was listening to some music... It's just a few random songs. The station recommended some underground hardbass and rap... Mmm... I don't really have a favorite rhythm artist, and I've never been to a live performance. I just need some BGM to get me in the flow, and I'm always the one taking the lead. Endmin, got any music you like? Recommend a few!",
+    "zh-TW": "啊，不好意思，我剛才在聽音樂……沒什麼，就是隨便聽聽，真的！都是些電台推播的地下搖滾和饒舌……嗯……我其實沒什麼很喜歡的歌手，更不會去現場。它們對我來說只是些調整狀態的背景音樂，主角永遠都是我。管理員，您有喜歡的音樂嗎？推薦一點給我吧？",
+    "zh-CN": "啊，不好意思，我刚才在听音乐……没什么，就是随便听听，真的！都是些电台推送的地下摇滚和说唱……嗯……我其实没什么很喜欢的歌手，更不会去现场。它们对我只是些调整状态的背景音乐，主角永远都是我。管理员，您有喜欢的音乐吗？推荐一点给我吧？",
+    "ja": "あっ、失礼しました。音楽を聴いていたもので……大したものではないんです。適当に聴いていただけです、本当です！ラジオで流れてきたアンダーグラウンドロックやラップをちょっとだけ……うーん……好きなアーティストもいませんし、ライブにも行きません。あくまで気分を整えるためのBGMで、主役はいつだって私自身ですから！管理人は好きな音楽はありますか？おすすめがあれば教えていただけませんか？",
+    "ko": "아, 죄송합니다. 방금 음악을 듣느라... 별건 아니고 그냥 아무거나 듣고 있었습니다, 진짜로요! 라디오에서 틀어주는 언더그라운드 록이나 랩 같은 거...? 음... 사실 딱히 좋아하는 가수도 없고, 공연장을 찾아가지도 않습니다. 저한테 음악은 단순히 컨디션을 조절하기 위한 배경음악일 뿐이거든요. 주인공은 언제나 저니까요. 관리자님은 좋아하는 음악이 있으십니까? 괜찮으시면 추천 좀 해주십시오!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_chat_line04",
+   "title": {
+    "en": "Chat 4",
+    "zh-TW": "交談4",
+    "zh-CN": "交谈4",
+    "ja": "会話4",
+    "ko": "대화 4"
+   },
+   "text": {
+    "en": "My impression of you? I grew up listening to your legends. Of course I know Aleeza is a liar with pants on fire, but Fabian's different, right? Fabe told me you crushed a rock bugger barehanded and turned it into cuprium parts... Wait, that story was made up too? NYET! It's gotta be true! Once you regain your memories, you'll start hand-smelting the Aggeloi for cuprium again...! Ugh. Stop laughing. You really are that amazing, right? Give me back the legendary Endmin!",
+    "zh-TW": "說到對您的印象，我可是從小聽您的傳說長大的。別擔心，我現在當然知道艾萊札講的都是假的，但起碼法比安不會騙我吧？例如您徒手把高階天使捏成赤銅零件……咦？那也是假的？我……我不信！您只是失憶了，我相信將來您一定可以！……嗯……別笑了，我心中的偉岸形象啊，您快點回來吧。",
+    "zh-CN": "说到对您的印象，我可是从小听您的传说长大的。别担心，我现在当然知道艾莱扎讲的都是假的，但起码法比安不会骗我吧？比如您徒手把高阶天使捏成赤铜零件……咦？那也是假的？我……我不信！您只是失忆了，我相信将来您一定可以！……唔……别笑了，我心中的伟岸形象啊，您快点回来吧。",
+    "ja": "管理人の印象ですか？幼い頃から伝説を聞いて育ちました。ご心配なく、アリーザの話を真に受けたりはしません。でもファビアンは嘘をつきませんよね？たとえば、「管理人が恐るべきアンゲロスを素手で赤銅部品のように握り潰した」……えっ、作り話？そ、そんなの……信じません！管理人は記憶を失っているだけです。いつか力を取り戻すんです！……うう……笑わないでください。私の偉大な英雄が……！",
+    "ko": "관리자님에 대한 첫인상 말씀입니까? 음... 전 어릴 때부터 관리자님의 전설을 들으며 자라왔습니다. 아, 물론 알리자가 원래 허풍을 잘 떠는 걸 알고 있었지만, 파비안까지 거짓말을 하진 않았을 테니까요. 예를 들면... 관리자님께서 맨손으로 고위 아겔로스를 적동 부품처럼 으깨 버리셨다든가... 네? 거짓말이라고요? 그... 그 말은 못 들은 걸로 하겠습니다! 그냥 기억을 잃으셨을 뿐인 거 아닙니까? 언젠가 분명 다시 해낼 수 있으실 겁니다! ...으으, 웃지 마십쇼. 제 마음속의 위대한 영웅인 관리자님, 어서 돌아와 주십시오!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_chat_line05",
+   "title": {
+    "en": "Chat 5",
+    "zh-TW": "交談5",
+    "zh-CN": "交谈5",
+    "ja": "会話5",
+    "ko": "대화 5"
+   },
+   "text": {
+    "en": "Huh. Some of my hair is sticking out again? Thanks for telling. My instructor told me to get this cut. I didn't care at first, but she got really serious. She said her generation didn't shed all that blood to see children walking around with dirty mop heads. Hair care can be quite a hassle, but I'm starting to appreciate the fun in it. Maybe I'm becoming a babushka. *Sigh*. There goes my youth, I guess...",
+    "zh-TW": "咦？我的頭髮又翹起來了？多謝提醒。這個髮型還是教官推薦我去做的，我本來覺得無所謂，但她說他們當年拼死拼活可不是為了讓我灰頭土臉地過日子的。雖然每天整理頭髮是有點麻煩，不過最近我開始享受其中的樂趣了，可能是我變老了吧，唉，我的青春……",
+    "zh-CN": "咦？我的头发又翘起来了？多谢提醒。这个发型还是教官推荐我去做的，我本来觉得无所谓，可她说他们当年拼死拼活可不是为了让我灰头土脸地过日子的。虽然每天打理头发是有点麻烦，不过最近我开始享受其中的乐趣了，可能是我变老了吧，唉，我的青春……",
+    "ja": "あれ？また髪が跳ねていましたか……？ご教示、感謝します。私は特に気にかけていなかったのですが、教官に勧められ、この髪型に……「自分たちが命がけで戦ってきたのは、みすぼらしい暮らしをさせるためではない」と言われたものですから。毎日髪を整えるのは少し面倒ではありますが、最近はその時間も楽しめるようになりました。これって、歳を取ったということでしょうか……はあ、私の青春が……",
+    "ko": "어라, 머리가 또 뻗쳤습니까? 알려주셔서 감사합니다. 이 머리는 교관님의 추천으로 한 거거든요. 원래 전 머리에 별 신경을 안 쓰고 사는 편인데, 어느 날 교관님이 그러시더군요. 그 시절 자기들이 목숨 걸고 싸운 건, 저처럼 꾀죄죄한 모습으로 살게 하려고 그런 게 아니라고... 매일 머리를 손질하는 게 쉽진 않지만, 요즘은 꽤 재미있기도 합니다. 저도 나이가 들었나 보군요. 하, 내 청춘..."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_about_line01",
+   "title": {
+    "en": "Topic: Aggeloi War",
+    "zh-TW": "話題：天使戰爭",
+    "zh-CN": "话题：天使战争",
+    "ja": "アンゲロス戦争について",
+    "ko": "아겔로스 전쟁에 관하여"
+   },
+   "text": {
+    "en": "I never fought in the Aggeloi War but I grew up in Valley IV. I saw the terrible marks left by Astarron. I don't know what these rock buggers are, but they are our enemy. Killing them isn't fun, but I'm proud with the number of lives I saved from Aggeloid attacks.",
+    "zh-TW": "儘管我沒有親身經歷過當年的天使戰爭，但我是在四號谷地長大的，目睹過「星體」當年留下的太多慘劇。我不知道天使到底是什麼，但牠們現在就是我們的敵人。我不會以殺死牠們為樂，我只會為從牠們的襲擊下保衛了多少人而驕傲。",
+    "zh-CN": "尽管我没有亲身经历过当年的天使战争，但我是在四号谷地长大的，目睹过“星体”当年留下的太多惨剧。我不知道天使到底是什么，但它们现在就是我们的敌人。我不会以杀死它们为乐，我只会为从它们的袭击下保卫了多少人而骄傲。",
+    "ja": "私はアンゲロス戦争を実際に経験したわけではありません。しかし四号谷地で育ち、「アスタロン」が残した悲劇と共に生きてきました。アンゲロスが何者だろうと、私たちの敵であることに変わりはありません。私は、アンゲロスを討つことに喜びを感じたりはしません。人々を脅威から守れたこと、その誇りを胸に刻むのみです。",
+    "ko": "제가 그 시절의 아겔로스 전쟁을 직접 겪진 않았습니다만, 4번 협곡에서 자라며 '별체'가 남긴 끔찍한 광경을 너무 많이 봐온 것도 사실입니다. 아겔로스가 뭐 하는 녀석들인지는 몰라도 지금은 확실히 우리의 적이고요... 그렇다고 제가 아겔로스를 죽이는 것에서 즐거움을 느끼진 않습니다. 아겔로스의 습격으로부터 얼마나 많은 사람을 지켜냈는지를 보며 자랑스러워할 뿐이죠."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_about_line02",
+   "title": {
+    "en": "Topic: Weapons on Her Back",
+    "zh-TW": "話題：背後的武器",
+    "zh-CN": "话题：背后的武器",
+    "ja": "背中の武器について",
+    "ko": "등 뒤의 무기에 관하여"
+   },
+   "text": {
+    "en": "That's right. I carry them everywhere. Even during meals. I test them in various situations, run the maintenance checks myself, and write regular test reports. It's my mission *AND* special privilege to do all these tasks. A lot of people try to feed me garbage by telling me how dangerous they are in field combat... If you can't handle the firepower, you might as well fight with sticks.",
+    "zh-TW": "沒錯，我連吃飯都會背著它們。在各種環境下測試和維護它們，還有定期寫報告——這些都是我的任務，也是獨屬於我的榮譽。不少人都跟我提到它們的實戰風險，說來說去都是些廢話……連火力都怕駕馭不住，我們幹嘛不拿木棒去打仗？",
+    "zh-CN": "没错，我连吃饭都会背着它们。在各种环境下测试和维护它们，还有定期写报告——这些都是我的任务，也是独属于我的荣誉。不少人都跟我提到它们的实战风险，说来说去都是些废话……连火力都怕驾驭不住，我们干嘛不拿木棒去打仗？",
+    "ja": "そうです。食事中も背負っています。さまざまな環境下でテストと整備を繰り返し、定期的に報告を上げる――それが私の任務であり、私だけの誇りでもあります。実戦での危険性を懸念されることもありますが、正直、聞くだけ無駄ですね……火力の制御を心配するのなら、いっそ木の棒で戦えということなんでしょうか？",
+    "ko": "맞습니다. 밥 먹을 때도 전 이걸 등에 메고 다닙니다. 다양한 환경에서 테스트하고, 정비하고, 정기적으로 보고서를 쓰는 것까지... 이 모든 것이 제 임무이자, 오직 저한테만 주어진 영광이죠. 많은 분이 실전에선 위험하지 않냐고 말씀하시긴 합니다만... 자기 무기조차 제대로 다루지 못한다면, 그냥 나무 몽둥이나 들고 싸우면 낫죠."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_about_line03",
+   "title": {
+    "en": "Topic: Northern Front",
+    "zh-TW": "話題：北方前線",
+    "zh-CN": "话题：北方前线",
+    "ja": "北方前線について",
+    "ko": "북쪽 전선에 관하여"
+   },
+   "text": {
+    "en": "Endmin, how do you picture the Northern Front? I heard about the Oathkeepers stationed there. They've taken up a most difficult and dangerous duty, but still managed to change that place into an exciting home for passionate warriors. I'll definitely head north some day. It's my calling to enjoy life and battle. Don't worry. I'm not trying to get myself killed. I'll be totally prepared. Look! I even made a list of shops to visit!",
+    "zh-TW": "管理員，在您的印象裡，北方的前線是什麼樣的？我聽說駐紮在那裡的鐵誓軍們，雖然肩負著艱巨又凶險的使命，但也將那裡打造成了熱情壯烈的家園。總有一天，我將去往北方，把那裡當作我的人生歸宿，去盡情享受生活和戰鬥。不過請您放心，我會做好充足的準備，絕對不是為了犧牲去的——看，我連探店攻略都做好了！",
+    "zh-CN": "管理员，在您的印象里，北方的前线是什么样的？我听说驻扎在那里的铁誓军们，虽然肩负着艰巨又凶险的使命，但也将那里打造成了热情壮烈的家园。总有一天，我将去往北方，把那里当作我的人生归宿，去尽情享受生活和战斗。不过请您放心，我会做好充足的准备，绝对不是奔着牺牲去的——看，我连探店攻略都做好了！",
+    "ja": "管理人にとって、北方前線はどのような場所でしょうか？鉄誓軍は、過酷かつ危険な任務を担いながらも、情熱と栄光に満ちた故郷として築き上げてきたと聞いています。いつの日か私も北へ向かい、人生の帰る場所として、戦いも生活も思いきり楽しみたいと考えています。ご安心ください。準備は万全に整えてから向かいます。決して死に場所を求めているわけではありません――ほら、お店巡りの計画まで作成済みですから！",
+    "ko": "관리자님이 기억하시는 북쪽 전선은 어떤 모습입니까? 그곳에 주둔하는 철의 서약군은 험난하고 위험천만한 사명을 짊어지고 있으면서도, 그 대지를 뜨겁고 장렬한 삶의 터전으로 일궈냈다고 들었습니다. 언젠가 저도 북쪽으로 가서 그곳을 제 인생의 종착지로 삼고, 자유롭게 살면서 마음껏 싸워보고 싶습니다. 아, 걱정하지 않으셔도 됩니다. 준비는 철저히 할 테니까요. 절대 죽으러 가는 게 아닙니다... 보십쇼, 여기 맛집 리스트까지 다 짜 놨습니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_about_line04",
+   "title": {
+    "en": "Topic: Simonch",
+    "zh-TW": "話題：塞夢珂",
+    "zh-CN": "话题：塞梦珂",
+    "ja": "シモンクについて",
+    "ko": "사이몬크에 관하여"
+   },
+   "text": {
+    "en": "Outsiders have all sorts of stereotypes about Mat' Gorodov. They either exaggerate the Mother of Cities as a perfect paradise, or a giant tomb of ferrium and steel. But Simonch is just like any other big city, with skyscrapers, traffic jams, funsies, and crime. Yet she is different because she is a continuation of the Terran Workers' Great Spirit. We labored hard along her magnificent form, and with her we ushered a new and hopeful chapter for Talos-II.",
+    "zh-TW": "我知道很多外人對我們的城市母親充滿了刻板印象，他們要麼把她吹捧成完美的人間樂園，要麼認為她只是座冰冷的鋼鐵墓場。實際上，高樓、車流、娛樂、犯罪，一個大城市該有的東西，塞夢珂都有。她真正的不同在於，她是泰拉工人偉大精神的延續。我們在她偉岸的身軀上揮灑汗水，為塔衛二書寫著充滿希望的新篇章。",
+    "zh-CN": "我知道很多外人对我们的城市母亲充满了刻板印象，他们要么把她吹捧成完美的人间乐园，要么认为她只是座冰冷的钢铁墓场。实际上，高楼、车流、娱乐、犯罪，一个大城市该有的东西，塞梦珂都有。她真正的不同在于，她是泰拉工人伟大精神的延续。我们在她伟岸的身躯上挥洒汗水，为塔卫二书写着充满希望的新篇章。",
+    "ja": "外の人たちは大抵、「マーチ・ゴロドーフ」に対して先入観を持っていると思います。真の楽園だと持ち上げたり、冷たい鋼鉄の墓場だと言ったり……実際のところ、ビルも交通も娯楽も犯罪も、大都市にあるものならシモンクにも当然揃っています。本当に違うのは、そこがテラの労働者たちの偉大な精神を受け継ぐ場所だということ。私たちはその偉大な身体の上で汗を流し、タロⅡに希望あふれる新たな歴史を紡いでいるのであります。",
+    "ko": "많은 외지인이 우리의 맛 고로도프에 대해 편견을 갖고 있다는 건 압니다. 누구는 완벽한 지상낙원이라 칭송하고, 누구는 그냥 차가운 강철 무덤일 뿐이라고 깎아내리죠. 하지만 실제로는 마천루도, 도로도, 유흥도, 심지어 범죄까지도... 대도시에 있을 법한 건 사이몬크에도 다 있습니다. 다른 점이라면, 맛 고로도프에는 테라 작업자들의 위대한 정신이 깃들어 있다는 것. 우린 그 거대한 몸 위에서 땀을 흘리며, 탈로스 II의 희망찬 새로운 장을 써 내려가고 있는 것입니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_about_line05",
+   "title": {
+    "en": "Topic: Valley IV",
+    "zh-TW": "話題：四號谷地",
+    "zh-CN": "话题：四号谷地",
+    "ja": "四号谷地について",
+    "ko": "4번 협곡에 관하여"
+   },
+   "text": {
+    "en": "Strictly speaking, Valley IV is my home. When my family moved to Simonch, I thought it was just a short visit to the city. It was years before I finally returned ... and I found the Valley to be so different. The sights I remembered are gone, but I know they didn't just disappear. The Valley of my childhood has made me who I am today. I'll always be a part of the Valley, and keep fighting for the great enterprise of the Civilization Band.",
+    "zh-TW": "嚴格來說，四號谷地才是我的故鄉。跟家人搬到塞夢珂時，我還以為只是一次進城旅遊，沒想到直到現在我才再次回到四號谷地……如今這裡已經大變樣，我記憶中的那些風景都變了，但我知道它們並未真的消失，小時候的那個谷地塑造了今天的我，我將永遠作為它的一部分，繼續為了文明環帶的事業而戰鬥。",
+    "zh-CN": "严格来说，四号谷地才是我的故乡。跟家里人搬到塞梦珂时，我还以为只是一次进城旅游，没想到直到现在我才再次回到四号谷地……如今这里已经大变样，我记忆中的那些风景都变了，但我知道它们并未真的消失，小时候的那个谷地塑造了今天的我，我将永远作为它的一部分，继续为了文明环带的事业而战斗。",
+    "ja": "厳密に言えば、私の生まれは四号谷地です。家族とシモンクへ引っ越したとき、ただの旅行だと思っていたんですよ。それがまさか今になって四号谷地へ戻ることになるとは……すっかり様変わりして、記憶にある景色はほとんど残っていません。それでも、あの頃の思い出が消えてしまったわけではありません。幼い頃に過ごした谷地が、今の私を形作ったのです。これからも記憶を背負って、文明地帯のために戦い続けます。",
+    "ko": "엄밀히 말하자면, 4번 협곡이야말로 제 진짜 고향이라고 할 수 있습니다. 가족들이랑 같이 사이몬크로 이사할 때만 해도 잠깐 도심 구경을 가는 줄로만 알았는데... 이제서야 4번 협곡에 다시 돌아오게 됐군요. 지금은 기억 속 풍경들이랑 많이 달라지긴 했습니다만, 그렇다고 그것들이 사라진 건 아니라는 걸 잘 알고 있습니다. 어린 시절의 그 협곡이 지금의 절 만들었으니, 전 영원히 그곳 일부로서, 문명 밴드의 대의를 위해 끊임없이 싸워 나갈 겁니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_explore_point_common_01",
+   "title": {
+    "en": "Resource/Collectible Detected 1",
+    "zh-TW": "發現資源1",
+    "zh-CN": "发现资源1",
+    "ja": "発見：資源1",
+    "ko": "자원 발견 1"
+   },
+   "text": {
+    "en": "There's something nice. And I saw it first!",
+    "zh-TW": "這有好東西，我是第一個發現的！",
+    "zh-CN": "这儿有好东西，我是第一个发现的！",
+    "ja": "こちらです、私が最初に見つけましたよ！",
+    "ko": "여기 쓸만한 게 있습니다! 제, 제가 찾은 겁니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_explore_point_valub_01",
+   "title": {
+    "en": "Resource/Collectible Detected 2",
+    "zh-TW": "發現資源2",
+    "zh-CN": "发现资源2",
+    "ja": "発見：資源2",
+    "ko": "자원 발견 2"
+   },
+   "text": {
+    "en": "High value supplies detected nearby. Let's recover it before we carpet bomb this place.",
+    "zh-TW": "附近存在高價值的物資，最好在炸爛這地方前回收掉。",
+    "zh-CN": "附近存在高价值的物资，最好在炸烂这地方前回收掉。",
+    "ja": "価値の高い物資を発見。周囲を吹き飛ばす前に回収すべきかと。",
+    "ko": "근처에 좋은 게 있는 것 같습니다. 여길 날려버리기 전에 미리 회수하는 게 좋겠군요."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_explore_find_locked_01",
+   "title": {
+    "en": "Unexplored Area Detected",
+    "zh-TW": "發現未探索區域",
+    "zh-CN": "发现未探索区域",
+    "ja": "発見：未探索エリア",
+    "ko": "미탐색 구역 발견"
+   },
+   "text": {
+    "en": "This area has yet to be surveyed. We should be careful.",
+    "zh-TW": "這裡還有沒探索的區域，還請留意。",
+    "zh-CN": "这里还有没探索的区域，还请留意。",
+    "ja": "未探索の区域を確認。注意して先へ。",
+    "ko": "아직 탐색하지 않은 구역이 있으니, 조심하셔야 합니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_explore_find_danger_01",
+   "title": {
+    "en": "Powerful Enemy Discovered",
+    "zh-TW": "發現強敵",
+    "zh-CN": "发现强敌",
+    "ja": "発見：強敵",
+    "ko": "강한 적 발견"
+   },
+   "text": {
+    "en": "This could be a tough fight. Let me go first if we engage.",
+    "zh-TW": "可能會有場惡戰，如果要打，那就讓我先上！",
+    "zh-CN": "可能会有场恶战，如果要打，那就让我先上！",
+    "ja": "激戦になる可能性が……私が先に前に出ます！",
+    "ko": "격전이 벌어질지도 모르겠군요. 제가 맨 앞에 나서겠습니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_interact_mine_valub_01",
+   "title": {
+    "en": "Mining 1",
+    "zh-TW": "採集礦物1",
+    "zh-CN": "采集矿物1",
+    "ja": "鉱物採集1",
+    "ko": "광물 채집 1"
+   },
+   "text": {
+    "en": "Looks useful. I'll get more!",
+    "zh-TW": "這個有用，我去多弄一點來！",
+    "zh-CN": "这个有用，我去多搞一点来！",
+    "ja": "もっと集めてきます！",
+    "ko": "이건 유용하겠군요. 가서 더 구해오겠습니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_interact_mine_valub_echo2_01",
+   "title": {
+    "en": "Mining 2",
+    "zh-TW": "採集礦物2",
+    "zh-CN": "采集矿物2",
+    "ja": "鉱物採集2",
+    "ko": "광물 채집 2"
+   },
+   "text": {
+    "en": "We're a hardworking team, and it feels great.",
+    "zh-TW": "一起勞動的感覺，真不錯。",
+    "zh-CN": "一起劳动的感觉，真不错。",
+    "ja": "共に労働するのも、悪くありませんね。",
+    "ko": "다 함께 일하는 기분도 꽤 괜찮군요."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_interact_treasure_valub_01",
+   "title": {
+    "en": "Opening a Crate",
+    "zh-TW": "打開儲藏箱",
+    "zh-CN": "打开储藏箱",
+    "ja": "資源箱開封",
+    "ko": "보물 상자 열기"
+   },
+   "text": {
+    "en": "Very nice. We should log this find in the report.",
+    "zh-TW": "很好，這次的收穫，值得寫進報告裡！",
+    "zh-CN": "很好，这次的收获，值得写进报告里！",
+    "ja": "よし、この戦果は報告書に書く価値あり！",
+    "ko": "오... 보고서에 쓸만한 성과라고 생각합니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_interact_etherium_01",
+   "title": {
+    "en": "Acquiring Aurylene",
+    "zh-TW": "獲得醚質",
+    "zh-CN": "获得醚质",
+    "ja": "オーリレン入手",
+    "ko": "오리렌 획득"
+   },
+   "text": {
+    "en": "What is Aurylene, actually...? Ah, whatever. People want it, so I deliver it.",
+    "zh-TW": "醚質，到底是什麼呢？……算了，大家需要它就夠了。",
+    "zh-CN": "醚质，到底是什么呢？……算了，大家需要它就够了。",
+    "ja": "オーリレン……まあ、みなさんが必要としているなら、それで。",
+    "ko": "오리렌이란... 도대체 뭡니까? ...뭐, 중요한 건 모두에게 필요한 물자라는 거겠죠."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_interact_blight_break_01",
+   "title": {
+    "en": "Eliminating the Blight",
+    "zh-TW": "消除侵蝕",
+    "zh-CN": "消除侵蚀",
+    "ja": "侵蝕排除",
+    "ko": "침식 제거"
+   },
+   "text": {
+    "en": "Another small step in the de-Blighting of Talos-II.",
+    "zh-TW": "塔衛二的淨化事業，又邁進了一小步。",
+    "zh-CN": "塔卫二的净化事业，又迈进了一小步。",
+    "ja": "タロⅡの浄化事業がまた進みましたね。",
+    "ko": "탈로스 II의 정화 사업이 또 한 걸음 나아갔습니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_interact_rest_01",
+   "title": {
+    "en": "Rest",
+    "zh-TW": "休整",
+    "zh-CN": "休整",
+    "ja": "回復",
+    "ko": "휴식"
+   },
+   "text": {
+    "en": "Fully rested and requesting permission to return to the battlefield!",
+    "zh-TW": "休整完畢，請求重回戰場！",
+    "zh-CN": "休整完毕，请求重回战场！",
+    "ja": "休憩完了。前線への復帰を要請するであります！",
+    "ko": "정비 완료, 전장 복귀를 요청합니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_suppuse_using_01",
+   "title": {
+    "en": "Tactical Use 1",
+    "zh-TW": "使用戰術物品1",
+    "zh-CN": "使用战术物品1",
+    "ja": "戦闘補助アイテム使用1",
+    "ko": "전술 아이템 사용 1"
+   },
+   "text": {
+    "en": "Use this! Catch!",
+    "zh-TW": "這個有用，接好！",
+    "zh-CN": "这个管用，接好！",
+    "ja": "こちらを。補給です！",
+    "ko": "효과가 있을 겁니다. 받아주시죠."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_suppuse_getheal_01",
+   "title": {
+    "en": "Tactical Use 2",
+    "zh-TW": "使用戰術物品2",
+    "zh-CN": "使用战术物品2",
+    "ja": "戦闘補助アイテム使用2",
+    "ko": "전술 아이템 사용 2"
+   },
+   "text": {
+    "en": "I'm still good. Let's continue!",
+    "zh-TW": "沒事了，我們繼續！",
+    "zh-CN": "没事了，我们继续！",
+    "ja": "回復完了、戦闘続行！",
+    "ko": "이제 괜찮습니다. 계속 가시죠!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_remind_danger_01",
+   "title": {
+    "en": "Danger Warning",
+    "zh-TW": "危險提醒",
+    "zh-CN": "危险提醒",
+    "ja": "警告",
+    "ko": "위험 경고"
+   },
+   "text": {
+    "en": "Dodge that! It's dangerous!",
+    "zh-TW": "閃開，有危險！",
+    "zh-CN": "闪开，有危险！",
+    "ja": "危険！退避！",
+    "ko": "피하세요! 위험합니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_hurt_lowhp_01",
+   "title": {
+    "en": "Injured",
+    "zh-TW": "負傷",
+    "zh-CN": "负伤",
+    "ja": "負傷",
+    "ko": "부상"
+   },
+   "text": {
+    "en": "Sorry, I think I need backup...",
+    "zh-TW": "抱歉，我可能需要支援……",
+    "zh-CN": "抱歉，我可能需要支援……",
+    "ja": "すみません、支援を……",
+    "ko": "윽... 지원이 좀 필요할 것 같습니다..."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_dead_01",
+   "title": {
+    "en": "0 HP",
+    "zh-TW": "力竭",
+    "zh-CN": "力竭",
+    "ja": "戦闘不能",
+    "ko": "탈진"
+   },
+   "text": {
+    "en": "How ... did I mess this one up...",
+    "zh-TW": "這次……到底哪裡沒做好……",
+    "zh-CN": "这次……到底哪里没做好……",
+    "ja": "今回は……何がいけなかったのでしょうか……",
+    "ko": "이번에는... 대체 어디서 실수한 거지..."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_remind_praise_01",
+   "title": {
+    "en": "Team Encouragement 1",
+    "zh-TW": "小隊激勵1",
+    "zh-CN": "小队激励1",
+    "ja": "激励1",
+    "ko": "팀 격려 1"
+   },
+   "text": {
+    "en": "Beautiful! I should learn from you.",
+    "zh-TW": "漂亮，向你學習！",
+    "zh-CN": "漂亮，向你学习！",
+    "ja": "勉強になります！",
+    "ko": "훌륭합니다. 한 수 배웠습니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_remind_praise_02",
+   "title": {
+    "en": "Team Encouragement 2",
+    "zh-TW": "小隊激勵2",
+    "zh-CN": "小队激励2",
+    "ja": "激励2",
+    "ko": "팀 격려 2"
+   },
+   "text": {
+    "en": "Perfect! Let's keep doing it!",
+    "zh-TW": "就是這樣，請繼續保持！",
+    "zh-CN": "就是这样，请继续保持！",
+    "ja": "その調子で続けましょう！",
+    "ko": "바로 그겁니다. 지금처럼만 해주십시오!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_remind_praise_echo2_01",
+   "title": {
+    "en": "Encouragement Response 1",
+    "zh-TW": "回應激勵1",
+    "zh-CN": "回应激励1",
+    "ja": "激励応答1",
+    "ko": "격려 응답 1"
+   },
+   "text": {
+    "en": "Thank you and you're welcome.",
+    "zh-TW": "多謝，我就不客氣了。",
+    "zh-CN": "多谢，我就不客气了。",
+    "ja": "お褒めに預かり光栄であります！",
+    "ko": "감사합니다. 사양하지 않겠습니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_remind_praise_echo2_02",
+   "title": {
+    "en": "Encouragement Response 2",
+    "zh-TW": "回應激勵2",
+    "zh-CN": "回应激励2",
+    "ja": "激励応答2",
+    "ko": "격려 응답 2"
+   },
+   "text": {
+    "en": "We did it as a team! Well done, crew!",
+    "zh-TW": "這是大家的功勞，值得表揚！",
+    "zh-CN": "这是大家的功劳，值得表扬！",
+    "ja": "全員の功績が、称賛に値するでしょう！",
+    "ko": "다 같이 해낸 겁니다. 칭찬 감사합니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_intobattle_01",
+   "title": {
+    "en": "Combat Begins 1",
+    "zh-TW": "作戰開始1",
+    "zh-CN": "作战开始1",
+    "ja": "作戦開始1",
+    "ko": "작전 시작 1"
+   },
+   "text": {
+    "en": "For the United Syndicates!",
+    "zh-TW": "以聯盟工團之名！",
+    "zh-CN": "以联盟工团之名！",
+    "ja": "工業団連盟の名にかけて！",
+    "ko": "연맹 공단의 이름으로!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_intobattle_echo2_01",
+   "title": {
+    "en": "Combat Begins 2",
+    "zh-TW": "作戰開始2",
+    "zh-CN": "作战开始2",
+    "ja": "作戦開始2",
+    "ko": "작전 시작 2"
+   },
+   "text": {
+    "en": "Fear not. Here I am.",
+    "zh-TW": "別擔心，我來了。",
+    "zh-CN": "别担心，我来了。",
+    "ja": "ご安心を。私がいます！",
+    "ko": "제가 왔으니, 걱정 마세요!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_outbattle_nor_01",
+   "title": {
+    "en": "Combat Victory 1",
+    "zh-TW": "作戰勝利1",
+    "zh-CN": "作战胜利1",
+    "ja": "作戦終了1",
+    "ko": "작전 승리 1"
+   },
+   "text": {
+    "en": "Excellent results! Should note it down for the weeklies.",
+    "zh-TW": "出色的戰果，值得寫進本週的報告裡。",
+    "zh-CN": "出色的战果，值得写进本周的报告里。",
+    "ja": "これほどの戦果、今週の報告書に記す価値があります！",
+    "ko": "훌륭한 승리입니다. 이번 주 보고서에 올려야겠군요!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_outbattle_nor_02",
+   "title": {
+    "en": "Combat Victory 2",
+    "zh-TW": "作戰勝利2",
+    "zh-CN": "作战胜利2",
+    "ja": "作戦終了2",
+    "ko": "작전 승리 2"
+   },
+   "text": {
+    "en": "Good job, crew. Any nice salvage?",
+    "zh-TW": "各位，做得不錯，有值得回收的東西嗎？",
+    "zh-CN": "各位，干得不错，有值得回收的东西吗？",
+    "ja": "同志のみなさん、お疲れ様でした。回収すべきものがあれば、ご指示を！",
+    "ko": "다들 수고하셨습니다. 회수할 만한 물자는 없었습니까?"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_outbattle_nor_echo2_01",
+   "title": {
+    "en": "Combat Victory 3",
+    "zh-TW": "作戰勝利3",
+    "zh-CN": "作战胜利3",
+    "ja": "作戦終了3",
+    "ko": "작전 승리 3"
+   },
+   "text": {
+    "en": "I am honored to witness this great victory.",
+    "zh-TW": "我很榮幸，能見證這場勝利。",
+    "zh-CN": "我很荣幸，能见证这场胜利。",
+    "ja": "この勝利を見届けられたこと、ありがたき幸せ。",
+    "ko": "이 승리를 함께할 수 있어 영광입니다."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_outbattle_hard_01",
+   "title": {
+    "en": "Combat Victory 4",
+    "zh-TW": "作戰勝利4",
+    "zh-CN": "作战胜利4",
+    "ja": "作戦終了4",
+    "ko": "작전 승리 4"
+   },
+   "text": {
+    "en": "A hard-won victory. Everyone alright?",
+    "zh-TW": "來之不易的勝利，大家看看有誰掉隊了嗎？",
+    "zh-CN": "来之不易的胜利，大家看看有谁掉队了吗？",
+    "ja": "みんなで掴み取った勝利です。取り残された方は、いませんね？",
+    "ko": "값진 승리입니다. 다들, 낙오된 사람은 없는지 확인해 주십쇼!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_battle_defeat_01",
+   "title": {
+    "en": "Combat Defeat",
+    "zh-TW": "作戰失敗",
+    "zh-CN": "作战失败",
+    "ja": "作戦失敗",
+    "ko": "작전 실패"
+   },
+   "text": {
+    "en": "Sorry. I should have performed better.",
+    "zh-TW": "抱歉，我應該表現得更好。",
+    "zh-CN": "抱歉，我应该表现得更好。",
+    "ja": "面目ありません。もっと出来たはずです。",
+    "ko": "죄송합니다. 제가 더 잘했어야 했는데..."
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_attack_last_01",
+   "title": {
+    "en": "Final Strike 1",
+    "zh-TW": "重擊1",
+    "zh-CN": "重击1",
+    "ja": "重攻撃1",
+    "ko": "강력한 일격 1"
+   },
+   "text": {
+    "en": "Obliterate!",
+    "zh-TW": "摧毀！",
+    "zh-CN": "摧毁！",
+    "ja": "吹き飛べ！",
+    "ko": "분쇄!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_attack_last_02",
+   "title": {
+    "en": "Final Strike 2",
+    "zh-TW": "重擊2",
+    "zh-CN": "重击2",
+    "ja": "重攻撃2",
+    "ko": "강력한 일격 2"
+   },
+   "text": {
+    "en": "Annihilate!",
+    "zh-TW": "擊潰！",
+    "zh-CN": "击溃！",
+    "ja": "潰してやる！",
+    "ko": "격파!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_skill_nor_01",
+   "title": {
+    "en": "Battle Skill 1",
+    "zh-TW": "戰技1",
+    "zh-CN": "战技1",
+    "ja": "戦技1",
+    "ko": "배틀 스킬 1"
+   },
+   "text": {
+    "en": "Liberate the land!",
+    "zh-TW": "解放大地！",
+    "zh-CN": "解放大地！",
+    "ja": "要地奪還！",
+    "ko": "대지를 해방하라!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_skill_nor_02",
+   "title": {
+    "en": "Battle Skill 2",
+    "zh-TW": "戰技2",
+    "zh-CN": "战技2",
+    "ja": "戦技2",
+    "ko": "배틀 스킬 2"
+   },
+   "text": {
+    "en": "Fight till the end!",
+    "zh-TW": "戰鬥到底！",
+    "zh-CN": "战斗到底！",
+    "ja": "徹底抗戦！",
+    "ko": "끝까지 싸울 것이다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_skill_nor_03",
+   "title": {
+    "en": "Battle Skill 3",
+    "zh-TW": "戰技3",
+    "zh-CN": "战技3",
+    "ja": "戦技3",
+    "ko": "배틀 스킬 3"
+   },
+   "text": {
+    "en": "Not a step back!",
+    "zh-TW": "寸土不讓！",
+    "zh-CN": "寸土不让！",
+    "ja": "絶対死守！",
+    "ko": "조금도 내어줄 수 없다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_skill_comb_ready_01",
+   "title": {
+    "en": "Combo Skill Ready 1",
+    "zh-TW": "連攜技就緒1",
+    "zh-CN": "连携技就绪1",
+    "ja": "連携技準備完了1",
+    "ko": "연계 스킬 준비 완료 1"
+   },
+   "text": {
+    "en": "Armed and ready!",
+    "zh-TW": "一切就緒！",
+    "zh-CN": "一切就绪！",
+    "ja": "準備万端であります！",
+    "ko": "준비 완료!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_combat_skill_comb_ready_02",
+   "title": {
+    "en": "Combo Skill Ready 2",
+    "zh-TW": "連攜技就緒2",
+    "zh-CN": "连携技就绪2",
+    "ja": "連携技準備完了2",
+    "ko": "연계 스킬 준비 완료 2"
+   },
+   "text": {
+    "en": "In position!",
+    "zh-TW": "我就位了！",
+    "zh-CN": "我就位了！",
+    "ja": "所定位置到着！",
+    "ko": "준비됐습니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_skill_comb_release_01",
+   "title": {
+    "en": "Combo Casting 1",
+    "zh-TW": "連攜技1",
+    "zh-CN": "连携技1",
+    "ja": "連携技1",
+    "ko": "연계 스킬 1"
+   },
+   "text": {
+    "en": "Let's go!",
+    "zh-TW": "預備，上！",
+    "zh-CN": "预备，上！",
+    "ja": "構え、発射！",
+    "ko": "준비, 돌격!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_skill_comb_release_02",
+   "title": {
+    "en": "Combo Casting 2",
+    "zh-TW": "連攜技2",
+    "zh-CN": "连携技2",
+    "ja": "連携技2",
+    "ko": "연계 스킬 2"
+   },
+   "text": {
+    "en": "No time to waste!",
+    "zh-TW": "把握時間！",
+    "zh-CN": "抓紧时间！",
+    "ja": "急げ！",
+    "ko": "시간이 없습니다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_attack_extra_01",
+   "title": {
+    "en": "Finisher 1",
+    "zh-TW": "處決1",
+    "zh-CN": "处决1",
+    "ja": "終撃1",
+    "ko": "처형 1"
+   },
+   "text": {
+    "en": "Outta my way!",
+    "zh-TW": "別礙事！",
+    "zh-CN": "别碍事！",
+    "ja": "邪魔だ！",
+    "ko": "방해하지 마라!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_attack_extra_02",
+   "title": {
+    "en": "Finisher 2",
+    "zh-TW": "處決2",
+    "zh-CN": "处决2",
+    "ja": "終撃2",
+    "ko": "처형 2"
+   },
+   "text": {
+    "en": "Get lost!",
+    "zh-TW": "滾開！",
+    "zh-CN": "滚开！",
+    "ja": "退け！",
+    "ko": "비켜라!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_skill_ultimate_01",
+   "title": {
+    "en": "Ultimate 1",
+    "zh-TW": "終結技1",
+    "zh-CN": "终结技1",
+    "ja": "必殺技1",
+    "ko": "궁극기 1"
+   },
+   "text": {
+    "en": "I'll do my duty!",
+    "zh-TW": "報效的時刻到了！",
+    "zh-CN": "报效的时刻到了！",
+    "ja": "使命を果たすのであります！",
+    "ko": "은혜에 보답할 시간이다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_skill_ultimate_02",
+   "title": {
+    "en": "Ultimate 2",
+    "zh-TW": "終結技2",
+    "zh-CN": "终结技2",
+    "ja": "必殺技2",
+    "ko": "궁극기 2"
+   },
+   "text": {
+    "en": "I won't hold back!",
+    "zh-TW": "那我就不客氣了！",
+    "zh-CN": "那我就不客气了！",
+    "ja": "それでは遠慮なく！",
+    "ko": "그럼 사양하지 않겠다!"
+   },
+   "unlock": null
+  },
+  {
+   "id": "chr_0039_mimino_mono_skill_ultimate_03",
+   "title": {
+    "en": "Ultimate 3",
+    "zh-TW": "終結技3",
+    "zh-CN": "终结技3",
+    "ja": "必殺技3",
+    "ko": "궁극기 3"
+   },
+   "text": {
+    "en": "Let bullets cleanse it all!",
+    "zh-TW": "讓火力淨化一切！",
+    "zh-CN": "让火力净化一切！",
+    "ja": "火力はすべてを凌駕する！",
+    "ko": "화력으로 정화해 주마!"
+   },
+   "unlock": null
+  }
+ ],
+ "chats": [],
+ "skipped": 0
+}

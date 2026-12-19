@@ -3,15 +3,15 @@ title: "Laevatain's file"
 description: "Laevatain's 6 operator files, 81 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "萊萬汀的檔案"
   - "莱万汀的档案"
   - "レーヴァテインのプロファイル"
   - "레바테인의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,19 +24,19 @@ sources:
 > DOB: Same as the Endmin's \
 > RACE: Sarkaz \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
 > COMBAT SKILL: Standard \
 > TACTICAL ACUMEN: Standard \
-> ORIGINIUM ARTS ASSIMILATION: Excellent 
+> ORIGINIUM ARTS ASSIMILATION: Excellent
 >
 > NOTE: Our arsenal engineers must regularly inspect and repair the ring-like structure that she brought along — Krad, Endfield Security Professional
 
 ### HUMAN RESOURCES SUMMARY
 
-> Reconvener and Operator Laevatain joined Endfield with the Endministrator's direct recommendation. After acquiring her personal agreement, as well as approval from the HR Division and authentication from Rhodes Island, Laevatain joined Endfield as an operator under the direct command of the Endministrator. 
+> Reconvener and Operator Laevatain joined Endfield with the Endministrator's direct recommendation. After acquiring her personal agreement, as well as approval from the HR Division and authentication from Rhodes Island, Laevatain joined Endfield as an operator under the direct command of the Endministrator.
 >
 > Laevatain arrived at the reception area a full 45 minutes ahead of the agreed-upon schedule. She simply placed the employment notification on the table and said little else except, "I'm here. We can begin." \
 > She was quite cooperative during the initial phase of the interview — giving her signature, submitting a retinal scan, and linking her Protocol Authority Level without a single fuss or comment. I tried to liven up the atmosphere by saying, "Welcome to Endfield." She nodded and replied, "I'm already here." \
@@ -56,7 +56,7 @@ sources:
 > Secondly, should Laevatain exhibit obvious signs of fury or impatience, do not attempt to persuade her to "calm" down. Believe me, there are more effective means, such as the provision of ice cream or other things that can rapidly "cool" the situation. Laevatain is someone you can communicate with, but she dislikes "being told what to do". \
 > Just as a side note, before she left Rhodes Island, she took all the crimsonberry ice cream from my lab freezer — and ate them all, right before my eyes, as though it was the right thing to do. "Thought you told me memories can lie," she said as she licked the spoon, "So I better have more of this to make it as memorable as possible." Laevatain marked her farewell with this action to ensure the veracity of the moment. She actually cares very deeply about her friends, far more deeply than most would like to think. \
 > Thirdly, Laevatain is extremely similar to Surtr, but according to her temperament... Do not tell her that she resembles Surtr. Also, do not tell her that she DOES NOT resemble Surtr. In fact, do not ever compare her to Surtr, unless she brings the topic up herself. Always remember this! \
-> Best wishes in your collective journey across Talos-II. 
+> Best wishes in your collective journey across Talos-II.
 >
 > Rhodes Island
 
@@ -65,16 +65,16 @@ sources:
 *Reach trust: 300*
 
 > DOCUMENT: Endfield Industries Medical Division Service Log \
-> AUTHOR: Dulla Gray, clinical psychologist 
+> AUTHOR: Dulla Gray, clinical psychologist
 >
 > LOG 1 \
 > Surgeon Answorth has been dispatched to the surface in response to an emergency. So, this is my first time providing psychotherapeutic services on my own ever since I joined Endfield. The details of the job is to provide psychological evaluations for an onboarding operator. I hope this is the start of a beautiful relationship between us. \
 > ............ \
-> I've waited for six hours but the operator did not show up. 
+> I've waited for six hours but the operator did not show up.
 >
 > LOG 2 \
 > I verified the records. Turns out the operator is a reconvener troubled by "polymnestic disorders". I remain the chief therapist in charge of this case. \
-> My second meeting (which is technically the first, all facts considered) with Operator Laevatain was successful. I did the psychological evaluations that we missed last time, and she also explained why she failed to show up for that meeting. It appeared that she was deeply troubled and annoyed by certain nightmares. Hence, she chose to head to the surface and "sort the feelings out". With my encouragement, she agreed to describe her dreams to me. 
+> My second meeting (which is technically the first, all facts considered) with Operator Laevatain was successful. I did the psychological evaluations that we missed last time, and she also explained why she failed to show up for that meeting. It appeared that she was deeply troubled and annoyed by certain nightmares. Hence, she chose to head to the surface and "sort the feelings out". With my encouragement, she agreed to describe her dreams to me.
 >
 > Laevatain dreamed of herself standing in a classroom. One by one her classmates introduced themselves on the stage. But when it was her turn, she tried to open her mouth but no voice came out. She tried again, but her throat began to hurt and she only managed to emit blurred, raspy noises. \
 > The teacher turned around, but a raging flame danced where her face should be, "You could not say it because you never had your own life." \
@@ -82,19 +82,19 @@ sources:
 > She then ran for the door and forced her way through, only to find herself in the exact same house, also on fire. She ran again, opened the door, and saw the same thing. \
 > With every door she went through, the room got smaller and the flames got closer. \
 > In the end, she opened the final door and arrived at a room of ashes with neither fire nor smoke. She saw herself seated in the room, smiling at her: \
-> "You finally burnt everything." 
+> "You finally burnt everything."
 >
-> Laevatain's recurring dream appears to be rooted in "memories" she has carried in her mind. Whether these are drawn from real experiences or mere illusions is unclear, but it seems she has been journeying with this burden for a long time. 
+> Laevatain's recurring dream appears to be rooted in "memories" she has carried in her mind. Whether these are drawn from real experiences or mere illusions is unclear, but it seems she has been journeying with this burden for a long time.
 >
 > LOG 3 \
 > I tried prescribing several recommended therapies for Operator Laevatain but the results were less than ideal. After receiving suggestions from Surgeon Answorth, I asked Laevatain if she ever considered medical removal of these memories as the scenes and nightmares continue to affect her in an unabated fashion. \
 > She pondered for a moment and denied this advice. \
-> Several days later, she described another dream to me. 
+> Several days later, she described another dream to me.
 >
 > In this dream, Laevatain woke up in a white world. The sky was clean and flawless, and the land seemed endless. \
 > She walked for a long time without feeling the wind. She met no one, heard nothing, and saw no shadows. \
 > A door stood at the very end. Posted on the door was a note — Enter, if you do not wish to be anyone else. \
-> There she stopped. She chose not to open the door. 
+> There she stopped. She chose not to open the door.
 >
 > When the session ended, Operator Laevatain gave me a bunch of fiery red flowers — a token of gratitude for "future sessions of memory-sharing".
 
@@ -108,27 +108,27 @@ sources:
 > OS: S7 Combat Simulation System \
 > CONTENTS: Mass suppression and precision strikes \
 > DURATION: 3 minutes 42 seconds \
-> RESULTS: Pass (conditional) 
+> RESULTS: Pass (conditional)
 >
 > TEST SUMMARY \
 > At the 7th second of Phase 1, Operator Laevatain summons a giant flaming blade with one hand (no equipment ID identified; said blade is likely created by Laevatain's Originium Arts) and charges directly into the center of the simulated enemy group before verbal instructions were given nor confirmed. \
 > At the 31st second, thermal readings exceeded simulation environment monitoring thresholds. System automatically activates anti-heat measures. Security Professional Krad requests to stop the test but Operator Laevatain denies the request. \
 > At the 1-minute and 24-second mark, Operator Laevatain had destroyed all enemy units and assumed a standing pose in the center of the simulation area, while adjusting her breathing after a high-intensity burst of activities. \
-> Combat resumed after 38 seconds to initiate Phase 2. Test item "Stationery Suppression" was initiated. The operator's performance was far more extreme than Phase 1 and the entire test was completed after 1 minute and 40 seconds. 
+> Combat resumed after 38 seconds to initiate Phase 2. Test item "Stationery Suppression" was initiated. The operator's performance was far more extreme than Phase 1 and the entire test was completed after 1 minute and 40 seconds.
 >
 > BEHAVIORAL SUMMARY \
 > Combat style is highly aggressive and prioritizes breaking the stalemate with overwhelming force. \
 > Prefers seizing combat initiative instead of focusing on tactical coordination. Willingness to support teamwork is unstable. \
-> Weapon efficacy is significantly improved at emotional thresholds. Effects include spreading fire, localized scorch marks, and signal interference. 
+> Weapon efficacy is significantly improved at emotional thresholds. Effects include spreading fire, localized scorch marks, and signal interference.
 >
 > TEST REVIEW \
 > She is incredibly powerful but has yet to build up the mental fortitude to master it. She does not enjoy destruction, but uses combat as a means to vent her emotions and prove her existence. She must learn how to restrain herself and bring that instability under control — master the fire, but don't become the fire. If she loses her connection to medic or support operators in the team, no one would be able to save her. \
-> — Evaluations by Krad, Security Professional 
+> — Evaluations by Krad, Security Professional
 >
 > I don't think you gave me this test to see if I can still fight. You wanted to know if I would "lose control", right? Don't worry ... I know exactly what I'm doing. \
-> — Comments from Operator Laevatain 
+> — Comments from Operator Laevatain
 >
-> NOTE: New thermal insulation must be installed in the combat testing area. If there is another test, also prepare 3 servings of Coolant Beverages. 
+> NOTE: New thermal insulation must be installed in the combat testing area. If there is another test, also prepare 3 servings of Coolant Beverages.
 >
 > DOCUMENT: Post-Operational Summary (ID: SU-58R-TR) \
 > During this combat operation, Operator Laevatain charged into the enemy on her own accords at the initial stages of battle, and did not respond to tactical calls from her team. Her actions temporarily severed communications, disrupted the chain of command, and caused momentary panic amongst team members. Fortunately, the team did not suffer any casualties. \
@@ -140,26 +140,26 @@ sources:
 *Reach trust: 1500*
 
 > Regular Work Report for Operators Under the Endministrator \
-> REPORTED BY: Laevatain 
+> REPORTED BY: Laevatain
 >
 > I escorted the messenger to this volcanic basin. Molten lava flowed through the ground beneath our feet, heating the rain and creek, causing the earth to froth and bubble endlessly. The monitoring station stood right atop this "cauldron of living soup". \
 > This place is extremely poor in Originium. Resident scientists rely on geothermal heat to cook food. A ration tin can be cooked through simply by burying it in the dirt for an hour. They even have "pocket stews": a liquid stock and other ingredients sealed in a food-grade bag — after quick cooking, you can just tear it open with your teeth. I got a face full of hot stew once, and it felt like I was on fire. \
 > When I had my first meal, the scientist taught me to sing their "ritual" chant: "May your soup never spill, and may your flame never die." \
 > I sang the chant with him. It was the first time I received a stranger's blessing on Talos-II. \
-> — Sent from Monitoring Station 34 
+> — Sent from Monitoring Station 34
 >
 > As the Operator closest to the incident and the most capable emergency responder, I was ordered to reach the UWST base not marked on the map with the greatest speed I could muster. \
 > The issue was not complicated. Just an unexpected blast furnace malfunction, shutdown, and loss of power. I spent a bit of my powers and helped them re-ignite the core. Temperature returned to operational levels and the system was restored. The crisis was temporarily averted. \
 > Their "names" left quite an impression on me. The place was a secret base in the frigid lands of █████, usually referred to by its unique beacon code. Everyone there was forbidden from using their real names or any self-chosen codenames; only the "assigned" name was allowed. \
 > My temporary name here was "Olga Randall". I was told there were three others before me with the same name, and it's likely that the next replacement actuary sent here will also take on this name. \
 > It was a strange experience. I was just a temporary user of the name "Olga Randall". It felt similar to the memory fragments swimming in my mind. Neither the name nor the fragments were truly mine, but at that very moment, they were all part of me. \
-> — Sent from UWST Beacon DAU.14 
+> — Sent from UWST Beacon DAU.14
 >
 > After eliminating the Aggelos camping in the freight station, I reopened the gate that had kept the tunnel sealed for quite a while. \
 > They maintained a low gravity environment within the tunnels. Refugees, trapped here for months, floated their way to the exit, trembling and struggling as they left the place. They must relearn how to walk and run under the ponderous influence of gravity. \
 > But there was a little girl who floated within the tunnels and danced for a bit before leaving the place. She told me it was how she kept herself calm and sane when they were trapped in this place. \
 > I memorized her dance, a comforting yet powerful routine of rhythms. If you want, I can show it to you and let you have a go once I head back. The moves aren't hard. It's all about the breathing and the rhythms. \
-> — Sent from freight nexus MC-20 
+> — Sent from freight nexus MC-20
 >
 > I've made plenty of new memories during this time. I still remember that you're chasing after your own memories as well. I found a few places related to the old "you". Seek me out if you're interested. \
 > — Emergency message, sent from Contact Point 084A

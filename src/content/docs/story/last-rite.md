@@ -3,15 +3,15 @@ title: "Last Rite's file"
 description: "Last Rite's 6 operator files, 82 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "別禮的檔案"
   - "别礼的档案"
   - "ラストライトのプロファイル"
   - "라스트 라이트의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,23 +24,23 @@ sources:
 > DOB: November 12 \
 > RACE: Sarkaz \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive (infected), based on medical examination reports. 
+> Oripathy positive (infected), based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
 > COMBAT SKILL: Standard \
 > TACTICAL ACUMEN: Normal \
-> ORIGINIUM ARTS ASSIMILATION: ■■ 
+> ORIGINIUM ARTS ASSIMILATION: ■■
 >
 > DOCUMENT: Records from a Logistics Operator \
-> Miss Last Rite accidentally damaged several training machines during testing. From the perspective of the Logistics Division, the scope of damage she inflicted is still within reasonable limits. To put it simply, there are other operators who inflict greater losses during routine inspection. Hence, we wonder if you can help inform Miss Last Rite that there is no need for her to keep delivering handwritten letters of apology to us, or actively avoiding members of our division for that matter. 
+> Miss Last Rite accidentally damaged several training machines during testing. From the perspective of the Logistics Division, the scope of damage she inflicted is still within reasonable limits. To put it simply, there are other operators who inflict greater losses during routine inspection. Hence, we wonder if you can help inform Miss Last Rite that there is no need for her to keep delivering handwritten letters of apology to us, or actively avoiding members of our division for that matter.
 >
 > DOCUMENT: A certain log that requires sufficient authority level \
 > Adelheid's Originium Arts should only get an \[Excellent\] rating. However, when this Nachzehrer attempts, bashfully, the manipulation of death, everyone at the scene witnessed a shadowy figure behind the curtain. It felt cold, ancient, grand, and ... serene. It was a discomforting experience though Instructor Maze tried to soothe my concerns... What is Seš'qa trying to hide?
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Last Rite (ID name: Adelheid) is a special brand ambassador for Seš'qa. She is now working under the Specialist Tech Division following recommendations from "Bridge Builder" Fleming, senior business consultant of Witching Hour. 
+> Operator Last Rite (ID name: Adelheid) is a special brand ambassador for Seš'qa. She is now working under the Specialist Tech Division following recommendations from "Bridge Builder" Fleming, senior business consultant of Witching Hour.
 >
 > If this is your first meeting with Last Rite, consider a relaxed and friendly approach. Treat her temporary silence or avoidance with understanding and acceptance. Last Rite is not skilled at dealing with strangers, but attending to the meeting with a few snacks or candies at hand will actively build her trust in you. \
 > And please, AVOID getting too close to her when she panics as this is extremely hazardous. If she sees you getting wounded due to the resulting accident, her panic attack will only escalate. \
@@ -48,15 +48,15 @@ sources:
 
 ### FILE 1
 
-> "The internship mission was a success. She's far more committed than we thought. The girl literally commands to the letter. Also, can we ask the Business Office to convey this to Seš'qa: Reading ad lines to beasts and Aggeloi doesn't achieve anything." 
+> "The internship mission was a success. She's far more committed than we thought. The girl literally commands to the letter. Also, can we ask the Business Office to convey this to Seš'qa: Reading ad lines to beasts and Aggeloi doesn't achieve anything."
 >
-> "We are really happy that Operator Last Rite helped clean out the mountain of chores that slowly built itself up over time. But can someone tell her that this is a buffet-style canteen. No one's going to be charged extra for big appetites." 
+> "We are really happy that Operator Last Rite helped clean out the mountain of chores that slowly built itself up over time. But can someone tell her that this is a buffet-style canteen. No one's going to be charged extra for big appetites."
 >
-> "Specialized Emergency Ice Melter Sprays are now available. We got plenty in store, so grab what you need. Now, we know that Last Rite gives off freeze gases when she panics. I guess it'd be nice if you people can stop triggering her panic attacks." 
+> "Specialized Emergency Ice Melter Sprays are now available. We got plenty in store, so grab what you need. Now, we know that Last Rite gives off freeze gases when she panics. I guess it'd be nice if you people can stop triggering her panic attacks."
 >
-> "Last Rite is getting on pretty well with the other patients of the rehab center, and she believes that volunteer work can help her with stress relief. Chew on this, people. Why is she feeling stressed, hmm? In any case, do not tell any of our patients that Last Rite is an undertaker. It is unnecessary and we will have a lot of explaining to do if word of this gets out." 
+> "Last Rite is getting on pretty well with the other patients of the rehab center, and she believes that volunteer work can help her with stress relief. Chew on this, people. Why is she feeling stressed, hmm? In any case, do not tell any of our patients that Last Rite is an undertaker. It is unnecessary and we will have a lot of explaining to do if word of this gets out."
 >
-> ...... 
+> ......
 >
 > HR Division Operator Bulletin. The girl was so stressed and embarrassed she inched towards the dustbin to conceal herself. "Relax, girl. Everyone says you're really friendly and easy to get along with."
 
@@ -64,7 +64,7 @@ sources:
 
 *Reach trust: 300*
 
-> In the beginning, children at the Den of the Brave always poked fun at Adelheid. No one really knew the girl who lived so far away. She was shy, introverted, dressed in boring clothing, slow to react, and never caught the ball during conversations. "Biggie" Tom started by badmouthing her at every turn. He wanted her out of the children's secret base. But Tom eventually relented because of two reasons: The grown-ups respected the Caprinae couple who adopted Adelheid, and even though she was teary eyed and sniveling, she never forgot about stuffing herself with apple peelings and turnip leaves. 
+> In the beginning, children at the Den of the Brave always poked fun at Adelheid. No one really knew the girl who lived so far away. She was shy, introverted, dressed in boring clothing, slow to react, and never caught the ball during conversations. "Biggie" Tom started by badmouthing her at every turn. He wanted her out of the children's secret base. But Tom eventually relented because of two reasons: The grown-ups respected the Caprinae couple who adopted Adelheid, and even though she was teary eyed and sniveling, she never forgot about stuffing herself with apple peelings and turnip leaves.
 >
 > Everything changed in that atrocious summer. The rains poured in June, the entire place was flooded, and the bandits were finally evicted after a grueling battle. The ordeal left scars upon five families who lost their loved ones. The unsuspecting children followed the procession to the suburbs, and they saw her atop the hills. Adelheid, except it was not the little crybaby they knew. They saw the girl and her family cleaning out the resting places, cleaning the headstones, and offering elegies to the deceased. It was not until the coffin was laid to rest when the children finally realized that Tom would no longer return to Den of the Brave. \
 > Instead of fear, it was panic and denial that spread. The children could not accept the machinations of fate, and failed to figure out a way to make up for the missing position. It was then when Adelheid placed a simple wooden statuette before Tom's grave. It was very roughly carved, crooked, imbalanced, and unpolished. \
@@ -74,7 +74,7 @@ sources:
 > In the end, they bore it no longer and burst out laughing. \
 > They took out their Knight Cards and discussed how to make the statuette more knight-like. Although Adelheid failed to follow their conversation and the task of carving the figurine fell to a more dexterous companion, the children would always hand the new and much improved statuette into Adelheid's hands, for she was tasked with leading their own procession into the cemetery and perform the annual ceremony. \
 > "Tom is right here," the girl promised every year. \
-> No one knew how Adelheid was so certain about this, or how she learned of Tom's wishes. Nobody seemed to care about how she performed her work. 
+> No one knew how Adelheid was so certain about this, or how she learned of Tom's wishes. Nobody seemed to care about how she performed her work.
 >
 > In the end, Adelheid did not break her shell. She remained rather inept at expressing herself. Every time her tummy rumbled, she became so embarrassed she would start inching to a nearby dustbin. But whenever new kids arrive in town and start talking about the strange girl humming songs in the bushes, someone would tap them on the shoulder and give them a quite a story.
 
