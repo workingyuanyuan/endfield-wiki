@@ -3,8 +3,8 @@ title: "客棧經營"
 description: "客棧經營是武陵祀的畫中緣緣莊客棧的餐館經營玩法，食材來自牧場與農田。"
 appliesTo: "《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7"
 caveat: "客棧評級 3 與 4 除了客棧經營經驗，還分別要客棧總評星數累計 10 與 25；評星來自主題經營。"
-lastVerified: 2026-12-10
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Innkeeping"
   - "客栈经营"
@@ -12,15 +12,15 @@ aliases:
   - "객잔 운영"
 sources:
   - title: "遊戲內客棧經營、牧場與種植的教學，WikiTutorialPageTable（遊戲資料 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "遊戲內客棧經營與牧場的規則說明，InstructionBook（遊戲資料 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/InstructionBook.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/InstructionBook.json
   - title: "自動農植機每格的存放上限，FactorySoilConst（遊戲資料 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactorySoilConst.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactorySoilConst.json
   - title: "自動農植機的功能說明，SoilMgrFeatureTable（遊戲資料 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/SoilMgrFeatureTable.json
-  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/SoilMgrFeatureTable.json
+  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki 的 Innkeeping 頁"
     url: https://endfield.wiki.gg/wiki/Innkeeping
   - title: "Endfield Talos Wiki 的 Innkeeping/Theme 頁"
@@ -229,6 +229,7 @@ sources:
 | [艾維文娜](/zh-tw/operators/avywenna/) | 生活: 菜餚製作速度 +10%、時尚: 甜品製作速度 +10%、電磁: 「甜」特性菜品的製作速度與珍饈機率 +5% |
 | [陳千語](/zh-tw/operators/chen-qianyu/) | 公益: 主食製作速度 +10%、文化: 湯羹製作速度 +10%、物理: 「鹹」特性菜品的製作速度與珍饈機率 +5% |
 | [大潘](/zh-tw/operators/da-pan/) | 公益: 主食製作速度 +10%、生活: 菜餚製作速度 +10%、物理: 「鹹」特性菜品的製作速度與珍饈機率 +5% |
+| [米米諾](/zh-tw/operators/mimino/) | 運動: 主食製作速度 +10%、科技: 甜品製作速度 +10%、物理: 「鹹」特性菜品的製作速度與珍饈機率 +5% |
 | [佩麗卡](/zh-tw/operators/perlica/) | 生活: 菜餚製作速度 +10%、創意: 珍饈機率 +5%、電磁: 「甜」特性菜品的製作速度與珍饈機率 +5% |
 | [噗切娜](/zh-tw/operators/purrchena/) | 公益: 主食製作速度 +10%、藝術: 菜餚製作速度 +10%、物理: 「鹹」特性菜品的製作速度與珍饈機率 +5% |
 | [晝雪](/zh-tw/operators/snowshine/) | 運動: 主食製作速度 +10%、公益: 主食製作速度 +10%、寒冷: 「鮮」特性菜品的製作速度與珍饈機率 +5% |

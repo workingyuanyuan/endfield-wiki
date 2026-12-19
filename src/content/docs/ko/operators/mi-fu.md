@@ -25,8 +25,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0758
   - title: "warfarin.wiki, 미브(게임 데이터 1.7)"
     url: https://warfarin.wiki/en/operators/mifu
-  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Mi Fu"
     url: https://endfield.wiki.gg/wiki/Mi_Fu
 ---
@@ -86,7 +86,7 @@ sources:
 | 구분 | 이름 | 소모·쿨타임 |
 | --- | --- | --- |
 | 일반 공격 | 검권 합일 | — |
-| 배틀 스킬 | 청파 삼형 | 스킬 게이지 소모 100 |
+| 배틀 스킬 | 청파 삼형 | 첫 시전 시 스킬 게이지 소모 100 |
 | 연계 스킬 | 후회 없는 주먹 | 쿨타임 20초(레벨 12에서 19초) |
 | 궁극기 | 절심 | 필요한 궁극기 에너지 80 |
 

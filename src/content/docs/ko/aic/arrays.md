@@ -32,17 +32,17 @@ sources:
   - title: "warfarin.wiki, 게임 내 튜토리얼 「고효율 휘동 생산 라인」(게임 데이터 1.7)"
     url: https://warfarin.wiki/en/tutorials/wiki_tut_fac_copper_bright_cube
   - title: "배열 표 FactoryFormationTable, FactoryFormationLevelTable, FactoryFormationTransTable(게임 데이터 1.7): 배열 종류, 단계와 부여 확률"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFormationTransTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFormationTransTable.json
   - title: "명회로 표 FactoryFormationStakeTable(게임 데이터 1.7): 기체 식양과 배열 범위"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFormationStakeTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFormationStakeTable.json
   - title: "설비 표 FactoryBuildingTable(게임 데이터 1.7): 소비 전력, 포트와 점유 면적"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryBuildingTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryBuildingTable.json
   - title: "제작법 표 FactoryMachineCraftTable(게임 데이터 1.7): 균형로와 재건 물자"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryMachineCraftTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryMachineCraftTable.json
   - title: "공업 계획 표 FacSTTNodeTable(게임 데이터 1.7): 배열 관련 기술"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FacSTTNodeTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FacSTTNodeTable.json
   - title: "재건 표 WonderStageTable(게임 데이터 1.7): 단계와 물자"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WonderStageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WonderStageTable.json
 ---
 
 ## 설비

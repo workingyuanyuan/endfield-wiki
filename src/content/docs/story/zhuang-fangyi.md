@@ -3,15 +3,15 @@ title: "Zhuang Fangyi's file"
 description: "Zhuang Fangyi's 6 operator files, 81 voice lines and 14 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "莊方宜的檔案"
   - "庄方宜的档案"
   - "ゾアン・ファンイのプロファイル"
   - "장방이의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: August 7\
 > RACE: Kylin\
 > \[ORIPATHY INFECTION STATUS\]\
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\]\
 > PHYSIOLOGICAL STRENGTH: Standard\
@@ -60,13 +60,13 @@ sources:
 > Her speech would change. It becomes quick and relentless, like a sudden downpour of which few can keep pace. Her stride would quicken. Every step a violent gust, sending reports flapping and fluttering off the tabletops. And finally, her problem-solving would transform. Like a blitz, she strikes directly at the source of the issue to completely shatter it, a guiding flash of light in the face of doom and gloom. \
 > Soon enough, the problem is no more. The storm subsides. \
 > You might think you know Tianshi Zhuang after several tumultuous rounds of collaboration. But as you catch your breath, you would realize that you only saw her scholarly side of Her Viceroyalty more clearly. And then it hits you: she never talks about herself. Not to you, not to anyone. \
-> You had stepped into the eye of the storm — and found nothing but stillness. 
+> You had stepped into the eye of the storm — and found nothing but stillness.
 >
 > DOCUMENT: Hongshan Evening News Vol. 8 \
 > Obituary \
 > Surgeon Zhuang Hanqing, a distinguished scholar at Hongshan Academy of Sciences, passed away due to illness last Sunday at 6:23 AM at Hongshan First Hospital, aged 42. \
 > A family memorial and farewell service will be held this Thursday in the main hall of Hongshan Funeral Home. \
-> Contacts: Her brother Zhuang Changqing; sister Zhuang Daiqing 
+> Contacts: Her brother Zhuang Changqing; sister Zhuang Daiqing
 >
 > Communication Log \
 > Zhuang Changqing: Has anyone seen Fangyi? I've been busy all day. Just realized she's not in the mourning hall. \
@@ -108,14 +108,14 @@ sources:
 > "I'm the youngest amongst you. Even fellow students who just enrolled are two years ahead of me. So I'd like to begin by thanking everyone for your care and support throughout these years. \
 > "Thank you for helping me reach the top shelves when I couldn't. Thank you for always saving me a front-row seat for the lectures. Thank you for holding back your frustration even when experiments stalled... \
 > "Most of all, although everyone spoiled me with loving exceptions usually reserved to a younger sibling, none of my ideas or suggestions were ever brushed off as childish. I skipped many years in school and lost the chance to befriend peers of my age. But in return, I gained invaluable friendships with those older than me. I missed out on one kind of companionship, but received guidance, mentorship, and trust from another. \
-> "Now, my next step is to continue my studies at the Hongshan Academy of Sciences. The colleagues I meet there are likely to be even more experienced... I also hope to learn from them and build new friendships..." 
+> "Now, my next step is to continue my studies at the Hongshan Academy of Sciences. The colleagues I meet there are likely to be even more experienced... I also hope to learn from them and build new friendships..."
 >
 > \[Eulogy\] \
 > "I am keenly aware that many among you are far more suited than I to stand here today and deliver this eulogy for those we have lost. In the presence of parents, sons and daughters, lifelong companions, and loved ones ... I am but a mere youth. \
 > "I was the youngest member at the Science Station. The reason I could convey our longing on behalf of everyone is a result of your patience, guidance, and care... \
 > "I have made a journey blessed with support from all sides. I often asked my experienced peers how I might repay the trust and sincerity they showed me. They would always smile and tell me that doing my work and honoring the expectations placed upon me were the best means of repayment. \
 > "Though they are no longer with us, the trust they invested in me has not waned, nor has their faith in the Xiranite project. I understand that this is the moment to repay them in full... \
-> "And faithfully I shall bear those hopes and expectations upon my shoulders." 
+> "And faithfully I shall bear those hopes and expectations upon my shoulders."
 >
 > Orientation Speech \
 > "Greetings, everyone. It is a great honor to welcome you to Wuling, where you have chosen to commit your most beautiful years to the laboratories, to this place, and to the forefront of our fight against the Blight and the Rift. \
@@ -123,7 +123,7 @@ sources:
 > "I once thought their greatest gift to me was the scientific achievements they had spent their lives creating. Now I realize the gift includes you who arrived at Wuling — who answered their call to follow their footsteps. \
 > "I once believed that the best way to honor their memories was to stay on that path and reach, without hesitation, the ideal future they dreamed of. Now I understand that I must also lead those who follow, to guide them onto that path and help them envision the future... \
 > "Thank you. \
-> "Thank you for choosing to walk this path with me." 
+> "Thank you for choosing to walk this path with me."
 >
 > Recording: New Operator Welcome Party \
 > "Am I tipsy already? Maybe a bit... But this isn't right. I only had a little.. \

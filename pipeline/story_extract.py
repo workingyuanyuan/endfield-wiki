@@ -23,7 +23,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COMMIT = '887923b9e56e132f2570a25e8c2cf5e971508736'
+COMMIT = '54b0ea00fc2f4b005b2017b95047385deb9a9755'
 ED = os.path.join(ROOT, 'cache', 'third', 'ed', COMMIT)
 OUT = os.path.join(ROOT, 'records', 'story')
 LANGS = {'en': 'EN', 'zh-TW': 'TC', 'zh-CN': 'CN', 'ja': 'JP', 'ko': 'KR'}

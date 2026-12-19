@@ -3,15 +3,15 @@ title: "Estella's file"
 description: "Estella's 6 operator files, 80 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "埃特拉的檔案"
   - "埃特拉的档案"
   - "エステーラのプロファイル"
   - "에스텔라의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,19 +24,19 @@ sources:
 > DOB: April 9 \
 > RACE: Feline \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Normal \
 > COMBAT SKILL: Standard \
 > TACTICAL ACUMEN: Excellent \
-> ORIGINIUM ARTS ASSIMILATION: Standard 
+> ORIGINIUM ARTS ASSIMILATION: Standard
 >
 > Given the results from Miss Estella's latest physical examinations, we recommend raising the intensity of her endurance training to improve her muscular stamina. Should the results of the next PE fall below average, a probationary training regimen shall be administered and monitored by the Capitan of Operations Team Z7.
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Estella (ID name: Estella Kerr) has official operational records with the TGCC and the UWST. She has demonstrated remarkable talents in scouting and intel gathering operations. Following Operator Akekuri's applications, Estella is now a member of Operations Team Z7. 
+> Operator Estella (ID name: Estella Kerr) has official operational records with the TGCC and the UWST. She has demonstrated remarkable talents in scouting and intel gathering operations. Following Operator Akekuri's applications, Estella is now a member of Operations Team Z7.
 >
 > Estella's work experiences are rather extensive. I wanted to learn more about her past but she remained exceptionally quiet during the signing process and exhibited zero intents of communication apart from answering the questions I asked. And even amongst these limited things we talked about, I find most of her answers rather difficult to interpret... Fortunately, no issues of principle have been identified. However, given the positive reputation of her superior officer Miss Akekuri and the latter's guarantee, we shall overlook potential risks of personnel management that may result from Estella's lack of communication abilities. We hereby approve Estella's employment. \
 > — Martin Marvin Malen, Assistant, HR Division, Endfield Industries
@@ -72,7 +72,7 @@ sources:
 > "Well, DEATH☆DREAMS has a simple structure. The drums were played on 4/4. I knew the rhythm and tempo of every song on the album. But the beats were off that day. Bass was off. There's a sound that's constantly changing lurking under the drums." \
 > "I'm afraid I'm losing you there. What happened next?" \
 > "I thought it was some wildlands remix so I focused really hard on the beat and jotted it down. And it happened to be a series of breaker codes. I've learned them before. We later rallied and cleared out the outpost and discovered they were using oscillators to send out their codes. DEATH☆DREAMS was just the camouflage. What a waste of good music." \
-> "Well... regardless, you successfully provided us with key intel. Thank you. This will be the end of our inquiry." 
+> "Well... regardless, you successfully provided us with key intel. Thank you. This will be the end of our inquiry."
 >
 > Application rejected. The aforementioned operational log offers no values of reference to standard operations teams. \
 > — Akekuri, Captain, Operations Team Z7
@@ -82,32 +82,32 @@ sources:
 *Reach trust: 300*
 
 > DOCUMENT: Log of Captain Akekuri's interview regarding Operator Estella's background check \
-> Given the extraordinary circumstances of the operator in question, Captain Akekuri met me beforehand to discuss the operator's background and showed me a number of relevant physical and documentary information. 
+> Given the extraordinary circumstances of the operator in question, Captain Akekuri met me beforehand to discuss the operator's background and showed me a number of relevant physical and documentary information.
 >
 > EXHIBIT: A photograph \
 > An old photograph shows a little Feline girl with silvery-white hair, happily sitting on a wooden rocking chair. A young man and woman sit beside her, their hands resting on her shoulders. Together, they look like a happy family. \
 > Information from Akekuri revealed that this was a photograph taken 10 years ago in the study of Estella's family home. The place is now a ruin. The Aggeloi and the Blight forced them to move. The family brought their entire savings and traveled to La Fantoma with the aim of settling down in that city. \
-> However, the family did not achieve their goals. Captain Akekuri next displayed a newspaper cutting that recorded how Estella's family was swindled by an investment scheme and lost almost the entirety of their savings. 
+> However, the family did not achieve their goals. Captain Akekuri next displayed a newspaper cutting that recorded how Estella's family was swindled by an investment scheme and lost almost the entirety of their savings.
 >
 > EXHIBIT: Old newspaper cutting \
 > MacDoff Financial Scheme Breakthrough: Criminals Splurge and Decimate the Victims' Savings \
 > Reported on the 9th of this month (Correspondent: Meralda). Bernard MacDoff, the chief suspect behind the super-massive financial scheme that shook Talos-II with the sheer scale of fortunes involved, was finally apprehended just yesterday after years of hiding. \
 > In-depth investigations by our judicial system discovered that the criminal organization had devised a massive fraud scheme, luring unsuspecting investors with promises of generous returns. Principals from new investors were disguised as “payments” to older investors, creating the illusion that the scheme was generating massive profits. Many unsuspecting companies and individual investors were enticed to increase their investments in the MacDoff scheme. Such illegal financial operation of paying older investors with money from the new is a complete abomination of genuine investments that aim to generate true value. \
 > Persistent efforts by our law enforcement agencies paid off when MacDoff was finally brought to justice. He will be facing the full severity of the law. Unfortunately, the MacDoff gang has either splurged or transferred their illegal gains during their escape and hiding. After the case was filed, the amount of assets recovered and returned to the victims was a paltry sum compared to their losses. This means that despite arresting the chief suspect, the massive losses incurred by many companies and individual investors can no longer be salvaged. \
-> This case is a stern warning to the general public: Money doesn't fall from the skies. Investors are advised to remain vigilant and alert. Be wary of intricately designed investment traps created by various criminal organizations. 
+> This case is a stern warning to the general public: Money doesn't fall from the skies. Investors are advised to remain vigilant and alert. Be wary of intricately designed investment traps created by various criminal organizations.
 >
-> When the MacDoff case was closed, Estella's family had already joined the UWST and worked at Shaft 39 in the Northern Mineral Field. However, luck did not smile on this family. Captain Akekuri showed us another newspaper cutting. 
+> When the MacDoff case was closed, Estella's family had already joined the UWST and worked at Shaft 39 in the Northern Mineral Field. However, luck did not smile on this family. Captain Akekuri showed us another newspaper cutting.
 >
 > EXHIBIT: Old newspaper cutting \
 > Accident in the Northern Mineral Field Worsened by Landbreaker Raid \
 > Reported on the 19th of this month (Correspondent: Riise). A massive mining accident has occurred at Shaft 39 with many miners trapped in the pits. Surface facilities were also subject to a sudden Landbreaker raid at almost the same time. Many crew mates and their family members have gone missing. \
 > According to Chief Mineral Field Monitor Lyube, Shaft 39 was about to conclude their operations in the evening of the 18th when the shaft entrance collapsed after a loud explosion. Only a few miners closer to the surface managed to escape to safety. Search and rescue (SAR) operations are ongoing, and all SAR work is expected to complete by the morning of the 20th. The number of casualties is still unknown. \
 > Our correspondent also successfully interviewed Mineral Field Surface Facility Office Monitor Povkova. According to her, in the evening of the 18th, a large Landbreaker band appeared about 5 minutes after the massive explosion in the shaft. The raiders then began to vandalize and raid various surface facilities and buildings. Armed personnel of the UWST were defeated by the Landbreakers within minutes. Surface facility office staff and family members in the residences then started to run for their lives. Exact casualty figures are still being determined. Many escapees are still missing and cannot be contacted. Ongoing investigations have yet to identify a direct link between the mining accident and the Landbreaker raid. \
-> The UWST Commandery is extremely concerned with this incident and has deployed multiple teams to conduct SAR operations in the northern mineral field. We will continue to bring you the latest updates from the site. 
+> The UWST Commandery is extremely concerned with this incident and has deployed multiple teams to conduct SAR operations in the northern mineral field. We will continue to bring you the latest updates from the site.
 >
 > According to Captain Akekuri, Mr. Kerr (Estella's father) was rescued, very much alive, from the shaft. However, Estella was separated from her mother during the Landbreaker attack. UWST SAR teams quickly rescued Mrs. Kerr, but Estella herself was captured by Landbreakers. They brought her with them to the wildlands and subjected her to involuntary labor. However, her talents were unexpectedly revealed during this cruel experience. \
 > Operations Team Z7 infiltrated a Landbreaker camp and Captain Akekuri encountered Estella during that time. The dirt-covered girl verbally conveyed the geographical layout and defense deployment and even drew a map of the entire place on the sand. Estella's intel allowed Op Z7 to capture the camp and rescue all civilians with minimal losses. \
-> Akekuri was impressed with Estella's intel gathering abilities and invited her to join Endfield. Having spent many years in the wildlands, Estella also strongly desired to have a safe residence and joined our organization without hesitation. Captain Akekuri also added that this episode of extreme hardship in Estella's life has made the operator extremely adverse to any work involving heavy labor. 
+> Akekuri was impressed with Estella's intel gathering abilities and invited her to join Endfield. Having spent many years in the wildlands, Estella also strongly desired to have a safe residence and joined our organization without hesitation. Captain Akekuri also added that this episode of extreme hardship in Estella's life has made the operator extremely adverse to any work involving heavy labor.
 >
 > All logs above have been transferred to the Human Resources Division for reference.
 
@@ -122,16 +122,16 @@ sources:
 > OPERATIONAL CODENAME: Estella \
 > ROUTE OF ADMISSION: Combat UAV ambulance \
 > ADMISSION TIME: 2307 \
-> ADMISSION LOCATION: Endfield wildlands medical station, Valley III 
+> ADMISSION LOCATION: Endfield wildlands medical station, Valley III
 >
 > CHIEF COMPLAINT \
-> Hit by an explosion. Multiple open and bleeding wounds. Shock after 45 minutes of intense pain. 
+> Hit by an explosion. Multiple open and bleeding wounds. Shock after 45 minutes of intense pain.
 >
 > PRESENT ILLNESS \
-> Patient was conducting recon operations 5 klicks away from the site of the explosion but exercised personal initiative in changing the operational plan 45 minutes ago. Patient charged into a cross-firing zone to cover the retreat of trapped teammates but was exposed to enemy's suppressive fire. Patient described that she has been knocked off her feet by a blast and temporarily lost consciousness. She then crawled for about 20 meters before other teammates of Op Z7 discovered her and quickly sent her on medevac. 
+> Patient was conducting recon operations 5 klicks away from the site of the explosion but exercised personal initiative in changing the operational plan 45 minutes ago. Patient charged into a cross-firing zone to cover the retreat of trapped teammates but was exposed to enemy's suppressive fire. Patient described that she has been knocked off her feet by a blast and temporarily lost consciousness. She then crawled for about 20 meters before other teammates of Op Z7 discovered her and quickly sent her on medevac.
 >
 > MEDICAL HISTORY \
-> Healthy. Denies chronic illnesses, past surgeries, and past blood transfusions. Oripathy negative. 
+> Healthy. Denies chronic illnesses, past surgeries, and past blood transfusions. Oripathy negative.
 >
 > PHYSIOLOGICAL EXAMINATION (AT ADMISSION) \
 > Clouded consciousness, pallor, grimacing in pain \
@@ -141,14 +141,14 @@ sources:
 > CHEST: Penetrating wound of right rib cage, diameter about 1.2 cm. Percussion reveals tympany. Diminished breath sounds. Muffled heart sounds, no arrhythmia. \
 > ABDOMEN: Distension and tenderness of lower right abdomen. \
 > LIMBS: Open mid-shaft fracture of left femur, open wound measuring 6 cm long, end of bone visible; Penetrating wound of posterolateral aspect of right calf, pressure dressing already applied to site of bleeding; Weakened arterial pulse in lower extremities \
-> SKIN & MUCOSA: Multiple abrasions and contusions 
+> SKIN & MUCOSA: Multiple abrasions and contusions
 >
 > PRELIMINARY DIAGNOSIS \
 > RIGHT SIDE: Open pneumothorax \
 > Hemorrhagic shock (Lv.Ⅲ) \
 > Open fracture (type Ⅲ) of left femur \
 > Multiple penetrating wounds of soft tissue \
-> Light blunt trauma of cranium 
+> Light blunt trauma of cranium
 >
 > LIST OF EMERGENCY RESPONSES \
 > Open pneumothorax treatment \
@@ -157,12 +157,12 @@ sources:
 > Pain management treatment \
 > Anti-Oripathy measures \
 > Dressing of wounds on left thigh and right calf \
-> Tetanus vaccination 
+> Tetanus vaccination
 >
 > PROGNOSTIC ASSESSMENT \
 > Patient has been transferred to the Endfield Medical Division after emergency treatment \
 > According to combat trauma assessments, patient has 85% survival rate for the next 24 hours \
-> If hemodynamics remain stable and no subsequent infections occur, physical training and rehab can proceed after 6-8 weeks 
+> If hemodynamics remain stable and no subsequent infections occur, physical training and rehab can proceed after 6-8 weeks
 >
 > VISITATION RECORDS \
 > VISITORS: Akekuri, Fluorite, Catcher, Antal

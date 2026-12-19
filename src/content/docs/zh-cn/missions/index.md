@@ -10,8 +10,8 @@ aliases:
   - "メイン任務"
   - "메인 임무"
 sources:
-  - title: "rmxlinux/EndfieldData 游戏资料表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData 游戏资料表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "终末地 BWIKI 主线任务（2026-11-25 读取）"
     url: https://wiki.biligame.com/zmd/主线任务
 ---

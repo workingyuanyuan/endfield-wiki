@@ -83,7 +83,7 @@ def names(lang):
                (L('warfarin.wiki, Operators (game data 1.7)', 'warfarin.wiki 幹員列表（遊戲資料 1.7）', 'warfarin.wiki、オペレーター一覧（ゲームデータ 1.7）', 'warfarin.wiki, 오퍼레이터 목록(게임 데이터 1.7)'), 'https://warfarin.wiki/en/operators')]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; names from game data 1.7 in three languages', '《明日方舟：終末地》國際版，1.7 版；名稱出自三種語言的遊戲資料 1.7',
                                       f"{GAME[JA]}グローバル版、バージョン1.7。名称は各言語のゲームデータ 1.7 による", f"{GAME[KO]} 글로벌 서비스, 1.7 버전. 이름은 각 언어의 게임 데이터 1.7 기준"),
-                caveat, TODAY, sources)
+                caveat, '2026-12-16', sources, verified='2026-12-19')
     head = L('| English | 繁體中文 | 簡體中文 |', '| English | 繁體中文 | 簡體中文 |', '| 日本語 | 英語 | 繁体字中国語 | 簡体字中国語 |', '| 한국어 | 영어 | 중국어 번체 | 중국어 간체 |')
     rule = '| --- | --- | --- |' if lang in (EN, ZH) else '| --- | --- | --- | --- |'
 
@@ -132,7 +132,7 @@ def weapons(lang):
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; list from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；列表出自遊戲資料 1.7',
                                       f"{GAME[JA]}グローバル版、バージョン1.7。一覧はゲームデータ 1.7 による", f"{GAME[KO]} 글로벌 서비스, 1.7 버전. 목록은 게임 데이터 1.7 기준"),
-                caveat, '2026-11-04', sources, verified='2026-12-12')
+                caveat, '2026-12-16', sources, verified='2026-12-19')
     types = []
     for w in WEAPONS:
         if w['type'][EN] not in [t[EN] for t in types]:
@@ -427,7 +427,7 @@ def dijiang(lang):
                (L('Endfield Talos Wiki, OMV Dijiang', 'Endfield Talos Wiki 的 OMV Dijiang 頁', 'Endfield Talos Wiki、OMV Dijiang', 'Endfield Talos Wiki, OMV Dijiang'), DIJIANG_WIKI)]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; tutorials, cabin levels, plans and base skills from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；教學、艙室等級、方案與後勤技能出自遊戲資料 1.7',
                                       f"{GAME[JA]}グローバル版、バージョン1.7。チュートリアル、{cab_j}のレベル、計画、{bs_j}はゲームデータ 1.7 による", f"{GAME[KO]} 글로벌 서비스, 1.7 버전. 튜토리얼, {cab_k} 레벨, 계획, {bs_k}은 게임 데이터 1.7 기준"),
-                caveat, TODAY, sources)
+                caveat, '2026-12-16', sources, verified='2026-12-19')
     ops = bp.BASE['operators']
     n_ops = len(ops)
     em_j, em_k = J('Endministrator'), K('Endministrator')
@@ -775,7 +775,7 @@ def sanity(lang):
                 'https://gamewith.net/akendfield/72705')]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
                                       f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-09')
+                caveat, '2026-12-16', sources, verified='2026-12-19')
 
     def bundle(b, counts=True):
         return sep.join(f'{I(i)} ×{n:,}' if counts and n else I(i) for i, n in b['fixed'] if i != 'item_adventureexp')
@@ -971,7 +971,7 @@ def materials(lang):
                 'https://endfield.wiki.gg/wiki/Operator')]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
                                       f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-09')
+                caveat, '2026-12-16', sources, verified='2026-12-19')
 
     def ops_n(n):
         return L(f'{n} operator' + ('s' if n > 1 else ''), f'{n} 名幹員', f'{n}人', f'{n}명')
@@ -1313,7 +1313,7 @@ def trust(lang):
                 'https://endfield.wiki.gg/wiki/Item/Operator_Gifts')]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
                                       f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-09')
+                caveat, '2026-12-16', sources, verified='2026-12-19')
 
     # Trust levels and what trust unlocks
     prog = link(lang, L('Operator progression', '幹員養成', 'オペレーター育成', '오퍼레이터 육성'), 'systems/operator-progression')
@@ -1655,7 +1655,7 @@ def innkeeping(lang):
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])] + [(wl_(k), wg[k]) for k in ('Innkeeping', 'Innkeeping/Theme', 'Innkeeping/Recipe', 'Ranching')] + [(nga_t, NGA_FARMER)]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
                                       f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-10')
+                caveat, '2026-12-16', sources, verified='2026-12-19')
 
     # Rules
     m1, m2 = T('A Painting Open for Business'), T('Paint with Fresh Ink')

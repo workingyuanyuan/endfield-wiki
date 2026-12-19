@@ -52,9 +52,9 @@ sources:
   - title: Sanctuary of Ink Version Update Notes
     url: https://endfield.gryphline.com/en-us/news/9560
   - title: "Fuel table FactoryFuelItemTable (game data 1.7): HC Wuling Battery"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFuelItemTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFuelItemTable.json
   - title: "Recipe table FactoryMachineCraftTable (game data 1.7): HC Wuling Battery"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryMachineCraftTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryMachineCraftTable.json
 ---
 
 ## Why a factory runs out of power

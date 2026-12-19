@@ -3,15 +3,15 @@ title: "Si's file"
 description: "Si's 6 operator files, 82 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "祀的檔案"
   - "祀的档案"
   - "スーのプロファイル"
   - "사의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: September 15 \
 > RACE: Undisclosed \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: ■■ \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Si, a Feranmut Proxy with no formal employer, has long-standing ties to the Hongshan Academy of Sciences. At the Endministrator's personal recommendation, she joined Endfield Industries, where she currently provides expertise in the theoretical research and practical application of Feranmuts. 
+> Si, a Feranmut Proxy with no formal employer, has long-standing ties to the Hongshan Academy of Sciences. At the Endministrator's personal recommendation, she joined Endfield Industries, where she currently provides expertise in the theoretical research and practical application of Feranmuts.
 >
 > Si rarely participates in Endfield's personnel procedures. The only exception is recorded in my self-diagnostic log. As agreed, Si arrived aboard Dijiang and spoke with me. She answered every question, signed the paperwork, and disappeared the moment the process was complete. My processing module immediately classified the event as an unforeseen incident and issued an alert. A short while later, Si walked back into the office, wiped a drop of ink from the center of my display, and mumbled, "Interesting ... but not interesting enough." She later explained that "Si" sitting across from me had merely been a painting of herself. She wanted to see how I would react. Judging from her remark, my response wasn't quite what she had hoped for. \
 > It was a harmless prank. The incident offered a glimpse into Si's unique quality. While she possesses powers beyond the scope of scientific explanation, she occasionally exhibits a temperament that seems atypical of a Feranmut Proxy. Opportunities to meet a Feranmut Proxy on Talos-II are few and far between. I therefore recommend that my colleagues in the HR Division take every chance to interact with her. We may eventually discover a pattern to her shifting moods. \
@@ -44,11 +44,11 @@ sources:
 
 > After joining Endfield, almost no operators ever met Si. Her profile remained largely blank, and "mysterious" was the only impression most of us had of the Feranmut Proxy. The HR Division even asked her recommender to help convince her to cooperate with a few onboarding procedures, but apparently, not even the Endministrator could get through to her... That changed when one of our logistics operators happened to spot her at a hotpot restaurant in Wuling City. \
 > The two met by pure chance, neither knowing who the other was. They happened to attend the same promotional event for a new menu and ended up sharing a table, sampling hotpot broths like Lime and Bitter Gourd Stock, Fish Maw and Slug Pepper Stock, and Boiled Grovenymph Clear Stock — names bizarre enough on their own. After learning that Si was there to pick up a few tricks for the chef at her inn, the logistics operator praised her keen business instincts and remarkably refined taste for someone so young. Si was delighted and quietly picked up the operator's bill as well. Only later, after spotting Si's photo in the HR Division, did the operator realize who her dining companion had actually been... After that, more and more operators began running into Si in the most unexpected places, including Wuling City's Chubby Lung launch event, La Fantoma's robotics experience center ... the list goes on. Two operators even got into a heated argument over one particular sighting. Both insisted they had seen Si at the exact same time, yet one claimed she was the mischievous bidder who scooped the final item at Seš'qa's witchcraft staff auction, while the other swore she was the mysterious guest who got drunk among Sami's Snowpriests. The two locations are thousands of miles apart, one above ground, the other below. Stories like that belong only in old Yanese legends. In short, if the operators are to be believed, Si is less like a secluded Feranmut Proxy and more like an energetic child who simply can't stay home. \
-> Since then, whenever Dijiang hosted events like the Vanguard Movie Night, a few operators would work up the courage to ask the Endministrator to invite Si... This time, she actually came. Gradually, we came to realize that this was simply who she was. Playful and unpredictable, she has little patience for people who are rigid or unwilling to adapt. She's always drawn to anything new and views the world with a child's curiosity. Perhaps ... by Feranmut standards, she really is still very young. 
+> Since then, whenever Dijiang hosted events like the Vanguard Movie Night, a few operators would work up the courage to ask the Endministrator to invite Si... This time, she actually came. Gradually, we came to realize that this was simply who she was. Playful and unpredictable, she has little patience for people who are rigid or unwilling to adapt. She's always drawn to anything new and views the world with a child's curiosity. Perhaps ... by Feranmut standards, she really is still very young.
 >
-> Advice from Operator Argent Flow: Avoid words like "child" and "young." Lady Si is rather sensitive about her age. She insists, "I'm nearly as old as civilization itself on Talos-II. You're all just kids to me." 
+> Advice from Operator Argent Flow: Avoid words like "child" and "young." Lady Si is rather sensitive about her age. She insists, "I'm nearly as old as civilization itself on Talos-II. You're all just kids to me."
 >
-> Advice from Operator Arcane: When it comes to critical matters, please trust the Proxy, just as we do. Whatever her usual demeanor may be, her abilities more than justify that trust. She also doesn't appreciate having her abilities questioned. 
+> Advice from Operator Arcane: When it comes to critical matters, please trust the Proxy, just as we do. Whatever her usual demeanor may be, her abilities more than justify that trust. She also doesn't appreciate having her abilities questioned.
 >
 > Mysterious advice from an unknown guest: If she starts throwing a fit, just go get the Endministrator.
 
@@ -59,18 +59,18 @@ sources:
 > Yinglung Special Task Force Training Log III \
 > Location: Unnamed Wilderness, HAS Jurisdiction \
 > Objective: Scheduled meeting between the Proxy and the latest batch of recruits \
-> Notes: The Proxy was absent without prior notice, and the meeting was replaced with routine training. The senior operator leading the session reassured the new recruits that although the Proxy helped establish and plan the YSTF, she held no official position within HAS. The two parties maintain a cooperative relationship, and many YSTF members may never meet her during their service. 
+> Notes: The Proxy was absent without prior notice, and the meeting was replaced with routine training. The senior operator leading the session reassured the new recruits that although the Proxy helped establish and plan the YSTF, she held no official position within HAS. The two parties maintain a cooperative relationship, and many YSTF members may never meet her during their service.
 >
 > Yinglung Special Task Force Training Log VIII \
 > Location: Tanjian Hall, HAS \
 > Objective: Proxy's lecture on the application of Feranmut Power \
-> Notes: The Proxy was absent without prior notice. On short notice, she arranged for Ye Minghe, Captain of Pacified Skies of the Imperial Guards, and the Endministrator of Endfield Industries to attend in her place. The session was converted into a technical exchange on spear techniques and Originium applications. 
+> Notes: The Proxy was absent without prior notice. On short notice, she arranged for Ye Minghe, Captain of Pacified Skies of the Imperial Guards, and the Endministrator of Endfield Industries to attend in her place. The session was converted into a technical exchange on spear techniques and Originium applications.
 >
 > Yinglung Special Task Force Training Log XXI \
 > Location: A scroll painted by the Proxy on the spot \
 > Objective: Proxy's lecture on the application of Feranmut Power \
 > Notes: The Proxy was in unusually high spirits, and the training session ran more than three hours over schedule. She took it upon herself to demonstrate more than a dozen different powers, each one more astonishing than the last. Her so-called "little tricks" included, but were by no means limited to: moving stone and timber at will to create a garden no one could escape; forging shields and greatswords out of thin air, as though drawing divine weapons from the void; planting a seed that sprouted, withered, and sprouted again within moments, confounding one's sense of time and causality; bringing ink paintings to life, erasing the boundary between illusion and reality; and turning squares into circles as though reality itself obeyed her every word... Naturally, we can only harness a fraction of these powers with the aid of specialized equipment and nowhere near as freely as the Proxy herself. Even so, their value on the battlefield is beyond question. Properly applied, they would enable the YSTF to carry out countless complex missions. \
-> That said, the powers aren't always reliable. On rare occasions, a giant shield would inexplicably contain a large hole, or the painted sun would become nothing more than an ink blot suspended in the sky, steadily dripping ink. Such incidents were infrequent, but they were observed. The Proxy was invariably quick to conceal these mishaps. Common methods included covering them with an exaggerated cough, abruptly painting a river and declaring an impromptu exercise in river-crossing combat, or simply ending the session then and there... 
+> That said, the powers aren't always reliable. On rare occasions, a giant shield would inexplicably contain a large hole, or the painted sun would become nothing more than an ink blot suspended in the sky, steadily dripping ink. Such incidents were infrequent, but they were observed. The Proxy was invariably quick to conceal these mishaps. Common methods included covering them with an exaggerated cough, abruptly painting a river and declaring an impromptu exercise in river-crossing combat, or simply ending the session then and there...
 >
 > None of this should come as a surprise. Possessing a skill is not the same as mastering it. Whether in combat or craftsmanship, true mastery takes years. The Proxy's circumstances are different, of course. She inherited the Powers of the Feranmut "Sui" and all twelve of its proxies only recently. Even so, her contributions speak for themselves. It is because of her that the YSTF exists today and our homeland remains protected. \
 > — Arcane, YSTF Task Leader
@@ -80,7 +80,7 @@ sources:
 *Reach trust: 300*
 
 > The Sui Regulator was founded relatively late among HAS's specialized organizations. Though it shares its name with its Terran counterpart, the two serve fundamentally different purposes. The original was established in Yan after the "Great Hunt" to oversee the dormant Feranmut "Sui". Its subordinate force, the "Candleholders", was responsible for monitoring the activities of "Sui's" twelve proxies and responding to any secondary disasters associated with them. For nearly a thousand years, relations between the Sui Regulator and the proxies remained tense. \
-> At HAS, however, the Sui Regulator serves as an intelligence and technical support organization focused on developing technologies based on Feranmut powers and supporting the Academy across both military and civilian fields. The Feranmut Proxy Si was directly involved in establishing both the Sui Regulator and, later, the YSTF under its supervision. She herself seems to enjoy the work. To the Sui Regulator, Si is more like a quirky advisor. 
+> At HAS, however, the Sui Regulator serves as an intelligence and technical support organization focused on developing technologies based on Feranmut powers and supporting the Academy across both military and civilian fields. The Feranmut Proxy Si was directly involved in establishing both the Sui Regulator and, later, the YSTF under its supervision. She herself seems to enjoy the work. To the Sui Regulator, Si is more like a quirky advisor.
 >
 > Special Record \
 > "I fear even the breadth of Talos-II may one day prove too confining for my younger sister. Yet she is still young and has far to go. Thus have I sent her to Hongshan to broaden her horizons, trusting that Tianshi Tan will look after her. Should there be anything I may do in return, I shall come at once in person." \

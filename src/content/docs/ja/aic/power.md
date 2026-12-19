@@ -52,9 +52,9 @@ sources:
   - title: "「丹青渡」 バージョンアップデートについて"
     url: https://endfield.gryphline.com/en-us/news/9560
   - title: "燃料表 FactoryFuelItemTable（ゲームデータ 1.7）：大容量武陵バッテリー"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFuelItemTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFuelItemTable.json
   - title: "レシピ表 FactoryMachineCraftTable（ゲームデータ 1.7）：大容量武陵バッテリー"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryMachineCraftTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryMachineCraftTable.json
 ---
 
 ## 工場が電力不足になる理由

@@ -1,10 +1,10 @@
 ---
 title: "명칭 대조"
-description: "《명일방주: 엔드필드》 오퍼레이터 35명과 직업, 속성, 무기 유형, 능력치, 진영, 종족의 한국어·영어·중국어 이름."
+description: "《명일방주: 엔드필드》 오퍼레이터 36명과 직업, 속성, 무기 유형, 능력치, 진영, 종족의 한국어·영어·중국어 이름."
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전. 이름은 각 언어의 게임 데이터 1.7 기준"
 caveat: "로시의 중국어 이름(번체 洛西, 간체 洛茜)은 번체·간체 변환이 아니라 서로 다른 글자이다."
-lastVerified: 2026-11-26
-effectiveDate: 2026-11-26
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Names in three scripts"
   - "名稱對照"
@@ -47,6 +47,7 @@ sources:
 | [여풍](/ko/operators/lifeng/) | Lifeng | 黎風 | 黎风 |
 | [리노](/ko/operators/liino/) | Liino | 梨諾 | 梨诺 |
 | [미브](/ko/operators/mi-fu/) | Mi Fu | 弭弗 | 弭弗 |
+| [미미노](/ko/operators/mimino/) | Mimino | 米米諾 | 米米诺 |
 | [펠리카](/ko/operators/perlica/) | Perlica | 佩麗卡 | 佩丽卡 |
 | [포그라니치니크](/ko/operators/pogranichnik/) | Pogranichnik | 駿衛 | 骏卫 |
 | [푸치나](/ko/operators/purrchena/) | Purrchena | 噗切娜 | 噗切娜 |

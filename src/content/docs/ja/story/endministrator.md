@@ -3,15 +3,15 @@ title: "管理人のプロファイル"
 description: "管理人のプロファイル3件、ボイス55件。"
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版。ゲームデータ1.7の日本語テキスト"
 caveat: "各言語のテキストはゲームのその言語版であり、文ごとに一致するとは限らない。"
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "Endministrator's file"
   - "管理員的檔案"
   - "管理员的档案"
   - "관리자의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## プロファイル

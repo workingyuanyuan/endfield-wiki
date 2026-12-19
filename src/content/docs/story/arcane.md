@@ -3,15 +3,15 @@ title: "Arcane's file"
 description: "Arcane's 6 operator files, 82 voice lines and 4 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "訣的檔案"
   - "诀的档案"
   - "オクギのプロファイル"
   - "결의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: July 7 \
 > RACE: Liberi \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Arcane (given name: Li Zhiyan) is a Hongshan Academy of Sciences Yinglung Special Task Force (YSTF) captain. Following injuries suffered during an operation in the North Wuling Exclusion Zone (EZ), she has been permitted to take an extended R&R. With special permission from the YSTF, Arcane is now a partner of Endfield Industries. 
+> Operator Arcane (given name: Li Zhiyan) is a Hongshan Academy of Sciences Yinglung Special Task Force (YSTF) captain. Following injuries suffered during an operation in the North Wuling Exclusion Zone (EZ), she has been permitted to take an extended R&R. With special permission from the YSTF, Arcane is now a partner of Endfield Industries.
 >
 > According to Operator Arcane herself, this is her first long R&R. Our medical operators identified several dozen sites of internal injuries. Frontline work in dangerous Blight environments did not destroy her spirit, yet it has taken a toll on her in the form of constant and grueling physical pain. After conversing with members of the HAS, we learned that the HAS hopes that she can use the opportunity for proper recovery. "It should be a break to make up for all the breaks she missed for several years running." \
 > — Martin Marvin Malen, Assistant, HR Division, Endfield Industries
@@ -42,13 +42,13 @@ sources:
 ### FILE 1
 
 > The Captain and Chen? I don't know much about that. I heard they were pretty good friends and even partnered up during the selection trials. Their performance was also the most outstanding amongst the reservists. Everyone thought they would become a pair of promising Yinglungs garrisoned at Yinglung Pass. But after that ... they wouldn't stop arguing with each other. And if they weren't, they were preparing for the next shouting match. You know the Captain. She never backs down. The two were assigned to separate groups and the Captain was the one that became an Yinglung... What if Chen becomes an Yinglung...? I ... can't imagine that. The Captain will still be the Captain. And if she were ever assigned to the Captain's team ... someone would definitely get reassigned. As a bystander, Instructor Zhu and the Captain made the right call. The current arrangement is the best for both of them. \
-> — Summit, trooper, Yinglung Special Task Force 
+> — Summit, trooper, Yinglung Special Task Force
 >
 > The YSTF didn't teach the Captain how to wield her heavy arts unit cannon. I asked her once, and she said it's part of her father's "legacy". There was a time when the Captain couldn't get any better no matter how hard she trained, so she kept swapping her weapons. Blades, spears, swords, halberds, axes, broadaxes, hooks, and tridents... She tried them all, got decent with everything, mastered all sorts of fighting styles, but she wasn't satisfied. She thought she wasn't getting good enough, so she doubled her training regimen... People got worried that she'd collapse from exhaustion. Then one day she chanced upon her father's arts unit cannon that was stored outside the place. She never applied for leave until then. No one knew where she went for a couple of days. But when she came back, she had made up her mind to use her father's weapon. And after that, she just became the Arcane we know. No Yinglung garrisoned at Wuling is a match for her. \
-> — Phrase, trooper, Yinglung Special Task Force 
+> — Phrase, trooper, Yinglung Special Task Force
 >
 > STOP LISTENING TO THE RUMORS! Ugh. During the selection trials, she ... welp, she was like ... yeah ... got that slight edge over me. But I'm a far better fighter than I used to! If we fight again, I'll give her three free attacks on me! Wait ... maybe two. Don't worry. It'd be just a friendly spar. From what I remember, Arcane was always frowning and grumpy, like she was constantly carrying a huge boulder around. But since she fulfilled her wish about the North Wuling EZ, she's turned a little different. Oh yeah! It reminds me of how she looked like when I first met her. I tried asking her about her encounters in the EZ but she refused to say anything to me. I can't just go and pester the Endmin with questions... Wait... I think I can... \
-> — Chen Qianyu, former reservist, Yinglung Special Task Force 
+> — Chen Qianyu, former reservist, Yinglung Special Task Force
 >
 > Li Zhiyan? That little Yinglung girl? Nope. Nothing special comes to mind. Every time I see her, she's always stern-faced, stiff-necked, and making people feel bad about themselves. And she wouldn't stop yapping "Lady Proxy! Lady Proxy!" and I had to correct her umpteen times before I could force her to change. Mortal life is short, yet she's blessed with powerful abilities. But look at what she's doing with them: Living the most boring life ever and shackling herself with a load of self-made rules. Well, things have gotten a bit better recently. Her face softened up a little, so that's quite interesting, at least. Maybe the silly dolt did something. Hmph. That clueless idiot romped around and ended up with a bunch of injuries. There'll be no escape this time. \
 > — Si
@@ -101,7 +101,7 @@ sources:
 > Auntie watched you grow up. You never liked to talk, but Auntie knows you got an eye for details. I made a note every time you helped us. Remember when you returned with a photo of Auntie Shen's little girl? Auntie Shen couldn't stop crying that day. Poor girl left when she was around your age, so Auntie Shen treated you like her own. And ... it's the same for all of us. You are a child of Wuling. The city is always your home, no matter where you go. \
 > Aiyah, the talk is getting too sad. Auntie isn't very good with words, so maybe I should stop here. Just focus on getting better and try to come home early. Once you come back to Wuling, Auntie will make a huge feast for you! Don't forget about Auntie's advice! Bring your new friends too! \
 > ...... \
-> Wait. Aiyo, Auntie Shen actually has something to say but she started crying again. I'll just let Ling Yue deliver the package and let Auntie Shen record a voice message later. Hope we're not bugging you. Hey! Don't rush me! I'm not taking forever, okay! Wait. Low battery? How — 
+> Wait. Aiyo, Auntie Shen actually has something to say but she started crying again. I'll just let Ling Yue deliver the package and let Auntie Shen record a voice message later. Hope we're not bugging you. Hey! Don't rush me! I'm not taking forever, okay! Wait. Low battery? How —
 >
 > \[DELIVERY RECORD\] \
 > SENDER: Li Zhiyan \

@@ -27,8 +27,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0740
   - title: "warfarin.wiki, 사(게임 데이터 1.7)"
     url: https://warfarin.wiki/en/operators/si
-  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Si"
     url: https://endfield.wiki.gg/wiki/Si
 ---
@@ -85,7 +85,7 @@ sources:
 | 구분 | 이름 | 소모·쿨타임 |
 | --- | --- | --- |
 | 일반 공격 | 흥에 겨운 붓놀림 | — |
-| 배틀 스킬 | 강산을 한 폭에 | 스킬 게이지 소모 100 |
+| 배틀 스킬 | 강산을 한 폭에 | 첫 시전 시 스킬 게이지 소모 100 |
 | 연계 스킬 | 먹빛은 이미 정해졌으니 | 쿨타임 16초(레벨 12에서 15초) |
 | 궁극기 | 누가 감히 흥을 깨랴 | 필요한 궁극기 에너지 80 |
 

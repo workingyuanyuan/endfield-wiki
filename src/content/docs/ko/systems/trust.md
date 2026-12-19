@@ -3,8 +3,8 @@ title: "신뢰도와 선물"
 description: "오퍼레이터 신뢰도는 3단계, 최대 1500이며 선물과 핵심 제어 중추 배치로 오른다. 선물 22종은 각각 취미 2개에 대응한다."
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준"
 caveat: "오퍼레이터는 취미 중 하나 이상에 맞는 선물을 받는다. 선호 유형도 같으면 신뢰도가 20, 아니면 2만 오른다."
-lastVerified: 2026-12-09
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Trust and Gifts"
   - "信賴值與禮物"
@@ -12,11 +12,11 @@ aliases:
   - "信頼度とプレゼント"
 sources:
   - title: "게임 내 신뢰도·선물 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "게임 내 신뢰도·선물 화면 텍스트, TextTable(게임 데이터 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
-  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TextTable.json
+  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Trust"
     url: https://endfield.wiki.gg/wiki/Trust
   - title: "Endfield Talos Wiki, Operator Gifts"
@@ -99,7 +99,7 @@ sources:
 | 인연 마을 퍼즐 | 패션, 지능 훈련 | 무릉 · 장인 엄선 | [사](/ko/operators/si/) |
 | 장식용 목검 | 생활, 자연 | 무릉 · 장인 엄선 | [명하](/ko/operators/argent-flow/) |
 | 벌꿀 와플 · 콜라보 한정판 | 창의, 생활 | 무릉 · 풍물 엄선 | [케르](/ko/operators/kay/) |
-| <유니티> | 운동, 과학기술 | 무릉 · 풍물 엄선 | – |
+| <유니티> | 운동, 과학기술 | 무릉 · 풍물 엄선 | [미미노](/ko/operators/mimino/) |
 
 ## 오퍼레이터별 취미와 선호
 
@@ -129,6 +129,7 @@ sources:
 | [아비웨나](/ko/operators/avywenna/) | 생활, 패션 | 협곡 · 공업 엄선 | 사이몬크 머플러 |
 | [진천우](/ko/operators/chen-qianyu/) | 문화, 공익 | 무릉 · 러너 엄선 | 악연 찻잎 세트 |
 | [판](/ko/operators/da-pan/) | 생활, 공익 | 무릉 · 러너 엄선 | 악연 찻잎 세트 |
+| [미미노](/ko/operators/mimino/) | 운동, 과학기술 | 무릉 · 풍물 엄선 | <유니티> |
 | [펠리카](/ko/operators/perlica/) | 생활, 창의 | 협곡 · 공업 엄선 | 사이몬크 머플러 |
 | [푸치나](/ko/operators/purrchena/) | 예술, 공익 | 무릉 · 출장 엄선 | 기적의 케이크 |
 | [스노우샤인](/ko/operators/snowshine/) | 운동, 공익 | 협곡 · 프로토콜 엄선 | 서핑대회 입장권, <전선의 조망> |

@@ -3,8 +3,8 @@ title: "Trust and Gifts"
 description: "Operator trust: 3 levels up to 1,500, raised by gifts and the Control Nexus. Each of 22 gifts suits 2 hobbies."
 appliesTo: "Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7"
 caveat: "An operator accepts only gifts that match at least one of their two hobbies; such a gift gives 20 trust when its preference type is also theirs, and only 2 otherwise."
-lastVerified: 2026-12-09
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "信賴值與禮物"
   - "信赖度与礼物"
@@ -12,11 +12,11 @@ aliases:
   - "신뢰도와 선물"
 sources:
   - title: "In-game tutorial on operator trust and gifts, WikiTutorialPageTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "In-game text of the trust and gift screens, TextTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TextTable.json
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Trust"
     url: https://endfield.wiki.gg/wiki/Trust
   - title: "Endfield Talos Wiki, Operator Gifts"
@@ -99,7 +99,7 @@ Each gift suits two hobbies and has one preference type.
 | Yuanyuan Manor Jigsaw | Fashion, Mind Honing | Wuling Crafter's Choice | [Si](/operators/si/) |
 | Wooden Sword | Lifestyle, Nature | Wuling Crafter's Choice | [Argent Flow](/operators/argent-flow/) |
 | WOW-FFLE: Fusion Event | Creative, Lifestyle | Wuling Sightseeker's Choice | [Kay](/operators/kay/) |
-| The Unicity | Sports, Technology | Wuling Sightseeker's Choice | – |
+| The Unicity | Sports, Technology | Wuling Sightseeker's Choice | [Mimino](/operators/mimino/) |
 
 ## Hobbies and preference of each operator
 
@@ -129,6 +129,7 @@ Each gift suits two hobbies and has one preference type.
 | [Avywenna](/operators/avywenna/) | Lifestyle, Fashion | Valley Industry's Choice | Simonch Shawl |
 | [Chen Qianyu](/operators/chen-qianyu/) | Culture, Charity | Wuling Runners' Choice | Eureka Teabox |
 | [Da Pan](/operators/da-pan/) | Lifestyle, Charity | Wuling Runners' Choice | Eureka Teabox |
+| [Mimino](/operators/mimino/) | Sports, Technology | Wuling Sightseeker's Choice | The Unicity |
 | [Perlica](/operators/perlica/) | Lifestyle, Creative | Valley Industry's Choice | Simonch Shawl |
 | [Purrchena](/operators/purrchena/) | Fine Arts, Charity | Wuling Traveler's Choice | Miracle Cake |
 | [Snowshine](/operators/snowshine/) | Sports, Charity | Valley Protocol's Choice | Surfing Festival Ticket, Frontiers Watch |

@@ -3,24 +3,24 @@ title: "帝江號"
 description: "《明日方舟：終末地》的基地飛船帝江號：艙室、升級費用、製造方案與培養方案，以及後勤技能。"
 appliesTo: "《明日方舟：終末地》國際版，1.7 版；教學、艙室等級、方案與後勤技能出自遊戲資料 1.7"
 caveat: "進駐的幹員會隨時間消耗心情；心情耗盡時會前往中央環廳休息，在心情恢復滿之前不提供進駐效果。後勤技能隨精英化解鎖，未精英化的幹員沒有後勤技能。"
-lastVerified: 2026-11-26
-effectiveDate: 2026-11-26
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Dijiang"
   - "帝江号"
   - "제강호"
 sources:
   - title: "遊戲內教學「帝江號」，WikiTutorialPageTable（遊戲資料 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
-  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
+  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki 的 OMV Dijiang 頁"
     url: https://endfield.wiki.gg/wiki/OMV_Dijiang
 ---
 
 ## 艙室
 
-進駐帝江號艙室的幹員會在玩家不在時製造培養材料、培養晶植、菌類與礦物、收集線索並累積信賴值。功能艙室至少要進駐 1 名幹員才能運轉，每多進駐一名幹員，艙室的生產效能就提升。35 名幹員中有 34 名擁有加成某個艙室的後勤技能；管理員沒有。
+進駐帝江號艙室的幹員會在玩家不在時製造培養材料、培養晶植、菌類與礦物、收集線索並累積信賴值。功能艙室至少要進駐 1 名幹員才能運轉，每多進駐一名幹員，艙室的生產效能就提升。36 名幹員中有 35 名擁有加成某個艙室的後勤技能；管理員沒有。
 
 | 艙室 | 用途 | 在此生效的後勤技能 |
 | --- | --- | --- |
@@ -132,6 +132,7 @@ sources:
 | 所有幹員心情恢復 | [螢石](/zh-tw/operators/fluorite/) | 知人所想 | +12%，精英化II | +16%，精英化IV |
 | 所有幹員心情恢復 | [黎風](/zh-tw/operators/lifeng/) | 少年意氣 | +12%，精英化I | +16%，精英化III |
 | 所有幹員心情恢復 | [梨諾](/zh-tw/operators/liino/) | 演出餘韻 | +12%，精英化II | +16%，精英化IV |
+| 所有幹員心情恢復 | [米米諾](/zh-tw/operators/mimino/) | 團結的勝利 | +12%，精英化II | +16%，精英化IV |
 | 所有幹員心情恢復 | [晝雪](/zh-tw/operators/snowshine/) | 樂天派 | +12%，精英化II | +16%，精英化IV |
 | 所有幹員心情恢復 | [阿列什](/zh-tw/operators/alesh/) | 悠閒垂釣 | +8%，精英化I | +12%，精英化III |
 | 所有幹員心情恢復 | [艾維文娜](/zh-tw/operators/avywenna/) | 居家顧問 | +8%，精英化I | +12%，精英化III |
@@ -188,6 +189,7 @@ sources:
 | 艙室內幹員心情消耗降低 | [卡契爾](/zh-tw/operators/catcher/) | 務實心態 | −14%，精英化II | −18%，精英化IV |
 | 艙室內幹員心情消耗降低 | [湯湯](/zh-tw/operators/tangtang/) | 大當家 | −14%，精英化I | −18%，精英化III |
 | 艙室內幹員心情消耗降低 | [伊馮](/zh-tw/operators/yvonne/) | 時尚達人 | −14%，精英化II | −18%，精英化IV |
+| 艙室內幹員心情消耗降低 | [米米諾](/zh-tw/operators/mimino/) | 光榮的勞動者 | −10%，精英化I | −14%，精英化III |
 
 ### 會客室
 

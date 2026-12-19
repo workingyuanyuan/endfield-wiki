@@ -3,15 +3,15 @@ title: "Mi Fu's file"
 description: "Mi Fu's 6 operator files and 81 voice lines."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "弭弗的檔案"
   - "弭弗的档案"
   - "ミ・フのプロファイル"
   - "미브의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: July 9 \
 > RACE: Sarkaz \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive, based on medical examination reports. 
+> Oripathy positive, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Mi Fu is the Watchguard Captain of the Wuling Scientific Developmental District under the Hongshan Academy of Sciences (HAS). She is currently an exchange visitor at Endfield Industries. The Specialist Tech Division is responsible for her reception. 
+> Mi Fu is the Watchguard Captain of the Wuling Scientific Developmental District under the Hongshan Academy of Sciences (HAS). She is currently an exchange visitor at Endfield Industries. The Specialist Tech Division is responsible for her reception.
 >
 > Captain Mi Fu claimed the purpose of her visit was to see a few old friends from Endfield. But since her arrival, it has become obvious that she has been studying and judging every operator by their combat prowess. On several occasions, she said these words softly to operators she came across: "Interested in sparring with me?" When Mi Fu saw our training cabins, she raised an eyebrow and became interested at once. After experiencing the facilities offered, she expressed: "I would have been here ages ago if I knew the place offered great fights like this!" And immediately extended the duration of her visit by a few more days. In any case, we hope her exchange visit to Endfield will be as enriching and entertaining as possible. \
 > — Martin Marvin Malen, Assistant, HR Division, Endfield Industries
@@ -46,29 +46,29 @@ sources:
 > REGION OF ORIGIN: Wuling \
 > WORK EXPERIENCE: 3 years \
 > CURRENT POSITION: Wuling Watchguard \
-> PROPOSED PROMOTION: Wuling Watchguard Captain 
+> PROPOSED PROMOTION: Wuling Watchguard Captain
 >
 > CURRICULUM VITAE & BACKGROUND: \
-> Mi Fu was a Qingbo Stockade resident who was later recruited by the Wuling Scientific Developmental District, and was made a watchguard after the completion of Wuling City. Since assuming the role, she has constantly worked at the frontlines, demonstrating extensive knowledge regarding security issues within Wuling City and the peripheral regions, as well as decisiveness and alacrity when handling various emergencies and cases. Mi Fu is committed to Wuling City, has zero tolerance for any form of delinquency or criminality, and always acts with strict justice. She has a good reputation, exercises effective deterrence, and serves as a rallying point for the general public. 
+> Mi Fu was a Qingbo Stockade resident who was later recruited by the Wuling Scientific Developmental District, and was made a watchguard after the completion of Wuling City. Since assuming the role, she has constantly worked at the frontlines, demonstrating extensive knowledge regarding security issues within Wuling City and the peripheral regions, as well as decisiveness and alacrity when handling various emergencies and cases. Mi Fu is committed to Wuling City, has zero tolerance for any form of delinquency or criminality, and always acts with strict justice. She has a good reputation, exercises effective deterrence, and serves as a rallying point for the general public.
 >
 > STRENGTHS: \
 > Exceptional combat prowess. Impressive physicals and fortitude. Capable of handling high-risk threats. \
 > Decisive and skilled in executing orders. Capable of making the right calls when facing complex situations. \
 > Caring and nurturing towards those working under her. Capable of forming a strong, cohesive team. \
-> Good reputation among the general populace and has earned their trust and support. Public reviews include: "A little blunt but always just." 
+> Good reputation among the general populace and has earned their trust and support. Public reviews include: "A little blunt but always just."
 >
 > AREAS TO IMPROVE ON: \
 > Over eagerness in applying force. Tendency to employ physical measures when resolving various situations. Lack of procedural awareness. \
 > Slight disadvantage in clerical work such as report drafting. Limited administrative skills. \
 > Quick tempered. Lacks patience for communication. Prone to conflicts with others. \
-> Gives inordinate trust to familiar individuals. Decision-making may be affected by personal relationships and emotions. 
+> Gives inordinate trust to familiar individuals. Decision-making may be affected by personal relationships and emotions.
 >
 > OVERALL RATING: \
-> Mi Fu has delivered remarkable results in patrol work and law enforcement. Having successfully quelled multiple emergencies, she is a promising officer who can be relied upon for field work. However, she inclines toward blunt approaches that lack finesse, has poor procedural awareness, and runs the risk of violating the proper chain of command. Nevertheless, the general public is very satisfied with Mi Fu's performance. The candidate has made positive contributions, although mistakes are not absent. Further guidance and strengthening of her self-restraint will be required. 
+> Mi Fu has delivered remarkable results in patrol work and law enforcement. Having successfully quelled multiple emergencies, she is a promising officer who can be relied upon for field work. However, she inclines toward blunt approaches that lack finesse, has poor procedural awareness, and runs the risk of violating the proper chain of command. Nevertheless, the general public is very satisfied with Mi Fu's performance. The candidate has made positive contributions, although mistakes are not absent. Further guidance and strengthening of her self-restraint will be required.
 >
 > OPINIONS OF THE REVIEWER(S): \
 > Mi Fu has a fiery disposition and a great passion for upholding justice. Though she often acts out of turn, her actions are never meant for ill. She swings her fists not for herself, but for the safety of the people. Callousness is a mere outcome of her straightforwardness. Occasions of procedural non-compliance and lack of clerical perfection only hide, not cancel, her meticulous attention to detail. She may fall short in such areas, but they are also where she excels. \
-> I am willing to vouch for her character and good standing, and to recommend her for promotion to Watchguard Captain of Wuling City, where she will become the mainstay of the city's public safety. I will also personally supervise and guide Mi Fu in her daily work. 
+> I am willing to vouch for her character and good standing, and to recommend her for promotion to Watchguard Captain of Wuling City, where she will become the mainstay of the city's public safety. I will also personally supervise and guide Mi Fu in her daily work.
 >
 > REVIEWER(S): Zhuang Fangyi \
 > October 19, Year 145
@@ -81,7 +81,7 @@ sources:
 > If I fight her again, we probably end up in a draw. But you'll see. Chief Supreme's gonna win eventually. So what if she's got bigger arms? Don't you forget! I've always been faster and wiser and dodgier. I'll give her absolute wreckage. \
 > Yeah, and about our Wuling raids, that Mad woman's big trouble. The Fam got everything planned out but we just kept running into her at the depot and warehouse and hidey spots. Like she's already waiting for us. We gave a good fight but Mimi's got a nasty crew and threw many of us in da slammer. Worse, she also tried to undermine our Stockade biz by treating the captured Fam really well. Some of the Fam decided to stay in Wuling 'coz the food and living are better. \
 > You'll see! I'm gonna pawn that mad woman real good. On my own. Alright? Just you wait, mad woman! Chief Supreme is coming to town and putting you at the baby seat! \
-> — Tangtang, Supreme Chief of Qingbo Stockade 
+> — Tangtang, Supreme Chief of Qingbo Stockade
 >
 > Yeh, Fam. Mi Fu threw me in jail. I was hauling phat lewt with the Fam when she suddenly appeared in our way. My legs turned to noodles at once. Then she knocked me around a bit but it wasn't that bad. Anyway, she asked: "Wanna stay in town for a while?" Look, man, I was seeing double and there were stars all around me. I didn't know if I nodded or not, but she really dragged me to town. \
 > At first I be like, man, I was going straight to hell! But later I got a job at town, roof and bed, plus nice food. Then I learned that Mad Mimi be giving us options. She got that mean face and talked like I owed her money, but Mimi probably had to go plow through tons of burdo-shite trying to get some of the Fam decent gigs. \
@@ -113,7 +113,7 @@ sources:
 > It began early in dawn when a traveling merchant surrounded by the Aggeloi called for help. Captain Mi then spent the entire morning mercilessly training the new watchguards. In the afternoon, she had to arbitrate disputes between shop owners of Fangxing Avenue followed by an unexpected encounter of the "Supreme Chief" at the bamboo grove... Mi Fu's fists never rested, yet they remained effective as always. \
 > Her restless shift finally ended when the sun has finally set and night took over. Still the Endministrator remained as Yan Ning has not yet intercepted or retrieved the letter. \
 > Back at the watchguard barracks, Mi Fu turned on the desk lamp and began filling in the procedural files and records under its warm, yellow glow. The wind outside made whistling sounds. She suddenly lowered her pen and headed outside, but saw nothing but loose leaves carried in the breeze. The Captain had felt rather restless on this day. \
-> Mi Fu returned to her desk and closed the case files. From her pocket she took out a letter from the Main Pillar Office, creased and soaked in sweat. She had signed and accepted it in the morning but never found time to read it. 
+> Mi Fu returned to her desk and closed the case files. From her pocket she took out a letter from the Main Pillar Office, creased and soaked in sweat. She had signed and accepted it in the morning but never found time to read it.
 >
 > DOCUMENT: A Letter Not Intended for Delivery \
 > Mi Fu: \
@@ -125,7 +125,7 @@ sources:
 > You often said how you had enough sweets for your lifetime and never wanted to see them again because sweetness now makes you sick. But I believe otherwise. There is no need to avoid what you like. Duty is heavy and taxing. Rare are the opportunities of personal happiness, and tiny indulgences should be kept available. A piece or two every now and then will do no harm. \
 > Finally, I have a few personal words to say to you. What I wanted to give you most is not this city, but yourself. You were a young girl with a fiery gaze when I first met you. In a single blink you charged straight for me with a fist poised to strike. But years have passed. You took on greater responsibilities, your fists became more merciless, and your frowns never eased. I have not seen your true self for a while. \
 > So remember, if there comes a day when you feel unhappy and work becomes a chore, then just leave it at that. Do not feel beholden to anyone and just ignore what the others say. Go wherever you like. Head back to the Stockade or travel across Talos-II. You can even choose to do nothing. You owe Wuling nothing, and thus you should be free. \
-> Take care of yourself. Smile and laugh when the time is right. 
+> Take care of yourself. Smile and laugh when the time is right.
 >
 > Zhuang Fangyi
 

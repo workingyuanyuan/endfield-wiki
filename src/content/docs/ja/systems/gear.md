@@ -13,8 +13,8 @@ aliases:
 sources:
   - title: "warfarin.wiki、装備と装備セット（ゲームデータ 1.7）"
     url: https://warfarin.wiki/en/gear
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "warfarin.wiki、オペレーターページ（ゲームデータ 1.7 の装備適正ノード）"
     url: https://warfarin.wiki/en/operators/laevatain
   - title: "warfarin.wiki、チュートリアル「装備」（ゲームデータ 1.7）"

@@ -3,15 +3,15 @@ title: "Xaihi's file"
 description: "Xaihi's 6 operator files, 79 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "賽希的檔案"
   - "赛希的档案"
   - "ザイヒのプロファイル"
   - "자이히의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: May 16 \
 > RACE: Sarkaz \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive (infected), based on medical examination reports. 
+> Oripathy positive (infected), based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Normal \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Séraphine Xaihi is a member of the Cabal of Tranquility. Since Endfield Industries and the Cabal of Tranquility are jointly carrying out Originium Information Technology research projects, Abbess Vronta recommended Xaihi to work at Endfield premises. Xaihi is currently building the Dijiang Protorig Network and performing various data engineering tasks such as systems integration. 
+> Séraphine Xaihi is a member of the Cabal of Tranquility. Since Endfield Industries and the Cabal of Tranquility are jointly carrying out Originium Information Technology research projects, Abbess Vronta recommended Xaihi to work at Endfield premises. Xaihi is currently building the Dijiang Protorig Network and performing various data engineering tasks such as systems integration.
 >
 > Xaihi seems to be extremely interested in my mechanical construction and sentience module. During our conversation, she repeatedly inquired how my linguistics converter transformed sentience logic signals into digital code interpretable as audio wave outputs by my voice generator. In every occasion, I politely requested her to focus on the ongoing HR interview. Xaihi appeared rather disappointed and expressed her desire to install a duplicate set of my components into her physical body, her reasons being: "This will prevent me from suddenly voicing bursts of esoteric verbiage, and thus avoid incidents of misunderstanding and disturbance." I pointed out that Xaihi's human organ — namely, her cerebrum, is far more capable of generating expressions more complex and effective than machine-generated language. Miss Xaihi, out of personal etiquette, gave me a smile in response. \
 > Besides this minor incident, the general profile of Xaihi matches an individual capable of living together with mechanical constructs. This matches her knowledge and background with the Cabal of Tranquility. Her introverted nature, however, differed from other Cabalists whom we have communicated with. The Cabal, after all, is an organization known throughout the world for their openness as well as eagerness to link up with others. \
@@ -54,18 +54,18 @@ sources:
 *Reach trust: 300*
 
 > Xaihi is a calm and reliable operator. She treats her profession with the most zealous of faith, and handles her personal beliefs in the most professional manner. Four years ago, Xaihi came to Endfield Industries as a visiting scholar to support Originium technology projects that we jointly pursue with the Cabal of Tranquility. We did not give her any actual responsibilities back then. However, she immediately committed herself to the repairs of Dijiang mere moments after her arrival. I am inclined to believe that Cabalists have an innate sense of duty, given their knowledge of our past and their hopes for our future. \
-> — Perlica 
+> — Perlica
 >
 > Her way of thinking is completely different from mine. However, we got along fine. It's nothing complicated. Sometimes she pointed out details that I never saw. Hmm. An example? Let me think. I got one. She said: "People reside in their respective languages." That line alone got me thinking for an entire day. \
-> — Arclight 
+> — Arclight
 >
 > Wha? Did she really say that? Now I'm curious! Arclight and Xaihi, our two mega opposite techno-gals, can actually talk to each other! HOW?! Well, I guess Operator Xaihi does talk to everyone. That's what makes her so awesome... And convos with Xaihi don't sound as though she's just blabbering on about her own stuff... I guess people do get some tranquil vibes from her. \
-> — Chen Qianyu 
+> — Chen Qianyu
 >
 > I often converse with Operator Xaihi during work. We are both interested in Originium devices. No, that doesn't make us colleagues. Her knowledge and expertise in servers and electronic systems far surpass mine. What do you mean it's rare for me to say something positive about other people? Hurhurhur. I regard myself as an easygoing and casual individual. \
 > ...Since you started this topic, I'm actually curious why she chose to bunk in the server room. Yes, I'm talking about the place where all the server professionals worked at. Look, if I apply for an office equipment for specialized electrical work processes, instead of telling me to pick up the thing at the Logistics Division, I have to pick up the device from her place. That place is devoid of natural solar radiation and has non-stop air conditioning to keep it cold. I have not entered there. Exposing a Savra to such conditions for extended periods of time will induce severe lethargy. I must say that living in such environments is a strange and unique choice. Perhaps she is trying to maintain a long-lost tradition of asceticism. \
 > Hey, don't leave. I'm not done yet. Operator Xaihi also has a good tastes in gaming. She is one of the very few skillful adversaries I can respect aboard Dijiang. What game, you say? Sudoku. There is no other real game but Sudoku. \
-> — Antal 
+> — Antal
 >
 > Her hands are cold. She said redemption is cold. I shall live with this fact. \
 > — Ember
@@ -78,18 +78,18 @@ sources:
 > Firstly, let us offer sincere wishes to Master Shatterus, reborn to us! Secondly, let us offer sincere wishes to the Law that has blessed and protected us! Finally, let us offer sincere wishes to our fellow faithfuls affected by the Domus Collapse! Perhaps some of you are still performing clean up work despite having pulled an all-nighter. But when you retire to your bed and rest, be aware that you must, in a punctual manner, pay your respects to our Lord afar. Our Lord shall forgive you for compensating yourselves after an intense episode of labor. \
 > Now back to the Domus Collapse. The cause of the incident has been identified: Redrawing of the Cathedralis Domus of Codes by Sister Séraphine. The redrawing has caused our Domus, itself based on the ancient and splendorous architecture of Laterano, to undergo unexpected resonance with our massive dataflows. Hence, the Great Monastery Network collapsed for 0.836 seconds. Even fellow Cabalists over two hundred kilometers away felt its tremors. Your faithful correspondent arrived at the site to see that Sister Séraphine had buried her head in a server cabinet and temporarily cut off from any contacts with the outside world. Abbess Vronta and three Cabal leaders later convened an emergency meeting to solve the incident. The verdict for the violator shall be officially announced in the next Session of Exceptions. \
 > Your faithful correspondent believes that there are two sides to every incident. Every massive scale solution offers a minute trail to the future. For example, this incident once again triggered a rather passionate debate if we should, in this generation, continue to provide labor, resources, and constant vigilance to maintain the Domus of Codes, itself a technological marvel. If you wish to share your opinions, please mail them to Box 302, Via Confessa Sancta, Great Monastery. Finally, the Lord is always within our hearts and minds. Good morning to you all! \
-> — Excerpt from Comments on Good Morning Shatterus, an internal periodical published by the Cabal of Tranquility for internal communications 
+> — Excerpt from Comments on Good Morning Shatterus, an internal periodical published by the Cabal of Tranquility for internal communications
 >
 > DOCUMENT: A letter (in the form of a secret order) delivered to the mailbox of Supervisor Perlica \
 > RECOMMENDER: Vronta "The Knower of Veritas", Abbas of the Monasterium, Cabal of Tranquility \
-> RECOMMENDER'S ADDRESS: No. 116, Via Ritualis Benevolens, Great Monastery 
+> RECOMMENDER'S ADDRESS: No. 116, Via Ritualis Benevolens, Great Monastery
 >
 > To the Honorable Supervisor of Endfield Industries, Miss Perlica: \
 > I hereby recommend Sister Séraphine Xaihi as the liaison of our party in the Originium Information Technology project jointly pursued by Endfield Industries and us, the Cabal of Tranquility. As Xaihi's guardian in the Cabal, I have witnessed how she grew from a tender, young child who loved the libraries to a... Pardon me, but the Law demands us to be forthright and act with consistency. And thus I shall give you the answer: She has grown into a Frost of Wisdom. \
 > Truth be told, souls that have not gained the enlightenment of the Law will be easily lost in the vast amounts of knowledge stored within the Cabal. However, Xaihi has managed, in her own accord, to identify a path within the great vault of data. After years of tireless perusal and contemplation within our vault of tomes, we opened the door and saw her remade: Intellect did not lead her astray into arrogance, but instilled a sense of sorrow within her eyes. It was then when I realized that she had seen the future we are headed toward. Of course, this intellect has led to quite an incident on our side, one that is on par with her previous attempt of system optimization. \
 > Though I place no blame upon her, she seems to have sunken into such depths of guilt where self-salvation seems impossible. Hence, I humbly request to let Sister Xaihi continue her good works at Endfield Industries. The Cabal is rooted in our past and history, and hence we are not the perfect place for nurturing a future that is too delicate, tender, and far away. Sister Xaihi is better suited for your path. \
 > I have absolute faith that she is capable of fulfilling the duties demanded of an Originium Information Technology expert. Please contact me anytime should you need further details. \
-> Sincerely, 
+> Sincerely,
 >
 > Vronta, Cabal of Tranquility
 
@@ -105,7 +105,7 @@ sources:
 > Grant vision onto me, but lead me not into corrupting it with base and common images. \
 > Grant friendship onto me, but lead me not into terminating it with violence. \
 > Grant eternal curiosity onto me, but lead me not into wasting it with ignorance. \
-> (NOTE: After verification, prayers of every Cabalist are based on their most truthful desires. The Cabal of Tranquility encourages their members to compose their own prayers. The followers of the Lord have their own belief and will about the Lord. And that is how they define their faith.) 
+> (NOTE: After verification, prayers of every Cabalist are based on their most truthful desires. The Cabal of Tranquility encourages their members to compose their own prayers. The followers of the Lord have their own belief and will about the Lord. And that is how they define their faith.)
 >
 > DOCUMENT: Excerpt from a diary \
 > Four years have passed since I boarded this vessel. The task of repair is progressing slowly, but with efficacy. Although the undertaking has become relatively uneventful, I have gradually found my way to return to my inner calm. This is the place where I can work in a dark and cold cabin. The rhythms of machines offer me incredible comfort. This is where I need not worry whether my actions would bring trouble to the others. Of course, this is also where I can share fragmented conversations with data residues of the Originium Network. In the Network, I experienced never-seen-before ruins of splendorous majesty that Sankta share their empathy. I heard the lamentations from myriad souls of the Sarkaz erased from existence. I witnessed the incessant bleeding of rebellion and subservience. And every time I wanted to take another step, these experiences would suddenly cease. The silence is frightening. I continued my calculations and repairs, hoping I can hear it speak once more. \

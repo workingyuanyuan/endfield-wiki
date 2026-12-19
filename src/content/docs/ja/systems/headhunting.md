@@ -70,7 +70,7 @@ sources:
   - title: "NGA掲示板のスレッド：通常スカウト300回の指名招集"
     url: https://bbs.nga.cn/read.php?tid=47737341
   - title: "ゲーム内のスカウト画面のテキスト、TextTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TextTable.json
   - title: "Endfield Talos Wiki、Headhunting（確率、65回・80回、ピックアップ割合50%、初心者スカウト）"
     url: https://endfield.wiki.gg/wiki/Headhunting
 ---

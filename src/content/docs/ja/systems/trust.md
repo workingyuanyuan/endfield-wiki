@@ -3,8 +3,8 @@ title: "信頼度とプレゼント"
 description: "オペレーターの信頼度は3段階・最大1500で、プレゼントと指揮中枢への配属で上がる。プレゼント22種はそれぞれ趣味2つに対応する。"
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。数値はゲームデータ 1.7 による"
 caveat: "オペレーターは趣味の少なくとも1つに合うプレゼントしか受け取らない。好きなものの種類も同じなら信頼度が20、そうでなければ2しか上がらない。"
-lastVerified: 2026-12-09
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Trust and Gifts"
   - "信賴值與禮物"
@@ -12,11 +12,11 @@ aliases:
   - "신뢰도와 선물"
 sources:
   - title: "ゲーム内の信頼度とプレゼントのチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "ゲーム内の信頼度・プレゼント画面のテキスト、TextTable（ゲームデータ 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TextTable.json
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki、Trust"
     url: https://endfield.wiki.gg/wiki/Trust
   - title: "Endfield Talos Wiki、Operator Gifts"
@@ -99,7 +99,7 @@ sources:
 | 縁縁荘のパズル | ファッション、頭脳 | 武陵・職人厳選 | [スー](/ja/operators/si/) |
 | 木彫りの剣 | 生活、自然 | 武陵・職人厳選 | [ミンホ](/ja/operators/argent-flow/) |
 | はちみつワッフル・コラボ限定味 | 創造性、生活 | 武陵・風物厳選 | [ケーちゃん](/ja/operators/kay/) |
-| 『ユニシティ号』 | 運動、科学技術 | 武陵・風物厳選 | – |
+| 『ユニシティ号』 | 運動、科学技術 | 武陵・風物厳選 | [ミミノ](/ja/operators/mimino/) |
 
 ## オペレーターごとの趣味と好きなもの
 
@@ -129,6 +129,7 @@ sources:
 | [アイビーエナ](/ja/operators/avywenna/) | 生活、ファッション | 谷地・工業厳選 | シモンクのショール |
 | [チェン・センユー](/ja/operators/chen-qianyu/) | 文化、社会貢献 | 武陵・ランナー厳選 | 岳研茶詰合せ |
 | [ダパン](/ja/operators/da-pan/) | 生活、社会貢献 | 武陵・ランナー厳選 | 岳研茶詰合せ |
+| [ミミノ](/ja/operators/mimino/) | 運動、科学技術 | 武陵・風物厳選 | 『ユニシティ号』 |
 | [ペリカ](/ja/operators/perlica/) | 生活、創造性 | 谷地・工業厳選 | シモンクのショール |
 | [プチエナ](/ja/operators/purrchena/) | 芸術、社会貢献 | 武陵・出張旅行厳選 | ミラクルケーキ |
 | [スノーシャイン](/ja/operators/snowshine/) | 運動、社会貢献 | 谷地・協約厳選 | サーフィン大会のチケット、『Frontiers』 |

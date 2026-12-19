@@ -10,8 +10,8 @@ aliases:
   - 战斗机制
   - 戦闘システム
 sources:
-  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "NGA 포럼 공략 「终末地数据机制导论」(플레이어 검증, 1.0 버전)"
     url: https://bbs.nga.cn/read.php?tid=46094556
   - title: "warfarin.wiki, 게임 데이터 1.7 전투 용어"
@@ -38,6 +38,8 @@ sources:
     url: https://warfarin.wiki/en/tutorials/wiki_tut_bat_team
   - title: "warfarin.wiki, 오퍼레이터(게임 데이터 1.7 속성, 스킬 소모와 쿨타임)"
     url: https://warfarin.wiki/en/operators
+  - title: "warfarin.wiki, 미미노(속성과 스킬 소모량, 게임 데이터 1.7)"
+    url: https://warfarin.wiki/en/operators/mimino
   - title: "Endfield Talos Wiki, Operator(팀 인원)"
     url: https://endfield.wiki.gg/wiki/Operator
   - title: "「뜻밖의 만남, 버섯 동산 대모험」 버전 업데이트 설명"
@@ -112,14 +114,14 @@ sources:
 
 | 피해 유형 | 분류 | 해당 속성 오퍼레이터 수(게임 데이터 1.7) |
 | --- | --- | --- |
-| 물리 | 물리 | 9 |
+| 물리 | 물리 | 10 |
 | 열기 | 아츠 | 5 |
 | 전기 | 아츠 | 7 |
 | 냉기 | 아츠 | 8 |
 | 자연 | 아츠 | 6 |
 | 초자연 | 초자연 | 0 |
 
-게임 데이터 1.7의 오퍼레이터 35명은 모두 물리 또는 네 가지 아츠 속성 중 하나를 지니며, 초자연 속성 오퍼레이터는 없다.
+게임 데이터 1.7의 오퍼레이터 36명은 모두 물리 또는 네 가지 아츠 속성 중 하나를 지니며, 초자연 속성 오퍼레이터는 없다.
 
 ## 아츠 부착, 아츠 폭발, 아츠 이상
 
@@ -168,7 +170,7 @@ sources:
 | 스킬 | 소모 | 쿨타임 | 비고 |
 | --- | --- | --- | --- |
 | 일반 공격 | 없음 | 없음 | 메인 컨트롤 오퍼레이터가 아닌 팀원은 자동으로 공격한다 |
-| 배틀 스킬 | 스킬 게이지 | 없음 | 35명 중 34명은 스킬 게이지 100, [리노](/ko/operators/liino/)만 25 |
+| 배틀 스킬 | 스킬 게이지 | — | 첫 시전 시 36명 중 35명은 스킬 게이지 100포인트를, [리노](/ko/operators/liino/)는 25포인트를 소모한다. [미미노](/ko/operators/mimino/)는 1단계 사용 후 50포인트를 돌려받고 2단계에서 50포인트를 소모한다. |
 | 연계 스킬 | 없음 | 있음 | 해당 오퍼레이터 고유의 발동 조건을 충족할 때만 사용한다. 스킬 레벨 1 기준 쿨타임 3~40초 |
 | 궁극기 | 궁극기 에너지 전부 | 사용 후 짧은 쿨타임 | 게이지를 가득 채워야 한다. 오퍼레이터마다 궁극기 에너지 70~300, 쿨타임 10, 15, 20 또는 30초 |
 
@@ -209,7 +211,7 @@ sources:
 
 | 속성 | 6성 | 5성 | 4성 |
 | --- | --- | --- | --- |
-| 물리 | [관리자](/ko/operators/endministrator/), [여풍](/ko/operators/lifeng/), [미브](/ko/operators/mi-fu/), [포그라니치니크](/ko/operators/pogranichnik/), [로시](/ko/operators/rossi/) | [진천우](/ko/operators/chen-qianyu/), [판](/ko/operators/da-pan/), [푸치나](/ko/operators/purrchena/) | [카치르](/ko/operators/catcher/) |
+| 물리 | [관리자](/ko/operators/endministrator/), [여풍](/ko/operators/lifeng/), [미브](/ko/operators/mi-fu/), [포그라니치니크](/ko/operators/pogranichnik/), [로시](/ko/operators/rossi/) | [진천우](/ko/operators/chen-qianyu/), [판](/ko/operators/da-pan/), [미미노](/ko/operators/mimino/), [푸치나](/ko/operators/purrchena/) | [카치르](/ko/operators/catcher/) |
 | 열기 | [카뮤](/ko/operators/camille/), [엠버](/ko/operators/ember/), [레바테인](/ko/operators/laevatain/) | [울프가드](/ko/operators/wulfgard/) | [아케쿠리](/ko/operators/akekuri/) |
 | 전기 | [명하](/ko/operators/argent-flow/), [리노](/ko/operators/liino/), [장방이](/ko/operators/zhuang-fangyi/) | [아크라이트](/ko/operators/arclight/), [아비웨나](/ko/operators/avywenna/), [펠리카](/ko/operators/perlica/) | [안탈](/ko/operators/antal/) |
 | 냉기 | [라스트 라이트](/ko/operators/last-rite/), [사](/ko/operators/si/), [탕탕](/ko/operators/tangtang/), [이본](/ko/operators/yvonne/) | [알레쉬](/ko/operators/alesh/), [스노우샤인](/ko/operators/snowshine/), [자이히](/ko/operators/xaihi/) | [에스텔라](/ko/operators/estella/) |

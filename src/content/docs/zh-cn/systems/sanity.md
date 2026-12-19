@@ -3,8 +3,8 @@ title: "理智与协议空间"
 description: "理智是用于协议空间与重度能量淤积点的体力：每天恢复 200，上限 125 到 360。"
 appliesTo: "《明日方舟：终末地》国际版，1.7 版；数值出自游戏数据 1.7"
 caveat: "协议空间的等级 3、4、5 要到探索等级 3、5、6 才开放。重度能量淤积点需要探索等级 4；深潜模式是危境预演与危境再现唯一消耗理智的方式，需要探索等级 5。"
-lastVerified: 2026-12-09
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Sanity and Protocol Spaces"
   - "理智與協議空間"
@@ -12,9 +12,9 @@ aliases:
   - "이성과 프로토콜 공간"
 sources:
   - title: "游戏内教学「理智」「协议空间」「能量淤积点」，WikiTutorialPageTable（游戏数据 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
-  - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
+  - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "「向渊行」版本更新说明"
     url: https://endfield.gryphline.com/en-us/news/5200
   - title: "「丹青渡」版本更新说明"
@@ -262,6 +262,7 @@ sources:
 | 理性告别 | 力量提升、灼热伤害提升、追袭 | 枢纽区、供能高地、首墩、藏剑谷、北部禁区、祀的画、旧水坝 |
 | 探骊 | 力量提升、终结技充能效率提升、迸发 | 枢纽区、武陵城、清波寨、雪松林、祀的画 |
 | 悼亡诗 | 智识提升、攻击提升、夜幕 | 武陵城、首墩、雪松林 |
+| 明日之星 | 力量提升、终结技充能效率提升、强攻 | 枢纽区、武陵城、首墩、雪松林、旧水坝 |
 | 钢铁余音 | 敏捷提升、物理伤害提升、巧技 | 源石研究园、矿脉源区、清波寨、藏剑谷、应龙关、祀的画 |
 | 十二问 | 敏捷提升、攻击提升、附术 | 源石研究园、供能高地、首墩、应龙关、祀的画 |
 | 迷失荒野 | 智识提升、电磁伤害提升、附术 | 源石研究园、首墩、试验园区、应龙关 |

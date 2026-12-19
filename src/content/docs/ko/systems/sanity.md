@@ -3,8 +3,8 @@ title: "이성과 프로토콜 공간"
 description: "이성은 프로토콜 공간과 고위 에너지 응집점에 쓰는 스태미나로, 하루 200 회복되며 상한은 125~360이다."
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준"
 caveat: "프로토콜 공간의 레벨 3·4·5는 탐색 레벨 3·5·6에서 열린다. 고위 에너지 응집점에는 탐색 레벨 4가 필요하고, 위험한 리허설과 위험한 재현에서 이성을 쓰는 유일한 방법인 심층 모드에는 탐색 레벨 5가 필요하다."
-lastVerified: 2026-12-09
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Sanity and Protocol Spaces"
   - "理智與協議空間"
@@ -12,9 +12,9 @@ aliases:
   - "理性と協約空間"
 sources:
   - title: "게임 내 튜토리얼 「이성」 「프로토콜 공간」 「고위 에너지 응집점」, WikiTutorialPageTable(게임 데이터 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
-  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
+  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "「심연으로」 버전 업데이트 설명"
     url: https://endfield.gryphline.com/en-us/news/5200
   - title: "「단청도」 버전 업데이트 설명"
@@ -262,6 +262,7 @@ sources:
 | 이성적인 작별 | 힘 증가, 열기 피해 증가, 추격 | 거점 지역, 에너지 공급 고지, 수돈, 장검 골짜기, 북쪽 금지 구역, 사의 그림, 옛 댐 |
 | 검은 추적자 | 힘 증가, 궁극기 충전 효율 증가, 방출 | 거점 지역, 무릉성, 청파채, 눈 덮인 소나무 숲, 사의 그림 |
 | 망자의 노래 | 지능 증가, 공격력 증가, 어둠 | 무릉성, 수돈, 눈 덮인 소나무 숲 |
+| 떠오르는 별 | 힘 증가, 궁극기 충전 효율 증가, 강공 | 거점 지역, 무릉성, 수돈, 눈 덮인 소나무 숲, 옛 댐 |
 | 강철의 여운 | 민첩 증가, 물리 피해 증가, 기예 | 오리지늄 연구 구역, 광맥 구역, 청파채, 장검 골짜기, 응룡 관문, 사의 그림 |
 | 십이문 | 민첩 증가, 공격력 증가, 고통 | 오리지늄 연구 구역, 에너지 공급 고지, 수돈, 응룡 관문, 사의 그림 |
 | 황무지의 방랑자 | 지능 증가, 전기 피해 증가, 고통 | 오리지늄 연구 구역, 수돈, 실험 구역, 응룡 관문 |

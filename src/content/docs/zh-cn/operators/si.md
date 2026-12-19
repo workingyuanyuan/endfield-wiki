@@ -27,8 +27,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0740
   - title: "warfarin.wiki 祀页（游戏数据 1.7）"
     url: https://warfarin.wiki/en/operators/si
-  - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData 游戏数据表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki 的 Si 页"
     url: https://endfield.wiki.gg/wiki/Si
 ---
@@ -85,7 +85,7 @@ sources:
 | 类型 | 名称 | 消耗或冷却 |
 | --- | --- | --- |
 | 普通攻击 | 乘兴起笔 | — |
-| 战技 | 河山共影 | 100 点技力 |
+| 战技 | 河山共影 | 首次施放消耗 100 点技力 |
 | 连携技 | 成竹在胸 | 冷却 16 秒，等级 12 时 15 秒 |
 | 终结技 | 谁都不许扫兴 | 80 点终结技能量 |
 

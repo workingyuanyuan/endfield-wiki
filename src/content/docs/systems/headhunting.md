@@ -70,7 +70,7 @@ sources:
   - title: "NGA forum thread on the 300-pull operator of choice"
     url: https://bbs.nga.cn/read.php?tid=47737341
   - title: "In-game text of the headhunting screen, TextTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TextTable.json
   - title: Endfield Talos Wiki, Headhunting (rates, 65 and 80 pulls, 50% rate-up share, beginner banner)
     url: https://endfield.wiki.gg/wiki/Headhunting
 ---

@@ -1,5 +1,5 @@
 {
- "source": "https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg",
+ "source": "https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg",
  "rooms": {
   "control": {
    "en": "Control Nexus",
@@ -1782,6 +1782,82 @@
        "zh-CN": "进驻培养舱时，菌类质料的培养速度提升30%",
        "ja": "培養室配属時、菌類素材の培養速度+30%",
        "ko": "재배실에 배치 시, 버섯 재료의 육성 속도 30% 증가"
+      }
+     }
+    ]
+   }
+  ],
+  "mimino": [
+   {
+    "name": {
+     "en": "Glorious is the Laborer",
+     "zh-TW": "光榮的勞動者",
+     "zh-CN": "光荣的劳动者",
+     "ja": "労働者の誉れ",
+     "ko": "영광의 노동자"
+    },
+    "room": "growth",
+    "kind": "mood-drop-room",
+    "levels": [
+     {
+      "mark": "α",
+      "promotion": 1,
+      "value": 0.1,
+      "text": {
+       "en": "Assign to Growth Chamber to slow Mood Drop of all operators in it by 10%",
+       "zh-TW": "進駐培養艙時，艙室內幹員心情消耗降低10%",
+       "zh-CN": "进驻培养舱时，舱室内干员心情消耗降低10%",
+       "ja": "培養室配属時、船室内全員の体力消耗-10%",
+       "ko": "재배실에 배치 시, 선실에 있는 오퍼레이터의 컨디션 소모 속도 10% 감소"
+      }
+     },
+     {
+      "mark": "β",
+      "promotion": 3,
+      "value": 0.14,
+      "text": {
+       "en": "Assign to Growth Chamber to slow Mood Drop of all operators in it by 14%",
+       "zh-TW": "進駐培養艙時，艙室內幹員心情消耗降低14%",
+       "zh-CN": "进驻培养舱时，舱室内干员心情消耗降低14%",
+       "ja": "培養室配属時、船室内全員の体力消耗-14%",
+       "ko": "재배실에 배치 시, 선실에 있는 오퍼레이터의 컨디션 소모 속도 14% 감소"
+      }
+     }
+    ]
+   },
+   {
+    "name": {
+     "en": "Victory Through Unity",
+     "zh-TW": "團結的勝利",
+     "zh-CN": "团结的胜利",
+     "ja": "団結こそ勝利",
+     "ko": "단결의 승리"
+    },
+    "room": "control",
+    "kind": "mood-regen-all",
+    "levels": [
+     {
+      "mark": "β",
+      "promotion": 2,
+      "value": 0.12,
+      "text": {
+       "en": "Assign to Control Nexus to grant all operators' Mood Regen +12%",
+       "zh-TW": "進駐總控中樞時，所有幹員心情恢復提升12%",
+       "zh-CN": "进驻总控中枢时，所有干员心情恢复提升12%",
+       "ja": "指揮中枢配属時、全員の体力回復+12%",
+       "ko": "핵심 제어 중추에 배치 시, 모든 오퍼레이터의 컨디션 회복 속도 12% 증가"
+      }
+     },
+     {
+      "mark": "γ",
+      "promotion": 4,
+      "value": 0.16,
+      "text": {
+       "en": "Assign to Control Nexus to grant all operators' Mood Regen +16%",
+       "zh-TW": "進駐總控中樞時，所有幹員心情恢復提升16%",
+       "zh-CN": "进驻总控中枢时，所有干员心情恢复提升16%",
+       "ja": "指揮中枢配属時、全員の体力回復+16%",
+       "ko": "핵심 제어 중추에 배치 시, 모든 오퍼레이터의 컨디션 회복 속도 16% 증가"
       }
      }
     ]

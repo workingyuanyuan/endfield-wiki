@@ -1,10 +1,10 @@
 ---
 title: "名称対照"
-description: "『アークナイツ：エンドフィールド』のオペレーター35人と職業、属性、武器の種類、能力値、陣営、種族の日本語・英語・中国語名。"
+description: "『アークナイツ：エンドフィールド』のオペレーター36人と職業、属性、武器の種類、能力値、陣営、種族の日本語・英語・中国語名。"
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版、バージョン1.7。名称は各言語のゲームデータ 1.7 による"
 caveat: "ロッシの中国語名は繁体字で洛西、簡体字で洛茜と字が異なり、字体の変換ではない。"
-lastVerified: 2026-11-26
-effectiveDate: 2026-11-26
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Names in three scripts"
   - "名稱對照"
@@ -47,6 +47,7 @@ sources:
 | [リーフォン](/ja/operators/lifeng/) | Lifeng | 黎風 | 黎风 |
 | [リーノ](/ja/operators/liino/) | Liino | 梨諾 | 梨诺 |
 | [ミ・フ](/ja/operators/mi-fu/) | Mi Fu | 弭弗 | 弭弗 |
+| [ミミノ](/ja/operators/mimino/) | Mimino | 米米諾 | 米米诺 |
 | [ペリカ](/ja/operators/perlica/) | Perlica | 佩麗卡 | 佩丽卡 |
 | [ポグラニチニク](/ja/operators/pogranichnik/) | Pogranichnik | 駿衛 | 骏卫 |
 | [プチエナ](/ja/operators/purrchena/) | Purrchena | 噗切娜 | 噗切娜 |

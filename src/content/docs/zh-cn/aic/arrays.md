@@ -32,17 +32,17 @@ sources:
   - title: warfarin.wiki 游戏内教学「高效辉铜产线」（游戏数据 1.7）
     url: https://warfarin.wiki/en/tutorials/wiki_tut_fac_copper_bright_cube
   - title: "阵列表 FactoryFormationTable、FactoryFormationLevelTable、FactoryFormationTransTable（游戏数据 1.7）：阵列种类、等阶与赋予概率"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFormationTransTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFormationTransTable.json
   - title: "明晦炉表 FactoryFormationStakeTable（游戏数据 1.7）：息壤气与阵列范围"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryFormationStakeTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryFormationStakeTable.json
   - title: "设备表 FactoryBuildingTable（游戏数据 1.7）：耗电、接口与占地"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryBuildingTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryBuildingTable.json
   - title: "配方表 FactoryMachineCraftTable（游戏数据 1.7）：平衡炉与重建物资"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactoryMachineCraftTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactoryMachineCraftTable.json
   - title: "工业计划表 FacSTTNodeTable（游戏数据 1.7）：阵列相关技术"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FacSTTNodeTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FacSTTNodeTable.json
   - title: "重建表 WonderStageTable（游戏数据 1.7）：阶段与物资"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WonderStageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WonderStageTable.json
 ---
 
 ## 设备

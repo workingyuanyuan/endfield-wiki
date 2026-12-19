@@ -3,15 +3,15 @@ title: "Alesh's file"
 description: "Alesh's 6 operator files, 80 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "阿列什的檔案"
   - "阿列什的档案"
   - "アレッシュのプロファイル"
   - "알레쉬의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: September 1 \
 > RACE: Anaty \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive (infected), based on medical examination reports. 
+> Oripathy positive (infected), based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
@@ -36,7 +36,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Alesh is currently an angler and fin vendor. He is now working at Endfield Industries following the recommendations of our UWST liaison "Seagull". After evaluations, we believe that the operator is capable of serving as a liaison or covert ops agent in the frontiers. 
+> Operator Alesh is currently an angler and fin vendor. He is now working at Endfield Industries following the recommendations of our UWST liaison "Seagull". After evaluations, we believe that the operator is capable of serving as a liaison or covert ops agent in the frontiers.
 >
 > When Operator Alesh arrived at Endfield, he placed a fresh fin of unknown species on my desk. It smelled of the sea and exhibited a bright sheen. When Alesh realized that I do not require any dietary proteins, he immediately offered to perform taxidermy on the catch and mount it on the wall to commemorate our meeting. \
 > After a moment of silence, I transferred the fin to the Chief Logistics Office, completed his onboarding process, and signed a regional liaison agreement as well as a covert operations agreement. He summarized his understanding of his duties with this line: "Angling, but not for the roast." \
@@ -70,7 +70,7 @@ sources:
 > 17:45-19:45: Night angling at deeper waters. Final push during sunset. Specifically targets "great fins" that tend to be cautious and alert. These specimens are most active during sunset. This is also the time when enemies are most likely to make their mistakes. \
 > 20:00-21:00: Dinner time. Organizes his catch for the day. Records the angling results and daily "fintel" he gathered from all that talking. \
 > 21:00-22:00: Rest time. Relaxes on the balcony and gazes at the stars with his only eye. Occasionally gets reminded of those eventful nights... The turf wars are distant memories, yet they also felt like undercurrents that could suddenly snag him while he angles. \
-> 22:00: Prepares the bait. Checks his angling gear. "Who'll be the fin for tomorrow?" 
+> 22:00: Prepares the bait. Checks his angling gear. "Who'll be the fin for tomorrow?"
 >
 > Anecdotes about Alesh\
 > The new liaison arrived at the secret locale at the corner of the wharf for the first time. The owner of the fin stall laid motionless on a bench with a book on his face. \
@@ -83,7 +83,7 @@ sources:
 
 *Reach trust: 300*
 
-> The Popper Tactic was first proposed by Operator Alesh. Its theoretical basis was based on poppers, a type of lures often used by hobby anglers. According to Alesh's extremely detailed yet unverifiable explanations, the popper is a fake, buoyant fin. Poppers are meant to dance, glimmer, wag their tails, annoy, and finally piss off the foul tempered big fins to the point that they burst out of the deep. Simply put, poppers do this: "Dun wanna move? Whatever. Watch me pollute your turf, play dead, and nab your stuff till you come out and beat me — And then you'll realize that I got a co-star on stage with me." 
+> The Popper Tactic was first proposed by Operator Alesh. Its theoretical basis was based on poppers, a type of lures often used by hobby anglers. According to Alesh's extremely detailed yet unverifiable explanations, the popper is a fake, buoyant fin. Poppers are meant to dance, glimmer, wag their tails, annoy, and finally piss off the foul tempered big fins to the point that they burst out of the deep. Simply put, poppers do this: "Dun wanna move? Whatever. Watch me pollute your turf, play dead, and nab your stuff till you come out and beat me — And then you'll realize that I got a co-star on stage with me."
 >
 > What? I need to explain what happened recently? Oh, that was just a basic covert ops job. Convoy needed to get through Route 17 but that LBs love the place. The bandits seized cargo, kidnapped people, and even took over radio stations. Late Night Traffic Radio literally became a stinking cesspit of crude breakkae. \
 > I was about to go fix my rod, you know, when I got the mission notification. And when I read the words "basic covert operations", I suddenly got overwhelmed by work procrastination. Anyway, before I left for the job, I took a look at the map and mumbled: "Ugh. Let's try the popper." \

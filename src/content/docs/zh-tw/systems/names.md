@@ -1,10 +1,10 @@
 ---
 title: "名稱對照"
-description: "《明日方舟：終末地》35 名幹員及其職業、屬性、武器類型、陣營與種族的三種文字名稱。"
+description: "《明日方舟：終末地》36 名幹員及其職業、屬性、武器類型、陣營與種族的三種文字名稱。"
 appliesTo: "《明日方舟：終末地》國際版，1.7 版；名稱出自三種語言的遊戲資料 1.7"
 caveat: "洛西的簡體中文名是洛茜，用字不同，不只是繁簡轉換。"
-lastVerified: 2026-11-26
-effectiveDate: 2026-11-26
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Names in three scripts"
   - "名称对照"
@@ -47,6 +47,7 @@ sources:
 | [Lifeng](/zh-tw/operators/lifeng/) | 黎風 | 黎风 |
 | [Liino](/zh-tw/operators/liino/) | 梨諾 | 梨诺 |
 | [Mi Fu](/zh-tw/operators/mi-fu/) | 弭弗 | 弭弗 |
+| [Mimino](/zh-tw/operators/mimino/) | 米米諾 | 米米诺 |
 | [Perlica](/zh-tw/operators/perlica/) | 佩麗卡 | 佩丽卡 |
 | [Pogranichnik](/zh-tw/operators/pogranichnik/) | 駿衛 | 骏卫 |
 | [Purrchena](/zh-tw/operators/purrchena/) | 噗切娜 | 噗切娜 |

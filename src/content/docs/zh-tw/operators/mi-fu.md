@@ -25,8 +25,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0758
   - title: "warfarin.wiki 弭弗頁（遊戲資料 1.7）"
     url: https://warfarin.wiki/en/operators/mifu
-  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki 的 Mi Fu 頁"
     url: https://endfield.wiki.gg/wiki/Mi_Fu
 ---
@@ -86,7 +86,7 @@ sources:
 | 類型 | 名稱 | 消耗或冷卻 |
 | --- | --- | --- |
 | 普通攻擊 | 劍行拳意 | — |
-| 戰技 | 清波三藝 | 100 點技力 |
+| 戰技 | 清波三藝 | 首次施放消耗 100 點技力 |
 | 連攜技 | 拳出無悔 | 冷卻 20 秒，等級 12 時 19 秒 |
 | 終結技 | 絕心 | 80 點終結技能量 |
 

@@ -30,8 +30,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0751
   - title: "warfarin.wiki, 라스트 라이트(게임 데이터 1.7)"
     url: https://warfarin.wiki/en/operators/last-rite
-  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Last Rite"
     url: https://endfield.wiki.gg/wiki/Last_Rite
 ---

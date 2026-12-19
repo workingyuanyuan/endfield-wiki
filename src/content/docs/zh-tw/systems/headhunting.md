@@ -70,7 +70,7 @@ sources:
   - title: "NGA 論壇討論串：基礎尋訪 300 次自選"
     url: https://bbs.nga.cn/read.php?tid=47737341
   - title: "遊戲內尋訪畫面的文字，TextTable（遊戲資料 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TextTable.json
   - title: Endfield Talos Wiki 的 Headhunting 頁（機率、65 與 80 次、50% 機率提升比例、新手尋訪）
     url: https://endfield.wiki.gg/wiki/Headhunting
 ---

@@ -1,17 +1,17 @@
 ---
 title: "プロファイル"
-description: "『アークナイツ：エンドフィールド』のオペレーター35人のプロファイル、ボイス、チャット。"
+description: "『アークナイツ：エンドフィールド』のオペレーター36人のプロファイル、ボイス、チャット。"
 appliesTo: "『アークナイツ：エンドフィールド』グローバル版。ゲームデータ1.7のテキスト"
 caveat: "各言語のテキストはゲームのその言語版であり、文ごとに一致するとは限らない。"
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "Operator files"
   - "幹員檔案"
   - "干员档案"
   - "오퍼레이터 파일"
 sources:
-  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 | オペレーター | プロファイル | ボイス | チャット |
@@ -39,6 +39,7 @@ sources:
 | [リーフォンのプロファイル](/ja/story/lifeng/) | 6 | 83 | 4 |
 | [リーノのプロファイル](/ja/story/liino/) | 6 | 81 | 3 |
 | [ミ・フのプロファイル](/ja/story/mi-fu/) | 6 | 81 | 0 |
+| [ミミノのプロファイル](/ja/story/mimino/) | 6 | 81 | 0 |
 | [ペリカのプロファイル](/ja/story/perlica/) | 6 | 84 | 13 |
 | [ポグラニチニクのプロファイル](/ja/story/pogranichnik/) | 6 | 82 | 3 |
 | [プチエナのプロファイル](/ja/story/purrchena/) | 6 | 81 | 0 |

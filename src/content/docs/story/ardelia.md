@@ -3,15 +3,15 @@ title: "Ardelia's file"
 description: "Ardelia's 6 operator files and 81 voice lines."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "艾爾黛拉的檔案"
   - "艾尔黛拉的档案"
   - "アルデリアのプロファイル"
   - "아델리아의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: October 18 \
 > RACE: Caprinae \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Normal \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Ardelia is an expert geologist from Rhodes Island. She specializes in volcanic hazards and has made significant contributions to Talos-II's geological research. Now employed by Endfield, she spends much of her time conducting site investigation. 
+> Ardelia is an expert geologist from Rhodes Island. She specializes in volcanic hazards and has made significant contributions to Talos-II's geological research. Now employed by Endfield, she spends much of her time conducting site investigation.
 >
 > Ardelia is one of those rare minds at the forefront of scientific discovery. What sets her apart isn't just her expertise, but her perseverance, fearless spirit, and above all, her genuine love for science and unquenchable curiosity. Without dedicated researchers like her, we might never truly understand the world we live in. \
 > You'll often find her venturing out alone — collecting samples, studying geological structures, and transforming observations into theories. Thanks to her efforts, Endfield has gained a much deeper understanding of Talos-II's geology and the threats posed by the Blight. Her research has laid the groundwork for emergency plans in case of Blight outbreaks. I have great respect for Ardelia — for her humility, grace, and unwavering sense of purpose. It's as if she carries an endless well of strength, always certain of the path she must follow. \
@@ -111,14 +111,14 @@ sources:
 > Mr. Dolly's Game IV \
 > The day Ardelia boarded Dijiang with her sample box, she realized something was missing. \
 > "Where's Mr. Dolly...?" \
-> Invisible to most people, this fluffy creature was already happily wandering around Dijiang. 
+> Invisible to most people, this fluffy creature was already happily wandering around Dijiang.
 >
 > In plain sight, Xaihi bowed apologetically to the empty space and said, "My sincere apologies, I did not mean to step on you, noble invisible being." \
 > "Something just barged in here!" "Who licked half the hotpot soup base!" The canteen buzzed with surprised shouts. \
 > "Who changed my alarm sound to 'baa baa baa'!? Oh no, oh no... I'm going to be so late for sword practice!" \
 > "It must be a ghost! And it's pink! Oooohhh, I'm calling dibs!" Yvonne dashed down the hallway excitedly. \
 > When Ardelia arrived, she found the Endministrator crouched by the door, slowly extending a hand, as if waiting for some silent consent. \
-> Mr. Dolly gazed at the Endministrator a moment before leaning in, letting the fingers sink into its thick wool, without a word. 
+> Mr. Dolly gazed at the Endministrator a moment before leaning in, letting the fingers sink into its thick wool, without a word.
 >
 > "That devout sister... pays little mind to anything beyond the pursuit of wisdom." \
 > "The cheerful chef? Oh, he hides weightier thoughts behind that grin. Don't mistake his ease for carelessness, not until his burdens are settled." \

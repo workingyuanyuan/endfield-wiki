@@ -3,15 +3,15 @@ title: "Liino's file"
 description: "Liino's 6 operator files, 81 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "梨諾的檔案"
   - "梨诺的档案"
   - "リーノのプロファイル"
   - "리노의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,20 +24,20 @@ sources:
 > DOB: July 27 \
 > RACE: Sarkaz \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive, based on medical examination reports. 
+> Oripathy positive, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Normal \
 > COMBAT SKILL: Normal \
 > TACTICAL ACUMEN: Standard \
-> ORIGINIUM ARTS ASSIMILATION: Excellent 
+> ORIGINIUM ARTS ASSIMILATION: Excellent
 >
 > Although Liino isn't concerned about it, given her status as an idol, we strongly recommend tighter security for the relevant files to prevent any unintended issues. \
 > — HR Division
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Liino is a rising star in the Civilization Band's pop culture scene, widely known as the "Morning Star of La Fantoma". She joined Endfield Industries for personal reasons and currently handles parts of its external communications and public outreach efforts. 
+> Operator Liino is a rising star in the Civilization Band's pop culture scene, widely known as the "Morning Star of La Fantoma". She joined Endfield Industries for personal reasons and currently handles parts of its external communications and public outreach efforts.
 >
 > Despite her popularity in the entertainment industry, Operator Liino is far more approachable than most people would expect from an idol. She has occasionally played up a softer, more delicate image when interacting with Engineering Division operators to secure personal favors, including access to certain areas aboard Dijiang. Following several friendly reminders from Supervisor Perlica, such behavior has become far less common. \
 > One thing worth noting is that Liino rarely talks about her family. According to the files she submitted, her parents passed away in an accident when she was eight, and she was the only survivor. \
@@ -51,10 +51,10 @@ sources:
 
 > Even after joining Endfield, Miss Liino remains largely focused on her performance schedule. Still, she handles every assignment from the Endministrator, from routine duties to assisting intelligence operators with evaluating potential partners, with remarkable enthusiasm and professionalism, always producing excellent results. \
 > Medical staff have frequently pointed out that Miss Liino's eating and sleeping habits are significantly more erratic than those of most operators, with sharp changes that closely follow the intensity of her schedule. Over time, those who have worked with her have come to see that she is deeply perfectionistic in nature, applying the same standards to all tasks she accepts as she does to her performances. Even minor imperfections are difficult for her to accept, and she will relentlessly refine her work until it matches her vision. \
-> Every now and then, the Medical Division sends someone to check on Miss Liino. Once the Endministrator talks her into it, she'll usually play along — for a little while, at least. 
+> Every now and then, the Medical Division sends someone to check on Miss Liino. Once the Endministrator talks her into it, she'll usually play along — for a little while, at least.
 >
 > By Talos... She's been at that proposal for almost 30 hours now! Do Djall not sleep or something? \
-> — An anonymous operator who once worked with Liino 
+> — An anonymous operator who once worked with Liino
 >
 > Bedtime? Mealtime? Hmm ... the only time that matters is showtime! I've got a dream stage to build! \
 > — Liino
@@ -64,7 +64,7 @@ sources:
 *Reach trust: 300*
 
 > I've never really trusted my memory, and I don't keep a diary. \
-> But when I got back to my place at the Asphalt Roundabout and took out that album with Miss Liino's signature on it, all the happy memories from that day came rushing back. I just had to write this down. 
+> But when I got back to my place at the Asphalt Roundabout and took out that album with Miss Liino's signature on it, all the happy memories from that day came rushing back. I just had to write this down.
 >
 > I've never been to La Fantoma before this fan meeting. Even though I booked my hotel a month in advance, I still got lost. Thankfully, a kind Feline helped me find my way. A lot of the guests there were probably fans like me. The front desk noticed my Liino plushie on my bag, told me the fastest route to the venue, and even suggested a nearby café. \
 > "It's the one Miss Liino mentioned in her interview! You might wanna try their signature drink." \
@@ -78,12 +78,12 @@ sources:
 > Yet somehow, she seemed to hear them anyway. She picked up the thread so naturally. \
 > "You still remember that song? It's gonna be in my next album! If you like it so much, you should come to Liino's concert next month. Liino will sing the full version live!" \
 > Then she placed the already-signed album into my hands, smiled, and said: \
-> "I hope I'll see you there, Evelyn!" 
+> "I hope I'll see you there, Evelyn!"
 >
 > Looking back, everything felt like a dream. \
 > I think I finally understand how those super passionate fans feel. When you're looking at someone that shines that brightly, it's impossible not to think ... "I wish I could see her again." \
 > I really, really hope I'll get to see Liino again someday. La Fantoma, New Wrankwood, Simonch, or even somewhere way farther away, I'd go without hesitation. \
-> I really would. 
+> I really would.
 >
 > — "A Fan Meeting I'll Never Forget" by a Bus Station Clerk Who Traveled Alone to Valley IV for Liino
 
@@ -97,7 +97,7 @@ sources:
 > However, while compiling this article, I have also come across growing doubts surrounding Liino's meteoric rise to fame — and her so-called "Djall" identity now appears to be at the very center of the storm. One informant even told me that his own sister became an obsessive fan of Liino after hearing just a single song, despite having shown no interest in idols beforehand. In recent days, similar stories have been popping up at an alarming rate. Some even speculate she is weaving ancient Djall witchcraft into her music. While the academic world firmly insists there is no evidence for so-called "recordable witchcraft", that has done little to stop the rumor mill, and the theory has been regarded by some as relatively credible. \
 > Liino's rapid rise in popularity may stem from a planned corporate campaign, with Djall witchcraft possibly playing a role in amplifying its effect. If true, her real capabilities may fall short of the phenomenon surrounding her. \
 > It is hard not to wonder how the traditional idol industry of Talos II has ended up in such a state, raising deeper questions about the forces behind it. \
-> — Weekly Art, Issue 143, Star News Column 
+> — Weekly Art, Issue 143, Star News Column
 >
 > "Whispers Behind the Curtain: Pro Doubts Cast on Mega Idol's First-Ever Concert" \
 > Just last month, Liino, one of the Civilization Band's fastest-rising idols, held her very first concert on the coast of La Fantoma. \
@@ -107,20 +107,20 @@ sources:
 > So it appears this rising idol has a long way to go vocally, and her flashy, over-the-top performances can't quite hide that fact. \
 > How deeply disappointing. An idol with real ambition and talent, yet held back by such a glaring weakness. What a pity! \
 > Let this serve as a cautionary example for other emerging idols in the industry: polish your skills! After all, an idol who only caters to fan activities is unlikely to go far. \
-> — Weekly Art, Issue 151, Star News Column 
+> — Weekly Art, Issue 151, Star News Column
 >
 > "Has Liino Been Misjudged? Rising Idol Speaks Out in Interview" \
 > Liino, the acclaimed rising idol, recently sat down for another exclusive interview with the La Fantoma Recording Industry Association. The nearly thirty-minute conversation covered recent controversies and her upcoming performance schedule. \
 > Contrary to expectations, Liino appeared remarkably candid regarding her Djall identity. Rather than attempting to avoid the subject, she openly acknowledged the criticism and stated that she understood why such doubts existed. As for performance style, she stated that she was willing to accept sincere feedback from audiences and continue refining herself as an idol. \
 > The interview ultimately left a somewhat more positive impression than expected. Whether Liino can truly live up to her words, however, will require further observation. \
 > Editor's Note: This article was written before Liino's latest fan event. The opinions expressed above were not influenced in any way by Liino's sincere on-stage thanks toward the Weekly Art editorial department. \
-> — Weekly Art, Issue 155, Star News Column 
+> — Weekly Art, Issue 155, Star News Column
 >
 > "Liino Drops New Demo 'Starlight Over New Wrankwood — Over a Million Streams Already!" \
 > This Sunday, Liino finally gave fans what they'd been waiting for — the demo of "Starlight Over New Wrankwood", the lead single from her upcoming album. \
 > This is her first time blending classical music influences with modern pop production, and she's already showing a bold new side to her music. Fans are loving it: "Miss Liino is amazing! This song is beautiful!" \
 > Within a short time of release, the demo had already surpassed one million streams. If this preview is any indication, even bigger surprises may be waiting when the full album arrives. \
-> — Weekly Art, Issue 158, Star News Column 
+> — Weekly Art, Issue 158, Star News Column
 >
 > "Morning Star" Lands at Valley IV — Charity Concert Set to Shine!" \
 > Liino, currently one of the most talked-about rising idols of Talos II, is said to be heading to Valley IV. Insider reports suggest she has been invited as a special guest for a charity concert organized by the Brady Mining Group, with plans to deliver a solo performance on site. \

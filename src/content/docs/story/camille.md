@@ -3,15 +3,15 @@ title: "Camille's file"
 description: "Camille's 6 operator files, 81 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "卡繆的檔案"
   - "卡缪的档案"
   - "カミーユのプロファイル"
   - "카뮤의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,20 +24,20 @@ sources:
 > DOB: November 20 \
 > RACE: Sarkaz \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
 > COMBAT SKILL: Standard \
 > TACTICAL ACUMEN: Standard \
-> ORIGINIUM ARTS ASSIMILATION: Outstanding 
+> ORIGINIUM ARTS ASSIMILATION: Outstanding
 >
 > Inquiries have already been made to Seš'qa. However, the exact influences on Camille's Originium Arts Assimilation by the act of sharing blood remain uncertain. \
 > — A Sarkazian operator
 
 ### HUMAN RESOURCES SUMMARY
 
-> Camille Arno, Seš'qa's Agaš'mekanaz (Keeper of Wisdom), sought a partnership with Endfield Industries in a personal capacity. Following a recommendation from the Endministrator, he currently holds a position within the Specialist Tech Division. 
+> Camille Arno, Seš'qa's Agaš'mekanaz (Keeper of Wisdom), sought a partnership with Endfield Industries in a personal capacity. Following a recommendation from the Endministrator, he currently holds a position within the Specialist Tech Division.
 >
 > Operator Camille's parents were members of the joint science expedition from Terra. He himself was born and raised in Seš'qa. However, due to the requirements of his job and his past experiences, Camille has lived outside the floating city for many years. \
 > Although Camille claims to be "hunting" a criminal kin, his extremely long yet blank curriculum vitae suggests that he has quietly swapped his roles of "hunter" and "prey". The entire corpus of his social relations, personal background ... or his "life", if we were to adopt a broader definition, has been completely destroyed across a period of several decades. \
@@ -70,7 +70,7 @@ sources:
 > \5. Bridge Approach Camp: Several Landbreakers had left or joined the retreating column. Only a few fuzzy videos have been captured. Final position has been abandoned. \
 > \6. United Parking Lot, Originium Power Plant: Focus all cameras on Camille Arno and the Endministrator of Endfield Industries. Monitor the activities of these two individuals. \
 > ...... \
-> This report proves that an unknown party has deployed a well-hidden monitoring system throughout the region of Valley IV. 
+> This report proves that an unknown party has deployed a well-hidden monitoring system throughout the region of Valley IV.
 >
 > Nobody could have imagined that the Endministrator returned from this trip with several thousand hours worth of video recordings. The discovery, found in an abandoned underground facility, left every analyst in shock. It proves that an organization has been acting from the shadows of Valley IV, silently observing every action of everyone, and pulling secret strings to exert control over the region. \
 > When the analysts realized that the cameras were implanted within the Landbreakers to avoid detection (Camille mentioned how the perpetrator abandoned them without second thought), they knew why Seš'qa chose to assign an Agaš'mekanaz to the task. Fortunately, after Camille Arno arrived at Valley IV, all the cameras were assigned to monitor his movement and activities. The period of monitoring happens to overlap with Endfield activities in the region. We can safely assume that no pieces of critical intel have been leaked. The lack of leakage is also why none of our operators noticed the unwarranted third-party monitoring. \
@@ -106,7 +106,7 @@ sources:
 > He was born with you. You were the closest friends, yet you always fought and argued. You could not help but peer into his eyes to look at your own reflections... He was the rule and the control by which you were measured against, and the very conduit by which you fed from the world. He, on the other hand, relied upon you, respected you, and envied you. The days passed and your reflection within his eyes grew ever more perfect. \
 > Then one day it came. The first crack appeared in the mirror. The cracks spread, and the mirror shattered. Your image was gone. The storm descended, the fates murmured, and the oceans drove back into the deep. You gained a scar that would never heal, lost half of your soul, and were forced to raise your weapon against him. It was the only way with which you could pierce the hatred that burned deeper than love and restore what was broken to completion. \
 > And that moment, you still had not realized — \
-> — that you were his first mirror. 
+> — that you were his first mirror.
 >
 > DOCUMENT: A Faded News Cutting \
 > Landbreakers Raid Towns - Seš'qa Planning to Create an Anti-Witchcraft Organization \

@@ -1,17 +1,17 @@
 ---
 title: "오퍼레이터 파일"
-description: "《명일방주: 엔드필드》 오퍼레이터 35명의 파일, 음성, 채팅."
+description: "《명일방주: 엔드필드》 오퍼레이터 36명의 파일, 음성, 채팅."
 appliesTo: "《명일방주: 엔드필드》 글로벌 서비스. 게임 데이터 1.7의 텍스트"
 caveat: "각 언어의 텍스트는 게임의 해당 언어판이며, 문장 단위로 일치하지 않을 수 있다."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "Operator files"
   - "幹員檔案"
   - "干员档案"
   - "プロファイル"
 sources:
-  - title: "rmxlinux/EndfieldData 게임 데이터 테이블(1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData 게임 데이터 테이블(1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 | 오퍼레이터 | 파일 | 음성 | 채팅 |
@@ -39,6 +39,7 @@ sources:
 | [여풍의 파일](/ko/story/lifeng/) | 6 | 83 | 4 |
 | [리노의 파일](/ko/story/liino/) | 6 | 81 | 3 |
 | [미브의 파일](/ko/story/mi-fu/) | 6 | 81 | 0 |
+| [미미노의 파일](/ko/story/mimino/) | 6 | 81 | 0 |
 | [펠리카의 파일](/ko/story/perlica/) | 6 | 84 | 13 |
 | [포그라니치니크의 파일](/ko/story/pogranichnik/) | 6 | 82 | 3 |
 | [푸치나의 파일](/ko/story/purrchena/) | 6 | 81 | 0 |

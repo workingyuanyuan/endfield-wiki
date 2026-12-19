@@ -27,8 +27,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0740
   - title: "warfarin.wiki, Si (game data 1.7)"
     url: https://warfarin.wiki/en/operators/si
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Si"
     url: https://endfield.wiki.gg/wiki/Si
 ---
@@ -85,7 +85,7 @@ Each weapon has three Essence stats, one per weapon skill; an Essence raises eve
 | Slot | Name | Cost or cooldown |
 | --- | --- | --- |
 | Basic attack | Artistic Urge | — |
-| Battle skill | Brushwork Realm | 100 SP |
+| Battle skill | Brushwork Realm | First cast: 100 SP |
 | Combo skill | Fully Envisioned | Cooldown 16 s, 15 s at level 12 |
 | Ultimate | No One Spoils the Fun | 80 Ultimate Energy |
 

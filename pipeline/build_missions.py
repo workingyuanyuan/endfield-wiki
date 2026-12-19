@@ -40,9 +40,9 @@ def chapter_link(c, lang):
 
 def source_titles(lang, mid='', parts=()):
     return [
-        L(lang, 'rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)', 'rmxlinux/EndfieldData 遊戲資料表（1.7，2026-11-25）',
-          'rmxlinux/EndfieldData 游戏资料表（1.7，2026-11-25）', 'rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-11-25）',
-          'rmxlinux/EndfieldData 게임 데이터 테이블(1.7, 2026-11-25)'),
+        L(lang, 'rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)', 'rmxlinux/EndfieldData 遊戲資料表（1.7，2026-12-16）',
+          'rmxlinux/EndfieldData 游戏资料表（1.7，2026-12-16）', 'rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）',
+          'rmxlinux/EndfieldData 게임 데이터 테이블(1.7, 2026-12-16)'),
         [L(lang, f'rmxlinux/EndfieldData, mission {i} (1.7)', f'rmxlinux/EndfieldData 任務 {i}（1.7）', f'rmxlinux/EndfieldData 任务 {i}（1.7）',
            f'rmxlinux/EndfieldData、任務 {i}（1.7）', f'rmxlinux/EndfieldData 임무 {i}(1.7)') for i in parts],
         L(lang, 'rmxlinux/EndfieldData, level scripts (1.7)', 'rmxlinux/EndfieldData 關卡腳本（1.7）', 'rmxlinux/EndfieldData 关卡脚本（1.7）',

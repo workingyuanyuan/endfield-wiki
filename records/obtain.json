@@ -29,6 +29,31 @@
     "ja": "プチエナの印 ×5 と星5武器スイーツタイム（片手剣）×6",
     "ko": "푸치나의 증표 ×5와 5성 무기 간식 시간(한손검) ×6"
    }
+  },
+  "mimino": {
+   "version": "1.7",
+   "notice": "0740",
+   "event": {
+    "en": "Workers' Guards: Roll Call",
+    "zh-TW": "行軍者的報到",
+    "ja": "ただいま着任であります！",
+    "ko": "행군 부대의 도착 보고"
+   },
+   "opens": {
+    "kind": "time",
+    "at": "2026-12-16 12:00"
+   },
+   "closes": {
+    "kind": "versionEnd",
+    "version": "1.7"
+   },
+   "maxPotential": true,
+   "with": {
+    "en": "Star of Tomorrow (Handcannon)",
+    "zh-TW": "明日之星（手銃）",
+    "ja": "ライジングスター（拳銃）",
+    "ko": "떠오르는 별(권총)"
+   }
   }
  },
  "added": {
@@ -42,6 +67,7 @@
   "typhoeus": "1.5",
   "purrchena": "1.5",
   "si": "1.6",
-  "argent-flow": "1.6"
+  "argent-flow": "1.6",
+  "mimino": "1.7"
  }
 }

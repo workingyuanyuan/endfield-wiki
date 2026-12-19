@@ -70,7 +70,7 @@ sources:
   - title: "NGA 포럼 스레드: 기초 헤드헌팅 300회 선택 호출"
     url: https://bbs.nga.cn/read.php?tid=47737341
   - title: "게임 내 헤드헌팅 화면 텍스트, TextTable(게임 데이터 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TextTable.json
   - title: "Endfield Talos Wiki, Headhunting(확률, 65회와 80회, 50% 픽업 비율, 신입 헤드헌팅)"
     url: https://endfield.wiki.gg/wiki/Headhunting
 ---

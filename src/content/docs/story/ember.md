@@ -3,15 +3,15 @@ title: "Ember's file"
 description: "Ember's 6 operator files, 81 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "餘燼的檔案"
   - "余烬的档案"
   - "エンバーのプロファイル"
   - "엠버의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,19 +24,19 @@ sources:
 > DOB: April 10 \
 > RACE: Sankta \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy positive (infected), based on medical examination reports. 
+> Oripathy positive (infected), based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
 > COMBAT SKILL: Excellent \
 > TACTICAL ACUMEN: Excellent \
-> ORIGINIUM ARTS ASSIMILATION: Standard 
+> ORIGINIUM ARTS ASSIMILATION: Standard
 >
 > Operator Ember has multiple instances of combat trauma throughout her body that have yet to fully heal. Despite her sub-optimal physical condition, she has achieved stellar performance in her physical examinations. Though Ember claims to have experience in self-treatment to sustain operational performances, close monitoring of her health and recovery is strongly advised to prevent regression.
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Ember served in an assault banner of the Order of Steel Oath. She saw active service on the northern front against the Aggeloi before returning to the Civilization Band to manage the posthumous affairs of her late comrades and recruit new soldiers. Following a recommendation from Order Castellan Gerald "The Sanctified" Zasso, Ember began collaborating with Endfield Industries and carrying out various operations on their behalf. 
+> Operator Ember served in an assault banner of the Order of Steel Oath. She saw active service on the northern front against the Aggeloi before returning to the Civilization Band to manage the posthumous affairs of her late comrades and recruit new soldiers. Following a recommendation from Order Castellan Gerald "The Sanctified" Zasso, Ember began collaborating with Endfield Industries and carrying out various operations on their behalf.
 >
 > Ember is a team player and never hesitates in sharing her thoughts. She is also an extremely sensitive listener. As an Oathkeeper soldier, she appreciates the importance of discourse. The duration of this particular interview is about 37% shorter than the average. We recommend adopting the relevant recordings in the Select Examples of Effective Communication of this division. \
 > Also, pursuant to Supervisor Perlica's requests, the following reminder shall be re-emphasized: Although Ember herself expressed no particular concerns, unnecessary questioning of her past remains an offense to her personal dignity. Anything could have happened in a battlefield, and anyone who endured and survived such extreme adversities shall deserve the utmost respect. \
@@ -45,7 +45,7 @@ sources:
 ### FILE 1
 
 > The assault banner often carry out Ankhor-busting missions, and is often nicknamed the "Nail" by fellow Oathkeepers. Unlike blades, bullets, or spear heads, nails require a sharp point, a strong, stiff shaft, and a sturdy head. Everything matched the properties of the assault banner. They would pierce through the defenses, hit the mark, survive the encirclement, and wait for the main hammering strike to silence the Ankhor permanently. \
-> As an elite and exemplary member of an assault banner, it would seem that Ember was born for this role. She has extensive experiences in performing hot combat drops and team battles. She is also skilled at suppressing enemies and supporting allies in mid- to close-range combat operations. Ember also wields Originium Arts that can burn enemies or offer basic first-aid to her allies. It is also rather surprising that Ember does not prefer fighting with guns like most Sankta. Nevertheless, she is a dream soldier for any commander: skilled, professional, steadfast, experienced, and always aware of her mission and actions. 
+> As an elite and exemplary member of an assault banner, it would seem that Ember was born for this role. She has extensive experiences in performing hot combat drops and team battles. She is also skilled at suppressing enemies and supporting allies in mid- to close-range combat operations. Ember also wields Originium Arts that can burn enemies or offer basic first-aid to her allies. It is also rather surprising that Ember does not prefer fighting with guns like most Sankta. Nevertheless, she is a dream soldier for any commander: skilled, professional, steadfast, experienced, and always aware of her mission and actions.
 >
 > "The war in the north is an arithmetic problem. A 5-point enemy force can only be engaged with a 6-point formation, because our 8-point forces must be held in reserve to take down 7-point enemies. It is not uncommon to fight 200-point Aggeloi forces with a 100-point company. Every score we miss must be avenged with interest." \
 > "The assault banner is our force multiplier. Without them, we have no hope of victory. If we lose them, everything we've fought and bled for so far will be lost as well. I believe you now have a better understanding of the caliber of people who get to become the Oathkeepers' nails."
@@ -96,7 +96,7 @@ sources:
 > 2300 hours, February 18: All Ankhors eliminated. About 80% of the Aggeloi were neutralized. The remnants withdrew to the areas beyond the Aurora circle. Pursuit was no longer possible. \
 > For this battle, our two standards report a loss of 623 killed and 854 severely wounded. Our carrier mothership was forced to return to port for major repairs. Heavy losses were suffered by the foot banners Stone Claws, Weregild, and Thorned Razors. These banners have since been merged and re-organized. Assault banners Flood Peak, Blazing Fire, and Black Wings have been removed from our roster. One Oathkeeper, though no longer combat-capable, remains in the assault banner Gray Wedge. Pursuant to a signed directive from the Castellan, the understrength banner shall continue their crusade in our rear. \
 > (COMMENT: The Commandery has always respected the judgment of the frontlines. Nevertheless, the details of the concluding section were unnecessary. If you insist on defending that Oathkeeper of that assault banner, then I shall provide a more detailed analysis report regarding the Psithyrosson. Truth be told, I am not inclined to believe our best elites would commit an error as severe and inane as in this particular case. Also, given the limited intel we have so far, I have my doubts and suspicions about whether that entity can be classified as an Aggelos, if at all... In any case, I will do whatever is necessary, to the greatest extents permitted by our principles of justice and fairness.) \
-> This concludes our current understanding of the event. The Castellan awaits your reply. 
+> This concludes our current understanding of the event. The Castellan awaits your reply.
 >
 > (COMMENT: My opinion has been furnished throughout this report. The original shall be mailed to you directly. Note that the Grand Archives is extremely concerned with the sudden pike in Aggeloid spawning rates. Your performances in this battle were less than ideal. Perhaps a face-to-face meeting can be arranged soon enough.)
 
@@ -115,7 +115,7 @@ sources:
 > Blightery, that was the first time my brain ever overclocked itself. I had a feeling that she did not outright disagree with me. She seemed to be hesitating about other things... No. I don't really care about passing or failing her trials. I just want to help. It was during this time that Lady Azrila seemed as though she was ... in need of serious help. \
 > So, I did my best to think about all sorts of possibilities and acted as though I know what actually happened. I told her, "If you're seeking revenge on an enemy, just remember that nobody wants their friend to die trying to avenge them." \
 > ...Yeah, even I felt it was a dumb thing to say and I immediately regretted my words. Then we said absolutely nothing for about five minutes or so. But Lady Azrila was actually really friendly. She forced herself to smile and comforted me by praising my combat skills. She even told me I could seek the others out and try again after my wounds heal. \
-> And after that, we talked a little bit more before she left... Oh, before I forget, she also asked me plenty of things about you. Since you're here specifically to ask me all these questions, does that mean she's going to stay at Endfield Industries for a while? 
+> And after that, we talked a little bit more before she left... Oh, before I forget, she also asked me plenty of things about you. Since you're here specifically to ask me all these questions, does that mean she's going to stay at Endfield Industries for a while?
 >
 > (NOTES: This is followed by friendly banter that does not require specific review. Also, we advise getting the logistics operators ready. Operator Ember may need to receive an ordinary visitor next month.)
 

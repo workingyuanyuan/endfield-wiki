@@ -2,16 +2,16 @@
 title: "Materials list"
 description: "The 42 progression and rare materials spent on operators, weapons and Essences, and 18 seeds that grow plants."
 appliesTo: "Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7"
-caveat: "Each operator takes two rare materials for Mastery and one for Promotion IV, and for 34 of the 35 operators the Promotion IV material is neither of the two."
-lastVerified: 2026-12-09
-effectiveDate: 2026-11-25
+caveat: "Each operator takes two rare materials for Mastery and one for Promotion IV, and for 35 of the 36 operators the Promotion IV material is neither of the two."
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "材料列表"
   - "素材一覧"
   - "재료 목록"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Weapon (Tuning costs)"
     url: https://endfield.wiki.gg/wiki/Weapon
   - title: "Endfield Talos Wiki, Operator (skill upgrade costs)"
@@ -33,10 +33,10 @@ sources:
 | Protohedron | 4 | skill levels 7–9, Mastery 1–3, Ability Matrix nodes | Protocol Space: Skill Up, Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Exploring and Gathering |
 | Metadiastima Photoemission Tube | 5 | Promotion IV (9 operators), Mastery 1–3 (11 operators), Tuning 4 (19 weapons) | Protocol Space: Hazardous Material Landfill, Crisis Pandemonium: Rhodagn (Deep Dive), Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Chance Drop: Certain Protocol Space: Crisis Drills, Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive) |
 | D96 Steel Sample 4 | 5 | Promotion IV (6 operators), Mastery 1–3 (14 operators), Tuning 4 (17 weapons) | Protocol Space: Hazardous Material Collection Site, Crisis Calamity: Triaggelos (Deep Dive), Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Chance Drop: Certain Protocol Space: Crisis Drills, Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive) |
-| Tachyon Screening Lattice | 5 | Promotion IV (6 operators), Mastery 1–3 (16 operators), Tuning 4 (15 weapons) | Protocol Space: Hazardous Material Management Room, Crisis Calamity: Marble Aggelomoirai (Deep Dive), Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Chance Drop: Certain Protocol Space: Crisis Drills, Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive) |
-| Quadrant Fitting Fluid | 5 | Promotion IV (6 operators), Mastery 1–3 (15 operators), Tuning 4 (16 weapons) | Protocol Space: Hazardous Material Institute, Crisis Calamity: Ruan Yi - Deep Dive Mode, Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Chance Drop: Certain Protocol Space: Crisis Drills, Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive) |
+| Tachyon Screening Lattice | 5 | Promotion IV (6 operators), Mastery 1–3 (17 operators), Tuning 4 (15 weapons) | Protocol Space: Hazardous Material Management Room, Crisis Calamity: Marble Aggelomoirai (Deep Dive), Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Chance Drop: Certain Protocol Space: Crisis Drills, Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive) |
+| Quadrant Fitting Fluid | 5 | Promotion IV (6 operators), Mastery 1–3 (16 operators), Tuning 4 (16 weapons) | Protocol Space: Hazardous Material Institute, Crisis Calamity: Ruan Yi - Deep Dive Mode, Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Chance Drop: Certain Protocol Space: Crisis Drills, Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive) |
 | Triphasic Nanoflake | 5 | Promotion IV (7 operators), Mastery 1–3 (12 operators), Tuning 4 (15 weapons) | Protocol Space: Hazardous Material Containment Vault, Crisis Calamity: Nefarith - Deep Dive Mode, Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Chance Drop: Certain Protocol Space: Crisis Drills, Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive) |
-| Warp Plasma-Coated Slide | 5 | Promotion IV (1 operator), Mastery 1–3 (2 operators), Tuning 4 (4 weapons) | Protocol Space: Hazardous Material Dissolving Pool, Crisis Calamity: Si (Deep Dive), Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Chance Drop: Certain Protocol Space: Crisis Drills, Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive) |
+| Warp Plasma-Coated Slide | 5 | Promotion IV (2 operators), Mastery 1–3 (2 operators), Tuning 4 (5 weapons) | Protocol Space: Hazardous Material Dissolving Pool, Crisis Calamity: Si (Deep Dive), Acquisition Center: AIC Quota Exchange, Acquisition Center: Bond Quota Exchange, Chance Drop: Certain Protocol Space: Crisis Drills, Chance Drop: Certain Protocol Space: RE-Crisis (Deep Dive) |
 | Mark of Perseverance | 5 | Mastery 1–3 | Acquisition Center: Bond Quota Exchange |
 | Arms Inspector | 2 | Weapon EXP 200 | Protocol Space: Weapon EXP, Dijiang Production: MFG Cabin, Exploring and Gathering |
 | Arms INSP Kit | 3 | Weapon EXP 1,000 | Protocol Space: Weapon EXP, Dijiang Production: MFG Cabin, Exploring and Gathering |
@@ -68,9 +68,9 @@ Every plant also grows in the Growth Chamber of the Dijiang from its seed; a see
 | Cosmagaric | 5 | Cosmagaric Mycelia | Promotion IV (15 operators) | Rare Gathering Sites, Dijiang Production: Growth Chamber, Gathering: Wuling City |
 | False Aggela | 5 | False Aggela Tuber | Mastery 1–3 (15 operators) | Rare Gathering Sites, Dijiang Production: Growth Chamber, Gathering: Wuling City |
 | Wulingstone | 5 | Wulingstone Seed | Tuning 4 (36 weapons) | Rare Mining Sites, Dijiang Production: Growth Chamber, Gathering: Wuling City |
-| Talos Cap | 5 | Talos Cap Mycelia | Promotion IV (5 operators) | Rare Gathering Sites, Dijiang Production: Growth Chamber, Gathering: Yinglung Pass |
-| Crimson Spearleaf | 5 | Crimson Spearleaf Tuber | Mastery 1–3 (3 operators) | Rare Gathering Sites, Dijiang Production: Growth Chamber, Gathering: North Wuling Exclusion Zone |
-| Protocolith | 5 | Protocolith Seed | Tuning 4 (8 weapons) | Rare Mining Sites, Dijiang Production: Growth Chamber, Gathering: North Wuling Exclusion Zone |
+| Talos Cap | 5 | Talos Cap Mycelia | Promotion IV (6 operators) | Rare Gathering Sites, Dijiang Production: Growth Chamber, Gathering: Yinglung Pass |
+| Crimson Spearleaf | 5 | Crimson Spearleaf Tuber | Mastery 1–3 (4 operators) | Rare Gathering Sites, Dijiang Production: Growth Chamber, Gathering: North Wuling Exclusion Zone |
+| Protocolith | 5 | Protocolith Seed | Tuning 4 (9 weapons) | Rare Mining Sites, Dijiang Production: Growth Chamber, Gathering: North Wuling Exclusion Zone |
 
 ## Mastery and Promotion IV materials of every operator
 
@@ -103,6 +103,7 @@ For every operator the Basic Attack and Combo Skill share one rare material at M
 | [Avywenna](/operators/avywenna/) | Tachyon Screening Lattice ×20, Bloodcap ×8 | Quadrant Fitting Fluid ×116 | Triphasic Nanoflake ×116 | False Aggela ×84 |
 | [Chen Qianyu](/operators/chen-qianyu/) | Quadrant Fitting Fluid ×20, Cosmagaric ×8 | D96 Steel Sample 4 ×116 | Tachyon Screening Lattice ×116 | Blighted Jadeleaf ×84 |
 | [Da Pan](/operators/da-pan/) | Triphasic Nanoflake ×20, Bloodcap ×8 | Metadiastima Photoemission Tube ×116 | D96 Steel Sample 4 ×116 | False Aggela ×84 |
+| [Mimino](/operators/mimino/) | Warp Plasma-Coated Slide ×20, Talos Cap ×8 | Tachyon Screening Lattice ×116 | Quadrant Fitting Fluid ×116 | Crimson Spearleaf ×84 |
 | [Perlica](/operators/perlica/) | Tachyon Screening Lattice ×20, Bloodcap ×8 | Metadiastima Photoemission Tube ×116 | D96 Steel Sample 4 ×116 | Blighted Jadeleaf ×84 |
 | [Purrchena](/operators/purrchena/) | D96 Steel Sample 4 ×20, Talos Cap ×8 | Triphasic Nanoflake ×116 | Metadiastima Photoemission Tube ×116 | False Aggela ×84 |
 | [Snowshine](/operators/snowshine/) | Quadrant Fitting Fluid ×20, Bloodcap ×8 | Triphasic Nanoflake ×116 | Metadiastima Photoemission Tube ×116 | Blighted Jadeleaf ×84 |
@@ -145,6 +146,7 @@ All four promotions with their Outfitting nodes, all four skills to Mastery 3 an
 | [Avywenna](/operators/avywenna/) | 461 | 562 | 939,400 |
 | [Chen Qianyu](/operators/chen-qianyu/) | 461 | 562 | 939,400 |
 | [Da Pan](/operators/da-pan/) | 461 | 562 | 939,400 |
+| [Mimino](/operators/mimino/) | 461 | 562 | 939,400 |
 | [Perlica](/operators/perlica/) | 421 | 570 | 939,600 |
 | [Purrchena](/operators/purrchena/) | 461 | 562 | 939,400 |
 | [Snowshine](/operators/snowshine/) | 461 | 562 | 939,400 |
@@ -158,7 +160,7 @@ All four promotions with their Outfitting nodes, all four skills to Mastery 3 an
 
 ## Weapon Tuning
 
-Tuning 1 to 3 cost the same for all 86 weapons; Tuning 4 takes a rare material and a plant that depend on the weapon, not on its rarity.
+Tuning 1 to 3 cost the same for all 87 weapons; Tuning 4 takes a rare material and a plant that depend on the weapon, not on its rarity.
 
 | Stage | From level | Materials |
 | --- | --- | --- |
@@ -187,4 +189,4 @@ Tuning 1 to 3 cost the same for all 86 weapons; Tuning 4 takes a rare material a
 | Triphasic Nanoflake | Wulingstone | Ancient Canal, Detonation Unit, Flickers in the Mist, Khravengger, OBJ Velocitous, Quencher |
 | Triphasic Nanoflake | Protocolith | Type 42: Solemn Phalanx |
 | Warp Plasma-Coated Slide | Wulingstone | Jade Vessel |
-| Warp Plasma-Coated Slide | Protocolith | Long Heritage, Lunar Calling, Raid Comet |
+| Warp Plasma-Coated Slide | Protocolith | Long Heritage, Lunar Calling, Raid Comet, Star of Tomorrow |

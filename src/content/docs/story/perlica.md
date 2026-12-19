@@ -3,15 +3,15 @@ title: "Perlica's file"
 description: "Perlica's 6 operator files, 84 voice lines and 13 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "佩麗卡的檔案"
   - "佩丽卡的档案"
   - "ペリカのプロファイル"
   - "펠리카의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: March 16 \
 > RACE: Liberi \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
@@ -34,14 +34,14 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Perlica, Supervisor of Endfield Industries, is one of the official spokespersons for Endfield. She is primarily responsible for overseeing and advancing the development and application of Protocol-Originium technology protocols, while also managing the operations of the Dijiang. 
+> Perlica, Supervisor of Endfield Industries, is one of the official spokespersons for Endfield. She is primarily responsible for overseeing and advancing the development and application of Protocol-Originium technology protocols, while also managing the operations of the Dijiang.
 >
 > It's been a long time since I last heard anyone question whether she deserves the title of Supervisor. She has silenced all doubts with tangible results, proving M3's words true: "This position exists because of Perlica. Don't get the order wrong." I still can hardly believe someone so young is capable of supporting the management of the entire Endfield Industries. Yet under her leadership, the future that Endfield strives toward has only grown clearer. However, she isn't flawless in handling everything. For instance, as a key figure in managing the Crisis Team, she shouldn't constantly risk herself on the front lines alongside the members. Even if she continues to dismiss my requests, I will still urge her to reassess the risks. \
 > — Martin Marvin Malen, Assistant, HR Division, Endfield Industries
 
 ### FILE 1
 
-> Like many operators within Endfield Industries, Supervisor Perlica survived a disaster as a child and found refuge under the care of the Endministrator and Endfield Industries alongside other children who had lost their families. During her education and growth, she showed exceptional curiosity toward Techno-Protocol and gradually became involved in the foundational operations of Endfield Industries on Talos-II. In less than two years, her footsteps had reached cities both large and small across the planet, and her understanding of the threats we face far surpassed that of ordinary individuals. Her passion for Techno-Protocol led her to join the R&D Center, where she later played a key role in achieving major breakthroughs in the development and application of Techno-Protocol for Endfield Industries. Naturally, she was officially appointed as "Supervisor", taking the helm of the Dijiang—a colossal structure suspended in the artificial stationary orbit above Talos-II. 
+> Like many operators within Endfield Industries, Supervisor Perlica survived a disaster as a child and found refuge under the care of the Endministrator and Endfield Industries alongside other children who had lost their families. During her education and growth, she showed exceptional curiosity toward Techno-Protocol and gradually became involved in the foundational operations of Endfield Industries on Talos-II. In less than two years, her footsteps had reached cities both large and small across the planet, and her understanding of the threats we face far surpassed that of ordinary individuals. Her passion for Techno-Protocol led her to join the R&D Center, where she later played a key role in achieving major breakthroughs in the development and application of Techno-Protocol for Endfield Industries. Naturally, she was officially appointed as "Supervisor", taking the helm of the Dijiang—a colossal structure suspended in the artificial stationary orbit above Talos-II.
 >
 > DOCUMENT: A certain log that requires sufficient authority level \
 > Of course, Perlica's past was never as consistently fortunate as the public records might suggest. \
@@ -61,7 +61,7 @@ sources:
 > But after each of those impromptu private meetings, she always comes out looking uneasy. Could it be that there are things even she can't handle? I can't help but blame myself for not being able to do more to help. \
 > She noticed how lost I felt and took the initiative to comfort me, even sharing some strangely flavored fin meatballs I'd never seen before. The taste was so strong it brought tears to my eyes, yet Supervisor Perlica just watched me with a satisfied smile … That day's worries were washed away along with my tears. \
 > In that moment, I suddenly realized that Supervisor Perlica … truly does have that kind of magic. \
-> —From the work log of a trainee operator, who is still applying for the opportunity to continue her apprenticeship under Supervisor Perlica. 
+> —From the work log of a trainee operator, who is still applying for the opportunity to continue her apprenticeship under Supervisor Perlica.
 >
 > \[Record That Has Not Been Successfully Deleted\] \
 > "She went to see you too, didn't she, Krad? Asking how to get along with the Endministrator she cares about so much, right?" \
@@ -79,13 +79,13 @@ sources:
 *Reach trust: 300*
 
 > No matter where you run into Supervisor Perlica aboard the Dijiang, she always calmly greets you before immediately returning to her work. Some even joke that beneath her Liberi appearance, she might actually be a machine, perfectly executing the directives of some higher intelligence. While this kind of rumor spreads widely among newer operators, the Supervisor does not mind it at all. In fact, she occasionally plays along with the joke on purpose, lightening the mood and helping to ease the tension among the crew. \
-> According to the unofficial account by Martin Marvin Malen, after officially assuming the role of Supervisor, Perlica forced herself to adopt the most appropriate demeanor to fulfill her duties. But accumulated emotions and pressure always need an outlet. Even before the Endministrator's return, Perlica had already found a way to truly relax. "Have you heard of the 'Crankcase Creative Contest'? They say it originally started as a creative showdown between a certain Vampire genius and a mysterious mechanic. Seniors in the R&D Center brought this ancient Terra event to Endfield. Nowadays, the wild ideas that emerge from the CCC not only bring a lot of laughter to the operators, but also greatly drive our technological innovation. Yet very few know that the true force behind this event at Endfield is Supervisor Perlica. After all, she has never officially participated, and rarely voices her opinions. In truth, her reason for reviving this event was simply to create a platform where she could relieve her restless hands and test the strange ideas in her head." 
+> According to the unofficial account by Martin Marvin Malen, after officially assuming the role of Supervisor, Perlica forced herself to adopt the most appropriate demeanor to fulfill her duties. But accumulated emotions and pressure always need an outlet. Even before the Endministrator's return, Perlica had already found a way to truly relax. "Have you heard of the 'Crankcase Creative Contest'? They say it originally started as a creative showdown between a certain Vampire genius and a mysterious mechanic. Seniors in the R&D Center brought this ancient Terra event to Endfield. Nowadays, the wild ideas that emerge from the CCC not only bring a lot of laughter to the operators, but also greatly drive our technological innovation. Yet very few know that the true force behind this event at Endfield is Supervisor Perlica. After all, she has never officially participated, and rarely voices her opinions. In truth, her reason for reviving this event was simply to create a platform where she could relieve her restless hands and test the strange ideas in her head."
 >
 > Even though I was banned from competing this year, I wouldn't call myself entirely absent. After all, I’m the one who named the award-winning "Blast-ma Roar"! When its creator came to me with the idea of "stuffing a gravity firearm into an acceleration engine", I knew it had potential. We ended up taking apart quite a few fine firearms to make it work, though… Huh? O-of course we didn't touch my dad's precious stockpile! \
-> —The reigning champion of multiple Crankcase Creative Contests, a prodigy in firearm engineering. 
+> —The reigning champion of multiple Crankcase Creative Contests, a prodigy in firearm engineering.
 >
 >  This vehicle just took first place in the Neo Tsukushi Underground Heat Rally! What is it doing on the Dijiang?! \
-> —From a racing enthusiast. 
+> —From a racing enthusiast.
 >
 > "Blast-ma Roar"? Owned by "Ilyich, the Suspect"? Perlica, which department did this newcomer come from? \
 > — Chen Qianyu
@@ -97,7 +97,7 @@ sources:
 > M3, file this document as an annex to "Zeroth Directive" under sealed status. It is not to be enforced under any circumstances. \
 > I hereby appoint Perlica as the "Signatory of Zeroth Directive". \
 > However, its activation must be entirely subject to her personal consent. \
-> If she ultimately decides to remain with Endfield Industries, you, as the executor, shall take her to meet the Founder. 
+> If she ultimately decides to remain with Endfield Industries, you, as the executor, shall take her to meet the Founder.
 >
 > DOCUMENT: A certain log that requires sufficient authority level \
 > "Have you decided?" \

@@ -27,7 +27,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COMMIT = '887923b9e56e132f2570a25e8c2cf5e971508736'
+COMMIT = '54b0ea00fc2f4b005b2017b95047385deb9a9755'
 ED = os.path.join(ROOT, 'cache', 'third', 'ed', COMMIT)
 LANGS = {'en': 'EN', 'zh-TW': 'TC', 'ja': 'JP', 'ko': 'KR'}
 RUBY = re.compile(r'<p="[^"]*" padding=0>(.*?)</p>')
@@ -143,7 +143,7 @@ def main():
     found = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'records', '**', '*.json'), recursive=True)):
         rel = os.path.relpath(f, os.path.join(ROOT, 'records'))
-        if rel.startswith('text' + os.sep) or rel in ('names-jako.json', 'names-voc.json', 'pending.json'):
+        if rel.startswith(('text' + os.sep, 'missions' + os.sep)) or rel in ('names-jako.json', 'names-voc.json', 'pending.json'):
             continue
         data = json.load(open(f, encoding='utf8'))
         hits = []

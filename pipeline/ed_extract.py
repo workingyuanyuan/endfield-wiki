@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from gametext import clean  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COMMIT = '887923b9e56e132f2570a25e8c2cf5e971508736'
+COMMIT = '54b0ea00fc2f4b005b2017b95047385deb9a9755'
 ED = os.path.join(ROOT, 'cache', 'third', 'ed', COMMIT)
 SOURCE = f'https://github.com/rmxlinux/EndfieldData/tree/{COMMIT}/TableCfg'
 

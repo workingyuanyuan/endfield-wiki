@@ -3,15 +3,15 @@ title: "Endministrator's file"
 description: "Endministrator's 3 operator files and 55 voice lines."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "管理員的檔案"
   - "管理员的档案"
   - "管理人のプロファイル"
   - "관리자의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -22,7 +22,7 @@ sources:
 > GENDER: ■■ \
 > AUTHENTICATION: ■■ \
 > DOB: ■■ \
-> RACE: ■■ 
+> RACE: ■■
 >
 > You remember nothing. \
 > Your memories lie in fragments, like dreams crushed to dust, disappearing at the slightest thought. \

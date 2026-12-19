@@ -3,15 +3,15 @@ title: "Akekuri's file"
 description: "Akekuri's 6 operator files, 80 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "秋栗的檔案"
   - "秋栗的档案"
   - "アケクリのプロファイル"
   - "아케쿠리의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: March 31 \
 > RACE: Perro \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Akekuri, also known as Shiba Momiji, graduated from the Neo Tsukushi Business School and joined Endfield Industries as a reserve operator. She now leads Operations Team Z7 in the Specialist Tech Division, overseeing both field operations and team management. 
+> Operator Akekuri, also known as Shiba Momiji, graduated from the Neo Tsukushi Business School and joined Endfield Industries as a reserve operator. She now leads Operations Team Z7 in the Specialist Tech Division, overseeing both field operations and team management.
 >
 > With her background, she could've walked into any renowned TGCC company with a single recommendation. Yet she chose to join Endfield. Even here, she could've opted for a desk job, but during her rotation in the Specialist Tech Division, she volunteered to take on the challenge of rebuilding Operations Team Z7, stepping into the role of a frontline operator. I believe Akekuri has always been driven by ideals and passion, she is exactly the kind of young talent Endfield needs. \
 > During her interview, she asked me: "What's Endfield's vision as a "great enterprise", and how does it plan to achieve it?" This is a question only the Endministrator can truly answer. \
@@ -49,13 +49,13 @@ sources:
 > Shiba Momiji interned at several top-tier TGCC companies. Her experiences included an on-site rotation at the headquarters of Shinozu Trading, as well as contributing to a business proposal for TGCC's logistics coordination system. Her key optimization ideas for the risk assessment model received glowing feedback from company leaders. Yet when asked about the achievement she's most proud of over the past four years, she spoke fondly of her work with the volunteer group Firefly Light. \
 > "I've always believed that the true value of business and management lies not only in profit, but also in how we support one another. Firefly Light taught me how to stretch limited resources to help as many people as possible." \
 > When asked about future plans: "Your mother runs Shiba Trading as its CEO. Many assume you'll follow in her footsteps, especially since you've never publicly expressed other ambitions. With graduation just around the corner, can you share your plans?" \
-> Shiba Momiji simply shook her head and grinned, "I've made up my mind. But ... you'll have to wait a little longer to find out." 
+> Shiba Momiji simply shook her head and grinned, "I've made up my mind. But ... you'll have to wait a little longer to find out."
 >
 > A Self-Recommendation Letter \
 > Dear HR Team at Endfield Industries, \
 > My name is Momiji Shiba, a student at the Neo Tsukushi Business School. I am writing to express my interest in joining Endfield Industries in a position focused on resource management and personnel coordination. \
 > Though I do not come from a technical or combat background, I specialize in logistics, coordination, and on-site problem-solving. I firmly believe these skills can make a meaningful contribution. I am ready to undergo any required training or evaluation and am willing to take on front-line responsibilities if needed. My goal is to be a dependable team member who helps others work more safely and efficiently. \
-> Thank you for your time and consideration. I have attached my resume, transcript, internship records, and project examples from past competitions. I look forward to hearing from you! 
+> Thank you for your time and consideration. I have attached my resume, transcript, internship records, and project examples from past competitions. I look forward to hearing from you!
 >
 > Shiba Momiji
 
@@ -74,16 +74,16 @@ sources:
 > If approved, I will begin recruitment and training immediately to get the team mission-ready in the shortest time possible. \
 > A summary and detailed proposal are attached for your consideration. \
 > Sincerely, \
-> Akekuri 
+> Akekuri
 >
 > No wonder that girl nagged me for a whole month, asking in painstaking detail about every tactical role — its duties, skill requirements, training plans... In the end, she even put my name down in her proposal. \
-> — Krad, Endfield Security Professional 
+> — Krad, Endfield Security Professional
 >
 > I'll be honest — a few of the people Operator Akekuri brought into Operations Team Z7 made HR raise their eyebrows. But, with Supervisor Perlica's green light and her personal guarantee, I'll give them a trial run for now. \
-> — Martin Marvin Malen, Assistant, HR Division, Endfield Industries 
+> — Martin Marvin Malen, Assistant, HR Division, Endfield Industries
 >
 > Akekuri asked me to help train the new recruits — show them how to use tactical maneuvers against heavily armored targets. Oh? You got the same invite? \
-> — Conversation between Operator Chen Qianyu and Operator Ember in the hallway 
+> — Conversation between Operator Chen Qianyu and Operator Ember in the hallway
 >
 > We successfully passed the assessment within three months, right on schedule! Great job, everyone! I've prepared some hot drinks and snacks. Once you've had a good rest, we'll take a look at our very first mission together! \
 > — Akekuri, Captain, Operations Team Z7
@@ -94,7 +94,7 @@ sources:
 
 > Letter from TGCC \
 > SENDER: Shiba Trading \
-> RECIPIENT: Human Resources Division at Endfield Industries 
+> RECIPIENT: Human Resources Division at Endfield Industries
 >
 > Dear HR Team at Endfield Industries, \
 > Greetings. \
@@ -108,7 +108,7 @@ sources:
 > But over time, I came to realize this was not just a reckless impulse. The same sense of justice and idealism that once guided her father lives on in her. Though these ideals may have cost her a carefree childhood, they now give her purpose — and strength. \
 > I no longer oppose her decision. She is determined to prove her worth, even if it means risking everything. That is a resolve I cannot deny. \
 > I respectfully ask that you keep her safe, as much as circumstances allow. But please understand that my daughter is more than just academically gifted. \
-> Thank you for supporting her journey. 
+> Thank you for supporting her journey.
 >
 >  Shiba Yoko
 
@@ -126,10 +126,10 @@ sources:
 > She's deeply grateful — for their trust, for their belief in her leadership, and for proving that this team, once seen as inexperienced, could stand on its own. \
 > But most of all, she wonders about herself: Has she met the expectations she set — using what little they had to help as many as possible ... and to find her own light in the process? \
 > Sometimes she wonders: if the ideals of Endfield are ever fulfilled, and peace finally comes — maybe, just maybe, her parents might reconcile. And perhaps she could go home, just like when she was little ... and share one peaceful family meal together again. \
-> She is giving her all to make that future possible. 
+> She is giving her all to make that future possible.
 >
 > Annual Performance Report\
-> SUBMITTED BY: Akekuri, Captain, Operations Team Z7 
+> SUBMITTED BY: Akekuri, Captain, Operations Team Z7
 >
 > Dear Supervisor Perlica, \
 > This report outlines the major operations and achievements of Operations Team Z7 over the past year. \

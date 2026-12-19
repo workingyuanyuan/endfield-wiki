@@ -3,24 +3,24 @@ title: "Dijiang"
 description: "Dijiang, the base ship of Arknights: Endfield: rooms, upgrade costs, MFG Plans, Growth Plans and base skills."
 appliesTo: "Arknights: Endfield, global service, Version 1.7; tutorials, cabin levels, plans and base skills from game data 1.7"
 caveat: "An assigned operator loses mood over time; at zero mood they leave to rest in the Central Ring and give no effect until their mood is full again. Base skills unlock at promotions, so an operator below Promotion I has none."
-lastVerified: 2026-11-26
-effectiveDate: 2026-11-26
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "帝江號"
   - "帝江号"
   - "제강호"
 sources:
   - title: "In-game tutorials on Dijiang, WikiTutorialPageTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, OMV Dijiang"
     url: https://endfield.wiki.gg/wiki/OMV_Dijiang
 ---
 
 ## Rooms
 
-Operators assigned to Dijiang's rooms make progression materials, grow plants, fungi and minerals, collect clues and build trust while the player is elsewhere. Each room needs at least one operator to work, and every operator assigned raises its output. 34 of the 35 operators have base skills that add to one room; the Endministrator has none.
+Operators assigned to Dijiang's rooms make progression materials, grow plants, fungi and minerals, collect clues and build trust while the player is elsewhere. Each room needs at least one operator to work, and every operator assigned raises its output. 35 of the 36 operators have base skills that add to one room; the Endministrator has none.
 
 | Room | What it does | Base skills that work there |
 | --- | --- | --- |
@@ -132,6 +132,7 @@ Each base skill has two levels, unlocked at promotions; the second replaces the 
 | Mood recovery of all operators | [Fluorite](/operators/fluorite/) | Reader of Emotions | +12%, Promotion II | +16%, Promotion IV |
 | Mood recovery of all operators | [Lifeng](/operators/lifeng/) | Youthful Ambition | +12%, Promotion I | +16%, Promotion III |
 | Mood recovery of all operators | [Liino](/operators/liino/) | Stage Vibe That Lingers | +12%, Promotion II | +16%, Promotion IV |
+| Mood recovery of all operators | [Mimino](/operators/mimino/) | Victory Through Unity | +12%, Promotion II | +16%, Promotion IV |
 | Mood recovery of all operators | [Snowshine](/operators/snowshine/) | Happy-Go-Lucky | +12%, Promotion II | +16%, Promotion IV |
 | Mood recovery of all operators | [Alesh](/operators/alesh/) | Casual Angling | +8%, Promotion I | +12%, Promotion III |
 | Mood recovery of all operators | [Avywenna](/operators/avywenna/) | Residence Advisor | +8%, Promotion I | +12%, Promotion III |
@@ -188,6 +189,7 @@ Each base skill has two levels, unlocked at promotions; the second replaces the 
 | Slower mood drop in the room | [Catcher](/operators/catcher/) | Grounded Approach | −14%, Promotion II | −18%, Promotion IV |
 | Slower mood drop in the room | [Tangtang](/operators/tangtang/) | Supreme Chief | −14%, Promotion I | −18%, Promotion III |
 | Slower mood drop in the room | [Yvonne](/operators/yvonne/) | Fashionista | −14%, Promotion II | −18%, Promotion IV |
+| Slower mood drop in the room | [Mimino](/operators/mimino/) | Glorious is the Laborer | −10%, Promotion I | −14%, Promotion III |
 
 ### Reception Room
 

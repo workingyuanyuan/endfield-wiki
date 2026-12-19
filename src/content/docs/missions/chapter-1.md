@@ -9,8 +9,8 @@ aliases:
   - "第一章 帷に沈む空"
   - "1장 장막에 가려진 하늘"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "BWIKI Endfield wiki, main missions (read 2026-11-25)"
     url: https://wiki.biligame.com/zmd/主线任务
 ---

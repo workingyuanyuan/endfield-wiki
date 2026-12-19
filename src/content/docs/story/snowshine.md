@@ -3,15 +3,15 @@ title: "Snowshine's file"
 description: "Snowshine's 6 operator files, 79 voice lines and 3 chats."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "晝雪的檔案"
   - "昼雪的档案"
   - "スノーシャインのプロファイル"
   - "스노우샤인의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,19 +24,19 @@ sources:
 > DOB: December 19 \
 > RACE: Ursus \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Excellent \
 > COMBAT SKILL: Normal \
 > TACTICAL ACUMEN: Standard \
-> ORIGINIUM ARTS ASSIMILATION: Standard 
+> ORIGINIUM ARTS ASSIMILATION: Standard
 >
 > Since Miss Snowshine conducts her search and rescue (SAR) operations in Blighted environments, the Medical Division advises including relevant checks in her regular health examinations to avoid unexpected issues.
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Snowshine works for Rhodes Island. As a SAR professional, she has engaged in multiple search and rescue (SAR) missions jointly carried out by Rhodes Island and Endfield Industries, resolving a range of complex issues in the process. Snowshine now serves as Endfield Industries' SAR liaison. 
+> Operator Snowshine works for Rhodes Island. As a SAR professional, she has engaged in multiple search and rescue (SAR) missions jointly carried out by Rhodes Island and Endfield Industries, resolving a range of complex issues in the process. Snowshine now serves as Endfield Industries' SAR liaison.
 >
 > Operator Snowshine has, in multiple occasions, demonstrated her extensive experiences in conducting SAR operations in the north. She has proved the value of her survival skills and her ability to quickly respond to various contingencies. \
 > Snowshine enthusiastically recounted her successful SAR mission rescuing the Oathkeepers and polar caravans, highlighting her careful planning, precise execution, and strategic decisions in overcoming natural hazards. Snowshine's engineering background gives her vital technical expertise that has been key in her SAR missions. The operator is extremely passionate and dedicated to her work. Her deep experience in both engineering and SAR operations makes her a valuable asset to Endfield. \
@@ -81,9 +81,9 @@ sources:
 > I never feared blizzards, the Blight, or any other disasters that could suddenly swoop in and take our lives. But when I saw Nelson lose a leg after getting sucked into the Blight while trying to save that unlucky prospector ... and after learning that Lisa lost her sight from overexerting her Originium Arts to give everyone an early warning... I started doubting myself. I began to think if I had fallen short ... and my suspicions soon spread to other members of the team... \
 > I have the captain to thank. I was about to use the Arts Unit when he stopped me and ordered Medical Officer Margarit to give Ryder the timely treatment he needed... He saved me from doing something I would've regretted for the rest of my life. Eyrwin, of all the young people on the team, I have the highest expectations for you. In fact, I believe you are the perfect candidate to succeed as deputy captain. You value friendship and care for others deeply, often to the point of neglecting your own safety. So take this as advice from someone who's been through it: never forget to look after yourself, especially when you're out there saving others. \
 > You are important and irreplaceable to the SAR team and everyone who cares for you. \
-> I look forward to your reply. Feel free to let me play the host in your visit to Kjersch. And try to bring the captain along. I'll take you all to the best fondue in town. It tastes exactly like what you described to me. 
+> I look forward to your reply. Feel free to let me play the host in your visit to Kjersch. And try to bring the captain along. I'll take you all to the best fondue in town. It tastes exactly like what you described to me.
 >
-> Madeleine Crick 
+> Madeleine Crick
 >
 > DOCUMENT: A private letter \
 > Madeleine: \
@@ -91,7 +91,7 @@ sources:
 > Even now, I still remember your patience when you first taught me how to build an igloo shelter in the snowfields; your stern expression when you reminded me that every SAR teammate must maintain constant vigilance; and your tenderness when you helped me fix my drone at 4 AM, telling me to be more careful next time. These are precious memories I'll carry with me for the rest of my life... \
 > So, I have never doubted your passion for SAR operations. Even though you have left the north, I believe you're still helping everyone at your new place in your own special ways. \
 > Ryder and the captain refused to tell me what exactly happened on the mountain, but I could sort of guess from the operational logs... I don't think they, or anyone for that matter, would blame you for this. So I hope you can focus on getting better, and don't forget to explore the place when have time. Once I swing by Kjersch (captain seems pretty busy and I couldn't get hold of him) I'll definitely pay you a visit. And is that fondue place really as good as you say? I really wanna try it out! \
-> P.S. The pack that came with this letter is your favorite sundried berries. Eat them before they expire! 
+> P.S. The pack that came with this letter is your favorite sundried berries. Eat them before they expire!
 >
 > Eyrwin
 
@@ -102,15 +102,15 @@ sources:
 > LOG ID: 0000000 \
 > Hoo... This message is for me (at some point in the future) and the person who could hear these logs. \
 > After leaving the Woods, she once said, "Try recording special and unique moments in your life. It may help you anchor yourself in the world." \
-> Till now, I don't know if I really understood what she meant. And I'm unsure what type moment can be considered "special and unique"... So, I might as well record everything that I think is worth remembering. 
+> Till now, I don't know if I really understood what she meant. And I'm unsure what type moment can be considered "special and unique"... So, I might as well record everything that I think is worth remembering.
 >
 > LOG ID: 0000001 \
 > ...This is my first time leaving Rhodes Island and stepping on the land of Talos-II. It's more spacious and open than what the maps and panoramic holograms suggested... There are also plenty of things I have not yet seen in her memories. Although this place is quite different from Terra, the people and buildings feel distant yet familiar at the same time... It's so strange... \
-> But if possible, I really want to see and experience the local snow... They say there are snowy mountains in the north and the central part of the Band. The north seems closer, so I guess I'll head over there first. 
+> But if possible, I really want to see and experience the local snow... They say there are snowy mountains in the north and the central part of the Band. The north seems closer, so I guess I'll head over there first.
 >
 > LOG ID: 0000009 \
 > ...Today I arrived at a snowcapped mountain in the north. I felt right at home in this polar landscape. Everything, including the hexagonal columnar snowflakes and the veil-like aurora, felt really familiar to me... Before I forget, I ran into a huge blizzard when I made my way down the mountain. Two Fortes dressed like messengers were almost trapped in a nearby Blight. I used my snowboard to pull one of them to safety. The other was saved by a fully armed Perro. We escorted them to a safe place in a timely fashion... I later learned that the Perro is a volunteer with the Northern Corridor Rescue Union. They are planning to establish a professional SAR team. That Perro also left me a business card when we said goodbye. He said I behaved with calmness and reason despite my lack of professional training, even choosing the best rescue measures possible. Then he asked if I'd be interested in joining his outfit... \
-> Truth be told, when I pulled that messenger to safety, I did feel ... a kind of ecstasy and joy I had never experienced before. It became a calling I couldn't ignore, and I even wanted to do more. 
+> Truth be told, when I pulled that messenger to safety, I did feel ... a kind of ecstasy and joy I had never experienced before. It became a calling I couldn't ignore, and I even wanted to do more.
 >
 > LOG ID: 0000010 \
 > I thought about giving it a shot, so I called the Perro named Chris. I told him I want to be an SAR teammate. \

@@ -3,15 +3,15 @@ title: "Yvonne's file"
 description: "Yvonne's 6 operator files and 81 voice lines."
 appliesTo: "Arknights: Endfield, global service; text of game data 1.7 in English"
 caveat: "From “FILE 2” on, a file unlocks at trust 300 or 1500. Each language has the game's own text in that language; the editions do not always match line for line."
-lastVerified: 2026-11-26
+lastVerified: 2026-12-19
 aliases:
   - "伊馮的檔案"
   - "伊冯的档案"
   - "イヴォンヌのプロファイル"
   - "이본의 파일"
 sources:
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
 ---
 
 ## Operator File
@@ -24,7 +24,7 @@ sources:
 > DOB: May 9 \
 > RACE: Vouivre \
 > \[ORIPATHY INFECTION STATUS\] \
-> Oripathy negative, based on medical examination reports. 
+> Oripathy negative, based on medical examination reports.
 >
 > \[INTEGRATED PHYSICAL EXAMINATION\] \
 > PHYSIOLOGICAL STRENGTH: Standard \
@@ -34,7 +34,7 @@ sources:
 
 ### HUMAN RESOURCES SUMMARY
 
-> Operator Yvonne was recommended by Crowe of UWST to Andre. She joined the Specialist Tech Division of Endfield Industries via the "Specialized Talent Recruitment" channel. Yvonne is now leading several research projects on the Æther, the Blight, and the Trans-Æther Tranquilizer-Automata associated with the previous two. Given her outstanding scientific research capabilities, she has received bonus grants and resources to support her independent research. 
+> Operator Yvonne was recommended by Crowe of UWST to Andre. She joined the Specialist Tech Division of Endfield Industries via the "Specialized Talent Recruitment" channel. Yvonne is now leading several research projects on the Æther, the Blight, and the Trans-Æther Tranquilizer-Automata associated with the previous two. Given her outstanding scientific research capabilities, she has received bonus grants and resources to support her independent research.
 >
 > During background checks, many have described Yvonne as an engineer with an obvious streak of "rebellion". However, I cannot be more opposed to this evaluation. And no, this has nothing to do with the laser stickers she adhered upon my chassis. \
 > In my opinion, the core issue rests in the inability of most individuals to keep up with her rapid train of thought. The end result would appear that she has teamwork issues. Also, she is rather confident in her personal style that she constructed for herself after years of scientific research... Her violations were never deliberate. Instead, they should be considered instinctive reactions when someone or something attempts to interfere with her way of thinking or self-expression. \
@@ -60,22 +60,22 @@ sources:
 *Reach trust: 300*
 
 > DOCUMENT: Investigation of an incident of fire \
-> CASE SUMMARY: Last night, a fire broke out in the second floor library of a residence on the border between the suburbs and the central district. Most of the furniture and retro-style clothing were damaged in the blaze. The fire was contained within the house. No casualties were reported. The book collection of the library escaped unscathed. 
+> CASE SUMMARY: Last night, a fire broke out in the second floor library of a residence on the border between the suburbs and the central district. Most of the furniture and retro-style clothing were damaged in the blaze. The fire was contained within the house. No casualties were reported. The book collection of the library escaped unscathed.
 >
 > \1. Investigation of the site \
-> The library windows were locked from the inside. The locks appear undamaged. Two sets of fingerprints were collected. Footprints of a gardener responsible for regular pruning of the plants were found next to the garden. The fire started at the carved armoire. 
+> The library windows were locked from the inside. The locks appear undamaged. Two sets of fingerprints were collected. Footprints of a gardener responsible for regular pruning of the plants were found next to the garden. The fire started at the carved armoire.
 >
 > \2. Investigation of surveillance records \
-> At around 2000 hours, the homeowner and his daughter had an extensive dialogue at the living room. At 2100 hours, both headed to the library. 
+> At around 2000 hours, the homeowner and his daughter had an extensive dialogue at the living room. At 2100 hours, both headed to the library.
 >
 > \3. Witness testimonies \
 > Homeowner: "Apologies for troubling you into making this journey... But things are under control. People must burn the library once every a few centuries or so." \
 > Spouse of the homeowner: "My husband prepared that room before our girl was born. He wanted her to inherit that ancient culture, literature, and art, as well as to sow its seeds upon these new lands. I was hoping she could start a cultural restoration study group... The incident is a shame, really." \
 > Daughter of the homeowner: "Erm... We actually applied precision controls and barely suffered any losses! So why are we being inspected?" \
-> Governess: "I'm no longer giving meaningful instructions to the young mistress. Ballet and etiquette do not interest her. She is only willing to play the piano. The combined might of a hundred burdenbeasts could not force her to do something she doesn't like... What is she doing now? She's teaching me how to compose Neo-Talosian music and it's pretty interesting. Oh, I'm also learning electronic repairs from her. She has the engineer's knack, if you ask me." 
+> Governess: "I'm no longer giving meaningful instructions to the young mistress. Ballet and etiquette do not interest her. She is only willing to play the piano. The combined might of a hundred burdenbeasts could not force her to do something she doesn't like... What is she doing now? She's teaching me how to compose Neo-Talosian music and it's pretty interesting. Oh, I'm also learning electronic repairs from her. She has the engineer's knack, if you ask me."
 >
 > \4. Post-incident handling \
-> After verifying various findings, we have ascertained that the incident was a private act of planned incineration. The responsible homeowner has been censured and fined. The incident does not need to be escalated to the community management department. 
+> After verifying various findings, we have ascertained that the incident was a private act of planned incineration. The responsible homeowner has been censured and fined. The incident does not need to be escalated to the community management department.
 >
 > \5. Additional testimonies from the homeowner \
 > "'Fine,' I said, 'since you've chosen your path, we might as well burn the things.' She studied my face for quite a while. When we both realized neither of us was joking, she immediately started cheering. She said something about making a huge fireworks display and took out the contraptions she built... Maybe they're called drones. Anyway, these gadgets of hers could spew fire and ice." \
@@ -92,7 +92,7 @@ sources:
 > "A group of merchants lived on the fourth planet visited by the Little Engineer. They gave every star a number, and locked the numbers in the safe..." \
 > "Many academicians lived in the sixth planet visited by the Little Engineer... The Little Engineer saw their incredibly thick spectacles, and immediately ran away." \
 > "The Little Engineer bid farewell to the Gargantuan Feranmut of Industry. He shouted into the mountain valley, 'Let's be friends! I'M LONELY!' But the mountains only responded with echoes of echoes of echoes..." \
-> "And in the end, the Little Engineer collapsed in the sand... And uh, oh yeah! With a swoosh he got back to his feet and shook off the sand. He waved at his friends, grew a pair of sparkling wings, and flew toward the stars!" 
+> "And in the end, the Little Engineer collapsed in the sand... And uh, oh yeah! With a swoosh he got back to his feet and shook off the sand. He waved at his friends, grew a pair of sparkling wings, and flew toward the stars!"
 >
 > "This story is probably written by an author from Ga ... just where my home used to be. Terran stories are interesting, as long as they're not history! Alright, my little rascals, that's it for today. For next time, we'll—" \
 > "Miss Yvonne..." \
@@ -100,7 +100,7 @@ sources:
 > "The Little Engineer is so sad... He could not find his home anywhere! And he made no friends. He's so lonely..." \
 > "And why did he fly? Is it 'coz ... 'coz he got eaten up by the Aggeloi?! The grown-ups keep lying to me about this..." \
 > Yvonne blinked a few times, then fished out of her pocket the toy that was cobbled together with hardware parts. The little thing resembled Tata, and glinted in the sunlight like specks of diamond dust. \
-> "The Little Engineer just couldn't find fitting companions, but that doesn't mean he's lonely! Look at this! This is the first companion he built for himself. He also built other interesting teammates. One makes ice cream, the other creates fireworks... Everyone of them was a loyal friend! And then—" 
+> "The Little Engineer just couldn't find fitting companions, but that doesn't mean he's lonely! Look at this! This is the first companion he built for himself. He also built other interesting teammates. One makes ice cream, the other creates fireworks... Everyone of them was a loyal friend! And then—"
 >
 > Yvonne followed the light and raised her head. Clouds slowly rolled across a uniform sheen of azure blue. She could imagine Dijiang cruising along its carefree orbit high above the skies. Yvonne then lowered her gaze and looked upon the children of Valley IV, their faces glowing with hope for more stories. The silhouette of the vessel, the sparkling wings of the Little Engineer, starlight of half-a-billion bells, and a world of splendor and harmony flowed across her retina. \
 > Yvonne felt free. The tempo of her storytelling became lighter and faster. \

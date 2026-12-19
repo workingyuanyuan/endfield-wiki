@@ -3,8 +3,8 @@ title: "Innkeeping"
 description: "Innkeeping is a restaurant mode at Yuanyuan Manor Inn in Si's Painting, Wuling, stocked by a Ranch and farms."
 appliesTo: "Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7"
 caveat: "Inn Rating 3 and 4 need, besides Innkeeping EXP, a total of 10 and 25 Inn Stars, which come from the stars of Themes."
-lastVerified: 2026-12-10
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "客棧經營"
   - "客栈经营"
@@ -12,15 +12,15 @@ aliases:
   - "객잔 운영"
 sources:
   - title: "In-game tutorials on Innkeeping, the Ranch and planting, WikiTutorialPageTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "In-game rule notes of Innkeeping and the Ranch, InstructionBook (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/InstructionBook.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/InstructionBook.json
   - title: "Auto-Farmer storage per slot, FactorySoilConst (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/FactorySoilConst.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/FactorySoilConst.json
   - title: "Auto-Farmer features, SoilMgrFeatureTable (game data 1.7)"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/SoilMgrFeatureTable.json
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/SoilMgrFeatureTable.json
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Innkeeping"
     url: https://endfield.wiki.gg/wiki/Innkeeping
   - title: "Endfield Talos Wiki, Innkeeping/Theme"
@@ -229,6 +229,7 @@ An operator assigned to a Kitchen speeds it up by their two [hobbies](/systems/t
 | [Avywenna](/operators/avywenna/) | Lifestyle: Side cooking speed +10%, Fashion: Dessert cooking speed +10%, Electric: Sweet dishes: cooking speed and Choice chance +5% |
 | [Chen Qianyu](/operators/chen-qianyu/) | Charity: Entree cooking speed +10%, Culture: Soup cooking speed +10%, Physical: Salty dishes: cooking speed and Choice chance +5% |
 | [Da Pan](/operators/da-pan/) | Charity: Entree cooking speed +10%, Lifestyle: Side cooking speed +10%, Physical: Salty dishes: cooking speed and Choice chance +5% |
+| [Mimino](/operators/mimino/) | Sports: Entree cooking speed +10%, Technology: Dessert cooking speed +10%, Physical: Salty dishes: cooking speed and Choice chance +5% |
 | [Perlica](/operators/perlica/) | Lifestyle: Side cooking speed +10%, Creative: Choice chance +5%, Electric: Sweet dishes: cooking speed and Choice chance +5% |
 | [Purrchena](/operators/purrchena/) | Charity: Entree cooking speed +10%, Fine Arts: Side cooking speed +10%, Physical: Salty dishes: cooking speed and Choice chance +5% |
 | [Snowshine](/operators/snowshine/) | Sports: Entree cooking speed +10%, Charity: Entree cooking speed +10%, Cryo: Savory dishes: cooking speed and Choice chance +5% |

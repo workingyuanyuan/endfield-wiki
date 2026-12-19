@@ -25,8 +25,8 @@ sources:
     url: https://endfield.gryphline.com/en-us/news/0758
   - title: "warfarin.wiki, Mi Fu (game data 1.7)"
     url: https://warfarin.wiki/en/operators/mifu
-  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-11-25)"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+  - title: "rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki, Mi Fu"
     url: https://endfield.wiki.gg/wiki/Mi_Fu
 ---
@@ -86,7 +86,7 @@ Each weapon has three Essence stats, one per weapon skill; an Essence raises eve
 | Slot | Name | Cost or cooldown |
 | --- | --- | --- |
 | Basic attack | Fistmancer of Blades | — |
-| Battle skill | Qingbo Triplex | 100 SP |
+| Battle skill | Qingbo Triplex | First cast: 100 SP |
 | Combo skill | Fists of No Regrets | Cooldown 20 s, 19 s at level 12 |
 | Ultimate | Pile of No Mercy | 80 Ultimate Energy |
 

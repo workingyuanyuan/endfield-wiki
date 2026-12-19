@@ -3,8 +3,8 @@ title: "信賴值與禮物"
 description: "幹員信賴值共 3 個等級、最高 1500，靠送禮與進駐總控中樞提升；22 種禮物各對應兩種愛好。"
 appliesTo: "《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7"
 caveat: "幹員只接受至少符合其一項愛好的禮物；偏好類型也相同時給 20 點信賴值，否則只給 2 點。"
-lastVerified: 2026-12-09
-effectiveDate: 2026-11-25
+lastVerified: 2026-12-19
+effectiveDate: 2026-12-16
 aliases:
   - "Trust and Gifts"
   - "信赖度与礼物"
@@ -12,11 +12,11 @@ aliases:
   - "신뢰도와 선물"
 sources:
   - title: "遊戲內幹員信賴值與送禮的教學，WikiTutorialPageTable（遊戲資料 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/WikiTutorialPageTable.json
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/WikiTutorialPageTable.json
   - title: "遊戲內信賴值與送禮畫面的文字，TextTable（遊戲資料 1.7）"
-    url: https://github.com/rmxlinux/EndfieldData/blob/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg/TextTable.json
-  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-11-25）"
-    url: https://github.com/rmxlinux/EndfieldData/tree/887923b9e56e132f2570a25e8c2cf5e971508736/TableCfg
+    url: https://github.com/rmxlinux/EndfieldData/blob/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg/TextTable.json
+  - title: "rmxlinux/EndfieldData 遊戲資料表（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Endfield Talos Wiki 的 Trust 頁"
     url: https://endfield.wiki.gg/wiki/Trust
   - title: "Endfield Talos Wiki 的 Operator Gifts 頁"
@@ -99,7 +99,7 @@ sources:
 | 緣緣莊拼圖 | 時尚、益智 | 武陵·匠造嚴選 | [祀](/zh-tw/operators/si/) |
 | 木雕劍 | 生活、自然 | 武陵·匠造嚴選 | [明河](/zh-tw/operators/argent-flow/) |
 | 風味蜜餅·聯名款 | 創意、生活 | 武陵·風物嚴選 | [小刻](/zh-tw/operators/kay/) |
-| 《團結號》 | 運動、科技 | 武陵·風物嚴選 | – |
+| 《團結號》 | 運動、科技 | 武陵·風物嚴選 | [米米諾](/zh-tw/operators/mimino/) |
 
 ## 各幹員的愛好與偏好
 
@@ -129,6 +129,7 @@ sources:
 | [艾維文娜](/zh-tw/operators/avywenna/) | 生活、時尚 | 谷地·工業嚴選 | 塞夢珂披巾 |
 | [陳千語](/zh-tw/operators/chen-qianyu/) | 文化、公益 | 武陵·跑者嚴選 | 岳研茶盒 |
 | [大潘](/zh-tw/operators/da-pan/) | 生活、公益 | 武陵·跑者嚴選 | 岳研茶盒 |
+| [米米諾](/zh-tw/operators/mimino/) | 運動、科技 | 武陵·風物嚴選 | 《團結號》 |
 | [佩麗卡](/zh-tw/operators/perlica/) | 生活、創意 | 谷地·工業嚴選 | 塞夢珂披巾 |
 | [噗切娜](/zh-tw/operators/purrchena/) | 藝術、公益 | 武陵·差旅嚴選 | 奇蹟蛋糕 |
 | [晝雪](/zh-tw/operators/snowshine/) | 運動、公益 | 谷地·協議嚴選 | 衝浪大賽門票、《前沿瞭望》 |
