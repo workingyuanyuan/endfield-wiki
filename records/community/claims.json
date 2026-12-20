@@ -61477,6 +61477,2046 @@
     "ja": "通常は{gear:长息}でチャージ全振り、できるだけ能力値の合うものを選ぶ",
     "ko": "보통 {gear:长息}에 전부 충전, 되도록 능력치가 맞는 것을 고른다"
    }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "team",
+   "reply": 327189956304,
+   "key": "免费萌新队",
+   "label": {
+    "zh-tw": "萌新隊",
+    "en": "New-player team",
+    "ja": "初心者向けチーム",
+    "ko": "뉴비 파티"
+   },
+   "members": [
+    [
+     "米米诺"
+    ],
+    [
+     "管理员",
+     "弭弗"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "骏卫"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:米米诺}輔助並上破防；{op:管理员}輸出，或換{op:弭弗}；{op:陈千语}上破防；{op:骏卫}回技力",
+    "en": "{op:米米诺} supports and adds Vulnerability; {op:管理员}, or {op:弭弗}, deals the damage; {op:陈千语} adds Vulnerability; {op:骏卫} restores SP",
+    "ja": "{op:米米诺}は支援とクラッシュ付与、{op:管理员}（または{op:弭弗}）がアタッカー、{op:陈千语}はクラッシュ付与、{op:骏卫}はSP回復",
+    "ko": "{op:米米诺}는 지원과 방어 불능 부여, {op:管理员}(또는 {op:弭弗})가 딜러, {op:陈千语}는 방어 불능 부여, {op:骏卫}는 스킬 게이지 회복"
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "team",
+   "reply": 327189956304,
+   "key": "进阶物理队",
+   "label": {
+    "zh-tw": "進階物理隊",
+    "en": "Advanced physical team",
+    "ja": "上級物理チーム",
+    "ko": "상급 물리 파티"
+   },
+   "members": [
+    [
+     "米米诺"
+    ],
+    [
+     "管理员",
+     "弭弗"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "明河"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:米米诺}輔助並上破防；{op:管理员}輸出，或換{op:弭弗}；{op:陈千语}上破防；{op:明河}輔助",
+    "en": "{op:米米诺} supports and adds Vulnerability; {op:管理员}, or {op:弭弗}, deals the damage; {op:陈千语} adds Vulnerability; {op:明河} supports",
+    "ja": "{op:米米诺}は支援とクラッシュ付与、{op:管理员}（または{op:弭弗}）がアタッカー、{op:陈千语}はクラッシュ付与、{op:明河}は支援",
+    "ko": "{op:米米诺}는 지원과 방어 불능 부여, {op:管理员}(또는 {op:弭弗})가 딜러, {op:陈千语}는 방어 불능 부여, {op:明河}는 지원"
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "build",
+   "reply": 327189956304,
+   "team": "免费萌新队",
+   "operator": "米米诺",
+   "weapons": [
+    "明日之星"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板}、{piece:脉冲式护甲板}；技能：戰技＝終結技＞連攜技＞普攻",
+    "en": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板} and {piece:脉冲式护甲板}; skills: battle skill = ultimate > combo skill > basic attack",
+    "ja": "{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板}、{piece:脉冲式护甲板}。スキル：戦技＝必殺技＞連携技＞通常攻撃",
+    "ko": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板}, {piece:脉冲式护甲板}. 스킬: 배틀 스킬 = 궁극기 > 연계 스킬 > 일반 공격"
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "build",
+   "reply": 327189956304,
+   "team": "进阶物理队",
+   "operator": "米米诺",
+   "weapons": [
+    "明日之星"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "與萌新隊相同",
+    "en": "the same as in the new-player team",
+    "ja": "初心者向けチームと同じ",
+    "ko": "뉴비 파티와 같다"
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "build",
+   "reply": 327189956304,
+   "text": {
+    "zh-tw": "技能升級順序：{skill:米米诺:battle}＝{skill:米米诺:ultimate} ＞ {skill:米米诺:combo} ＞ {skill:米米诺:basic}。",
+    "en": "Skill order: {skill:米米诺:battle} = {skill:米米诺:ultimate} > {skill:米米诺:combo} > {skill:米米诺:basic}.",
+    "ja": "スキルの上げ方：{skill:米米诺:battle}＝{skill:米米诺:ultimate} ＞ {skill:米米诺:combo} ＞ {skill:米米诺:basic}。",
+    "ko": "스킬 순서: {skill:米米诺:battle} = {skill:米米诺:ultimate} > {skill:米米诺:combo} > {skill:米米诺:basic}."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "reply": 327189956304,
+   "text": {
+    "zh-tw": "配件預設用{piece:长息加固板}；終結技充能效率不夠時，改用{piece:长息重护板}。",
+    "en": "The default piece is {piece:长息加固板}; when Ultimate Gain Efficiency falls short, replace it with {piece:长息重护板}.",
+    "ja": "パーツは基本{piece:长息加固板}。必殺技チャージ効率が足りなければ{piece:长息重护板}に替える。",
+    "ko": "부품은 기본으로 {piece:长息加固板}. 궁극기 충전 효율이 부족하면 {piece:长息重护板}로 바꾼다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 8,
+   "text": {
+    "zh-tw": "物理隊過去唯獨沒有物理增幅這個獨立乘區，{op:米米诺}填補了它；她另外也給物理脆弱、庇護與穩定的破防。",
+    "en": "Physical Amp, a separate multiplier, was the one thing physical teams lacked, and {op:米米诺} supplies it; she also gives Physical Susceptibility, Protection and steady Vulnerability.",
+    "ja": "物理チームに唯一欠けていた独立の乗算枠、物理増幅を{op:米米诺}が補う。ほかに物理脆弱、加護効果、安定したクラッシュも出す。",
+    "ko": "물리 파티에 유일하게 없던 독립 곱연산 항목인 물리 증폭을 {op:米米诺}가 채운다. 그 밖에 물리 취약 효과, 비호 효과, 꾸준한 방어 불능도 준다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 25,
+   "text": {
+    "zh-tw": "{op:管理员}與{op:弭弗}的猛擊、{op:陈千语}的終結技，都能充分吃到{op:米米诺}的輔助效果。",
+    "en": "{op:管理员}'s and {op:弭弗}'s Crush and {op:陈千语}'s ultimate all make full use of {op:米米诺}'s support.",
+    "ja": "{op:管理员}と{op:弭弗}の猛撃も、{op:陈千语}の必殺技も、{op:米米诺}の支援効果を十分に受けられる。",
+    "ko": "{op:管理员}와 {op:弭弗}의 강타, {op:陈千语}의 궁극기 모두 {op:米米诺}의 지원 효과를 충분히 받는다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 56,
+   "text": {
+    "zh-tw": "首領四處移動時，可換上遠程的{op:米米诺}普攻；等敵人失衡，再換回主C打處決。",
+    "en": "When a boss keeps moving, switch to the ranged {op:米米诺} for basic attacks; once it is Staggered, go back to the main DPS for the Finisher.",
+    "ja": "ボスが動き回るときは遠距離の{op:米米诺}に替えて通常攻撃し、ブレイク状態になったらメインアタッカーに戻して終撃する。",
+    "ko": "보스가 계속 움직일 때는 원거리인 {op:米米诺}로 바꿔 일반 공격하고, 불균형 상태가 되면 메인 딜러로 돌아가 처형한다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 130,
+   "text": {
+    "zh-tw": "守備單元通常交給{skill:米米诺:combo}引爆：比二段戰技少花 50 技力，生成的武裝守備區效果也更強。",
+    "en": "Leave the Defender's detonation to {skill:米米诺:combo} as a rule: it costs 50 SP less than the second battle skill move and makes the stronger Armed DEF-Zone.",
+    "ja": "防衛ユニットの起爆は基本{skill:米米诺:combo}に任せる。戦技2段目よりSPが50少なく、生まれる武装防衛エリアも強い。",
+    "ko": "방어 유닛 기폭은 대체로 {skill:米米诺:combo}에 맡긴다. 배틀 스킬 2단보다 스킬 게이지가 50 적게 들고, 생기는 무장 방어 구역도 더 강하다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 146,
+   "text": {
+    "zh-tw": "{op:陈千语}很適合觸發{op:米米诺}的連攜技：她的戰技與連攜技都能擊飛，滿潛後連攜技冷卻只有 12 秒。",
+    "en": "{op:陈千语} is well suited to triggering {op:米米诺}'s combo skill: both her battle skill and combo skill apply Lift, and at max potential her combo skill cooldown is only 12 s.",
+    "ja": "{op:陈千语}は{op:米米诺}の連携技の発動役に向く。戦技も連携技も浮遊を付与でき、潜在最大なら連携技のクールタイムは12秒しかない。",
+    "ko": "{op:陈千语}는 {op:米米诺}의 연계 스킬을 발동시키기에 잘 맞는다. 배틀 스킬과 연계 스킬 모두 띄우기를 걸 수 있고, 최대 잠재 시 연계 스킬 쿨타임이 12초뿐이다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 157,
+   "text": {
+    "zh-tw": "開局示範：{op:米米诺}一段戰技，{op:陈千语}戰技上破防、連攜技擊飛，引出{op:米米诺}的連攜技；共 150 技力換 3 層破防與物理增幅，再多 1 層破防，{op:管理员}就能打 4 層猛擊。",
+    "en": "An opening shown in the guide: {op:米米诺}'s first battle skill move, then {op:陈千语}'s battle skill for Vulnerability and her combo skill's Lift, which brings out {op:米米诺}'s combo skill; 150 SP buys 3 Vulnerability stacks and Physical Amp, and with one more stack {op:管理员} can land a four-stack Crush.",
+    "ja": "開幕の例：{op:米米诺}の戦技1段目、{op:陈千语}の戦技でクラッシュ、連携技の浮遊で{op:米米诺}の連携技を引き出す。SP150でクラッシュ3段階と物理増幅、さらに1段階足せば{op:管理员}が4段階の猛撃を撃てる。",
+    "ko": "시작 예시: {op:米米诺}의 배틀 스킬 1단, {op:陈千语}의 배틀 스킬로 방어 불능, 연계 스킬의 띄우기로 {op:米米诺}의 연계 스킬을 끌어낸다. 스킬 게이지 150으로 방어 불능 3스택과 물리 증폭을 얻고, 1스택 더 쌓으면 {op:管理员}가 4스택 강타를 칠 수 있다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 183,
+   "text": {
+    "zh-tw": "敵人身上沒有破防時，擊飛一般只變成 1 層破防，敵人不會飛起，{op:米米诺}的連攜技也就不會亮。",
+    "en": "On an enemy with no Vulnerability, a Lift generally turns into 1 Vulnerability stack without sending it airborne, so {op:米米诺}'s combo skill does not become available.",
+    "ja": "クラッシュのない敵への浮遊は、たいていクラッシュ1段階になるだけで敵は浮かず、{op:米米诺}の連携技も使えるようにならない。",
+    "ko": "방어 불능이 없는 적에게 띄우기를 걸면 대개 방어 불능 1스택이 될 뿐 적이 뜨지 않아 {op:米米诺}의 연계 스킬도 활성화되지 않는다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 193,
+   "text": {
+    "zh-tw": "除了{op:陈千语}，{op:明河}普通戰技的擊飛與其他幹員的倒地也能觸發{op:米米诺}的連攜技；但{op:明河}強化戰技額外上的是破防，不是擊飛。",
+    "en": "Besides {op:陈千语}, the Lift of {op:明河}'s normal battle skill and other operators' Knock Down also trigger {op:米米诺}'s combo skill; but what {op:明河}'s enhanced battle skill adds is Vulnerability, not Lift.",
+    "ja": "{op:陈千语}のほか、{op:明河}の通常の戦技の浮遊やほかのオペレーターの転倒でも{op:米米诺}の連携技は発動する。ただし{op:明河}の強化戦技が追加で付けるのはクラッシュで、浮遊ではない。",
+    "ko": "{op:陈千语} 외에도 {op:明河}의 일반 배틀 스킬의 띄우기나 다른 오퍼레이터의 넘어뜨리기로도 {op:米米诺}의 연계 스킬이 발동한다. 다만 {op:明河}의 강화 배틀 스킬이 추가로 거는 것은 방어 불능이지 띄우기가 아니다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 208,
+   "text": {
+    "zh-tw": "要在開場自己上破防，或連攜技冷卻中只差 1 層時，就用二段戰技補上；兩段總價 100 技力，與一般戰技相當。",
+    "en": "To apply Vulnerability yourself at the start, or when the combo skill is cooling down and one stack is missing, use the second battle skill move; both moves cost 100 SP in total, on par with an ordinary battle skill.",
+    "ja": "開幕に自分でクラッシュを付けたいときや、連携技がクールタイム中で1段階足りないときは戦技2段目で補う。2段の合計はSP100で、通常の戦技と同程度。",
+    "ko": "시작할 때 직접 방어 불능을 걸거나, 연계 스킬 쿨타임 중에 1스택이 모자랄 때는 배틀 스킬 2단으로 채운다. 두 단 합계 스킬 게이지 100으로 보통 배틀 스킬과 비슷하다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 252,
+   "text": {
+    "zh-tw": "物理增幅與物理脆弱屬於不同乘區，所以在隊伍爆發前同時開{op:米米诺}的守備區與{skill:米米诺:ultimate}，讓主C兩個增益都吃到。",
+    "en": "Physical Amp and Physical Susceptibility are different multipliers, so before the team's burst open both {op:米米诺}'s DEF-Zone and {skill:米米诺:ultimate}, letting the main DPS have both buffs.",
+    "ja": "物理増幅と物理脆弱は別の乗算枠なので、チームのバースト前に{op:米米诺}の防衛エリアと{skill:米米诺:ultimate}を両方出し、メインアタッカーに2つのバフを同時に乗せる。",
+    "ko": "물리 증폭과 물리 취약 효과는 서로 다른 곱연산 항목이므로, 파티 폭딜 전에 {op:米米诺}의 방어 구역과 {skill:米米诺:ultimate}를 함께 켜서 메인 딜러가 두 버프를 모두 받게 한다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 262,
+   "text": {
+    "zh-tw": "她能自己觸發連攜技：守備單元掛上後，{skill:米米诺:ultimate}的強制擊飛就會引出連攜技；50 技力即可湊齊 2 層破防、物理增幅與物理脆弱，留到爆發前用。",
+    "en": "She can trigger her own combo skill: with the Defender attached, the Force Lift of {skill:米米诺:ultimate} brings it out; 50 SP then yields 2 Vulnerability stacks, Physical Amp and Physical Susceptibility, worth keeping for just before a burst.",
+    "ja": "彼女は自分で連携技を発動できる。防衛ユニットを付けておけば{skill:米米诺:ultimate}の強制浮遊で連携技が出て、SP50でクラッシュ2段階・物理増幅・物理脆弱がそろう。バースト直前に取っておく。",
+    "ko": "그녀는 스스로 연계 스킬을 발동시킬 수 있다. 방어 유닛을 붙여 두면 {skill:米米诺:ultimate}의 강제 띄우기로 연계 스킬이 나오고, 스킬 게이지 50으로 방어 불능 2스택, 물리 증폭, 물리 취약 효과가 갖춰진다. 폭딜 직전을 위해 아껴 둔다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 291,
+   "text": {
+    "zh-tw": "武器直接用{weapon:明日之星}即可：除了力量、終結技充能效率與副能力，施加破防後還給全隊 20 秒的物理與法術傷害加成。",
+    "en": "For the weapon, {weapon:明日之星} is all she needs: besides Strength, Ultimate Gain Efficiency and Secondary Attribute, applying Vulnerability gives the whole team a Physical and Arts DMG bonus for 20 s.",
+    "ja": "武器は{weapon:明日之星}で十分。筋力、必殺技チャージ効率、サブ能力に加え、クラッシュ付与後はチーム全体に20秒間の物理・アーツダメージUPを与える。",
+    "ko": "무기는 {weapon:明日之星}이면 충분하다. 힘, 궁극기 충전 효율, 보조 능력치 외에도 방어 불능을 건 뒤 파티 전체에 20초 동안 물리·아츠 피해 보너스를 준다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "gain",
+   "at": 301,
+   "item": {
+    "weapon": "明日之星"
+   },
+   "value": {
+    "zh-tw": "全隊物理與法術傷害加成最高 18.2%",
+    "en": "a team-wide Physical and Arts DMG bonus of up to 18.2%",
+    "ja": "チーム全体の物理・アーツダメージUPが最大18.2%",
+    "ko": "파티 전체 물리·아츠 피해 보너스 최대 18.2%"
+   },
+   "cond": {
+    "zh-tw": "滿詞條；裝備者對敵人施加破防或法術附著後，持續 20 秒",
+    "en": "with full stats; for 20 s after the wearer applies Vulnerability or Arts Infliction to an enemy",
+    "ja": "ステータス最大。装備者が敵にクラッシュかアーツ付着を付与してから20秒間",
+    "ko": "옵션 최대. 착용자가 적에게 방어 불능 또는 아츠 부착을 건 뒤 20초 동안"
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 309,
+   "text": {
+    "zh-tw": "裝備首推{gear:长息}三件套。",
+    "en": "For gear, the {gear:长息} 3-piece set comes first.",
+    "ja": "装備は{gear:长息}の3点セットが第一のおすすめ。",
+    "ko": "장비는 {gear:长息} 3세트를 가장 먼저 추천한다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 312,
+   "text": {
+    "zh-tw": "屬性重點是意志（600 點封頂，強化物理脆弱）與終結技充能效率（決定脆弱覆蓋與補破防次數），而不是主能力力量；{gear:长息}兩項都有。",
+    "en": "Her stat priorities are Will (capping at 600, it strengthens her Physical Susceptibility) and Ultimate Gain Efficiency (uptime of that Susceptibility and how often she adds Vulnerability), not her main attribute Strength; {gear:长息} offers both.",
+    "ja": "重視する能力は意志（600で上限、物理脆弱を強化）と必殺技チャージ効率（脆弱の維持とクラッシュ補充の回数を左右）で、メイン能力の筋力ではない。{gear:长息}は両方を備える。",
+    "ko": "중요한 능력치는 주 능력치인 힘이 아니라 의지(600에서 상한, 물리 취약 효과 강화)와 궁극기 충전 효율(취약 효과 유지와 방어 불능 보충 횟수 결정)이다. {gear:长息}는 둘 다 갖췄다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 335,
+   "text": {
+    "zh-tw": "{gear:长息}套效果（其他隊友傷害 +16%，15 秒）由施加增幅、庇護、脆弱或虛弱啟動；{op:米米诺}的守備區與終結技一再滿足條件，效果幾乎不斷。",
+    "en": "The {gear:长息} set's effect (other teammates' damage +16% for 15 s) starts when the wearer applies Amp, Protection, Susceptibility or Weakness; {op:米米诺}'s DEF-Zones and ultimate keep meeting that condition, so it hardly lapses.",
+    "ja": "{gear:长息}セットの効果（ほかの味方の与ダメージ+16%、15秒）は増幅・加護効果・脆弱・弱体化効果の付与で始まる。{op:米米诺}の防衛エリアと必殺技が条件を何度も満たすので、効果はほぼ途切れない。",
+    "ko": "{gear:长息} 세트 효과(다른 팀원 피해 +16%, 15초)는 증폭, 비호 효과, 취약 효과, 허약 효과를 부여할 때 시작된다. {op:米米诺}의 방어 구역과 궁극기가 조건을 계속 채워 효과가 거의 끊기지 않는다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 353,
+   "text": {
+    "zh-tw": "配件選{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板}搭{piece:脉冲式护甲板}；精鍛滿後意志可達 600 以上、終結技充能效率可達 211% 以上，同時兼顧自身輸出。",
+    "en": "Pieces: {piece:长息轻护甲}, {piece:长息重手甲} and {piece:长息加固板} with {piece:脉冲式护甲板}; fully artificed, they can reach over 600 Will and over 211% Ultimate Gain Efficiency while keeping some damage of her own.",
+    "ja": "装備は{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板}に{piece:脉冲式护甲板}。精密加工を最大まですれば意志600以上、必殺技チャージ効率211%以上に達しうるうえ、自身の火力も両立できる。",
+    "ko": "장비는 {piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板}에 {piece:脉冲式护甲板}. 정밀 단조를 최대로 하면 의지 600 이상, 궁극기 충전 효율 211% 이상에 이를 수 있으며 자신의 딜도 챙긴다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "reason",
+   "topic": "team:免费萌新队",
+   "at": 388,
+   "text": {
+    "zh-tw": "碎甲、物理增幅、物理脆弱各在一個乘區，彼此不稀釋；{op:米米诺}也讓隊伍多一個破防來源和些許生存。",
+    "en": "Breach, Physical Amp and Physical Susceptibility each sit in their own multiplier and do not dilute one another; {op:米米诺} also gives the team another source of Vulnerability and a little survivability.",
+    "ja": "破砕、物理増幅、物理脆弱はそれぞれ別の乗算枠で、互いに薄め合わない。{op:米米诺}はクラッシュ源を1つ増やし、生存力も少し足す。",
+    "ko": "갑옷 파괴, 물리 증폭, 물리 취약 효과는 각각 다른 곱연산 항목이라 서로 희석되지 않는다. {op:米米诺}는 방어 불능 공급원 하나와 약간의 생존력도 더한다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "reason",
+   "topic": "team:进阶物理队",
+   "at": 410,
+   "text": {
+    "zh-tw": "有{op:明河}的玩家可以用{op:米米诺}替換{op:骏卫}：她給的兩個輔助乘區都能與{op:明河}的導電獨立相乘。",
+    "en": "Players with {op:明河} can swap {op:骏卫} for {op:米米诺}: both of the support multipliers she gives multiply independently with {op:明河}'s Electrification.",
+    "ja": "{op:明河}を持つプレイヤーは{op:骏卫}を{op:米米诺}に替えてよい。彼女の2つの支援の乗算枠は、どちらも{op:明河}の感電と独立して掛け合わさる。",
+    "ko": "{op:明河}가 있는 플레이어는 {op:骏卫}를 {op:米米诺}로 바꿔도 된다. 그녀가 주는 두 지원 곱연산 항목 모두 {op:明河}의 감전과 독립적으로 곱해진다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "reason",
+   "topic": "team:进阶物理队",
+   "at": 420,
+   "text": {
+    "zh-tw": "沒有先鋒回技力，但{op:米米诺}的兩層破防只要 50 技力，比用一般戰技少 150，技力因此較寬裕。",
+    "en": "There is no Vanguard to restore SP, but {op:米米诺}'s two Vulnerability stacks take only 50 SP, 150 less than with ordinary battle skills, which leaves more room on SP.",
+    "ja": "SPを回復する先鋒はいないが、{op:米米诺}のクラッシュ2段階はSP50で済み、通常の戦技より150少ないので、SPに余裕が出る。",
+    "ko": "스킬 게이지를 회복하는 뱅가드는 없지만, {op:米米诺}의 방어 불능 2스택은 스킬 게이지 50이면 되어 일반 배틀 스킬보다 150 적으니 스킬 게이지에 여유가 생긴다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 433,
+   "text": {
+    "zh-tw": "兩人看場合選：雜兵多的日常關卡，{op:骏卫}的技力與聚怪終結技較順手；攻勢猛烈的首領，{op:米米诺}的庇護與體力恢復較能保命。",
+    "en": "Pick by the fight: in everyday stages full of minor enemies, {op:骏卫}'s SP and enemy-grouping ultimate are handier; against bosses that attack relentlessly, {op:米米诺}'s Protection and Stamina recovery keep the team alive better.",
+    "ja": "戦闘に応じて選ぶ。雑魚の多い日常ステージでは{op:骏卫}のSPと敵を集める必殺技が便利で、攻撃の激しいボスには{op:米米诺}の加護効果とスタミナ回復のほうが生き残りやすい。",
+    "ko": "전투에 따라 고른다. 잡몹이 많은 일상 스테이지에서는 {op:骏卫}의 스킬 게이지와 적을 모으는 궁극기가 편하고, 공격이 거센 보스에게는 {op:米米诺}의 비호 효과와 기력 회복이 생존에 더 낫다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 453,
+   "text": {
+    "zh-tw": "有{op:弭弗}的玩家可以把{op:管理员}換成{op:弭弗}：同為物理隊的猛擊輸出手，聚怪能力不錯，終結技的強制擊飛也能觸發{op:米米诺}的連攜技。",
+    "en": "Players with {op:弭弗} can swap {op:管理员} for {op:弭弗}: another Crush damage dealer for physical teams, with good grouping of enemies, and the Force Lift of {skill:弭弗:ultimate} also triggers {op:米米诺}'s combo skill.",
+    "ja": "{op:弭弗}を持つプレイヤーは{op:管理员}を{op:弭弗}に替えてよい。同じく物理チームの猛撃アタッカーで、敵を集める力もあり、必殺技の強制浮遊でも{op:米米诺}の連携技が発動する。",
+    "ko": "{op:弭弗}가 있는 플레이어는 {op:管理员}를 {op:弭弗}로 바꿔도 된다. 같은 물리 파티의 강타 딜러로 적을 모으는 능력도 좋고, 궁극기의 강제 띄우기로도 {op:米米诺}의 연계 스킬이 발동한다."
+   }
+  },
+  {
+   "source": "chunfeng-mimino",
+   "kind": "pull",
+   "at": 466,
+   "text": {
+    "zh-tw": "值得培養{op:米米诺}，對手上沒有{op:明河}、或正要從頭組物理隊的玩家更是如此：她帶來物理隊少見的增益乘區，疊破防也省技力。",
+    "en": "{op:米米诺} is worth raising, all the more for players without {op:明河} or starting a physical team from nothing: she brings buff multipliers physical teams rarely have and stacks Vulnerability cheaply in SP.",
+    "ja": "{op:米米诺}は育てる価値があり、{op:明河}がいない人や物理チームを一から作る人にはなおさら。物理チームに珍しいバフの乗算枠を持ち込み、少ないSPでクラッシュを重ねる。",
+    "ko": "{op:米米诺}는 키울 가치가 있으며, {op:明河}가 없거나 물리 파티를 처음부터 꾸리는 플레이어라면 더욱 그렇다. 물리 파티에 드문 버프 곱연산 항목을 가져오고 적은 스킬 게이지로 방어 불능을 쌓는다."
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "reason",
+   "at": 19,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者把{op:米米诺}看作服務物理隊的輔助。",
+    "en": "The creator sees {op:米米诺} as a supporter for Physical teams.",
+    "ja": "作者は{op:米米诺}を物理チームのためのサポーターとみている。",
+    "ko": "작성자는 {op:米米诺}를 물리 파티를 위한 서포터로 본다."
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "tip",
+   "at": 83,
+   "topic": "play",
+   "text": {
+    "zh-tw": "炸彈盡量用連攜技引爆，不用第二段戰技：作者說這樣留下的領域更大、更久、更強。",
+    "en": "Detonate her bomb with her combo skill whenever you can rather than with the second cast of her battle skill: the creator says the zone it leaves is larger, lasts longer and is stronger.",
+    "ja": "爆弾はできるだけ戦技の2段目ではなく連携技で起爆する。作者は、残る領域がより広く、長く、強いとする。",
+    "ko": "폭탄은 배틀 스킬 2단이 아니라 가능한 한 연계 스킬로 터뜨린다. 작성자는 남는 영역이 더 넓고 오래가며 강하다고 한다."
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "reason",
+   "at": 102,
+   "topic": "teams",
+   "text": {
+    "en": "The creator rates {op:米米诺} as very strong all round: for 50 SP a bomb detonated by her combo skill adds a Vulnerability stack, her ultimate applies Vulnerability too, and she brings Amp, Susceptibility, Protection and faster stamina recovery.",
+    "zh-tw": "作者認為{op:米米诺}綜合能力非常強：用連攜技引爆炸彈，50 技力就能上一層破防，終結技也能施加破防，另外還提供增幅、脆弱、庇護與體力恢復速度加快。",
+    "ja": "作者は{op:米米诺}の総合力を非常に高く評価している：連携技で爆弾を起爆すれば50SPでクラッシュを1段階付けられ、必殺技でもクラッシュを付けられるうえ、増幅・脆弱・庇護とスタミナ回復速度アップも与える。",
+    "ko": "작성자는 {op:米米诺}의 종합 능력을 매우 높게 본다. 연계 스킬로 폭탄을 터뜨리면 스킬 게이지 50으로 방어 불능 1스택을 걸 수 있고, 궁극기로도 방어 불능을 걸며, 증폭·취약 효과·비호 효과와 스태미나 회복 속도 증가도 준다."
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "tip",
+   "at": 126,
+   "topic": "gear",
+   "text": {
+    "en": "Weapon: {weapon:明日之星} first; its second stat gives charge, and the creator's guess is that its other stat raises her buffs.",
+    "zh-tw": "武器首選{weapon:明日之星}：二詞條提供充能，作者推測副詞條還能提升增益。",
+    "ja": "武器は{weapon:明日之星}が第一候補。第2ステータスでチャージを補え、作者の推測では副ステータスがバフも強めるという。",
+    "ko": "무기는 {weapon:明日之星}이 1순위다. 두 번째 옵션이 충전을 주고, 작성자의 추측으로는 부옵션이 버프도 올려 준다."
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "tip",
+   "at": 137,
+   "topic": "gear",
+   "text": {
+    "en": "Alternative: {weapon:O.B.J.迅极}; its stats do not fully match her, but it still gives charge, so it suits players who have already built it and would rather not raise a new weapon.",
+    "zh-tw": "備選{weapon:O.B.J.迅极}：詞條不完全對得上，但同樣提供充能，適合已經練過它、不想再練新武器的玩家。",
+    "ja": "代わりは{weapon:O.B.J.迅极}。ステータスは完全には合わないがチャージは補えるので、すでに育成済みで新しい武器を育てたくないプレイヤー向け。",
+    "ko": "대안은 {weapon:O.B.J.迅极}이다. 옵션이 완전히 맞지는 않지만 충전은 주므로, 이미 육성해 두었고 새 무기를 키우고 싶지 않은 플레이어에게 알맞다."
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "tip",
+   "at": 147,
+   "topic": "build",
+   "text": {
+    "en": "Skills, marked by the creator as a guess: ultimate > battle skill > combo skill.",
+    "zh-tw": "技能升級順序（作者標明是推測）：終結技＞戰技＞連攜技。",
+    "ja": "スキルの優先度（作者は推測と明記）：必殺技＞戦技＞連携技。",
+    "ko": "스킬 우선순위(작성자가 추측이라고 표시): 궁극기 > 배틀 스킬 > 연계 스킬."
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "tip",
+   "at": 152,
+   "topic": "build",
+   "text": {
+    "en": "Basic attack as needed; but since {op:米米诺} is the Physical team's first ranged operator, the creator thinks playing her as your controlled operator is worth a try.",
+    "zh-tw": "普攻按需升級；不過{op:米米诺}是物理隊第一位遠程幹員，作者認為拿她當主控也值得一試。",
+    "ja": "通常攻撃は必要に応じて上げる。ただ{op:米米诺}は物理チーム初の遠距離オペレーターなので、作者は彼女を操作キャラにするのも試す価値があるとする。",
+    "ko": "일반 공격은 필요에 따라 올린다. 다만 {op:米米诺}는 물리 파티의 첫 원거리 오퍼레이터라, 작성자는 그녀를 메인 컨트롤로 써 보는 것도 해 볼 만하다고 본다."
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "reason",
+   "at": 157,
+   "topic": "gear",
+   "text": {
+    "en": "The creator builds her gear around Will, since in the creator's words her Will raises the buff her ultimate gives.",
+    "zh-tw": "作者的配裝以意志為優先，理由是她的意志能提高終結技提供的增益。",
+    "ja": "作者は装備で意志を優先する。理由は、彼女の意志が必殺技のバフを高めるからだという。",
+    "ko": "작성자는 장비에서 의지를 우선한다. 그녀의 의지가 궁극기로 주는 버프를 높여 주기 때문이라고 한다."
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "team",
+   "at": 174,
+   "key": "物理猛击队",
+   "label": {
+    "zh-tw": "物理猛擊隊",
+    "en": "Physical Crush team",
+    "ja": "物理猛撃チーム",
+    "ko": "물리 강타 파티"
+   },
+   "members": [
+    [
+     "弭弗",
+     "管理员",
+     "大潘"
+    ],
+    [
+     "米米诺"
+    ],
+    [
+     "明河",
+     "黎风",
+     "骏卫",
+     "大潘"
+    ],
+    [
+     "陈千语"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:米米诺}作為物理輔助放進物理隊；{op:弭弗}可換成{op:管理员}或{op:大潘}，{op:明河}可換成{op:黎风}、{op:骏卫}或{op:大潘}",
+    "en": "{op:米米诺} goes into a Physical team as its supporter; {op:弭弗} may be swapped for {op:管理员} or {op:大潘}, {op:明河} for {op:黎风}, {op:骏卫} or {op:大潘}",
+    "ja": "{op:米米诺}は物理サポーターとして物理チームに入る。{op:弭弗}は{op:管理员}か{op:大潘}に、{op:明河}は{op:黎风}・{op:骏卫}・{op:大潘}に替えられる",
+    "ko": "{op:米米诺}는 물리 서포터로 물리 파티에 들어간다. {op:弭弗}는 {op:管理员}나 {op:大潘}로, {op:明河}는 {op:黎风}, {op:骏卫}, {op:大潘}로 바꿀 수 있다"
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "rotation",
+   "at": 187,
+   "team": "物理猛击队",
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "先埋下一顆炸彈",
+      "en": "plants a bomb first",
+      "ja": "まず爆弾を仕掛ける",
+      "ko": "먼저 폭탄을 심는다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "上一層破防，觸發三人的連攜技",
+      "en": "adds one Vulnerability stack, which triggers three combo skills",
+      "ja": "クラッシュを1段階付け、3人の連携技を発動させる",
+      "ko": "방어 불능 1스택을 걸어 세 명의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "明河",
+     "do": "连携技"
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "引爆炸彈，再疊兩層，敵人達 3 層破防",
+      "en": "detonates the bomb, adding two more stacks for 3 Vulnerability stacks on the enemy",
+      "ja": "爆弾を起爆してさらに2段階重ね、敵のクラッシュは3段階になる",
+      "ko": "폭탄을 터뜨려 2스택을 더해 적의 방어 불능이 3스택이 된다"
+     }
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技，補上第 4 層破防",
+      "en": "the enhanced battle skill, adding the fourth Vulnerability stack",
+      "ja": "強化戦技で、クラッシュの4段階目を付ける",
+      "ko": "강화 배틀 스킬로 방어 불능 4스택째를 채운다"
+     }
+    },
+    {
+     "who": "弭弗",
+     "do": "连携技"
+    },
+    {
+     "who": "弭弗",
+     "do": "一段战技"
+    },
+    {
+     "who": "弭弗",
+     "do": "二段战技",
+     "note": {
+      "zh-tw": "打出猛擊",
+      "en": "lands the Crush",
+      "ja": "猛撃を出す",
+      "ko": "강타를 넣는다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "換成其他隊友時，手法思路大致相同",
+    "en": "with other teammates the approach stays much the same",
+    "ja": "ほかの味方に替えても、考え方はほぼ同じ",
+    "ko": "다른 팀원으로 바꿔도 운용 방식은 거의 같다"
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "build",
+   "at": 160,
+   "team": "物理猛击队",
+   "operator": "米米诺",
+   "weapons": [
+    "明日之星",
+    "O.B.J.迅极"
+   ],
+   "gear": [
+    "长息",
+    "脉冲式"
+   ],
+   "note": {
+    "zh-tw": "{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板}加{piece:脉冲式护甲板}，堆意志的同時堆一些充能，確保終結技的循環；武器首選{weapon:明日之星}，備選{weapon:O.B.J.迅极}",
+    "en": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板} and {piece:脉冲式护甲板}, stacking Will along with some charge to keep her ultimate cycling; {weapon:明日之星} first, then {weapon:O.B.J.迅极}",
+    "ja": "{piece:长息轻护甲}・{piece:长息重手甲}・{piece:长息加固板}に{piece:脉冲式护甲板}。意志を積みつつチャージも少し積み、必殺技を回せるようにする。武器は{weapon:明日之星}が第一、次点は{weapon:O.B.J.迅极}",
+    "ko": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板}에 {piece:脉冲式护甲板}. 의지를 쌓으면서 충전도 조금 쌓아 궁극기 순환을 보장한다. 무기는 {weapon:明日之星}이 1순위, 다음은 {weapon:O.B.J.迅极}"
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "build",
+   "at": 222,
+   "team": "物理猛击队",
+   "operator": "陈千语",
+   "weapons": [
+    "扶摇",
+    "光荣记忆",
+    "钢铁余音"
+   ],
+   "gear": [
+    "点剑",
+    "清波"
+   ],
+   "note": {
+    "zh-tw": "追求循環傷害、多打破防：{piece:点剑重装甲·壹型}、{piece:清波手甲}和兩個{piece:清波定位仪·壹型}；追求失衡：{piece:点剑重装甲·壹型}、{piece:清波手甲}和兩個{piece:点剑短刃}；武器首選{weapon:扶摇}或{weapon:光荣记忆}，次選{weapon:钢铁余音}",
+    "en": "for sustained damage and more Vulnerability: {piece:点剑重装甲·壹型}, {piece:清波手甲} and two {piece:清波定位仪·壹型}; for Stagger: {piece:点剑重装甲·壹型}, {piece:清波手甲} and two {piece:点剑短刃}; {weapon:扶摇} or {weapon:光荣记忆} first, then {weapon:钢铁余音}",
+    "ja": "継続火力とクラッシュ重視：{piece:点剑重装甲·壹型}・{piece:清波手甲}と{piece:清波定位仪·壹型}2つ。ブレイク重視：{piece:点剑重装甲·壹型}・{piece:清波手甲}と{piece:点剑短刃}2つ。武器は{weapon:扶摇}か{weapon:光荣记忆}が第一、次点は{weapon:钢铁余音}",
+    "ko": "지속 딜과 방어 불능 위주: {piece:点剑重装甲·壹型}, {piece:清波手甲}와 {piece:清波定位仪·壹型} 두 개. 불균형 위주: {piece:点剑重装甲·壹型}, {piece:清波手甲}와 {piece:点剑短刃} 두 개. 무기는 {weapon:扶摇} 또는 {weapon:光荣记忆}이 1순위, 다음은 {weapon:钢铁余音}"
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "build",
+   "at": 242,
+   "team": "物理猛击队",
+   "operator": "管理员",
+   "weapons": [
+    "宏愿",
+    "显赫声名",
+    "钢铁余音"
+   ],
+   "gear": [
+    "旧锋",
+    "点剑"
+   ],
+   "note": {
+    "zh-tw": "排軸讓猛擊擊碎結晶，或隊裡有{op:黎风}、{op:弭弗}時：{piece:旧锋装甲·壹型}、{piece:轻超域护手}和兩個{piece:旧锋刺刃·壹型}；想輕鬆多打失衡：{piece:点剑重装甲}、{piece:轻超域护手}和兩個{piece:点剑火石}，傷害較低但失衡更快；武器首選{weapon:宏愿}，次選{weapon:显赫声名}，都沒有就湊合用{weapon:钢铁余音}",
+    "en": "when the rotation has Crush shatter the crystals, or with {op:黎风} or {op:弭弗} in the team: {piece:旧锋装甲·壹型}, {piece:轻超域护手} and two {piece:旧锋刺刃·壹型}; for easy extra Stagger: {piece:点剑重装甲}, {piece:轻超域护手} and two {piece:点剑火石}, with lower damage but faster Stagger; {weapon:宏愿} first, then {weapon:显赫声名}, and {weapon:钢铁余音} to make do without either",
+    "ja": "猛撃で結晶を砕く回しにする場合、または{op:黎风}か{op:弭弗}がいる場合：{piece:旧锋装甲·壹型}・{piece:轻超域护手}と{piece:旧锋刺刃·壹型}2つ。手軽にブレイクを稼ぐなら：{piece:点剑重装甲}・{piece:轻超域护手}と{piece:点剑火石}2つで、火力は下がるがブレイクが速くなる。武器は{weapon:宏愿}が第一、次点は{weapon:显赫声名}、どちらもなければ{weapon:钢铁余音}で間に合わせる",
+    "ko": "강타로 결정을 깨는 순서로 운용하거나 {op:黎风} 또는 {op:弭弗}가 있을 때: {piece:旧锋装甲·壹型}, {piece:轻超域护手}와 {piece:旧锋刺刃·壹型} 두 개. 편하게 불균형을 더 넣으려면: {piece:点剑重装甲}, {piece:轻超域护手}와 {piece:点剑火石} 두 개로, 딜은 낮아지지만 불균형이 빨라진다. 무기는 {weapon:宏愿}이 1순위, 다음은 {weapon:显赫声名}, 둘 다 없으면 {weapon:钢铁余音}으로 버틴다"
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "build",
+   "at": 267,
+   "team": "物理猛击队",
+   "operator": "弭弗",
+   "weapons": [
+    "赤缨",
+    "幻想苦痛",
+    "古渠"
+   ],
+   "gear": [
+    "旧锋"
+   ],
+   "note": {
+    "zh-tw": "{piece:旧锋装甲}、{piece:旧锋手甲}、{piece:旧锋刺刃}加{piece:点剑定位信标}；武器首選{weapon:赤缨}，次選{weapon:幻想苦痛}，都沒有就選{weapon:古渠}",
+    "en": "{piece:旧锋装甲}, {piece:旧锋手甲}, {piece:旧锋刺刃} and {piece:点剑定位信标}; {weapon:赤缨} first, then {weapon:幻想苦痛}, or {weapon:古渠} without either",
+    "ja": "{piece:旧锋装甲}・{piece:旧锋手甲}・{piece:旧锋刺刃}に{piece:点剑定位信标}。武器は{weapon:赤缨}が第一、次点は{weapon:幻想苦痛}、どちらもなければ{weapon:古渠}",
+    "ko": "{piece:旧锋装甲}, {piece:旧锋手甲}, {piece:旧锋刺刃}에 {piece:点剑定位信标}. 무기는 {weapon:赤缨}이 1순위, 다음은 {weapon:幻想苦痛}, 둘 다 없으면 {weapon:古渠}"
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "build",
+   "at": 278,
+   "team": "物理猛击队",
+   "operator": "大潘",
+   "weapons": [
+    "典范",
+    "破碎君王",
+    "幻想苦痛",
+    "古渠"
+   ],
+   "gear": [
+    "旧锋",
+    "动火用"
+   ],
+   "note": {
+    "zh-tw": "隊裡有{op:黎风}等上物理脆弱的幹員時：{piece:旧锋装甲}、{piece:旧锋手甲}、{piece:旧锋刺刃}加{piece:点剑定位信标}；沒有時：{piece:涉渊重甲}、{piece:动火用手套}和兩個{piece:动火用储能匣}，儲能匣副詞條不合，作者認為影響不大；武器首選{weapon:典范}，次選{weapon:破碎君王}，都沒有就選{weapon:幻想苦痛}或{weapon:古渠}",
+    "en": "with an operator who applies Physical Susceptibility, such as {op:黎风}, in the team: {piece:旧锋装甲}, {piece:旧锋手甲}, {piece:旧锋刺刃} and {piece:点剑定位信标}; without one: {piece:涉渊重甲}, {piece:动火用手套} and two {piece:动火用储能匣}, whose sub-stats do not fit, which the creator considers minor; {weapon:典范} first, then {weapon:破碎君王}, or {weapon:幻想苦痛} or {weapon:古渠} without either",
+    "ja": "{op:黎风}など物理脆弱を付けるオペレーターがいる場合：{piece:旧锋装甲}・{piece:旧锋手甲}・{piece:旧锋刺刃}に{piece:点剑定位信标}。いない場合：{piece:涉渊重甲}・{piece:动火用手套}と{piece:动火用储能匣}2つ。{piece:动火用储能匣}の副ステータスは合わないが、作者は影響が小さいとみる。武器は{weapon:典范}が第一、次点は{weapon:破碎君王}、どちらもなければ{weapon:幻想苦痛}か{weapon:古渠}",
+    "ko": "{op:黎风}처럼 물리 취약 효과를 거는 오퍼레이터가 있을 때: {piece:旧锋装甲}, {piece:旧锋手甲}, {piece:旧锋刺刃}에 {piece:点剑定位信标}. 없을 때: {piece:涉渊重甲}, {piece:动火用手套}와 {piece:动火用储能匣} 두 개. {piece:动火用储能匣}의 부옵션은 맞지 않지만 작성자는 영향이 작다고 본다. 무기는 {weapon:典范}이 1순위, 다음은 {weapon:破碎君王}, 둘 다 없으면 {weapon:幻想苦痛} 또는 {weapon:古渠}"
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "build",
+   "at": 303,
+   "team": "物理猛击队",
+   "operator": "明河",
+   "weapons": [
+    "唤月",
+    "白夜新星",
+    "聚合工业"
+   ],
+   "gear": [
+    "脉冲式"
+   ],
+   "note": {
+    "zh-tw": "{op:明河}的配裝帶法很多，作者推薦一套通用的：{piece:脉冲式轻甲}、{piece:脉冲式轻护手}、{piece:脉冲式护甲板}加{piece:动火用电力匣}，兼顧源石技藝強度、電磁傷害和充能效率，適合多種隊伍；武器首選{weapon:唤月}，次選{weapon:白夜新星}，也可以選{weapon:聚合工业}",
+    "en": "{op:明河} can be geared in many ways, so the creator offers a general set: {piece:脉冲式轻甲}, {piece:脉冲式轻护手}, {piece:脉冲式护甲板} and {piece:动火用电力匣}, covering Arts Intensity, Electric DMG and Ultimate Gain Efficiency and suiting many teams; {weapon:唤月} first, then {weapon:白夜新星}, and {weapon:聚合工业} also works",
+    "ja": "{op:明河}は装備の組み方が多いので、作者は汎用セットを勧める：{piece:脉冲式轻甲}・{piece:脉冲式轻护手}・{piece:脉冲式护甲板}に{piece:动火用电力匣}。アーツ強度・電磁ダメージ・必殺チャージ効率をまかない、多くのチームに合う。武器は{weapon:唤月}が第一、次点は{weapon:白夜新星}、{weapon:聚合工业}も選べる",
+    "ko": "{op:明河}는 장비 구성법이 많아 작성자는 범용 세트를 추천한다: {piece:脉冲式轻甲}, {piece:脉冲式轻护手}, {piece:脉冲式护甲板}에 {piece:动火用电力匣}. 오리지늄 아츠 강도, 전기 피해, 궁극기 충전 효율을 두루 챙겨 여러 파티에 맞는다. 무기는 {weapon:唤月}이 1순위, 다음은 {weapon:白夜新星}, {weapon:聚合工业}도 쓸 수 있다"
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "build",
+   "at": 323,
+   "team": "物理猛击队",
+   "operator": "黎风",
+   "weapons": [
+    "灯火使命",
+    "嵌合正义",
+    "负山",
+    "骁勇"
+   ],
+   "gear": [
+    "长息",
+    "点剑"
+   ],
+   "note": {
+    "zh-tw": "當輔助：{piece:长息轻护甲}、{piece:长息手套}、{piece:长息加固板·壹型}加{piece:涉渊白刃}；這套裡{op:黎风}輸出佔比低，四件帶終結技充能效率就夠，現有裝備即可；武器首選{weapon:灯火使命}，次選{weapon:嵌合正义}；要失衡兼打點輸出：{piece:点剑重装甲·壹型}、{piece:清波手甲}和兩個{piece:点剑短刃}，武器首選{weapon:负山}，次選{weapon:骁勇}，都沒有就用{weapon:灯火使命}或{weapon:嵌合正义}湊合",
+    "en": "as support: {piece:长息轻护甲}, {piece:长息手套}, {piece:长息加固板·壹型} and {piece:涉渊白刃}; {op:黎风} deals little of the damage here, so four pieces with Ultimate Gain Efficiency from gear on hand are enough; {weapon:灯火使命} first, then {weapon:嵌合正义}; for Stagger with some damage: {piece:点剑重装甲·壹型}, {piece:清波手甲} and two {piece:点剑短刃}, with {weapon:负山} first, then {weapon:骁勇}, or {weapon:灯火使命} or {weapon:嵌合正义} to make do",
+    "ja": "サポート型：{piece:长息轻护甲}・{piece:长息手套}・{piece:长息加固板·壹型}に{piece:涉渊白刃}。この型では{op:黎风}の火力の比重が低いので、手持ちの装備で4点に必殺チャージ効率があれば足りる。武器は{weapon:灯火使命}が第一、次点は{weapon:嵌合正义}。ブレイクと少しの火力を狙うなら：{piece:点剑重装甲·壹型}・{piece:清波手甲}と{piece:点剑短刃}2つ、武器は{weapon:负山}が第一、次点は{weapon:骁勇}、なければ{weapon:灯火使命}か{weapon:嵌合正义}で間に合わせる",
+    "ko": "서포트형: {piece:长息轻护甲}, {piece:长息手套}, {piece:长息加固板·壹型}에 {piece:涉渊白刃}. 이 구성에서는 {op:黎风}의 딜 비중이 낮아 가진 장비로 네 부위에 궁극기 충전 효율만 있으면 된다. 무기는 {weapon:灯火使命}이 1순위, 다음은 {weapon:嵌合正义}. 불균형과 약간의 딜을 노리면: {piece:点剑重装甲·壹型}, {piece:清波手甲}와 {piece:点剑短刃} 두 개, 무기는 {weapon:负山}이 1순위, 다음은 {weapon:骁勇}, 없으면 {weapon:灯火使命}이나 {weapon:嵌合正义}로 버틴다"
+   }
+  },
+  {
+   "source": "mengxuan-mimino",
+   "kind": "build",
+   "at": 357,
+   "team": "物理猛击队",
+   "operator": "骏卫",
+   "weapons": [
+    "不知归",
+    "热熔切割器",
+    "显赫声名",
+    "坚城铸造者"
+   ],
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "zh-tw": "{piece:拓荒减重护甲}、{piece:拓荒减重护手}、{piece:拓荒压合板}加{piece:长息加固板·壹型}，確保充能的同時還提供源石技藝強度；武器首選{weapon:不知归}或{weapon:热熔切割器}，次選{weapon:显赫声名}或{weapon:坚城铸造者}",
+    "en": "{piece:拓荒减重护甲}, {piece:拓荒减重护手}, {piece:拓荒压合板} and {piece:长息加固板·壹型}, securing charge while also giving Arts Intensity; {weapon:不知归} or {weapon:热熔切割器} first, then {weapon:显赫声名} or {weapon:坚城铸造者}",
+    "ja": "{piece:拓荒减重护甲}・{piece:拓荒减重护手}・{piece:拓荒压合板}に{piece:长息加固板·壹型}。チャージを確保しつつアーツ強度も得られる。武器は{weapon:不知归}か{weapon:热熔切割器}が第一、次点は{weapon:显赫声名}か{weapon:坚城铸造者}",
+    "ko": "{piece:拓荒减重护甲}, {piece:拓荒减重护手}, {piece:拓荒压合板}에 {piece:长息加固板·壹型}. 충전을 확보하면서 오리지늄 아츠 강도도 준다. 무기는 {weapon:不知归} 또는 {weapon:热熔切割器}가 1순위, 다음은 {weapon:显赫声名} 또는 {weapon:坚城铸造者}"
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 324,
+   "text": {
+    "zh-tw": "對多數物理隊而言{op:米米诺}是很強的補充：完全培養後給敵人 24.2% 物理脆弱，每次只淨花 50 技力就能加一層破防，隊友站在她的守備區裡還有物理增幅和庇護。",
+    "en": "For most Physical teams {op:米米诺} is a very strong addition: fully built she puts 24.2% Physical Susceptibility on enemies, adds a Vulnerability stack for a net 50 SP each time, and gives teammates in her zone Physical Amp and Protection.",
+    "ja": "多くの物理チームにとって{op:米米诺}は非常に強い戦力：育成しきれば敵に物理脆弱24.2%を与え、正味50SPでクラッシュを1段階足し、エリア内の味方には物理増幅と加護効果を与える。",
+    "ko": "대부분의 물리 파티에서 {op:米米诺}는 매우 강한 보강이다. 다 키우면 적에게 물리 취약 효과 24.2%를 걸고, 실질 50 스킬 게이지마다 방어 불능을 한 스택 더하며, 구역 안의 아군에게 물리 증폭과 비호 효과를 준다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "reason",
+   "topic": "teams",
+   "reply": 323498610417,
+   "text": {
+    "zh-tw": "{op:米米诺}的工作是替物理隊上增幅和脆弱；與{op:陈千语}一起帶，幾乎任何物理隊都放得進去，投入不高也適合平民，可以很快湊出一支像樣的物理隊。",
+    "en": "{op:米米诺}'s job is giving a Physical team Amp and Susceptibility; taken together with {op:陈千语} she slots into nearly any Physical team, needs modest investment that suits free players, and gets a working Physical team together fast.",
+    "ja": "{op:米米诺}の役目は物理チームに増幅と脆弱を与えること。{op:陈千语}とセットにすればほぼどの物理チームにも入り、投資が少なく無課金にも向き、物理チームを早く形にできる。",
+    "ko": "{op:米米诺}의 일은 물리 파티에 증폭과 취약 효과를 거는 것이다. {op:陈千语}와 함께 쓰면 거의 어떤 물리 파티에도 들어가고, 투자 부담이 적어 무과금에게도 맞으며, 물리 파티를 빨리 갖출 수 있다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 56,
+   "text": {
+    "zh-tw": "主控{op:米米诺}時，最好把敵人打到失衡後，切換成處決倍率更高的主 C 來打處決。",
+    "en": "When you control {op:米米诺}, Stagger the enemy and then switch to a main damage dealer with a higher Finisher multiplier to land the Finisher.",
+    "ja": "{op:米米诺}を操作するときは、敵をブレイクさせたら終撃の倍率が高いメインアタッカーに切り替えて終撃を入れるのがよい。",
+    "ko": "{op:米米诺}를 직접 조작할 때는 적을 불균형 상태로 만든 뒤 처형 배율이 더 높은 메인 딜러로 바꿔 처형을 넣는 것이 좋다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 162,
+   "text": {
+    "zh-tw": "{skill:米米诺:battle}貼上的守備單元，用{skill:米米诺:combo}來引爆而不是手動二段戰技：不必再花 50 點技力，守備區範圍更大、持續更久、物理增幅與庇護更強，破防層也照樣掛上。",
+    "en": "Detonate the device from {skill:米米诺:battle} with {skill:米米诺:combo} instead of the manual second cast: it costs no extra 50 SP, and the zone is larger, lasts longer and gives stronger Physical Amp and Protection, while still adding the Vulnerability stack.",
+    "ja": "{skill:米米诺:battle}で貼り付けた装置は、手動の2段目ではなく{skill:米米诺:combo}で起爆する。追加の50SPが要らず、エリアは広く長く、物理増幅と加護効果も強くなり、クラッシュも同じく付く。",
+    "ko": "{skill:米米诺:battle}로 붙인 장치는 수동 2단이 아니라 {skill:米米诺:combo}로 터뜨린다. 50 스킬 게이지를 더 쓰지 않고, 구역이 더 넓고 오래가며 물리 증폭과 비호 효과도 더 강하고, 방어 불능 스택도 그대로 붙는다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 296,
+   "text": {
+    "zh-tw": "戰鬥中主要靠{skill:米米诺:combo}引爆來開強化守備區；手動引爆的版本知道有這回事即可，實際派上用場的機會不多。",
+    "en": "In combat you mostly open the enhanced zone from the {skill:米米诺:combo} detonation; the manually detonated zone is worth knowing but rarely used.",
+    "ja": "実戦ではたいてい{skill:米米诺:combo}で起爆した強化エリアを使い、手動起爆のエリアは知っておく程度で、ほとんど使わない。",
+    "ko": "실전에서는 대부분 {skill:米米诺:combo}로 터뜨린 강화 구역을 쓰며, 수동으로 터뜨린 구역은 알아만 두면 되고 거의 쓰지 않는다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "teams",
+   "reply": 323498610417,
+   "text": {
+    "zh-tw": "要讓{op:米米诺}的連攜技穩定觸發，物理隊裡放一位會造成擊飛、倒地、定身或凍結的副手就行；她自己的戰技會退回 50 技力，終結技則能破防並強制擊飛。",
+    "en": "To make {op:米米诺}'s combo skill trigger reliably, a Physical team needs one sub-DPS who causes Lift, Knock Down, Immobilization or Solidification; her own battle skill refunds 50 SP, and her ultimate applies Vulnerability and a forced Lift.",
+    "ja": "{op:米米诺}の連携技を確実に発動させるには、浮遊・転倒・行動停止・凍結のどれかを起こすサブアタッカーを物理チームに1人置けばよい。彼女の戦技はSPを50戻し、必殺技はクラッシュと強制浮遊を与える。",
+    "ko": "{op:米米诺}의 연계 스킬을 안정적으로 발동시키려면 물리 파티에 띄우기, 넘어뜨리기, 속박, 동결 중 하나를 일으키는 서브 딜러 한 명을 두면 된다. 그녀의 배틀 스킬은 스킬 게이지 50을 돌려주고, 궁극기는 방어 불능과 강제 띄우기를 건다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "play",
+   "at": 213,
+   "text": {
+    "zh-tw": "開場想馬上觸發{skill:米米诺:combo}，就對貼著守備單元的敵人放{skill:米米诺:ultimate}：它的強制擊飛不看破防層，而一般物理擊飛或倒地要敵人先有破防層才算數。",
+    "en": "To fire {skill:米米诺:combo} right away, cast {skill:米米诺:ultimate} on the enemy carrying the device: its forced Lift works without Vulnerability stacks, whereas ordinary Physical Lift or Knock Down only counts once the enemy already has one.",
+    "ja": "{skill:米米诺:combo}をすぐ出したいなら、装置の付いた敵に{skill:米米诺:ultimate}を撃つ。その強制浮遊はクラッシュの有無を問わないが、通常の物理の浮遊や転倒は敵にクラッシュがあって初めて条件を満たす。",
+    "ko": "{skill:米米诺:combo}를 바로 쓰고 싶다면 장치가 붙은 적에게 {skill:米米诺:ultimate}를 쓴다. 그 강제 띄우기는 방어 불능 스택과 상관없지만, 일반 물리 띄우기나 넘어뜨리기는 적에게 이미 방어 불능이 있어야 조건이 된다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 723,
+   "text": {
+    "zh-tw": "{op:祀}的戰技帶定身，打中被{op:米米诺}貼上守備單元的敵人就能觸發{skill:米米诺:combo}，引爆開守備區並掛破防。",
+    "en": "{op:祀}'s battle skill Immobilizes, so hitting an enemy carrying {op:米米诺}'s device triggers {skill:米米诺:combo}, which detonates it, opens the zone and adds Vulnerability.",
+    "ja": "{op:祀}の戦技は行動停止を持つため、{op:米米诺}の装置が付いた敵に当てると{skill:米米诺:combo}が発動し、起爆してエリアを開きクラッシュを付ける。",
+    "ko": "{op:祀}의 배틀 스킬은 속박을 지녀, {op:米米诺}의 장치가 붙은 적에게 맞히면 {skill:米米诺:combo}가 발동해 장치를 터뜨리고 구역을 열며 방어 불능을 건다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "build",
+   "at": 268,
+   "text": {
+    "zh-tw": "{skill:米米诺:ultimate}的物理脆弱隨意志提升，要吃滿全部脆弱效果，{op:米米诺}的意志得達到 600 點。",
+    "en": "{skill:米米诺:ultimate}'s Physical Susceptibility grows with Will; to get all of it, {op:米米诺} needs 600 Will.",
+    "ja": "{skill:米米诺:ultimate}の物理脆弱は意志で伸び、効果を最大まで得るには{op:米米诺}の意志が600必要。",
+    "ko": "{skill:米米诺:ultimate}의 물리 취약 효과는 의지에 따라 오르며, 효과를 최대로 받으려면 {op:米米诺}의 의지가 600이어야 한다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "gain",
+   "at": 277,
+   "item": {
+    "potential": 5
+   },
+   "value": {
+    "zh-tw": "{skill:米米诺:ultimate}的物理脆弱最高由 22% 提高到 24.2%，傷害倍率也提高",
+    "en": "raises {skill:米米诺:ultimate}'s Physical Susceptibility from at most 22% to 24.2%, and its damage multiplier",
+    "ja": "{skill:米米诺:ultimate}の物理脆弱が最大22%から24.2%に上がり、ダメージ倍率も上がる",
+    "ko": "{skill:米米诺:ultimate}의 물리 취약 효과가 최대 22%에서 24.2%로 오르고, 피해 배율도 오른다"
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "gain",
+   "at": 620,
+   "item": {
+    "potential": 3
+   },
+   "value": {
+    "zh-tw": "{skill:米米诺:combo}冷卻減 2 秒、強化守備區的庇護更強；這 2 秒相當影響排軸手感",
+    "en": "{skill:米米诺:combo} cooldown −2 s and stronger Protection from the enhanced zone; those 2 s make a real difference to how the rotation feels",
+    "ja": "{skill:米米诺:combo}のクールタイムが2秒短くなり、強化エリアの加護効果も強くなる。この2秒はスキル回しの感触にかなり影響する",
+    "ko": "{skill:米米诺:combo} 쿨타임 2초 감소, 강화 구역의 비호 효과 강화. 이 2초가 스킬 순서의 손맛에 꽤 영향을 준다"
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 347,
+   "text": {
+    "zh-tw": "{op:米米诺}施加的庇護正好滿足{gear:长息}套裝增傷的觸發條件。",
+    "en": "The Protection {op:米米诺} applies meets the trigger of {gear:长息}'s damage bonus.",
+    "ja": "{op:米米诺}が付与する加護効果は、{gear:长息}セットのダメージバフの発動条件を満たす。",
+    "ko": "{op:米米诺}가 부여하는 비호 효과가 {gear:长息} 세트 피해 증가의 발동 조건을 채운다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "build",
+   "at": 369,
+   "text": {
+    "zh-tw": "天賦點滿，{skill:米米诺:basic}練到 9 級就差不多；很少讓{op:米米诺}站場打處決，有需要再自行提高。",
+    "en": "Max her talents; {skill:米米诺:basic} at level 9 is about enough, since {op:米米诺} rarely stays on the field for Finishers; raise it yourself if you need to.",
+    "ja": "素質は最大に。{op:米米诺}はフィールドに居続けて終撃を打つことが少ないので、{skill:米米诺:basic}はレベル9で十分。必要なら自分で上げる。",
+    "ko": "재능은 최대로. {op:米米诺}로 필드에 남아 처형을 넣는 일은 드물어 {skill:米米诺:basic}은 9레벨이면 충분하며, 필요하면 직접 더 올린다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "build",
+   "at": 378,
+   "text": {
+    "zh-tw": "{skill:米米诺:battle}的傷害不重要，但它決定守備區的物理增幅與庇護強度，有條件就升到專精 3；不差這點數值的話專精 1 也差不多。",
+    "en": "{skill:米米诺:battle}'s damage matters little, but it sets the zone's Physical Amp and Protection, so take it to Mastery 3 if you can; Mastery 1 is about enough if you can spare those numbers.",
+    "ja": "{skill:米米诺:battle}のダメージは重要ではないが、エリアの物理増幅と加護効果の強さを決めるので、できれば特化3に。その程度の数値を気にしないなら特化1でもほぼ足りる。",
+    "ko": "{skill:米米诺:battle}의 피해는 중요하지 않지만 구역의 물리 증폭과 비호 효과 세기를 정하므로 가능하면 마스터리 3까지. 그 정도 수치에 연연하지 않으면 마스터리 1로도 거의 충분하다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "build",
+   "at": 394,
+   "text": {
+    "zh-tw": "{skill:米米诺:combo}基礎冷卻 23 秒，專精 1 減 1 秒、專精 3 再減 1 秒，{potential:米米诺:3}再減 2 秒，專精 1 與專精 3 只差 20 秒和 19 秒；在意排軸手感的話，有條件還是升到專精 3。",
+    "en": "{skill:米米诺:combo} has a 23 s base cooldown, −1 s at Mastery 1, another −1 s at Mastery 3 and −2 s more from {potential:米米诺:3}, so Mastery 1 and 3 differ only by 20 s versus 19 s; if rotation feel matters to you, take it to Mastery 3 when you can.",
+    "ja": "{skill:米米诺:combo}の基本クールタイムは23秒で、特化1で1秒、特化3でさらに1秒、{potential:米米诺:3}でさらに2秒短くなる。特化1と特化3の差は20秒と19秒だけだが、回しの感触を重視するならできれば特化3に。",
+    "ko": "{skill:米米诺:combo}의 기본 쿨타임은 23초로, 마스터리 1에서 1초, 마스터리 3에서 1초 더, {potential:米米诺:3}로 2초 더 줄어든다. 마스터리 1과 3은 20초 대 19초 차이뿐이지만, 스킬 순서의 손맛이 중요하다면 가능할 때 마스터리 3까지 올린다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "build",
+   "at": 427,
+   "text": {
+    "zh-tw": "{skill:米米诺:ultimate}的傷害不看，但它影響物理脆弱，有條件就升到專精 3；{op:米米诺}的輔助功能比技能傷害重要。",
+    "en": "Ignore {skill:米米诺:ultimate}'s damage, but it drives her Physical Susceptibility, so take it to Mastery 3 if you can; {op:米米诺}'s support matters more than her skill damage.",
+    "ja": "{skill:米米诺:ultimate}のダメージは見ないが、物理脆弱に影響するので、できれば特化3に。{op:米米诺}は支援性能のほうがスキルダメージより重要。",
+    "ko": "{skill:米米诺:ultimate}의 피해는 보지 않지만 물리 취약 효과에 영향을 주므로 가능하면 마스터리 3까지. {op:米米诺}는 지원 기능이 스킬 피해보다 중요하다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "build",
+   "reply": 323498610417,
+   "text": {
+    "zh-tw": "推薦把{op:米米诺}養到精英化IV，等級 81／90。",
+    "en": "Recommended: take {op:米米诺} to Promotion IV, level 81/90.",
+    "ja": "{op:米米诺}は昇進・Ⅳ、レベル81／90までの育成がおすすめ。",
+    "ko": "{op:米米诺}는 정예화 IV, 레벨 81/90까지 키우는 것을 추천한다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 444,
+   "text": {
+    "zh-tw": "其他手銃不必考慮，{op:米米诺}只用她的專武{weapon:明日之星}。",
+    "en": "Other handcannons are not worth a look; {op:米米诺} uses only her signature {weapon:明日之星}.",
+    "ja": "ほかの拳銃は検討不要で、{op:米米诺}は専用武器の{weapon:明日之星}だけを使う。",
+    "ko": "다른 핸드캐논은 볼 필요가 없고, {op:米米诺}는 전용 무기 {weapon:明日之星}만 쓴다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 450,
+   "text": {
+    "zh-tw": "{weapon:明日之星}適合她的理由：數值給力量與終結技充能效率，被動再加意志；而且只要持有者讓敵人破防或掛上法術附著，全隊的物理與法術傷害就會提升 20 秒。",
+    "en": "Why {weapon:明日之星} suits her: its stats give Strength and Ultimate Gain Efficiency, its passive adds Will, and whenever the wielder inflicts Vulnerability or Arts Infliction, the team's Physical and Arts damage goes up for 20 s.",
+    "ja": "{weapon:明日之星}が合う理由：数値は筋力と必殺技チャージ効率、パッシブで意志も上がる。さらに持ち主が敵にクラッシュかアーツ付着を与えるたび、チームの物理・アーツダメージが20秒上がる。",
+    "ko": "{weapon:明日之星}이 맞는 이유: 수치로 힘과 궁극기 충전 효율을 주고 패시브로 의지도 올린다. 게다가 소지자가 적에게 방어 불능이나 아츠 부착을 걸 때마다 파티의 물리·아츠 피해가 20초 동안 오른다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "reply": 323498610417,
+   "text": {
+    "zh-tw": "{weapon:明日之星}的基質目標：強攻 +3、力量 3+、充能 5+。",
+    "en": "Essence targets for {weapon:明日之星}: Assault +3, Strength 3+, charge 5+.",
+    "ja": "{weapon:明日之星}の基質の目標：強攻+3、筋力3+、チャージ5+。",
+    "ko": "{weapon:明日之星}의 기질 목표: 강공 +3, 힘 3+, 충전 5+."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 470,
+   "text": {
+    "zh-tw": "平常不帶{op:米米诺}、隊裡卻有{op:狼卫}時，可考慮讓他拿{weapon:明日之星}：兩人主能力同為力量，他也需要終結技轉得快，灼熱附著又能啟動武器被動；他自己那類武器的被動，在某些隊伍裡可能不好觸發。",
+    "en": "If you usually leave {op:米米诺} out but field {op:狼卫}, consider handing him {weapon:明日之星}: he shares Strength as main attribute, also needs a quick ultimate turnover, and his Heat Infliction switches on the passive, whereas the passive of his own weapon of that type may be hard to trigger in some teams.",
+    "ja": "普段{op:米米诺}を使わず{op:狼卫}を編成しているなら、{weapon:明日之星}を彼に持たせるのも手。メイン能力が同じ筋力で、必殺技を早く回したい点も同じ、灼熱付着でパッシブも起動できる。彼自身の同種の武器は、チームによってはパッシブが発動しにくいことがある。",
+    "ko": "평소 {op:米米诺}를 쓰지 않는데 {op:狼卫}를 쓴다면 {weapon:明日之星}을 그에게 주는 것도 방법이다. 주요 능력치가 똑같이 힘이고 궁극기를 빨리 돌려야 하며, 열기 부착으로 패시브를 켤 수 있다. 그 자신의 같은 종류 무기는 파티에 따라 패시브가 잘 발동하지 않을 수 있다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "build",
+   "team": "米米诺物理队",
+   "operator": "米米诺",
+   "weapons": [
+    "明日之星"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "at": 570,
+   "note": {
+    "zh-tw": "{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板}加{piece:脉冲式护甲板}",
+    "en": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板} and {piece:脉冲式护甲板}",
+    "ja": "{piece:长息轻护甲}・{piece:长息重手甲}・{piece:长息加固板}に{piece:脉冲式护甲板}",
+    "ko": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板}에 {piece:脉冲式护甲板}"
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "reason",
+   "topic": "gear",
+   "at": 583,
+   "text": {
+    "zh-tw": "這套配裝讓{op:米米诺}的意志超過 600（畫面上是 602），終結技的脆弱加成全數到手，同時保有充能；換成別的組合，往往不是充能不夠，就是意志堆得過頭。",
+    "en": "This setup puts {op:米米诺} above 600 Will (602 on screen), so her ultimate's Susceptibility is maxed while charge is kept; other combinations tend to fall short on charge or pile on more Will than needed.",
+    "ja": "この構成なら{op:米米诺}の意志は600を超え（画面では602）、必殺技の脆弱を最大まで得つつチャージも確保できる。ほかの組み合わせはチャージ不足か、意志の積みすぎになりやすい。",
+    "ko": "이 구성이면 {op:米米诺}의 의지가 600을 넘어(화면상 602) 궁극기의 취약 효과를 최대로 받으면서 충전도 유지한다. 다른 조합은 충전이 모자라거나 의지를 필요 이상 쌓기 쉽다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "at": 561,
+   "text": {
+    "zh-tw": "裝備搭得不夠好的話，{op:米米诺}的意志可能只有 580 或 590，離吃滿脆弱還差一點。",
+    "en": "With a less fitting gear setup, {op:米米诺}'s Will may end at 580 or 590, just short of the full Susceptibility.",
+    "ja": "装備の組み合わせが良くないと、{op:米米诺}の意志は580や590にとどまることがあり、脆弱を最大まで得るにはわずかに足りない。",
+    "ko": "장비 조합이 좋지 않으면 {op:米米诺}의 의지가 580이나 590에 그칠 수 있어, 취약 효과를 최대로 받기에 조금 모자란다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "reply": 323498610417,
+   "text": {
+    "zh-tw": "精鍛目標：{piece:长息轻护甲}是意志 +3、終結技充能 +3；{piece:长息重手甲}是意志 +3、力量 1+、終結技充能 +3。",
+    "en": "Artificing targets: {piece:长息轻护甲} at Will +3 and ultimate charge +3; {piece:长息重手甲} at Will +3, Strength 1+ and ultimate charge +3.",
+    "ja": "精密加工の目標：{piece:长息轻护甲}は意志+3と必殺技チャージ+3、{piece:长息重手甲}は意志+3、筋力1+、必殺技チャージ+3。",
+    "ko": "정밀 단조 목표: {piece:长息轻护甲}는 의지 +3과 궁극기 충전 +3, {piece:长息重手甲}는 의지 +3, 힘 1+, 궁극기 충전 +3."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "gear",
+   "reply": 323498610417,
+   "text": {
+    "zh-tw": "精鍛目標：{piece:长息加固板}是意志 +3、副能力 +3；{piece:脉冲式护甲板}是意志 +3、力量 1+、終結技充能 +3。",
+    "en": "Artificing targets: {piece:长息加固板} at Will +3 and secondary attribute +3; {piece:脉冲式护甲板} at Will +3, Strength 1+ and ultimate charge +3.",
+    "ja": "精密加工の目標：{piece:长息加固板}は意志+3とサブ能力+3、{piece:脉冲式护甲板}は意志+3、筋力1+、必殺技チャージ+3。",
+    "ko": "정밀 단조 목표: {piece:长息加固板}는 의지 +3과 보조 능력치 +3, {piece:脉冲式护甲板}는 의지 +3, 힘 1+, 궁극기 충전 +3."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "team",
+   "key": "米米诺物理队",
+   "at": 760,
+   "label": {
+    "zh-tw": "物理隊（猛擊主攻手＋疊層副手＋{op:米米诺}）",
+    "en": "Physical team (Crush main + stacking sub-DPS + {op:米米诺})",
+    "ja": "物理チーム（猛撃メインアタッカー＋積み上げサブ＋{op:米米诺}）",
+    "ko": "물리 파티(강타 메인 딜러 + 스택 서브 딜러 + {op:米米诺})"
+   },
+   "members": [
+    [
+     "管理员",
+     "弭弗",
+     "大潘",
+     "明河"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "米米诺"
+    ],
+    [
+     "骏卫",
+     "明河",
+     "秋栗",
+     "余烬"
+    ]
+   ],
+   "note": {
+    "zh-tw": "第一位是猛擊主攻手；{op:陈千语}以擊飛觸發連攜技並疊層；{op:米米诺}給物理增幅、物理脆弱並疊破防；第四位是策略功能位：{op:骏卫}（技力循環）、{op:明河}（導電）、{op:秋栗}（平民回技力）或{op:余烬}（高壓下保生存）",
+    "en": "slot one is the Crush main damage dealer; {op:陈千语} triggers the combo skill with Lift and stacks; {op:米米诺} gives Physical Amp and Susceptibility and stacks Vulnerability; slot four is utility: {op:骏卫} (SP cycle), {op:明河} (Electric conduction), {op:秋栗} (budget SP restorer) or {op:余烬} (survival under pressure)",
+    "ja": "1枠目は猛撃のメインアタッカー。{op:陈千语}は浮遊で連携技を発動させつつ積み上げる。{op:米米诺}は物理増幅・物理脆弱とクラッシュの積み上げ。4枠目は機能枠：{op:骏卫}（SP循環）、{op:明河}（電磁伝導）、{op:秋栗}（手頃なSP回復）、{op:余烬}（高圧下の生存）",
+    "ko": "첫째 자리는 강타 메인 딜러. {op:陈千语}는 띄우기로 연계 스킬을 발동시키며 스택을 쌓는다. {op:米米诺}는 물리 증폭·물리 취약 효과와 방어 불능 쌓기. 넷째 자리는 기능 자리: {op:骏卫}(스킬 게이지 순환), {op:明河}(전도), {op:秋栗}(무난한 스킬 게이지 회복) 또는 {op:余烬}(고압 상황 생존)"
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "reason",
+   "topic": "team:米米诺物理队",
+   "at": 768,
+   "text": {
+    "zh-tw": "這隊的{op:米米诺}佔副手的位置，但做的是輔助的事：替隊伍疊破防，並帶來物理增幅和物理脆弱。",
+    "en": "Here {op:米米诺} takes a sub-DPS slot but does a supporter's work: stacking Vulnerability for the team and bringing Physical Amp and Physical Susceptibility.",
+    "ja": "このチームの{op:米米诺}はサブアタッカーの枠に入るが、仕事は支援：チームのためにクラッシュを積み、物理増幅と物理脆弱をもたらす。",
+    "ko": "이 파티에서 {op:米米诺}는 서브 딜러 자리를 차지하지만 하는 일은 지원이다. 파티를 위해 방어 불능을 쌓고 물리 증폭과 물리 취약 효과를 가져온다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "reason",
+   "topic": "team:米米诺物理队",
+   "at": 838,
+   "text": {
+    "zh-tw": "第四位最常用{op:骏卫}：他是常駐卡池的六星，很多玩家都有，實戰表現很好，回復技力也能讓全隊技能轉得更快更順。",
+    "en": "{op:骏卫} is the most common fourth slot: a standard-banner 6-star that many players own, he performs very well in combat, and his SP recovery makes the whole team's skills cycle faster and more smoothly.",
+    "ja": "4枠目で最もよく使うのは{op:骏卫}。恒常ガチャの星6で持っているプレイヤーが多く、実戦での働きも良く、SP回復でチーム全体のスキルが速く滑らかに回る。",
+    "ko": "넷째 자리로 가장 많이 쓰는 것은 {op:骏卫}다. 상시 배너 6성이라 가진 플레이어가 많고, 실전 성능도 좋으며, 스킬 게이지 회복으로 파티 전체의 스킬이 더 빠르고 매끄럽게 돈다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "team:米米诺物理队",
+   "at": 850,
+   "text": {
+    "zh-tw": "新手還沒有{op:骏卫}時，可以改帶其他回技力的先鋒，例如{op:秋栗}。",
+    "en": "Newer players without {op:骏卫} can bring another SP-restoring Vanguard instead, such as {op:秋栗}.",
+    "ja": "{op:骏卫}を持っていない初心者は、代わりにほかのSP回復の先鋒、たとえば{op:秋栗}を入れてよい。",
+    "ko": "{op:骏卫}가 없는 초보자는 대신 다른 스킬 게이지 회복 뱅가드, 예컨대 {op:秋栗}를 넣으면 된다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "team",
+   "key": "米米诺生存物理队",
+   "reply": 323498610417,
+   "label": {
+    "zh-tw": "物理隊（第四位求生存）",
+    "en": "Physical team (survival in slot four)",
+    "ja": "物理チーム（4枠目で生存重視）",
+    "ko": "물리 파티(넷째 자리 생존 중시)"
+   },
+   "members": [
+    [
+     "管理员",
+     "大潘"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "米米诺"
+    ],
+    [
+     "艾尔黛拉",
+     "卡契尔",
+     "余烬"
+    ]
+   ],
+   "note": {
+    "zh-tw": "上一隊重在打出最高傷害；剛起步或活不下去時，{op:陈千语}和{op:米米诺}照舊，第四位改放能補血或上盾的角色，例如{op:艾尔黛拉}、{op:余烬}，或四星的{op:卡契尔}",
+    "en": "the main team goes for maximum damage; early in the game or when you keep dying, keep {op:陈千语} and {op:米米诺} and give slot four to someone who heals or shields, such as {op:艾尔黛拉}, {op:余烬} or the 4-star {op:卡契尔}",
+    "ja": "メインの編成は最大火力を狙うもの。序盤や生き残れないときは{op:陈千语}と{op:米米诺}はそのままに、4枠目を回復かシールドのできるキャラ（{op:艾尔黛拉}、{op:余烬}、星4の{op:卡契尔}など）に替える",
+    "ko": "메인 편성은 최대 딜을 노린다. 초반이거나 버티기 힘들 때는 {op:陈千语}와 {op:米米诺}는 그대로 두고 넷째 자리를 치유나 보호막을 주는 캐릭터({op:艾尔黛拉}, {op:余烬}, 4성 {op:卡契尔} 등)로 바꾼다"
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "team",
+   "key": "明河物理队",
+   "at": 786,
+   "label": {
+    "zh-tw": "{op:明河}物理隊",
+    "en": "{op:明河} Physical team",
+    "ja": "{op:明河}物理チーム",
+    "ko": "{op:明河} 물리 파티"
+   },
+   "members": [
+    [
+     "明河"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "米米诺"
+    ],
+    [
+     "骏卫",
+     "弭弗",
+     "管理员",
+     "大潘"
+    ]
+   ],
+   "note": {
+    "zh-tw": "第四位再放一個能消耗破防層的角色：用{op:骏卫}的戰技打碎甲，或帶第二個猛擊手{op:弭弗}、{op:管理员}、{op:大潘}",
+    "en": "slot four adds another operator who consumes Vulnerability: {op:骏卫} for Breach with his battle skill, or a second Crush user, {op:弭弗}, {op:管理员} or {op:大潘}",
+    "ja": "4枠目にクラッシュを消費できるキャラをもう1人：戦技で破砕を出す{op:骏卫}か、2人目の猛撃役{op:弭弗}・{op:管理员}・{op:大潘}",
+    "ko": "넷째 자리에 방어 불능을 소모할 캐릭터를 하나 더: 배틀 스킬로 갑옷 파괴를 내는 {op:骏卫}, 또는 두 번째 강타 담당 {op:弭弗}, {op:管理员}, {op:大潘}"
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "reason",
+   "topic": "team:明河物理队",
+   "at": 792,
+   "text": {
+    "zh-tw": "創作者用標準輸出配裝的{op:明河}實際打過：三人組裡{op:明河}的終結技還沒充好時，疊滿的破防會閒置太久，所以創作者建議再加一個能把破防用掉的角色。",
+    "en": "From the creator's own play with {op:明河} in a standard damage build: in the trio, maxed Vulnerability stacks sit idle too long while {op:明河}'s ultimate is still charging, so the creator advises adding someone who can spend them.",
+    "ja": "標準的な火力装備の{op:明河}で実際に使った創作者の経験では、3人だと{op:明河}の必殺技がたまるまで、満タンのクラッシュが長く放置されてしまう。そこでクラッシュを使い切れるキャラをもう1人入れるよう勧めている。",
+    "ko": "표준 딜 장비의 {op:明河}로 직접 써 본 창작자의 경험으로는, 세 명만 있으면 {op:明河}의 궁극기가 차는 동안 꽉 찬 방어 불능이 너무 오래 놀게 된다. 그래서 이를 써 줄 캐릭터를 하나 더 넣으라고 권한다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "team:明河物理队",
+   "at": 813,
+   "text": {
+    "zh-tw": "第四位放{op:骏卫}的話，也可以這樣打：讓他的碎甲先把破防層吃掉，接著再疊一輪，留給充好的{op:明河}終結技來打猛擊。",
+    "en": "With {op:骏卫} in slot four, one workable way: let his Breach use up the Vulnerability stacks, build a fresh set, and leave that one for {op:明河}'s ultimate to Crush once it is charged.",
+    "ja": "4枠目が{op:骏卫}なら、こういう回し方もできる：彼の破砕で先にクラッシュを使い切り、もう一巡積んで、たまった{op:明河}の必殺技の猛撃に回す。",
+    "ko": "넷째 자리에 {op:骏卫}를 둔다면 이렇게 할 수도 있다. 그의 갑옷 파괴로 먼저 방어 불능을 써 버리고, 한 번 더 쌓아서 충전된 {op:明河} 궁극기의 강타에 넘긴다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "reason",
+   "topic": "teams",
+   "at": 658,
+   "text": {
+    "zh-tw": "創作者認為{op:米米诺}該進以物理傷害為主的隊伍，因為她的增益集中在物理增幅與物理脆弱；放進物理法術混合隊也行得通，但創作者覺得不太自然。",
+    "en": "The creator places {op:米米诺} in teams that deal mostly Physical damage, since her buffs centre on Physical Amp and Physical Susceptibility; a mixed Physical and Arts team can take her, but in the creator's view it is an awkward fit.",
+    "ja": "創作者は{op:米米诺}を物理ダメージ中心のチームに入れるべきだと考えている。彼女のバフは物理増幅と物理脆弱に集中しているため。物理・アーツ混合チームにも入れられるが、創作者の評価では不自然な組み合わせになる。",
+    "ko": "창작자는 {op:米米诺}를 물리 피해 중심 파티에 넣어야 한다고 본다. 그녀의 버프가 물리 증폭과 물리 취약 효과에 몰려 있기 때문이다. 물리·아츠 혼합 파티에도 넣을 수는 있지만, 창작자가 보기엔 어색한 조합이다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "teams",
+   "reply": 323498610417,
+   "text": {
+    "zh-tw": "物理法術混合隊（如{op:明河}或{op:洛茜}配{op:米米诺}）裡，她對物理那一半仍有不錯的加成，手上角色真的不夠時可以將就；不過要讓她完全發揮，還是物理為核心的隊伍。",
+    "en": "In a mixed Physical and Arts team (such as {op:明河} or {op:洛茜} with {op:米米诺}) she still gives the Physical half a decent boost, enough to make do when you really lack operators; to get all she offers, though, build around Physical damage.",
+    "ja": "物理・アーツ混合チーム（{op:明河}か{op:洛茜}と{op:米米诺}など）でも物理側への強化はそれなりにあり、手持ちが本当に足りないときの間に合わせにはなる。ただ彼女を出し切るなら物理を中核にしたチーム。",
+    "ko": "물리·아츠 혼합 파티({op:明河}나 {op:洛茜}에 {op:米米诺} 등)에서도 물리 쪽 강화는 꽤 되어, 캐릭터가 정말 모자랄 때 임시로 쓸 만하다. 다만 그녀를 제대로 살리려면 물리 중심 파티다."
+   }
+  },
+  {
+   "source": "maodong-mimino",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 864,
+   "text": {
+    "zh-tw": "物理法術混合隊若有法術異常觸發，可以帶{op:洁尔佩塔}提供法術脆弱；例如{op:明河}單人就能提供導電這個前置，打出{op:洁尔佩塔}連攜技的強制擊飛，順便協助疊一層破防。",
+    "en": "If a mixed Physical and Arts team sets off Arts reactions, bring {op:洁尔佩塔} for Arts Susceptibility; {op:明河} alone, for example, supplies the conduction it needs, so {op:洁尔佩塔}'s combo skill lands its forced Lift and helps add a Vulnerability stack.",
+    "ja": "物理・アーツ混合チームでアーツ異常が起きるなら、{op:洁尔佩塔}を入れてアーツ脆弱を与えられる。たとえば{op:明河}1人で前提の伝導を用意でき、{op:洁尔佩塔}の連携技の強制浮遊を出してクラッシュ1段階の積み上げも手伝える。",
+    "ko": "물리·아츠 혼합 파티에서 아츠 이상이 일어난다면 {op:洁尔佩塔}를 넣어 아츠 취약 효과를 줄 수 있다. 예컨대 {op:明河} 혼자서도 전제 조건인 전도를 마련해 {op:洁尔佩塔} 연계 스킬의 강제 띄우기를 내고 방어 불능 한 스택 쌓기도 돕는다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "team",
+   "at": 8,
+   "key": "0限定物理队",
+   "label": {
+    "zh-tw": "零限定物理隊",
+    "en": "Physical team with no limited operator",
+    "ja": "限定なし物理チーム",
+    "ko": "한정 없는 물리 파티"
+   },
+   "members": [
+    [
+     "米米诺"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "管理员"
+    ],
+    [
+     "骏卫"
+    ]
+   ],
+   "note": {
+    "zh-tw": "不含限定幹員的物理隊，作者認為很適合剛入坑、角色不多的新手",
+    "en": "a Physical team with no limited operator, which the creator finds well suited to new players with few operators",
+    "ja": "限定オペレーターを含まない物理チームで、始めたばかりで手持ちの少ない新規プレイヤーに向いていると作者は言う",
+    "ko": "한정 오퍼레이터가 없는 물리 파티로, 막 시작해 캐릭터가 적은 신규 플레이어에게 잘 맞는다고 제작자는 본다"
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "at": 18,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "作者設計這套軸，是要讓帶{op:管理员}的物理隊不靠高難度操作也打得出傷害，順序也好記。",
+    "en": "The creator built this rotation so that a Physical team with {op:管理员} gets its damage without demanding inputs, in an order that is easy to memorise.",
+    "ja": "作者はこの回しを、{op:管理员}入りの物理チームが難しい操作なしで火力を出せ、順番も覚えやすいように組んだ。",
+    "ko": "작성자는 {op:管理员}가 들어간 물리 파티가 어려운 조작 없이도 피해를 낼 수 있고 순서도 외우기 쉽도록 이 순서를 짰다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "at": 30,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "「434」是三輪的層數：兩輪充能、一輪爆發，依序為 4 層碎甲、3 層猛擊、4 層猛擊。",
+    "en": "\"434\" counts the stacks of the three rounds, two charge rounds and one burst: a 4-stack Breach, a 3-stack Crush, then a 4-stack Crush.",
+    "ja": "「434」は3周の段階数を指す。チャージ2周とバースト1周で、順に4段階の破砕、3段階の猛撃、4段階の猛撃。",
+    "ko": "「434」는 세 바퀴의 스택 수다. 충전 두 바퀴와 폭딜 한 바퀴로, 차례로 4스택 갑옷 파괴, 3스택 강타, 4스택 강타."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "at": 46,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "爆發軸能對上大部分首領的失衡時間點。",
+    "en": "The burst round lines up with the Stagger points of most bosses.",
+    "ja": "バーストの回しはほとんどのボスのバランス崩壊のタイミングに合わせられる。",
+    "ko": "폭딜 순서는 대부분 보스의 불균형 시점과 맞출 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 49,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "這套打法最需要留意的是{op:骏卫}與{op:米米诺}連攜技的冷卻時間。",
+    "en": "The detail that needs the most attention in this rotation is the cooldown of {op:骏卫}'s and {op:米米诺}'s combo skills.",
+    "ja": "この回しで最も気をつけるべきなのは、{op:骏卫}と{op:米米诺}の連携技のクールタイムである。",
+    "ko": "이 순서에서 가장 신경 써야 할 것은 {op:骏卫}와 {op:米米诺} 연계 스킬의 쿨타임이다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "rotation",
+   "at": 58,
+   "team": "0限定物理队",
+   "variant": {
+    "zh-tw": "第一輪充能軸：4 層碎甲",
+    "en": "round 1, charge: 4-stack Breach",
+    "ja": "1周目のチャージの回し：4段階の破砕",
+    "ko": "첫 번째 충전 순서: 4스택 갑옷 파괴"
+   },
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "標記敵人",
+      "en": "marks the enemy",
+      "ja": "敵にマークを付ける",
+      "ko": "적을 표시한다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第 1 層破防",
+      "en": "Vulnerability stack 1",
+      "ja": "クラッシュ1段階目",
+      "ko": "방어 불능 1스택"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "三個連攜技一起放；第 2 層破防",
+      "en": "the three combo skills go out together; Vulnerability stack 2",
+      "ja": "3つの連携技を同時に撃つ。クラッシュ2段階目",
+      "ko": "연계 스킬 세 개를 함께 쓴다. 방어 불능 2스택"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "第 3 層破防，同時擊碎{op:管理员}連攜技產生的源石結晶",
+      "en": "Vulnerability stack 3, also shattering the Originium Crystal from {op:管理员}'s combo skill",
+      "ja": "クラッシュ3段階目。{op:管理员}の連携技で生じた源石結晶も砕く",
+      "ko": "방어 불능 3스택. {op:管理员}의 연계 스킬로 생긴 오리지늄 결정도 깬다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第 4 層破防",
+      "en": "Vulnerability stack 4",
+      "ja": "クラッシュ4段階目",
+      "ko": "방어 불능 4스택"
+     }
+    },
+    {
+     "who": null,
+     "do": "重击",
+     "note": {
+      "zh-tw": "先別放{op:骏卫}的戰技，用重擊把技力回到 150 左右",
+      "en": "hold {op:骏卫}'s battle skill and use Final Strikes until SP is back to about 150",
+      "ja": "{op:骏卫}の戦技は撃たず、重攻撃でSPを150前後まで戻す",
+      "ko": "{op:骏卫}의 배틀 스킬은 쓰지 말고, 강력한 일격으로 스킬 게이지를 150 정도까지 회복한다"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "战技",
+     "note": {
+      "zh-tw": "把 4 層破防轉成 4 層碎甲",
+      "en": "turns the 4 Vulnerability stacks into a 4-stack Breach",
+      "ja": "4段階のクラッシュを4段階の破砕に変える",
+      "ko": "방어 불능 4스택을 4스택 갑옷 파괴로 바꾼다"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "由{op:骏卫}的連攜技帶出",
+      "en": "brought out by {op:骏卫}'s combo skill",
+      "ja": "{op:骏卫}の連携技で発動する",
+      "ko": "{op:骏卫}의 연계 스킬로 이어진다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "at": 83,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "第一輪在{op:骏卫}的戰技前先等技力，是因為碎甲只持續 30 秒，延後打碎甲能替後面的 3 層與 4 層猛擊留出時間。",
+    "en": "Round 1 waits for SP before {op:骏卫}'s battle skill because Breach lasts only 30 seconds; Breaching later leaves time for the 3-stack and 4-stack Crushes after it.",
+    "ja": "1周目で{op:骏卫}の戦技の前にSPを待つのは、破砕が30秒しか続かないからで、破砕を遅らせれば後の3段階と4段階の猛撃に時間を残せる。",
+    "ko": "첫 바퀴에서 {op:骏卫}의 배틀 스킬 전에 스킬 게이지를 기다리는 것은 갑옷 파괴가 30초만 지속되기 때문이며, 늦게 걸어야 뒤의 3스택과 4스택 강타에 시간이 남는다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "rotation",
+   "at": 100,
+   "team": "0限定物理队",
+   "variant": {
+    "zh-tw": "第二輪充能軸：3 層猛擊",
+    "en": "round 2, charge: 3-stack Crush",
+    "ja": "2周目のチャージの回し：3段階の猛撃",
+    "ko": "두 번째 충전 순서: 3스택 강타"
+   },
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第一輪結束後不用等，直接開始",
+      "en": "start right after round 1, no waiting",
+      "ja": "1周目の後、待たずにすぐ始める",
+      "ko": "첫 바퀴가 끝나면 기다리지 않고 바로 시작한다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第 1 層破防，並消耗上一輪留下的源石結晶返還 50 技力",
+      "en": "Vulnerability stack 1; it consumes the Originium Crystal left from the last round and returns 50 SP",
+      "ja": "クラッシュ1段階目。前の周に残った源石結晶を消費してSPを50返す",
+      "ko": "방어 불능 1스택. 이전 바퀴에 남은 오리지늄 결정을 소모해 스킬 게이지 50을 돌려받는다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "第 2 層破防",
+      "en": "Vulnerability stack 2",
+      "ja": "クラッシュ2段階目",
+      "ko": "방어 불능 2스택"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "第 3 層破防",
+      "en": "Vulnerability stack 3",
+      "ja": "クラッシュ3段階目",
+      "ko": "방어 불능 3스택"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "等{op:骏卫}的連攜技冷卻好再放，消耗 3 層破防打出猛擊",
+      "en": "only once {op:骏卫}'s combo skill is off cooldown: Crush, consuming the 3 Vulnerability stacks",
+      "ja": "{op:骏卫}の連携技のクールタイムが明けてから撃ち、クラッシュ3段階を消費して猛撃",
+      "ko": "{op:骏卫}의 연계 스킬 쿨타임이 끝난 뒤 써서, 방어 불능 3스택을 소모해 강타"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 120,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "第二輪打示範的這個首領時，或許能多接一次{op:陈千语}的戰技湊到第 4 層破防；對其他敵人仍建議打 3 層猛擊，技力更充足、容錯更高。",
+    "en": "Against the boss in the demonstration, round 2 can perhaps fit one more {op:陈千语} battle skill for a fourth Vulnerability stack; against other enemies the creator still recommends the 3-stack Crush, which leaves more SP and more margin.",
+    "ja": "実演のボスなら、2周目に{op:陈千语}の戦技をもう1回入れてクラッシュ4段階目にできるかもしれない。ほかの敵には3段階の猛撃を勧める。SPに余裕があり、許容範囲も広い。",
+    "ko": "시연한 보스라면 두 번째 바퀴에 {op:陈千语}의 배틀 스킬을 한 번 더 넣어 방어 불능 4스택을 만들 수도 있다. 다른 적에게는 여전히 3스택 강타를 추천하며, 스킬 게이지가 넉넉하고 실수 여유도 크다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 128,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "第二輪要等{op:骏卫}的連攜技冷卻好才能繼續；連攜技冷卻看左下角角色頭像上的灰色進度條。",
+    "en": "Round 2 cannot go on until {op:骏卫}'s combo skill is off cooldown; the grey bar on the operator portraits at the lower left shows combo cooldowns.",
+    "ja": "2周目は{op:骏卫}の連携技のクールタイムが明けるまで先に進めない。連携技のクールタイムは左下のキャラアイコンにある灰色のバーで分かる。",
+    "ko": "두 번째 바퀴는 {op:骏卫}의 연계 스킬 쿨타임이 끝나야 이어 갈 수 있다. 연계 스킬 쿨타임은 왼쪽 아래 캐릭터 초상화의 회색 막대로 확인한다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "rotation",
+   "at": 146,
+   "team": "0限定物理队",
+   "variant": {
+    "zh-tw": "第三輪爆發軸：4 層猛擊",
+    "en": "round 3, burst: 4-stack Crush",
+    "ja": "3周目のバーストの回し：4段階の猛撃",
+    "ko": "세 번째 폭딜 순서: 4스택 강타"
+   },
+   "steps": [
+    {
+     "who": "骏卫",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "不用等，直接開始",
+      "en": "start right away, no waiting",
+      "ja": "待たずにすぐ始める",
+      "ko": "기다리지 않고 바로 시작한다"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "標記敵人",
+      "en": "marks the enemy",
+      "ja": "敵にマークを付ける",
+      "ko": "적을 표시한다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第 1 層破防，並消耗源石結晶返還 50 技力",
+      "en": "Vulnerability stack 1, consuming the Originium Crystal to return 50 SP",
+      "ja": "クラッシュ1段階目。源石結晶を消費してSPを50返す",
+      "ko": "방어 불능 1스택. 오리지늄 결정을 소모해 스킬 게이지 50을 돌려받는다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "放之前務必確認{op:米米诺}的連攜技已冷卻好；第 2 層破防",
+      "en": "make sure {op:米米诺}'s combo skill is off cooldown before casting this; Vulnerability stack 2",
+      "ja": "撃つ前に必ず{op:米米诺}の連携技のクールタイムが明けていることを確認する。クラッシュ2段階目",
+      "ko": "쓰기 전에 반드시 {op:米米诺}의 연계 스킬 쿨타임이 끝났는지 확인한다. 방어 불능 2스택"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "第 3 層破防",
+      "en": "Vulnerability stack 3",
+      "ja": "クラッシュ3段階目",
+      "ko": "방어 불능 3스택"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "第 4 層破防，並給敵人施加物理脆弱",
+      "en": "Vulnerability stack 4, also applying Physical Susceptibility",
+      "ja": "クラッシュ4段階目。敵に物理脆弱効果も付ける",
+      "ko": "방어 불능 4스택. 적에게 물리 취약 효과도 건다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "消耗 4 層破防打出猛擊",
+      "en": "Crush, consuming the 4 Vulnerability stacks",
+      "ja": "クラッシュ4段階を消費して猛撃",
+      "ko": "방어 불능 4스택을 소모해 강타"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "給敵人掛上源石結晶",
+      "en": "puts an Originium Crystal on the enemy",
+      "ja": "敵に源石結晶を付ける",
+      "ko": "적에게 오리지늄 결정을 건다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "等{op:陈千语}終結技的傷害全部打完再放，吃掉源石結晶打出最後一波爆發",
+      "en": "only after all of {op:陈千语}'s ultimate damage has landed; it consumes the Originium Crystal for the last burst",
+      "ja": "{op:陈千语}の必殺技のダメージがすべて出てから撃ち、源石結晶を消費して最後のバーストを出す",
+      "ko": "{op:陈千语} 궁극기의 피해가 모두 들어간 뒤 써서, 오리지늄 결정을 소모해 마지막 폭딜을 낸다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 155,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "爆發輪要用{op:陈千语}的連攜技帶出{op:米米诺}的連攜技，放之前先確認後者已冷卻好。",
+    "en": "In the burst round {op:陈千语}'s combo skill is what sets off {op:米米诺}'s, so check that {op:米米诺}'s is off cooldown first.",
+    "ja": "バースト周では{op:陈千语}の連携技で{op:米米诺}の連携技を出すので、撃つ前に{op:米米诺}の連携技のクールタイムが明けているか確かめる。",
+    "ko": "폭딜 바퀴에서는 {op:陈千语}의 연계 스킬로 {op:米米诺}의 연계 스킬을 끌어내므로, 쓰기 전에 {op:米米诺}의 연계 스킬 쿨타임이 끝났는지 확인한다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 163,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:米米诺}的連攜技升到專精 3 非常重要，能把冷卻縮短到 21 秒。",
+    "en": "Raising {op:米米诺}'s combo skill to Mastery 3 matters a lot: it cuts the cooldown to 21 seconds.",
+    "ja": "{op:米米诺}の連携技を特化3にするのは非常に重要で、クールタイムが21秒に縮む。",
+    "ko": "{op:米米诺}의 연계 스킬을 마스터리 3까지 올리는 것이 매우 중요하며, 쿨타임이 21초로 줄어든다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 187,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "爆發軸最後兩個終結技的順序要注意：先放{op:陈千语}的，等傷害全部打完，再放{op:管理员}的。",
+    "en": "Mind the order of the last two ultimates in the burst round: {op:陈千语}'s first, and {op:管理员}'s only after all of its damage has landed.",
+    "ja": "バーストの回しの最後の必殺技2つは順番に注意する：先に{op:陈千语}、そのダメージがすべて出てから{op:管理员}。",
+    "ko": "폭딜 순서 마지막 궁극기 두 개는 순서에 주의한다. {op:陈千语}의 것을 먼저 쓰고, 피해가 모두 들어간 뒤 {op:管理员}의 것을 쓴다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "at": 198,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "如果這輪暴擊出得多，或裝備再好一點，大約一分鐘就能打倒示範的首領。",
+    "en": "With more crits in this round or somewhat better gear, the boss shown falls in about a minute.",
+    "ja": "この周で会心が多く出るか、装備がもう少し良ければ、実演のボスは1分ほどで倒せる。",
+    "ko": "이 바퀴에 치명타가 많이 터지거나 장비가 조금 더 좋으면, 시연한 보스를 1분 정도에 잡을 수 있다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 201,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "打完一套 434 首領還有血時有兩種打法：直接連續猛擊收尾，約 1 分 30 秒打完；或回到第一輪充能軸再循環一次 434，約 1 分 40 秒打完；依首領剩餘血量自行選擇。",
+    "en": "If the boss still has HP after one 434, there are two ways on: chain Crushes to finish, about 1:30 in all, or go back to round 1 and loop the 434 again, about 1:40; pick by the boss's remaining HP.",
+    "ja": "434を一通り打ってもボスのHPが残る場合は2通り：猛撃を続けて締めれば約1分30秒、1周目のチャージの回しに戻って434をもう一度回せば約1分40秒。ボスの残りHPで選ぶ。",
+    "ko": "434를 한 번 친 뒤에도 보스 체력이 남으면 두 가지 방법이 있다. 강타를 연달아 넣어 마무리하면 약 1분 30초, 첫 번째 충전 순서로 돌아가 434를 한 번 더 돌리면 약 1분 40초다. 보스의 남은 체력에 따라 고른다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "reply": 323721087953,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "改打 4 層碎甲接 4 層猛擊的軸也可以，但作者考量打其他首領時，第二輪就爆發會對不上失衡，要到第三波才會進入失衡。",
+    "en": "A rotation of a 4-stack Breach followed by a 4-stack Crush also works, but the creator weighed that against other bosses a burst in the second round misses the Stagger, which only comes in the third wave.",
+    "ja": "4段階の破砕から4段階の猛撃につなぐ回しでもよいが、作者はほかのボスでは2周目でバーストするとバランス崩壊に合わず、3波目でようやくバランス崩壊に入ると考えている。",
+    "ko": "4스택 갑옷 파괴 뒤 4스택 강타로 가는 순서도 되지만, 제작자는 다른 보스에서는 두 번째 바퀴에 폭딜하면 불균형과 맞지 않고 세 번째 웨이브에야 불균형에 들어간다고 본다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "reply": 323735404209,
+   "topic": "team:0限定物理队",
+   "text": {
+    "zh-tw": "被問到能否把{op:管理员}換成{op:弭弗}時，作者回答可以。",
+    "en": "Asked whether {op:管理员} could be swapped for {op:弭弗}, the creator answered yes.",
+    "ja": "{op:管理员}を{op:弭弗}に替えられるかと聞かれ、作者はできると答えている。",
+    "ko": "{op:管理员}를 {op:弭弗}로 바꿔도 되느냐는 질문에 제작자는 된다고 답했다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "build",
+   "at": 222,
+   "team": "0限定物理队",
+   "operator": "米米诺",
+   "weapons": [
+    "明日之星"
+   ],
+   "gear": [
+    "长息",
+    "脉冲式"
+   ],
+   "note": {
+    "zh-tw": "{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板}加{piece:脉冲式护甲板}；精鍛先堆意志，以 600 為目標，這套配裝為 604",
+    "en": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板} and {piece:脉冲式护甲板}; artifice Will first, aiming at 600 (this build reaches 604)",
+    "ja": "{piece:长息轻护甲}・{piece:长息重手甲}・{piece:长息加固板}に{piece:脉冲式护甲板}。精密加工はまず意志で、600が目標（この構成は604）",
+    "ko": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板}에 {piece:脉冲式护甲板}. 정밀 단조는 의지를 먼저 올려 600을 목표로 한다(이 구성은 604)"
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 224,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "這套裝備能輕鬆滿足{op:米米诺}的充能需求：這個軸在單體環境下，0 潛能需要 172.19%、4 潛能需要 154.97% 的終結技充能效率（基礎 100% 加武器與裝備）。",
+    "en": "This gear easily covers {op:米米诺}'s charge needs: for this rotation against a single target she needs 172.19% Ultimate Gain Efficiency at potential 0 and 154.97% at potential 4 (base 100% plus weapon and gear).",
+    "ja": "この装備で{op:米米诺}のチャージ要求は楽に満たせる。この回しを単体相手に回す場合、必殺チャージ効率は潜在0で172.19%、潜在4で154.97%必要（基礎100%＋武器＋装備）。",
+    "ko": "이 장비로 {op:米米诺}의 충전 요구량을 쉽게 채운다. 이 순서를 단일 대상에게 쓸 때 궁극기 충전 효율은 잠재 0에서 172.19%, 잠재 4에서 154.97%가 필요하다(기본 100% + 무기 + 장비)."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "gain",
+   "at": 224,
+   "item": {
+    "potential": 4
+   },
+   "value": {
+    "zh-tw": "這個軸所需的終結技充能效率從 172.19% 降到 154.97%",
+    "en": "the Ultimate Gain Efficiency this rotation needs drops from 172.19% to 154.97%",
+    "ja": "この回しに必要な必殺チャージ効率が172.19%から154.97%に下がる",
+    "ko": "이 순서에 필요한 궁극기 충전 효율이 172.19%에서 154.97%로 내려간다"
+   },
+   "cond": {
+    "zh-tw": "以 0 潛能為基準；單體環境，只適用於影片中的技能軸",
+    "en": "compared with potential 0; single target, for the video's rotation only",
+    "ja": "潜在0との比較。単体相手で、動画の回しにのみ当てはまる",
+    "ko": "잠재 0 기준. 단일 대상이며 영상 속 순서에만 해당"
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "at": 227,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "意志精鍛滿可超過 600，讓{op:米米诺}終結技的脆弱吃滿：600 意志時多出 12% 物理脆弱。",
+    "en": "Fully artificed Will goes past 600, which maxes out the Susceptibility of {op:米米诺}'s ultimate: 600 Will adds 12% Physical Susceptibility.",
+    "ja": "意志を精密加工しきると600を超え、{op:米米诺}の必殺技の脆弱効果が最大になる。意志600で物理脆弱が12%上乗せされる。",
+    "ko": "의지를 정밀 단조로 끝까지 올리면 600을 넘어 {op:米米诺} 궁극기의 취약 효과가 최대가 된다. 의지 600에서 물리 취약 효과가 12% 더해진다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 231,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:米米诺}的終結技和戰技可以先升到 9 級。",
+    "en": "{op:米米诺}'s ultimate and battle skill can be taken to level 9 first.",
+    "ja": "{op:米米诺}の必殺技と戦技はひとまずレベル9まででよい。",
+    "ko": "{op:米米诺}의 궁극기와 배틀 스킬은 우선 9레벨까지면 된다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "at": 234,
+   "topic": "build",
+   "text": {
+    "zh-tw": "從 9 級升到專精 3，{op:米米诺}終結技的基礎脆弱只多 1%，戰技增幅只多 1%～1.5%；作者認為收益小，資源寬裕再升。",
+    "en": "From level 9 to Mastery 3, the base Susceptibility of {op:米米诺}'s ultimate rises by only 1% and the Amp of the battle skill by 1%–1.5%; the creator sees little gain and would wait until resources allow.",
+    "ja": "レベル9から特化3にしても、{op:米米诺}の必殺技の基礎脆弱は1%、戦技の増幅は1%～1.5%しか増えない。作者は伸びが小さいとみて、資源に余裕ができてからでよいとする。",
+    "ko": "9레벨에서 마스터리 3으로 올려도 {op:米米诺} 궁극기의 기본 취약 효과는 1%, 배틀 스킬의 증폭은 1%~1.5%만 오른다. 작성자는 이득이 작다고 보고 자원이 넉넉해지면 올리라고 한다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "build",
+   "at": 245,
+   "team": "0限定物理队",
+   "operator": "管理员",
+   "weapons": [
+    "宏愿",
+    "显赫声名",
+    "遥望"
+   ],
+   "gear": [
+    "旧锋",
+    "轻超域",
+    "碾骨"
+   ],
+   "note": {
+    "zh-tw": "三件{gear:旧锋}，加{piece:轻超域稳定盘}或{piece:碾骨面具}（失衡增傷）；建議全部精鍛；這個軸不需要額外充能",
+    "en": "three {gear:旧锋} pieces plus {piece:轻超域稳定盘} or {piece:碾骨面具} (damage against Stagger); artifice everything; this rotation needs no extra charge",
+    "ja": "{gear:旧锋}3点に{piece:轻超域稳定盘}か{piece:碾骨面具}（バランス崩壊時のダメージアップ）。精密加工はすべて推奨。この回しでは追加のチャージは不要",
+    "ko": "{gear:旧锋} 세 부위에 {piece:轻超域稳定盘} 또는 {piece:碾骨面具}(불균형 시 피해 증가). 정밀 단조는 전부 추천. 이 순서에서는 추가 충전이 필요 없다"
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 249,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:管理员}的技能升級優先級：連攜技＝終結技＞普攻＝戰技。",
+    "en": "{op:管理员}'s skill priority: combo skill = ultimate > basic attack = battle skill.",
+    "ja": "{op:管理员}のスキル育成優先度は連携技＝必殺技＞通常攻撃＝戦技。",
+    "ko": "{op:管理员}의 스킬 육성 우선순위: 연계 스킬 = 궁극기 > 일반 공격 = 배틀 스킬."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "at": 251,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:管理员}的技能等級：連攜技降低冷卻、提高擊碎結晶的倍率並延長結晶易傷；終結技是高倍率爆發；戰技等級不加猛擊倍率；普攻只在主控{op:管理员}時值得專精 3。",
+    "en": "{op:管理员}'s skill levels: the combo skill's cut its cooldown, raise the crystal-shatter multiplier and extend the crystal's vulnerability; the ultimate is a high-multiplier burst; battle skill levels do not raise the Crush multiplier; the basic attack is worth Mastery 3 only when {op:管理员} is the operator you control.",
+    "ja": "{op:管理员}のスキルレベル：連携技はクールタイム短縮、結晶を砕く倍率の上昇、結晶による被ダメージ増加の延長。必殺技は高倍率のバースト。戦技のレベルは猛撃の倍率を上げない。通常攻撃は{op:管理员}を操作する場合だけ特化3の価値がある。",
+    "ko": "{op:管理员}의 스킬 레벨: 연계 스킬은 쿨타임 감소, 결정을 깨는 배율 상승, 결정에 의한 받는 피해 증가 연장. 궁극기는 고배율 폭딜. 배틀 스킬 레벨은 강타 배율을 올리지 않는다. 일반 공격은 {op:管理员}를 직접 조작할 때만 마스터리 3의 가치가 있다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "build",
+   "at": 266,
+   "team": "0限定物理队",
+   "operator": "陈千语",
+   "weapons": [
+    "狼之绯",
+    "光荣记忆",
+    "扶摇",
+    "钢铁余音"
+   ],
+   "gear": [
+    "50式应龙",
+    "点剑"
+   ],
+   "note": {
+    "zh-tw": "第一套三件{gear:50式应龙}加{piece:纾难护手}，第二套三件{gear:点剑}加{piece:纾难护手}；武器：主控時可選{weapon:狼之绯}，{weapon:光荣记忆}偏終結技爆發，{weapon:扶摇}偏失衡爆發，{weapon:钢铁余音}是性價比高的 5 星；建議全部精鍛，這個軸不需要額外充能",
+    "en": "first set: three {gear:50式应龙} pieces plus {piece:纾难护手}; second set: three {gear:点剑} pieces plus {piece:纾难护手}. Weapons: {weapon:狼之绯} if you control her, {weapon:光荣记忆} for ultimate bursts, {weapon:扶摇} for bursts on Stagger, {weapon:钢铁余音} as a good-value 5-star; artifice everything; this rotation needs no extra charge",
+    "ja": "1つ目は{gear:50式应龙}3点に{piece:纾难护手}、2つ目は{gear:点剑}3点に{piece:纾难护手}。武器は、操作キャラなら{weapon:狼之绯}も可、{weapon:光荣记忆}は必殺技のバースト向き、{weapon:扶摇}はバランス崩壊時のバースト向き、{weapon:钢铁余音}はコスパの良い星5。精密加工はすべて推奨。この回しでは追加のチャージは不要",
+    "ko": "첫 번째 세트는 {gear:50式应龙} 세 부위에 {piece:纾难护手}, 두 번째 세트는 {gear:点剑} 세 부위에 {piece:纾难护手}. 무기는 메인 컨트롤이면 {weapon:狼之绯}도 되고, {weapon:光荣记忆}는 궁극기 폭딜, {weapon:扶摇}는 불균형 폭딜, {weapon:钢铁余音}는 가성비 좋은 5성. 정밀 단조는 전부 추천. 이 순서에서는 추가 충전이 필요 없다"
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 269,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:陈千语}穿{gear:50式应龙}時，護甲選連攜技增傷或終結技充能都可以；這隊裡她的終結技本來就對得上失衡時間點，不必穿充能裝，選連攜技增傷的護甲傷害會高一點，但會少掉副屬性的力量。",
+    "en": "With {gear:50式应龙} on {op:陈千语}, the armor can carry either combo skill damage or Ultimate Gain Efficiency; in this team her ultimate already lines up with the Stagger points, so she needs no charge gear, and the combo-damage armor deals a little more but gives up Strength as the secondary stat.",
+    "ja": "{op:陈千语}に{gear:50式应龙}を着せる場合、胴は連携技ダメージアップでも必殺チャージ効率でもよい。このチームでは必殺技がもともとバランス崩壊のタイミングに合うのでチャージ装備は不要で、連携技ダメージアップの胴のほうが少し火力が高いが、サブ能力の筋力を失う。",
+    "ko": "{op:陈千语}에게 {gear:50式应龙}를 입힐 때 방어구는 연계 스킬 피해 증가든 궁극기 충전 효율이든 된다. 이 파티에서는 궁극기가 원래 불균형 시점과 맞아 충전 장비가 필요 없고, 연계 스킬 피해 증가 방어구가 피해는 조금 더 높지만 보조 능력치인 힘을 잃는다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "reason",
+   "at": 280,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{gear:点剑}套也很推薦給{op:陈千语}：隊上其他三人都沒穿{gear:点剑}，而她的天賦另有失衡加成，很適合穿這套。",
+    "en": "The {gear:点剑} set is also well worth it on {op:陈千语}: none of the other three in the team wears {gear:点剑}, and her talent adds an extra Stagger bonus, so the set suits her.",
+    "ja": "{op:陈千语}には{gear:点剑}のセットも強く勧める。チームのほかの3人は{gear:点剑}を着ておらず、彼女の素質にはバランス崩壊のボーナスが別にあるので、このセットがよく合う。",
+    "ko": "{op:陈千语}에게는 {gear:点剑} 세트도 매우 추천한다. 파티의 다른 세 명은 {gear:点剑}를 입지 않고, 그녀의 재능에는 불균형 보너스가 따로 있어 이 세트가 잘 맞는다."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 285,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:陈千语}的技能升級優先級：終結技、連攜技專精 3，普攻＝戰技 9 級或專精 3。",
+    "en": "{op:陈千语}'s skill priority: ultimate and combo skill to Mastery 3, then basic attack = battle skill at level 9 or Mastery 3.",
+    "ja": "{op:陈千语}のスキル育成優先度：必殺技と連携技を特化3、次いで通常攻撃＝戦技をレベル9か特化3。",
+    "ko": "{op:陈千语}의 스킬 육성 우선순위: 궁극기와 연계 스킬은 마스터리 3, 그다음 일반 공격 = 배틀 스킬은 9레벨 또는 마스터리 3."
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "build",
+   "at": 291,
+   "team": "0限定物理队",
+   "operator": "骏卫",
+   "weapons": [
+    "热熔切割器",
+    "不知归",
+    "显赫声名"
+   ],
+   "gear": [
+    "拓荒",
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "{piece:拓荒减重护甲}、{piece:拓荒减重护手}、{piece:拓荒压合板}加{piece:长息加固板·壹型}；精鍛先充能效率再源石技藝強度；4 潛能的{op:骏卫}可以多帶一個{piece:拓荒压合板}提升源石技藝強度。這個軸在單體環境下的充能需求：0 潛能 161.44%、4 潛能 137.22%",
+    "en": "{piece:拓荒减重护甲}, {piece:拓荒减重护手}, {piece:拓荒压合板} and {piece:长息加固板·壹型}; artifice charge efficiency, then Arts Intensity; at potential 4 {op:骏卫} can carry one more {piece:拓荒压合板} for Arts Intensity. Charge needed for this rotation against a single target: 161.44% at potential 0, 137.22% at potential 4",
+    "ja": "{piece:拓荒减重护甲}・{piece:拓荒减重护手}・{piece:拓荒压合板}に{piece:长息加固板·壹型}。精密加工はチャージ効率、次にアーツ強度。潜在4の{op:骏卫}は{piece:拓荒压合板}をもう1つ持ってアーツ強度を上げられる。この回しを単体相手に回す場合のチャージ要求は潜在0で161.44%、潜在4で137.22%",
+    "ko": "{piece:拓荒减重护甲}, {piece:拓荒减重护手}, {piece:拓荒压合板}에 {piece:长息加固板·壹型}. 정밀 단조는 충전 효율 다음 오리지늄 아츠 강도. 잠재 4 {op:骏卫}는 {piece:拓荒压合板}를 하나 더 들어 오리지늄 아츠 강도를 올릴 수 있다. 이 순서를 단일 대상에게 쓸 때 충전 요구량은 잠재 0에서 161.44%, 잠재 4에서 137.22%"
+   }
+  },
+  {
+   "source": "yuezhou-mimino",
+   "kind": "tip",
+   "at": 296,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:骏卫}的終結技與戰技升到專精 1 即可，技力回復就能到最大值；連攜技升到專精 3 可減少 1 秒冷卻（18 秒變 17 秒），手感更好。",
+    "en": "{op:骏卫}'s ultimate and battle skill need only Mastery 1, which brings SP recovery to its maximum; Mastery 3 on the combo skill takes 1 second off its cooldown (18 to 17 seconds) for a smoother feel.",
+    "ja": "{op:骏卫}の必殺技と戦技は特化1で十分で、SP回復量が最大になる。連携技を特化3にするとクールタイムが1秒縮み（18秒→17秒）、操作感が良くなる。",
+    "ko": "{op:骏卫}의 궁극기와 배틀 스킬은 마스터리 1이면 충분하며, 스킬 게이지 회복량이 최대가 된다. 연계 스킬을 마스터리 3까지 올리면 쿨타임이 1초 줄어(18초→17초) 손맛이 좋아진다."
+   }
   }
  ]
 }

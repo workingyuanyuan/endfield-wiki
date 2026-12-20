@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《明日方舟：終末地》玩家攻略：Bilibili、NGA 上 62 份攻略對 33 名幹員與 3 個主題的建議。"
+description: "《明日方舟：終末地》玩家攻略：Bilibili、NGA 上 66 份攻略對 34 名幹員與 3 個主題的建議。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "1.0 版、1.1 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版，國服；讓你愛上學習、叫我棉被、終末協約攻略組、再见261、安格的A卡、高蒯滇、愛畫畫的暮雨、春風滿馬、YZ-月咒、梦轩dada、大毛猴猴、猫冬MT、唐傀、bluemushoom、流曳、Butterfly_Core的 62 份攻略（Bilibili、NGA，2026-01-20 至 2026-12-16 發布，2026-11-29、2026-11-30、2026-12-01、2026-12-04、2026-12-05、2026-12-09、2026-12-10、2026-12-14、2026-12-15、2026-12-16、2026-12-17、2026-12-18 讀取）"
-lastVerified: 2026-12-18
+appliesTo: "1.0 版、1.1 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版，國服；讓你愛上學習、叫我棉被、終末協約攻略組、再见261、安格的A卡、高蒯滇、愛畫畫的暮雨、春風滿馬、YZ-月咒、梦轩dada、大毛猴猴、猫冬MT、唐傀、bluemushoom、流曳、Butterfly_Core、萌新-blbl、InorI_望的 66 份攻略（Bilibili、NGA，2026-01-20 至 2026-12-19 發布，2026-11-29、2026-11-30、2026-12-01、2026-12-04、2026-12-05、2026-12-09、2026-12-10、2026-12-14、2026-12-15、2026-12-16、2026-12-17、2026-12-18、2026-12-21 讀取）"
+lastVerified: 2026-12-21
 caveat: "每項建議都是具名創作者對其所玩版本與伺服器的推薦，不是遊戲資料。"
 sources:
   - title: "诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评（Bilibili，讓你愛上學習，2026-07-16）"
@@ -116,6 +116,14 @@ sources:
     url: https://www.bilibili.com/video/BV1tVkHzwERJ/
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队（NGA，bluemushoom、流曳，2026-07-16）"
     url: https://bbs.nga.cn/read.php?tid=46216467
+  - title: "【明日方舟终末地】免费物理补强？萌新必组！米米诺上手攻略一图流 含技能解析 武器装备 配队推荐（Bilibili，春風滿馬，2026-12-16）"
+    url: https://www.bilibili.com/video/BV17nm2zwEVy/
+  - title: "【终末地】米米诺首发攻略！物理队踢谁？还能进什么队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎么获取（Bilibili，梦轩dada，2026-12-16）"
+    url: https://www.bilibili.com/video/BV1QVmmzRED9/
+  - title: "【明日方舟·终末地】米米诺·角色攻略·武器/装备/配装/配队 一图流（Bilibili，猫冬MT，2026-12-18）"
+    url: https://www.bilibili.com/video/BV1XGUhzLE3V/
+  - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐（Bilibili，YZ-月咒、萌新-blbl、InorI_望，2026-12-19）"
+    url: https://www.bilibili.com/video/BV1c1U5zUEE5/
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队（NGA，bluemushoom、流曳，2026-09-02）"
     url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队（NGA，bluemushoom、流曳，2026-07-16）"
@@ -185,6 +193,7 @@ sources:
 - [艾維文娜攻略](/zh-tw/community/avywenna/)
 - [陳千語攻略](/zh-tw/community/chen-qianyu/)
 - [大潘攻略](/zh-tw/community/da-pan/)
+- [米米諾攻略](/zh-tw/community/mimino/)
 - [佩麗卡攻略](/zh-tw/community/perlica/)
 - [晝雪攻略](/zh-tw/community/snowshine/)
 - [狼衛攻略](/zh-tw/community/wulfgard/)
@@ -249,6 +258,10 @@ sources:
 | bluemushoom、流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 國服 | 1.4 版 | [艾維文娜](/zh-tw/operators/avywenna/) |
 | 再见261 | [【终末地出装2.0】小陈篇：三套选择各有千秋](https://www.bilibili.com/video/BV1tVkHzwERJ/) | 2026-12-04 | 國服 | 1.7 版 | [陳千語](/zh-tw/operators/chen-qianyu/) |
 | bluemushoom、流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 國服 | 1.4 版 | [大潘](/zh-tw/operators/da-pan/) |
+| 春風滿馬 | [【明日方舟终末地】免费物理补强？萌新必组！米米诺上手攻略一图流 含技能解析 武器装备 配队推荐](https://www.bilibili.com/video/BV17nm2zwEVy/) | 2026-12-16 | 國服 | 1.7 版 | [米米諾](/zh-tw/operators/mimino/) |
+| 梦轩dada | [【终末地】米米诺首发攻略！物理队踢谁？还能进什么队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎么获取](https://www.bilibili.com/video/BV1QVmmzRED9/) | 2026-12-16 | 國服 | 1.7 版 | [米米諾](/zh-tw/operators/mimino/) |
+| 猫冬MT | [【明日方舟·终末地】米米诺·角色攻略·武器/装备/配装/配队 一图流](https://www.bilibili.com/video/BV1XGUhzLE3V/) | 2026-12-18 | 國服 | 1.7 版 | [米米諾](/zh-tw/operators/mimino/) |
+| YZ-月咒、萌新-blbl、InorI_望 | [【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 ／ 434公式化连招&装备养成推荐](https://www.bilibili.com/video/BV1c1U5zUEE5/) | 2026-12-19 | 國服 | 1.7 版 | [米米諾](/zh-tw/operators/mimino/) |
 | bluemushoom、流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-09-02 | 國服 | 1.5 版 | [佩麗卡](/zh-tw/operators/perlica/) |
 | bluemushoom、流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 國服 | 1.4 版 | [晝雪](/zh-tw/operators/snowshine/) |
 | bluemushoom、流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-06-26 | 國服 | 1.3 版 | [狼衛](/zh-tw/operators/wulfgard/) |

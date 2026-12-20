@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "명일방주: 엔드필드 플레이어 공략: Bilibili, NGA 공략 62건이 오퍼레이터 33명과 주제 3개에 준 조언."
+description: "명일방주: 엔드필드 플레이어 공략: Bilibili, NGA 공략 66건이 오퍼레이터 34명과 주제 3개에 준 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "1.0 버전, 1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 중국 서버; 让你爱上学习, 叫我棉被, 终末协约攻略组, 再见261, 安格的A卡, 高蒯滇, 爱画画的暮雨, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 唐傀, bluemushoom, 流曳, Butterfly_Core의 공략 62건(Bilibili, NGA, 2026-01-20~2026-12-16 게시, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18 확인)"
-lastVerified: 2026-12-18
+appliesTo: "1.0 버전, 1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 중국 서버; 让你爱上学习, 叫我棉被, 终末协约攻略组, 再见261, 安格的A卡, 高蒯滇, 爱画画的暮雨, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 唐傀, bluemushoom, 流曳, Butterfly_Core, 萌新-blbl, InorI_望의 공략 66건(Bilibili, NGA, 2026-01-20~2026-12-19 게시, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21 확인)"
+lastVerified: 2026-12-21
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-07-16)"
@@ -116,6 +116,14 @@ sources:
     url: https://www.bilibili.com/video/BV1tVkHzwERJ/
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-07-16)"
     url: https://bbs.nga.cn/read.php?tid=46216467
+  - title: "【明日方舟终末地】免费物理补强？萌新必组！米米诺上手攻略一图流 含技能解析 武器装备 配队推荐 (Bilibili, 春风满马, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV17nm2zwEVy/
+  - title: "【终末地】米米诺首发攻略！物理队踢谁？还能进什么队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎么获取 (Bilibili, 梦轩dada, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1QVmmzRED9/
+  - title: "【明日方舟·终末地】米米诺·角色攻略·武器/装备/配装/配队 一图流 (Bilibili, 猫冬MT, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1XGUhzLE3V/
+  - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 萌新-blbl, InorI_望, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1c1U5zUEE5/
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-09-02)"
     url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-07-16)"
@@ -185,6 +193,7 @@ sources:
 - [아비웨나 공략](/ko/community/avywenna/)
 - [진천우 공략](/ko/community/chen-qianyu/)
 - [판 공략](/ko/community/da-pan/)
+- [미미노 공략](/ko/community/mimino/)
 - [펠리카 공략](/ko/community/perlica/)
 - [스노우샤인 공략](/ko/community/snowshine/)
 - [울프가드 공략](/ko/community/wulfgard/)
@@ -249,6 +258,10 @@ sources:
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 중국 서버 | 1.4 버전 | [아비웨나](/ko/operators/avywenna/) |
 | 再见261 | [【终末地出装2.0】小陈篇：三套选择各有千秋](https://www.bilibili.com/video/BV1tVkHzwERJ/) | 2026-12-04 | 중국 서버 | 1.7 버전 | [진천우](/ko/operators/chen-qianyu/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 중국 서버 | 1.4 버전 | [판](/ko/operators/da-pan/) |
+| 春风满马 | [【明日方舟终末地】免费物理补强？萌新必组！米米诺上手攻略一图流 含技能解析 武器装备 配队推荐](https://www.bilibili.com/video/BV17nm2zwEVy/) | 2026-12-16 | 중국 서버 | 1.7 버전 | [미미노](/ko/operators/mimino/) |
+| 梦轩dada | [【终末地】米米诺首发攻略！物理队踢谁？还能进什么队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎么获取](https://www.bilibili.com/video/BV1QVmmzRED9/) | 2026-12-16 | 중국 서버 | 1.7 버전 | [미미노](/ko/operators/mimino/) |
+| 猫冬MT | [【明日方舟·终末地】米米诺·角色攻略·武器/装备/配装/配队 一图流](https://www.bilibili.com/video/BV1XGUhzLE3V/) | 2026-12-18 | 중국 서버 | 1.7 버전 | [미미노](/ko/operators/mimino/) |
+| YZ-月咒, 萌新-blbl, InorI_望 | [【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 ／ 434公式化连招&装备养成推荐](https://www.bilibili.com/video/BV1c1U5zUEE5/) | 2026-12-19 | 중국 서버 | 1.7 버전 | [미미노](/ko/operators/mimino/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-09-02 | 중국 서버 | 1.5 버전 | [펠리카](/ko/operators/perlica/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-07-16 | 중국 서버 | 1.4 버전 | [스노우샤인](/ko/operators/snowshine/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-06-26 | 중국 서버 | 1.3 버전 | [울프가드](/ko/operators/wulfgard/) |

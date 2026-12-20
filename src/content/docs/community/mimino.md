@@ -1,0 +1,259 @@
+---
+title: "Mimino guide"
+description: "Bilibili guide creators' advice on Mimino: potentials, weapons and gear, teams and rotations."
+aliases:
+  - "米米諾攻略"
+  - "ミミノ攻略"
+  - "미미노 공략"
+  - "米米诺攻略"
+appliesTo: "Version 1.7, CN server; 4 guides by YZ-月咒, 萌新-blbl, InorI_望, 猫冬MT, 春风满马, 梦轩dada (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21)"
+lastVerified: 2026-12-21
+caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
+sources:
+  - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 萌新-blbl, InorI_望, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1c1U5zUEE5/
+  - title: "【明日方舟·终末地】米米诺·角色攻略·武器/装备/配装/配队 一图流 (Bilibili, 猫冬MT, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1XGUhzLE3V/
+  - title: "【明日方舟终末地】免费物理补强？萌新必组！米米诺上手攻略一图流 含技能解析 武器装备 配队推荐 (Bilibili, 春风满马, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV17nm2zwEVy/
+  - title: "【终末地】米米诺首发攻略！物理队踢谁？还能进什么队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎么获取 (Bilibili, 梦轩dada, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1QVmmzRED9/
+---
+
+## Pulls and potentials
+
+| Item | Gain ([YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/)) | Conditions |
+| --- | --- | --- |
+| Potential 4 (Artillery Scheduling) | the Ultimate Gain Efficiency this rotation needs drops from 172.19% to 154.97% | compared with potential 0; single target, for the video's rotation only |
+
+| Item | Gain ([猫冬MT](https://www.bilibili.com/video/BV1XGUhzLE3V/)) | Conditions |
+| --- | --- | --- |
+| Potential 3 (Parametric Correction) | Concentrating Fusillade cooldown −2 s and stronger Protection from the enhanced zone; those 2 s make a real difference to how the rotation feels | — |
+| Potential 5 (Continuous Suppression) | raises Direct LoS Firing's Physical Susceptibility from at most 22% to 24.2%, and its damage multiplier | — |
+
+| Advice ([春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/)) |
+| --- |
+| Mimino is worth raising, all the more for players without Argent Flow or starting a physical team from nothing: she brings buff multipliers physical teams rarely have and stacks Vulnerability cheaply in SP. |
+
+## Level and skills
+
+|  | [YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/) |
+| --- | --- |
+| Tip | Raising Mimino's combo skill to Mastery 3 matters a lot: it cuts the cooldown to 21 seconds. |
+| Tip | Mimino's ultimate and battle skill can be taken to level 9 first. |
+| Reason | From level 9 to Mastery 3, the base Susceptibility of Mimino's ultimate rises by only 1% and the Amp of the battle skill by 1%–1.5%; the creator sees little gain and would wait until resources allow. |
+| Tip | Endministrator's skill priority: combo skill = ultimate > basic attack = battle skill. |
+| Reason | Endministrator's skill levels: the combo skill's cut its cooldown, raise the crystal-shatter multiplier and extend the crystal's vulnerability; the ultimate is a high-multiplier burst; battle skill levels do not raise the Crush multiplier; the basic attack is worth Mastery 3 only when Endministrator is the operator you control. |
+| Tip | Chen Qianyu's skill priority: ultimate and combo skill to Mastery 3, then basic attack = battle skill at level 9 or Mastery 3. |
+| Tip | Pogranichnik's ultimate and battle skill need only Mastery 1, which brings SP recovery to its maximum; Mastery 3 on the combo skill takes 1 second off its cooldown (18 to 17 seconds) for a smoother feel. |
+
+|  | [猫冬MT](https://www.bilibili.com/video/BV1XGUhzLE3V/) |
+| --- | --- |
+| Tip | Direct LoS Firing's Physical Susceptibility grows with Will; to get all of it, Mimino needs 600 Will. |
+| Tip | Max her talents; CQB Tactics at level 9 is about enough, since Mimino rarely stays on the field for Finishers; raise it yourself if you need to. |
+| Tip | Counter-Assault Tactic's damage matters little, but it sets the zone's Physical Amp and Protection, so take it to Mastery 3 if you can; Mastery 1 is about enough if you can spare those numbers. |
+| Tip | Concentrating Fusillade has a 23 s base cooldown, −1 s at Mastery 1, another −1 s at Mastery 3 and −2 s more from Parametric Correction, so Mastery 1 and 3 differ only by 20 s versus 19 s; if rotation feel matters to you, take it to Mastery 3 when you can. |
+| Tip | Ignore Direct LoS Firing's damage, but it drives her Physical Susceptibility, so take it to Mastery 3 if you can; Mimino's support matters more than her skill damage. |
+| Tip | Recommended: take Mimino to Promotion IV, level 81/90. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/) |
+| --- | --- |
+| Tip | Skill order: Counter-Assault Tactic = Direct LoS Firing > Concentrating Fusillade > CQB Tactics. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1QVmmzRED9/) |
+| --- | --- |
+| Tip | Skills, marked by the creator as a guess: ultimate > battle skill > combo skill. |
+| Tip | Basic attack as needed; but since Mimino is the Physical team's first ranged operator, the creator thinks playing her as your controlled operator is worth a try. |
+
+## Weapons and gear
+
+|  | [YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/) |
+| --- | --- |
+| Tip | This gear easily covers Mimino's charge needs: for this rotation against a single target she needs 172.19% Ultimate Gain Efficiency at potential 0 and 154.97% at potential 4 (base 100% plus weapon and gear). |
+| Reason | Fully artificed Will goes past 600, which maxes out the Susceptibility of Mimino's ultimate: 600 Will adds 12% Physical Susceptibility. |
+| Tip | With Type 50 Yinglung on Chen Qianyu, the armor can carry either combo skill damage or Ultimate Gain Efficiency; in this team her ultimate already lines up with the Stagger points, so she needs no charge gear, and the combo-damage armor deals a little more but gives up Strength as the secondary stat. |
+| Reason | The Swordmancer set is also well worth it on Chen Qianyu: none of the other three in the team wears Swordmancer, and her talent adds an extra Stagger bonus, so the set suits her. |
+
+|  | [猫冬MT](https://www.bilibili.com/video/BV1XGUhzLE3V/) |
+| --- | --- |
+| Reason | The Protection Mimino applies meets the trigger of Eternal Xiranite's damage bonus. |
+| Tip | Other handcannons are not worth a look; Mimino uses only her signature Star of Tomorrow. |
+| Reason | Why Star of Tomorrow suits her: its stats give Strength and Ultimate Gain Efficiency, its passive adds Will, and whenever the wielder inflicts Vulnerability or Arts Infliction, the team's Physical and Arts damage goes up for 20 s. |
+| Tip | If you usually leave Mimino out but field Wulfgard, consider handing him Star of Tomorrow: he shares Strength as main attribute, also needs a quick ultimate turnover, and his Heat Infliction switches on the passive, whereas the passive of his own weapon of that type may be hard to trigger in some teams. |
+| Tip | With a less fitting gear setup, Mimino's Will may end at 580 or 590, just short of the full Susceptibility. |
+| Reason | This setup puts Mimino above 600 Will (602 on screen), so her ultimate's Susceptibility is maxed while charge is kept; other combinations tend to fall short on charge or pile on more Will than needed. |
+| Tip | Essence targets for Star of Tomorrow: Assault +3, Strength 3+, charge 5+. |
+| Tip | Artificing targets: Eternal Xiranite Light Armor at Will +3 and ultimate charge +3; Eternal Xiranite HVY Gauntlets at Will +3, Strength 1+ and ultimate charge +3. |
+| Tip | Artificing targets: Eternal Xiranite Bracing Slab at Will +3 and secondary attribute +3; Pulser Labs Armor Slab at Will +3, Strength 1+ and ultimate charge +3. |
+
+| Item | Gain ([春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/)) | Conditions |
+| --- | --- | --- |
+| Star of Tomorrow | a team-wide Physical and Arts DMG bonus of up to 18.2% | with full stats; for 20 s after the wearer applies Vulnerability or Arts Infliction to an enemy |
+
+|  | 春风满马 |
+| --- | --- |
+| Tip | For the weapon, Star of Tomorrow is all she needs: besides Strength, Ultimate Gain Efficiency and Secondary Attribute, applying Vulnerability gives the whole team a Physical and Arts DMG bonus for 20 s. |
+| Tip | For gear, the Eternal Xiranite 3-piece set comes first. |
+| Reason | Her stat priorities are Will (capping at 600, it strengthens her Physical Susceptibility) and Ultimate Gain Efficiency (uptime of that Susceptibility and how often she adds Vulnerability), not her main attribute Strength; Eternal Xiranite offers both. |
+| Reason | The Eternal Xiranite set's effect (other teammates' damage +16% for 15 s) starts when the wearer applies Amp, Protection, Susceptibility or Weakness; Mimino's DEF-Zones and ultimate keep meeting that condition, so it hardly lapses. |
+| Tip | Pieces: Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets and Eternal Xiranite Bracing Slab with Pulser Labs Armor Slab; fully artificed, they can reach over 600 Will and over 211% Ultimate Gain Efficiency while keeping some damage of her own. |
+| Tip | The default piece is Eternal Xiranite Bracing Slab; when Ultimate Gain Efficiency falls short, replace it with Eternal Xiranite Heavy Slab. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1QVmmzRED9/) |
+| --- | --- |
+| Tip | Weapon: Star of Tomorrow first; its second stat gives charge, and the creator's guess is that its other stat raises her buffs. |
+| Tip | Alternative: OBJ Velocitous; its stats do not fully match her, but it still gives charge, so it suits players who have already built it and would rather not raise a new weapon. |
+| Reason | The creator builds her gear around Will, since in the creator's words her Will raises the buff her ultimate gives. |
+
+## Teams and rotations
+
+### Physical team with no limited operator
+
+|  | [YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/) |
+| --- | --- |
+| Members | [Mimino](/operators/mimino/) + [Chen Qianyu](/operators/chen-qianyu/) + [Endministrator](/operators/endministrator/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | a Physical team with no limited operator, which the creator finds well suited to new players with few operators |
+| Rotation | round 1, charge: 4-stack Breach: Mimino: Battle skill (marks the enemy); Endministrator: Battle skill (Vulnerability stack 1); Chen Qianyu: Combo skill (the three combo skills go out together; Vulnerability stack 2); Mimino: Combo skill (Vulnerability stack 3, also shattering the Originium Crystal from Endministrator's combo skill); Endministrator: Combo skill; Chen Qianyu: Battle skill (Vulnerability stack 4); Final Strike (hold Pogranichnik's battle skill and use Final Strikes until SP is back to about 150); Pogranichnik: Battle skill (turns the 4 Vulnerability stacks into a 4-stack Breach); Pogranichnik: Combo skill; Endministrator: Combo skill (brought out by Pogranichnik's combo skill) |
+| Rotation | round 2, charge: 3-stack Crush: Mimino: Battle skill (start right after round 1, no waiting); Endministrator: Battle skill (Vulnerability stack 1; it consumes the Originium Crystal left from the last round and returns 50 SP); Chen Qianyu: Combo skill (Vulnerability stack 2); Mimino: Combo skill (Vulnerability stack 3); Endministrator: Battle skill (only once Pogranichnik's combo skill is off cooldown: Crush, consuming the 3 Vulnerability stacks); Pogranichnik: Combo skill; Endministrator: Combo skill |
+| Rotation | round 3, burst: 4-stack Crush: Pogranichnik: Ultimate (start right away, no waiting); Mimino: Battle skill (marks the enemy); Endministrator: Battle skill (Vulnerability stack 1, consuming the Originium Crystal to return 50 SP); Chen Qianyu: Combo skill (make sure Mimino's combo skill is off cooldown before casting this; Vulnerability stack 2); Mimino: Combo skill (Vulnerability stack 3); Mimino: Ultimate (Vulnerability stack 4, also applying Physical Susceptibility); Endministrator: Battle skill (Crush, consuming the 4 Vulnerability stacks); Pogranichnik: Combo skill; Endministrator: Combo skill (puts an Originium Crystal on the enemy); Chen Qianyu: Ultimate; Endministrator: Ultimate (only after all of Chen Qianyu's ultimate damage has landed; it consumes the Originium Crystal for the last burst) |
+| Reason | The creator built this rotation so that a Physical team with Endministrator gets its damage without demanding inputs, in an order that is easy to memorise. |
+| Reason | "434" counts the stacks of the three rounds, two charge rounds and one burst: a 4-stack Breach, a 3-stack Crush, then a 4-stack Crush. |
+| Reason | The burst round lines up with the Stagger points of most bosses. |
+| Tip | The detail that needs the most attention in this rotation is the cooldown of Pogranichnik's and Mimino's combo skills. |
+| Reason | Round 1 waits for SP before Pogranichnik's battle skill because Breach lasts only 30 seconds; Breaching later leaves time for the 3-stack and 4-stack Crushes after it. |
+| Tip | Against the boss in the demonstration, round 2 can perhaps fit one more Chen Qianyu battle skill for a fourth Vulnerability stack; against other enemies the creator still recommends the 3-stack Crush, which leaves more SP and more margin. |
+| Tip | Round 2 cannot go on until Pogranichnik's combo skill is off cooldown; the grey bar on the operator portraits at the lower left shows combo cooldowns. |
+| Tip | In the burst round Chen Qianyu's combo skill is what sets off Mimino's, so check that Mimino's is off cooldown first. |
+| Tip | Mind the order of the last two ultimates in the burst round: Chen Qianyu's first, and Endministrator's only after all of its damage has landed. |
+| Reason | With more crits in this round or somewhat better gear, the boss shown falls in about a minute. |
+| Tip | If the boss still has HP after one 434, there are two ways on: chain Crushes to finish, about 1:30 in all, or go back to round 1 and loop the 434 again, about 1:40; pick by the boss's remaining HP. |
+| Reason | A rotation of a 4-stack Breach followed by a 4-stack Crush also works, but the creator weighed that against other bosses a burst in the second round misses the Stagger, which only comes in the third wave. |
+| Tip | Asked whether Endministrator could be swapped for Mi Fu, the creator answered yes. |
+
+| Operator | Weapon (YZ-月咒, 萌新-blbl, InorI_望) | Gear set | Note |
+| --- | --- | --- | --- |
+| Mimino | Star of Tomorrow | Eternal Xiranite or Pulser Labs | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Pulser Labs Armor Slab; artifice Will first, aiming at 600 (this build reaches 604) |
+| Chen Qianyu | Lupine Scarlet or Glorious Memory or Rapid Ascent or Sundering Steel | Type 50 Yinglung or Swordmancer | first set: three Type 50 Yinglung pieces plus Redeemer Gloves; second set: three Swordmancer pieces plus Redeemer Gloves. Weapons: Lupine Scarlet if you control her, Glorious Memory for ultimate bursts, Rapid Ascent for bursts on Stagger, Sundering Steel as a good-value 5-star; artifice everything; this rotation needs no extra charge |
+| Endministrator | Grand Vision or Eminent Repute or Farsight | Grizzled Edge or Æthertech or Bonekrusha | three Grizzled Edge pieces plus Æthertech Stabilizer or Bonekrusha Mask (damage against Stagger); artifice everything; this rotation needs no extra charge |
+| Pogranichnik | Thermite Cutter or Never Rest or Eminent Repute | Frontiers or Eternal Xiranite | Frontiers LITE Armor, Frontiers LITE Gloves, Frontiers Compressed Slab and Eternal Xiranite Bracing Slab T1; artifice charge efficiency, then Arts Intensity; at potential 4 Pogranichnik can carry one more Frontiers Compressed Slab for Arts Intensity. Charge needed for this rotation against a single target: 161.44% at potential 0, 137.22% at potential 4 |
+
+|  | [猫冬MT](https://www.bilibili.com/video/BV1XGUhzLE3V/) |
+| --- | --- |
+| Reason | For most Physical teams Mimino is a very strong addition: fully built she puts 24.2% Physical Susceptibility on enemies, adds a Vulnerability stack for a net 50 SP each time, and gives teammates in her zone Physical Amp and Protection. |
+| Reason | The creator places Mimino in teams that deal mostly Physical damage, since her buffs centre on Physical Amp and Physical Susceptibility; a mixed Physical and Arts team can take her, but in the creator's view it is an awkward fit. |
+| Tip | Si's battle skill Immobilizes, so hitting an enemy carrying Mimino's device triggers Concentrating Fusillade, which detonates it, opens the zone and adds Vulnerability. |
+| Tip | If a mixed Physical and Arts team sets off Arts reactions, bring Gilberta for Arts Susceptibility; Argent Flow alone, for example, supplies the conduction it needs, so Gilberta's combo skill lands its forced Lift and helps add a Vulnerability stack. |
+| Reason | Mimino's job is giving a Physical team Amp and Susceptibility; taken together with Chen Qianyu she slots into nearly any Physical team, needs modest investment that suits free players, and gets a working Physical team together fast. |
+| Tip | To make Mimino's combo skill trigger reliably, a Physical team needs one sub-DPS who causes Lift, Knock Down, Immobilization or Solidification; her own battle skill refunds 50 SP, and her ultimate applies Vulnerability and a forced Lift. |
+| Tip | In a mixed Physical and Arts team (such as Argent Flow or Rossi with Mimino) she still gives the Physical half a decent boost, enough to make do when you really lack operators; to get all she offers, though, build around Physical damage. |
+
+### Physical team (Crush main + stacking sub-DPS + Mimino)
+
+|  | 猫冬MT |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) or [Da Pan](/operators/da-pan/) or [Argent Flow](/operators/argent-flow/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Pogranichnik](/operators/pogranichnik/) or [Argent Flow](/operators/argent-flow/) or [Akekuri](/operators/akekuri/) or [Ember](/operators/ember/) |
+| Note | slot one is the Crush main damage dealer; Chen Qianyu triggers the combo skill with Lift and stacks; Mimino gives Physical Amp and Susceptibility and stacks Vulnerability; slot four is utility: Pogranichnik (SP cycle), Argent Flow (Electric conduction), Akekuri (budget SP restorer) or Ember (survival under pressure) |
+| Reason | Here Mimino takes a sub-DPS slot but does a supporter's work: stacking Vulnerability for the team and bringing Physical Amp and Physical Susceptibility. |
+| Reason | Pogranichnik is the most common fourth slot: a standard-banner 6-star that many players own, he performs very well in combat, and his SP recovery makes the whole team's skills cycle faster and more smoothly. |
+| Tip | Newer players without Pogranichnik can bring another SP-restoring Vanguard instead, such as Akekuri. |
+
+| Operator | Weapon (猫冬MT) | Gear set | Note |
+| --- | --- | --- | --- |
+| Mimino | Star of Tomorrow | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Pulser Labs Armor Slab |
+
+### Argent Flow Physical team
+
+|  | 猫冬MT |
+| --- | --- |
+| Members | [Argent Flow](/operators/argent-flow/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Pogranichnik](/operators/pogranichnik/) or [Mi Fu](/operators/mi-fu/) or [Endministrator](/operators/endministrator/) or [Da Pan](/operators/da-pan/) |
+| Note | slot four adds another operator who consumes Vulnerability: Pogranichnik for Breach with his battle skill, or a second Crush user, Mi Fu, Endministrator or Da Pan |
+| Reason | From the creator's own play with Argent Flow in a standard damage build: in the trio, maxed Vulnerability stacks sit idle too long while Argent Flow's ultimate is still charging, so the creator advises adding someone who can spend them. |
+| Tip | With Pogranichnik in slot four, one workable way: let his Breach use up the Vulnerability stacks, build a fresh set, and leave that one for Argent Flow's ultimate to Crush once it is charged. |
+
+### Physical team (survival in slot four)
+
+|  | 猫冬MT |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) or [Da Pan](/operators/da-pan/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Ardelia](/operators/ardelia/) or [Catcher](/operators/catcher/) or [Ember](/operators/ember/) |
+| Note | the main team goes for maximum damage; early in the game or when you keep dying, keep Chen Qianyu and Mimino and give slot four to someone who heals or shields, such as Ardelia, Ember or the 4-star Catcher |
+
+|  | [春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/) |
+| --- | --- |
+| Reason | Physical Amp, a separate multiplier, was the one thing physical teams lacked, and Mimino supplies it; she also gives Physical Susceptibility, Protection and steady Vulnerability. |
+| Reason | Endministrator's and Mi Fu's Crush and Chen Qianyu's ultimate all make full use of Mimino's support. |
+| Reason | Chen Qianyu is well suited to triggering Mimino's combo skill: both her battle skill and combo skill apply Lift, and at max potential her combo skill cooldown is only 12 s. |
+| Tip | Besides Chen Qianyu, the Lift of Argent Flow's normal battle skill and other operators' Knock Down also trigger Mimino's combo skill; but what Argent Flow's enhanced battle skill adds is Vulnerability, not Lift. |
+| Tip | Pick by the fight: in everyday stages full of minor enemies, Pogranichnik's SP and enemy-grouping ultimate are handier; against bosses that attack relentlessly, Mimino's Protection and Stamina recovery keep the team alive better. |
+| Tip | Players with Mi Fu can swap Endministrator for Mi Fu: another Crush damage dealer for physical teams, with good grouping of enemies, and the Force Lift of Pile of No Mercy also triggers Mimino's combo skill. |
+
+### New-player team
+
+|  | 春风满马 |
+| --- | --- |
+| Members | [Mimino](/operators/mimino/) + [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | Mimino supports and adds Vulnerability; Endministrator, or Mi Fu, deals the damage; Chen Qianyu adds Vulnerability; Pogranichnik restores SP |
+| Reason | Breach, Physical Amp and Physical Susceptibility each sit in their own multiplier and do not dilute one another; Mimino also gives the team another source of Vulnerability and a little survivability. |
+
+| Operator | Weapon (春风满马) | Gear set | Note |
+| --- | --- | --- | --- |
+| Mimino | Star of Tomorrow | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Pulser Labs Armor Slab; skills: battle skill = ultimate > combo skill > basic attack |
+
+### Advanced physical team
+
+|  | 春风满马 |
+| --- | --- |
+| Members | [Mimino](/operators/mimino/) + [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) + [Argent Flow](/operators/argent-flow/) |
+| Note | Mimino supports and adds Vulnerability; Endministrator, or Mi Fu, deals the damage; Chen Qianyu adds Vulnerability; Argent Flow supports |
+| Reason | Players with Argent Flow can swap Pogranichnik for Mimino: both of the support multipliers she gives multiply independently with Argent Flow's Electrification. |
+| Reason | There is no Vanguard to restore SP, but Mimino's two Vulnerability stacks take only 50 SP, 150 less than with ordinary battle skills, which leaves more room on SP. |
+
+| Operator | Weapon (春风满马) | Gear set | Note |
+| --- | --- | --- | --- |
+| Mimino | Star of Tomorrow | Eternal Xiranite | the same as in the new-player team |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1QVmmzRED9/) |
+| --- | --- |
+| Reason | The creator sees Mimino as a supporter for Physical teams. |
+| Reason | The creator rates Mimino as very strong all round: for 50 SP a bomb detonated by her combo skill adds a Vulnerability stack, her ultimate applies Vulnerability too, and she brings Amp, Susceptibility, Protection and faster stamina recovery. |
+
+### Physical Crush team
+
+|  | 梦轩dada |
+| --- | --- |
+| Members | [Mi Fu](/operators/mi-fu/) or [Endministrator](/operators/endministrator/) or [Da Pan](/operators/da-pan/) + [Mimino](/operators/mimino/) + [Argent Flow](/operators/argent-flow/) or [Lifeng](/operators/lifeng/) or [Pogranichnik](/operators/pogranichnik/) or [Da Pan](/operators/da-pan/) + [Chen Qianyu](/operators/chen-qianyu/) |
+| Note | Mimino goes into a Physical team as its supporter; Mi Fu may be swapped for Endministrator or Da Pan, Argent Flow for Lifeng, Pogranichnik or Da Pan |
+| Rotation | Mimino: Battle skill (plants a bomb first); Chen Qianyu: Battle skill (adds one Vulnerability stack, which triggers three combo skills); Chen Qianyu: Combo skill; Argent Flow: Combo skill; Mimino: Combo skill (detonates the bomb, adding two more stacks for 3 Vulnerability stacks on the enemy); Argent Flow: Battle skill (the enhanced battle skill, adding the fourth Vulnerability stack); Mi Fu: Combo skill; Mi Fu: Battle skill move 1; Mi Fu: Battle skill move 2 (lands the Crush). with other teammates the approach stays much the same |
+
+| Operator | Weapon (梦轩dada) | Gear set | Note |
+| --- | --- | --- | --- |
+| Endministrator | Grand Vision or Eminent Repute or Sundering Steel | Grizzled Edge or Swordmancer | when the rotation has Crush shatter the crystals, or with Lifeng or Mi Fu in the team: Grizzled Edge Armor T1, Æthertech Gloves and two Grizzled Edge Push Knife T1; for easy extra Stagger: Swordmancer Heavy Armor, Æthertech Gloves and two Swordmancer Flint, with lower damage but faster Stagger; Grand Vision first, then Eminent Repute, and Sundering Steel to make do without either |
+| Mi Fu | Amaranthine Tassel or Phantom Pain or Ancient Canal | Grizzled Edge | Grizzled Edge Armor, Grizzled Edge Gauntlets, Grizzled Edge Push Knife and Swordmancer NAV Beacon; Amaranthine Tassel first, then Phantom Pain, or Ancient Canal without either |
+| Da Pan | Exemplar or Sundered Prince or Phantom Pain or Ancient Canal | Grizzled Edge or Hot Work | with an operator who applies Physical Susceptibility, such as Lifeng, in the team: Grizzled Edge Armor, Grizzled Edge Gauntlets, Grizzled Edge Push Knife and Swordmancer NAV Beacon; without one: Rift Trekker Heavy Armor, Hot Work Gloves and two Hot Work Power Bank, whose sub-stats do not fit, which the creator considers minor; Exemplar first, then Sundered Prince, or Phantom Pain or Ancient Canal without either |
+| Mimino | Star of Tomorrow or OBJ Velocitous | Eternal Xiranite or Pulser Labs | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Pulser Labs Armor Slab, stacking Will along with some charge to keep her ultimate cycling; Star of Tomorrow first, then OBJ Velocitous |
+| Argent Flow | Lunar Calling or White Night Nova or Complexed Industry | Pulser Labs | Argent Flow can be geared in many ways, so the creator offers a general set: Pulser Labs Light Armor, Pulser Labs Light Gauntlets, Pulser Labs Armor Slab and Hot Work Power Cartridge, covering Arts Intensity, Electric DMG and Ultimate Gain Efficiency and suiting many teams; Lunar Calling first, then White Night Nova, and Complexed Industry also works |
+| Lifeng | Beacon of Duty or Chimeric Justice or Mountain Bearer or Valiant | Eternal Xiranite or Swordmancer | as support: Eternal Xiranite Light Armor, Eternal Xiranite Hands, Eternal Xiranite Bracing Slab T1 and Rift Trekker Silver Blade; Lifeng deals little of the damage here, so four pieces with Ultimate Gain Efficiency from gear on hand are enough; Beacon of Duty first, then Chimeric Justice; for Stagger with some damage: Swordmancer Heavy Armor T1, Qingbo Gauntlets and two Swordmancer Dagger, with Mountain Bearer first, then Valiant, or Beacon of Duty or Chimeric Justice to make do |
+| Pogranichnik | Never Rest or Thermite Cutter or Eminent Repute or Fortmaker | Frontiers | Frontiers LITE Armor, Frontiers LITE Gloves, Frontiers Compressed Slab and Eternal Xiranite Bracing Slab T1, securing charge while also giving Arts Intensity; Never Rest or Thermite Cutter first, then Eminent Repute or Fortmaker |
+| Chen Qianyu | Rapid Ascent or Glorious Memory or Sundering Steel | Swordmancer or Qingbo | for sustained damage and more Vulnerability: Swordmancer Heavy Armor T1, Qingbo Gauntlets and two Qingbo Positioning Kit T1; for Stagger: Swordmancer Heavy Armor T1, Qingbo Gauntlets and two Swordmancer Dagger; Rapid Ascent or Glorious Memory first, then Sundering Steel |
+
+## Playing tips
+
+|  | [猫冬MT](https://www.bilibili.com/video/BV1XGUhzLE3V/) |
+| --- | --- |
+| Tip | When you control Mimino, Stagger the enemy and then switch to a main damage dealer with a higher Finisher multiplier to land the Finisher. |
+| Tip | Detonate the device from Counter-Assault Tactic with Concentrating Fusillade instead of the manual second cast: it costs no extra 50 SP, and the zone is larger, lasts longer and gives stronger Physical Amp and Protection, while still adding the Vulnerability stack. |
+| Tip | To fire Concentrating Fusillade right away, cast Direct LoS Firing on the enemy carrying the device: its forced Lift works without Vulnerability stacks, whereas ordinary Physical Lift or Knock Down only counts once the enemy already has one. |
+| Tip | In combat you mostly open the enhanced zone from the Concentrating Fusillade detonation; the manually detonated zone is worth knowing but rarely used. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/) |
+| --- | --- |
+| Tip | When a boss keeps moving, switch to the ranged Mimino for basic attacks; once it is Staggered, go back to the main DPS for the Finisher. |
+| Tip | Leave the Defender's detonation to Concentrating Fusillade as a rule: it costs 50 SP less than the second battle skill move and makes the stronger Armed DEF-Zone. |
+| Tip | An opening shown in the guide: Mimino's first battle skill move, then Chen Qianyu's battle skill for Vulnerability and her combo skill's Lift, which brings out Mimino's combo skill; 150 SP buys 3 Vulnerability stacks and Physical Amp, and with one more stack Endministrator can land a four-stack Crush. |
+| Tip | On an enemy with no Vulnerability, a Lift generally turns into 1 Vulnerability stack without sending it airborne, so Mimino's combo skill does not become available. |
+| Tip | To apply Vulnerability yourself at the start, or when the combo skill is cooling down and one stack is missing, use the second battle skill move; both moves cost 100 SP in total, on par with an ordinary battle skill. |
+| Tip | Physical Amp and Physical Susceptibility are different multipliers, so before the team's burst open both Mimino's DEF-Zone and Direct LoS Firing, letting the main DPS have both buffs. |
+| Tip | She can trigger her own combo skill: with the Defender attached, the Force Lift of Direct LoS Firing brings it out; 50 SP then yields 2 Vulnerability stacks, Physical Amp and Physical Susceptibility, worth keeping for just before a burst. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1QVmmzRED9/) |
+| --- | --- |
+| Tip | Detonate her bomb with her combo skill whenever you can rather than with the second cast of her battle skill: the creator says the zone it leaves is larger, lasts longer and is stronger. |
