@@ -63517,6 +63517,1727 @@
     "ja": "{op:骏卫}の必殺技と戦技は特化1で十分で、SP回復量が最大になる。連携技を特化3にするとクールタイムが1秒縮み（18秒→17秒）、操作感が良くなる。",
     "ko": "{op:骏卫}의 궁극기와 배틀 스킬은 마스터리 1이면 충분하며, 스킬 게이지 회복량이 최대가 된다. 연계 스킬을 마스터리 3까지 올리면 쿨타임이 1초 줄어(18초→17초) 손맛이 좋아진다."
    }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "tip",
+   "at": 46,
+   "topic": "build",
+   "text": {
+    "zh-tw": "盡量把{op:洛茜}的暴擊率堆到 100%，作者的理由是她的終結技另帶暴擊傷害加成。",
+    "en": "Push {op:洛茜}'s crit rate as close to 100% as possible; the creator's reason is that her ultimate carries an extra Critical DMG boost.",
+    "ja": "{op:洛茜}の会心率はできるだけ100%に近づける。投稿者の理由は、必殺技に追加の会心ダメージ上昇が付くこと。",
+    "ko": "{op:洛茜}의 치명타 확률은 가능한 한 100%까지 올린다. 제작자의 이유는 궁극기에 치명타 피해 추가 상승이 붙기 때문이다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "tip",
+   "at": 80,
+   "topic": "play",
+   "text": {
+    "zh-tw": "實戰中以{op:洛茜}的連攜技為中心來打，作者說兩段連攜都能給終結技充能，還附帶雙暴增益。",
+    "en": "In combat, build the fight around {op:洛茜}'s combo skill; the creator notes both sequences charge her ultimate and add a crit rate and Critical DMG buff.",
+    "ja": "実戦では{op:洛茜}の連携技を軸に戦う。投稿者いわく2段とも必殺技をチャージし、会心率と会心ダメージの強化も付く。",
+    "ko": "실전에서는 {op:洛茜}의 연계 스킬을 중심으로 싸운다. 제작자 말로는 두 단 모두 궁극기를 충전하고 치명타 확률·치명타 피해 버프도 준다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "tip",
+   "at": 88,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "法術附著可以交給任何輔助，例如{op:祀}、{op:佩丽卡}，甚至{op:明河}、{op:狼卫}；作者認為選隊友的關鍵是怎樣少花技力給敵人上破防。",
+    "en": "Any support can supply the Arts Infliction, such as {op:祀} or {op:佩丽卡}, or even {op:明河} or {op:狼卫}; for the creator the real question in picking teammates is how to apply Vulnerability while spending little SP.",
+    "ja": "アーツ付着はどのサポートに任せてもよく、{op:祀}や{op:佩丽卡}、さらには{op:明河}や{op:狼卫}でもよい。投稿者は、仲間選びの要点は少ないSPでクラッシュを付けることだとする。",
+    "ko": "아츠 부착은 어느 서포터에게 맡겨도 되며 {op:祀}, {op:佩丽卡}, 나아가 {op:明河}, {op:狼卫}도 된다. 제작자는 팀원 선택의 핵심이 적은 스킬 게이지로 방어 불능을 거는 것이라고 본다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "reason",
+   "at": 98,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者把{op:洁尔佩塔}當成關鍵隊友：敵人一進入法術異常，她的連攜技就不花技力上 1 層破防，而主控干員重擊就能觸發{op:佩丽卡}的導電來做到這點。",
+    "en": "The creator calls {op:洁尔佩塔} the key teammate: once the enemy has an Arts anomaly her combo skill adds a Vulnerability stack at no SP cost, and the controlled operator's heavy attack triggers {op:佩丽卡}'s Electrification to set that up.",
+    "ja": "投稿者は{op:洁尔佩塔}を鍵となる仲間とする。敵がアーツ異常になれば彼女の連携技がSPを使わずクラッシュを1段階付け、操作キャラの重撃で{op:佩丽卡}の導電を起こせばその条件が整う。",
+    "ko": "제작자는 {op:洁尔佩塔}를 핵심 팀원으로 본다. 적이 아츠 이상 상태가 되면 그녀의 연계 스킬이 스킬 게이지 없이 방어 불능 1스택을 걸고, 조작 캐릭터의 강공격으로 {op:佩丽卡}의 전도를 일으키면 그 조건이 갖춰진다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "reason",
+   "at": 128,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "沒有{op:洁尔佩塔}時，作者改用{op:管理员}上破防：戰技的猛擊加 1 層破防並消耗源石結晶，消耗結晶時返還 50 技力；猛擊也能吃掉{op:洛茜}連攜留下的大量破防。",
+    "en": "Without {op:洁尔佩塔}, the creator turns to {op:管理员} for Vulnerability: the battle skill's Crush adds a stack and consumes Originium Crystals, which returns 50 SP, and Crush also spends the many stacks {op:洛茜}'s combo leaves.",
+    "ja": "{op:洁尔佩塔}がいなければ、投稿者は{op:管理员}でクラッシュを付ける。戦技の猛撃でクラッシュが1段階付き、源石結晶を消費するとSPが50戻る。猛撃は{op:洛茜}の連携が残す多くのクラッシュも消費できる。",
+    "ko": "{op:洁尔佩塔}가 없으면 제작자는 {op:管理员}로 방어 불능을 건다. 배틀 스킬 강타로 1스택을 걸고 오리지늄 결정을 소모하면 스킬 게이지 50이 돌아오며, 강타는 {op:洛茜}의 연계가 남긴 많은 스택도 소모한다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "reason",
+   "at": 206,
+   "topic": "play",
+   "text": {
+    "zh-tw": "作者說{op:洛茜}的終結技在敵人處於{talent:洛茜:1}的流血狀態、同時又在燃燒時傷害最高。",
+    "en": "The creator says {op:洛茜}'s ultimate hits hardest when the enemy has the bleed from {talent:洛茜:1} and is also Burning.",
+    "ja": "投稿者いわく、{op:洛茜}の必殺技は敵が{talent:洛茜:1}の出血状態で、かつ燃焼しているときに最も高いダメージになる。",
+    "ko": "제작자 말로는 {op:洛茜}의 궁극기는 적이 {talent:洛茜:1}의 출혈 상태이면서 연소 중일 때 피해가 가장 높다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "tip",
+   "at": 214,
+   "topic": "play",
+   "text": {
+    "zh-tw": "充能階段用戰技和連攜讓敵人保持流血、循環破防層數替終結技充能；充好後先放戰技補流血，再放連攜拿雙暴提升，盡量吃滿輔助增益後開終結技。",
+    "en": "While charging, use the battle skill and combo skill to keep the enemy bleeding and cycle Vulnerability stacks to fill the ultimate; once full, refresh the bleed with the battle skill, cast the combo skill for its crit buff, gather every support buff, then ultimate.",
+    "ja": "チャージ中は戦技と連携技で敵の出血を保ち、クラッシュを回して必殺技をためる。たまったら戦技で出血を補い、連携技で会心強化を得て、サポートの強化をすべて受けてから必殺技を撃つ。",
+    "ko": "충전 단계에서는 배틀 스킬과 연계 스킬로 적의 출혈을 유지하고 방어 불능 스택을 돌려 궁극기를 채운다. 다 차면 배틀 스킬로 출혈을 갱신하고, 연계 스킬로 치명타 버프를 받고, 서포터 버프를 모두 받은 뒤 궁극기를 쓴다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "tip",
+   "at": 234,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:洛茜}的技能全部點滿。",
+    "en": "Max all of {op:洛茜}'s skills.",
+    "ja": "{op:洛茜}のスキルはすべて最大まで上げる。",
+    "ko": "{op:洛茜}의 스킬은 전부 최대로 올린다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "tip",
+   "at": 236,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:洛茜}一定要用專武{weapon:狼之绯}，作者的理由是暴擊後疊加的增傷最多可到 16 層，所以她必須當主控干員。",
+    "en": "{op:洛茜} must use her signature weapon {weapon:狼之绯}; the creator's reason is that its damage buff stacks up to 16 times from her crits, so she has to be the controlled operator.",
+    "ja": "{op:洛茜}には専用武器{weapon:狼之绯}が必須。投稿者の理由は、会心で重なるダメージ強化が最大16層になるため、彼女を操作キャラにする必要があること。",
+    "ko": "{op:洛茜}는 전용 무기 {weapon:狼之绯}가 필수다. 제작자의 이유는 치명타로 쌓이는 피해 증가가 최대 16중첩이라 그녀를 조작 캐릭터로 써야 한다는 것이다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "tip",
+   "at": 246,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "高潛能的{op:洛茜}因潛能補了暴擊率，可以帶主能力詞條的裝備把攻擊力堆高；低潛能則帶優先保證暴擊率的裝備。",
+    "en": "At high potential, where her potentials add crit rate, {op:洛茜} can wear main-stat gear and stack Attack; at low potential, take gear that secures crit rate first.",
+    "ja": "潜在が高い{op:洛茜}は潜在で会心率が補われるので、主能力の装備で攻撃力を高められる。潜在が低いなら会心率を優先して確保する装備にする。",
+    "ko": "잠재 능력이 높은 {op:洛茜}는 잠재로 치명타 확률이 보충되므로 주 능력치 장비로 공격력을 높일 수 있다. 잠재가 낮으면 치명타 확률을 우선 확보하는 장비를 쓴다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "tip",
+   "at": 256,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:狼之绯}也可以給物理隊裡當主控的{op:陈千语}用，作者說是不錯的提升。",
+    "en": "{weapon:狼之绯} also suits {op:陈千语} as the controlled operator of a physical team, a solid upgrade in the creator's words.",
+    "ja": "{weapon:狼之绯}は物理チームで操作キャラにする{op:陈千语}にも使え、投稿者いわく悪くない強化になる。",
+    "ko": "{weapon:狼之绯}는 물리 파티에서 조작 캐릭터로 쓰는 {op:陈千语}에게도 맞으며, 제작자 말로는 괜찮은 상승이다."
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "team",
+   "at": 268,
+   "key": "大毛猴猴三限定队",
+   "label": {
+    "zh-tw": "三限定隊",
+    "en": "Three-limited team",
+    "ja": "限定3人チーム",
+    "ko": "한정 3인 파티"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "作者說循環舒適、技力消耗適中，打兩輪大約一分半",
+    "en": "a comfortable loop with moderate SP use in the creator's words; two rounds take about a minute and a half",
+    "ja": "投稿者いわくループが快適でSP消費は中程度。2巡でおよそ1分半",
+    "ko": "제작자 말로는 순환이 편하고 스킬 게이지 소모가 적당하다. 두 바퀴에 약 1분 30초"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "rotation",
+   "team": "大毛猴猴三限定队",
+   "at": 274,
+   "steps": [
+    {
+     "who": "祀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "定住敵人",
+      "en": "pins the enemy in place",
+      "ja": "敵を拘束する",
+      "ko": "적을 묶어 둔다"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "重击",
+     "note": {
+      "zh-tw": "主控持續重擊，觸發{op:佩丽卡}的連攜技",
+      "en": "keep heavy attacking as the controlled operator to trigger {op:佩丽卡}'s combo skill",
+      "ja": "操作キャラで重撃を続け、{op:佩丽卡}の連携技を発動させる",
+      "ko": "조작 캐릭터로 강공격을 계속해 {op:佩丽卡}의 연계 스킬을 발동"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "连携技"
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技"
+    },
+    {
+     "who": "祀",
+     "do": "连携技"
+    },
+    {
+     "who": "洛茜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "掛上流血",
+      "en": "applies the bleed",
+      "ja": "出血を付ける",
+      "ko": "출혈을 건다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "第二輪重複同樣的操作",
+    "en": "repeat the same steps for the second round",
+    "ja": "2巡目も同じ操作を繰り返す",
+    "ko": "두 번째 바퀴도 같은 조작을 반복한다"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "rotation",
+   "team": "大毛猴猴三限定队",
+   "at": 292,
+   "variant": {
+    "zh-tw": "第一次爆發",
+    "en": "First burst",
+    "ja": "1回目のバースト",
+    "ko": "첫 번째 폭딜"
+   },
+   "steps": [
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技"
+    },
+    {
+     "who": "洛茜",
+     "do": "终结技"
+    }
+   ],
+   "note": {
+    "zh-tw": "作者實測，{op:佩丽卡}和{op:祀}在兼顧傷害與技力的配裝下帶充能配件，第一輪還充不好終結技，所以只放這兩個",
+    "en": "in the creator's test, {op:佩丽卡} and {op:祀} with charge kits on builds that keep both damage and SP cannot fill their ultimates in the first round, so only these two go",
+    "ja": "投稿者の検証では、ダメージとSPを両立する装備でチャージ用アクセサリーを付けた{op:佩丽卡}と{op:祀}は1巡目に必殺技がたまらないので、この2人だけ撃つ",
+    "ko": "제작자 검증으로는 피해와 스킬 게이지를 함께 챙기는 세팅에 충전 부품을 단 {op:佩丽卡}와 {op:祀}는 첫 바퀴에 궁극기가 차지 않아 이 둘만 쓴다"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "rotation",
+   "team": "大毛猴猴三限定队",
+   "at": 306,
+   "variant": {
+    "zh-tw": "第二次爆發",
+    "en": "Second burst",
+    "ja": "2回目のバースト",
+    "ko": "두 번째 폭딜"
+   },
+   "steps": [
+    {
+     "who": null,
+     "do": "终结技",
+     "note": {
+      "zh-tw": "重複充能步驟後，四人的終結技全放",
+      "en": "after repeating the charging steps, all four ultimates",
+      "ja": "チャージ手順を繰り返した後、4人全員の必殺技",
+      "ko": "충전 단계를 반복한 뒤 네 명 모두의 궁극기"
+     }
+    }
+   ]
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "build",
+   "at": 322,
+   "team": "大毛猴猴三限定队",
+   "operator": "祀",
+   "gear": [
+    "50式应龙"
+   ],
+   "note": {
+    "zh-tw": "主能力詞條，純輸出",
+    "en": "main-stat pieces, pure damage",
+    "ja": "主能力の装備で、純火力",
+    "ko": "주 능력치 장비, 순수 딜"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "build",
+   "at": 324,
+   "team": "大毛猴猴三限定队",
+   "operator": "佩丽卡",
+   "gear": [
+    "脉冲式"
+   ],
+   "note": {
+    "zh-tw": "堆源石技藝強度",
+    "en": "stacking Arts Intensity",
+    "ja": "源石技芸強度を積む",
+    "ko": "오리지늄 아츠 강도 위주"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "build",
+   "at": 326,
+   "team": "大毛猴猴三限定队",
+   "operator": "洁尔佩塔",
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "常規的充能配法",
+    "en": "the usual charge build",
+    "ja": "定番のチャージ型",
+    "ko": "일반적인 충전 세팅"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "team",
+   "at": 332,
+   "key": "大毛猴猴单限定队",
+   "label": {
+    "zh-tw": "單限定隊",
+    "en": "One-limited team",
+    "ja": "限定1人チーム",
+    "ko": "한정 1인 파티"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "佩丽卡"
+    ],
+    [
+     "狼卫"
+    ],
+    [
+     "管理员"
+    ]
+   ],
+   "note": {
+    "zh-tw": "作者說沒有那麼多限定也能玩，只有{op:洛茜}是限定",
+    "en": "playable without the other limited operators, in the creator's words; {op:洛茜} is the only limited one",
+    "ja": "投稿者いわく限定キャラが少なくても遊べる。限定は{op:洛茜}だけ",
+    "ko": "제작자 말로는 한정 캐릭터가 많지 않아도 할 만하다. 한정은 {op:洛茜}뿐"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "rotation",
+   "team": "大毛猴猴单限定队",
+   "at": 336,
+   "steps": [
+    {
+     "who": "狼卫",
+     "do": "战技",
+     "note": {
+      "zh-tw": "觸發{op:狼卫}的連攜技",
+      "en": "triggers {op:狼卫}'s combo skill",
+      "ja": "{op:狼卫}の連携技を発動させる",
+      "ko": "{op:狼卫}의 연계 스킬 발동"
+     }
+    },
+    {
+     "who": "狼卫",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "同時{op:洛茜}主控不停重擊",
+      "en": "meanwhile {op:洛茜}, as the controlled operator, keeps heavy attacking",
+      "ja": "その間{op:洛茜}は操作キャラとして重撃を続ける",
+      "ko": "그동안 {op:洛茜}는 조작 캐릭터로 강공격을 계속한다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "上第一層破防，回 50 技力",
+      "en": "first Vulnerability stack, returns 50 SP",
+      "ja": "クラッシュ1段階目、SPが50戻る",
+      "ko": "방어 불능 첫 스택, 스킬 게이지 50 회복"
+     }
+    },
+    {
+     "who": "佩丽卡",
+     "do": "连携技"
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "有{op:管理员}時破防層數重要，第二段一定要精準釋放",
+      "en": "with {op:管理员} in the team the stacks matter, so time the second sequence precisely",
+      "ja": "{op:管理员}がいるとクラッシュの段階数が重要なので、2段目は必ず精密に出す",
+      "ko": "{op:管理员}가 있으면 스택 수가 중요하므로 두 번째 단은 반드시 정확한 타이밍에"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "掛流血，破防來到 4 層",
+      "en": "applies the bleed and brings Vulnerability to 4 stacks",
+      "ja": "出血を付け、クラッシュが4段階になる",
+      "ko": "출혈을 걸고 방어 불능이 4스택이 된다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "有技力就猛擊",
+      "en": "Crush once SP allows",
+      "ja": "SPがあれば猛撃",
+      "ko": "스킬 게이지가 있으면 강타"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "第二輪相同；等有兩格技力再開始，且{op:佩丽卡}連攜前先放{op:狼卫}的戰技，否則它會吞掉{op:佩丽卡}的導電",
+    "en": "the second round is the same; start it with two SP bars, and cast {op:狼卫}'s battle skill before {op:佩丽卡}'s combo skill, or it eats {op:佩丽卡}'s Electrification",
+    "ja": "2巡目も同じ。SPが2本たまってから始め、{op:佩丽卡}の連携の前に{op:狼卫}の戦技を撃つ。後だと{op:佩丽卡}の導電を消してしまう",
+    "ko": "두 번째 바퀴도 같다. 스킬 게이지 2칸이 찬 뒤 시작하고, {op:佩丽卡}의 연계 전에 {op:狼卫}의 배틀 스킬을 써야 한다. 그렇지 않으면 {op:佩丽卡}의 전도를 지워 버린다"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "rotation",
+   "team": "大毛猴猴单限定队",
+   "at": 378,
+   "variant": {
+    "zh-tw": "爆發階段",
+    "en": "Burst phase",
+    "ja": "バースト段階",
+    "ko": "폭딜 단계"
+   },
+   "steps": [
+    {
+     "who": "洛茜",
+     "do": "战技",
+     "note": {
+      "zh-tw": "讓敵人保持流血",
+      "en": "keeps the enemy bleeding",
+      "ja": "敵の出血を保つ",
+      "ko": "적의 출혈을 유지"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "do": "终结技",
+     "note": {
+      "zh-tw": "{op:狼卫}、{op:佩丽卡}、{op:洛茜}三人的終結技",
+      "en": "the ultimates of {op:狼卫}, {op:佩丽卡} and {op:洛茜}",
+      "ja": "{op:狼卫}・{op:佩丽卡}・{op:洛茜}の3人の必殺技",
+      "ko": "{op:狼卫}, {op:佩丽卡}, {op:洛茜} 세 명의 궁극기"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "吃著攻擊力加成反覆猛擊消耗破防",
+      "en": "keep using Crush to spend Vulnerability while the Attack buff lasts",
+      "ja": "攻撃力強化を受けながら猛撃を繰り返してクラッシュを消費",
+      "ko": "공격력 버프를 받으며 강타를 반복해 방어 불능 소모"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:管理员}帶輸出裝，終結技對不上軸也沒關係；之後就是邊充能邊爆發的循環",
+    "en": "{op:管理员} wears damage gear, so it does not matter if the ultimate is off cycle; after this the loop charges and bursts at once",
+    "ja": "{op:管理员}は火力装備なので必殺技が噛み合わなくても構わない。以後はチャージしながらバーストするループ",
+    "ko": "{op:管理员}는 딜 장비라 궁극기 타이밍이 안 맞아도 상관없다. 이후로는 충전하면서 폭딜하는 순환"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "build",
+   "at": 410,
+   "team": "大毛猴猴单限定队",
+   "operator": "洛茜",
+   "weapons": [],
+   "gear": [
+    "M.I.警用"
+   ]
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "build",
+   "at": 414,
+   "team": "大毛猴猴单限定队",
+   "operator": "佩丽卡",
+   "gear": [
+    "脉冲式"
+   ],
+   "note": {
+    "zh-tw": "比上一隊多換一件充能用的{piece:清波护手}",
+    "en": "as in the other team, but with a charge-oriented {piece:清波护手} swapped in",
+    "ja": "前のチームと比べ、チャージ用の{piece:清波护手}を1つ入れ替える",
+    "ko": "앞 파티와 비교해 충전용 {piece:清波护手} 하나로 바꾼다"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "build",
+   "at": 416,
+   "team": "大毛猴猴单限定队",
+   "operator": "狼卫",
+   "gear": [
+    "清波"
+   ],
+   "note": {
+    "zh-tw": "全充能",
+    "en": "all-out charge build",
+    "ja": "チャージ全振り",
+    "ko": "충전 올인"
+   }
+  },
+  {
+   "source": "damaohouhou-rossi",
+   "kind": "build",
+   "at": 418,
+   "team": "大毛猴猴单限定队",
+   "operator": "管理员",
+   "note": {
+    "zh-tw": "常規的猛擊輸出配裝",
+    "en": "the usual Crush damage build",
+    "ja": "定番の猛撃火力型",
+    "ko": "일반적인 강타 딜 세팅"
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "reason",
+   "at": 12,
+   "topic": "teams",
+   "text": {
+    "en": "The creator finds that {op:米米诺} gives new players' Physical team built around {op:管理员} a big boost.",
+    "zh-tw": "作者認為{op:米米诺}能讓新手以{op:管理员}為核心的物理隊大幅提升。",
+    "ja": "作者は、{op:米米诺}が新規プレイヤーの{op:管理员}中心の物理チームを大きく底上げするとみている。",
+    "ko": "작성자는 {op:米米诺}가 신규 플레이어의 {op:管理员} 중심 물리 파티를 크게 끌어올린다고 본다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "reason",
+   "at": 26,
+   "topic": "teams",
+   "text": {
+    "en": "The creator sees {op:米米诺} as the Physical team's supporter whose battle skill triggers the {gear:长息} set effect.",
+    "zh-tw": "作者把{op:米米诺}看作物理隊的輔助位，她的戰技能觸發{gear:长息}的效果。",
+    "ja": "作者は{op:米米诺}を物理チームのサポーター枠とみており、その戦技で{gear:长息}の効果を発動できる。",
+    "ko": "작성자는 {op:米米诺}를 물리 파티의 서포터 자리로 보며, 그 배틀 스킬로 {gear:长息} 효과를 발동할 수 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "gain",
+   "at": 44,
+   "item": {
+    "potential": 5
+   },
+   "value": {
+    "en": "×1.1 on {skill:米米诺:ultimate}'s Physical Susceptibility, bringing it to nearly 25%",
+    "zh-tw": "{skill:米米诺:ultimate}的物理脆弱再乘 1.1 倍，達到將近 25%",
+    "ja": "{skill:米米诺:ultimate}の物理脆弱が1.1倍になり、25%近くに達する",
+    "ko": "{skill:米米诺:ultimate}의 물리 취약 효과가 1.1배가 되어 25% 가까이 된다"
+   },
+   "cond": {
+    "en": "with the ultimate at full mastery and Will high enough for its 12% cap",
+    "zh-tw": "終結技專精滿級，意志足以吃滿 12% 上限",
+    "ja": "必殺技の専門化が最大で、意志が12%の上限に届く場合",
+    "ko": "궁극기 전문화 최대, 의지가 12% 상한을 채울 만큼일 때"
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "build",
+   "at": 52,
+   "team": "超平民物理队",
+   "operator": "米米诺",
+   "weapons": [],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "en": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息重护板} and {piece:长息加固板}",
+    "zh-tw": "{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息重护板}、{piece:长息加固板}",
+    "ja": "{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息重护板}、{piece:长息加固板}",
+    "ko": "{piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息重护板}, {piece:长息加固板}"
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "reason",
+   "at": 60,
+   "topic": "gear",
+   "text": {
+    "en": "The creator picks these {gear:长息} pieces because they give good charge and push Will high enough to get the full bonus of her ultimate's mastery.",
+    "zh-tw": "作者選這幾件{gear:长息}，是因為充能不錯，又能把意志堆滿，吃到終結技專精的全部加成。",
+    "ja": "作者がこの{gear:长息}の組み合わせを選ぶのは、チャージが十分で、意志を上げきって必殺技の専門化ボーナスを満額受けられるから。",
+    "ko": "작성자가 이 {gear:长息} 구성을 고르는 이유는 충전이 넉넉하고 의지를 끝까지 올려 궁극기 전문화 보너스를 다 받을 수 있어서다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "tip",
+   "at": 68,
+   "topic": "play",
+   "text": {
+    "en": "{skill:米米诺:ultimate} needs 130 energy, so in combat trigger her combo skill and battle skill as often as you can.",
+    "zh-tw": "{skill:米米诺:ultimate}要 130 點能量，實戰中要盡量多觸發她的連攜技和戰技。",
+    "ja": "{skill:米米诺:ultimate}には130エネルギーが要るので、実戦では連携技と戦技をできるだけ多く発動させる。",
+    "ko": "{skill:米米诺:ultimate}는 에너지 130이 필요하므로, 실전에서는 연계 스킬과 배틀 스킬을 최대한 자주 발동시킨다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "tip",
+   "at": 96,
+   "topic": "play",
+   "text": {
+    "en": "Plan around her combo skill rather than detonating her bomb with the battle skill: the creator says the zone that leaves lasts only 3 s and is very weak.",
+    "zh-tw": "排軸要配合她的連攜技，不要靠戰技引爆炸彈：作者說那樣留下的領域只有 3 秒，數值也很低。",
+    "ja": "爆弾は戦技で起爆するより、連携技を軸に組み立てる。作者の説明では、戦技起爆で残る領域は3秒しか持たず、効果も非常に低い。",
+    "ko": "폭탄을 배틀 스킬로 터뜨리기보다 연계 스킬을 중심으로 짠다. 작성자는 배틀 스킬로 터뜨리면 남는 영역이 3초뿐이고 수치도 매우 낮다고 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "tip",
+   "at": 128,
+   "topic": "play",
+   "text": {
+    "en": "When another operator's battle skill adds Vulnerability and Lifts the enemy, check first that {op:米米诺}'s bomb is stuck on it and that her combo skill is off cooldown.",
+    "zh-tw": "其他幹員用戰技上破防、擊飛敵人時，先確認{op:米米诺}的炸彈黏在敵人身上，且她的連攜技已冷卻好。",
+    "ja": "ほかのオペレーターの戦技でクラッシュを付けて敵を浮かせるときは、{op:米米诺}の爆弾が敵に付いているか、連携技のクールタイムが明けているかを先に確かめる。",
+    "ko": "다른 오퍼레이터의 배틀 스킬로 방어 불능을 걸고 적을 띄울 때는, {op:米米诺}의 폭탄이 적에게 붙어 있는지와 연계 스킬 쿨타임이 끝났는지 먼저 확인한다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "tip",
+   "at": 142,
+   "topic": "teams",
+   "text": {
+    "en": "Besides Physical teams, the creator says {op:米米诺} also fits a Shatter team.",
+    "zh-tw": "除了物理隊，作者說{op:米米诺}也能放進碎冰隊。",
+    "ja": "作者は、{op:米米诺}を物理チームのほか粉砕チームにも入れられるとしている。",
+    "ko": "작성자는 {op:米米诺}가 물리 파티 말고 쇄빙 파티에도 들어갈 수 있다고 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "tip",
+   "at": 150,
+   "topic": "gear",
+   "text": {
+    "en": "{weapon:明日之星} also suits {op:狼卫} in a Heat team: the creator points to its Arts DMG bonus, Ultimate Gain Efficiency and Strength main stat.",
+    "zh-tw": "{weapon:明日之星}也適合火隊的{op:狼卫}：作者看重它的法術傷害加成、充能效率和力量主屬性。",
+    "ja": "{weapon:明日之星}は熱チームの{op:狼卫}にも合う。作者はアーツダメージUP、チャージ効率、主能力の筋力を理由に挙げる。",
+    "ko": "{weapon:明日之星}은 화염 파티의 {op:狼卫}에게도 맞는다. 작성자는 아츠 피해 보너스, 충전 효율, 힘 주능력치를 이유로 든다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "team",
+   "at": 166,
+   "key": "超平民物理队",
+   "label": {
+    "zh-tw": "超平民物理隊",
+    "en": "Budget Physical team",
+    "ja": "超無課金物理チーム",
+    "ko": "초저투자 물리 파티"
+   },
+   "members": [
+    [
+     "米米诺"
+    ],
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "骏卫"
+    ]
+   ],
+   "note": {
+    "en": "a very low-investment team",
+    "zh-tw": "投入很低的平民隊",
+    "ja": "育成投資の少ない編成",
+    "ko": "투자가 매우 적은 파티"
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "rotation",
+   "at": 170,
+   "team": "超平民物理队",
+   "variant": {
+    "en": "opening and first cycle",
+    "zh-tw": "開局與第一輪",
+    "ja": "開幕と1周目",
+    "ko": "시작과 첫 바퀴"
+   },
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "en": "to open",
+      "zh-tw": "開局",
+      "ja": "開幕",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "en": "as fast as possible",
+      "zh-tw": "越快越好",
+      "ja": "できるだけ早く",
+      "ko": "최대한 빨리"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "en": "every combo skill available, as fast as possible; the enemy is at 3 Vulnerability stacks",
+      "zh-tw": "能放的連攜技全部最快放出；敵人已有 3 層破防",
+      "ja": "使える連携技をすべて最速で。敵のクラッシュは3段階",
+      "ko": "쓸 수 있는 연계 스킬을 전부 최대한 빨리. 적은 방어 불능 3스택"
+     }
+    },
+    {
+     "who": null,
+     "do": "普攻",
+     "note": {
+      "en": "keep attacking with the controlled operator until SP is close to two bars",
+      "zh-tw": "主控幹員持續普攻，直到技力將近兩格",
+      "ja": "操作キャラで通常攻撃を続け、SPが2ゲージ近くになるまで",
+      "ko": "조작 캐릭터로 일반 공격을 계속해 스킬 게이지가 거의 두 칸이 될 때까지"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "en": "Vulnerability stack 4",
+      "zh-tw": "第 4 層破防",
+      "ja": "クラッシュ4段階目",
+      "ko": "방어 불능 4스택"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "en": "throw a bomb, then watch the combo cooldowns",
+      "zh-tw": "先丟一顆炸彈，留意大家的連攜技冷卻",
+      "ja": "爆弾を投げ、全員の連携技のクールタイムを見る",
+      "ko": "폭탄을 던지고 모두의 연계 스킬 쿨타임을 지켜본다"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "战技",
+     "note": {
+      "en": "Breach, as soon as everyone's combo skill is off cooldown",
+      "zh-tw": "所有人連攜技一冷卻好就開碎甲",
+      "ja": "全員の連携技のクールタイムが明けたらすぐ破砕",
+      "ko": "모두의 연계 스킬 쿨타임이 끝나면 바로 갑옷 파괴"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技",
+     "note": {
+      "en": "restores SP",
+      "zh-tw": "回技力",
+      "ja": "SP回復",
+      "ko": "스킬 게이지 회복"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "en": "right away, consuming what the combo left; restores SP and adds Vulnerability stack 1",
+      "zh-tw": "直接放，消耗連攜留下的效果；回技力並上第 1 層破防",
+      "ja": "すぐに撃ち、連携技の効果を消費。SPを回復しクラッシュ1段階目",
+      "ko": "바로 써서 연계 스킬의 효과를 소모한다. 스킬 게이지 회복과 방어 불능 1스택"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技",
+     "note": {
+      "en": "the enemy is at 3 Vulnerability stacks",
+      "zh-tw": "敵人達 3 層破防",
+      "ja": "敵のクラッシュは3段階",
+      "ko": "적은 방어 불능 3스택"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "en": "one more bomb finishes charging her ultimate",
+      "zh-tw": "再丟一顆炸彈，終結技剛好充滿",
+      "ja": "爆弾をもう1つ投げると必殺技のチャージがちょうど満ちる",
+      "ko": "폭탄을 하나 더 던지면 궁극기 충전이 딱 찬다"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "终结技",
+     "note": {
+      "en": "Physical Susceptibility",
+      "zh-tw": "上物理脆弱",
+      "ja": "物理脆弱を付与",
+      "ko": "물리 취약 효과"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技",
+     "note": {
+      "en": "at the same time, to benefit from Breach and all of {op:米米诺}'s buffs",
+      "zh-tw": "同時放，吃到碎甲和{op:米米诺}的所有增益",
+      "ja": "同時に撃ち、破砕と{op:米米诺}のバフをすべて乗せる",
+      "ko": "동시에 써서 갑옷 파괴와 {op:米米诺}의 버프를 모두 받는다"
+     }
+    },
+    {
+     "who": null,
+     "do": "战技",
+     "note": {
+      "en": "Crush, not at once: the zone lasts nearly 10 s, so wait until {op:骏卫}'s combo skill is off cooldown",
+      "zh-tw": "猛擊，但別馬上打：法陣持續將近 10 秒，等{op:骏卫}連攜技冷卻好再打",
+      "ja": "猛撃。ただしすぐには撃たない。領域は10秒近く続くので、{op:骏卫}の連携技のクールタイムが明けるまで待つ",
+      "ko": "강타. 바로 쓰지 않는다. 영역이 10초 가까이 가므로 {op:骏卫}의 연계 스킬 쿨타임이 끝날 때까지 기다린다"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "en": "Vulnerability stack 1",
+      "zh-tw": "第 1 層破防",
+      "ja": "クラッシュ1段階目",
+      "ko": "방어 불능 1스택"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技"
+    },
+    {
+     "who": null,
+     "do": "战技",
+     "note": {
+      "en": "a 3-stack Crush this time, once {op:骏卫}'s and {op:管理员}'s combo skills are off cooldown",
+      "zh-tw": "這輪只打 3 層猛擊，等{op:骏卫}和{op:管理员}的連攜技冷卻好再打",
+      "ja": "この周は3段階の猛撃だけ。{op:骏卫}と{op:管理员}の連携技のクールタイムが明けてから",
+      "ko": "이번에는 3스택 강타만. {op:骏卫}와 {op:管理员}의 연계 스킬 쿨타임이 끝난 뒤"
+     }
+    }
+   ]
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "tip",
+   "reply": 327227390160,
+   "topic": "team:超平民物理队",
+   "text": {
+    "en": "In the first cycle {op:米米诺}'s ultimate charge falls a little short; the creator's fix is to save SP for one extra bomb.",
+    "zh-tw": "第一輪{op:米米诺}的終結技充能會稍嫌不夠；作者的解法是省下技力多丟一顆炸彈。",
+    "ja": "1周目は{op:米米诺}の必殺技チャージが少し足りない。作者はSPを節約して爆弾を1つ多く投げることで補っている。",
+    "ko": "첫 바퀴에는 {op:米米诺}의 궁극기 충전이 조금 모자란다. 작성자는 스킬 게이지를 아껴 폭탄을 하나 더 던지는 것으로 해결한다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "reason",
+   "at": 252,
+   "topic": "team:超平民物理队",
+   "text": {
+    "en": "The creator finds this team's burst very concentrated: almost all of its damage is in with only about half of Breach's duration gone.",
+    "zh-tw": "作者認為這隊爆發非常集中：碎甲時間才過一半左右，該打的傷害已大致打完。",
+    "ja": "作者はこのチームのバーストが非常に集中しているとみる。破砕の時間が半分ほど過ぎたころには、ダメージはほぼ出し切っている。",
+    "ko": "작성자는 이 파티의 폭딜이 매우 집중되어 있다고 본다. 갑옷 파괴 시간이 절반쯤 지났을 때 딜이 거의 다 들어가 있다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "tip",
+   "at": 260,
+   "topic": "team:超平民物理队",
+   "text": {
+    "en": "After the first cycle, repeat: {op:骏卫}'s combo skill, {op:管理员}'s combo skill, {op:管理员}'s battle skill, then the other combo skills, then {op:米米诺}'s ultimate if it is ready, otherwise a Crush; the creator says the team's SP and battle skills loop cleanly.",
+    "zh-tw": "第一輪之後就重複：{op:骏卫}連攜、{op:管理员}連攜、{op:管理员}戰技，接著放其他連攜技，{op:米米诺}有終結技就開，沒有就打猛擊；作者說這隊的技力和戰技能完整循環。",
+    "ja": "1周目の後は繰り返し：{op:骏卫}の連携技、{op:管理员}の連携技、{op:管理员}の戦技、続けて残りの連携技、{op:米米诺}の必殺技があれば撃ち、なければ猛撃。作者は、このチームはSPと戦技がきれいに循環するとしている。",
+    "ko": "첫 바퀴 뒤에는 반복한다: {op:骏卫} 연계 스킬, {op:管理员} 연계 스킬, {op:管理员} 배틀 스킬, 이어서 나머지 연계 스킬, {op:米米诺} 궁극기가 있으면 쓰고 없으면 강타. 작성자는 이 파티의 스킬 게이지와 배틀 스킬이 깔끔하게 순환한다고 한다."
+   }
+  },
+  {
+   "source": "damaohouhou-mimino",
+   "kind": "reason",
+   "at": 280,
+   "topic": "team:超平民物理队",
+   "text": {
+    "en": "The creator's very low-investment version of this team cleared {stage:indie_hard018} on Agony with a best time of 1:42.",
+    "zh-tw": "作者用投入很低的這隊平民配置打{stage:indie_hard018}·苦難，最佳成績 1 分 42 秒。",
+    "ja": "作者は育成投資の少ないこの編成で{stage:indie_hard018}・ハードをクリアし、ベストタイムは1分42秒。",
+    "ko": "작성자는 투자가 매우 적은 이 파티로 {stage:indie_hard018} · 고난을 깼고, 최고 기록은 1분 42초다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "team",
+   "at": 206,
+   "key": "克劳德新人免费物理队",
+   "label": {
+    "zh-tw": "新人免費物理隊",
+    "en": "free physical team for new players",
+    "ja": "新人向け無料物理チーム",
+    "ko": "신규 무료 물리 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "余烬",
+     "黎风",
+     "米米诺",
+     "佩丽卡"
+    ]
+   ],
+   "note": {
+    "zh-tw": "前三位固定為{op:管理员}、{op:陈千语}、{op:骏卫}；置頂留言的配隊圖第四位放{op:余烬}，並說第四位也可以用{op:米米诺}或{op:黎风}；影片中沒有{op:余烬}或{op:黎风}時放{op:佩丽卡}",
+    "en": "the first three are fixed: {op:管理员}, {op:陈千语} and {op:骏卫}; the pinned comment's team card puts {op:余烬} fourth and says {op:米米诺} or {op:黎风} can take that slot; in the video {op:佩丽卡} fills it when you have neither {op:余烬} nor {op:黎风}",
+    "ja": "最初の3人は{op:管理员}、{op:陈千语}、{op:骏卫}で固定。固定コメントの編成画像では4人目が{op:余烬}で、{op:米米诺}か{op:黎风}でもよいとしている。動画では{op:余烬}も{op:黎风}もいない場合に{op:佩丽卡}を入れる",
+    "ko": "앞의 세 명은 {op:管理员}, {op:陈千语}, {op:骏卫}로 고정이다. 고정 댓글의 편성 이미지는 네 번째에 {op:余烬}를 두고 {op:米米诺}나 {op:黎风}도 된다고 한다. 영상에서는 {op:余烬}도 {op:黎风}도 없을 때 {op:佩丽卡}를 넣는다"
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "pull",
+   "at": 210,
+   "text": {
+    "zh-tw": "新手尋訪出了{op:骏卫}的話，自選可以拿{op:余烬}讓開荒更輕鬆，選{op:黎风}則操作量多一些。",
+    "en": "If the beginner headhunting gives you {op:骏卫}, spend the operator selector on {op:余烬} for an easier early game, or on {op:黎风} if you do not mind more hands-on play.",
+    "ja": "旅立ちスカウトで{op:骏卫}が出たら、自選券は{op:余烬}にすると序盤が楽になり、{op:黎风}を選ぶと操作量が少し増える。",
+    "ko": "여정의 시작 헤드헌팅에서 {op:骏卫}가 나오면 선택권은 {op:余烬}로 바꾸면 초반이 편해지고, {op:黎风}를 고르면 조작할 거리가 조금 늘어난다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "pull",
+   "at": 218,
+   "text": {
+    "zh-tw": "新手尋訪出的是{op:余烬}或{op:黎风}，就用自選換{op:骏卫}進隊。",
+    "en": "If the beginner headhunting gives {op:余烬} or {op:黎风}, use the operator selector on {op:骏卫} for the team.",
+    "ja": "旅立ちスカウトで{op:余烬}か{op:黎风}が出たら、自選券で{op:骏卫}を取ってチームに入れる。",
+    "ko": "여정의 시작 헤드헌팅에서 {op:余烬}나 {op:黎风}가 나오면 선택권으로 {op:骏卫}를 받아 파티에 넣는다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "pull",
+   "at": 226,
+   "text": {
+    "zh-tw": "新手尋訪出的是{op:别礼}或{op:艾尔黛拉}時，自選依然拿{op:骏卫}，第四位放{op:佩丽卡}即可。",
+    "en": "If the beginner headhunting gives {op:别礼} or {op:艾尔黛拉}, still take {op:骏卫} with the selector and put {op:佩丽卡} in the fourth slot.",
+    "ja": "旅立ちスカウトで{op:别礼}か{op:艾尔黛拉}が出た場合も自選券は{op:骏卫}にし、4人目には{op:佩丽卡}を入れればよい。",
+    "ko": "여정의 시작 헤드헌팅에서 {op:别礼}나 {op:艾尔黛拉}가 나와도 선택권은 {op:骏卫}로 하고, 네 번째 자리에는 {op:佩丽卡}를 넣으면 된다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "pull",
+   "reply": 327653551392,
+   "text": {
+    "zh-tw": "新手尋訪出誰都沒關係，自選換{op:骏卫}就能直接用物理隊開局。",
+    "en": "Whatever the beginner headhunting gives, taking {op:骏卫} with the operator selector lets you start straight away with a physical team.",
+    "ja": "旅立ちスカウトで誰が出ても構わない。自選券で{op:骏卫}を取れば、そのまま物理チームで始められる。",
+    "ko": "여정의 시작 헤드헌팅에서 누가 나와도 상관없다. 선택권으로 {op:骏卫}를 받으면 바로 물리 파티로 시작할 수 있다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "pull",
+   "reply": 326606170016,
+   "text": {
+    "zh-tw": "新帳號先存抽數，存到 120 抽保底能拿到想要的角色再抽。",
+    "en": "On a new account, save pulls and only start on a banner once 120 pulls guarantee the operator you want.",
+    "ja": "新アカウントはまず引ける回数をため、120回の天井で欲しいキャラを確実に取れるようになってから引く。",
+    "ko": "새 계정은 먼저 뽑기 횟수를 모아, 120회 천장으로 원하는 캐릭터를 확실히 얻을 수 있을 때 뽑는다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "pull",
+   "reply": 326861059552,
+   "text": {
+    "zh-tw": "{op:别礼}適合單一 Boss 戰；開荒期的敵人血量都低，用不上她的傷害，拿她開荒體驗不太好。",
+    "en": "{op:别礼} suits single-boss fights; early-game enemies have little HP, so her damage goes to waste and early progression with her is not very comfortable.",
+    "ja": "{op:别礼}は単体ボス戦向き。序盤の敵は体力が低く彼女の火力を活かせないので、序盤攻略での使い心地はあまり良くない。",
+    "ko": "{op:别礼}는 단일 보스전에 맞다. 초반 적은 체력이 낮아 그녀의 딜을 살릴 수 없어, 그녀로 초반을 진행하는 경험은 그다지 좋지 않다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 327653328704,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "開荒期物理隊很容易湊齊；法術隊比較難湊，需要限定幹員。",
+    "en": "A physical team is easy to put together early on; an Arts team is harder and needs limited operators.",
+    "ja": "序盤の物理チームは簡単にそろう。アーツチームはそろえにくく、限定オペレーターが必要である。",
+    "ko": "초반에는 물리 파티를 쉽게 갖출 수 있다. 아츠 파티는 갖추기 어렵고 한정 오퍼레이터가 필요하다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 326861196192,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "物理隊各種玩法都吃得開，不是最強但打起來很舒服。",
+    "en": "A physical team handles every mode; it is not the strongest, but it is comfortable to play.",
+    "ja": "物理チームはどのモードにも対応でき、最強ではないが快適に戦える。",
+    "ko": "물리 파티는 모든 모드를 소화한다. 가장 강하지는 않지만 편하게 싸울 수 있다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 327140805408,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "開荒可選{op:莱万汀}火隊或物理隊，比較推薦用物理隊開荒，打起來更舒服。",
+    "en": "For early progression the choice is the {op:莱万汀} Heat team or a physical team; the physical team is the more comfortable one to recommend.",
+    "ja": "序盤攻略は{op:莱万汀}の灼熱チームか物理チームで、より快適な物理チームのほうがおすすめである。",
+    "ko": "초반 진행은 {op:莱万汀} 열기 파티나 물리 파티 중에서 고르며, 더 편한 물리 파티를 추천한다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 229,
+   "topic": "team:克劳德新人免费物理队",
+   "text": {
+    "zh-tw": "拿到{op:米米诺}後，用她換掉隊裡的{op:佩丽卡}。",
+    "en": "Once you have {op:米米诺}, she replaces {op:佩丽卡} in the team.",
+    "ja": "{op:米米诺}を手に入れたら、チームの{op:佩丽卡}と入れ替える。",
+    "ko": "{op:米米诺}를 얻으면 파티의 {op:佩丽卡}를 그녀로 바꾼다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 326606170016,
+   "topic": "team:克劳德新人免费物理队",
+   "text": {
+    "zh-tw": "{op:管理员}、{op:陈千语}、{op:骏卫}、{op:黎风}的隊伍加入{op:米米诺}時，一般換掉的是{op:黎风}。",
+    "en": "When {op:米米诺} joins a team of {op:管理员}, {op:陈千语}, {op:骏卫} and {op:黎风}, she usually replaces {op:黎风}.",
+    "ja": "{op:管理员}、{op:陈千语}、{op:骏卫}、{op:黎风}のチームに{op:米米诺}を入れるときは、ふつう{op:黎风}と入れ替える。",
+    "ko": "{op:管理员}, {op:陈千语}, {op:骏卫}, {op:黎风} 파티에 {op:米米诺}를 넣을 때는 보통 {op:黎风}를 뺀다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 327337558752,
+   "topic": "team:克劳德新人免费物理队",
+   "text": {
+    "zh-tw": "{op:余烬}屬於對策角色：壓力不大時第四位用{op:米米诺}，壓力大時換上{op:余烬}。",
+    "en": "{op:余烬} is a counter pick: use {op:米米诺} in the fourth slot when the pressure is low and bring {op:余烬} when it is high.",
+    "ja": "{op:余烬}は対策枠である：負担が軽ければ4人目は{op:米米诺}、重ければ{op:余烬}に替える。",
+    "ko": "{op:余烬}는 대책용 카드다. 압박이 적을 때는 네 번째 자리에 {op:米米诺}, 압박이 클 때는 {op:余烬}를 쓴다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 326295905168,
+   "topic": "team:克劳德新人免费物理队",
+   "text": {
+    "zh-tw": "{op:余烬}在高難度的生存需求上很有用，練她不虧。",
+    "en": "{op:余烬} is very useful for survival in hard content, so building her is not a waste.",
+    "ja": "{op:余烬}は高難易度での生存面でとても役立つので、育てて損はない。",
+    "ko": "{op:余烬}는 고난도의 생존 면에서 매우 유용하니 육성해도 손해가 아니다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "reason",
+   "reply": 325587802608,
+   "topic": "team:克劳德新人免费物理队",
+   "text": {
+    "zh-tw": "不建議用{op:艾尔黛拉}換掉{op:佩丽卡}：開荒期的敵人強度不高，沒什麼治療壓力；而她的連攜技要敵人身上沒有破防才觸發，物理隊大部分時間敵人都有破防。",
+    "en": "Swapping {op:佩丽卡} for {op:艾尔黛拉} is not advised: early enemies are weak, so there is little need for healing, and her combo skill needs an enemy without Vulnerability, which a physical team keeps up most of the time.",
+    "ja": "{op:佩丽卡}を{op:艾尔黛拉}に替えるのはおすすめしない：序盤の敵は強くなく回復の必要がほとんどないうえ、彼女の連携技は敵にクラッシュがないときに発動するが、物理チームでは敵にほぼ常にクラッシュがある。",
+    "ko": "{op:佩丽卡}를 {op:艾尔黛拉}로 바꾸는 것은 추천하지 않는다. 초반 적은 강하지 않아 치유 부담이 거의 없고, 그녀의 연계 스킬은 적에게 방어 불능이 없어야 발동하는데 물리 파티에서는 적에게 거의 항상 방어 불능이 있다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "rotation",
+   "reply": 325631700864,
+   "team": "克劳德新人免费物理队",
+   "steps": [
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "全程盯著{op:陈千语}的戰技與連攜技",
+      "en": "keep an eye on {op:陈千语}'s battle skill and combo skill throughout",
+      "ja": "{op:陈千语}の戦技と連携技を常に見ておく",
+      "ko": "{op:陈千语}의 배틀 스킬과 연계 스킬을 계속 지켜본다"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技",
+     "note": {
+      "zh-tw": "{op:佩丽卡}只放連攜技",
+      "en": "{op:佩丽卡} only uses her combo skill",
+      "ja": "{op:佩丽卡}は連携技だけ",
+      "ko": "{op:佩丽卡}는 연계 스킬만 쓴다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "Boss 疊到 4 層破防再用{op:管理员}的戰技猛擊收尾；打小怪 2 層就夠",
+      "en": "finish with {op:管理员}'s battle skill (Crush) at 4 Vulnerability stacks on a boss; 2 stacks are enough on mobs",
+      "ja": "ボスはクラッシュ4段階で{op:管理员}の戦技の猛撃で締める。雑魚は2段階で十分",
+      "ko": "보스는 방어 불능 4스택에서 {op:管理员}의 배틀 스킬 강타로 마무리하고, 잡몹은 2스택이면 충분하다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "適用於{op:管理员}、{op:骏卫}、{op:陈千语}、{op:佩丽卡}",
+    "en": "for {op:管理员}, {op:骏卫}, {op:陈千语} and {op:佩丽卡}",
+    "ja": "{op:管理员}、{op:骏卫}、{op:陈千语}、{op:佩丽卡}の編成",
+    "ko": "{op:管理员}, {op:骏卫}, {op:陈千语}, {op:佩丽卡} 편성"
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "build",
+   "at": 236,
+   "team": "克劳德新人免费物理队",
+   "operator": "管理员",
+   "weapons": [
+    "宏愿",
+    "钢铁余音"
+   ],
+   "note": {
+    "zh-tw": "作為隊伍主 C，建議直接拿{weapon:宏愿}；不想花錢就用節點任務送的{weapon:钢铁余音}，至少開荒期不會打不過",
+    "en": "as the team's main damage dealer, getting {weapon:宏愿} is recommended; if you would rather not spend money, the {weapon:钢铁余音} from the node missions will still get you through early progression",
+    "ja": "チームのメインアタッカーなので{weapon:宏愿}を手に入れるのがおすすめ。課金したくなければノードタスクでもらえる{weapon:钢铁余音}でよく、少なくとも序盤で勝てなくなることはない",
+    "ko": "파티의 메인 딜러라 {weapon:宏愿}을 얻는 것을 추천한다. 과금하고 싶지 않다면 노드 임무에서 주는 {weapon:钢铁余音}으로도 적어도 초반에 못 이길 일은 없다"
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "build",
+   "at": 260,
+   "team": "克劳德新人免费物理队",
+   "operator": "骏卫",
+   "weapons": [
+    "热熔切割器"
+   ],
+   "note": {
+    "zh-tw": "用新手尋訪 40 抽送的武器箱換",
+    "en": "taken from the weapon box given for 40 beginner headhunting pulls",
+    "ja": "旅立ちスカウト40回でもらえる武器箱で交換する",
+    "ko": "여정의 시작 헤드헌팅 40회로 받는 무기 상자에서 고른다"
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "build",
+   "at": 266,
+   "team": "克劳德新人免费物理队",
+   "operator": "陈千语",
+   "weapons": [
+    "钢铁余音",
+    "仰止",
+    "光荣记忆"
+   ],
+   "note": {
+    "zh-tw": "{op:管理员}已有{weapon:宏愿}時用節點任務送的{weapon:钢铁余音}，否則先用{weapon:仰止}過渡；之後拿到{weapon:光荣记忆}就換上",
+    "en": "{weapon:钢铁余音} from the node missions once {op:管理员} has {weapon:宏愿}; otherwise {weapon:仰止} as a stopgap; switch to {weapon:光荣记忆} once you get it",
+    "ja": "{op:管理员}が{weapon:宏愿}を持っていればノードタスクの{weapon:钢铁余音}、なければ{weapon:仰止}でつなぐ。{weapon:光荣记忆}を手に入れたら持ち替える",
+    "ko": "{op:管理员}가 {weapon:宏愿}을 가졌다면 노드 임무의 {weapon:钢铁余音}, 아니면 {weapon:仰止}로 버틴다. 나중에 {weapon:光荣记忆}을 얻으면 바꾼다"
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "build",
+   "at": 278,
+   "team": "克劳德新人免费物理队",
+   "operator": "余烬",
+   "weapons": [
+    "终点之声"
+   ],
+   "note": {
+    "zh-tw": "她在場下負責用連攜技打破防和回血",
+    "en": "she works off-field, using her combo skill for Vulnerability and healing",
+    "ja": "控えで連携技によるクラッシュと回復を担当する",
+    "ko": "필드 밖에서 연계 스킬로 방어 불능과 회복을 맡는다"
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "build",
+   "at": 284,
+   "team": "克劳德新人免费物理队",
+   "operator": "黎风",
+   "weapons": [
+    "嵌合正义"
+   ],
+   "note": {
+    "zh-tw": "節點任務送的",
+    "en": "the one from the node missions",
+    "ja": "ノードタスクでもらえるもの",
+    "ko": "노드 임무에서 주는 것"
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "build",
+   "at": 288,
+   "team": "克劳德新人免费物理队",
+   "operator": "佩丽卡",
+   "weapons": [
+    "迷失荒野"
+   ],
+   "note": {
+    "zh-tw": "節點任務送的",
+    "en": "the one from the node missions",
+    "ja": "ノードタスクでもらえるもの",
+    "ko": "노드 임무에서 주는 것"
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 298,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "用在谷地攢的材料和調度券做兩套{piece:矿场护甲}、{piece:矿场手甲}與{piece:应急压缩核}，給{op:管理员}和{op:陈千语}過渡。",
+    "en": "With the materials and Stock Bills saved in the Valley, craft two sets of {piece:矿场护甲}, {piece:矿场手甲} and {piece:应急压缩核} as stopgap gear for {op:管理员} and {op:陈千语}.",
+    "ja": "谷地でためた素材と取引券で{piece:矿场护甲}、{piece:矿场手甲}、{piece:应急压缩核}を2セット作り、{op:管理员}と{op:陈千语}のつなぎにする。",
+    "ko": "협곡에서 모은 재료와 관리권으로 {piece:矿场护甲}, {piece:矿场手甲}, {piece:应急压缩核}를 두 벌 만들어 {op:管理员}와 {op:陈千语}의 임시 장비로 쓴다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 306,
+   "topic": "build",
+   "text": {
+    "zh-tw": "養成順序：{op:管理员}的等級、武器與技能最優先，資源先全投在{op:管理员}身上；其次是{op:陈千语}；{op:骏卫}和第四位可以慢慢養。",
+    "en": "Build order: {op:管理员}'s level, weapon and skills come first and get all your resources; {op:陈千语} next; {op:骏卫} and the fourth member can wait.",
+    "ja": "育成の順番：{op:管理员}のレベル、武器、スキルが最優先で、資源はまず全部つぎ込む。次が{op:陈千语}で、{op:骏卫}と4人目は急がずゆっくりでよい。",
+    "ko": "육성 순서: {op:管理员}의 레벨, 무기, 스킬이 최우선이고 자원을 먼저 모두 쏟는다. 다음이 {op:陈千语}이며, {op:骏卫}와 네 번째 멤버는 천천히 키워도 된다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 326977913520,
+   "topic": "build",
+   "text": {
+    "zh-tw": "升技能的資源不用省，之後只會越來越多，先升級把開荒期打過去。",
+    "en": "Do not hoard skill materials: you will only get more of them, so level skills now to get through early progression.",
+    "ja": "スキル強化の資源は節約しなくてよい。今後どんどん増えるので、先に強化して序盤を乗り切る。",
+    "ko": "스킬 레벨업 자원은 아끼지 않아도 된다. 앞으로 점점 많아지니 먼저 올려서 초반을 넘긴다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 325506681120,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:管理员}的技能：連攜技優先點滿，其次戰技與普攻，終結技用處不大。",
+    "en": "{op:管理员}'s skills: max the combo skill first, then the battle skill and basic attack; the ultimate is of little use.",
+    "ja": "{op:管理员}のスキル：連携技を最優先で上げ切り、次に戦技と通常攻撃。必殺技はあまり役に立たない。",
+    "ko": "{op:管理员}의 스킬: 연계 스킬을 우선 끝까지 올리고, 다음은 배틀 스킬과 일반 공격이다. 궁극기는 쓸모가 크지 않다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 325506681120,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:陈千语}是物理隊不可或缺的疊層手：連攜技優先點滿，其次終結技與戰技，普攻可以不點。",
+    "en": "{op:陈千语} is the physical team's indispensable stacker: max the combo skill first, then the ultimate and battle skill; the basic attack can be left alone.",
+    "ja": "{op:陈千语}は物理チームに欠かせない重ねがけ役：連携技を最優先で上げ切り、次に必殺技と戦技。通常攻撃は上げなくてよい。",
+    "ko": "{op:陈千语}는 물리 파티에 없어서는 안 될 스택 담당이다. 연계 스킬을 우선 끝까지 올리고, 다음은 궁극기와 배틀 스킬이며, 일반 공격은 올리지 않아도 된다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 325506681120,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:骏卫}是隊裡唯一給碎甲的，還提供技力回復與{weapon:热熔切割器}的增傷；戰技與終結技專精 1 回復量最大，優先專精 1，之後把連攜技點滿縮短冷卻。",
+    "en": "{op:骏卫} is the team's only source of Breach and also brings SP recovery and {weapon:热熔切割器}'s damage bonus; his battle skill and ultimate restore the most at Mastery 1, so take Mastery 1 first, then max the combo skill for a shorter cooldown.",
+    "ja": "{op:骏卫}はチームで唯一破砕を付け、SP回復と{weapon:热熔切割器}のダメージUPももたらす。戦技と必殺技は特化1で回復量が最大になるので特化1を優先し、その後連携技を上げ切ってクールタイムを短くする。",
+    "ko": "{op:骏卫}는 파티에서 유일하게 갑옷 파괴를 걸고, 스킬 게이지 회복과 {weapon:热熔切割器}의 피해 증가도 준다. 배틀 스킬과 궁극기는 마스터리 1에서 회복량이 최대이니 마스터리 1을 먼저 하고, 그 뒤 연계 스킬을 끝까지 올려 쿨타임을 줄인다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 325506681120,
+   "topic": "build",
+   "text": {
+    "zh-tw": "{op:余烬}的連攜技免費給破防、生存能力強，但不用在她身上投入太多。",
+    "en": "{op:余烬}'s combo skill gives Vulnerability for free and she survives well, but she does not need much investment.",
+    "ja": "{op:余烬}の連携技はコストなしでクラッシュを付け、生存力も高いが、育成に多くつぎ込む必要はない。",
+    "ko": "{op:余烬}의 연계 스킬은 공짜로 방어 불능을 주고 생존력도 강하지만, 그녀에게 많이 투자할 필요는 없다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 66,
+   "topic": "play",
+   "text": {
+    "zh-tw": "谷地的開荒期只要簡單養{op:管理员}和{op:陈千语}，兩人是之後免費物理隊的核心。",
+    "en": "Through the Valley stage of the early game, lightly building {op:管理员} and {op:陈千语} is enough; they are the core of the free physical team later.",
+    "ja": "谷地の序盤は{op:管理员}と{op:陈千语}を軽く育てるだけでよく、2人は後の無料物理チームの中心になる。",
+    "ko": "협곡 초반에는 {op:管理员}와 {op:陈千语}만 간단히 키우면 되며, 둘은 이후 무료 물리 파티의 핵심이다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 128,
+   "topic": "play",
+   "text": {
+    "zh-tw": "打羅丹前把{op:管理员}和{op:陈千语}的等級與武器升到 20 級左右；戰鬥中用{op:陈千语}的戰技與連攜技疊破防，到 4 層再用{op:管理员}的戰技打出猛擊。",
+    "en": "Before the Rodan fight, raise {op:管理员} and {op:陈千语} and their weapons to about level 20; in the fight, stack Vulnerability with {op:陈千语}'s battle skill and combo skill, and at 4 stacks use {op:管理员}'s battle skill for Crush.",
+    "ja": "ロダン戦の前に{op:管理员}と{op:陈千语}、その武器をレベル20前後まで上げる。戦闘では{op:陈千语}の戦技と連携技でクラッシュを重ね、4段階になったら{op:管理员}の戦技で猛撃を当てる。",
+    "ko": "로단전 전에 {op:管理员}와 {op:陈千语}, 그리고 무기를 20레벨 정도로 올린다. 전투에서는 {op:陈千语}의 배틀 스킬과 연계 스킬로 방어 불능을 쌓고, 4스택이 되면 {op:管理员}의 배틀 스킬로 강타를 넣는다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 166,
+   "topic": "play",
+   "text": {
+    "zh-tw": "到武陵後先別急著推主線，先用手上的資源組好四人物理隊。",
+    "en": "On reaching Wuling, hold off on the main story and first assemble the four-member physical team with what you have.",
+    "ja": "武陵に着いたらメインストーリーを急がず、まず手持ちの資源で4人の物理チームを組む。",
+    "ko": "무릉에 도착하면 메인 스토리를 서두르지 말고, 먼저 가진 자원으로 4인 물리 파티를 꾸린다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 327738896592,
+   "topic": "play",
+   "text": {
+    "zh-tw": "建議先解鎖武陵、推完武陵主線與基建，等武陵基建畢業後再回頭做谷地的。",
+    "en": "Unlock Wuling first and work through its main story and AIC; come back to the Valley's once Wuling's AIC is complete.",
+    "ja": "先に武陵を解放してメインストーリーと基地建設を進め、武陵の基地建設が完成してから谷地のものに戻る。",
+    "ko": "먼저 무릉을 해금해 메인 스토리와 기지 건설을 진행하고, 무릉 기지 건설이 완성된 뒤 협곡 쪽으로 돌아온다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 110,
+   "topic": "play",
+   "text": {
+    "zh-tw": "谷地的據點可以提交材料換調度券，換個幾千張夠做之後幾件過渡裝備就夠了。",
+    "en": "At the Valley's outpost you can hand in materials for Stock Bills; a few thousand, enough for the stopgap gear to come, will do.",
+    "ja": "谷地の拠点では素材を納めて取引券を得られる。この後のつなぎ装備数点を作れる数千枚あれば十分である。",
+    "ko": "협곡 거점에서 재료를 납품해 관리권을 받을 수 있다. 이후 임시 장비 몇 개를 만들 수 있는 수천 장이면 충분하다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 146,
+   "topic": "play",
+   "text": {
+    "zh-tw": "照引導放下系統藍圖後，可以在基地兩側都擺上同一份藍圖，效率會快很多；做完任務也先別拆，之後還要用它的材料做過渡裝備。",
+    "en": "After placing the system blueprint the tutorial asks for, place it on both sides of the base for much faster output; keep the line after the quest, since its materials go into stopgap gear later.",
+    "ja": "チュートリアルどおりシステムの設計図を置いたら、基地の両側に同じ設計図を置くと効率がずっと上がる。任務後も撤去せず、その素材でつなぎ装備を作る。",
+    "ko": "안내에 따라 시스템 설계도를 놓은 뒤 기지 양쪽에 같은 설계도를 놓으면 효율이 훨씬 오른다. 임무를 마친 뒤에도 철거하지 말고, 그 재료로 임시 장비를 만든다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 350,
+   "topic": "play",
+   "text": {
+    "zh-tw": "推武陵主線時可以沿路放幾個中繼器，順手把礦點啟動，為之後的基建做準備。",
+    "en": "While pushing Wuling's main story, drop a few Xiranite Relays along the way to activate the ore points, ready for the AIC later.",
+    "ja": "武陵のメインストーリーを進めながら道中に中継タワーをいくつか置き、鉱床を起動して後の基地建設に備える。",
+    "ko": "무릉 메인 스토리를 진행하면서 길에 중계기를 몇 개 놓아 광맥을 활성화해 두면 이후 기지 건설에 대비할 수 있다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 392,
+   "topic": "play",
+   "text": {
+    "zh-tw": "武陵的送貨委託挑送到武陵城內的那種，其他的比較麻煩；一天能送三次，一般送兩次調度券就夠了。",
+    "en": "For Wuling deliveries, pick one delivered inside Wuling City, as the others are more trouble; you can deliver three times a day, and two runs usually give enough Stock Bills.",
+    "ja": "武陵の配達依頼は届け先が武陵城内の依頼を選ぶ。ほかは手間がかかる。1日3回配達でき、ふつうは2回で取引券が足りる。",
+    "ko": "무릉 배송 의뢰는 배송지가 무릉성 안인 것을 고른다. 다른 것은 번거롭다. 하루 세 번 배송할 수 있고, 보통 두 번이면 관리권이 충분하다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "at": 414,
+   "topic": "play",
+   "text": {
+    "zh-tw": "複製藍圖前，確認武陵的基建科技除了戰鬥輔助之外全部點滿。",
+    "en": "Before copying blueprints, make sure every Wuling AIC technology except Combat Assistance is unlocked.",
+    "ja": "設計図をコピーする前に、武陵の基地建設の技術が戦闘補助以外すべて解放されているか確かめる。",
+    "ko": "설계도를 복사하기 전에 무릉의 기지 건설 기술이 전투 보조를 빼고 모두 해금됐는지 확인한다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 327738752480,
+   "topic": "play",
+   "text": {
+    "zh-tw": "武陵電力不夠時，可以在基地造幾個熱能池，塞進系統送的谷地電池臨時供電，等武陵電池造好再拆掉。",
+    "en": "If Wuling runs short of power, build a few Thermal Banks in the base and feed them the Valley batteries you are given for temporary power, then dismantle them once Wuling batteries are being made.",
+    "ja": "武陵で電力が足りなければ、基地に発電機をいくつか建てて配布された谷地のバッテリーを入れ、一時的に電力をまかなう。武陵のバッテリーができたら撤去する。",
+    "ko": "무릉에서 전력이 부족하면 기지에 열에너지 뱅크를 몇 개 지어 지급받은 협곡 배터리를 넣어 임시로 전력을 대고, 무릉 배터리가 만들어지면 철거한다."
+   }
+  },
+  {
+   "source": "kelaode-beginner",
+   "kind": "tip",
+   "reply": 327548323296,
+   "topic": "play",
+   "text": {
+    "zh-tw": "基建不產礦時，先去啟動礦點：要拉電線啟動後才會持續產礦。",
+    "en": "When the AIC produces no ore, activate the ore points first: they keep producing only once they are activated, which takes power lines.",
+    "ja": "基地建設で鉱物が出ないときは、まず鉱床を起動する。電線を引いて起動しないと採掘が続かない。",
+    "ko": "기지 건설에서 광석이 나오지 않으면 먼저 광맥을 활성화한다. 전선을 끌어 활성화해야 계속 채굴된다."
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "pull",
+   "at": 66,
+   "text": {
+    "zh-tw": "免費自選 6 星幹員時，為了物理隊可以選{op:骏卫}。",
+    "en": "When you get a free 6-star operator pick, {op:骏卫} is the one to take for the physical team.",
+    "ja": "無料で星6オペレーターを選べるときは、物理チーム用に{op:骏卫}を選べばよい。",
+    "ko": "6성 오퍼레이터를 무료로 고를 때는 물리 파티를 위해 {op:骏卫}를 고르면 된다."
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "team",
+   "at": 76,
+   "key": "烈火物理队",
+   "label": {
+    "zh-tw": "物理隊",
+    "en": "Physical team",
+    "ja": "物理チーム",
+    "ko": "물리 파티"
+   },
+   "members": [
+    [
+     "骏卫"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "管理员"
+    ],
+    [
+     "米米诺",
+     "黎风"
+    ]
+   ],
+   "note": {
+    "zh-tw": "傳統物理隊，{op:米米诺}可換成{op:黎风}；不太消耗抽卡資源，適合過渡並存資源",
+    "en": "the traditional physical team, with {op:黎风} in place of {op:米米诺} as an option; it costs few pulls, which suits a transition while you save resources",
+    "ja": "従来型の物理チームで、{op:米米诺}は{op:黎风}に替えてもよい。ガチャ資源をあまり使わず、資源を貯めながらのつなぎに向く",
+    "ko": "전통적인 물리 파티로, {op:米米诺}는 {op:黎风}로 바꿔도 된다. 뽑기 자원을 많이 쓰지 않아 자원을 모으며 버티기에 알맞다"
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "build",
+   "at": 72,
+   "team": "烈火物理队",
+   "operator": "骏卫",
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "zh-tw": "創作者稱這套裝備與{op:骏卫}完美契合",
+    "en": "the creator calls this set a perfect fit for {op:骏卫}",
+    "ja": "作者はこのセットが{op:骏卫}にぴったりだとしている",
+    "ko": "제작자는 이 세트가 {op:骏卫}에게 딱 맞는다고 한다"
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "team",
+   "at": 108,
+   "key": "烈火混伤队",
+   "label": {
+    "zh-tw": "混傷隊",
+    "en": "Mixed-damage team",
+    "ja": "混合ダメージチーム",
+    "ko": "혼합 피해 파티"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "骏卫"
+    ],
+    [
+     "管理员",
+     "弭弗",
+     "明河"
+    ]
+   ],
+   "note": {
+    "zh-tw": "給有或打算拿到{op:洁尔佩塔}與{op:洛茜}的玩家；{op:管理员}的位置可換成{op:弭弗}或{op:明河}，隊裡也能帶{op:狼卫}、{op:陈千语}、{op:佩丽卡}",
+    "en": "for players who have or plan to get {op:洁尔佩塔} and {op:洛茜}; {op:管理员}'s slot can go to {op:弭弗} or {op:明河}, and the team can also take {op:狼卫}, {op:陈千语} or {op:佩丽卡}",
+    "ja": "{op:洁尔佩塔}と{op:洛茜}を持っている、または入手予定のプレイヤー向け。{op:管理员}の枠は{op:弭弗}か{op:明河}に替えられ、{op:狼卫}、{op:陈千语}、{op:佩丽卡}も入れられる",
+    "ko": "{op:洁尔佩塔}와 {op:洛茜}가 있거나 얻을 계획인 플레이어용. {op:管理员} 자리는 {op:弭弗}나 {op:明河}로 바꿀 수 있고, {op:狼卫}, {op:陈千语}, {op:佩丽卡}도 넣을 수 있다"
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "reason",
+   "topic": "team:烈火混伤队",
+   "at": 140,
+   "text": {
+    "zh-tw": "創作者的理由：{op:洛茜}能把破防疊到 4 層，讓{op:洁尔佩塔}終結技的增益最大化；這 4 層破防可留給{op:骏卫}打出碎甲，或讓{op:弭弗}、{op:管理员}打出猛擊。",
+    "en": "The creator's reason: {op:洛茜} can stack Vulnerability to 4, which gets the most out of {op:洁尔佩塔}'s ultimate; those 4 stacks can be left for {op:骏卫} to apply Breach, or for {op:弭弗} or {op:管理员} to deal Crush.",
+    "ja": "作者の理由：{op:洛茜}はクラッシュを4層まで重ねられ、{op:洁尔佩塔}の必殺技の効果を最大化できる。その4層は{op:骏卫}の破砕や、{op:弭弗}、{op:管理员}の猛撃に回せる。",
+    "ko": "제작자의 이유: {op:洛茜}는 방어 불능을 4스택까지 쌓아 {op:洁尔佩塔} 궁극기의 효과를 최대로 끌어내며, 그 4스택은 {op:骏卫}의 갑옷 파괴나 {op:弭弗}, {op:管理员}의 강타에 남겨 줄 수 있다."
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 162,
+   "text": {
+    "zh-tw": "{op:明河}的組隊方式和{op:洛茜}相近，同樣走混傷，可與{op:骏卫}、{op:管理员}甚至{op:洛茜}同隊；純法傷隊也行。",
+    "en": "{op:明河} is teamed much like {op:洛茜}, also in mixed-damage teams, alongside {op:骏卫}, {op:管理员} or even {op:洛茜}; a pure Arts team works as well.",
+    "ja": "{op:明河}の編成は{op:洛茜}とほぼ同じで、同じく混合ダメージチームとして{op:骏卫}、{op:管理员}、さらには{op:洛茜}とも組める。純アーツチームでもよい。",
+    "ko": "{op:明河}의 파티 구성은 {op:洛茜}와 비슷해 마찬가지로 혼합 피해 파티로 {op:骏卫}, {op:管理员}, 나아가 {op:洛茜}와도 함께 쓸 수 있다. 순수 아츠 파티도 된다."
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "team",
+   "at": 194,
+   "key": "烈火祀冰队",
+   "label": {
+    "zh-tw": "祀冰隊",
+    "en": "Si Cryo team",
+    "ja": "祀寒冷チーム",
+    "ko": "사 냉기 파티"
+   },
+   "members": [
+    [
+     "祀"
+    ],
+    [
+     "别礼"
+    ],
+    [
+     "赛希"
+    ],
+    [
+     "佩丽卡"
+    ]
+   ],
+   "note": {
+    "zh-tw": "以{op:祀}組{op:别礼}冰隊；沒有{op:诀}、{op:汤汤}這類幹員，玩起來可能有點難受",
+    "en": "a {op:别礼} Cryo team built with {op:祀}; without operators like {op:诀} or {op:汤汤} it may feel a little awkward to play",
+    "ja": "{op:祀}で組む{op:别礼}の寒冷チーム。{op:诀}や{op:汤汤}のようなオペレーターがいないと少し遊びにくいかもしれない",
+    "ko": "{op:祀}로 짜는 {op:别礼} 냉기 파티. {op:诀}나 {op:汤汤} 같은 오퍼레이터가 없으면 하기에 조금 답답할 수 있다"
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "build",
+   "at": 198,
+   "team": "烈火祀冰队",
+   "operator": "祀",
+   "gear": [
+    "50式应龙"
+   ],
+   "note": {
+    "zh-tw": "讓連攜技傷害補上隊伍的輸出",
+    "en": "so that combo skill damage makes up for the team's output",
+    "ja": "連携技のダメージでチームの火力を補うため",
+    "ko": "연계 스킬 피해로 파티의 딜을 보충하기 위해"
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "build",
+   "at": 196,
+   "team": "烈火祀冰队",
+   "operator": "佩丽卡",
+   "weapons": [
+    "悼亡诗"
+   ],
+   "note": {
+    "zh-tw": "還能為隊伍增傷",
+    "en": "it also raises the team's damage",
+    "ja": "チームの与ダメージも上げられる",
+    "ko": "파티의 피해도 올려 준다"
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "tip",
+   "topic": "team:烈火祀冰队",
+   "at": 206,
+   "text": {
+    "zh-tw": "先在隊伍裡掛上 3 層寒冷附著，觸發{op:别礼}連攜技、消耗這 3 層後，再觸發{op:祀}的連攜技打傷害。",
+    "en": "First build 3 stacks of Cryo Infliction with the team, trigger {op:别礼}'s combo skill, which consumes them, and then trigger {op:祀}'s combo skill for damage.",
+    "ja": "まずチームで寒冷付着を3層付け、{op:别礼}の連携技を発動させてその3層を消費し、続けて{op:祀}の連携技を発動させてダメージを出す。",
+    "ko": "먼저 파티로 냉기 부착 3스택을 건 뒤 {op:别礼}의 연계 스킬을 발동해 3스택을 소모하고, 이어서 {op:祀}의 연계 스킬을 발동해 피해를 넣는다."
+   }
+  },
+  {
+   "source": "liehuo-beginner",
+   "kind": "tip",
+   "topic": "teams",
+   "at": 220,
+   "text": {
+    "zh-tw": "{op:小刻}是自然先鋒，能融入部分隊伍，但最佳搭檔是{op:提弗洛斯}；沒有{op:提弗洛斯}的話，硬塞進{op:洛茜}的混傷隊也可以。",
+    "en": "{op:小刻} is a Nature Vanguard who fits into some teams, but {op:提弗洛斯} is her best partner; without {op:提弗洛斯}, squeezing her into {op:洛茜}'s mixed-damage team also works.",
+    "ja": "{op:小刻}は自然の先鋒で一部のチームに入れられるが、最適な相方は{op:提弗洛斯}である。{op:提弗洛斯}がいなければ、{op:洛茜}の混合ダメージチームに無理に入れてもよい。",
+    "ko": "{op:小刻}는 자연 뱅가드라 일부 파티에 들어갈 수 있지만 최적의 짝은 {op:提弗洛斯}다. {op:提弗洛斯}가 없다면 {op:洛茜}의 혼합 피해 파티에 억지로 넣어도 된다."
+   }
   }
  ]
 }

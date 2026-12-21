@@ -6,8 +6,8 @@ aliases:
   - "ミミノ攻略"
   - "미미노 공략"
   - "米米诺攻略"
-appliesTo: "Version 1.7, CN server; 4 guides by YZ-月咒, 萌新-blbl, InorI_望, 猫冬MT, 春风满马, 梦轩dada (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21)"
-lastVerified: 2026-12-21
+appliesTo: "Version 1.7, CN server; 5 guides by YZ-月咒, 萌新-blbl, InorI_望, 猫冬MT, 春风满马, 梦轩dada, 大毛猴猴 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22)"
+lastVerified: 2026-12-22
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 萌新-blbl, InorI_望, 2026-12-19)"
@@ -18,6 +18,8 @@ sources:
     url: https://www.bilibili.com/video/BV17nm2zwEVy/
   - title: "【终末地】米米诺首发攻略！物理队踢谁？还能进什么队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎么获取 (Bilibili, 梦轩dada, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1QVmmzRED9/
+  - title: "【真的很强】米米诺原理攻略，实战排轴+详解，看完物理队飞升 (Bilibili, 大毛猴猴, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1xKmUzJEnd/
 ---
 
 ## Pulls and potentials
@@ -34,6 +36,10 @@ sources:
 | Advice ([春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/)) |
 | --- |
 | Mimino is worth raising, all the more for players without Argent Flow or starting a physical team from nothing: she brings buff multipliers physical teams rarely have and stacks Vulnerability cheaply in SP. |
+
+| Item | Gain ([大毛猴猴](https://www.bilibili.com/video/BV1xKmUzJEnd/)) | Conditions |
+| --- | --- | --- |
+| Potential 5 (Continuous Suppression) | ×1.1 on Direct LoS Firing's Physical Susceptibility, bringing it to nearly 25% | with the ultimate at full mastery and Will high enough for its 12% cap |
 
 ## Level and skills
 
@@ -104,6 +110,11 @@ sources:
 | Tip | Weapon: Star of Tomorrow first; its second stat gives charge, and the creator's guess is that its other stat raises her buffs. |
 | Tip | Alternative: OBJ Velocitous; its stats do not fully match her, but it still gives charge, so it suits players who have already built it and would rather not raise a new weapon. |
 | Reason | The creator builds her gear around Will, since in the creator's words her Will raises the buff her ultimate gives. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1xKmUzJEnd/) |
+| --- | --- |
+| Reason | The creator picks these Eternal Xiranite pieces because they give good charge and push Will high enough to get the full bonus of her ultimate's mastery. |
+| Tip | Star of Tomorrow also suits Wulfgard in a Heat team: the creator points to its Arts DMG bonus, Ultimate Gain Efficiency and Strength main stat. |
 
 ## Teams and rotations
 
@@ -235,6 +246,28 @@ sources:
 | Pogranichnik | Never Rest or Thermite Cutter or Eminent Repute or Fortmaker | Frontiers | Frontiers LITE Armor, Frontiers LITE Gloves, Frontiers Compressed Slab and Eternal Xiranite Bracing Slab T1, securing charge while also giving Arts Intensity; Never Rest or Thermite Cutter first, then Eminent Repute or Fortmaker |
 | Chen Qianyu | Rapid Ascent or Glorious Memory or Sundering Steel | Swordmancer or Qingbo | for sustained damage and more Vulnerability: Swordmancer Heavy Armor T1, Qingbo Gauntlets and two Qingbo Positioning Kit T1; for Stagger: Swordmancer Heavy Armor T1, Qingbo Gauntlets and two Swordmancer Dagger; Rapid Ascent or Glorious Memory first, then Sundering Steel |
 
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1xKmUzJEnd/) |
+| --- | --- |
+| Reason | The creator finds that Mimino gives new players' Physical team built around Endministrator a big boost. |
+| Reason | The creator sees Mimino as the Physical team's supporter whose battle skill triggers the Eternal Xiranite set effect. |
+| Tip | Besides Physical teams, the creator says Mimino also fits a Shatter team. |
+
+### Budget Physical team
+
+|  | 大毛猴猴 |
+| --- | --- |
+| Members | [Mimino](/operators/mimino/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | a very low-investment team |
+| Rotation | opening and first cycle: Mimino: Battle skill (to open); Chen Qianyu: Battle skill (as fast as possible); Combo skill (every combo skill available, as fast as possible; the enemy is at 3 Vulnerability stacks); Basic attack (keep attacking with the controlled operator until SP is close to two bars); Chen Qianyu: Battle skill (Vulnerability stack 4); Mimino: Battle skill (throw a bomb, then watch the combo cooldowns); Pogranichnik: Battle skill (Breach, as soon as everyone's combo skill is off cooldown); Pogranichnik: Combo skill (restores SP); Endministrator: Combo skill; Endministrator: Battle skill (right away, consuming what the combo left; restores SP and adds Vulnerability stack 1); Chen Qianyu: Combo skill; Mimino: Combo skill (the enemy is at 3 Vulnerability stacks); Mimino: Battle skill (one more bomb finishes charging her ultimate); Mimino: Ultimate (Physical Susceptibility); Chen Qianyu: Ultimate (at the same time, to benefit from Breach and all of Mimino's buffs); Battle skill (Crush, not at once: the zone lasts nearly 10 s, so wait until Pogranichnik's combo skill is off cooldown); Pogranichnik: Combo skill; Endministrator: Combo skill; Endministrator: Battle skill (Vulnerability stack 1); Chen Qianyu: Combo skill; Mimino: Combo skill; Battle skill (a 3-stack Crush this time, once Pogranichnik's and Endministrator's combo skills are off cooldown) |
+| Reason | The creator finds this team's burst very concentrated: almost all of its damage is in with only about half of Breach's duration gone. |
+| Tip | After the first cycle, repeat: Pogranichnik's combo skill, Endministrator's combo skill, Endministrator's battle skill, then the other combo skills, then Mimino's ultimate if it is ready, otherwise a Crush; the creator says the team's SP and battle skills loop cleanly. |
+| Reason | The creator's very low-investment version of this team cleared Raging Drummer on Agony with a best time of 1:42. |
+| Tip | In the first cycle Mimino's ultimate charge falls a little short; the creator's fix is to save SP for one extra bomb. |
+
+| Operator | Weapon (大毛猴猴) | Gear set | Note |
+| --- | --- | --- | --- |
+| Mimino | — | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Heavy Slab and Eternal Xiranite Bracing Slab |
+
 ## Playing tips
 
 |  | [猫冬MT](https://www.bilibili.com/video/BV1XGUhzLE3V/) |
@@ -257,3 +290,9 @@ sources:
 |  | [梦轩dada](https://www.bilibili.com/video/BV1QVmmzRED9/) |
 | --- | --- |
 | Tip | Detonate her bomb with her combo skill whenever you can rather than with the second cast of her battle skill: the creator says the zone it leaves is larger, lasts longer and is stronger. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1xKmUzJEnd/) |
+| --- | --- |
+| Tip | Direct LoS Firing needs 130 energy, so in combat trigger her combo skill and battle skill as often as you can. |
+| Tip | Plan around her combo skill rather than detonating her bomb with the battle skill: the creator says the zone that leaves lasts only 3 s and is very weak. |
+| Tip | When another operator's battle skill adds Vulnerability and Lifts the enemy, check first that Mimino's bomb is stuck on it and that her combo skill is off cooldown. |

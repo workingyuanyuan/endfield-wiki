@@ -6,12 +6,14 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "Version 1.7, CN server; 4 guides by 唐傀, 爱画画的暮雨, 让你爱上学习 (Bilibili, published 2026-11-23 to 2026-12-16; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.7, CN server; 5 guides by 唐傀, 大毛猴猴, 爱画画的暮雨, 让你爱上学习 (Bilibili, published 2026-11-23 to 2026-12-16; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22)"
+lastVerified: 2026-12-22
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【洛茜复刻攻略】尚能饭否？最能体现终末地配队自由度的红色大运！ (Bilibili, 唐傀, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1pVmUzyEcb/
+  - title: "【终末地】御姐洛茜原理攻略，详细解析+实战，看完轻松上手 (Bilibili, 大毛猴猴, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1QGmmzxE5V/
   - title: "【终末地】洛茜复刻，附着转换，极致爆发的红色大运，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-12-13)"
     url: https://www.bilibili.com/video/BV1egC1zLEXd/
   - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-12-12)"
@@ -52,6 +54,11 @@ sources:
 | --- | --- |
 | Tip | Take Rossi's battle skill, combo skill and ultimate to Mastery 3. |
 
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QGmmzxE5V/) |
+| --- | --- |
+| Tip | Push Rossi's crit rate as close to 100% as possible; the creator's reason is that her ultimate carries an extra Critical DMG boost. |
+| Tip | Max all of Rossi's skills. |
+
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
 | Tip | Rossi's skill order: ultimate > combo skill > battle skill > basic attack; with plenty of resources max them all, otherwise take the ultimate and the combo skill to Mastery 3 first. |
@@ -68,6 +75,12 @@ sources:
 | Tip | Rossi's gear is still three MI Security pieces (MI Security Armor T1, MI Security Gloves T1, MI Security Scope T1), with either the Type 50 Yinglung radar or the main-attribute kit LYNX Slab as the fourth. |
 | Tip | At 01, Rossi does about 2% better with the radar than with the main-attribute kit, but as her weapon's potential rises the kit overtakes it, and fully built the kit is stronger; if you are not chasing scores, just use LYNX Slab. |
 | Tip | For a shortened rotation of two combo skills and one enhanced skill, the fourth piece can be the energy-gain standalone Rift Trekker Silver Blade, though damage drops a good deal. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QGmmzxE5V/) |
+| --- | --- |
+| Tip | Rossi must use her signature weapon Lupine Scarlet; the creator's reason is that its damage buff stacks up to 16 times from her crits, so she has to be the controlled operator. |
+| Tip | At high potential, where her potentials add crit rate, Rossi can wear main-stat gear and stack Attack; at low potential, take gear that secures crit rate first. |
+| Tip | Lupine Scarlet also suits Chen Qianyu as the controlled operator of a physical team, a solid upgrade in the creator's words. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
@@ -156,6 +169,44 @@ sources:
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Perlica](/operators/perlica/) |
 | Note | for a new player who has only built Endministrator, Chen Qianyu and Perlica, those three are fine |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QGmmzxE5V/) |
+| --- | --- |
+| Tip | Any support can supply the Arts Infliction, such as Si or Perlica, or even Argent Flow or Wulfgard; for the creator the real question in picking teammates is how to apply Vulnerability while spending little SP. |
+| Reason | The creator calls Gilberta the key teammate: once the enemy has an Arts anomaly her combo skill adds a Vulnerability stack at no SP cost, and the controlled operator's heavy attack triggers Perlica's Electrification to set that up. |
+| Reason | Without Gilberta, the creator turns to Endministrator for Vulnerability: the battle skill's Crush adds a stack and consumes Originium Crystals, which returns 50 SP, and Crush also spends the many stacks Rossi's combo leaves. |
+
+### Three-limited team
+
+|  | 大毛猴猴 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Si](/operators/si/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) |
+| Note | a comfortable loop with moderate SP use in the creator's words; two rounds take about a minute and a half |
+| Rotation | Si: Battle skill (pins the enemy in place); Rossi: Final Strike (keep heavy attacking as the controlled operator to trigger Perlica's combo skill); Perlica: Combo skill; Gilberta: Combo skill; Rossi: Combo skill; Si: Combo skill; Rossi: Battle skill (applies the bleed). repeat the same steps for the second round |
+| Rotation | First burst: Gilberta: Ultimate; Rossi: Ultimate. in the creator's test, Perlica and Si with charge kits on builds that keep both damage and SP cannot fill their ultimates in the first round, so only these two go |
+| Rotation | Second burst: Ultimate (after repeating the charging steps, all four ultimates) |
+
+| Operator | Weapon (大毛猴猴) | Gear set | Note |
+| --- | --- | --- | --- |
+| Si | — | Type 50 Yinglung | main-stat pieces, pure damage |
+| Perlica | — | Pulser Labs | stacking Arts Intensity |
+| Gilberta | — | Eternal Xiranite | the usual charge build |
+
+### One-limited team
+
+|  | 大毛猴猴 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Perlica](/operators/perlica/) + [Wulfgard](/operators/wulfgard/) + [Endministrator](/operators/endministrator/) |
+| Note | playable without the other limited operators, in the creator's words; Rossi is the only limited one |
+| Rotation | Wulfgard: Battle skill (triggers Wulfgard's combo skill); Wulfgard: Combo skill; Endministrator: Combo skill (meanwhile Rossi, as the controlled operator, keeps heavy attacking); Endministrator: Battle skill (first Vulnerability stack, returns 50 SP); Perlica: Combo skill; Rossi: Combo skill (with Endministrator in the team the stacks matter, so time the second sequence precisely); Rossi: Battle skill (applies the bleed and brings Vulnerability to 4 stacks); Endministrator: Battle skill (Crush once SP allows). the second round is the same; start it with two SP bars, and cast Wulfgard's battle skill before Perlica's combo skill, or it eats Perlica's Electrification |
+| Rotation | Burst phase: Rossi: Battle skill (keeps the enemy bleeding); Rossi: Combo skill; Ultimate (the ultimates of Wulfgard, Perlica and Rossi); Endministrator: Battle skill (keep using Crush to spend Vulnerability while the Attack buff lasts). Endministrator wears damage gear, so it does not matter if the ultimate is off cycle; after this the loop charges and bursts at once |
+
+| Operator | Weapon (大毛猴猴) | Gear set | Note |
+| --- | --- | --- | --- |
+| Rossi | — | MI Security |  |
+| Perlica | — | Pulser Labs | as in the other team, but with a charge-oriented Qingbo Gloves swapped in |
+| Wulfgard | — | Qingbo | all-out charge build |
+| Endministrator | — | — | the usual Crush damage build |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
@@ -277,6 +328,12 @@ sources:
 | Members | [Argent Flow](/operators/argent-flow/) + [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) |
 
 ## Playing tips
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QGmmzxE5V/) |
+| --- | --- |
+| Tip | In combat, build the fight around Rossi's combo skill; the creator notes both sequences charge her ultimate and add a crit rate and Critical DMG buff. |
+| Reason | The creator says Rossi's ultimate hits hardest when the enemy has the bleed from Nicks and Scratches and is also Burning. |
+| Tip | While charging, use the battle skill and combo skill to keep the enemy bleeding and cycle Vulnerability stacks to fill the ultimate; once full, refresh the bleed with the battle skill, cast the combo skill for its crit buff, gather every support buff, then ultimate. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
