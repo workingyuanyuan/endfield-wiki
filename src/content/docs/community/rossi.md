@@ -6,10 +6,12 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "Version 1.7, CN server; 5 guides by 唐傀, 大毛猴猴, 爱画画的暮雨, 让你爱上学习 (Bilibili, published 2026-11-23 to 2026-12-16; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Version 1.7, CN server; 6 guides by YZ-月咒, 唐傀, 大毛猴猴, 爱画画的暮雨, 让你爱上学习 (Bilibili, published 2026-11-23 to 2026-12-21; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22, 2026-12-23)"
+lastVerified: 2026-12-23
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【超级轮椅】洛茜 x 明河 x 意诀 x 洁尔佩塔| 懒人宝宝核爆轴&装备养成推荐 (Bilibili, YZ-月咒, 2026-12-21)"
+    url: https://www.bilibili.com/video/BV1wPSFz5Ey2/
   - title: "【洛茜复刻攻略】尚能饭否？最能体现终末地配队自由度的红色大运！ (Bilibili, 唐傀, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1pVmUzyEcb/
   - title: "【终末地】御姐洛茜原理攻略，详细解析+实战，看完轻松上手 (Bilibili, 大毛猴猴, 2026-12-16)"
@@ -50,6 +52,13 @@ sources:
 
 ## Level and skills
 
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1wPSFz5Ey2/) |
+| --- | --- |
+| Tip | For Rossi, take the ultimate and combo skill to Mastery 3 first, then the battle skill to Mastery 3 and the basic attack to level 9. |
+| Tip | Argent Flow's skill priority in this team: ultimate and combo skill to Mastery 3, then the battle skill (Mastery 3 or level 9), and the basic attack to level 9 last. |
+| Tip | In this team Arcane's combo skill must be at Mastery 3, with the other skills at level 9; the creator's reason is that together with the Frontiers set's 15% cooldown reduction it fits one more Nature Infliction stack into the burst round. |
+| Tip | Take Gilberta's ultimate to Mastery 1 and her combo skill to Mastery 3; the latter shortens the cooldown for a smoother feel. |
+
 |  | [唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/) |
 | --- | --- |
 | Tip | Take Rossi's battle skill, combo skill and ultimate to Mastery 3. |
@@ -64,6 +73,12 @@ sources:
 | Tip | Rossi's skill order: ultimate > combo skill > battle skill > basic attack; with plenty of resources max them all, otherwise take the ultimate and the combo skill to Mastery 3 first. |
 
 ## Weapons and gear
+
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1wPSFz5Ey2/) |
+| --- | --- |
+| Tip | For steadier crits on Rossi, switch to the crit set: MI Security Armor T1, Redeemer Gloves and two MI Security Scope T1. |
+| Tip | On Rossi, Glorious Memory at potential 0 is well behind her signature Lupine Scarlet; at max potential it makes up some of the damage. |
+| Tip | In this team, the creator prefers White Night Nova at potential 1 over Complexed Industry at max potential for Argent Flow. |
 
 | Item | Gain ([唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/)) | Conditions |
 | --- | --- | --- |
@@ -98,6 +113,34 @@ sources:
 | Tip | Rossi does not really depend on Lupine Scarlet, and the pass weapon Glorious Memory is not weak; but Lupine Scarlet is simply too strong and very versatile, so every Rossi player without it should pull it, and it is also recommended for players with plenty of arsenal quota. |
 
 ## Teams and rotations
+
+### Rossi and Argent Flow nuke team
+
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1wPSFz5Ey2/) |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Argent Flow](/operators/argent-flow/) + [Arcane](/operators/arcane/) or [Antal](/operators/antal/) + [Gilberta](/operators/gilberta/) |
+| Note | Antal can stand in for Arcane, though the play changes somewhat |
+| Rotation | first charge round: Rossi: Battle skill (triggers the combo skills of Argent Flow, Arcane and Rossi); Argent Flow: Combo skill; Arcane: Combo skill; Rossi: Combo skill; Argent Flow: Battle skill (the enhanced battle skill); Rossi: Combo skill (the second combo sequence, only after Argent Flow's enhanced battle skill has finished); Gilberta: Combo skill. key order 1EEE → 2EE, with the squad in the order Rossi, Argent Flow, Arcane, Gilberta |
+| Rotation | second charge round: Rossi: Battle skill (triggers the combo skills of Argent Flow, Arcane and Rossi); Argent Flow: Combo skill; Arcane: Combo skill; Rossi: Combo skill; Argent Flow: Battle skill (the enhanced battle skill); Rossi: Combo skill (the second combo sequence, only after Argent Flow's enhanced battle skill has finished); Gilberta: Combo skill. exactly the same as the first; start once Argent Flow's combo skill is off cooldown, shown by the grey bar on the small portraits at the lower left |
+| Rotation | burst round: Rossi: Battle skill; Arcane: Battle skill (Nature Infliction stack 1; then wait until Arcane's combo skill is off cooldown before the ultimates); Arcane: Ultimate (Nature Infliction stack 2); Arcane: Combo skill (Nature Infliction stack 3); Gilberta: Ultimate (Nature Infliction stack 4); Argent Flow: Ultimate; Rossi: Ultimate |
+| Reason | Compared with the creator's earlier team built on Argent Flow as the only main DPS, this one has a lower damage ceiling but starts faster: a full burst is usually done in 45–50 seconds. |
+| Reason | The routine is two identical charge rounds and one burst round, using no Corrosion and ending on ten Sunderization stacks; the creator believes most players can copy it easily. |
+| Tip | Before the fight, set Arcane's combo skill to first priority for more room for error; putting Arcane in squad slot 1 has the same effect, but the creator advises keeping the slots and changing only the priority, so that the key order can be copied as is. |
+| Tip | In the charge rounds, never use Rossi's second combo sequence before Argent Flow's enhanced battle skill has finished; the creator's reason is that going early eats the Electric Infliction. |
+| Reason | The round yellow lightning icon on the boss counts Sunderization: 3 stacks after the first charge round and 6 after the second; the creator's reason for building it is that more stacks mean a bigger final hit from Argent Flow's ultimate. |
+| Tip | Meet the minimum Ultimate Gain Efficiency the creator lists for each of the four operators, and no ultimate will fall just short in the burst round because of SP returned by potentials. |
+| Reason | The burst round first builds four Nature Infliction stacks; the creator's reason is that Argent Flow's ultimate turns them into four Sunderization stacks, which with the six from the charge rounds makes level-4 Electrification and ten stacks. |
+| Tip | If Arcane's combo skill is still on cooldown at the burst, you can skip it instead of waiting: the finish becomes level-3 Electrification with nine Sunderization stacks, for somewhat less damage but a faster run. |
+| Tip | A faster burst: cast all four ultimates back to back and add Arcane's combo skill last; the creator's reason is that combo cooldowns keep running during ultimates, but it takes quick hands, and pressing late loses damage. |
+| Tip | Falling just short after the two charge rounds despite meeting the charge figures is expected: the four ultimates fill only once Rossi's and Arcane's battle skills open the burst round. |
+| Reason | When the boss is left with plenty of HP after the burst, the creator points to Rossi: without crits her damage is very low. |
+
+| Operator | Weapon (YZ-月咒) | Gear set | Note |
+| --- | --- | --- | --- |
+| Rossi | Lupine Scarlet or Glorious Memory | MI Security | maximum damage set: MI Security Armor T1, MI Security Gloves T1 and MI Security Scope T1 plus Type 50 Yinglung Radar T1, which can be swapped for LYNX Slab. Minimum Ultimate Gain Efficiency for this rotation: 106% at potential 0–3, 100% at potential 4–5 (base 100% plus weapon and gear) |
+| Argent Flow | Lunar Calling or White Night Nova or Complexed Industry | Pulser Labs | Pulser Labs Light Armor, Pulser Labs Light Gauntlets and Pulser Labs Armor Slab plus Hot Work Power Cartridge; in this team White Night Nova at potential 3 ranks above Lunar Calling at potential 0. Minimum Ultimate Gain Efficiency for this rotation: 132% at potential 0–3, 111% at potential 4–5 (base 100% plus weapon and gear) |
+| Arcane | Type 42: Solemn Phalanx or Detonation Unit or Junction Point | Frontiers | Will form; Frontiers LITE Armor, Frontiers LITE Gloves and Frontiers Compressed Slab plus Eternal Xiranite Auxiliary Arm; without the signature weapon, Detonation Unit works. Minimum Ultimate Gain Efficiency for this rotation: 167% at potential 0–3, 141% at potential 4–5 (base 100% plus weapon and gear) |
+| Gilberta | Stanza of Memorials or Delivery Guaranteed or Detonation Unit | Eternal Xiranite | four Eternal Xiranite pieces: Eternal Xiranite Light Armor, Eternal Xiranite Wraps and two Eternal Xiranite Auxiliary Arm; Stanza of Memorials at max potential ranks above the signature Delivery Guaranteed at potential 0. Minimum Ultimate Gain Efficiency for this rotation: 149% at potential 0–3, 121% at potential 4–5 (base 100% plus weapon and gear) |
 
 |  | [唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/) |
 | --- | --- |

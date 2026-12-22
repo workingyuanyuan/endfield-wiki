@@ -6,12 +6,14 @@ aliases:
   - "ミミノ攻略"
   - "미미노 공략"
   - "米米诺攻略"
-appliesTo: "Version 1.7, CN server; 5 guides by YZ-月咒, 萌新-blbl, InorI_望, 猫冬MT, 春风满马, 梦轩dada, 大毛猴猴 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Version 1.7, CN server; 6 guides by YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, 春风满马, 梦轩dada, 大毛猴猴 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22, 2026-12-23)"
+lastVerified: 2026-12-23
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 萌新-blbl, InorI_望, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1c1U5zUEE5/
+  - title: "【物理队从入门到入土#1】最强6元队！新人入坑的最佳选择！ (Bilibili, 小羊早睡不遭罪, Mr风痕, 2026-12-19)"
+    url: https://www.bilibili.com/video/BV1rtU7zoE8t/
   - title: "【明日方舟·终末地】米米诺·角色攻略·武器/装备/配装/配队 一图流 (Bilibili, 猫冬MT, 2026-12-18)"
     url: https://www.bilibili.com/video/BV1XGUhzLE3V/
   - title: "【明日方舟终末地】免费物理补强？萌新必组！米米诺上手攻略一图流 含技能解析 武器装备 配队推荐 (Bilibili, 春风满马, 2026-12-16)"
@@ -148,6 +150,55 @@ sources:
 | Endministrator | Grand Vision or Eminent Repute or Farsight | Grizzled Edge or Æthertech or Bonekrusha | three Grizzled Edge pieces plus Æthertech Stabilizer or Bonekrusha Mask (damage against Stagger); artifice everything; this rotation needs no extra charge |
 | Pogranichnik | Thermite Cutter or Never Rest or Eminent Repute | Frontiers or Eternal Xiranite | Frontiers LITE Armor, Frontiers LITE Gloves, Frontiers Compressed Slab and Eternal Xiranite Bracing Slab T1; artifice charge efficiency, then Arts Intensity; at potential 4 Pogranichnik can carry one more Frontiers Compressed Slab for Arts Intensity. Charge needed for this rotation against a single target: 161.44% at potential 0, 137.22% at potential 4 |
 
+|  | [小羊早睡不遭罪, Mr风痕](https://www.bilibili.com/video/BV1rtU7zoE8t/) |
+| --- | --- |
+| Reason | Both teams are built on the same short sequence by Mimino, Chen Qianyu and Endministrator; Pogranichnik and Lifeng each work around it. |
+
+### Endministrator Physical team with Pogranichnik
+
+|  | 小羊早睡不遭罪, Mr风痕 |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | a Physical team for new players, with Pogranichnik as its only standard 6-star |
+| Rotation | beginner: short loop without Breach: Mimino: Battle skill; Chen Qianyu: Battle skill; Chen Qianyu: Combo skill; Mimino: Combo skill; Endministrator: Combo skill (only after Mimino's combo skill has added Vulnerability); Endministrator: Battle skill (consumes the Originium Crystal and lands a 3-stack Crush); Pogranichnik: Combo skill (triggered along the way by the previous step). repeat once everyone's combo skill is off cooldown; the ultimates fill by the third pass |
+| Rotation | advanced, part 1: opening and 4-stack Breach: Mimino: Battle skill; Chen Qianyu: Battle skill; Chen Qianyu: Combo skill (triggers Mimino's and Endministrator's combo skills); Mimino: Combo skill; Endministrator: Combo skill; Chen Qianyu: Basic attack (3 full strings, until Endministrator's combo skill is nearly off cooldown; one more string makes SP more comfortable); Pogranichnik: Battle skill; Chen Qianyu: Battle skill (with Pogranichnik's battle skill, applies the 4-stack Breach); Chen Qianyu: Combo skill (wait until Chen Qianyu's and Pogranichnik's combo skills are both lit, then press them together); Pogranichnik: Combo skill (goes out later but lands first, triggering Endministrator's combo skill); Endministrator: Combo skill (press it the moment it lights up, so that Chen Qianyu shatters the Originium Crystal) |
+| Rotation | advanced, part 2: buffs and the first 4-stack Crush: Mimino: Battle skill; Chen Qianyu: Battle skill (triggers Mimino's combo skill); Mimino: Combo skill (hold until Chen Qianyu's combo skill is nearly off cooldown, so that this triggers it); Mimino: Battle skill; Chen Qianyu: Combo skill (hold until Endministrator's combo skill is nearly off cooldown, so that this triggers it); Endministrator: Combo skill; Mimino: Ultimate (at the same time as Endministrator's combo skill; applies Susceptibility); Endministrator: Battle skill (4-stack Crush, shattering the Originium Crystal); Pogranichnik: Ultimate; Pogranichnik: Combo skill (restores SP) |
+| Rotation | advanced, part 3: burst and the second 4-stack Crush: Chen Qianyu: Basic attack (1 full string, then switch to Endministrator); Chen Qianyu: Battle skill → Combo skill; Chen Qianyu: Battle skill (hold until Mimino's combo skill is nearly off cooldown, so that this triggers it); Mimino: Combo skill (triggers Endministrator's combo skill); Endministrator: Combo skill; Chen Qianyu: Ultimate; Endministrator: Ultimate (after the last hit of Chen Qianyu's ultimate has landed; shatters the Originium Crystal); Endministrator: Battle skill (4-stack Crush); Pogranichnik: Combo skill (restores SP). the buffs are gone at the end; use basic attacks for a while until combo skills and SP are back, then start again from part 1 |
+| Reason | The creator says taking Pogranichnik without using Breach costs a fair amount of damage but makes play very simple. |
+| Tip | In the beginner rotation the ultimates slot straight into the short loop: Pogranichnik's as soon as it lights up, Mimino's after her own combo skill, Chen Qianyu's after Endministrator's combo skill, and Endministrator's between that operator's combo skill and Crush. |
+| Tip | SP piles up as the beginner rotation goes on; spend it on one extra battle skill from Chen Qianyu. |
+| Reason | The creator finds the beginner rotation enough to handle most stages comfortably, with no buff uptime to look after. |
+| Reason | The advanced rotation aims to land Endministrator's two Crushes and one ultimate, and Chen Qianyu's one ultimate, under Pogranichnik's 4-stack Breach and Mimino's Amp and Susceptibility. |
+
+| Operator | Weapon (小羊早睡不遭罪, Mr风痕) | Gear set | Note |
+| --- | --- | --- | --- |
+| Endministrator | Grand Vision | Grizzled Edge | Grizzled Edge Armor T1, Grizzled Edge Gauntlets T1, Grizzled Edge Push Knife T1; the fourth piece is normally Æthertech Stabilizer, or Bonekrusha Mask when Stagger uptime is especially good |
+| Chen Qianyu | Lupine Scarlet or Glorious Memory or Rapid Ascent | Type 50 Yinglung | three Type 50 Yinglung pieces (Type 50 Yinglung Heavy Armor T1 and two Type 50 Yinglung Radar T1) plus Redeemer Gloves; any one of the three weapons |
+| Mimino | Star of Tomorrow | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Heavy Slab and Pulser Labs Armor Slab |
+| Pogranichnik | Thermite Cutter | Frontiers | Frontiers LITE Armor, Frontiers LITE Gloves, Frontiers Compressed Slab and Eternal Xiranite Bracing Slab T1 |
+
+### Endministrator Physical team with Lifeng
+
+|  | 小羊早睡不遭罪, Mr风痕 |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Lifeng](/operators/lifeng/) |
+| Note | differs from the Pogranichnik team in one slot, with Lifeng as its only standard 6-star |
+| Rotation | short loop (first two rounds): Mimino: Battle skill; Lifeng: Battle skill (opens together with Mimino's battle skill and triggers Chen Qianyu's combo skill); Chen Qianyu: Combo skill (triggers Mimino's combo skill); Mimino: Combo skill; Endministrator: Combo skill (only once the Vulnerability is on); Endministrator: Battle skill (lands Crush). repeat once Mimino's combo skill is off cooldown |
+| Rotation | round 3: adding Chen Qianyu's and Mimino's ultimates: Lifeng: Battle skill (start once Mimino's combo skill is off cooldown); Chen Qianyu: Combo skill (triggers Mimino's combo skill); Mimino: Combo skill; Basic attack (until Lifeng's combo skill lights up, then tap the combo skills in quick succession); Endministrator: Combo skill (puts on the Originium Crystal); Lifeng: Combo skill (gains Link); Chen Qianyu: Ultimate (at once, using the Link); Mimino: Ultimate (right after, for Susceptibility); Endministrator: Battle skill (after Chen Qianyu's ultimate ends; Crush consumes the Vulnerability) |
+| Reason | The creator does not particularly recommend the Lifeng team: the creator's reason is that Link strengthens direct-damage ultimates and battle skills, which are not the core of Physical teams in version 1.7, so play gets harder without a marked gain in strength. |
+| Tip | In the short loop, do not press Lifeng's combo skill before Endministrator's has appeared, or the Originium Crystal easily ends up out of place. |
+| Reason | Ordered this way, round 3 gives Chen Qianyu's ultimate two Susceptibility effects, Amp, the Originium Crystal and Link all at once. |
+| Tip | After round 3 keep repeating the short sequence, giving Lifeng's Link first to Endministrator's ultimate and then to Lifeng's own. |
+| Tip | In a round where Lifeng's ultimate adds Vulnerability, Endministrator has more of it to consume and can land a 4-stack Crush. |
+| Reason | With a little attention to buff uptime, the Lifeng team deals about as much damage as the Pogranichnik team without Breach. |
+
+| Operator | Weapon (小羊早睡不遭罪, Mr风痕) | Gear set | Note |
+| --- | --- | --- | --- |
+| Endministrator | Grand Vision | Grizzled Edge | Grizzled Edge Armor T1, Grizzled Edge Gauntlets T1, Grizzled Edge Push Knife T1 and Bonekrusha Mask (damage against Staggered targets), which can be swapped for Æthertech Stabilizer (Arts Intensity) |
+| Chen Qianyu | Glorious Memory | Type 50 Yinglung | three Type 50 Yinglung pieces (Type 50 Yinglung Heavy Armor T1 and two Type 50 Yinglung Radar T1) plus Redeemer Gloves |
+| Mimino | Star of Tomorrow | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite Wraps, Eternal Xiranite Heavy Slab and Pulser Labs Armor Slab |
+| Lifeng | Mountain Bearer | Qingbo | Qingbo Heavy Armor, two Qingbo Positioning Kit and Redeemer Gloves |
+
 |  | [猫冬MT](https://www.bilibili.com/video/BV1XGUhzLE3V/) |
 | --- | --- |
 | Reason | For most Physical teams Mimino is a very strong addition: fully built she puts 24.2% Physical Susceptibility on enemies, adds a Vulnerability stack for a net 50 SP each time, and gives teammates in her zone Physical Amp and Protection. |
@@ -269,6 +320,10 @@ sources:
 | Mimino | — | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Heavy Slab and Eternal Xiranite Bracing Slab |
 
 ## Playing tips
+
+|  | [小羊早睡不遭罪, Mr风痕](https://www.bilibili.com/video/BV1rtU7zoE8t/) |
+| --- | --- |
+| Tip | Before fighting with either team, change the combo skill priority so that Mimino comes ahead of Endministrator. |
 
 |  | [猫冬MT](https://www.bilibili.com/video/BV1XGUhzLE3V/) |
 | --- | --- |
