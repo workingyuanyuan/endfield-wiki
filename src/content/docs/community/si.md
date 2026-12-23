@@ -122,6 +122,15 @@ sources:
 | Tip | Without Arcane, use Fluorite: all three of their skills apply inflictions, which keeps the rotation change to a minimum; if you rework the rotation yourself, use Tangtang, who is certainly stronger. |
 | Tip | With Akekuri swapped in, the combo cooldown cut from Si's ultimate probably loses its point; Wulfgard can be used instead and improves the infliction cycle. |
 
+|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ZRJk6PEq8/) |
+| --- | --- |
+| Tip | Si fits best beside a Cryo or Heat main DPS (Yvonne, Last Rite, Laevatain or Rossi); Arcane in the Will form plus one support completes the team, and every team has a stand-in when Arcane is missing. |
+| Tip | The fourth member, the support, follows the main DPS's element: Ardelia or Camille for Heat, Xaihi or Tangtang for Cryo. |
+| Tip | With Si as the main DPS, put her in Team Position 01: the cooldown cut from Proxy's Patronage then lands on her own combo skill, adding damage in the burst phase. |
+| Tip | Team Position 01 need not go to Si: given to Laevatain, her combo skill comes back sooner and Melting Flame builds faster; a sub-DPS like Tangtang or another support works too. |
+| Tip | Swapping Si in for Ardelia in a Heat team of Laevatain, Wulfgard and a 4-star Vanguard usually leaves survival fine; if survival feels tight, swap out Wulfgard or the 4-star Vanguard instead. |
+| Tip | Teams work without Arcane too: Heat teams take Camille and Ardelia instead, Cryo teams Xaihi or Tangtang. |
+
 ### Top-End Yvonne Cryo Squad
 
 |  | 让你爱上学习 |
@@ -230,15 +239,6 @@ sources:
 | --- | --- |
 | Members | [Laevatain](/operators/laevatain/) + [Camille](/operators/camille/) + [Wulfgard](/operators/wulfgard/) + [Si](/operators/si/) |
 | Note | the four named in a reply to a viewer |
-
-|  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1ZRJk6PEq8/) |
-| --- | --- |
-| Tip | Si fits best beside a Cryo or Heat main DPS (Yvonne, Last Rite, Laevatain or Rossi); Arcane in the Will form plus one support completes the team, and every team has a stand-in when Arcane is missing. |
-| Tip | The fourth member, the support, follows the main DPS's element: Ardelia or Camille for Heat, Xaihi or Tangtang for Cryo. |
-| Tip | With Si as the main DPS, put her in Team Position 01: the cooldown cut from Proxy's Patronage then lands on her own combo skill, adding damage in the burst phase. |
-| Tip | Team Position 01 need not go to Si: given to Laevatain, her combo skill comes back sooner and Melting Flame builds faster; a sub-DPS like Tangtang or another support works too. |
-| Tip | Swapping Si in for Ardelia in a Heat team of Laevatain, Wulfgard and a 4-star Vanguard usually leaves survival fine; if survival feels tight, swap out Wulfgard or the 4-star Vanguard instead. |
-| Tip | Teams work without Arcane too: Heat teams take Camille and Ardelia instead, Cryo teams Xaihi or Tangtang. |
 
 ### Last Rite Cryo team
 

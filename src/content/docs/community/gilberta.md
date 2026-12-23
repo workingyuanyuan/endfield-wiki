@@ -65,6 +65,14 @@ sources:
 | Tip | Teams with Gilberta lean toward one burst that kills outright, which suits damage dealers who can fit their damage into 5 s; every damage dealer can manage it, and only Last Rite pairs with her less often, as she needs pure Cryo Infliction. |
 | Tip | Team advice for Gilberta is pointless beyond one rule: if the team has Arts status effects, she can join, and a team that has them should not fear trouble from her Nature Infliction. |
 
+|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
+| --- | --- |
+| Reason | The creator places Gilberta as a Nature supporter: a general Arts buffer and an enemy-grouping controller. |
+| Reason | The creator's reasoning: Gilberta is an Arts supporter tied to Physical Vulnerability (her combo skill adds a Vulnerability stack, her ultimate's buff grows with the stacks, and its Arts Susceptibility is not limited to any element), so a mixed team is clearly her best home, and unlike Liino or Si she is not bound to elements. |
+| Tip | Gilberta can also join Arts teams of any element, though her buff is harder to max there; hence the creator calls her an all-purpose supporter. |
+| Reason | The creator also notes that 'three Vulnerability stacks for one SP cost' cannot be done without Gilberta. |
+| Reason | In pure Arts teams Gilberta may gradually be replaced by dedicated supporters, but in mixed teams she will always have a place. |
+
 ### Gilberta and Kay pairing
 
 |  | 让你爱上学习 |
@@ -97,14 +105,6 @@ sources:
 |  | 让你爱上学习 |
 | --- | --- |
 | Members | [Si](/operators/si/) + [Tangtang](/operators/tangtang/) + [Arcane](/operators/arcane/) + [Gilberta](/operators/gilberta/) |
-
-|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
-| --- | --- |
-| Reason | The creator places Gilberta as a Nature supporter: a general Arts buffer and an enemy-grouping controller. |
-| Reason | The creator's reasoning: Gilberta is an Arts supporter tied to Physical Vulnerability (her combo skill adds a Vulnerability stack, her ultimate's buff grows with the stacks, and its Arts Susceptibility is not limited to any element), so a mixed team is clearly her best home, and unlike Liino or Si she is not bound to elements. |
-| Tip | Gilberta can also join Arts teams of any element, though her buff is harder to max there; hence the creator calls her an all-purpose supporter. |
-| Reason | The creator also notes that 'three Vulnerability stacks for one SP cost' cannot be done without Gilberta. |
-| Reason | In pure Arts teams Gilberta may gradually be replaced by dedicated supporters, but in mixed teams she will always have a place. |
 
 ### 'Lolita' trio
 
