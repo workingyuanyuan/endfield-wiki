@@ -75,5 +75,5 @@ sources:
 
 | Operator | Weapon (Butterfly_Core) | Gear set | Note |
 | --- | --- | --- | --- |
-| Mi Fu | Exemplar | Grizzled Edge or Swordmancer | Grizzled Edge pieces whose main and secondary attributes fit him, plus the Swordmancer kit with Arts Intensity; weapon: his signature weapon or Exemplar |
+| Mi Fu | Exemplar | Grizzled Edge | Grizzled Edge pieces whose main and secondary attributes fit him, plus the Swordmancer kit with Arts Intensity; weapon: his signature weapon or Exemplar |
 | Pogranichnik | Thermite Cutter | Frontiers | Frontiers LITE Armor armor and Frontiers LITE Gloves gloves for Ultimate Gain Efficiency; both kit slots Frontiers O2 Tube, for Physical DMG Bonus |
