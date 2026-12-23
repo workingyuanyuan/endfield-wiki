@@ -63,7 +63,7 @@ A headhunting banner: add it to `records/banners.json` (dates in UTC+8, the 6-st
 
 1. Set `lastVerified` of each page that was read again, and `effectiveDate` to the date of the newest notice used.
 2. `pnpm upstream --write`, then `pnpm upstream` until no line is left (`--write` leaves with 0 whatever differences it reports, and with 2 without writing when the check could not be made), then `pnpm verify`.
-3. What goes live by itself is named in `../WATCH.md`: a diff that touches only `upstream/manifest.json`, or that only replaces a cited notice URL that answers 404 with one on the same host that answers 200. Everything else waits for the owner's Merge.
+3. What goes live by itself is named in `../WATCH.md`: a diff that touches only `upstream/manifest.json`, or that only replaces a cited notice URL that answers 404 with one on the same host that answers 200. `../WATCH.md` also says which other pull requests the scheduled review merges and which wait for the owner's Merge.
 
 `--write` records every notice and operator entry read as known and every cited notice of the current version as it is now. Run it after the pages agree with them, not before: a new update notes notice that is recorded as seen is no longer reported. It cannot hide a game data change or version: those are read from the pages and the pipeline scripts.
 
@@ -71,7 +71,7 @@ A headhunting banner: add it to `records/banners.json` (dates in UTC+8, the 6-st
 
 ## Held lines
 
-`upstream/held.json`, where it exists, maps the first two fields of a line (`"<kind>: <id>"`) to what the line waits on: the owner under a rule, a change to the scripts, a tool the unattended run lacks. A held line prints as `held: <line> — <reason>` and does not count as a difference, and `--write` records neither its notice as known, nor its fingerprint, nor its operator entry. An entry whose line is no longer reported prints as `note: held, not reported: <key>`; remove it then, and when what it waited on is done. A report with held lines only exits 0, so the workflow closes its issue.
+`upstream/held.json`, where it exists, maps the first two fields of a line (`"<kind>: <id>"`) to what the line waits on: the owner under a rule, a change to the scripts, a tool the unattended run lacks. A held line prints as `held: <line> — <reason>` and does not count as a difference, and `--write` records neither its notice as known, nor its fingerprint, nor its operator entry. An entry whose line is no longer reported prints as `note: held, not reported: <key>`; remove it then, and when what it waited on is done. A report with held lines only exits 0, so the daily check closes its issue.
 
 ## Unattended runs
 
@@ -79,6 +79,4 @@ A headhunting banner: add it to `records/banners.json` (dates in UTC+8, the 6-st
 
 ## Schedule
 
-`.github/workflows/upstream.yml` runs the command every day (owner, 2026-11-25; once a week from 2026-11-22, which reported a new version up to six days late) and by hand (`gh workflow run upstream.yml`). A difference on the default branch opens one issue with the label `upstream`, assigned to the owner; later runs replace its text, comment when the kind and id of a line other than a note are added or removed (a new detail on the same kind and id does not comment), and close it when there is no difference. A run that could not make the check fails the workflow and leaves the issue as it is.
-
-GitHub stops scheduled workflows in a public repository after 60 days without activity in it; `gh workflow enable upstream.yml` starts them again.
+The command runs every day (owner, 2026-11-25; once a week from 2026-11-22, which reported a new version up to six days late), from `../site-watch.sh`. `.github/workflows/upstream.yml` makes the same check on GitHub, with an issue labelled `upstream`. It is disabled while the daily watch runs this site's upstream stage, which tracks the check in an issue of its own (`../WATCH.md`, The runner); leave it disabled as long as that stage exists.
