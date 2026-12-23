@@ -53,17 +53,17 @@ sources:
 
 ## Teams and rotations
 
+|  | [Butterfly_Core](https://www.bilibili.com/video/BV1QJykzvEq2/) |
+| --- | --- |
+| Reason | In the old physical teams Pogranichnik was just a tool for applying Breach, so he needed little investment; he never had fitting gear and could not deal damage. |
+| Tip | Without Argent Flow, Pogranichnik still has to apply Breach; the new Frontiers pieces include a kit with Arts Intensity, which adds some Arts Intensity over before to strengthen Breach, so it is a buff for him there too. |
+
 ### physical team
 
 |  | [再见261](https://www.bilibili.com/video/BV15AymzQESE/) |
 | --- | --- |
 | Members | [Argent Flow](/operators/argent-flow/) + [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
 | Note | the creator says new players are all advised to play the physical team; the team on screen is Argent Flow, Endministrator, Chen Qianyu and a level 80 Pogranichnik, with Mi Fu in place of Endministrator in the second combat test and at the end |
-
-|  | [Butterfly_Core](https://www.bilibili.com/video/BV1QJykzvEq2/) |
-| --- | --- |
-| Reason | In the old physical teams Pogranichnik was just a tool for applying Breach, so he needed little investment; he never had fitting gear and could not deal damage. |
-| Tip | Without Argent Flow, Pogranichnik still has to apply Breach; the new Frontiers pieces include a kit with Arts Intensity, which adds some Arts Intensity over before to strengthen Breach, so it is a buff for him there too. |
 
 ### Argent Flow physical team
 
@@ -75,5 +75,5 @@ sources:
 
 | Operator | Weapon (Butterfly_Core) | Gear set | Note |
 | --- | --- | --- | --- |
-| Mi Fu | Exemplar | Grizzled Edge or Swordmancer | Grizzled Edge pieces whose main and secondary attributes fit him, plus the Swordmancer kit with Arts Intensity; weapon: his signature weapon or Exemplar |
+| Mi Fu | Exemplar | Grizzled Edge | Grizzled Edge pieces whose main and secondary attributes fit him, plus the Swordmancer kit with Arts Intensity; weapon: his signature weapon or Exemplar |
 | Pogranichnik | Thermite Cutter | Frontiers | Frontiers LITE Armor armor and Frontiers LITE Gloves gloves for Ultimate Gain Efficiency; both kit slots Frontiers O2 Tube, for Physical DMG Bonus |

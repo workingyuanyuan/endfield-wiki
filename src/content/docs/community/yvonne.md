@@ -129,6 +129,17 @@ sources:
 | --- | --- |
 | Reason | Gilberta is the teammate who fits Yvonne best, for three reasons: pulling enemies together makes early progress and daily map clearing much easier; the Nature Infliction her battle skill leaves is just what Yvonne eats; and the 5-s Arts Susceptibility of her ultimate lines up with Yvonne's burst. |
 
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1ScfFBZE4G/) |
+| --- | --- |
+| Reason | Alesh's battle skill competes with Yvonne for Cryo Infliction, his combo skill needs a consumed Arts Reaction, and his ultimate applies one Cryo Infliction stack directly; so when he joins, give him a charge set or Frontiers so he can use his combo skill and ultimate more for Cryo and buffs, and bring operators such as Gilberta or Estella who Shatter with Physical Vulnerability and consume Solidification to trigger his combo skill. |
+| Reason | The budget single-core team is clear in its logic and easier to pick up, but its ceiling is low; the high-end team has a much higher ceiling but is far more complex to play. |
+| Reason | In a high-end team, at least one or two of the three besides Yvonne must apply Cryo Infliction reliably, at launch essentially Last Rite and Xaihi; then one or two utility operators: Alesh for SP, Ardelia for Corrosion and Susceptibility, Perlica for Electrification, or Gilberta. |
+| Reason | Stacking four Cryo stacks is a chore: Last Rite's and Xaihi's Cryo both hang on Final Strikes, Alesh applies Cryo only with his ultimate, and Estella applies it straight from her battle skill but brings no Arts buff, so she is easily dropped later on. |
+| Tip | The fastest Cryo-stacking loop in version 1.0 is probably two Last Rite battle skills, one Xaihi battle skill and Alesh's ultimate. |
+| Reason | Yvonne needs her teammates' buffs badly, so when high damage is needed, a second support slot besides Xaihi is a must. |
+| Reason | Teammates stealing Cryo stacks and Solidification is a serious problem: Cryo teams split into three styles (multi-stack Infliction, active Solidification, mixed-damage Shatter), and Yvonne needs both stacked Infliction and Solidified enemies, so some teammate always takes her stacks or her Solidification, and one extra battle skill press wrecks the whole loop. |
+| Tip | Without Alesh, Last Rite and Ember, the substitutes are Snowshine, Perlica and Ardelia. |
+
 ### Yvonne everyday team
 
 |  | 叫我棉被, 终末协约攻略组 |
@@ -262,17 +273,6 @@ sources:
 | Reason | The easiest fourth member is Fluorite in Frontiers: its set effect shortens the combo skill cooldown, so one combo skill every loop reliably applies Infliction for free, and an occasional ultimate adds margin; the downside is that she gives no buff at all. |
 | Reason | On a well-built team the fourth slot can go to Alesh: his combo skill triggers only when Yvonne's ultimate consumes Solidification, so an ultimate every loop needs 212% charge efficiency and the 5-star charge weapon Fortmaker is a must; the SP his ultimate and combo skill restore can tighten the loop further, but with less room for error, and one slip easily breaks the rotation. |
 | Tip | In practice the loop runs in 30 s, with Yvonne in her ultimate a third of the time. |
-
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1ScfFBZE4G/) |
-| --- | --- |
-| Reason | Alesh's battle skill competes with Yvonne for Cryo Infliction, his combo skill needs a consumed Arts Reaction, and his ultimate applies one Cryo Infliction stack directly; so when he joins, give him a charge set or Frontiers so he can use his combo skill and ultimate more for Cryo and buffs, and bring operators such as Gilberta or Estella who Shatter with Physical Vulnerability and consume Solidification to trigger his combo skill. |
-| Reason | The budget single-core team is clear in its logic and easier to pick up, but its ceiling is low; the high-end team has a much higher ceiling but is far more complex to play. |
-| Reason | In a high-end team, at least one or two of the three besides Yvonne must apply Cryo Infliction reliably, at launch essentially Last Rite and Xaihi; then one or two utility operators: Alesh for SP, Ardelia for Corrosion and Susceptibility, Perlica for Electrification, or Gilberta. |
-| Reason | Stacking four Cryo stacks is a chore: Last Rite's and Xaihi's Cryo both hang on Final Strikes, Alesh applies Cryo only with his ultimate, and Estella applies it straight from her battle skill but brings no Arts buff, so she is easily dropped later on. |
-| Tip | The fastest Cryo-stacking loop in version 1.0 is probably two Last Rite battle skills, one Xaihi battle skill and Alesh's ultimate. |
-| Reason | Yvonne needs her teammates' buffs badly, so when high damage is needed, a second support slot besides Xaihi is a must. |
-| Reason | Teammates stealing Cryo stacks and Solidification is a serious problem: Cryo teams split into three styles (multi-stack Infliction, active Solidification, mixed-damage Shatter), and Yvonne needs both stacked Infliction and Solidified enemies, so some teammate always takes her stacks or her Solidification, and one extra battle skill press wrecks the whole loop. |
-| Tip | Without Alesh, Last Rite and Ember, the substitutes are Snowshine, Perlica and Ardelia. |
 
 ### Cryo Dream Team
 

@@ -6,12 +6,16 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "Version 1.7, CN server; 4 guides by 唐傀, 爱画画的暮雨, 让你爱上学习 (Bilibili, published 2026-11-23 to 2026-12-16; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.7, CN server; 6 guides by YZ-月咒, 唐傀, 大毛猴猴, 爱画画的暮雨, 让你爱上学习 (Bilibili, published 2026-11-23 to 2026-12-21; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22, 2026-12-23)"
+lastVerified: 2026-12-23
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【超级轮椅】洛茜 x 明河 x 意诀 x 洁尔佩塔| 懒人宝宝核爆轴&装备养成推荐 (Bilibili, YZ-月咒, 2026-12-21)"
+    url: https://www.bilibili.com/video/BV1wPSFz5Ey2/
   - title: "【洛茜复刻攻略】尚能饭否？最能体现终末地配队自由度的红色大运！ (Bilibili, 唐傀, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1pVmUzyEcb/
+  - title: "【终末地】御姐洛茜原理攻略，详细解析+实战，看完轻松上手 (Bilibili, 大毛猴猴, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1QGmmzxE5V/
   - title: "【终末地】洛茜复刻，附着转换，极致爆发的红色大运，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-12-13)"
     url: https://www.bilibili.com/video/BV1egC1zLEXd/
   - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-12-12)"
@@ -67,15 +71,33 @@ sources:
 
 ## Level and skills
 
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1wPSFz5Ey2/) |
+| --- | --- |
+| Tip | For Rossi in the Rossi and Argent Flow nuke team, take the ultimate and combo skill to Mastery 3 first, then the battle skill to Mastery 3 and the basic attack to level 9. |
+| Tip | Argent Flow's skill priority in the Rossi and Argent Flow nuke team: ultimate and combo skill to Mastery 3, then the battle skill (Mastery 3 or level 9), and the basic attack to level 9 last. |
+| Tip | In this team Arcane's combo skill must be at Mastery 3, with the other skills at level 9; the creator's reason is that together with the Frontiers set's 15% cooldown reduction it fits one more Nature Infliction stack into the burst round. |
+| Tip | In the Rossi and Argent Flow nuke team, take Gilberta's ultimate to Mastery 1 and her combo skill to Mastery 3; the latter shortens the cooldown for a smoother feel. |
+
 |  | [唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/) |
 | --- | --- |
 | Tip | Take Rossi's battle skill, combo skill and ultimate to Mastery 3. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QGmmzxE5V/) |
+| --- | --- |
+| Tip | Push Rossi's crit rate as close to 100% as possible; the creator's reason is that her ultimate carries an extra Critical DMG boost. |
+| Tip | Max all of Rossi's skills. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
 | Tip | Rossi's skill order: ultimate > combo skill > battle skill > basic attack; with plenty of resources max them all, otherwise take the ultimate and the combo skill to Mastery 3 first. |
 
 ## Weapons and gear
+
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1wPSFz5Ey2/) |
+| --- | --- |
+| Tip | For steadier crits on Rossi, switch to the crit set: MI Security Armor T1, Redeemer Gloves and two MI Security Scope T1. |
+| Tip | On Rossi, Glorious Memory at potential 0 is well behind her signature Lupine Scarlet; at max potential it makes up some of the damage. |
+| Tip | In the Rossi and Argent Flow nuke team, the creator prefers White Night Nova at potential 1 over Complexed Industry at max potential for Argent Flow. |
 
 | Item | Gain ([唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/)) | Conditions |
 | --- | --- | --- |
@@ -87,6 +109,12 @@ sources:
 | Tip | Rossi's gear is still three MI Security pieces (MI Security Armor T1, MI Security Gloves T1, MI Security Scope T1), with either the Type 50 Yinglung radar or the main-attribute kit LYNX Slab as the fourth. |
 | Tip | At 01, Rossi does about 2% better with the radar than with the main-attribute kit, but as her weapon's potential rises the kit overtakes it, and fully built the kit is stronger; if you are not chasing scores, just use LYNX Slab. |
 | Tip | For a shortened rotation of two combo skills and one enhanced skill, the fourth piece can be the energy-gain standalone Rift Trekker Silver Blade, though damage drops a good deal. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QGmmzxE5V/) |
+| --- | --- |
+| Tip | Rossi must use her signature weapon Lupine Scarlet; the creator's reason is that its damage buff stacks up to 16 times from her crits, so she has to be the controlled operator. |
+| Tip | From potential 2, which adds crit rate, Rossi can wear main-stat gear and stack Attack; at low potential, take gear that secures crit rate first. |
+| Tip | Lupine Scarlet also suits Chen Qianyu as the controlled operator of a physical team; the creator calls it a solid upgrade over Glorious Memory and Rapid Ascent. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
@@ -119,6 +147,104 @@ sources:
 | Tip | The other two slots can go to operators who support Rossi: the all-round supporters Gilberta and Perlica, Si for Heat amplification, and Camille for combos in bulk. |
 | Tip | Cheap Vulnerability users can also help the loop, such as the Crush dealers Mi Fu or Endministrator, who consume Vulnerability for small bursts. |
 | Tip | Kay can make do alongside Rossi as long as she applies Arts Infliction. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QGmmzxE5V/) |
+| --- | --- |
+| Tip | Any support can supply the Arts Infliction, such as Si or Perlica, or even Argent Flow or Wulfgard; for the creator the real question in picking teammates is how to apply Vulnerability while spending little SP. |
+| Reason | The creator calls Gilberta the key teammate: once the enemy has an Arts Reaction her combo skill adds a Vulnerability stack at no SP cost, and the controlled operator's Final Strike triggers Perlica's Electrification to set that up. |
+| Reason | Without Gilberta, the creator turns to Endministrator for Vulnerability: on an enemy without Vulnerability, the battle skill's Crush adds 1 stack, and it consumes the Originium Crystals left by the combo skill, returning 50 SP if Endministrator is at potential 1 or higher; on an enemy that already has Vulnerability, Crush spends the many stacks Rossi's combo leaves. |
+
+|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
+| --- | --- |
+| Reason | As new operators arrived, single-element teams took proper shape and mixed teams gained a new main DPS in Argent Flow, so Rossi is no longer so irreplaceable; the creator stresses she has not fallen out of use, there are simply more options now. |
+| Reason | Rossi's combo skill needs a teammate to apply Arts Infliction first, but it need not be Heat, so the creator finds the condition easy to meet. |
+| Reason | The creator names Si, Camille and Perlica as the best partners for Rossi: her combo skill consuming the Infliction triggers Si's and Camille's combo skills, while Perlica's triggers off any Final Strike by the controlled operator and adds a buff. |
+| Reason | The creator sees Rossi as heavily buff-dependent: lacking a special mechanic like Argent Flow's, she stakes nearly all her damage on the crit of her ultimate's final hit, so someone in the team has to buff her. |
+| Reason | Rossi's battle skill and combo skill both stack Vulnerability efficiently, and Gilberta's buff scales with the Vulnerability stacks, so the creator sees her as Rossi's best partner without question. |
+| Reason | Teams without Gilberta are possible, but they mostly run short loops, and their ultimate burst is indeed weaker. |
+
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
+| --- | --- |
+| Reason | Rossi's arrival unlocked a new use: an Arts status effect readies Gilberta's combo skill, which starts the physical side. |
+| Reason | Rossi's greatest significance is that she started physical–Arts mixed teams, and made Gilberta and physical teams benefit each other for the first time. |
+| Reason | Physical teams used to consume their Vulnerability among themselves, cut off from Arts teams' resources; the Infliction–Vulnerability conversion of Rossi, Argent Flow and Gilberta breaks that wall, and with such an adapter a physical team and an Arts team link up. |
+| Tip | Rossi's basic team logic is unchanged; new candidates are Arcane in the Intellect form, Argent Flow, Si and Kay. |
+
+|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
+| --- | --- |
+| Reason | The creator places Rossi as a mixed Physical/Heat operator who can be the team's main or sub-DPS; her ultimate's burst damage is remarkable. |
+| Reason | Rossi has a great many team options: as the first main DPS of mixed teams, neither newcomers nor veterans with gaps in their roster need fear she will sit unused. |
+| Reason | In the creator's view a mixed team draws on both sides: for physical teams, Rossi's combo skill adds two Vulnerability stacks at once, making her a fine stacker; for Arts teams, her ultimate's rather distinctive Crit DMG multiplier lets her carry as the Arts main DPS. |
+| Reason | Whenever a new Arts supporter or physical operator arrives, Rossi benefits too: Camille and Will-form Arcane, who came after her, and Si and Argent Flow of version 1.6 all make good teammates for her. |
+| Reason | Rossi's weak spot: she cannot loop on her own the way Argent Flow does, and her combo skill needs a teammate to apply Arts Infliction before it starts; that is how the 'Lolita' trio came about. |
+| Reason | Rossi and Gilberta go together especially well, so Gilberta is all but indispensable in Rossi's mixed teams. |
+| Tip | Physical teams depend less on Gilberta: any teammate who applies Arts Infliction is enough to start Rossi. |
+
+### Rossi and Argent Flow nuke team
+
+|  | [YZ-月咒](https://www.bilibili.com/video/BV1wPSFz5Ey2/) |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Argent Flow](/operators/argent-flow/) + [Arcane](/operators/arcane/) or [Antal](/operators/antal/) + [Gilberta](/operators/gilberta/) |
+| Note | Antal can stand in for Arcane, though the play changes somewhat |
+
+#### First charge round
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key | adds Vulnerability, which triggers Argent Flow's combo skill; the Electric Infliction from Argent Flow then triggers those of Arcane and Rossi |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Rossi | Combo skill | E |  |
+| 5 | Argent Flow | Battle skill | Number key | the enhanced battle skill |
+| 6 | Rossi | Combo skill | E | the second combo sequence, only after Argent Flow's enhanced battle skill has finished |
+| 7 | Gilberta | Combo skill | E |  |
+| Note |  |  |  | key order 1EEE → 2EE, with the squad in the order Rossi, Argent Flow, Arcane, Gilberta |
+
+#### Second charge round
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key | adds Vulnerability, which triggers Argent Flow's combo skill; the Electric Infliction from Argent Flow then triggers those of Arcane and Rossi |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Rossi | Combo skill | E |  |
+| 5 | Argent Flow | Battle skill | Number key | the enhanced battle skill |
+| 6 | Rossi | Combo skill | E | the second combo sequence, only after Argent Flow's enhanced battle skill has finished |
+| 7 | Gilberta | Combo skill | E |  |
+| Note |  |  |  | exactly the same as the first; start once Argent Flow's combo skill is off cooldown, shown by the grey bar on the small portraits at the lower left |
+
+#### Burst round
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key |  |
+| 2 | Arcane | Battle skill | Number key | Nature Infliction stack 1; then wait until Arcane's combo skill is off cooldown before the ultimates |
+| 3 | Arcane | Ultimate | Hold number key | Nature Infliction stack 2 |
+| 4 | Arcane | Combo skill | E | Nature Infliction stack 3 |
+| 5 | Gilberta | Ultimate | Hold number key | Nature Infliction stack 4 |
+| 6 | Argent Flow | Ultimate | Hold number key |  |
+| 7 | Rossi | Ultimate | Hold number key |  |
+
+|  | YZ-月咒 |
+| --- | --- |
+| Reason | Compared with the creator's earlier team built on Argent Flow as the only main DPS, this one has a lower damage ceiling but starts faster: a full burst is usually done in 45–50 seconds. |
+| Reason | The routine is two identical charge rounds and one burst round, using no Corrosion and ending on ten Sunderization stacks; the creator believes most players can copy it easily. |
+| Tip | Before the fight, set Arcane's combo skill to first priority for more room for error; putting Arcane in squad slot 1 has the same effect, but the creator advises keeping the slots and changing only the priority, so that the key order can be copied as is. |
+| Tip | In the charge rounds, never use Rossi's second combo sequence before Argent Flow's enhanced battle skill has finished; the creator's reason is that going early eats the Electric Infliction. |
+| Reason | The round yellow lightning icon on the boss counts Sunderization: 3 stacks after the first charge round and 6 after the second; the creator's reason for building it is that more stacks mean a bigger final hit from Argent Flow's ultimate. |
+| Tip | Meet the minimum Ultimate Gain Efficiency the creator lists for each of the four operators, and no ultimate will fall just short in the burst round because of SP returned by potentials. |
+| Reason | The burst round first builds four Nature Infliction stacks; the creator's reason is that Argent Flow's ultimate turns them into four Sunderization stacks, which with the six from the charge rounds makes level-4 Electrification and ten stacks. |
+| Tip | If Arcane's combo skill is still on cooldown at the burst, you can skip it instead of waiting: the finish becomes level-3 Electrification with nine Sunderization stacks, for somewhat less damage but a faster run. |
+| Tip | A faster burst: cast all four ultimates back to back and add Arcane's combo skill last; the creator's reason is that combo cooldowns keep running during ultimates, but it takes quick hands, and pressing late loses damage. |
+| Tip | Falling just short after the two charge rounds despite meeting the charge figures is expected: the four ultimates fill only once Rossi's and Arcane's battle skills open the burst round. |
+| Reason | When the boss is left with plenty of HP after the burst, the creator points to Rossi: without crits her damage is very low. |
+
+| Operator | Weapon (YZ-月咒) | Gear set | Note |
+| --- | --- | --- | --- |
+| Rossi | Lupine Scarlet or Glorious Memory | MI Security | maximum damage set: MI Security Armor T1, MI Security Gloves T1 and MI Security Scope T1 plus Type 50 Yinglung Radar T1, which can be swapped for LYNX Slab. Minimum Ultimate Gain Efficiency for this rotation: 106% at potential 0–3, 100% at potential 4–5 (base 100% plus weapon and gear) |
+| Argent Flow | Lunar Calling or White Night Nova or Complexed Industry | Pulser Labs | Pulser Labs Light Armor, Pulser Labs Light Gauntlets and Pulser Labs Armor Slab plus Hot Work Power Cartridge; in this team White Night Nova at potential 3 ranks above Lunar Calling at potential 0. Minimum Ultimate Gain Efficiency for this rotation: 132% at potential 0–3, 111% at potential 4–5 (base 100% plus weapon and gear) |
+| Arcane | Type 42: Solemn Phalanx or Detonation Unit or Junction Point | Frontiers | Will form; Frontiers LITE Armor, Frontiers LITE Gloves and Frontiers Compressed Slab plus Eternal Xiranite Auxiliary Arm; without the signature weapon, Detonation Unit works. Minimum Ultimate Gain Efficiency for this rotation: 167% at potential 0–3, 141% at potential 4–5 (base 100% plus weapon and gear) |
+| Gilberta | Stanza of Memorials or Delivery Guaranteed or Detonation Unit | Eternal Xiranite | four Eternal Xiranite pieces: Eternal Xiranite Light Armor, Eternal Xiranite Wraps and two Eternal Xiranite Auxiliary Arm; Stanza of Memorials at max potential ranks above the signature Delivery Guaranteed at potential 0. Minimum Ultimate Gain Efficiency for this rotation: 149% at potential 0–3, 121% at potential 4–5 (base 100% plus weapon and gear) |
 
 ### Rossi, Si, Arcane, Gilberta
 
@@ -202,14 +328,83 @@ sources:
 | Members | [Rossi](/operators/rossi/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Perlica](/operators/perlica/) |
 | Note | for a new player who has only built Endministrator, Chen Qianyu and Perlica, those three are fine |
 
-|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
+### Three-limited team
+
+|  | 大毛猴猴 |
 | --- | --- |
-| Reason | As new operators arrived, single-element teams took proper shape and mixed teams gained a new main DPS in Argent Flow, so Rossi is no longer so irreplaceable; the creator stresses she has not fallen out of use, there are simply more options now. |
-| Reason | Rossi's combo skill needs a teammate to apply Arts Infliction first, but it need not be Heat, so the creator finds the condition easy to meet. |
-| Reason | The creator names Si, Camille and Perlica as the best partners for Rossi: her combo skill consuming the Infliction triggers Si's and Camille's combo skills, while Perlica's triggers off any Final Strike by the controlled operator and adds a buff. |
-| Reason | The creator sees Rossi as heavily buff-dependent: lacking a special mechanic like Argent Flow's, she stakes nearly all her damage on the crit of her ultimate's final hit, so someone in the team has to buff her. |
-| Reason | Rossi's battle skill and combo skill both stack Vulnerability efficiently, and Gilberta's buff scales with the Vulnerability stacks, so the creator sees her as Rossi's best partner without question. |
-| Reason | Teams without Gilberta are possible, but they mostly run short loops, and their ultimate burst is indeed weaker. |
+| Members | [Rossi](/operators/rossi/) + [Si](/operators/si/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) |
+| Note | a comfortable loop with moderate SP use in the creator's words; in the demonstration, Raging Drummer (Agony), two rounds take about a minute and a half |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | pins the enemy in place |
+| 2 | Rossi | Final Strike | Hold left click | keep landing Final Strikes as the controlled operator to trigger Perlica's combo skill |
+| 3 | Perlica | Combo skill | E |  |
+| 4 | Gilberta | Combo skill | E |  |
+| 5 | Rossi | Combo skill | E |  |
+| 6 | Si | Combo skill | E |  |
+| 7 | Rossi | Battle skill | Number key | applies the bleed |
+| Note |  |  |  | repeat the same steps for the second round |
+
+#### First burst
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Gilberta | Ultimate | Hold number key |  |
+| 2 | Rossi | Ultimate | Hold number key |  |
+| Note |  |  |  | in the creator's test, Perlica and Si, given charge kits on builds that keep their damage and support buffs, cannot fill their ultimates in the first round, so only these two go |
+
+#### Second burst
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 |  | Ultimate | Hold number key | after repeating the charging steps, all four ultimates |
+
+| Operator | Weapon (大毛猴猴) | Gear set | Note |
+| --- | --- | --- | --- |
+| Si | — | Type 50 Yinglung | three Type 50 Yinglung pieces plus one main-stat kit, pure damage |
+| Perlica | — | Pulser Labs | stacking Arts Intensity |
+| Gilberta | — | Eternal Xiranite | the usual charge build |
+
+### One-limited team
+
+|  | 大毛猴猴 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Perlica](/operators/perlica/) + [Wulfgard](/operators/wulfgard/) + [Endministrator](/operators/endministrator/) |
+| Note | playable without the other limited operators, in the creator's words; Rossi is the only limited one |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Wulfgard | Battle skill | Number key | triggers Wulfgard's combo skill |
+| 2 | Wulfgard | Combo skill | E |  |
+| 3 | Endministrator | Combo skill | E | meanwhile Rossi, as the controlled operator, keeps landing Final Strikes |
+| 4 | Endministrator | Battle skill | Number key | the enemy has no Vulnerability yet, so Crush adds stack 1; it also consumes the Originium Crystals, returning 50 SP if Endministrator is at potential 1 or higher |
+| 5 | Perlica | Combo skill | E |  |
+| 6 | Rossi | Combo skill | E | with Endministrator in the team the stacks matter, so the creator stresses precise timing for the second sequence |
+| 7 | Rossi | Battle skill | Number key | applies the bleed and brings Vulnerability to 4 stacks |
+| 8 | Endministrator | Battle skill | Number key | Crush once SP allows, spending these 4 Vulnerability stacks |
+| Note |  |  |  | the second round is the same; start it with two SP bars, and cast Wulfgard's battle skill before Perlica's combo skill, or it consumes Perlica's Electrification |
+
+#### Burst phase
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key | keeps the enemy bleeding |
+| 2 | Rossi | Combo skill | E |  |
+| 3 |  | Ultimate | Hold number key | the ultimates of Wulfgard, Perlica and Rossi |
+| 4 | Endministrator | Battle skill | Number key | keep using Crush to spend Vulnerability while the Attack buff lasts |
+| Note |  |  |  | Endministrator wears damage gear, so it does not matter if the ultimate is off cycle; after this the loop charges and bursts at once |
+
+| Operator | Weapon (大毛猴猴) | Gear set | Note |
+| --- | --- | --- | --- |
+| Rossi | — | MI Security |  |
+| Perlica | — | Pulser Labs | as in the other team, but with a charge-oriented Qingbo Gloves swapped in |
+| Wulfgard | — | Qingbo | all-out charge build |
+| Endministrator | — | — | the usual Crush damage build |
 
 ### 'Lolita' trio
 
@@ -313,29 +508,12 @@ sources:
 | Members | [Argent Flow](/operators/argent-flow/) + [Mi Fu](/operators/mi-fu/) + [Rossi](/operators/rossi/) + [Arcane](/operators/arcane/) |
 | Note | Arcane in the Will form |
 
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
-| --- | --- |
-| Reason | Rossi's arrival unlocked a new use: an Arts status effect readies Gilberta's combo skill, which starts the physical side. |
-| Reason | Rossi's greatest significance is that she started physical–Arts mixed teams, and made Gilberta and physical teams benefit each other for the first time. |
-| Reason | Physical teams used to consume their Vulnerability among themselves, cut off from Arts teams' resources; the Infliction–Vulnerability conversion of Rossi, Argent Flow and Gilberta breaks that wall, and with such an adapter a physical team and an Arts team link up. |
-| Tip | Rossi's basic team logic is unchanged; new candidates are Arcane in the Intellect form, Argent Flow, Si and Kay. |
-
 ### Rossi and Gilberta with a bridge
 
 |  | 让你爱上学习 |
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Gilberta](/operators/gilberta/) + [Perlica](/operators/perlica/) or [Ardelia](/operators/ardelia/) or [Argent Flow](/operators/argent-flow/) |
 | Reason | Rossi and Gilberta are good teammates who benefit each other, but they still need a way to produce Arts status effects as a bridge between them. |
-
-|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
-| --- | --- |
-| Reason | The creator places Rossi as a mixed Physical/Heat operator who can be the team's main or sub-DPS; her ultimate's burst damage is remarkable. |
-| Reason | Rossi has a great many team options: as the first main DPS of mixed teams, neither newcomers nor veterans with gaps in their roster need fear she will sit unused. |
-| Reason | In the creator's view a mixed team draws on both sides: for physical teams, Rossi's combo skill adds two Vulnerability stacks at once, making her a fine stacker; for Arts teams, her ultimate's rather distinctive Crit DMG multiplier lets her carry as the Arts main DPS. |
-| Reason | Whenever a new Arts supporter or physical operator arrives, Rossi benefits too: Camille and Will-form Arcane, who came after her, and Si and Argent Flow of version 1.6 all make good teammates for her. |
-| Reason | Rossi's weak spot: she cannot loop on her own the way Argent Flow does, and her combo skill needs a teammate to apply Arts Infliction before it starts; that is how the 'Lolita' trio came about. |
-| Reason | Rossi and Gilberta go together especially well, so Gilberta is all but indispensable in Rossi's mixed teams. |
-| Tip | Physical teams depend less on Gilberta: any teammate who applies Arts Infliction is enough to start Rossi. |
 
 ### Newest team
 
@@ -377,6 +555,12 @@ sources:
 | Members | [Argent Flow](/operators/argent-flow/) + [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) |
 
 ## Playing tips
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QGmmzxE5V/) |
+| --- | --- |
+| Tip | In combat, build the fight around Rossi's combo skill; the creator notes both sequences charge her ultimate, and the second also raises crit rate and Critical DMG. |
+| Reason | The creator says Rossi's ultimate hits hardest when the enemy has the bleed from Nicks and Scratches and is also Combusted. |
+| Tip | While charging, use the battle skill and combo skill to keep the enemy bleeding and cycle Vulnerability stacks to fill the ultimate; once full, refresh the bleed with the battle skill (which applies it only to an enemy that already has Vulnerability), cast the combo skill for its crit buff, gather every support buff, then ultimate. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |

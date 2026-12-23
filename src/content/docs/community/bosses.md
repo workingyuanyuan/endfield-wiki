@@ -81,6 +81,43 @@ sources:
 | Tip | The first picks are the Typhoeus team and the Mi Fu Physical team. |
 | Tip | The Laevatain Heat team and the Yvonne Cryo team can both clear it, but they are probably the two most punishing teams to play here. |
 
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QTkyzeEN3/) |
+| --- | --- |
+| Tip | Block the opening meteor with the Originium Sapling from Easy Tools. |
+| Tip | Typhoeus goes airborne with her battle skill and shoots from the air, dodging every ground wave. |
+| Tip | Purrchena deals especially heavy Stagger: after her battle skill blocks the red-circle attack, Triaggelos is soon Staggered. |
+| Reason | On difficulty Ⅷ here, reaching a Stagger Node forcibly interrupts the deadly special ultimate; the creator knocks Triaggelos out of it with Purrchena as it winds up. |
+| Tip | Phase 2 is the hardest, with at least two waves of adds to fight. |
+| Tip | Save Intellect Arcane's ultimate for phase 2 where you can. |
+| Tip | When the damage falls short, keep basic attacking, stay out of meteor range and use ultimates as soon as they are ready. |
+| Tip | After Typhoeus's combo skill, move out quickly to clear the range of the meteor about to land. |
+| Tip | Once clear of the meteor and after Kay's combo skill, go back and eat the Picnic Snack that Kay's ultimate dropped, which brings HP back to a healthy level. |
+| Tip | While the deadly skill charges, the screen is full of red effects; drop the Originium Sapling at the instant the effects clear and the screen flashes white, and it is avoided every time; do not rely on the sound cue, which the creator says is buggy. |
+| Tip | Take a meteor on Typhoeus's passive Protective Barrier while she is Hovering, or, without it, dodge it with an ultimate's invincibility frames. |
+| Reason | Two waves of adds is the steadiest way through phase 2, because killing the adds also takes HP off Triaggelos. |
+| Tip | Phase 2 has only two wide-area skills: when it plants four pillars where you stand, move outward; for the other wide-area attack, stay right next to it, where it cannot hit you. |
+| Tip | There is no need for pressure: the full rewards are easy, and new players can let the small extras go. |
+| Tip | Phase 3 fires a heavy barrage: jump over the bullet rain, then basic attack to break its stealth. |
+| Tip | The heavy barrage is Purrchena's moment: once the stealth is broken, have her charge straight in with a headbutt. |
+| Tip | After landing in phase 3, watch for the huge thick laser: block once with Purrchena's shield, hurry into the inner circle, then cast her battle skill again to put the shield back up, or you will not survive; this is the only tricky part to watch. |
+| Reason | In phase 3 only the big laser is nasty: it is so thick and wide that it blocks the view. |
+| Tip | The creator finds difficulty Ⅶ easier than Ⅵ and recommends everyone play Ⅶ: its ultimate is a free opening, since you can deal damage during it, and with the trick of watching the effects you dodge it every time. |
+| Tip | On difficulty Ⅷ, with no perfect dodge, lean more on Purrchena's shield to block the damage. |
+| Tip | When the big barrage comes, slow it with Intellect Arcane first, then have Purrchena block: without her block it is certain death, and her block stops the meteor and all the bullets. |
+| Reason | It has to go down during this Stagger: otherwise, after the third Stagger, Triaggelos hits far too hard to withstand. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1uv1CzMEp8/) |
+| --- | --- |
+| Tip | On difficulty Ⅷ, aim at its HP, use Final Strikes sparingly and avoid Staggering Triaggelos: every Stagger wipes its Arts Infliction and Vulnerability and permanently raises its ATK, so played this way its ATK is still moderate late in the fight. |
+| Tip | Clear the stronger Aggeloi of the second phase in a single push; as long as Triaggelos gets no chance to call a second wave, the phase is easy. |
+| Reason | Difficulty Ⅷ leaves no room for long Final Strike chains or damage from one spot; damage has to come in short bursts, round by round, which is why physical and Nature teams suit it best and have the easiest time. |
+| Tip | With three lives for Triaggelos and no Final Strikes to regain SP, damage comes slowly: about 6 minutes to clear with well-built operators, 7 to 8 with weaker ones. |
+| Tip | In the second phase, watch where the last summoned enemy is and finish it; only then can you start on Triaggelos. |
+| Tip | In the second phase, when Triaggelos casts its damage-over-time skill, stand in the middle of the arena: the damage covers the outer ring. |
+| Tip | As in a soulslike, wait for Triaggelos to commit: only when it starts charging its big attack do you go in and deal damage, hit once and back off. |
+| Tip | Tank the meteors rather than spend the Originium Sapling on them: keep it for the ultimate Triaggelos casts after three meteors, since that hit unblocked takes out the whole team and the attempt with it. |
+| Tip | By its last life the ATK gain no longer matters: drive Triaggelos into Stagger, then close with two ultimates. |
+
 ### Typhoeus team
 
 |  | 让你爱上学习 |
@@ -148,31 +185,6 @@ sources:
 | Tip | As with Laevatain, the only damage windows are the Stagger and the black-hole phase, and the black-hole phase invites fatal mistakes, so the margin for error is very small. |
 | Reason | The upside is that Yvonne hits hard enough to finish Triaggelos with one rotation during a Stagger. |
 
-|  | [大毛猴猴](https://www.bilibili.com/video/BV1QTkyzeEN3/) |
-| --- | --- |
-| Tip | Block the opening meteor with the Originium Sapling from Easy Tools. |
-| Tip | Typhoeus goes airborne with her battle skill and shoots from the air, dodging every ground wave. |
-| Tip | Purrchena deals especially heavy Stagger: after her battle skill blocks the red-circle attack, Triaggelos is soon Staggered. |
-| Reason | On difficulty Ⅷ here, reaching a Stagger Node forcibly interrupts the deadly special ultimate; the creator knocks Triaggelos out of it with Purrchena as it winds up. |
-| Tip | Phase 2 is the hardest, with at least two waves of adds to fight. |
-| Tip | Save Intellect Arcane's ultimate for phase 2 where you can. |
-| Tip | When the damage falls short, keep basic attacking, stay out of meteor range and use ultimates as soon as they are ready. |
-| Tip | After Typhoeus's combo skill, move out quickly to clear the range of the meteor about to land. |
-| Tip | Once clear of the meteor and after Kay's combo skill, go back and eat the Picnic Snack that Kay's ultimate dropped, which brings HP back to a healthy level. |
-| Tip | While the deadly skill charges, the screen is full of red effects; drop the Originium Sapling at the instant the effects clear and the screen flashes white, and it is avoided every time; do not rely on the sound cue, which the creator says is buggy. |
-| Tip | Take a meteor on Typhoeus's passive Protective Barrier while she is Hovering, or, without it, dodge it with an ultimate's invincibility frames. |
-| Reason | Two waves of adds is the steadiest way through phase 2, because killing the adds also takes HP off Triaggelos. |
-| Tip | Phase 2 has only two wide-area skills: when it plants four pillars where you stand, move outward; for the other wide-area attack, stay right next to it, where it cannot hit you. |
-| Tip | There is no need for pressure: the full rewards are easy, and new players can let the small extras go. |
-| Tip | Phase 3 fires a heavy barrage: jump over the bullet rain, then basic attack to break its stealth. |
-| Tip | The heavy barrage is Purrchena's moment: once the stealth is broken, have her charge straight in with a headbutt. |
-| Tip | After landing in phase 3, watch for the huge thick laser: block once with Purrchena's shield, hurry into the inner circle, then cast her battle skill again to put the shield back up, or you will not survive; this is the only tricky part to watch. |
-| Reason | In phase 3 only the big laser is nasty: it is so thick and wide that it blocks the view. |
-| Tip | The creator finds difficulty Ⅶ easier than Ⅵ and recommends everyone play Ⅶ: its ultimate is a free opening, since you can deal damage during it, and with the trick of watching the effects you dodge it every time. |
-| Tip | On difficulty Ⅷ, with no perfect dodge, lean more on Purrchena's shield to block the damage. |
-| Tip | When the big barrage comes, slow it with Intellect Arcane first, then have Purrchena block: without her block it is certain death, and her block stops the meteor and all the bullets. |
-| Reason | It has to go down during this Stagger: otherwise, after the third Stagger, Triaggelos hits far too hard to withstand. |
-
 ### Nature team
 
 |  | 大毛猴猴 |
@@ -213,18 +225,6 @@ sources:
 | Tip | Kay's ultimate is mainly for giving the healer SP back. |
 | Tip | Land the last arrow with both the Frontiers and the Eternal Xiranite damage buffs active. |
 | Tip | The rotation is not hard; if you can put this team together, it is well worth trying. |
-
-|  | [大毛猴猴](https://www.bilibili.com/video/BV1uv1CzMEp8/) |
-| --- | --- |
-| Tip | On difficulty Ⅷ, aim at its HP, use Final Strikes sparingly and avoid Staggering Triaggelos: every Stagger wipes its Arts Infliction and Vulnerability and permanently raises its ATK, so played this way its ATK is still moderate late in the fight. |
-| Tip | Clear the stronger Aggeloi of the second phase in a single push; as long as Triaggelos gets no chance to call a second wave, the phase is easy. |
-| Reason | Difficulty Ⅷ leaves no room for long Final Strike chains or damage from one spot; damage has to come in short bursts, round by round, which is why physical and Nature teams suit it best and have the easiest time. |
-| Tip | With three lives for Triaggelos and no Final Strikes to regain SP, damage comes slowly: about 6 minutes to clear with well-built operators, 7 to 8 with weaker ones. |
-| Tip | In the second phase, watch where the last summoned enemy is and finish it; only then can you start on Triaggelos. |
-| Tip | In the second phase, when Triaggelos casts its damage-over-time skill, stand in the middle of the arena: the damage covers the outer ring. |
-| Tip | As in a soulslike, wait for Triaggelos to commit: only when it starts charging its big attack do you go in and deal damage, hit once and back off. |
-| Tip | Tank the meteors rather than spend the Originium Sapling on them: keep it for the ultimate Triaggelos casts after three meteors, since that hit unblocked takes out the whole team and the attempt with it. |
-| Tip | By its last life the ATK gain no longer matters: drive Triaggelos into Stagger, then close with two ultimates. |
 
 ### Physical team
 
@@ -268,6 +268,62 @@ sources:
 | Tip | The final duel has single and double red circles; against a double red circle, jump and slam once, then slam once with Purrchena's shield. |
 | Tip | When a red circle appears under your feet, block it with Purrchena's shield, her battle skill I'M NOT SLEEPING!. |
 | Tip | To follow this approach, a Typhoeus team can swap Liino for Purrchena and control Purrchena in phase 3. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1eQCezmE4r/) |
+| --- | --- |
+| Tip | Ardelia is the top pick for this stage: here she is as good as a limited operator. |
+| Tip | Nefarith's flash slash is avoided with a dodge plus one jump. |
+| Tip | Every ground wave has to be jumped. |
+| Tip | After the left-right attacks, take off as soon as the fire wall appears and Dive Attack straight away to break the move. |
+| Tip | Against the triple slash, move a little left and jump, then a little further left and Dive Attack to interrupt it outright. |
+| Tip | Phase 1 is this loop over and over, about 3 minutes, with nothing that needs close attention. |
+| Tip | In phase 2, when that skill flashes red, Dive Attack to break its red circle. |
+| Tip | Every Ankhor here counts hits, and Ardelia breaks them especially fast. |
+| Tip | In this stage, always free the trapped teammate first. |
+| Tip | When Nefarith flaps her wings and gets ready to swoop down, jump and slam the ground at once to stop the move; it frees your teammate as well. |
+| Tip | When the boss's HP runs low at the end, be sure to switch control to Ardelia; never go into phase 3 controlling a member of the physical team, or you die very easily; the Ardelia shown has over 10,000 HP. |
+| Tip | Phase 3 is very simple: just watch for the red ground wave. |
+| Reason | Forget basic attacks in phase 3: they deal no damage; the creator says the point of bringing Ardelia is to waste less time. |
+| Tip | Phase 3 is actually the easiest: if the move falls short of range after you close in, don't worry, the cooldown is back almost at once. |
+| Tip | In phase 3, after breaking the red circle, a Dive Attack Finisher killed Nefarith outright; in the creator's run no damage had been dealt before it. |
+
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1RiCqzsEZd/) |
+| --- | --- |
+| Tip | The creator finds difficulty Ⅷ of this stage a little easier than Nefarious Revealed: Triaggelos: it demands less survivability and little damage, so most teams don't find it hard. |
+| Tip | Nefarith opens with a cross-slash skill that first fires two rounds of energy waves: these cannot be dodged, so jump over them; the fire walls that follow cannot be jumped. |
+| Tip | The cross slash comes in many combinations of waves, directions and fire walls, but however it varies, the answer is the same: make good use of the R-key Xiranite support. |
+| Reason | The creator says that at difficulty 5 the Xiranite support is a heavily weakened version, with a much smaller range than the original and a 14 s cooldown, so every use has to be timed. |
+| Tip | When the first two rounds of the cross slash's energy waves are not fire walls, jump over them where you can and use the time to run toward Nefarith, since running covers ground faster than floating in the air. |
+| Tip | Wait until a fire wall is almost on you before taking off with R; near Nefarith, a green mark over her head means she is in range, and the attack button then gives a Dive Attack that interrupts her. |
+| Tip | Keep watching for vertical energy waves while airborne: they can knock you out of the air. |
+| Tip | While time is stopped, Nefarith teleports next to you and sets up one of two base variants: dodge the quick diagonal slash, and jump the one that leaves a sweep on your left and then on your right. |
+| Tip | From the moment time stops, press dodge as fast as you can; if the quick diagonal slash comes, the dodge fires the instant time resumes and avoids it cleanly. |
+| Tip | If it is the sweep, she takes longer to set it up: mash the space bar once she leaves the first sweep, and you jump the moment time resumes to avoid it. |
+| Tip | In 暴君武装 she may add a ranged attack before the close slash: jump the energy wave and dodge the projectiles; they come paired with the melee moves, so handle the first melee move before the ranged one. |
+| Tip | After Nefarith calls out the two lines that announce this skill, she rises into the air for a long red-circle charge, and unless interrupted she unleashes a huge-area attack that cannot be dodged. |
+| Reason | During the charge she sometimes sends out a mass of purple projectiles that look slow at first, then suddenly fly at you and take you down. |
+| Tip | Treat this aerial charge like the cross slash: close in a little, then fly up and interrupt Nefarith. |
+| Reason | The phase 2 shield comes up very often and is especially nasty for melee operators: while it is up, a controlled melee operator's basic attacks keep getting interrupted before even the second hit, though skills still cast normally. |
+| Tip | In 暴君武装, while shielded she intermittently targets the controlled operator with a red circle and a stream of projectiles; when you see a red circle following you underfoot, hold the sprint button and run. |
+| Tip | No buff icon marks the shield: look for clearly visible red-purple flames on Nefarith, or otherwise go in and find out. |
+| Tip | To end the shield, interrupt the red circle of any of Nefarith's skills; she puts up a new one once she recovers from the interrupt. |
+| Reason | The creator rates the move he calls the "double quake" the most dangerous: the first quake has no red circle and a wide area, a hit launches you so high that the second quake arrives as you land, so any hit means the full damage and can easily wipe the team. |
+| Tip | Against the double quake, take off first: as soon as Nefarith plants her sword and the ground cracks, fly up with R, hold in the air, and drop with a Dive Attack once her red circle appears. |
+| Reason | The rift-tearing move must be interrupted: otherwise, once she tears the rift open she stops time, charges in and spears the controlled operator, which cannot be avoided and takes about two thirds of their HP. |
+| Tip | The rift-tearing move starts by knocking everyone far back: get up at once, rush back to Nefarith and break her charge quickly with a battle skill followed by a combo skill. |
+| Tip | For an interrupt, skills come out faster than the Xiranite support. |
+| Tip | When the dragon form flies up, sends two dragon breaths at the ground and then charges an energy ball during a red-circle charge, handle it like the phase 1 energy waves: jump the two sweeps the breaths create, close in and interrupt with the Xiranite support. |
+| Reason | During the breath bombing the flying Nefarith carries a red circle, but she flies fast and the Xiranite support's range is small: interrupting her means reaching the middle of her flight path, getting airborne early and starting the Dive Attack half a second before she arrives, which takes some practice. |
+| Tip | The creator suggests not bothering with the breath bombing at all and simply leaving its area. |
+| Tip | Fighting up close with a melee operator, the controlled operator is sometimes seized by Nefarith's giant hand and cannot use skills; interrupt the red circle that appears on her at the same time with the other operators' skills. |
+| Tip | A mechanic added by the difficulty Ⅶ modifier: Nefarith periodically pins a random non-controlled operator with an Ankhor, which breaking a red circle does not undo; you have to deal enough damage to that Ankhor to free them. |
+| Tip | While hitting the Ankhor, keep an eye on Nefarith's moves, so she does not catch you out and finish you in one go. |
+| Tip | At difficulty Ⅷ, once phase 2 is below 15% HP a duel begins: the other three operators are pinned and her HP bar barely moves; you win by Staggering Nefarith and landing a Finisher, and only interrupting her red-circle charges builds that Stagger. |
+| Tip | In the duel, skills and Final Strikes build no Stagger on her; interrupted red-circle charges do, and after five of them you can finish her with a Finisher. |
+| Tip | In the duel the Xiranite support's cooldown is back to normal, about two or three seconds, so keep flying up with R and interrupt together with the controlled operator's battle skill. |
+| Tip | For the controlled operator in the final phase the creator recommends operators whose own battle skill triggers their own combo skill, such as Kay, Arcane and Argent Flow; or just roll over it with Ember. |
+| Tip | Players less sure of their control should bring an extra survival slot, or taking too many hits may let Combustion kill the controlled operator. |
+| Tip | In the creator's tests every team except the Typhoeus team clears it easily as long as it brings a healer and handles every red circle, so he gives no team recommendation. |
 
 ### Si–Arcane–Tangtang–Purrchena team
 
@@ -333,24 +389,6 @@ sources:
 | Si | — | Type 50 Yinglung | the Type 50 Yinglung set plus a slab (on screen the same LYNX Slab as Arcane's) |
 | Tangtang | — | Bonekrusha | the Bonekrusha set plus a slab (on screen the same LYNX Slab as Arcane's) |
 | Purrchena | — | LYNX | a full healing loadout: gloves with Will, Strength and Treatment Efficiency, both kits with Will and Treatment Efficiency, and a loose armor piece with Will and Treatment Efficiency; the LYNX 3-piece effect is active, for Treatment Efficiency +90.3% in all |
-
-|  | [大毛猴猴](https://www.bilibili.com/video/BV1eQCezmE4r/) |
-| --- | --- |
-| Tip | Ardelia is the top pick for this stage: here she is as good as a limited operator. |
-| Tip | Nefarith's flash slash is avoided with a dodge plus one jump. |
-| Tip | Every ground wave has to be jumped. |
-| Tip | After the left-right attacks, take off as soon as the fire wall appears and Dive Attack straight away to break the move. |
-| Tip | Against the triple slash, move a little left and jump, then a little further left and Dive Attack to interrupt it outright. |
-| Tip | Phase 1 is this loop over and over, about 3 minutes, with nothing that needs close attention. |
-| Tip | In phase 2, when that skill flashes red, Dive Attack to break its red circle. |
-| Tip | Every Ankhor here counts hits, and Ardelia breaks them especially fast. |
-| Tip | In this stage, always free the trapped teammate first. |
-| Tip | When Nefarith flaps her wings and gets ready to swoop down, jump and slam the ground at once to stop the move; it frees your teammate as well. |
-| Tip | When the boss's HP runs low at the end, be sure to switch control to Ardelia; never go into phase 3 controlling a member of the physical team, or you die very easily; the Ardelia shown has over 10,000 HP. |
-| Tip | Phase 3 is very simple: just watch for the red ground wave. |
-| Reason | Forget basic attacks in phase 3: they deal no damage; the creator says the point of bringing Ardelia is to waste less time. |
-| Tip | Phase 3 is actually the easiest: if the move falls short of range after you close in, don't worry, the cooldown is back almost at once. |
-| Tip | In phase 3, after breaking the red circle, a Dive Attack Finisher killed Nefarith outright; in the creator's run no damage had been dealt before it. |
 
 ### budget ("refugee") team
 
@@ -419,41 +457,3 @@ sources:
 | Operator | Weapon (大毛猴猴) | Gear set | Note |
 | --- | --- | --- | --- |
 | Ardelia | — | LYNX | the LYNX set built for HP; on screen the 3-piece effect is active and the gear adds HP +82.8% |
-
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1RiCqzsEZd/) |
-| --- | --- |
-| Tip | The creator finds difficulty Ⅷ of this stage a little easier than Nefarious Revealed: Triaggelos: it demands less survivability and little damage, so most teams don't find it hard. |
-| Tip | Nefarith opens with a cross-slash skill that first fires two rounds of energy waves: these cannot be dodged, so jump over them; the fire walls that follow cannot be jumped. |
-| Tip | The cross slash comes in many combinations of waves, directions and fire walls, but however it varies, the answer is the same: make good use of the R-key Xiranite support. |
-| Reason | The creator says that at difficulty 5 the Xiranite support is a heavily weakened version, with a much smaller range than the original and a 14 s cooldown, so every use has to be timed. |
-| Tip | When the first two rounds of the cross slash's energy waves are not fire walls, jump over them where you can and use the time to run toward Nefarith, since running covers ground faster than floating in the air. |
-| Tip | Wait until a fire wall is almost on you before taking off with R; near Nefarith, a green mark over her head means she is in range, and the attack button then gives a Dive Attack that interrupts her. |
-| Tip | Keep watching for vertical energy waves while airborne: they can knock you out of the air. |
-| Tip | While time is stopped, Nefarith teleports next to you and sets up one of two base variants: dodge the quick diagonal slash, and jump the one that leaves a sweep on your left and then on your right. |
-| Tip | From the moment time stops, press dodge as fast as you can; if the quick diagonal slash comes, the dodge fires the instant time resumes and avoids it cleanly. |
-| Tip | If it is the sweep, she takes longer to set it up: mash the space bar once she leaves the first sweep, and you jump the moment time resumes to avoid it. |
-| Tip | In 暴君武装 she may add a ranged attack before the close slash: jump the energy wave and dodge the projectiles; they come paired with the melee moves, so handle the first melee move before the ranged one. |
-| Tip | After Nefarith calls out the two lines that announce this skill, she rises into the air for a long red-circle charge, and unless interrupted she unleashes a huge-area attack that cannot be dodged. |
-| Reason | During the charge she sometimes sends out a mass of purple projectiles that look slow at first, then suddenly fly at you and take you down. |
-| Tip | Treat this aerial charge like the cross slash: close in a little, then fly up and interrupt Nefarith. |
-| Reason | The phase 2 shield comes up very often and is especially nasty for melee operators: while it is up, a controlled melee operator's basic attacks keep getting interrupted before even the second hit, though skills still cast normally. |
-| Tip | In 暴君武装, while shielded she intermittently targets the controlled operator with a red circle and a stream of projectiles; when you see a red circle following you underfoot, hold the sprint button and run. |
-| Tip | No buff icon marks the shield: look for clearly visible red-purple flames on Nefarith, or otherwise go in and find out. |
-| Tip | To end the shield, interrupt the red circle of any of Nefarith's skills; she puts up a new one once she recovers from the interrupt. |
-| Reason | The creator rates the move he calls the "double quake" the most dangerous: the first quake has no red circle and a wide area, a hit launches you so high that the second quake arrives as you land, so any hit means the full damage and can easily wipe the team. |
-| Tip | Against the double quake, take off first: as soon as Nefarith plants her sword and the ground cracks, fly up with R, hold in the air, and drop with a Dive Attack once her red circle appears. |
-| Reason | The rift-tearing move must be interrupted: otherwise, once she tears the rift open she stops time, charges in and spears the controlled operator, which cannot be avoided and takes about two thirds of their HP. |
-| Tip | The rift-tearing move starts by knocking everyone far back: get up at once, rush back to Nefarith and break her charge quickly with a battle skill followed by a combo skill. |
-| Tip | For an interrupt, skills come out faster than the Xiranite support. |
-| Tip | When the dragon form flies up, sends two dragon breaths at the ground and then charges an energy ball during a red-circle charge, handle it like the phase 1 energy waves: jump the two sweeps the breaths create, close in and interrupt with the Xiranite support. |
-| Reason | During the breath bombing the flying Nefarith carries a red circle, but she flies fast and the Xiranite support's range is small: interrupting her means reaching the middle of her flight path, getting airborne early and starting the Dive Attack half a second before she arrives, which takes some practice. |
-| Tip | The creator suggests not bothering with the breath bombing at all and simply leaving its area. |
-| Tip | Fighting up close with a melee operator, the controlled operator is sometimes seized by Nefarith's giant hand and cannot use skills; interrupt the red circle that appears on her at the same time with the other operators' skills. |
-| Tip | A mechanic added by the difficulty Ⅶ modifier: Nefarith periodically pins a random non-controlled operator with an Ankhor, which breaking a red circle does not undo; you have to deal enough damage to that Ankhor to free them. |
-| Tip | While hitting the Ankhor, keep an eye on Nefarith's moves, so she does not catch you out and finish you in one go. |
-| Tip | At difficulty Ⅷ, once phase 2 is below 15% HP a duel begins: the other three operators are pinned and her HP bar barely moves; you win by Staggering Nefarith and landing a Finisher, and only interrupting her red-circle charges builds that Stagger. |
-| Tip | In the duel, skills and Final Strikes build no Stagger on her; interrupted red-circle charges do, and after five of them you can finish her with a Finisher. |
-| Tip | In the duel the Xiranite support's cooldown is back to normal, about two or three seconds, so keep flying up with R and interrupt together with the controlled operator's battle skill. |
-| Tip | For the controlled operator in the final phase the creator recommends operators whose own battle skill triggers their own combo skill, such as Kay, Arcane and Argent Flow; or just roll over it with Ember. |
-| Tip | Players less sure of their control should bring an extra survival slot, or taking too many hits may let Combustion kill the controlled operator. |
-| Tip | In the creator's tests every team except the Typhoeus team clears it easily as long as it brings a healer and handles every red circle, so he gives no team recommendation. |

@@ -125,6 +125,11 @@ sources:
 | --- | --- |
 | Reason | Camille can join the Laevatain Heat team for more damage, or form a new Rossi mixed-damage team with Rossi, Mi Fu and Pogranichnik. |
 
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1dD756jESM/) |
+| --- | --- |
+| Reason | Before Camille, Link was hard to get: only Akekuri's ultimate and Lifeng's combo skill gave it, the first rarely and the second hard to control; Camille's Hunter of Transgression gives Link twice in a very short time. |
+| Reason | Camille has two main builds: the Traditional Heat team around Camille and Laevatain, and the mixed team around Camille and Rossi, which has three variants; most of them are covered in the Mi Fu and Rossi guides. |
+
 ### Laevatain Heat team
 
 |  | 叫我棉被, 终末协约攻略组 |
@@ -301,11 +306,6 @@ sources:
 | Ardelia | Dreams of the Starry Beach | Catastrophe | pure support that eases SP sharing in the first round: Catastrophe Heavy Armor T1, Catastrophe Gloves, Catastrophe Filter, LYNX Aegis Injector |
 | Ember | Sundered Prince or Thunderberge or OBJ Heavy Burden | Swordmancer | still faster Stagger: Swordmancer Light Armor, LYNX Gloves and two Swordmancer Micro Filter |
 | Ember | Sundered Prince or Thunderberge or OBJ Heavy Burden | LYNX | survival in high-pressure fights: LYNX Heavy Armor, LYNX Gloves and two LYNX Connector T1 |
-
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1dD756jESM/) |
-| --- | --- |
-| Reason | Before Camille, Link was hard to get: only Akekuri's ultimate and Lifeng's combo skill gave it, the first rarely and the second hard to control; Camille's Hunter of Transgression gives Link twice in a very short time. |
-| Reason | Camille has two main builds: the Traditional Heat team around Camille and Laevatain, and the mixed team around Camille and Rossi, which has three variants; most of them are covered in the Mi Fu and Rossi guides. |
 
 ### Traditional Heat team
 

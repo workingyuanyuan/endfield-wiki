@@ -123,6 +123,12 @@ sources:
 | --- | --- |
 | Reason | The recommended team is the traditional physical team with Pogranichnik, Chen Qianyu and Lifeng; alternatively she forms the new physical–Arts mixed team with Rossi, Gilberta and Perlica, and new players also have the physical Shatter team; her core play is close to that of traditional physical main damage dealers. |
 
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1cT7r6hEiy/) |
+| --- | --- |
+| Reason | Mi Fu has two main team directions: the all-physical Basic Physical Squad, and the Mix Fire Physical Squad with Rossi; there is also a very cheap Cheap Break Ice Squad. |
+| Reason | The Mix Fire Physical Squad is a top-ceiling team, stronger still with Camille; its biggest drawback is the cost, so new players or those with an incomplete roster either get lucky and pull Rossi for the mixed team, or play the cheaper Basic Physical Squad. |
+| Reason | The Link from Akekuri's ultimate and Lifeng's combo skill does nothing for Crush, so it barely raises Mi Fu's damage: in the Basic Physical Squad Lifeng's Link goes to Chen Qianyu or Lifeng himself, in the mixed team mainly to Rossi's ultimate. |
+
 ### traditional physical team
 
 |  | 叫我棉被, 终末协约攻略组 |
@@ -273,12 +279,6 @@ sources:
 | Alesh | Thermite Cutter or Fortmaker | — | faster ultimate cycling and SP recovery: Tide Fall Light Armor, Eternal Xiranite Gloves and two Redeemer Seal |
 | Estella | Beacon of Duty | Eternal Xiranite | team buffs: Bonekrusha Poncho T1, Eternal Xiranite Gloves and two Eternal Xiranite Auxiliary Arm, ideally refined for Ultimate Gain Efficiency; the weapon takes an Essence with Ultimate Gain Efficiency, for a 225% charge threshold so that every damage round has her ultimate |
 | Estella | OBJ Razorhorn or JET or Valiant or Beacon of Duty | Swordmancer | more Stagger, faster: Swordmancer Light Armor, Swordmancer TAC Gauntlets T1 and two Swordmancer NAV Beacon |
-
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1cT7r6hEiy/) |
-| --- | --- |
-| Reason | Mi Fu has two main team directions: the all-physical Basic Physical Squad, and the Mix Fire Physical Squad with Rossi; there is also a very cheap Cheap Break Ice Squad. |
-| Reason | The Mix Fire Physical Squad is a top-ceiling team, stronger still with Camille; its biggest drawback is the cost, so new players or those with an incomplete roster either get lucky and pull Rossi for the mixed team, or play the cheaper Basic Physical Squad. |
-| Reason | The Link from Akekuri's ultimate and Lifeng's combo skill does nothing for Crush, so it barely raises Mi Fu's damage: in the Basic Physical Squad Lifeng's Link goes to Chen Qianyu or Lifeng himself, in the mixed team mainly to Rossi's ultimate. |
 
 ### Basic Physical Squad
 

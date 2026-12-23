@@ -177,7 +177,7 @@ sources:
 
 | Operator | Weapon (高蒯滇) | Gear set | Note |
 | --- | --- | --- | --- |
-| Endministrator | Grand Vision | Grizzled Edge or Swordmancer | the Grizzled Edge set plus a Swordmancer armor with Physical DMG Bonus |
+| Endministrator | Grand Vision | Grizzled Edge | the Grizzled Edge set plus a Swordmancer armor with Physical DMG Bonus |
 | Rossi | — | MI Security | for everyday play two Crit Rate kits, since crits are steadier; for maximum damage, Ultimate DMG Bonus kits from Type 50 Yinglung or Swordmancer |
-| Gilberta | — | Eternal Xiranite or Hot Work | three Eternal Xiranite pieces with Ultimate Gain Efficiency plus a Hot Work kit with Arts Intensity |
-| Argent Flow | Lunar Calling | Frontiers or Pulser Labs | the Frontiers set, two pieces with Ultimate Gain Efficiency and one with Arts Intensity; for a cold start the fourth piece is a Pulser Labs charge kit, and for a warm start it can be an Arts Intensity kit |
+| Gilberta | — | Eternal Xiranite | three Eternal Xiranite pieces with Ultimate Gain Efficiency plus a Hot Work kit with Arts Intensity |
+| Argent Flow | Lunar Calling | Frontiers | the Frontiers set, two pieces with Ultimate Gain Efficiency and one with Arts Intensity; for a cold start the fourth piece is a Pulser Labs charge kit, and for a warm start it can be an Arts Intensity kit |
