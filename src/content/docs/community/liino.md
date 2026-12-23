@@ -16,7 +16,26 @@ sources:
     url: https://www.bilibili.com/video/BV1twuj6EEYf/
   - title: "梨諾：掛機流輔助，電訣搶着要！幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-08-10)"
     url: https://www.youtube.com/watch?v=JdncyOd0cbc
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -107,9 +126,54 @@ sources:
 | --- | --- |
 | Members | [Zhuang Fangyi](/operators/zhuang-fangyi/) + [Perlica](/operators/perlica/) + [Arcane](/operators/arcane/) or [Arclight](/operators/arclight/) + [Liino](/operators/liino/) |
 | Note | Arcane plays in the Will form; place Zhuang Fangyi ahead of Perlica so that her combo skill fires first; Perlica applies Electric Infliction and Electrification; Liino adds large buffs and smooths Zhuang Fangyi's loop with the SP she returns |
-| Rotation | the idea: a charging phase and a burst phase after the ultimate: Liino: Battle skill (at the start, entering Vocalist Stance); Zhuang Fangyi: Battle skill (whenever the enemy has Electrification, dealing damage while charging her ultimate); Zhuang Fangyi: Ultimate (once the energy is full, the burst begins); Zhuang Fangyi: Battle skill (first the free battle skill the ultimate grants); Liino: Ultimate; Arcane: Combo skill → Ultimate; Zhuang Fangyi: Final Strike → Battle skill → Combo skill (then loop in this order). control Zhuang Fangyi and keep up Final Strikes; in most cases press combo skills as soon as they light up |
-| Rotation | the Arclight lineup: charging and burst: Liino: Battle skill (at the start); Perlica: Combo skill (triggered by a Final Strike, applying Electrification, then Arclight's and Liino's combo skills follow); Zhuang Fangyi: Battle skill (consumes the Electrification); Perlica: Battle skill (applies Electric Infliction); Zhuang Fangyi: Basic attack → Combo skill → Battle skill (basic attacks trigger the combo skills, then the battle skill and Arclight's combo skill); Arclight: Ultimate (before the next round's Final Strike lands); Zhuang Fangyi: Combo skill → Battle skill → Battle skill (the combo skill applies Electrification, a battle skill consumes it, then one more battle skill fills the Ultimate Energy); Zhuang Fangyi: Ultimate → Battle skill → Battle skill (the free battle skill first, then one that consumes Electrification); Liino: Ultimate (together with the second battle skill); Arclight: Combo skill; Zhuang Fangyi: Basic attack → Battle skill → Combo skill (then loop in this order). control Zhuang Fangyi on basic attacks and press Arclight's combo skill whenever it lights up |
-| Rotation | four Zhuang Fangyi battle skills reliably inside Liino's ultimate: Zhuang Fangyi: Ultimate → Battle skill (the free battle skill first); Arcane: Combo skill → Ultimate; Zhuang Fangyi: Basic attack (go on just before the third basic attack lands); Liino: Ultimate; Zhuang Fangyi: Battle skill → Combo skill → Battle skill (after the combo skill, skip the third basic attack and cast the battle skill again); Perlica: Combo skill; Zhuang Fangyi: Final Strike (finish the third basic attack as a Final Strike, then repeat). the charging phase stays the same; only Zhuang Fangyi's burst changes |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | the idea: a charging phase and a burst phase after the ultimate |
+| 1 | Liino | Battle skill | Number key | at the start, entering Vocalist Stance |
+| 2 | Zhuang Fangyi | Battle skill | Number key | whenever the enemy has Electrification, dealing damage while charging her ultimate |
+| 3 | Zhuang Fangyi | Ultimate | Hold number key | once the energy is full, the burst begins |
+| 4 | Zhuang Fangyi | Battle skill | Number key | first the free battle skill the ultimate grants |
+| 5 | Liino | Ultimate | Hold number key |  |
+| 6 | Arcane | Combo skill → Ultimate | E → hold number key |  |
+| 7 | Zhuang Fangyi | Final Strike → Battle skill → Combo skill | Hold left click → number key → E | then loop in this order |
+| Note |  |  |  | control Zhuang Fangyi and keep up Final Strikes; in most cases press combo skills as soon as they light up |
+
+#### The Arclight lineup: charging and burst
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | at the start |
+| 2 | Perlica | Combo skill | E | triggered by a Final Strike, applying Electrification, then Arclight's and Liino's combo skills follow |
+| 3 | Zhuang Fangyi | Battle skill | Number key | consumes the Electrification |
+| 4 | Perlica | Battle skill | Number key | applies Electric Infliction |
+| 5 | Zhuang Fangyi | Basic attack → Combo skill → Battle skill | Left click → E → number key | basic attacks trigger the combo skills, then the battle skill and Arclight's combo skill |
+| 6 | Arclight | Ultimate | Hold number key | before the next round's Final Strike lands |
+| 7 | Zhuang Fangyi | Combo skill → Battle skill → Battle skill | E → number key → number key | the combo skill applies Electrification, a battle skill consumes it, then one more battle skill fills the Ultimate Energy |
+| 8 | Zhuang Fangyi | Ultimate → Battle skill → Battle skill | Hold number key → number key → number key | the free battle skill first, then one that consumes Electrification |
+| 9 | Liino | Ultimate | Hold number key | together with the second battle skill |
+| 10 | Arclight | Combo skill | E |  |
+| 11 | Zhuang Fangyi | Basic attack → Battle skill → Combo skill | Left click → number key → E | then loop in this order |
+| Note |  |  |  | control Zhuang Fangyi on basic attacks and press Arclight's combo skill whenever it lights up |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | four Zhuang Fangyi battle skills reliably inside Liino's ultimate |
+| 1 | Zhuang Fangyi | Ultimate → Battle skill | Hold number key → number key | the free battle skill first |
+| 2 | Arcane | Combo skill → Ultimate | E → hold number key |  |
+| 3 | Zhuang Fangyi | Basic attack | Left click | go on just before the third basic attack lands |
+| 4 | Liino | Ultimate | Hold number key |  |
+| 5 | Zhuang Fangyi | Battle skill → Combo skill → Battle skill | Number key → E → number key | after the combo skill, skip the third basic attack and cast the battle skill again |
+| 6 | Perlica | Combo skill | E |  |
+| 7 | Zhuang Fangyi | Final Strike | Hold left click | finish the third basic attack as a Final Strike, then repeat |
+| Note |  |  |  | the charging phase stays the same; only Zhuang Fangyi's burst changes |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Tip | The fourth slot is Arcane or Arclight, decided by potentials and content: with Zhuang Fangyi and Arcane both at potential 0, start with Arclight, who makes 6 battle skills in Zhuang Fangyi's ultimate effortless; at higher potentials, or where content calls for Corrosion, Arcane is the better pick. |
 | Reason | The cost of Arcane is the missing Vanguard: Zhuang Fangyi gets one battle skill fewer in her ultimate than in the Arclight team, in exchange for a bigger buff and easier play; at potential 3 Zhuang Fangyi no longer has this problem and reaches 6 without Arclight. |
 | Tip | In the charging phase, while Liino's combo skill is still cooling down, hold Zhuang Fangyi's battle skill rather than spend the Electrification, and basic attack until it is back: the extra Liino combo skill brings more SP returned and more Ultimate charge. |
@@ -136,9 +200,52 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) or [Wulfgard](/operators/wulfgard/) + [Liino](/operators/liino/) + [Xaihi](/operators/xaihi/) or [Camille](/operators/camille/) |
 | Note | Arcane in the Intellect form as the main damage dealer; the second slot puts another element's infliction on the enemy so that Arcane can set off Corrosion; with Tangtang pair Xaihi, with Wulfgard pair Camille |
-| Rotation | the idea: Liino: Battle skill (at the start, to begin singing); Battle skill (the off-element slot puts another element's infliction on the enemy); Arcane: Battle skill (sets off Corrosion and triggers Liino's combo skill, charging her ultimate); Ultimate (everyone together once all ultimates are charged). control Arcane throughout, keep up basic attacks and press combo skills as soon as they light up |
-| Rotation | the burst with Wulfgard and Camille: Liino: Ultimate; Arcane: Ultimate; Camille: Ultimate (its Heat Infliction lands after a delay); Arcane: Battle skill (before Camille's Heat lands, for a bigger burst inside the ultimates' amp); Wulfgard: Ultimate; Wulfgard: Combo skill; Arcane: Combo skill; Camille: Combo skill (the enhanced combo skill); Arcane: Battle skill (triggers Camille's combo skill); Camille: Combo skill; Arcane: Ultimate (the second-stage ultimate with two Link stacks to finish) |
-| Rotation | with Tangtang and Xaihi: Tangtang: Battle skill; Liino: Battle skill; Tangtang: Combo skill; Xaihi: Battle skill; Arcane: Final Strike (the controlled operator keeps up Final Strikes); Xaihi: Combo skill (the 2nd stack of Cryo Infliction); Arcane: Combo skill → Battle skill (sets off Corrosion and triggers Liino's combo skill; loop until the ultimates are charged); Xaihi: Ultimate; Liino: Ultimate; Arcane: Ultimate; Tangtang: Battle skill → Ultimate; Arcane: Ultimate (combo skills whenever ready, then the second-stage ultimate last) |
+
+#### The idea
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | at the start, to begin singing |
+| 2 |  | Battle skill | Number key | the off-element slot puts another element's infliction on the enemy |
+| 3 | Arcane | Battle skill | Number key | sets off Corrosion and triggers Liino's combo skill, charging her ultimate |
+| 4 |  | Ultimate | Hold number key | everyone together once all ultimates are charged |
+| Note |  |  |  | control Arcane throughout, keep up basic attacks and press combo skills as soon as they light up |
+
+#### The burst with Wulfgard and Camille
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Ultimate | Hold number key |  |
+| 2 | Arcane | Ultimate | Hold number key |  |
+| 3 | Camille | Ultimate | Hold number key | its Heat Infliction lands after a delay |
+| 4 | Arcane | Battle skill | Number key | before Camille's Heat lands, for a bigger burst inside the ultimates' amp |
+| 5 | Wulfgard | Ultimate | Hold number key |  |
+| 6 | Wulfgard | Combo skill | E |  |
+| 7 | Arcane | Combo skill | E |  |
+| 8 | Camille | Combo skill | Number key | the enhanced combo skill |
+| 9 | Arcane | Battle skill | Number key | triggers Camille's combo skill |
+| 10 | Camille | Combo skill | E |  |
+| 11 | Arcane | Ultimate | Hold number key | the second-stage ultimate with two Link stacks to finish |
+
+#### With Tangtang and Xaihi
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key |  |
+| 2 | Liino | Battle skill | Number key |  |
+| 3 | Tangtang | Combo skill | E |  |
+| 4 | Xaihi | Battle skill | Number key |  |
+| 5 | Arcane | Final Strike | Hold left click | the controlled operator keeps up Final Strikes |
+| 6 | Xaihi | Combo skill | E | the 2nd stack of Cryo Infliction |
+| 7 | Arcane | Combo skill → Battle skill | E → number key | sets off Corrosion and triggers Liino's combo skill; loop until the ultimates are charged |
+| 8 | Xaihi | Ultimate | Hold number key |  |
+| 9 | Liino | Ultimate | Hold number key |  |
+| 10 | Arcane | Ultimate | Hold number key |  |
+| 11 | Tangtang | Battle skill → Ultimate | Number key → hold number key |  |
+| 12 | Arcane | Ultimate | Hold number key | combo skills whenever ready, then the second-stage ultimate last |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Reason | Liino fits a Nature team with Intellect Arcane as main DPS because her ultimate gives a very high Nature Amp too; but Tangtang gets none of her amp, so at version 1.4 the lineup is incomplete and waits for a better-suited operator. |
 | Tip | In the Wulfgard and Camille lineup, hold Arcane's battle skill until Wulfgard's combo skill is off cooldown; then all four combo skills light up together and can all go out. |
 | Tip | In the same lineup, make sure the enemy carries one Heat Infliction stack as it nears Stagger. |
@@ -165,9 +272,47 @@ sources:
 | --- | --- |
 | Members | [Zhuang Fangyi](/operators/zhuang-fangyi/) + [Perlica](/operators/perlica/) + [Arcane](/operators/arcane/) or [Arclight](/operators/arclight/) + [Liino](/operators/liino/) |
 | Note | Perlica is the framework; the third slot used to be Arclight for SP, and version 1.4 adds Arcane in support form, which brings much extra Infliction and buffing for free |
-| Rotation | first round: Liino: Battle skill (Vocalist Stance, buffing the team); Perlica: Battle skill (one Electric Infliction stack, meeting Arcane's combo trigger); Arcane: Combo skill (at once; second Electric Infliction stack); Final Strike (by the controlled operator; triggers the combo skills of Zhuang Fangyi and Perlica at once); Zhuang Fangyi: Combo skill (turns the two stacks into level-2 Electrification); Zhuang Fangyi: Battle skill (consumes the level-2 Electrification for three Sunderblades; the consumption also meets Liino's combo trigger); Liino: Combo skill (charges her own ultimate); Perlica: Combo skill (level-1 Electrification); Zhuang Fangyi: Battle skill (after Liino's combo skill is ready again; consumes the level-1 Electrification for two Sunderblades); Liino: Combo skill (a potential-0 Zhuang Fangyi should now have five Sunderblades, and a potential-0 Liino half her charge). the key is to split the combo skills |
-| Rotation | second round: Perlica: Battle skill (once Arcane's combo skill is ready; one Electric Infliction stack); Arcane: Combo skill (second stack); Final Strike (triggers the combo skills of Zhuang Fangyi and Perlica); Zhuang Fangyi: Combo skill → Battle skill (Electrification, then consumed; a potential-0 Zhuang Fangyi now has eight Sunderblades); Perlica: Combo skill (the instant Zhuang Fangyi's battle skill ends); Liino: Combo skill; Zhuang Fangyi: Battle skill (completes Zhuang Fangyi's Ultimate charge and her ninth Sunderblade). with the maximum-Will build, the last Zhuang Fangyi battle skill waits for Liino's combo cooldown so that her fourth combo skill, with the earlier battle skills, makes exactly the 160 Ultimate Energy; with the charge stats on armor and gloves not fully artificed, SP refunds can leave her just short; with the fast-charge build fully artificed, she can cast her ultimate without the fourth combo skill |
-| Rotation | burst: Zhuang Fangyi: Ultimate; Liino: Ultimate (together with Zhuang Fangyi's ultimate); Battle skill → Final Strike → Combo skill (then keep looping Zhuang Fangyi's battle skill and everyone's combo skills); Liino: Battle skill (just before her ultimate ends, to end Cosmovoice Stance early and start the next round sooner; it can be timed for when SP runs dry) |
+
+#### First round
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | Vocalist Stance, buffing the team |
+| 2 | Perlica | Battle skill | Number key | one Electric Infliction stack, meeting Arcane's combo trigger |
+| 3 | Arcane | Combo skill | E | at once; second Electric Infliction stack |
+| 4 |  | Final Strike | Hold left click | by the controlled operator; triggers the combo skills of Zhuang Fangyi and Perlica at once |
+| 5 | Zhuang Fangyi | Combo skill | E | turns the two stacks into level-2 Electrification |
+| 6 | Zhuang Fangyi | Battle skill | Number key | consumes the level-2 Electrification for three Sunderblades; the consumption also meets Liino's combo trigger |
+| 7 | Liino | Combo skill | E | charges her own ultimate |
+| 8 | Perlica | Combo skill | E | level-1 Electrification |
+| 9 | Zhuang Fangyi | Battle skill | Number key | after Liino's combo skill is ready again; consumes the level-1 Electrification for two Sunderblades |
+| 10 | Liino | Combo skill | E | a potential-0 Zhuang Fangyi should now have five Sunderblades, and a potential-0 Liino half her charge |
+| Note |  |  |  | the key is to split the combo skills |
+
+#### Second round
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Perlica | Battle skill | Number key | once Arcane's combo skill is ready; one Electric Infliction stack |
+| 2 | Arcane | Combo skill | E | second stack |
+| 3 |  | Final Strike | Hold left click | triggers the combo skills of Zhuang Fangyi and Perlica |
+| 4 | Zhuang Fangyi | Combo skill → Battle skill | E → number key | Electrification, then consumed; a potential-0 Zhuang Fangyi now has eight Sunderblades |
+| 5 | Perlica | Combo skill | E | the instant Zhuang Fangyi's battle skill ends |
+| 6 | Liino | Combo skill | E |  |
+| 7 | Zhuang Fangyi | Battle skill | Number key | completes Zhuang Fangyi's Ultimate charge and her ninth Sunderblade |
+| Note |  |  |  | with the maximum-Will build, the last Zhuang Fangyi battle skill waits for Liino's combo cooldown so that her fourth combo skill, with the earlier battle skills, makes exactly the 160 Ultimate Energy; with the charge stats on armor and gloves not fully artificed, SP refunds can leave her just short; with the fast-charge build fully artificed, she can cast her ultimate without the fourth combo skill |
+
+#### Burst
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Zhuang Fangyi | Ultimate | Hold number key |  |
+| 2 | Liino | Ultimate | Hold number key | together with Zhuang Fangyi's ultimate |
+| 3 |  | Battle skill → Final Strike → Combo skill | Number key → hold left click → E | then keep looping Zhuang Fangyi's battle skill and everyone's combo skills |
+| 4 | Liino | Battle skill | Number key | just before her ultimate ends, to end Cosmovoice Stance early and start the next round sooner; it can be timed for when SP runs dry |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Liino raises the floor with survival and the ceiling with Amp, an excellent dedicated support for Electric teams. |
 | Reason | Arcane in support form adds a lot of Infliction: Zhuang Fangyi can split her own and Perlica's combo skills and consume level-2 and then level-1 Electrification, building Sunderblades and charge faster; a potential-0 Zhuang Fangyi needed five battle skills and now needs four. |
 | Tip | A potential-0 team's need for Corrosion and Electric Infliction is very uneven, so when Arcane in the Qingbo build casts her battle skill has to be decided in combat. |
@@ -188,9 +333,56 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) or [Perlica](/operators/perlica/) or [Camille](/operators/camille/) or [Akekuri](/operators/akekuri/) or [Wulfgard](/operators/wulfgard/) or [Xaihi](/operators/xaihi/) or [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) or [Wulfgard](/operators/wulfgard/) or [Gilberta](/operators/gilberta/) or [Akekuri](/operators/akekuri/) + [Liino](/operators/liino/) |
 | Note | Arcane in damage form is the main damage dealer, with Corrosion from her battle skill and burst from her ultimate; any operator can take the other-element Infliction slot, Camille first for Heat and Tangtang first for Cryo; the free slot helps recover SP in one way or another, and who takes it depends on the Infliction slot |
-| Rotation | charge rotation 1: Liino: Battle skill (to open); Tangtang: Battle skill (Liino's SP cost is low, so the three battle skills can go back to back; one Cryo Infliction stack, which triggers Tangtang's own combo skill); Xaihi: Battle skill (an Auxiliary Crystal); Tangtang: Combo skill; Final Strike ×2 (triggers Xaihi's combo skill); Xaihi: Combo skill (second Cryo stack; there are now two stacks for Arcane's combo skill, but hold it); Tangtang: Battle skill (third Cryo stack, triggering the combo skills of Arcane and Tangtang: if Tangtang's combo skill was already ready when Xaihi applied the second Cryo stack, cast it then; if not, cast it here together with Arcane's; this extra battle skill in the first round removes the charge uncertainty that the many SP refunds cause); Arcane: Combo skill (puts the enemy in Imprisonment); Arcane: Battle skill (turns the three Cryo stacks into level-3 Corrosion); Liino: Combo skill (charges Liino's ultimate) |
-| Rotation | charge rotation 2: Tangtang: Battle skill (one Cryo stack; consumes the earlier Whirlpool and applies Arts Susceptibility); Tangtang: Combo skill (leaves another Whirlpool); Xaihi: Battle skill (an Auxiliary Crystal); Final Strike ×2; Xaihi: Combo skill (second Cryo stack); Arcane: Combo skill (wait for SP, triggered at about 70 SP); Arcane: Battle skill (before Imprisonment ends, for level-2 Corrosion); Liino: Combo skill. with four charge pieces and fully artificed charge stats, Liino's ultimate is ready here; without artificing, or with three fully artificed Eternal Xiranite charge pieces and the Main Attribute kit, it is ready before the burst rotation really bursts, just as Arcane's ultimate is charged |
-| Rotation | burst rotation: Tangtang: Battle skill (one Cryo stack); Tangtang: Combo skill (leaves a Whirlpool); Xaihi: Battle skill (an Auxiliary Crystal); Arcane: Ultimate; Liino: Ultimate (together with Arcane's ultimate; Nature Amp); Final Strike ×2 (triggers Xaihi's combo skill; Arcane's ultimate turns into Gloompurge Arcana); Xaihi: Combo skill (second Cryo stack); Xaihi: Ultimate (a little more Amp); Arcane: Combo skill (Imprisonment); Arcane: Battle skill (sets off the combo skill's extra damage and applies more Nature and Cryo Susceptibility); Tangtang: Ultimate (if you are quick enough; follow with a dive attack for new Cryo Infliction, turning the Whirlpool into more Arts Susceptibility); Arcane: Ultimate (the second stage, Gloompurge Arcana). after a full damage round, end Liino's Cosmovoice Stance, and the charge rotation lines up with the skill rotation again |
+
+#### Charge rotation 1
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | to open |
+| 2 | Tangtang | Battle skill | Number key | Liino's SP cost is low, so the three battle skills can go back to back; one Cryo Infliction stack, which triggers Tangtang's own combo skill |
+| 3 | Xaihi | Battle skill | Number key | an Auxiliary Crystal |
+| 4 | Tangtang | Combo skill | E |  |
+| 5 |  | Final Strike ×2 | Hold left click ×2 | triggers Xaihi's combo skill |
+| 6 | Xaihi | Combo skill | E | second Cryo stack; there are now two stacks for Arcane's combo skill, but hold it |
+| 7 | Tangtang | Battle skill | Number key | third Cryo stack, triggering the combo skills of Arcane and Tangtang: if Tangtang's combo skill was already ready when Xaihi applied the second Cryo stack, cast it then; if not, cast it here together with Arcane's; this extra battle skill in the first round removes the charge uncertainty that the many SP refunds cause |
+| 8 | Arcane | Combo skill | E | puts the enemy in Imprisonment |
+| 9 | Arcane | Battle skill | Number key | turns the three Cryo stacks into level-3 Corrosion |
+| 10 | Liino | Combo skill | E | charges Liino's ultimate |
+
+#### Charge rotation 2
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key | one Cryo stack; consumes the earlier Whirlpool and applies Arts Susceptibility |
+| 2 | Tangtang | Combo skill | E | leaves another Whirlpool |
+| 3 | Xaihi | Battle skill | Number key | an Auxiliary Crystal |
+| 4 |  | Final Strike ×2 | Hold left click ×2 |  |
+| 5 | Xaihi | Combo skill | E | second Cryo stack |
+| 6 | Arcane | Combo skill | E | wait for SP, triggered at about 70 SP |
+| 7 | Arcane | Battle skill | Number key | before Imprisonment ends, for level-2 Corrosion |
+| 8 | Liino | Combo skill | E |  |
+| Note |  |  |  | with four charge pieces and fully artificed charge stats, Liino's ultimate is ready here; without artificing, or with three fully artificed Eternal Xiranite charge pieces and the Main Attribute kit, it is ready before the burst rotation really bursts, just as Arcane's ultimate is charged |
+
+#### Burst rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key | one Cryo stack |
+| 2 | Tangtang | Combo skill | E | leaves a Whirlpool |
+| 3 | Xaihi | Battle skill | Number key | an Auxiliary Crystal |
+| 4 | Arcane | Ultimate | Hold number key |  |
+| 5 | Liino | Ultimate | Hold number key | together with Arcane's ultimate; Nature Amp |
+| 6 |  | Final Strike ×2 | Hold left click ×2 | triggers Xaihi's combo skill; Arcane's ultimate turns into Gloompurge Arcana |
+| 7 | Xaihi | Combo skill | E | second Cryo stack |
+| 8 | Xaihi | Ultimate | Hold number key | a little more Amp |
+| 9 | Arcane | Combo skill | E | Imprisonment |
+| 10 | Arcane | Battle skill | Number key | sets off the combo skill's extra damage and applies more Nature and Cryo Susceptibility |
+| 11 | Tangtang | Ultimate | Hold number key | if you are quick enough; follow with a dive attack for new Cryo Infliction, turning the Whirlpool into more Arts Susceptibility |
+| 12 | Arcane | Ultimate | Hold number key | the second stage, Gloompurge Arcana |
+| Note |  |  |  | after a full damage round, end Liino's Cosmovoice Stance, and the charge rotation lines up with the skill rotation again |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Liino combines survival, ATK buffs and Nature and Electric Amp, the leading support for Electric teams in version 1.4. |
 | Reason | With Tangtang in the Infliction slot, the free slot can take Xaihi: Xaihi's battle skill plus ultimate give even more Amp than Liino; other rotations leave her out mainly because they give her no chance to cast her battle skill. |
 | Reason | With Akekuri in the Infliction slot, the free slot takes Wulfgard for one more free Infliction that speeds up the loop, so both share the duties of the free and Infliction slots. |

@@ -22,7 +22,26 @@ sources:
     url: https://www.bilibili.com/video/BV1QVmmzRED9/
   - title: "【真的很强】米米诺原理攻略，实战排轴+详解，看完物理队飞升 (Bilibili, 大毛猴猴, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1xKmUzJEnd/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -160,9 +179,52 @@ sources:
 | --- | --- |
 | Members | [Mimino](/operators/mimino/) + [Chen Qianyu](/operators/chen-qianyu/) + [Endministrator](/operators/endministrator/) + [Pogranichnik](/operators/pogranichnik/) |
 | Note | a Physical team with no limited operator, which the creator finds well suited to new players with few operators |
-| Rotation | round 1, charge: 4-stack Breach: Mimino: Battle skill (marks the enemy); Endministrator: Battle skill (Vulnerability stack 1); Chen Qianyu: Combo skill (the three combo skills go out together; Vulnerability stack 2); Mimino: Combo skill (Vulnerability stack 3, also shattering the Originium Crystal from Endministrator's combo skill); Endministrator: Combo skill; Chen Qianyu: Battle skill (Vulnerability stack 4); Chen Qianyu: Final Strike (hold Pogranichnik's battle skill and use Final Strikes until SP is back to about 150); Pogranichnik: Battle skill (turns the 4 Vulnerability stacks into a 4-stack Breach); Pogranichnik: Combo skill; Endministrator: Combo skill (brought out by Pogranichnik's combo skill) |
-| Rotation | round 2, charge: 3-stack Crush: Mimino: Battle skill (start right after round 1, no waiting); Endministrator: Battle skill (Vulnerability stack 1; also consumes the Originium Crystals left from the last round, returning 50 SP if Endministrator is at potential 1 or higher); Chen Qianyu: Combo skill (Vulnerability stack 2); Mimino: Combo skill (Vulnerability stack 3); Endministrator: Battle skill (only once Pogranichnik's combo skill is off cooldown: Crush, consuming the 3 Vulnerability stacks); Pogranichnik: Combo skill; Endministrator: Combo skill |
-| Rotation | round 3, burst: 4-stack Crush: Pogranichnik: Ultimate (start right away, no waiting); Mimino: Battle skill (marks the enemy); Endministrator: Battle skill (Vulnerability stack 1; also consumes the Originium Crystals, returning 50 SP if Endministrator is at potential 1 or higher); Chen Qianyu: Combo skill (once Mimino's combo skill is off cooldown; Vulnerability stack 2); Mimino: Combo skill (Vulnerability stack 3); Mimino: Ultimate (Vulnerability stack 4, also applying Physical Susceptibility); Endministrator: Battle skill (Crush, consuming the 4 Vulnerability stacks); Pogranichnik: Combo skill; Endministrator: Combo skill (puts an Originium Crystal on the enemy); Chen Qianyu: Ultimate; Endministrator: Ultimate (only after all of Chen Qianyu's ultimate damage has landed; it consumes the Originium Crystal for the last burst) |
+
+#### Round 1, charge: 4-stack Breach
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒, 萌新-blbl, InorI_望) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | marks the enemy |
+| 2 | Endministrator | Battle skill | Number key | Vulnerability stack 1 |
+| 3 | Chen Qianyu | Combo skill | E | the three combo skills go out together; Vulnerability stack 2 |
+| 4 | Mimino | Combo skill | E | Vulnerability stack 3, also shattering the Originium Crystal from Endministrator's combo skill |
+| 5 | Endministrator | Combo skill | E |  |
+| 6 | Chen Qianyu | Battle skill | Number key | Vulnerability stack 4 |
+| 7 | Chen Qianyu | Final Strike | Hold left click | hold Pogranichnik's battle skill and use Final Strikes until SP is back to about 150 |
+| 8 | Pogranichnik | Battle skill | Number key | turns the 4 Vulnerability stacks into a 4-stack Breach |
+| 9 | Pogranichnik | Combo skill | E |  |
+| 10 | Endministrator | Combo skill | E | brought out by Pogranichnik's combo skill |
+
+#### Round 2, charge: 3-stack Crush
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒, 萌新-blbl, InorI_望) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | start right after round 1, no waiting |
+| 2 | Endministrator | Battle skill | Number key | Vulnerability stack 1; also consumes the Originium Crystals left from the last round, returning 50 SP if Endministrator is at potential 1 or higher |
+| 3 | Chen Qianyu | Combo skill | E | Vulnerability stack 2 |
+| 4 | Mimino | Combo skill | E | Vulnerability stack 3 |
+| 5 | Endministrator | Battle skill | Number key | only once Pogranichnik's combo skill is off cooldown: Crush, consuming the 3 Vulnerability stacks |
+| 6 | Pogranichnik | Combo skill | E |  |
+| 7 | Endministrator | Combo skill | E |  |
+
+#### Round 3, burst: 4-stack Crush
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒, 萌新-blbl, InorI_望) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key | start right away, no waiting |
+| 2 | Mimino | Battle skill | Number key | marks the enemy |
+| 3 | Endministrator | Battle skill | Number key | Vulnerability stack 1; also consumes the Originium Crystals, returning 50 SP if Endministrator is at potential 1 or higher |
+| 4 | Chen Qianyu | Combo skill | E | once Mimino's combo skill is off cooldown; Vulnerability stack 2 |
+| 5 | Mimino | Combo skill | E | Vulnerability stack 3 |
+| 6 | Mimino | Ultimate | Hold number key | Vulnerability stack 4, also applying Physical Susceptibility |
+| 7 | Endministrator | Battle skill | Number key | Crush, consuming the 4 Vulnerability stacks |
+| 8 | Pogranichnik | Combo skill | E |  |
+| 9 | Endministrator | Combo skill | E | puts an Originium Crystal on the enemy |
+| 10 | Chen Qianyu | Ultimate | Hold number key |  |
+| 11 | Endministrator | Ultimate | Hold number key | only after all of Chen Qianyu's ultimate damage has landed; it consumes the Originium Crystal for the last burst |
+
+|  | YZ-月咒, 萌新-blbl, InorI_望 |
+| --- | --- |
 | Reason | The creator built this rotation so that a Physical team with Endministrator gets its damage without demanding inputs, in an order that is easy to memorise. |
 | Reason | "434" counts the stacks of the three rounds, two charge rounds and one burst: a 4-stack Breach, a 3-stack Crush, then a 4-stack Crush. |
 | Reason | The burst round lines up with the Stagger Nodes of most bosses. |
@@ -190,10 +252,68 @@ sources:
 | --- | --- |
 | Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Pogranichnik](/operators/pogranichnik/) |
 | Note | a Physical team for new players, with Pogranichnik as its only standard 6-star |
-| Rotation | beginner: short loop without Breach: Mimino: Battle skill; Chen Qianyu: Battle skill; Chen Qianyu: Combo skill; Mimino: Combo skill; Endministrator: Combo skill (only after Mimino's combo skill has added Vulnerability); Endministrator: Battle skill (consumes the Originium Crystal and lands a 3-stack Crush); Pogranichnik: Combo skill (triggered along the way by the previous step). repeat once everyone's combo skill is off cooldown; with the setup the creator demonstrates, the ultimates fill by the third pass; with other potentials the charge gear can be adjusted |
-| Rotation | advanced, part 1: opening and 4-stack Breach: Mimino: Battle skill; Chen Qianyu: Battle skill; Chen Qianyu: Combo skill (triggers Mimino's and Endministrator's combo skills); Mimino: Combo skill; Endministrator: Combo skill; Chen Qianyu: Basic attack (3 full strings, until Endministrator's combo skill is nearly off cooldown; one more string makes SP more comfortable); Pogranichnik: Battle skill; Chen Qianyu: Battle skill (with Pogranichnik's battle skill, applies the 4-stack Breach); Chen Qianyu: Combo skill (wait until Chen Qianyu's and Pogranichnik's combo skills are both lit, then press them together); Pogranichnik: Combo skill (goes out later but lands first, triggering Endministrator's combo skill); Endministrator: Combo skill (press it the moment it lights up, so that Chen Qianyu shatters the Originium Crystal) |
-| Rotation | advanced, part 2: buffs and the first 4-stack Crush: Mimino: Battle skill; Chen Qianyu: Battle skill (triggers Mimino's combo skill); Mimino: Combo skill (hold until Chen Qianyu's combo skill is nearly off cooldown, so that this triggers it); Mimino: Battle skill; Chen Qianyu: Combo skill (hold until Endministrator's combo skill is nearly off cooldown, so that this triggers it); Endministrator: Combo skill; Mimino: Ultimate (at the same time as Endministrator's combo skill; applies Susceptibility); Endministrator: Battle skill (4-stack Crush, shattering the Originium Crystal); Pogranichnik: Ultimate; Pogranichnik: Combo skill (restores SP) |
-| Rotation | advanced, part 3: burst and the second 4-stack Crush: Chen Qianyu: Basic attack (1 full string, then switch to Endministrator); Chen Qianyu: Battle skill → Combo skill; Chen Qianyu: Battle skill (hold until Mimino's combo skill is nearly off cooldown, so that this triggers it); Mimino: Combo skill (triggers Endministrator's combo skill); Endministrator: Combo skill; Chen Qianyu: Ultimate; Endministrator: Ultimate (after the last hit of Chen Qianyu's ultimate has landed; shatters the Originium Crystal); Endministrator: Battle skill (4-stack Crush); Pogranichnik: Combo skill (restores SP). the buffs are gone at the end; use basic attacks for a while until combo skills and SP are back, then start again from part 1 |
+
+#### Beginner: short loop without Breach
+
+|  | Operator | Action | Keys (PC) | When and how (小羊早睡不遭罪, Mr风痕) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key |  |
+| 2 | Chen Qianyu | Battle skill | Number key |  |
+| 3 | Chen Qianyu | Combo skill | E |  |
+| 4 | Mimino | Combo skill | E |  |
+| 5 | Endministrator | Combo skill | E | only after Mimino's combo skill has added Vulnerability |
+| 6 | Endministrator | Battle skill | Number key | consumes the Originium Crystal and lands a 3-stack Crush |
+| 7 | Pogranichnik | Combo skill | E | triggered along the way by the previous step |
+| Note |  |  |  | repeat once everyone's combo skill is off cooldown; with the setup the creator demonstrates, the ultimates fill by the third pass; with other potentials the charge gear can be adjusted |
+
+#### Advanced, part 1: opening and 4-stack Breach
+
+|  | Operator | Action | Keys (PC) | When and how (小羊早睡不遭罪, Mr风痕) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key |  |
+| 2 | Chen Qianyu | Battle skill | Number key |  |
+| 3 | Chen Qianyu | Combo skill | E | triggers Mimino's and Endministrator's combo skills |
+| 4 | Mimino | Combo skill | E |  |
+| 5 | Endministrator | Combo skill | E |  |
+| 6 | Chen Qianyu | Basic attack | Left click | 3 full strings, until Endministrator's combo skill is nearly off cooldown; one more string makes SP more comfortable |
+| 7 | Pogranichnik | Battle skill | Number key |  |
+| 8 | Chen Qianyu | Battle skill | Number key | with Pogranichnik's battle skill, applies the 4-stack Breach |
+| 9 | Chen Qianyu | Combo skill | E | wait until Chen Qianyu's and Pogranichnik's combo skills are both lit, then press them together |
+| 10 | Pogranichnik | Combo skill | E | goes out later but lands first, triggering Endministrator's combo skill |
+| 11 | Endministrator | Combo skill | E | press it the moment it lights up, so that Chen Qianyu shatters the Originium Crystal |
+
+#### Advanced, part 2: buffs and the first 4-stack Crush
+
+|  | Operator | Action | Keys (PC) | When and how (小羊早睡不遭罪, Mr风痕) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key |  |
+| 2 | Chen Qianyu | Battle skill | Number key | triggers Mimino's combo skill |
+| 3 | Mimino | Combo skill | E | hold until Chen Qianyu's combo skill is nearly off cooldown, so that this triggers it |
+| 4 | Mimino | Battle skill | Number key |  |
+| 5 | Chen Qianyu | Combo skill | E | hold until Endministrator's combo skill is nearly off cooldown, so that this triggers it |
+| 6 | Endministrator | Combo skill | E |  |
+| 7 | Mimino | Ultimate | Hold number key | at the same time as Endministrator's combo skill; applies Susceptibility |
+| 8 | Endministrator | Battle skill | Number key | 4-stack Crush, shattering the Originium Crystal |
+| 9 | Pogranichnik | Ultimate | Hold number key |  |
+| 10 | Pogranichnik | Combo skill | E | restores SP |
+
+#### Advanced, part 3: burst and the second 4-stack Crush
+
+|  | Operator | Action | Keys (PC) | When and how (小羊早睡不遭罪, Mr风痕) |
+| --- | --- | --- | --- | --- |
+| 1 | Chen Qianyu | Basic attack | Left click | 1 full string, then switch to Endministrator |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E |  |
+| 3 | Chen Qianyu | Battle skill | Number key | hold until Mimino's combo skill is nearly off cooldown, so that this triggers it |
+| 4 | Mimino | Combo skill | E | triggers Endministrator's combo skill |
+| 5 | Endministrator | Combo skill | E |  |
+| 6 | Chen Qianyu | Ultimate | Hold number key |  |
+| 7 | Endministrator | Ultimate | Hold number key | after the last hit of Chen Qianyu's ultimate has landed; shatters the Originium Crystal |
+| 8 | Endministrator | Battle skill | Number key | 4-stack Crush |
+| 9 | Pogranichnik | Combo skill | E | restores SP |
+| Note |  |  |  | the buffs are gone at the end; use basic attacks for a while until combo skills and SP are back, then start again from part 1 |
+
+|  | 小羊早睡不遭罪, Mr风痕 |
+| --- | --- |
 | Reason | The creator says taking Pogranichnik without using Breach costs a fair amount of damage but makes play very simple. |
 | Tip | In the beginner rotation the ultimates slot straight into the short loop: Pogranichnik's as soon as it lights up, Mimino's after her own combo skill, Chen Qianyu's after Endministrator's combo skill, and Endministrator's between that operator's combo skill and Crush. |
 | Tip | SP piles up as the beginner rotation goes on; spend it on one extra battle skill from Chen Qianyu. |
@@ -213,8 +333,36 @@ sources:
 | --- | --- |
 | Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Lifeng](/operators/lifeng/) |
 | Note | differs from the Pogranichnik team in one slot, with Lifeng as its only standard 6-star |
-| Rotation | short loop (first two rounds): Mimino: Battle skill; Lifeng: Battle skill (opens together with Mimino's battle skill and triggers Chen Qianyu's combo skill); Chen Qianyu: Combo skill (triggers Mimino's combo skill); Mimino: Combo skill; Endministrator: Combo skill (only once the Vulnerability is on); Endministrator: Battle skill (lands Crush). repeat once Mimino's combo skill is off cooldown |
-| Rotation | round 3: adding Chen Qianyu's and Mimino's ultimates: Mimino: Battle skill (cast it after the previous round's Crush, so that the Defender is on the enemy); Lifeng: Battle skill (start once Mimino's combo skill is off cooldown); Chen Qianyu: Combo skill (triggers Mimino's combo skill); Mimino: Combo skill; Basic attack (until Lifeng's combo skill lights up, then tap the combo skills in quick succession); Endministrator: Combo skill (puts on the Originium Crystal); Lifeng: Combo skill (gains Link); Chen Qianyu: Ultimate (at once, using the Link); Mimino: Ultimate (right after, for Susceptibility); Endministrator: Battle skill (after Chen Qianyu's ultimate ends; Crush consumes the Vulnerability) |
+
+#### Short loop (first two rounds)
+
+|  | Operator | Action | Keys (PC) | When and how (小羊早睡不遭罪, Mr风痕) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key |  |
+| 2 | Lifeng | Battle skill | Number key | opens together with Mimino's battle skill and triggers Chen Qianyu's combo skill |
+| 3 | Chen Qianyu | Combo skill | E | triggers Mimino's combo skill |
+| 4 | Mimino | Combo skill | E |  |
+| 5 | Endministrator | Combo skill | E | only once the Vulnerability is on |
+| 6 | Endministrator | Battle skill | Number key | lands Crush |
+| Note |  |  |  | repeat once Mimino's combo skill is off cooldown |
+
+#### Round 3: adding Chen Qianyu's and Mimino's ultimates
+
+|  | Operator | Action | Keys (PC) | When and how (小羊早睡不遭罪, Mr风痕) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | cast it after the previous round's Crush, so that the Defender is on the enemy |
+| 2 | Lifeng | Battle skill | Number key | start once Mimino's combo skill is off cooldown |
+| 3 | Chen Qianyu | Combo skill | E | triggers Mimino's combo skill |
+| 4 | Mimino | Combo skill | E |  |
+| 5 |  | Basic attack | Left click | until Lifeng's combo skill lights up, then tap the combo skills in quick succession |
+| 6 | Endministrator | Combo skill | E | puts on the Originium Crystal |
+| 7 | Lifeng | Combo skill | E | gains Link |
+| 8 | Chen Qianyu | Ultimate | Hold number key | at once, using the Link |
+| 9 | Mimino | Ultimate | Hold number key | right after, for Susceptibility |
+| 10 | Endministrator | Battle skill | Number key | after Chen Qianyu's ultimate ends; Crush consumes the Vulnerability |
+
+|  | 小羊早睡不遭罪, Mr风痕 |
+| --- | --- |
 | Reason | The creator does not particularly recommend the Lifeng team: the creator's reason is that Link strengthens direct-damage ultimates and battle skills, which are not the core of Physical teams in version 1.7, so play gets harder without a marked gain in strength. |
 | Tip | In the short loop, do not press Lifeng's combo skill before Endministrator's has appeared, or the Originium Crystal easily ends up out of place. |
 | Reason | Ordered this way, round 3 gives Chen Qianyu's ultimate two Susceptibility effects, Amp, the Originium Crystal and Link all at once. |
@@ -290,7 +438,20 @@ sources:
 | --- | --- |
 | Members | [Mi Fu](/operators/mi-fu/) or [Endministrator](/operators/endministrator/) or [Da Pan](/operators/da-pan/) + [Mimino](/operators/mimino/) + [Argent Flow](/operators/argent-flow/) or [Lifeng](/operators/lifeng/) or [Pogranichnik](/operators/pogranichnik/) or [Da Pan](/operators/da-pan/) + [Chen Qianyu](/operators/chen-qianyu/) |
 | Note | Mimino goes into a Physical team as its supporter; Mi Fu may be swapped for Endministrator or Da Pan, Argent Flow for Lifeng, Pogranichnik or Da Pan |
-| Rotation | Mimino: Battle skill (plants a bomb first); Chen Qianyu: Battle skill (adds 1 Vulnerability stack, bringing out the combo skills that follow); Chen Qianyu: Combo skill; Argent Flow: Combo skill; Mimino: Combo skill (detonates the bomb; together with Chen Qianyu's combo skill, this adds two more stacks, for 3 Vulnerability stacks on the enemy); Argent Flow: Battle skill (the enhanced battle skill; it consumes the Electric Infliction left by the combo skill of Argent Flow and adds the fourth Vulnerability stack); Mi Fu: Combo skill; Mi Fu: Battle skill ×2 (lands the Crush). with other teammates the approach stays much the same |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (梦轩dada) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | plants a bomb first |
+| 2 | Chen Qianyu | Battle skill | Number key | adds 1 Vulnerability stack, bringing out the combo skills that follow |
+| 3 | Chen Qianyu | Combo skill | E |  |
+| 4 | Argent Flow | Combo skill | E |  |
+| 5 | Mimino | Combo skill | E | detonates the bomb; together with Chen Qianyu's combo skill, this adds two more stacks, for 3 Vulnerability stacks on the enemy |
+| 6 | Argent Flow | Battle skill | Number key | the enhanced battle skill; it consumes the Electric Infliction left by the combo skill of Argent Flow and adds the fourth Vulnerability stack |
+| 7 | Mi Fu | Combo skill | E |  |
+| 8 | Mi Fu | Battle skill ×2 | Number key ×2 | lands the Crush |
+| Note |  |  |  | with other teammates the approach stays much the same |
 
 | Operator | Weapon (梦轩dada) | Gear set | Note |
 | --- | --- | --- | --- |
@@ -309,7 +470,36 @@ sources:
 | --- | --- |
 | Members | [Mimino](/operators/mimino/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
 | Note | a very low-investment team |
-| Rotation | opening and first cycle: Mimino: Battle skill (to open); Chen Qianyu: Battle skill (as fast as possible); Combo skill (every combo skill available, as fast as possible; the enemy is at 3 Vulnerability stacks); Basic attack (keep attacking with the controlled operator until SP is close to two bars); Chen Qianyu: Battle skill (Vulnerability stack 4); Mimino: Battle skill (throw a bomb, then watch the combo cooldowns); Pogranichnik: Battle skill (Breach, as soon as everyone's combo skill is off cooldown); Pogranichnik: Combo skill (restores SP); Endministrator: Combo skill; Endministrator: Battle skill (right away; Vulnerability stack 1; also consumes the Originium Crystals left by the combo skill, returning 50 SP if Endministrator is at potential 1 or higher); Chen Qianyu: Combo skill; Mimino: Combo skill (the enemy is at 3 Vulnerability stacks); Mimino: Battle skill (one more bomb finishes charging her ultimate); Mimino: Ultimate (Physical Susceptibility); Chen Qianyu: Ultimate (at the same time, to benefit from Breach and all of Mimino's buffs); Endministrator: Battle skill (Crush, not at once: the zone lasts nearly 10 s, so wait until Pogranichnik's combo skill is off cooldown); Pogranichnik: Combo skill; Endministrator: Combo skill; Endministrator: Battle skill (Vulnerability stack 1); Chen Qianyu: Combo skill; Mimino: Combo skill; Endministrator: Battle skill (a 3-stack Crush this time, once Pogranichnik's and Endministrator's combo skills are off cooldown) |
+
+#### Opening and first cycle
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | to open |
+| 2 | Chen Qianyu | Battle skill | Number key | as fast as possible |
+| 3 |  | Combo skill | E | every combo skill available, as fast as possible; the enemy is at 3 Vulnerability stacks |
+| 4 |  | Basic attack | Left click | keep attacking with the controlled operator until SP is close to two bars |
+| 5 | Chen Qianyu | Battle skill | Number key | Vulnerability stack 4 |
+| 6 | Mimino | Battle skill | Number key | throw a bomb, then watch the combo cooldowns |
+| 7 | Pogranichnik | Battle skill | Number key | Breach, as soon as everyone's combo skill is off cooldown |
+| 8 | Pogranichnik | Combo skill | E | restores SP |
+| 9 | Endministrator | Combo skill | E |  |
+| 10 | Endministrator | Battle skill | Number key | right away; Vulnerability stack 1; also consumes the Originium Crystals left by the combo skill, returning 50 SP if Endministrator is at potential 1 or higher |
+| 11 | Chen Qianyu | Combo skill | E |  |
+| 12 | Mimino | Combo skill | E | the enemy is at 3 Vulnerability stacks |
+| 13 | Mimino | Battle skill | Number key | one more bomb finishes charging her ultimate |
+| 14 | Mimino | Ultimate | Hold number key | Physical Susceptibility |
+| 15 | Chen Qianyu | Ultimate | Hold number key | at the same time, to benefit from Breach and all of Mimino's buffs |
+| 16 | Endministrator | Battle skill | Number key | Crush, not at once: the zone lasts nearly 10 s, so wait until Pogranichnik's combo skill is off cooldown |
+| 17 | Pogranichnik | Combo skill | E |  |
+| 18 | Endministrator | Combo skill | E |  |
+| 19 | Endministrator | Battle skill | Number key | Vulnerability stack 1 |
+| 20 | Chen Qianyu | Combo skill | E |  |
+| 21 | Mimino | Combo skill | E |  |
+| 22 | Endministrator | Battle skill | Number key | a 3-stack Crush this time, once Pogranichnik's and Endministrator's combo skills are off cooldown |
+
+|  | 大毛猴猴 |
+| --- | --- |
 | Reason | The creator finds this team's burst very concentrated: almost all of its damage is in with only about half of Breach's duration gone. |
 | Tip | After the first cycle, repeat: Pogranichnik's combo skill, Endministrator's combo skill, Endministrator's battle skill, then the other combo skills, then any ultimate that is ready, otherwise a Crush; the creator says the team's SP flow and overall structure loop cleanly. |
 | Reason | The creator's very low-investment version of this team cleared Raging Drummer on Agony with a best time of 1:42. |

@@ -15,7 +15,26 @@ sources:
     url: https://www.bilibili.com/video/BV12u1LzHExi/
   - title: "【终末地】1.7版本入坑队伍推荐！快速成体系！混伤队/物理队/法术队推荐 (Bilibili, 烈火燎原fdh, 2026-11-29)"
     url: https://www.bilibili.com/video/BV1rd13zYEeU/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -68,7 +87,18 @@ sources:
 | --- | --- |
 | Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) + [Ember](/operators/ember/) or [Lifeng](/operators/lifeng/) or [Mimino](/operators/mimino/) or [Perlica](/operators/perlica/) |
 | Note | Endministrator, Chen Qianyu and Pogranichnik with Ember; Mimino or Lifeng can also take the fourth slot |
-| Rotation | Chen Qianyu: Battle skill (keep an eye on Chen Qianyu's battle skill and combo skill throughout); Combo skill (Perlica only uses her combo skill); Endministrator: Battle skill (finish with Endministrator's battle skill (Crush) at 4 Vulnerability stacks on a boss; 2 stacks are enough on mobs). for Endministrator, Pogranichnik, Chen Qianyu and Perlica |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Chen Qianyu | Battle skill | Number key | keep an eye on Chen Qianyu's battle skill and combo skill throughout |
+| 2 |  | Combo skill | E | Perlica only uses her combo skill |
+| 3 | Endministrator | Battle skill | Number key | finish with Endministrator's battle skill (Crush) at 4 Vulnerability stacks on a boss; 2 stacks are enough on mobs |
+| Note |  |  |  | for Endministrator, Pogranichnik, Chen Qianyu and Perlica |
+
+|  | 克劳德的第九艺术世界 |
+| --- | --- |
 | Reason | In the video the first three slots are fixed as Endministrator, Chen Qianyu and Pogranichnik; only the fourth depends on the operators you have, with Perlica when you have neither Ember nor Lifeng. |
 | Tip | Once you have Mimino, she replaces Perlica in the team. |
 | Tip | When Mimino joins a team of Endministrator, Chen Qianyu, Pogranichnik and Lifeng, she usually replaces Lifeng. |

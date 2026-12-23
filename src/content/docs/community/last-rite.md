@@ -12,7 +12,26 @@ caveat: "Every figure is the creator's own estimate under the conditions in its 
 sources:
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-10-15)"
     url: https://bbs.nga.cn/read.php?tid=46216467
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -45,8 +64,31 @@ sources:
 | --- | --- |
 | Members | [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) + [Tangtang](/operators/tangtang/) + [Perlica](/operators/perlica/) |
 | Note | Last Rite main DPS; Xaihi, Tangtang and Perlica damage-boost supports |
-| Rotation | round one: Last Rite: Battle skill (applies the buff); Xaihi: Battle skill (applies the buff); Last Rite: Basic attack; Tangtang: Battle skill → Combo skill (while Last Rite attacks); Last Rite: Final Strike ×2 (two chains back to back); Combo skill (all remaining combo skills) |
-| Rotation | round two: Last Rite: Final Strike ×2 (as the second chain ends); Tangtang: Ultimate; Xaihi: Ultimate; Last Rite: dive attack at once; Combo skill (all remaining combo skills); Last Rite: Ultimate (after Last Rite's combo skill) |
+
+#### Round one
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Last Rite | Battle skill | Number key | applies the buff |
+| 2 | Xaihi | Battle skill | Number key | applies the buff |
+| 3 | Last Rite | Basic attack | Left click |  |
+| 4 | Tangtang | Battle skill → Combo skill | Number key → E | while Last Rite attacks |
+| 5 | Last Rite | Final Strike ×2 | Hold left click ×2 | two chains back to back |
+| 6 |  | Combo skill | E | all remaining combo skills |
+
+#### Round two
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Last Rite | Final Strike ×2 | Hold left click ×2 | as the second chain ends |
+| 2 | Tangtang | Ultimate | Hold number key |  |
+| 3 | Xaihi | Ultimate | Hold number key |  |
+| 4 | Last Rite |  |  | dive attack at once |
+| 5 |  | Combo skill | E | all remaining combo skills |
+| 6 | Last Rite | Ultimate | Hold number key | after Last Rite's combo skill |
+
+|  | bluemushoom, 流曳 |
+| --- | --- |
 | Tip | Throughout the rotation, Last Rite's own battle skill is recast once per Final Strike chain and Xaihi's once every two chains. |
 
 ### Last Rite Cryo team – Si
@@ -55,5 +97,28 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Si](/operators/si/) + [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) |
 | Note | Arcane in Array Arcana: WILL as Infliction support, Si and Xaihi damage-boost supports, Last Rite main DPS |
-| Rotation | opening: Last Rite: Battle skill (applied first); Si: Battle skill (draws out the Inksoul); Arcane: Combo skill → Ultimate (four Cryo Infliction stacks); Last Rite: Final Strike (sets off Last Rite's battle skill); Last Rite: Combo skill; Si: Combo skill |
-| Rotation | burst round: Last Rite: Battle skill (as in the opening); Si: Battle skill (as in the opening, draws out the Inksoul); Arcane: Combo skill; Xaihi: Ultimate; Si: Ultimate; Last Rite: Final Strike (sets off Last Rite's battle skill); Arcane: Combo skill (once more); Last Rite: Combo skill → Ultimate; Si: Combo skill (completes the burst) |
+
+#### Opening
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Last Rite | Battle skill | Number key | applied first |
+| 2 | Si | Battle skill | Number key | draws out the Inksoul |
+| 3 | Arcane | Combo skill → Ultimate | E → hold number key | four Cryo Infliction stacks |
+| 4 | Last Rite | Final Strike | Hold left click | sets off Last Rite's battle skill |
+| 5 | Last Rite | Combo skill | E |  |
+| 6 | Si | Combo skill | E |  |
+
+#### Burst round
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Last Rite | Battle skill | Number key | as in the opening |
+| 2 | Si | Battle skill | Number key | as in the opening, draws out the Inksoul |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Xaihi | Ultimate | Hold number key |  |
+| 5 | Si | Ultimate | Hold number key |  |
+| 6 | Last Rite | Final Strike | Hold left click | sets off Last Rite's battle skill |
+| 7 | Arcane | Combo skill | E | once more |
+| 8 | Last Rite | Combo skill → Ultimate | E → hold number key |  |
+| 9 | Si | Combo skill | E | completes the burst |

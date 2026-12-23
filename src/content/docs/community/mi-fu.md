@@ -15,7 +15,26 @@ sources:
     url: https://www.bilibili.com/video/BV1cT7r6hEiy/
   - title: "弭弗：左拳傷害高，右拳高傷害！幹員實戰講解，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-06-06)"
     url: https://www.youtube.com/watch?v=K_9egebRkik
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -116,8 +135,34 @@ sources:
 | --- | --- |
 | Members | [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) or [Da Pan](/operators/da-pan/) + [Pogranichnik](/operators/pogranichnik/) + [Lifeng](/operators/lifeng/) or [Da Pan](/operators/da-pan/) |
 | Note | Pogranichnik is a must, for SP recovery and Breach; Chen Qianyu and Lifeng stack Vulnerability, and either can be replaced by Da Pan, who deals no Crush and just stacks Vulnerability |
-| Rotation | the simple short loop (starting without ultimates): Lifeng: Battle skill; Chen Qianyu: Battle skill; Combo skill (any combo skill that is ready); Mi Fu: Battle skill move 2 → Battle skill move 3. until the ultimates are ready, Mi Fu keeps using basic attacks to build SP; a cold start can also open straight with this loop |
-| Rotation | hot start: a 4-stack Breach and two 3-stack Crushes: Pogranichnik: Ultimate (opened early in the demo; in combat it can wait until after his combo skill); Lifeng: Battle skill (Physical Susceptibility and Vulnerability); Chen Qianyu: Combo skill; Lifeng: Ultimate (straight up to 4 Vulnerability stacks); Pogranichnik: Battle skill (4-stack Breach); Lifeng: Combo skill (gives 1 Link stack); Chen Qianyu: Ultimate (uses the Link for a small burst); teammates stack 3 more Vulnerability; Mi Fu: Combo skill → Battle skill move 2 → Battle skill move 3 (a 3-stack Crush; this and the step before, twice). cast combo skills whenever they are ready; a little less damage than the perfect sequence, but simple and stable |
+
+#### The simple short loop (starting without ultimates)
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Lifeng | Battle skill | Number key |  |
+| 2 | Chen Qianyu | Battle skill | Number key |  |
+| 3 |  | Combo skill | E | any combo skill that is ready |
+| 4 | Mi Fu | Battle skill move 2 → Battle skill move 3 | Number key → number key |  |
+| Note |  |  |  | until the ultimates are ready, Mi Fu keeps using basic attacks to build SP; a cold start can also open straight with this loop |
+
+#### Hot start: a 4-stack Breach and two 3-stack Crushes
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key | opened early in the demo; in combat it can wait until after his combo skill |
+| 2 | Lifeng | Battle skill | Number key | Physical Susceptibility and Vulnerability |
+| 3 | Chen Qianyu | Combo skill | E |  |
+| 4 | Lifeng | Ultimate | Hold number key | straight up to 4 Vulnerability stacks |
+| 5 | Pogranichnik | Battle skill | Number key | 4-stack Breach |
+| 6 | Lifeng | Combo skill | E | gives 1 Link stack |
+| 7 | Chen Qianyu | Ultimate | Hold number key | uses the Link for a small burst |
+| 8 |  |  |  | teammates stack 3 more Vulnerability |
+| 9 | Mi Fu | Combo skill → Battle skill move 2 → Battle skill move 3 | E → number key → number key | a 3-stack Crush; this and the step before, twice |
+| Note |  |  |  | cast combo skills whenever they are ready; a little less damage than the perfect sequence, but simple and stable |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Tip | Fit Mi Fu's ultimate between her combo skill and her two battle skill moves, and move 2 then deals a Crush that consumes 4 Vulnerability stacks. |
 | Tip | For Da Pan's combo skill to stack Vulnerability properly, its target must have no Vulnerability yet. |
 | Tip | Lifeng's battle skill suits the opener: on an enemy with no Vulnerability it also applies Physical Susceptibility, and with Potential 1 it does so on enemies with up to 2 stacks, for a freer play. |
@@ -144,8 +189,41 @@ sources:
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) |
 | Note | Rossi and Mi Fu are the main damage dealers, Perlica and Gilberta the supports; Mi Fu is the fourth member of the Rossi team and uses Vulnerability for big bursts |
-| Rotation | start-up: Rossi: Final Strike (the controlled operator; enemy at 0 Vulnerability); Gilberta: Combo skill; Perlica: Combo skill; Rossi: Battle skill (once the enemy has 1 stack); Perlica: Battle skill (once the enemy has 2 stacks); Rossi: Combo skill ×2; Mi Fu: Combo skill (enemy at 4 stacks); Mi Fu: Battle skill move 2 → Battle skill move 3. keep Rossi on basic attacks as the controlled operator and press combo skills as they light up |
-| Rotation | ultimate burst: Rossi: Final Strike; Perlica: Ultimate; Perlica: Combo skill; Gilberta: Combo skill; Mi Fu: Combo skill; Mi Fu: Ultimate; Rossi: Battle skill; Perlica: Battle skill; Rossi: Combo skill ×2; Gilberta: Ultimate; Rossi: Ultimate; Mi Fu: Battle skill move 2 → Battle skill move 3 (to finish). this round starts from 0 Vulnerability stacks with Rossi's Final Strike |
+
+#### Start-up
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Final Strike | Hold left click | the controlled operator; enemy at 0 Vulnerability |
+| 2 | Gilberta | Combo skill | E |  |
+| 3 | Perlica | Combo skill | E |  |
+| 4 | Rossi | Battle skill | Number key | once the enemy has 1 stack |
+| 5 | Perlica | Battle skill | Number key | once the enemy has 2 stacks |
+| 6 | Rossi | Combo skill ×2 | E ×2 |  |
+| 7 | Mi Fu | Combo skill | E | enemy at 4 stacks |
+| 8 | Mi Fu | Battle skill move 2 → Battle skill move 3 | Number key → number key |  |
+| Note |  |  |  | keep Rossi on basic attacks as the controlled operator and press combo skills as they light up |
+
+#### Ultimate burst
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Final Strike | Hold left click |  |
+| 2 | Perlica | Ultimate | Hold number key |  |
+| 3 | Perlica | Combo skill | E |  |
+| 4 | Gilberta | Combo skill | E |  |
+| 5 | Mi Fu | Combo skill | E |  |
+| 6 | Mi Fu | Ultimate | Hold number key |  |
+| 7 | Rossi | Battle skill | Number key |  |
+| 8 | Perlica | Battle skill | Number key |  |
+| 9 | Rossi | Combo skill ×2 | E ×2 |  |
+| 10 | Gilberta | Ultimate | Hold number key |  |
+| 11 | Rossi | Ultimate | Hold number key |  |
+| 12 | Mi Fu | Battle skill move 2 → Battle skill move 3 | Number key → number key | to finish |
+| Note |  |  |  | this round starts from 0 Vulnerability stacks with Rossi's Final Strike |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Reason | Compared with Tangtang, Mi Fu is stronger against single tough targets, more flexible to sequence and more forgiving; for everyday clearing of small enemies, Tangtang has a slight edge. |
 | Tip | The play is that of the earlier Rossi mixed team, with Endministrator's battle skill replaced by Mi Fu's two battle skill moves. |
 | Tip | If the ultimates are ready when the start-up has the enemy at 4 Vulnerability stacks, cast Perlica's and Gilberta's first, then Rossi's, and close with Mi Fu's two battle skill moves. |
@@ -168,8 +246,28 @@ sources:
 | --- | --- |
 | Members | [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) + [Alesh](/operators/alesh/) + [Estella](/operators/estella/) |
 | Note | suited to new players; only Mi Fu is 6-star, so the physical style comes at a low cost |
-| Rotation | the basic sequence: Estella: Battle skill (applies Cryo Infliction); Alesh: Battle skill (Solidification); Combo skill (everyone's combo skills as they are ready); Mi Fu: Combo skill → Battle skill move 2 → Battle skill move 3. Mi Fu uses basic attacks the rest of the time |
-| Rotation | hot start: Estella: Ultimate (whenever it is ready); Mi Fu: Combo skill → Battle skill move 2 → Battle skill move 3 (as soon as her combo skill is ready); Ultimate (ultimates as they are ready). repeat once Estella's combo skill is off cooldown |
+
+#### The basic sequence
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Estella | Battle skill | Number key | applies Cryo Infliction |
+| 2 | Alesh | Battle skill | Number key | Solidification |
+| 3 |  | Combo skill | E | everyone's combo skills as they are ready |
+| 4 | Mi Fu | Combo skill → Battle skill move 2 → Battle skill move 3 | E → number key → number key |  |
+| Note |  |  |  | Mi Fu uses basic attacks the rest of the time |
+
+#### Hot start
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Estella | Ultimate | Hold number key | whenever it is ready |
+| 2 | Mi Fu | Combo skill → Battle skill move 2 → Battle skill move 3 | E → number key → number key | as soon as her combo skill is ready |
+| 3 |  | Ultimate | Hold number key | ultimates as they are ready |
+| Note |  |  |  | repeat once Estella's combo skill is off cooldown |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Tip | When Alesh's ultimate is ready mid-fight, use it to apply Cryo; Estella can then save her battle skill and Alesh's battle skill freezes directly. |
 
 | Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
@@ -188,8 +286,36 @@ sources:
 | --- | --- |
 | Members | [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) + [Lifeng](/operators/lifeng/) + [Pogranichnik](/operators/pogranichnik/) or [Endministrator](/operators/endministrator/) |
 | Note | Chen Qianyu is the framework; the other two are free slots |
-| Rotation | the framework: Mi Fu: Battle skill move 1 (pulls enemies together); Mi Fu: Battle skill move 2 (first Vulnerability stack); Chen Qianyu: Combo skill (second stack); Chen Qianyu: Battle skill (or another skill with Lift or Knock Down; third stack); Mi Fu: Combo skill; Mi Fu: Battle skill move 2 → Battle skill move 3 (two Crushes to finish). Chen Qianyu and Mi Fu alone can do it |
-| Rotation | in combat: Lifeng: Battle skill (first Vulnerability stack, plus Physical Susceptibility; against a group, open with Mi Fu's battle skill move 1 to pull them together); Chen Qianyu: Battle skill → Combo skill (second and third stacks); Mi Fu: Combo skill (battle skill turns to move 2); Lifeng: Combo skill (triggered by a Final Strike while the enemy has Physical Susceptibility; grants Link); Mi Fu: Ultimate (fourth stack); Pogranichnik: Battle skill (four-stack Breach); Mi Fu: Battle skill move 2 (a new first stack); Chen Qianyu: Battle skill → Combo skill (second and third stacks); Mi Fu: Combo skill → Battle skill move 2 (three-stack Crush, battle skill turns to move 3); Mi Fu: Battle skill move 3 (a high-multiplier Crush ends the loop) |
+
+#### The framework
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Mi Fu | Battle skill move 1 | Number key | pulls enemies together |
+| 2 | Mi Fu | Battle skill move 2 | Number key | first Vulnerability stack |
+| 3 | Chen Qianyu | Combo skill | E | second stack |
+| 4 | Chen Qianyu | Battle skill | Number key | or another skill with Lift or Knock Down; third stack |
+| 5 | Mi Fu | Combo skill | E |  |
+| 6 | Mi Fu | Battle skill move 2 → Battle skill move 3 | Number key → number key | two Crushes to finish |
+| Note |  |  |  | Chen Qianyu and Mi Fu alone can do it |
+
+#### In combat
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Lifeng | Battle skill | Number key | first Vulnerability stack, plus Physical Susceptibility; against a group, open with Mi Fu's battle skill move 1 to pull them together |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E | second and third stacks |
+| 3 | Mi Fu | Combo skill | E | battle skill turns to move 2 |
+| 4 | Lifeng | Combo skill | E | triggered by a Final Strike while the enemy has Physical Susceptibility; grants Link |
+| 5 | Mi Fu | Ultimate | Hold number key | fourth stack |
+| 6 | Pogranichnik | Battle skill | Number key | four-stack Breach |
+| 7 | Mi Fu | Battle skill move 2 | Number key | a new first stack |
+| 8 | Chen Qianyu | Battle skill → Combo skill | Number key → E | second and third stacks |
+| 9 | Mi Fu | Combo skill → Battle skill move 2 | E → number key | three-stack Crush, battle skill turns to move 3 |
+| 10 | Mi Fu | Battle skill move 3 | Number key | a high-multiplier Crush ends the loop |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Almost any physical operator fits the two free slots: Pogranichnik for Breach, Endministrator for shattering Originium Crystals for ATK, Lifeng for Vulnerability and Link, Ember for adding Vulnerability with Knock Down and for survival. |
 | Tip | Chen Qianyu has many weapon options: Rapid Ascent, Aspirant, Sundering Steel, or Lupine Scarlet or Glorious Memory handed to her; the pick here is Sundering Steel, a cheap, practical 5-star weapon that gives up to 56% ATK. |
 | Tip | Much of the loop can be changed: skip Pogranichnik's Breach and bring Endministrator for Originium Crystals instead, or leave Chen Qianyu's two stacks in the second round to Lifeng's ultimate. |
@@ -211,7 +337,29 @@ sources:
 | --- | --- |
 | Members | [Mi Fu](/operators/mi-fu/) + [Rossi](/operators/rossi/) + [Akekuri](/operators/akekuri/) or [Wulfgard](/operators/wulfgard/) or [Camille](/operators/camille/) + [Pogranichnik](/operators/pogranichnik/) or [Ardelia](/operators/ardelia/) or [Gilberta](/operators/gilberta/) or [Ember](/operators/ember/) |
 | Note | Rossi is the framework, plus one Heat Infliction slot and one support slot; Ember adds survival |
-| Rotation | the four-stack Breach, four-stack Crush loop: Mi Fu: Battle skill move 1 (pulls enemies together); Mi Fu: Battle skill move 2 (first Vulnerability stack); Akekuri: Battle skill (Heat Infliction); Rossi: Combo skill (the second sequence turns the Heat Infliction into two stacks, three in all); Mi Fu: Combo skill (applies Physical Susceptibility and turns the battle skill to move 2; the three stacks are kept); Rossi: Battle skill (fourth stack); Pogranichnik: Battle skill (four-stack Breach); Mi Fu: Battle skill move 2 (a new first stack); Akekuri: Ultimate (grants Link); Rossi: Ultimate (uses the Link and applies Heat Infliction); Rossi: Combo skill (up to three stacks); Mi Fu: Ultimate (wait a moment if the combo skill is not ready; fourth stack); Mi Fu: Combo skill; Mi Fu: Battle skill move 2 (a four-stack Crush, after which the battle skill turns to move 3); Mi Fu: Battle skill move 3 (a multiplier equal to a four-stack Crush) |
+
+#### The four-stack Breach, four-stack Crush loop
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Mi Fu | Battle skill move 1 | Number key | pulls enemies together |
+| 2 | Mi Fu | Battle skill move 2 | Number key | first Vulnerability stack |
+| 3 | Akekuri | Battle skill | Number key | Heat Infliction |
+| 4 | Rossi | Combo skill | E | the second sequence turns the Heat Infliction into two stacks, three in all |
+| 5 | Mi Fu | Combo skill | E | applies Physical Susceptibility and turns the battle skill to move 2; the three stacks are kept |
+| 6 | Rossi | Battle skill | Number key | fourth stack |
+| 7 | Pogranichnik | Battle skill | Number key | four-stack Breach |
+| 8 | Mi Fu | Battle skill move 2 | Number key | a new first stack |
+| 9 | Akekuri | Ultimate | Hold number key | grants Link |
+| 10 | Rossi | Ultimate | Hold number key | uses the Link and applies Heat Infliction |
+| 11 | Rossi | Combo skill | E | up to three stacks |
+| 12 | Mi Fu | Ultimate | Hold number key | wait a moment if the combo skill is not ready; fourth stack |
+| 13 | Mi Fu | Combo skill | E |  |
+| 14 | Mi Fu | Battle skill move 2 | Number key | a four-stack Crush, after which the battle skill turns to move 3 |
+| 15 | Mi Fu | Battle skill move 3 | Number key | a multiplier equal to a four-stack Crush |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Rossi plays the part Chen Qianyu plays elsewhere: her combo skill adds two Vulnerability stacks at once, but needs an extra Heat Infliction operator; her ultimate deals high Heat DMG and takes no Vulnerability from the others. |
 | Reason | For players after maximum strength, Mi Fu, Rossi, Camille and Pogranichnik make a very strong lineup worth building. |
 

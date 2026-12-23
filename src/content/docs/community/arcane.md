@@ -12,7 +12,26 @@ caveat: "Every figure is the creator's own estimate under the conditions in its 
 sources:
   - title: "【终末地】智诀割草 明河核爆 塔卫二一个能打的都没有！智诀明河小刻杰哥全能核爆队全面攻略 从入门到精通 智诀/明河/小刻/杰尔佩塔 ——「锻砧、行囊与蜜糖」 (Bilibili, 克劳德的第九艺术世界, 2026-11-26)"
     url: https://www.bilibili.com/video/BV13A17zPEsc/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -50,10 +69,74 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Argent Flow](/operators/argent-flow/) + [Kay](/operators/kay/) + [Gilberta](/operators/gilberta/) |
 | Note | works for both clearing groups and bosses; Arcane is the controlled operator and sub-DPS, Argent Flow the main damage dealer on bosses |
-| Rotation | cold start, round 1: Arcane: Battle skill (applies Nature Infliction and readies Kay's combo skill and the caster's own); Kay: Combo skill (hold Arcane's combo skill while this one cools down); Arcane: Final Strike → Combo skill → Battle skill (readies Kay's combo skill again); Kay: Combo skill; Arcane: Battle skill (once Kay's combo skill is off cooldown); Kay: Combo skill (the third cast; all 3 weapons are now thrown); Kay: Battle skill (once Arcane's combo skill and her own are both ready; takes back the 3 weapons, fills her talent's damage bonus, and adds the fourth Nature Infliction stack and Combustion); Combo skill (Arcane, Kay and Gilberta all cast theirs; Gilberta's Vulnerability readies Argent Flow); Argent Flow: Combo skill (its own Electric Infliction turns the 4 Nature Infliction stacks into level 4 Electrification, adding 4 Sunderization stacks); Arcane: Battle skill (detonates the caster's own combo skill) |
-| Rotation | cold start, round 2: setting up the burst: Arcane: Final Strike (keep up Final Strikes until the caster's combo skill is ready); Arcane: Battle skill; Kay: Combo skill; Arcane: Final Strike → Combo skill → Battle skill; Kay: Combo skill; Argent Flow: Battle skill move 2 (gives the team +45 Arts Intensity; hold the Gilberta combo skill it triggers for the burst) |
-| Rotation | cold start burst: 12 Sunderization stacks: Arcane: Final Strike → Ultimate (start once the ultimates of Arcane, Kay and Gilberta are charged; Argent Flow's fills after the next combo skill. The ultimate's Corrosion readies Gilberta); Gilberta: Combo skill; Argent Flow: Combo skill (its own Electric Infliction converts 3 Nature Infliction stacks, bringing Sunderization to 8); Arcane: Final Strike (charges the second ultimate stage while SP builds to 100); Kay: Battle skill (readies the combo skills of Kay and Arcane); Kay: Combo skill (together with Arcane's); Arcane: Combo skill; Kay: Ultimate (only once the SP from her combo skill has arrived, or the ultimate cuts it off; readies her own combo skill again); Arcane: Final Strike (the second Final Strike, which unlocks the second ultimate stage); Kay: Combo skill (brings SP back to 100); Arcane: Battle skill (detonates the caster's own combo skill); Gilberta: Ultimate (adds the fourth Nature Infliction stack); Argent Flow: Ultimate (converts to level 4 Electrification and takes Sunderization from 8 to the maximum 12). in the demonstration, Raging Drummer (Agony), the fight ends before Arcane needs the second ultimate stage |
-| Rotation | hot start with ultimates already charged: 6 Sunderization stacks: Arcane: Battle skill; Combo skill (every combo skill available); Arcane: Ultimate (its Corrosion readies Gilberta, whose Vulnerability then readies Argent Flow); Gilberta: Combo skill; Argent Flow: Combo skill; Arcane: Battle skill; Kay: Combo skill; Argent Flow: Battle skill move 2 (for the buff); Kay: Ultimate; Combo skill (all those readied by Kay's ultimate); Arcane: Final Strike → Battle skill (Final Strikes fill the second ultimate stage, then the battle skill detonates the combo skill for the third Nature Infliction stack); Gilberta: Ultimate; Argent Flow: Ultimate (4 Infliction stacks become level 4 Electrification, and Sunderization reaches 6 stacks in total); Arcane: Ultimate (the second stage, to finish) |
+
+#### Cold start, round 1
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Battle skill | Number key | applies Nature Infliction and readies Kay's combo skill and the caster's own |
+| 2 | Kay | Combo skill | E | hold Arcane's combo skill while this one cools down |
+| 3 | Arcane | Final Strike → Combo skill → Battle skill | Hold left click → E → number key | readies Kay's combo skill again |
+| 4 | Kay | Combo skill | E |  |
+| 5 | Arcane | Battle skill | Number key | once Kay's combo skill is off cooldown |
+| 6 | Kay | Combo skill | E | the third cast; all 3 weapons are now thrown |
+| 7 | Kay | Battle skill | Number key | once Arcane's combo skill and her own are both ready; takes back the 3 weapons, fills her talent's damage bonus, and adds the fourth Nature Infliction stack and Combustion |
+| 8 |  | Combo skill | E | Arcane, Kay and Gilberta all cast theirs; Gilberta's Vulnerability readies Argent Flow |
+| 9 | Argent Flow | Combo skill | E | its own Electric Infliction turns the 4 Nature Infliction stacks into level 4 Electrification, adding 4 Sunderization stacks |
+| 10 | Arcane | Battle skill | Number key | detonates the caster's own combo skill |
+
+#### Cold start, round 2: setting up the burst
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Final Strike | Hold left click | keep up Final Strikes until the caster's combo skill is ready |
+| 2 | Arcane | Battle skill | Number key |  |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Arcane | Final Strike → Combo skill → Battle skill | Hold left click → E → number key |  |
+| 5 | Kay | Combo skill | E |  |
+| 6 | Argent Flow | Battle skill move 2 | Number key | gives the team +45 Arts Intensity; hold the Gilberta combo skill it triggers for the burst |
+
+#### Cold start burst: 12 Sunderization stacks
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Final Strike → Ultimate | Hold left click → hold number key | start once the ultimates of Arcane, Kay and Gilberta are charged; Argent Flow's fills after the next combo skill. The ultimate's Corrosion readies Gilberta |
+| 2 | Gilberta | Combo skill | E |  |
+| 3 | Argent Flow | Combo skill | E | its own Electric Infliction converts 3 Nature Infliction stacks, bringing Sunderization to 8 |
+| 4 | Arcane | Final Strike | Hold left click | charges the second ultimate stage while SP builds to 100 |
+| 5 | Kay | Battle skill | Number key | readies the combo skills of Kay and Arcane |
+| 6 | Kay | Combo skill | E | together with Arcane's |
+| 7 | Arcane | Combo skill | E |  |
+| 8 | Kay | Ultimate | Hold number key | only once the SP from her combo skill has arrived, or the ultimate cuts it off; readies her own combo skill again |
+| 9 | Arcane | Final Strike | Hold left click | the second Final Strike, which unlocks the second ultimate stage |
+| 10 | Kay | Combo skill | E | brings SP back to 100 |
+| 11 | Arcane | Battle skill | Number key | detonates the caster's own combo skill |
+| 12 | Gilberta | Ultimate | Hold number key | adds the fourth Nature Infliction stack |
+| 13 | Argent Flow | Ultimate | Hold number key | converts to level 4 Electrification and takes Sunderization from 8 to the maximum 12 |
+| Note |  |  |  | in the demonstration, Raging Drummer (Agony), the fight ends before Arcane needs the second ultimate stage |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | hot start with ultimates already charged: 6 Sunderization stacks |
+| 1 | Arcane | Battle skill | Number key |  |
+| 2 |  | Combo skill | E | every combo skill available |
+| 3 | Arcane | Ultimate | Hold number key | its Corrosion readies Gilberta, whose Vulnerability then readies Argent Flow |
+| 4 | Gilberta | Combo skill | E |  |
+| 5 | Argent Flow | Combo skill | E |  |
+| 6 | Arcane | Battle skill | Number key |  |
+| 7 | Kay | Combo skill | E |  |
+| 8 | Argent Flow | Battle skill move 2 | Number key | for the buff |
+| 9 | Kay | Ultimate | Hold number key |  |
+| 10 |  | Combo skill | E | all those readied by Kay's ultimate |
+| 11 | Arcane | Final Strike → Battle skill | Hold left click → number key | Final Strikes fill the second ultimate stage, then the battle skill detonates the combo skill for the third Nature Infliction stack |
+| 12 | Gilberta | Ultimate | Hold number key |  |
+| 13 | Argent Flow | Ultimate | Hold number key | 4 Infliction stacks become level 4 Electrification, and Sunderization reaches 6 stacks in total |
+| 14 | Arcane | Ultimate | Hold number key | the second stage, to finish |
+
+|  | 克劳德的第九艺术世界 |
+| --- | --- |
 | Reason | Arcane carries everyday clearing and resource stages, the creator's reason being a wide, fast-hitting battle skill; on bosses Argent Flow takes over with 12 Sunderization stacks. |
 | Reason | Kay keeps SP flowing: at max level her combo skill returns only 12 SP, but on a 6 s cooldown and with frequent triggers it covers the 100 SP that Arcane's battle skill needs up front. |
 | Reason | The creator's other reason for Kay: cast with 3 weapons thrown, her battle skill takes them back, consumes 3 Hot Edgy Naives stacks and applies Combustion, which triggers Gilberta's combo skill; its Nature Infliction also feeds Argent Flow's Sunderization. |

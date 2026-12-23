@@ -13,7 +13,26 @@ sources:
     url: https://www.bilibili.com/video/BV1xo1KztEmF/
   - title: "【新自然队】提弗洛斯x小刻x诀x梨诺| 懒人公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1zFySzaEFF/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Weapons and gear
 
@@ -44,9 +63,59 @@ sources:
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Perlica](/operators/perlica/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) |
 | Note | without Liino, the fourth slot can take Gilberta; in the demo all four are level 90 and the clear takes 1 min 49 s |
-| Rotation | first charge round: 9 arrows: Liino: Battle skill (enters her stance); Final Strike (triggers Perlica's and Liino's combo skills, which apply Electrification Susceptibility); Perlica: Combo skill; Liino: Combo skill; Typhoeus: Battle skill → Basic attack (take off and fire 4 arrows; the airborne arrows trigger Kay's first combo skill); Kay: Combo skill; Typhoeus: Combo skill (at the 4th arrow; resets the airborne basic attack count); Typhoeus: Basic attack (5 more arrows, triggering Kay's second combo skill); Kay: Combo skill |
-| Rotation | second charge round: 5 arrows: Kay: Battle skill (applies Nature Infliction and triggers her first combo skill); Kay: Combo skill; Basic attack → Final Strike (keep up basic attacks into Final Strikes; once Perlica's combo skill is ready, hold it); Kay: Battle skill (the second; triggers her second combo skill); Basic attack (with Typhoeus's Sign points full, a basic attack triggers her combo skill); Kay: Combo skill (pressed together with Perlica's and Typhoeus's, which also triggers Liino's: four combo skills at once); Perlica: Combo skill; Typhoeus: Combo skill; Liino: Combo skill; Typhoeus: Battle skill → Basic attack (take off and fire 5 arrows, triggering Kay's combo skill); Kay: Combo skill. Kay's combo cooldown is the grey bar on her small portrait at the lower left |
-| Rotation | third round, the burst: two sets of 5 arrows: Kay: Battle skill (start once her combo skill is off cooldown); Kay: Combo skill; Basic attack → Final Strike (hold Perlica's combo skill); Kay: Battle skill; Kay: Combo skill (together with Perlica's, Typhoeus's and Liino's combo skills); Liino: Ultimate (for her amplification); Perlica: Ultimate (triggers her weapon Stanza of Memorials); Kay: Ultimate (restores SP and applies Infliction); Typhoeus: Battle skill → Basic attack (take off and fire 5 arrows; the last one triggers Perlica's combo skill); Perlica: Combo skill; Basic attack (a basic attack after landing triggers Typhoeus's combo skill again); Typhoeus: Combo skill (turns Sign points into enhanced arrows); Typhoeus: Battle skill → Basic attack (take off again and fire 5 arrows). opens like the second charge round; the three ultimates can go in whatever order you are used to |
+
+#### First charge round: 9 arrows
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | enters her stance |
+| 2 |  | Final Strike | Hold left click | triggers Perlica's and Liino's combo skills, which apply Electrification Susceptibility |
+| 3 | Perlica | Combo skill | E |  |
+| 4 | Liino | Combo skill | E |  |
+| 5 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off and fire 4 arrows; the airborne arrows trigger Kay's first combo skill |
+| 6 | Kay | Combo skill | E |  |
+| 7 | Typhoeus | Combo skill | E | at the 4th arrow; resets the airborne basic attack count |
+| 8 | Typhoeus | Basic attack | Left click | 5 more arrows, triggering Kay's second combo skill |
+| 9 | Kay | Combo skill | E |  |
+
+#### Second charge round: 5 arrows
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill | Number key | applies Nature Infliction and triggers her first combo skill |
+| 2 | Kay | Combo skill | E |  |
+| 3 |  | Basic attack → Final Strike | Left click → hold left click | keep up basic attacks into Final Strikes; once Perlica's combo skill is ready, hold it |
+| 4 | Kay | Battle skill | Number key | the second; triggers her second combo skill |
+| 5 |  | Basic attack | Left click | with Typhoeus's Sign points full, a basic attack triggers her combo skill |
+| 6 | Kay | Combo skill | E | pressed together with Perlica's and Typhoeus's, which also triggers Liino's: four combo skills at once |
+| 7 | Perlica | Combo skill | E |  |
+| 8 | Typhoeus | Combo skill | E |  |
+| 9 | Liino | Combo skill | E |  |
+| 10 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off and fire 5 arrows, triggering Kay's combo skill |
+| 11 | Kay | Combo skill | E |  |
+| Note |  |  |  | Kay's combo cooldown is the grey bar on her small portrait at the lower left |
+
+#### Third round, the burst: two sets of 5 arrows
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill | Number key | start once her combo skill is off cooldown |
+| 2 | Kay | Combo skill | E |  |
+| 3 |  | Basic attack → Final Strike | Left click → hold left click | hold Perlica's combo skill |
+| 4 | Kay | Battle skill | Number key |  |
+| 5 | Kay | Combo skill | E | together with Perlica's, Typhoeus's and Liino's combo skills |
+| 6 | Liino | Ultimate | Hold number key | for her amplification |
+| 7 | Perlica | Ultimate | Hold number key | triggers her weapon Stanza of Memorials |
+| 8 | Kay | Ultimate | Hold number key | restores SP and applies Infliction |
+| 9 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off and fire 5 arrows; the last one triggers Perlica's combo skill |
+| 10 | Perlica | Combo skill | E |  |
+| 11 |  | Basic attack | Left click | a basic attack after landing triggers Typhoeus's combo skill again |
+| 12 | Typhoeus | Combo skill | E | turns Sign points into enhanced arrows |
+| 13 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off again and fire 5 arrows |
+| Note |  |  |  | opens like the second charge round; the three ultimates can go in whatever order you are used to |
+
+|  | YZ-月咒 |
+| --- | --- |
 | Tip | The routine again has a charge round, a second charge round and a burst round, but here Typhoeus fires 9 arrows, then 5, then two sets of 5 in the burst. |
 | Tip | In the burst round, fire 10 arrows within the 15 s of amplification from Liino's ultimate. |
 | Reason | The creator points out that this team can trigger Liino's combo skill with Perlica's, so unlike the team with Arcane it need not chain three of Kay's combo skills and then use Combustion to trigger Liino. |
@@ -70,9 +139,62 @@ sources:
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Perlica](/operators/perlica/) or [Ardelia](/operators/ardelia/) or [Purrchena](/operators/purrchena/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) |
 | Note | Arcane in the Will form; without Arcane, take Perlica, Ardelia or Purrchena, and without Liino, Gilberta; in the demo all four are level 90 and the clear takes 1 min 25 s |
-| Rotation | first charge round: 9 arrows in the air: Liino: Battle skill (enters her stance); Kay: Battle skill (triggers Kay's first combo skill and Arcane's combo skill); Kay: Combo skill; Arcane: Combo skill; Arcane: Battle skill (once Kay's combo skill is off cooldown; triggers her second combo skill); Kay: Combo skill; Typhoeus: Battle skill → Basic attack (after the Final Strike, take off and fire 4 arrows); Typhoeus: Combo skill (resets the airborne basic attack count and triggers Kay's third combo skill); Kay: Combo skill; Typhoeus: Basic attack (5 more arrows in the air). Kay's combo cooldown is the grey bar beside her portrait at the lower left |
-| Rotation | second charge round: 5 arrows: Kay: Battle skill (triggers three operators' combo skills, Kay's first among them); Kay: Combo skill; Arcane: Combo skill; Liino: Combo skill; Arcane: Battle skill (once Kay's combo skill is off cooldown; triggers her second combo skill); Kay: Combo skill; Typhoeus: Combo skill (once SP is sufficient; turns Sign points into enhanced arrows); Typhoeus: Battle skill → Basic attack (take off and fire 5 arrows); Kay: Combo skill (the third) |
-| Rotation | third round, the burst: 14 arrows: Kay: Battle skill (triggers all four operators' combo skills); Typhoeus: Combo skill; Kay: Combo skill; Arcane: Combo skill; Liino: Combo skill; Typhoeus: Battle skill (take off, then three ultimates in a row); Kay: Ultimate (restores SP); Arcane: Ultimate (applies Susceptibility and Nature Infliction); Liino: Ultimate (for her amplification); Typhoeus: Basic attack (5 arrows in the air); Kay: Combo skill (press it as soon as it lights up); Typhoeus: Ultimate → Basic attack (after the 5 arrows, her ultimate, then 4 arrows in the air); Arcane: Battle skill (cast while the 4th arrow is fired; triggers Typhoeus's, Kay's and Arcane's combo skills); Typhoeus: Combo skill (resets the airborne basic attack count); Kay: Combo skill; Arcane: Combo skill; Typhoeus: Basic attack (5 more arrows). start once Typhoeus's combo skill lights up |
+
+#### First charge round: 9 arrows in the air
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | enters her stance |
+| 2 | Kay | Battle skill | Number key | triggers Kay's first combo skill and Arcane's combo skill |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Arcane | Combo skill | E |  |
+| 5 | Arcane | Battle skill | Number key | once Kay's combo skill is off cooldown; triggers her second combo skill |
+| 6 | Kay | Combo skill | E |  |
+| 7 | Typhoeus | Battle skill → Basic attack | Number key → left click | after the Final Strike, take off and fire 4 arrows |
+| 8 | Typhoeus | Combo skill | E | resets the airborne basic attack count and triggers Kay's third combo skill |
+| 9 | Kay | Combo skill | E |  |
+| 10 | Typhoeus | Basic attack | Left click | 5 more arrows in the air |
+| Note |  |  |  | Kay's combo cooldown is the grey bar beside her portrait at the lower left |
+
+#### Second charge round: 5 arrows
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill | Number key | triggers three operators' combo skills, Kay's first among them |
+| 2 | Kay | Combo skill | E |  |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Liino | Combo skill | E |  |
+| 5 | Arcane | Battle skill | Number key | once Kay's combo skill is off cooldown; triggers her second combo skill |
+| 6 | Kay | Combo skill | E |  |
+| 7 | Typhoeus | Combo skill | E | once SP is sufficient; turns Sign points into enhanced arrows |
+| 8 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off and fire 5 arrows |
+| 9 | Kay | Combo skill | E | the third |
+
+#### Third round, the burst: 14 arrows
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill | Number key | triggers all four operators' combo skills |
+| 2 | Typhoeus | Combo skill | E |  |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Arcane | Combo skill | E |  |
+| 5 | Liino | Combo skill | E |  |
+| 6 | Typhoeus | Battle skill | Number key | take off, then three ultimates in a row |
+| 7 | Kay | Ultimate | Hold number key | restores SP |
+| 8 | Arcane | Ultimate | Hold number key | applies Susceptibility and Nature Infliction |
+| 9 | Liino | Ultimate | Hold number key | for her amplification |
+| 10 | Typhoeus | Basic attack | Left click | 5 arrows in the air |
+| 11 | Kay | Combo skill | E | press it as soon as it lights up |
+| 12 | Typhoeus | Ultimate → Basic attack | Hold number key → left click | after the 5 arrows, her ultimate, then 4 arrows in the air |
+| 13 | Arcane | Battle skill | Number key | cast while the 4th arrow is fired; triggers Typhoeus's, Kay's and Arcane's combo skills |
+| 14 | Typhoeus | Combo skill | E | resets the airborne basic attack count |
+| 15 | Kay | Combo skill | E |  |
+| 16 | Arcane | Combo skill | E |  |
+| 17 | Typhoeus | Basic attack | Left click | 5 more arrows |
+| Note |  |  |  | start once Typhoeus's combo skill lights up |
+
+|  | YZ-月咒 |
+| --- | --- |
 | Reason | In the creator's view this team beats older Typhoeus teams overall: on one target or many, and in forgiveness and feel. |
 | Reason | The creator warns it takes more input than the old team: Liino's combo skill fires off the Combustion from Kay's battle skill, so Kay must use her combo skill three times per charge round. |
 | Tip | The routine has three parts, a charge round, a second charge round and a burst round, in which Typhoeus fires 9, 5 and 14 arrows; all three open with Kay's battle skill. |

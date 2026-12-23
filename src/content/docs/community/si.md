@@ -17,7 +17,26 @@ sources:
     url: https://www.bilibili.com/video/BV1ZRJk6PEq8/
   - title: "【終末地】祀首日攻略 冰隊火隊兩開花 隊伍解析+養成推薦 (YouTube, 叫我棉被, 终末协约攻略组, 2026-10-21)"
     url: https://www.youtube.com/watch?v=tAKsr2XmygM
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -137,10 +156,67 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Yvonne](/operators/yvonne/) + [Si](/operators/si/) + [Xaihi](/operators/xaihi/) or [Tangtang](/operators/tangtang/) |
 | Note | Arcane plays in Array Arcana: WILL; for a more general team swap Xaihi for Tangtang, whose AoE damage, extra damage and hard control give much more margin for error |
-| Rotation | opening: Si: Battle skill (first Cryo Infliction stack, plus Artful Intent); Arcane: Combo skill (second Cryo Infliction stack); Yvonne: Battle skill (turns the two stacks into Solidification and triggers Si's combo skill); Si: Combo skill; Yvonne: Final Strike (her talent lets Yvonne deliver a Final Strike right away); Yvonne: Combo skill. almost all at once, so three operators' combo skills start their cooldowns at the opening; the whole fight can be summed up by the stacks Yvonne consumes: 2, 3, 4, 3 |
-| Rotation | first ultimates: Xaihi: Battle skill (when SP allows; sets up the Auxiliary Crystal); Final Strike ×2; Xaihi: Combo skill (use it when ready even if the others' cooldowns have not caught up; with Detonation Unit it can wait); Si: Battle skill move 2 (optional: use it early if the enemy moves too much for Final Strikes, so Yvonne has a fixed target); Si: Battle skill (new Artful Intent and Cryo Infliction; its order against Xaihi's combo skill does not matter); Arcane: Combo skill (three Cryo Infliction stacks on the enemy); Yvonne: Battle skill → Final Strike (consumes the stacks, and her talent adds a Final Strike); Si: Combo skill; Yvonne: Combo skill; Xaihi: Ultimate; Yvonne: Ultimate (while the Solidification lasts) |
-| Rotation | before the second ultimates: Si: Battle skill (new Artful Intent; the Cryo Infliction triggers Arcane's combo skill); Arcane: Combo skill (second stack); Si: Battle skill move 2 (if move 2 was not used earlier, its 15 SP here exactly fills the charge gap); Si: Ultimate (Amp, and refreshes Arcane's combo skill); Arcane: Ultimate (third stack); Arcane: Combo skill (fourth stack; with practice, four stacks in a second); Yvonne: Battle skill → Final Strike (consumes the stacks once SP is ready); Si: Combo skill; Yvonne: Combo skill |
-| Rotation | second ultimates: Xaihi: Battle skill (when SP allows); Final Strike ×2; Xaihi: Combo skill (one Cryo Infliction stack); Si: Battle skill (reapply Artful Intent as soon as it ends); Arcane: Combo skill (third stack); Yvonne: Battle skill → Final Strike (consumes the three stacks); Yvonne: Combo skill; Si: Combo skill; Yvonne: Ultimate; Xaihi: Ultimate. most stages end by Yvonne's first ultimate, and harder ones by one four-stack burst; two ultimates are shown because the first round cannot be aligned |
+
+#### Opening
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | first Cryo Infliction stack, plus Artful Intent |
+| 2 | Arcane | Combo skill | E | second Cryo Infliction stack |
+| 3 | Yvonne | Battle skill | Number key | turns the two stacks into Solidification and triggers Si's combo skill |
+| 4 | Si | Combo skill | E |  |
+| 5 | Yvonne | Final Strike | Hold left click | her talent lets Yvonne deliver a Final Strike right away |
+| 6 | Yvonne | Combo skill | E |  |
+| Note |  |  |  | almost all at once, so three operators' combo skills start their cooldowns at the opening; the whole fight can be summed up by the stacks Yvonne consumes: 2, 3, 4, 3 |
+
+#### First ultimates
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Xaihi | Battle skill | Number key | when SP allows; sets up the Auxiliary Crystal |
+| 2 |  | Final Strike ×2 | Hold left click ×2 |  |
+| 3 | Xaihi | Combo skill | E | use it when ready even if the others' cooldowns have not caught up; with Detonation Unit it can wait |
+| 4 | Si | Battle skill move 2 | Number key | optional: use it early if the enemy moves too much for Final Strikes, so Yvonne has a fixed target |
+| 5 | Si | Battle skill | Number key | new Artful Intent and Cryo Infliction; its order against Xaihi's combo skill does not matter |
+| 6 | Arcane | Combo skill | E | three Cryo Infliction stacks on the enemy |
+| 7 | Yvonne | Battle skill → Final Strike | Number key → hold left click | consumes the stacks, and her talent adds a Final Strike |
+| 8 | Si | Combo skill | E |  |
+| 9 | Yvonne | Combo skill | E |  |
+| 10 | Xaihi | Ultimate | Hold number key |  |
+| 11 | Yvonne | Ultimate | Hold number key | while the Solidification lasts |
+
+#### Before the second ultimates
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | new Artful Intent; the Cryo Infliction triggers Arcane's combo skill |
+| 2 | Arcane | Combo skill | E | second stack |
+| 3 | Si | Battle skill move 2 | Number key | if move 2 was not used earlier, its 15 SP here exactly fills the charge gap |
+| 4 | Si | Ultimate | Hold number key | Amp, and refreshes Arcane's combo skill |
+| 5 | Arcane | Ultimate | Hold number key | third stack |
+| 6 | Arcane | Combo skill | E | fourth stack; with practice, four stacks in a second |
+| 7 | Yvonne | Battle skill → Final Strike | Number key → hold left click | consumes the stacks once SP is ready |
+| 8 | Si | Combo skill | E |  |
+| 9 | Yvonne | Combo skill | E |  |
+
+#### Second ultimates
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Xaihi | Battle skill | Number key | when SP allows |
+| 2 |  | Final Strike ×2 | Hold left click ×2 |  |
+| 3 | Xaihi | Combo skill | E | one Cryo Infliction stack |
+| 4 | Si | Battle skill | Number key | reapply Artful Intent as soon as it ends |
+| 5 | Arcane | Combo skill | E | third stack |
+| 6 | Yvonne | Battle skill → Final Strike | Number key → hold left click | consumes the three stacks |
+| 7 | Yvonne | Combo skill | E |  |
+| 8 | Si | Combo skill | E |  |
+| 9 | Yvonne | Ultimate | Hold number key |  |
+| 10 | Xaihi | Ultimate | Hold number key |  |
+| Note |  |  |  | most stages end by Yvonne's first ultimate, and harder ones by one four-stack burst; two ultimates are shown because the first round cannot be aligned |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Team Position 01 should go to Arcane; Si or Yvonne also work, but their combo skills only trigger once Yvonne's battle skill consumes the Infliction, which is slower. |
 
 | Operator | Weapon (让你爱上学习) | Gear set | Note |
@@ -156,8 +232,50 @@ sources:
 | --- | --- |
 | Members | [Si](/operators/si/) + [Tangtang](/operators/tangtang/) + [Arcane](/operators/arcane/) + [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) |
 | Note | Arcane plays in Array Arcana: INT; swapping her and Liino for Arcane in Array Arcana: WILL and Xaihi gives the two-DPS team built on Tangtang and Si |
-| Rotation | setup phase: Liino: Battle skill (team ATK); Si: Battle skill (together with Tangtang's battle skill; Artful Intent and two Cryo Infliction stacks); Tangtang: Battle skill; Tangtang: Combo skill (together with Arcane's); Arcane: Combo skill; Tangtang: Battle skill → Combo skill (when SP allows; use the combo skill if it triggers, it does not matter if not); Final Strike (keep up Final Strikes for SP until Si's Artful Intent ends, or end it early with moves 2 and 3); Si: Battle skill (Artful Intent again, fourth Cryo Infliction stack); Arcane: Combo skill (if Tangtang's combo skill did not trigger earlier, both trigger here); Arcane: Battle skill (consumes the stacks for level-4 Corrosion); Si: Combo skill; Liino: Combo skill. waiting for Artful Intent to end matters because little of it is left by then, and without a fresh one the key damage that follows goes unrecorded; it also builds a little SP buffer for the burst of skills that follows |
-| Rotation | burst phase: Si: Battle skill (after the previous Artful Intent has ended: a fresh Artful Intent and the first Cryo Infliction stack; triggers Tangtang's combo skill and fills Arcane's ultimate); Tangtang: Combo skill; Arcane: Ultimate (right away, as the level-4 Corrosion is running out: applies level-1 Corrosion that keeps the level-4 resistance reduction); Liino: Combo skill; Liino: Ultimate (in time for the end of Arcane's ultimate); Final Strike ×2; Arcane: the second part of her ultimate deals heavy damage; Tangtang: Battle skill (second Cryo Infliction stack); Tangtang: Combo skill; Arcane: Combo skill; Arcane: Battle skill (consumes the stacks for level-2 Corrosion); Si: Combo skill; Liino: Combo skill; Tangtang: Ultimate (right after Si's combo skill, back to back); Si: Ultimate; Tangtang: a dive attack ends her ultimate early and applies a Cryo Infliction stack; Arcane: Battle skill (consumes the stacks again); Si: Combo skill (her ultimate cut the cooldown of Position 01, herself, so it is ready again) |
+
+#### Setup phase
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | team ATK |
+| 2 | Si | Battle skill | Number key | together with Tangtang's battle skill; Artful Intent and two Cryo Infliction stacks |
+| 3 | Tangtang | Battle skill | Number key |  |
+| 4 | Tangtang | Combo skill | E | together with Arcane's |
+| 5 | Arcane | Combo skill | E |  |
+| 6 | Tangtang | Battle skill → Combo skill | Number key → E | when SP allows; use the combo skill if it triggers, it does not matter if not |
+| 7 |  | Final Strike | Hold left click | keep up Final Strikes for SP until Si's Artful Intent ends, or end it early with moves 2 and 3 |
+| 8 | Si | Battle skill | Number key | Artful Intent again, fourth Cryo Infliction stack |
+| 9 | Arcane | Combo skill | E | if Tangtang's combo skill did not trigger earlier, both trigger here |
+| 10 | Arcane | Battle skill | Number key | consumes the stacks for level-4 Corrosion |
+| 11 | Si | Combo skill | E |  |
+| 12 | Liino | Combo skill | E |  |
+| Note |  |  |  | waiting for Artful Intent to end matters because little of it is left by then, and without a fresh one the key damage that follows goes unrecorded; it also builds a little SP buffer for the burst of skills that follows |
+
+#### Burst phase
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | after the previous Artful Intent has ended: a fresh Artful Intent and the first Cryo Infliction stack; triggers Tangtang's combo skill and fills Arcane's ultimate |
+| 2 | Tangtang | Combo skill | E |  |
+| 3 | Arcane | Ultimate | Hold number key | right away, as the level-4 Corrosion is running out: applies level-1 Corrosion that keeps the level-4 resistance reduction |
+| 4 | Liino | Combo skill | E |  |
+| 5 | Liino | Ultimate | Hold number key | in time for the end of Arcane's ultimate |
+| 6 |  | Final Strike ×2 | Hold left click ×2 |  |
+| 7 | Arcane |  |  | the second part of her ultimate deals heavy damage |
+| 8 | Tangtang | Battle skill | Number key | second Cryo Infliction stack |
+| 9 | Tangtang | Combo skill | E |  |
+| 10 | Arcane | Combo skill | E |  |
+| 11 | Arcane | Battle skill | Number key | consumes the stacks for level-2 Corrosion |
+| 12 | Si | Combo skill | E |  |
+| 13 | Liino | Combo skill | E |  |
+| 14 | Tangtang | Ultimate | Hold number key | right after Si's combo skill, back to back |
+| 15 | Si | Ultimate | Hold number key |  |
+| 16 | Tangtang |  |  | a dive attack ends her ultimate early and applies a Cryo Infliction stack |
+| 17 | Arcane | Battle skill | Number key | consumes the stacks again |
+| 18 | Si | Combo skill | E | her ultimate cut the cooldown of Position 01, herself, so it is ready again |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Its strengths are easy play and safe survival, which suits players used to Arcane mixed-damage teams or with a high-potential Arcane; the two-DPS version follows the same logic but is more fiddly in combat. |
 | Reason | The logic: Liino gives the team ATK, Si and Tangtang stack Cryo Infliction, and Arcane consumes the stacks with her combo skill and battle skill for high-level Corrosion, which triggers the combo skills of Liino and Si. |
 | Tip | Team Position 01 mostly goes to Si, since the others' combo skills are quick; the rotation has Inflictions of two elements, so if Arcane in Array Arcana: WILL is in Position 01, move her to last in the custom combo order. |
@@ -177,8 +295,42 @@ sources:
 | --- | --- |
 | Members | [Si](/operators/si/) + [Last Rite](/operators/last-rite/) + [Fluorite](/operators/fluorite/) + [Xaihi](/operators/xaihi/) |
 | Note | usable as soon as a player who started in Version 1.6 pulls Si: Fluorite and Xaihi are low-rarity and easy to max potential, and Last Rite can be taken with the permanent 6-star selector ticket; Fluorite and Xaihi are essentially lesser stand-ins for Arcane and Tangtang |
-| Rotation | first round: Xaihi: Battle skill (together with Si's, for a quick start; the Auxiliary Crystal needs two Final Strikes to follow up); Si: Battle skill (first Cryo Infliction stack); Final Strike; Last Rite: Battle skill (enchants the weapon); Final Strike (Last Rite adds a Cryo Infliction stack, triggering Xaihi's and Fluorite's combo skills); Xaihi: Combo skill; Fluorite: Combo skill (four Cryo Infliction stacks in the time of two Final Strikes); Last Rite: Combo skill (available at three stacks, but best at four: his charge depends on the stacks his combo skill consumes, and this rotation needs two full-stack combo skills to fill it; his long start-up means he always consumes after the other combo skills, so order is no worry); Si: Combo skill |
-| Rotation | second round: Xaihi: Battle skill (no hurry with the others' battle skills this time); Final Strike ×2; Xaihi: Combo skill (first Cryo Infliction stack); Last Rite: Battle skill (enchants the controlled operator's weapon); Si: Battle skill (Artful Intent comes late so it covers the best stretch of damage; second stack); Final Strike (Last Rite adds the third stack); Fluorite: Ultimate (hold Last Rite's combo skill for now; fourth stack); Xaihi: Ultimate (Cryo Amp for the team); Last Rite: Combo skill (consumes the four stacks); Si: Combo skill; Last Rite: Battle skill (fills both Last Rite's and Si's ultimates); Si: Ultimate (another Cryo Amp); Last Rite: Ultimate. then one Final Strike lets Last Rite's enchantment add a Cryo Infliction stack, and the first round starts again; the rotation has no downtime and can run until the enemy dies, which tests how well you track SP |
+
+#### First round
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Xaihi | Battle skill | Number key | together with Si's, for a quick start; the Auxiliary Crystal needs two Final Strikes to follow up |
+| 2 | Si | Battle skill | Number key | first Cryo Infliction stack |
+| 3 |  | Final Strike | Hold left click |  |
+| 4 | Last Rite | Battle skill | Number key | enchants the weapon |
+| 5 |  | Final Strike | Hold left click | Last Rite adds a Cryo Infliction stack, triggering Xaihi's and Fluorite's combo skills |
+| 6 | Xaihi | Combo skill | E |  |
+| 7 | Fluorite | Combo skill | E | four Cryo Infliction stacks in the time of two Final Strikes |
+| 8 | Last Rite | Combo skill | E | available at three stacks, but best at four: his charge depends on the stacks his combo skill consumes, and this rotation needs two full-stack combo skills to fill it; his long start-up means he always consumes after the other combo skills, so order is no worry |
+| 9 | Si | Combo skill | E |  |
+
+#### Second round
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Xaihi | Battle skill | Number key | no hurry with the others' battle skills this time |
+| 2 |  | Final Strike ×2 | Hold left click ×2 |  |
+| 3 | Xaihi | Combo skill | E | first Cryo Infliction stack |
+| 4 | Last Rite | Battle skill | Number key | enchants the controlled operator's weapon |
+| 5 | Si | Battle skill | Number key | Artful Intent comes late so it covers the best stretch of damage; second stack |
+| 6 |  | Final Strike | Hold left click | Last Rite adds the third stack |
+| 7 | Fluorite | Ultimate | Hold number key | hold Last Rite's combo skill for now; fourth stack |
+| 8 | Xaihi | Ultimate | Hold number key | Cryo Amp for the team |
+| 9 | Last Rite | Combo skill | E | consumes the four stacks |
+| 10 | Si | Combo skill | E |  |
+| 11 | Last Rite | Battle skill | Number key | fills both Last Rite's and Si's ultimates |
+| 12 | Si | Ultimate | Hold number key | another Cryo Amp |
+| 13 | Last Rite | Ultimate | Hold number key |  |
+| Note |  |  |  | then one Final Strike lets Last Rite's enchantment add a Cryo Infliction stack, and the first round starts again; the rotation has no downtime and can run until the enemy dies, which tests how well you track SP |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | The weakness of this team is that its Inflictions rely on Final Strikes, so how smoothly it deals damage depends a lot on the enemy; adding Tangtang later is worth considering. |
 | Tip | Put Si in Team Position 01: Fluorite's combo skill cooldown is long, but in this rotation Si's ultimate is mainly for the buff, and cutting Fluorite's cooldown does little for the timing. |
 | Tip | New players may not have these artificed pieces yet; play the team as shown anyway, and finishing the operator trial gives a level-60 artificed set with weaker stats that is just about enough. |
@@ -198,9 +350,51 @@ sources:
 | --- | --- |
 | Members | [Camille](/operators/camille/) + [Laevatain](/operators/laevatain/) + [Si](/operators/si/) + [Arcane](/operators/arcane/) |
 | Note | Arcane plays in Array Arcana: WILL; Team Position 01 is almost always Camille: Laevatain hardly needs her combo skill refreshed and Rossi is Physical, so neither main DPS goes there |
-| Rotation | first round: Si: Battle skill (together with Camille's; Artful Intent and two Heat Infliction stacks); Camille: Battle skill; Arcane: Combo skill (third Heat Infliction stack); Final Strike (Laevatain absorbs the three stacks, triggering Camille's and Si's combo skills); Camille: Combo skill; Si: Combo skill; Laevatain: Battle skill (Camille's Link is wasted on anyone here, so cast it without and fill the last stack); Laevatain: Battle skill (the enhanced battle skill: Combustion and extra charge); Laevatain: Combo skill |
-| Rotation | second round: Si: Battle skill (new Artful Intent and Heat Infliction, triggering Arcane's combo skill again); Arcane: Combo skill (gives Arcane a lot of Ultimate Energy); Arcane: Ultimate (another Heat Infliction stack); Final Strike (absorbs the three stacks, four in all with the one saved earlier; triggers Camille's and Si's combo skills again); Camille: Combo skill; Si: Combo skill; Laevatain: Battle skill (the enhanced battle skill, which gets the Link this time); Laevatain: Combo skill; Laevatain: Ultimate |
-| Rotation | advanced burst phase: Laevatain: Basic attack (during her ultimate the enhanced basic attack has four hits, and the third applies Heat Infliction); Arcane: Combo skill (another stack); Laevatain: Final Strike (the fourth hit absorbs both stacks and triggers Camille's and Si's combo skills); Camille: Combo skill; Si: Combo skill; Si: Ultimate (Heat Amp; it has already refreshed Camille's combo skill, so no Link goes to waste); Camille: Ultimate (extra Infliction and a lot of SP); Camille: Combo skill (the enhanced combo skill has a long start-up; land a Final Strike while waiting to trigger Camille's combo skill again); Laevatain: Battle skill (an enhanced battle skill with two Links at once; if time is too tight, use one and keep the other for after her ultimate) |
+
+#### First round
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | together with Camille's; Artful Intent and two Heat Infliction stacks |
+| 2 | Camille | Battle skill | Number key |  |
+| 3 | Arcane | Combo skill | E | third Heat Infliction stack |
+| 4 |  | Final Strike | Hold left click | Laevatain absorbs the three stacks, triggering Camille's and Si's combo skills |
+| 5 | Camille | Combo skill | E |  |
+| 6 | Si | Combo skill | E |  |
+| 7 | Laevatain | Battle skill | Number key | Camille's Link is wasted on anyone here, so cast it without and fill the last stack |
+| 8 | Laevatain | Battle skill | Number key | the enhanced battle skill: Combustion and extra charge |
+| 9 | Laevatain | Combo skill | E |  |
+
+#### Second round
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | new Artful Intent and Heat Infliction, triggering Arcane's combo skill again |
+| 2 | Arcane | Combo skill | E | gives Arcane a lot of Ultimate Energy |
+| 3 | Arcane | Ultimate | Hold number key | another Heat Infliction stack |
+| 4 |  | Final Strike | Hold left click | absorbs the three stacks, four in all with the one saved earlier; triggers Camille's and Si's combo skills again |
+| 5 | Camille | Combo skill | E |  |
+| 6 | Si | Combo skill | E |  |
+| 7 | Laevatain | Battle skill | Number key | the enhanced battle skill, which gets the Link this time |
+| 8 | Laevatain | Combo skill | E |  |
+| 9 | Laevatain | Ultimate | Hold number key |  |
+
+#### Advanced burst phase
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Laevatain | Basic attack | Left click | during her ultimate the enhanced basic attack has four hits, and the third applies Heat Infliction |
+| 2 | Arcane | Combo skill | E | another stack |
+| 3 | Laevatain | Final Strike | Hold left click | the fourth hit absorbs both stacks and triggers Camille's and Si's combo skills |
+| 4 | Camille | Combo skill | E |  |
+| 5 | Si | Combo skill | E |  |
+| 6 | Si | Ultimate | Hold number key | Heat Amp; it has already refreshed Camille's combo skill, so no Link goes to waste |
+| 7 | Camille | Ultimate | Hold number key | extra Infliction and a lot of SP |
+| 8 | Camille | Combo skill | Number key | the enhanced combo skill has a long start-up; land a Final Strike while waiting to trigger Camille's combo skill again |
+| 9 | Laevatain | Battle skill | Number key | an enhanced battle skill with two Links at once; if time is too tight, use one and keep the other for after her ultimate |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | With a full roster the Heat team is very easy, and its charge needs are far less extreme than the Cryo teams'; try it for a relaxed run. |
 | Reason | It is the earlier Laevatain Heat team with Wulfgard replaced by Si: Laevatain's first-round battle skill is a little short on Heat, but the damage after that is higher with more Link, and in version 1.6 it is the strongest Laevatain Heat lineup. |
 
@@ -217,8 +411,36 @@ sources:
 | --- | --- |
 | Members | [Camille](/operators/camille/) + [Rossi](/operators/rossi/) + [Si](/operators/si/) + [Arcane](/operators/arcane/) or [Gilberta](/operators/gilberta/) or [Mi Fu](/operators/mi-fu/) |
 | Note | the fourth member can be Arcane in Array Arcana: WILL, Gilberta or Mi Fu, with quite different play; Arcane is the version shown |
-| Rotation | basic structure: Si: Battle skill (together with Camille's; Artful Intent and two Heat Infliction stacks); Camille: Battle skill; Arcane: Combo skill (another Heat Infliction stack); Rossi: Battle skill (one Vulnerability stack); Rossi: Combo skill (triggered by Infliction plus Vulnerability; turns the three Heat stacks into two Vulnerability stacks and triggers Camille's and Si's combo skills); Camille: Combo skill; Si: Combo skill; Rossi: Battle skill (uses Camille's Link). while Rossi's combo skill cools down, keep adding Heat Infliction; renew Si's battle skill as Artful Intent runs out; use Arcane's ultimate whenever ready for one more stack; that way nearly every Rossi combo skill consumes three or four Heat stacks |
-| Rotation | burst rotation: Arcane: Battle skill (at the end of the last charging round, consume the Heat Infliction with Arcane's battle skill for Corrosion instead of Rossi's combo skill); Camille: Combo skill; Si: Combo skill; Si: Ultimate (cuts Camille's combo skill cooldown and gives Rossi Heat Amp); Camille: Ultimate (a Heat Infliction stack that triggers Rossi's combo skill); Rossi: Combo skill (not for damage but for Critical Rate and Critical DMG, and to trigger Camille's combo skill again); Camille: Combo skill → Combo skill (the combo skill, then the enhanced combo skill); Rossi: Ultimate (with Si's full Amp and two Links, for an instant burst) |
+
+#### Basic structure
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | together with Camille's; Artful Intent and two Heat Infliction stacks |
+| 2 | Camille | Battle skill | Number key |  |
+| 3 | Arcane | Combo skill | E | another Heat Infliction stack |
+| 4 | Rossi | Battle skill | Number key | one Vulnerability stack |
+| 5 | Rossi | Combo skill | E | triggered by Infliction plus Vulnerability; turns the three Heat stacks into two Vulnerability stacks and triggers Camille's and Si's combo skills |
+| 6 | Camille | Combo skill | E |  |
+| 7 | Si | Combo skill | E |  |
+| 8 | Rossi | Battle skill | Number key | uses Camille's Link |
+| Note |  |  |  | while Rossi's combo skill cools down, keep adding Heat Infliction; renew Si's battle skill as Artful Intent runs out; use Arcane's ultimate whenever ready for one more stack; that way nearly every Rossi combo skill consumes three or four Heat stacks |
+
+#### Burst rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Battle skill | Number key | at the end of the last charging round, consume the Heat Infliction with Arcane's battle skill for Corrosion instead of Rossi's combo skill |
+| 2 | Camille | Combo skill | E |  |
+| 3 | Si | Combo skill | E |  |
+| 4 | Si | Ultimate | Hold number key | cuts Camille's combo skill cooldown and gives Rossi Heat Amp |
+| 5 | Camille | Ultimate | Hold number key | a Heat Infliction stack that triggers Rossi's combo skill |
+| 6 | Rossi | Combo skill | E | not for damage but for Critical Rate and Critical DMG, and to trigger Camille's combo skill again |
+| 7 | Camille | Combo skill → Combo skill | E → number key | the combo skill, then the enhanced combo skill |
+| 8 | Rossi | Ultimate | Hold number key | with Si's full Amp and two Links, for an instant burst |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Si can team with Rossi: the logic is less natural than before, but it is strong enough, and there are more choices for the fourth slot than in the Laevatain team. |
 | Reason | The Mi Fu version shows little performance gap against the mixed-damage rotation in the earlier Mi Fu guide, and the Gilberta version feels odd; to the creator, Arcane in Array Arcana: WILL feels best: she enables many high-stack combo skills, and both Si and Rossi profit from consuming many stacks. |
 | Tip | Camille, Arcane and Si keep exactly the gear of the Laevatain team. |
@@ -260,7 +482,24 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Si](/operators/si/) + [Yvonne](/operators/yvonne/) + [Tangtang](/operators/tangtang/) or [Xaihi](/operators/xaihi/) or [Gilberta](/operators/gilberta/) |
 | Note | Arcane in the Will form sits in Team Position 01; for the fourth slot, Xaihi pushes the burst ceiling but is harder to play, Tangtang makes clearing easy, and Gilberta suits timing damage around the enemy's Stagger |
-| Rotation | basic play: Si: Battle skill (opens by applying Cryo Infliction); Arcane: Combo skill (Team Position 01; one more Cryo Infliction); Yvonne: Battle skill (eats the Cryo Infliction, dealing damage while building her ultimate); Tangtang: Battle skill (only with 2 Whirlpools up; applies Cryo Infliction and Arts Susceptibility); Yvonne: Battle skill (eats the Cryo Infliction once more); Si: Ultimate; Arcane: Ultimate; Tangtang: Ultimate; Yvonne: Ultimate (when Yvonne's ultimate is full, all four cast theirs together). stay on Yvonne with basic attacks and fire each combo skill the moment it is back; SP goes first to Si, Yvonne and Tangtang |
+
+#### Basic play
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | opens by applying Cryo Infliction |
+| 2 | Arcane | Combo skill | E | Team Position 01; one more Cryo Infliction |
+| 3 | Yvonne | Battle skill | Number key | eats the Cryo Infliction, dealing damage while building her ultimate |
+| 4 | Tangtang | Battle skill | Number key | only with 2 Whirlpools up; applies Cryo Infliction and Arts Susceptibility |
+| 5 | Yvonne | Battle skill | Number key | eats the Cryo Infliction once more |
+| 6 | Si | Ultimate | Hold number key |  |
+| 7 | Arcane | Ultimate | Hold number key |  |
+| 8 | Tangtang | Ultimate | Hold number key |  |
+| 9 | Yvonne | Ultimate | Hold number key | when Yvonne's ultimate is full, all four cast theirs together |
+| Note |  |  |  | stay on Yvonne with basic attacks and fire each combo skill the moment it is back; SP goes first to Si, Yvonne and Tangtang |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Reason | Even without Xaihi, Si's amp on Yvonne keeps the team performing well. |
 | Reason | Enemies can barely move against this team, so dealing damage is easy: Si immobilizes them and pins the target with her Inksoul, Tangtang's ultimate controls the field and her Whirlpools slow, and Arcane's field in the Will form slows them further. |
 | Tip | Team Position 01 is best given to Arcane in the Will form: Si's ultimate shortens Arcane's combo skill cooldown, so its Susceptibility is still available during Yvonne's ultimate. |
@@ -271,7 +510,21 @@ sources:
 | --- | --- |
 | Members | [Laevatain](/operators/laevatain/) + [Si](/operators/si/) + [Arcane](/operators/arcane/) + [Camille](/operators/camille/) or [Ardelia](/operators/ardelia/) |
 | Note | the core three are Laevatain, Si and Arcane in the Will form; for the fourth, bring Ardelia for a bigger amp on Laevatain's battle skill, or Camille for target switching in groups and a smoother loop |
-| Rotation | with Camille in the fourth slot: Si: Battle skill (applies Heat Infliction; it is Heat only when the Team Position 01 operator is Heat); Camille: Battle skill (Heat Infliction as well); Arcane: Combo skill (adds more Heat Infliction); Laevatain: Final Strike (absorbs the Heat Infliction as Melting Flame); Laevatain: Battle skill (the enhanced battle skill at 4 Melting Flame stacks, for damage and charge); Ultimate (everyone casts together once all ultimates are full). stay on Laevatain with basic attacks and fire each combo skill the moment it is back; SP goes first to Si, Camille and Laevatain |
+
+#### With Camille in the fourth slot
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | applies Heat Infliction; it is Heat only when the Team Position 01 operator is Heat |
+| 2 | Camille | Battle skill | Number key | Heat Infliction as well |
+| 3 | Arcane | Combo skill | E | adds more Heat Infliction |
+| 4 | Laevatain | Final Strike | Hold left click | absorbs the Heat Infliction as Melting Flame |
+| 5 | Laevatain | Battle skill | Number key | the enhanced battle skill at 4 Melting Flame stacks, for damage and charge |
+| 6 |  | Ultimate | Hold number key | everyone casts together once all ultimates are full |
+| Note |  |  |  | stay on Laevatain with basic attacks and fire each combo skill the moment it is back; SP goes first to Si, Camille and Laevatain |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Reason | The Ardelia version has no Vanguard, so its loop runs a little less smoothly. |
 | Tip | The Camille version lacks Ardelia's combo skill and Laevatain triggers combos less often; switch her to a charge armor to compensate. |
 | Tip | This team's Team Position 01 goes to either Laevatain or Camille; either one smooths the team's loop. |

@@ -15,7 +15,26 @@ sources:
     url: https://www.bilibili.com/video/BV12u1LzHExi/
   - title: "【终末地】1.7版本入坑队伍推荐！快速成体系！混伤队/物理队/法术队推荐（Bilibili，烈火燎原fdh，2026-11-29）"
     url: https://www.bilibili.com/video/BV1rd13zYEeU/
+  - title: "rmxlinux/EndfieldData，按鍵設定與遊戲內教學（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8，按鍵列表（英文）"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre，鍵盤與控制器設定（日文，2026-10-08 更新）"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## 預設按鍵
+
+| 裝置 | 普通攻擊、重擊 | 戰技 | 連攜技 | 終結技 | 閃避 | 切換到 1 至 4 號幹員 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 按住滑鼠左鍵 | 1、2、3、4 | E | 長按 1、2、3、4 | 滑鼠右鍵或左 Shift | F1、F2、F3、F4 |
+| PlayStation | 長按 □ | L1 + □、△、○、✕ | R1 | L1 + 長按 □、△、○、✕ | ○ | L1 + 方向鍵左、上、右、下 |
+| Xbox | 長按 X | LB + X、Y、B、A | RB | LB + 長按 X、Y、B、A | B | LB + 方向鍵左、上、右、下 |
+
+- 數字是該幹員在你自己編隊中的位置，與攻略列出成員的先後無關。四名幹員的技能都不必切換就能施放；要用非主控幹員的普攻或重擊時，先用 F1 至 F4 切換。
+- 戰技需要足夠的技力。畫面中央有幹員頭像亮起時才能按 E。終結技需要終結技能量已滿。
+- 重擊是普通攻擊連段的最後一段，沒有專屬按鍵。
+- 敵人身邊出現紅圈時，用任何會造成傷害的技能打斷；攻擊即將命中的瞬間閃避（[操作方法](/zh-tw/systems/controls/)）。
 
 ## 抽取與潛能
 
@@ -68,7 +87,18 @@ sources:
 | --- | --- |
 | 成員 | [管理員](/zh-tw/operators/endministrator/) + [陳千語](/zh-tw/operators/chen-qianyu/) + [駿衛](/zh-tw/operators/pogranichnik/) + [餘燼](/zh-tw/operators/ember/)或[黎風](/zh-tw/operators/lifeng/)或[米米諾](/zh-tw/operators/mimino/)或[佩麗卡](/zh-tw/operators/perlica/) |
 | 備註 | 管理員、陳千語、駿衛加上餘燼；第四位也可以用米米諾或黎風 |
-| 出招順序 | 陳千語：戰技（全程盯著陳千語的戰技與連攜技）；連攜技（佩麗卡只放連攜技）；管理員：戰技（Boss 疊到 4 層破防再用管理員的戰技猛擊收尾；打小怪 2 層就夠）。適用於管理員、駿衛、陳千語、佩麗卡 |
+
+#### 出招順序
+
+|  | 幹員 | 動作 | 按鍵（PC） | 時機與做法（克劳德的第九艺术世界） |
+| --- | --- | --- | --- | --- |
+| 1 | 陳千語 | 戰技 | 數字鍵 | 全程盯著陳千語的戰技與連攜技 |
+| 2 |  | 連攜技 | E | 佩麗卡只放連攜技 |
+| 3 | 管理員 | 戰技 | 數字鍵 | Boss 疊到 4 層破防再用管理員的戰技猛擊收尾；打小怪 2 層就夠 |
+| 備註 |  |  |  | 適用於管理員、駿衛、陳千語、佩麗卡 |
+
+|  | 克劳德的第九艺术世界 |
+| --- | --- |
 | 理由 | 影片中前三位固定是管理員、陳千語、駿衛，第四位才依手上的幹員決定，沒有餘燼或黎風時放佩麗卡。 |
 | 技巧 | 拿到米米諾後，用她換掉隊裡的佩麗卡。 |
 | 技巧 | 管理員、陳千語、駿衛、黎風的隊伍加入米米諾時，一般換掉的是黎風。 |

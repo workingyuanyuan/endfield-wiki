@@ -1,5 +1,5 @@
 {
- "_about": "One record per piece of advice in a guide of records/community/sources.json: `source`, and `at` (the second of the video it rests on: the creator's speech or the text on screen), `floor` (of a forum post: the floor it rests on, 0 for the opening post, whose card for the operator it is) or `reply` (the id of the creator's comment under the video, or of the creator's reply in the forum thread); `part` (2 or more) where `at` counts within that part of a multi-part video. Sentences are the site's own, one per claim, in en, zh-tw, ja and ko (zh-cn: scripts/to-zh-cn.py on the pages), saying no more than the creator said; a reason that states a mechanic is the creator's reason. Names inside a sentence are placeholders resolved by pipeline/build_community.py: {op:X}, {weapon:X}, {gear:X}, {piece:X} (a single gear piece of records/gear-pieces.json) (X the creator's Simplified Chinese name of a record), {skill:<operator>:basic|battle|combo|ultimate}, {talent:<operator>:1|2}, {potential:<operator>:1-5}, {enemy:X} (an enemy of records/monument.json, or its name without the epithet), {stage:<id>} (an Umbral Monument stage of records/monument.json, named without its difficulty numeral). Kinds: `pull` (whether and what to pull: `text`); `gain` (`item`: {potential: n}, {weapon: X} or {gear: X}; `value` the creator's figure or verdict with its kind and baseline as given; `cond` the creator's conditions, optional); `team` (`key` the creator's name for it, `label` that name in each language, `members` one list per slot, any one of those listed, the creator's own pick first; `note`; `stage`, the Umbral Monument stage id a team is for, which puts it in that stage's part); `rotation` (`team` its key; `steps` in order: `who` (null where the guide does not show who), `do` actions joined by > (普攻, 重击, 战技, 一段战技/二段战技/三段战技 for the moves of a battle skill that changes when cast, 连携技, 终结技), `note`; `variant`, `note`); `reason` and `tip` (`text`, `topic`: build for level and skills, gear for weapons and gear, teams, team:<key>, play, aic for the AIC's production, power and trade, routes for ziplines and mining routes, stage:<id> for one Umbral Monument stage); `build` (one operator's loadout as the guide shows it under a team: `team`, `operator`, `weapons` and `gear` sets, each a list of alternatives, `note`; a set stands in `gear` only when the loadout wears three or more of its pieces, since a set has no effect below three: single pieces of another set go in `note`). Gear is named by set, or by piece where the guide names pieces.",
+ "_about": "One record per piece of advice in a guide of records/community/sources.json: `source`, and `at` (the second of the video it rests on: the creator's speech or the text on screen), `floor` (of a forum post: the floor it rests on, 0 for the opening post, whose card for the operator it is) or `reply` (the id of the creator's comment under the video, or of the creator's reply in the forum thread); `part` (2 or more) where `at` counts within that part of a multi-part video. Sentences are the site's own, one per claim, in en, zh-tw, ja and ko (zh-cn: scripts/to-zh-cn.py on the pages), saying no more than the creator said; a reason that states a mechanic is the creator's reason. Names inside a sentence are placeholders resolved by pipeline/build_community.py: {op:X}, {weapon:X}, {gear:X}, {piece:X} (a single gear piece of records/gear-pieces.json) (X the creator's Simplified Chinese name of a record), {skill:<operator>:basic|battle|combo|ultimate}, {talent:<operator>:1|2}, {potential:<operator>:1-5}, {enemy:X} (an enemy of records/monument.json, or its name without the epithet), {stage:<id>} (an Umbral Monument stage of records/monument.json, named without its difficulty numeral). Kinds: `pull` (whether and what to pull: `text`); `gain` (`item`: {potential: n}, {weapon: X} or {gear: X}; `value` the creator's figure or verdict with its kind and baseline as given; `cond` the creator's conditions, optional); `team` (`key` the creator's name for it, `label` that name in each language, `members` one list per slot, any one of those listed, the creator's own pick first; `note`; `stage`, the Umbral Monument stage id a team is for, which puts it in that stage's part); `rotation` (`team` its key; `steps` in order: `who` (null where the guide does not show who), `do` actions joined by > (普攻, 重击, 战技, 一段战技/二段战技/三段战技 for the moves of a battle skill that changes when cast, 连携技, 终结技), `press` where the keys are not those of `do` (Camille's enhanced combo skill, Hunter Pursuit, is cast with the battle skill key), in the words of `do`, `note`; `variant`, `note`); `reason` and `tip` (`text`, `topic`: build for level and skills, gear for weapons and gear, teams, team:<key>, play, aic for the AIC's production, power and trade, routes for ziplines and mining routes, stage:<id> for one Umbral Monument stage); `build` (one operator's loadout as the guide shows it under a team: `team`, `operator`, `weapons` and `gear` sets, each a list of alternatives, `note`; a set stands in `gear` only when the loadout wears three or more of its pieces, since a set has no effect below three: single pieces of another set go in `note`). Gear is named by set, or by piece where the guide names pieces.",
  "claims": [
   {
    "source": "aishangxuexi-laevatain",
@@ -12419,6 +12419,7 @@
     },
     {
      "who": "卡缪",
+     "press": "战技",
      "note": {
       "zh-tw": "先打{op:卡缪}的追獵",
       "en": "{op:卡缪}'s Hunter Pursuit first",
@@ -12725,6 +12726,7 @@
     },
     {
      "who": "卡缪",
+     "press": "战技",
      "note": {
       "zh-tw": "終結技後追加的追獵；第 2 層連擊",
       "en": "the Hunter Pursuit added after his ultimate; a second Link",
@@ -18166,6 +18168,7 @@
     {
      "who": "卡缪",
      "do": "连携技",
+     "press": "战技",
      "note": {
       "zh-tw": "強化連攜前搖較長，等待時完成一次重擊，再次觸發{op:卡缪}的連攜",
       "en": "the enhanced combo skill has a long start-up; land a Final Strike while waiting to trigger {op:卡缪}'s combo skill again",
@@ -18511,6 +18514,7 @@
     {
      "who": "卡缪",
      "do": "连携技>连携技",
+     "press": "连携技>战技",
      "note": {
       "zh-tw": "先放連攜，再放強化連攜",
       "en": "the combo skill, then the enhanced combo skill",
@@ -39370,6 +39374,7 @@
     {
      "who": "卡缪",
      "do": "连携技",
+     "press": "战技",
      "note": {
       "zh-tw": "強化連攜（追獵），按戰技鍵施放",
       "en": "the enhanced combo (Hunter Pursuit), cast with the battle skill button",
@@ -39939,6 +39944,7 @@
     {
      "who": "卡缪",
      "do": "连携技",
+     "press": "战技",
      "note": {
       "zh-tw": "強化連攜（追獵），連擊疊到 2 層",
       "en": "the enhanced combo (Hunter Pursuit), Link to 2 stacks",
@@ -40033,6 +40039,7 @@
     {
      "who": "卡缪",
      "do": "连携技",
+     "press": "战技",
      "note": {
       "zh-tw": "強化連攜（追獵），疊到 2 層連擊",
       "en": "the enhanced combo (Hunter Pursuit), for 2 Link stacks",
@@ -40187,6 +40194,7 @@
     {
      "who": "卡缪",
      "do": "连携技",
+     "press": "战技",
      "note": {
       "zh-tw": "強化連攜（追獵），按戰技鍵施放",
       "en": "the enhanced combo (Hunter Pursuit), cast with the battle skill button",
@@ -42833,6 +42841,7 @@
     {
      "who": "卡缪",
      "do": "连携技",
+     "press": "战技",
      "note": {
       "zh-tw": "強化連攜技",
       "en": "the enhanced combo skill",

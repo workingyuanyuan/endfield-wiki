@@ -22,7 +22,26 @@ sources:
     url: https://www.bilibili.com/video/BV1uiyAzHE1Z/
   - title: "【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-11-23)"
     url: https://www.bilibili.com/video/BV1BJyDzqEmz/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -167,9 +186,47 @@ sources:
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Argent Flow](/operators/argent-flow/) + [Arcane](/operators/arcane/) or [Antal](/operators/antal/) + [Gilberta](/operators/gilberta/) |
 | Note | Antal can stand in for Arcane, though the play changes somewhat |
-| Rotation | first charge round: Rossi: Battle skill (adds Vulnerability, which triggers Argent Flow's combo skill; the Electric Infliction from Argent Flow then triggers those of Arcane and Rossi); Argent Flow: Combo skill; Arcane: Combo skill; Rossi: Combo skill; Argent Flow: Battle skill (the enhanced battle skill); Rossi: Combo skill (the second combo sequence, only after Argent Flow's enhanced battle skill has finished); Gilberta: Combo skill. key order 1EEE → 2EE, with the squad in the order Rossi, Argent Flow, Arcane, Gilberta |
-| Rotation | second charge round: Rossi: Battle skill (adds Vulnerability, which triggers Argent Flow's combo skill; the Electric Infliction from Argent Flow then triggers those of Arcane and Rossi); Argent Flow: Combo skill; Arcane: Combo skill; Rossi: Combo skill; Argent Flow: Battle skill (the enhanced battle skill); Rossi: Combo skill (the second combo sequence, only after Argent Flow's enhanced battle skill has finished); Gilberta: Combo skill. exactly the same as the first; start once Argent Flow's combo skill is off cooldown, shown by the grey bar on the small portraits at the lower left |
-| Rotation | burst round: Rossi: Battle skill; Arcane: Battle skill (Nature Infliction stack 1; then wait until Arcane's combo skill is off cooldown before the ultimates); Arcane: Ultimate (Nature Infliction stack 2); Arcane: Combo skill (Nature Infliction stack 3); Gilberta: Ultimate (Nature Infliction stack 4); Argent Flow: Ultimate; Rossi: Ultimate |
+
+#### First charge round
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key | adds Vulnerability, which triggers Argent Flow's combo skill; the Electric Infliction from Argent Flow then triggers those of Arcane and Rossi |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Rossi | Combo skill | E |  |
+| 5 | Argent Flow | Battle skill | Number key | the enhanced battle skill |
+| 6 | Rossi | Combo skill | E | the second combo sequence, only after Argent Flow's enhanced battle skill has finished |
+| 7 | Gilberta | Combo skill | E |  |
+| Note |  |  |  | key order 1EEE → 2EE, with the squad in the order Rossi, Argent Flow, Arcane, Gilberta |
+
+#### Second charge round
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key | adds Vulnerability, which triggers Argent Flow's combo skill; the Electric Infliction from Argent Flow then triggers those of Arcane and Rossi |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Rossi | Combo skill | E |  |
+| 5 | Argent Flow | Battle skill | Number key | the enhanced battle skill |
+| 6 | Rossi | Combo skill | E | the second combo sequence, only after Argent Flow's enhanced battle skill has finished |
+| 7 | Gilberta | Combo skill | E |  |
+| Note |  |  |  | exactly the same as the first; start once Argent Flow's combo skill is off cooldown, shown by the grey bar on the small portraits at the lower left |
+
+#### Burst round
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key |  |
+| 2 | Arcane | Battle skill | Number key | Nature Infliction stack 1; then wait until Arcane's combo skill is off cooldown before the ultimates |
+| 3 | Arcane | Ultimate | Hold number key | Nature Infliction stack 2 |
+| 4 | Arcane | Combo skill | E | Nature Infliction stack 3 |
+| 5 | Gilberta | Ultimate | Hold number key | Nature Infliction stack 4 |
+| 6 | Argent Flow | Ultimate | Hold number key |  |
+| 7 | Rossi | Ultimate | Hold number key |  |
+
+|  | YZ-月咒 |
+| --- | --- |
 | Reason | Compared with the creator's earlier team built on Argent Flow as the only main DPS, this one has a lower damage ceiling but starts faster: a full burst is usually done in 45–50 seconds. |
 | Reason | The routine is two identical charge rounds and one burst round, using no Corrosion and ending on ten Sunderization stacks; the creator believes most players can copy it easily. |
 | Tip | Before the fight, set Arcane's combo skill to first priority for more room for error; putting Arcane in squad slot 1 has the same effect, but the creator advises keeping the slots and changing only the priority, so that the key order can be copied as is. |
@@ -203,8 +260,34 @@ sources:
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Argent Flow](/operators/argent-flow/) + [Arcane](/operators/arcane/) + [Gilberta](/operators/gilberta/) |
 | Note | second only to Rossi, Si, Arcane, Gilberta |
-| Rotation | Rossi: Battle skill (applies Vulnerability, readying Argent Flow's combo skill); Argent Flow: Combo skill (applies Electric Infliction, readying Arcane's combo skill); Arcane: Combo skill; Rossi: Combo skill; Argent Flow: Battle skill (forced Electrification, readying Gilberta's combo skill); Rossi: Combo skill; Gilberta: Combo skill; Rossi: Battle skill (when SP allows, to apply the claw mark). run this short loop twice |
-| Rotation | Burst phase: Arcane: Battle skill (lays down one Nature Infliction stack first); Arcane: Ultimate; Gilberta: Ultimate; Argent Flow: Ultimate; Rossi: Ultimate. normally just chain the four ultimates, landing the damage within the Stagger as far as possible |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (唐傀) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key | applies Vulnerability, readying Argent Flow's combo skill |
+| 2 | Argent Flow | Combo skill | E | applies Electric Infliction, readying Arcane's combo skill |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Rossi | Combo skill | E |  |
+| 5 | Argent Flow | Battle skill | Number key | forced Electrification, readying Gilberta's combo skill |
+| 6 | Rossi | Combo skill | E |  |
+| 7 | Gilberta | Combo skill | E |  |
+| 8 | Rossi | Battle skill | Number key | when SP allows, to apply the claw mark |
+| Note |  |  |  | run this short loop twice |
+
+#### Burst phase
+
+|  | Operator | Action | Keys (PC) | When and how (唐傀) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Battle skill | Number key | lays down one Nature Infliction stack first |
+| 2 | Arcane | Ultimate | Hold number key |  |
+| 3 | Gilberta | Ultimate | Hold number key |  |
+| 4 | Argent Flow | Ultimate | Hold number key |  |
+| 5 | Rossi | Ultimate | Hold number key |  |
+| Note |  |  |  | normally just chain the four ultimates, landing the damage within the Stagger as far as possible |
+
+|  | 唐傀 |
+| --- | --- |
 | Reason | The free Infliction from Argent Flow's combo skill helps Rossi a lot, and Argent Flow deals huge damage too. |
 | Tip | The second loop again opens with Rossi; normally the Vulnerability has not dropped, so she can trigger her enhanced battle skill to extend the claw mark; if it has dropped, just add one more battle skill later. |
 | Tip | Once the whole team's ultimates are charged, you no longer need the extra Rossi battle skill. |
@@ -251,9 +334,33 @@ sources:
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Si](/operators/si/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) |
 | Note | a comfortable loop with moderate SP use in the creator's words; in the demonstration, Raging Drummer (Agony), two rounds take about a minute and a half |
-| Rotation | Si: Battle skill (pins the enemy in place); Rossi: Final Strike (keep landing Final Strikes as the controlled operator to trigger Perlica's combo skill); Perlica: Combo skill; Gilberta: Combo skill; Rossi: Combo skill; Si: Combo skill; Rossi: Battle skill (applies the bleed). repeat the same steps for the second round |
-| Rotation | First burst: Gilberta: Ultimate; Rossi: Ultimate. in the creator's test, Perlica and Si, given charge kits on builds that keep their damage and support buffs, cannot fill their ultimates in the first round, so only these two go |
-| Rotation | Second burst: Ultimate (after repeating the charging steps, all four ultimates) |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | pins the enemy in place |
+| 2 | Rossi | Final Strike | Hold left click | keep landing Final Strikes as the controlled operator to trigger Perlica's combo skill |
+| 3 | Perlica | Combo skill | E |  |
+| 4 | Gilberta | Combo skill | E |  |
+| 5 | Rossi | Combo skill | E |  |
+| 6 | Si | Combo skill | E |  |
+| 7 | Rossi | Battle skill | Number key | applies the bleed |
+| Note |  |  |  | repeat the same steps for the second round |
+
+#### First burst
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Gilberta | Ultimate | Hold number key |  |
+| 2 | Rossi | Ultimate | Hold number key |  |
+| Note |  |  |  | in the creator's test, Perlica and Si, given charge kits on builds that keep their damage and support buffs, cannot fill their ultimates in the first round, so only these two go |
+
+#### Second burst
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 |  | Ultimate | Hold number key | after repeating the charging steps, all four ultimates |
 
 | Operator | Weapon (大毛猴猴) | Gear set | Note |
 | --- | --- | --- | --- |
@@ -267,8 +374,30 @@ sources:
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Perlica](/operators/perlica/) + [Wulfgard](/operators/wulfgard/) + [Endministrator](/operators/endministrator/) |
 | Note | playable without the other limited operators, in the creator's words; Rossi is the only limited one |
-| Rotation | Wulfgard: Battle skill (triggers Wulfgard's combo skill); Wulfgard: Combo skill; Endministrator: Combo skill (meanwhile Rossi, as the controlled operator, keeps landing Final Strikes); Endministrator: Battle skill (the enemy has no Vulnerability yet, so Crush adds stack 1; it also consumes the Originium Crystals, returning 50 SP if Endministrator is at potential 1 or higher); Perlica: Combo skill; Rossi: Combo skill (with Endministrator in the team the stacks matter, so the creator stresses precise timing for the second sequence); Rossi: Battle skill (applies the bleed and brings Vulnerability to 4 stacks); Endministrator: Battle skill (Crush once SP allows, spending these 4 Vulnerability stacks). the second round is the same; start it with two SP bars, and cast Wulfgard's battle skill before Perlica's combo skill, or it consumes Perlica's Electrification |
-| Rotation | Burst phase: Rossi: Battle skill (keeps the enemy bleeding); Rossi: Combo skill; Ultimate (the ultimates of Wulfgard, Perlica and Rossi); Endministrator: Battle skill (keep using Crush to spend Vulnerability while the Attack buff lasts). Endministrator wears damage gear, so it does not matter if the ultimate is off cycle; after this the loop charges and bursts at once |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Wulfgard | Battle skill | Number key | triggers Wulfgard's combo skill |
+| 2 | Wulfgard | Combo skill | E |  |
+| 3 | Endministrator | Combo skill | E | meanwhile Rossi, as the controlled operator, keeps landing Final Strikes |
+| 4 | Endministrator | Battle skill | Number key | the enemy has no Vulnerability yet, so Crush adds stack 1; it also consumes the Originium Crystals, returning 50 SP if Endministrator is at potential 1 or higher |
+| 5 | Perlica | Combo skill | E |  |
+| 6 | Rossi | Combo skill | E | with Endministrator in the team the stacks matter, so the creator stresses precise timing for the second sequence |
+| 7 | Rossi | Battle skill | Number key | applies the bleed and brings Vulnerability to 4 stacks |
+| 8 | Endministrator | Battle skill | Number key | Crush once SP allows, spending these 4 Vulnerability stacks |
+| Note |  |  |  | the second round is the same; start it with two SP bars, and cast Wulfgard's battle skill before Perlica's combo skill, or it consumes Perlica's Electrification |
+
+#### Burst phase
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key | keeps the enemy bleeding |
+| 2 | Rossi | Combo skill | E |  |
+| 3 |  | Ultimate | Hold number key | the ultimates of Wulfgard, Perlica and Rossi |
+| 4 | Endministrator | Battle skill | Number key | keep using Crush to spend Vulnerability while the Attack buff lasts |
+| Note |  |  |  | Endministrator wears damage gear, so it does not matter if the ultimate is off cycle; after this the loop charges and bursts at once |
 
 | Operator | Weapon (大毛猴猴) | Gear set | Note |
 | --- | --- | --- | --- |
@@ -290,8 +419,29 @@ sources:
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) + [Endministrator](/operators/endministrator/) |
 | Note | fairly cheap to build and simple to play, in the creator's words |
-| Rotation | Perlica: Battle skill (applies one Arts Infliction stack); Final Strike (triggers Perlica's combo skill); Perlica: Combo skill; Gilberta: Combo skill (one Vulnerability stack); Rossi: Combo skill (both sequences, two more Vulnerability stacks); Rossi: Battle skill (the last Vulnerability stack); Endministrator: Battle skill (consumes all 4 Vulnerability stacks for a Crush burst) |
-| Rotation | Burst phase: Gilberta: Ultimate (at 4 Vulnerability stacks); Rossi: Ultimate; Endministrator: consumes the Vulnerability stacks last |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (爱画画的暮雨) |
+| --- | --- | --- | --- | --- |
+| 1 | Perlica | Battle skill | Number key | applies one Arts Infliction stack |
+| 2 |  | Final Strike | Hold left click | triggers Perlica's combo skill |
+| 3 | Perlica | Combo skill | E |  |
+| 4 | Gilberta | Combo skill | E | one Vulnerability stack |
+| 5 | Rossi | Combo skill | E | both sequences, two more Vulnerability stacks |
+| 6 | Rossi | Battle skill | Number key | the last Vulnerability stack |
+| 7 | Endministrator | Battle skill | Number key | consumes all 4 Vulnerability stacks for a Crush burst |
+
+#### Burst phase
+
+|  | Operator | Action | Keys (PC) | When and how (爱画画的暮雨) |
+| --- | --- | --- | --- | --- |
+| 1 | Gilberta | Ultimate | Hold number key | at 4 Vulnerability stacks |
+| 2 | Rossi | Ultimate | Hold number key |  |
+| 3 | Endministrator |  |  | consumes the Vulnerability stacks last |
+
+|  | 爱画画的暮雨 |
+| --- | --- |
 | Tip | The team has one weak spot: Endministrator's combo skill fires at hard-to-control moments, so the battle skill misses the crystal damage bonus; you can let it go, or break the crystals with Endministrator's ultimate instead to collect the bonus. |
 
 ### Si, Arcane, Rossi, Gilberta
@@ -300,16 +450,50 @@ sources:
 | --- | --- |
 | Members | [Si](/operators/si/) + [Arcane](/operators/arcane/) + [Rossi](/operators/rossi/) + [Gilberta](/operators/gilberta/) |
 | Note | Arcane in the Will form; the creator finds this team just as easy to run: use each skill as soon as it is ready |
-| Rotation | Si: Battle skill; Arcane: Battle skill; Combo skill (all four combo skills trigger in a chain); Rossi: Battle skill. wait until everyone's combo skill is ready, then run it again |
-| Rotation | Burst phase: Si: Ultimate; Arcane: Ultimate; Gilberta: Ultimate; Rossi: Ultimate. all four ultimates together |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (爱画画的暮雨) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key |  |
+| 2 | Arcane | Battle skill | Number key |  |
+| 3 |  | Combo skill | E | all four combo skills trigger in a chain |
+| 4 | Rossi | Battle skill | Number key |  |
+| Note |  |  |  | wait until everyone's combo skill is ready, then run it again |
+
+#### Burst phase
+
+|  | Operator | Action | Keys (PC) | When and how (爱画画的暮雨) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Ultimate | Hold number key |  |
+| 2 | Arcane | Ultimate | Hold number key |  |
+| 3 | Gilberta | Ultimate | Hold number key |  |
+| 4 | Rossi | Ultimate | Hold number key |  |
+| Note |  |  |  | all four ultimates together |
 
 ### Rossi, Argent Flow, Mi Fu, Gilberta
 
 |  | 爱画画的暮雨 |
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Argent Flow](/operators/argent-flow/) + [Mi Fu](/operators/mi-fu/) + [Gilberta](/operators/gilberta/) |
-| Rotation | Argent Flow: Battle skill → Combo skill (one Vulnerability stack); Rossi: Combo skill (both sequences, two Vulnerability stacks); Argent Flow: Battle skill (the enhanced battle skill); Mi Fu: Combo skill; Gilberta: Combo skill (one more Vulnerability stack); Mi Fu: Battle skill ×2 (consumes the 4 Vulnerability stacks) |
-| Rotation | Burst phase: Gilberta: Ultimate (before Mi Fu consumes the Vulnerability stacks, to get the full Vulnerability boost); Rossi: Ultimate |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (爱画画的暮雨) |
+| --- | --- | --- | --- | --- |
+| 1 | Argent Flow | Battle skill → Combo skill | Number key → E | one Vulnerability stack |
+| 2 | Rossi | Combo skill | E | both sequences, two Vulnerability stacks |
+| 3 | Argent Flow | Battle skill | Number key | the enhanced battle skill |
+| 4 | Mi Fu | Combo skill | E |  |
+| 5 | Gilberta | Combo skill | E | one more Vulnerability stack |
+| 6 | Mi Fu | Battle skill ×2 | Number key ×2 | consumes the 4 Vulnerability stacks |
+
+#### Burst phase
+
+|  | Operator | Action | Keys (PC) | When and how (爱画画的暮雨) |
+| --- | --- | --- | --- | --- |
+| 1 | Gilberta | Ultimate | Hold number key | before Mi Fu consumes the Vulnerability stacks, to get the full Vulnerability boost |
+| 2 | Rossi | Ultimate | Hold number key |  |
 
 ### Camille and Rossi team (no Gilberta)
 

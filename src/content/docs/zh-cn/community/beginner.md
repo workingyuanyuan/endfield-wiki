@@ -15,7 +15,26 @@ sources:
     url: https://www.bilibili.com/video/BV12u1LzHExi/
   - title: "【终末地】1.7版本入坑队伍推荐！快速成体系！混伤队/物理队/法术队推荐（Bilibili，烈火燎原fdh，2026-11-29）"
     url: https://www.bilibili.com/video/BV1rd13zYEeU/
+  - title: "rmxlinux/EndfieldData，按键设置与游戏内教学（1.7，2026-12-16）"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8，按键列表（英文）"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre，键盘与控制器设置（日文，2026-10-08 更新）"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## 默认按键
+
+| 设备 | 普通攻击、重击 | 战技 | 连携技 | 终结技 | 闪避 | 切换到 1 至 4 号干员 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | 按住鼠标左键 | 1、2、3、4 | E | 长按 1、2、3、4 | 鼠标右键或左 Shift | F1、F2、F3、F4 |
+| PlayStation | 长按 □ | L1 + □、△、○、✕ | R1 | L1 + 长按 □、△、○、✕ | ○ | L1 + 方向键左、上、右、下 |
+| Xbox | 长按 X | LB + X、Y、B、A | RB | LB + 长按 X、Y、B、A | B | LB + 方向键左、上、右、下 |
+
+- 数字是该干员在你自己编队中的位置，与攻略列出成员的先后无关。四名干员的技能都不必切换就能施放；要用非主控干员的普攻或重击时，先用 F1 至 F4 切换。
+- 战技需要足够的技力。画面中央有干员头像亮起时才能按 E。终结技需要终结技能量已满。
+- 重击是普通攻击连段的最后一段，没有专属按键。
+- 敌人身边出现红圈时，用任何会造成伤害的技能打断；攻击即将命中的瞬间闪避（[操作方法](/zh-cn/systems/controls/)）。
 
 ## 抽取与潜能
 
@@ -68,7 +87,18 @@ sources:
 | --- | --- |
 | 成员 | [管理员](/zh-cn/operators/endministrator/) + [陈千语](/zh-cn/operators/chen-qianyu/) + [骏卫](/zh-cn/operators/pogranichnik/) + [余烬](/zh-cn/operators/ember/)或[黎风](/zh-cn/operators/lifeng/)或[米米诺](/zh-cn/operators/mimino/)或[佩丽卡](/zh-cn/operators/perlica/) |
 | 备注 | 管理员、陈千语、骏卫加上余烬；第四位也可以用米米诺或黎风 |
-| 出招顺序 | 陈千语：战技（全程盯着陈千语的战技与连携技）；连携技（佩丽卡只放连携技）；管理员：战技（Boss 叠到 4 层破防再用管理员的战技猛击收尾；打小怪 2 层就够）。适用于管理员、骏卫、陈千语、佩丽卡 |
+
+#### 出招顺序
+
+|  | 干员 | 动作 | 按键（PC） | 时机与做法（克劳德的第九艺术世界） |
+| --- | --- | --- | --- | --- |
+| 1 | 陈千语 | 战技 | 数字键 | 全程盯着陈千语的战技与连携技 |
+| 2 |  | 连携技 | E | 佩丽卡只放连携技 |
+| 3 | 管理员 | 战技 | 数字键 | Boss 叠到 4 层破防再用管理员的战技猛击收尾；打小怪 2 层就够 |
+| 备注 |  |  |  | 适用于管理员、骏卫、陈千语、佩丽卡 |
+
+|  | 克劳德的第九艺术世界 |
+| --- | --- |
 | 理由 | 影片中前三位固定是管理员、陈千语、骏卫，第四位才依手上的干员决定，没有余烬或黎风时放佩丽卡。 |
 | 技巧 | 拿到米米诺后，用她换掉队里的佩丽卡。 |
 | 技巧 | 管理员、陈千语、骏卫、黎风的队伍加入米米诺时，一般换掉的是黎风。 |
