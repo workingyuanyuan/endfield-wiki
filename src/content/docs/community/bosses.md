@@ -62,6 +62,43 @@ sources:
 | Tip | The first picks are the Typhoeus team and the Mi Fu Physical team. |
 | Tip | The Laevatain Heat team and the Yvonne Cryo team can both clear it, but they are probably the two most punishing teams to play here. |
 
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1QTkyzeEN3/) |
+| --- | --- |
+| Tip | Block the opening meteor with the Originium Sapling from Easy Tools. |
+| Tip | Typhoeus goes airborne with her battle skill and shoots from the air, dodging every ground wave. |
+| Tip | Purrchena deals especially heavy Stagger: after her battle skill blocks the red-circle attack, Triaggelos is soon Staggered. |
+| Reason | On difficulty Ⅷ here, reaching a Stagger Node forcibly interrupts the deadly special ultimate; the creator knocks Triaggelos out of it with Purrchena as it winds up. |
+| Tip | Phase 2 is the hardest, with at least two waves of adds to fight. |
+| Tip | Save Intellect Arcane's ultimate for phase 2 where you can. |
+| Tip | When the damage falls short, keep basic attacking, stay out of meteor range and use ultimates as soon as they are ready. |
+| Tip | After Typhoeus's combo skill, move out quickly to clear the range of the meteor about to land. |
+| Tip | Once clear of the meteor and after Kay's combo skill, go back and eat the Picnic Snack that Kay's ultimate dropped, which brings HP back to a healthy level. |
+| Tip | While the deadly skill charges, the screen is full of red effects; drop the Originium Sapling at the instant the effects clear and the screen flashes white, and it is avoided every time; do not rely on the sound cue, which the creator says is buggy. |
+| Tip | Take a meteor on Typhoeus's passive Protective Barrier while she is Hovering, or, without it, dodge it with an ultimate's invincibility frames. |
+| Reason | Two waves of adds is the steadiest way through phase 2, because killing the adds also takes HP off Triaggelos. |
+| Tip | Phase 2 has only two wide-area skills: when it plants four pillars where you stand, move outward; for the other wide-area attack, stay right next to it, where it cannot hit you. |
+| Tip | There is no need for pressure: the full rewards are easy, and new players can let the small extras go. |
+| Tip | Phase 3 fires a heavy barrage: jump over the bullet rain, then basic attack to break its stealth. |
+| Tip | The heavy barrage is Purrchena's moment: once the stealth is broken, have her charge straight in with a headbutt. |
+| Tip | After landing in phase 3, watch for the huge thick laser: block once with Purrchena's shield, hurry into the inner circle, then cast her battle skill again to put the shield back up, or you will not survive; this is the only tricky part to watch. |
+| Reason | In phase 3 only the big laser is nasty: it is so thick and wide that it blocks the view. |
+| Tip | The creator finds difficulty Ⅶ easier than Ⅵ and recommends everyone play Ⅶ: its ultimate is a free opening, since you can deal damage during it, and with the trick of watching the effects you dodge it every time. |
+| Tip | On difficulty Ⅷ, with no perfect dodge, lean more on Purrchena's shield to block the damage. |
+| Tip | When the big barrage comes, slow it with Intellect Arcane first, then have Purrchena block: without her block it is certain death, and her block stops the meteor and all the bullets. |
+| Reason | It has to go down during this Stagger: otherwise, after the third Stagger, Triaggelos hits far too hard to withstand. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1uv1CzMEp8/) |
+| --- | --- |
+| Tip | On difficulty Ⅷ, aim at its HP, use Final Strikes sparingly and avoid Staggering Triaggelos: every Stagger wipes its Arts Infliction and Vulnerability and permanently raises its ATK, so played this way its ATK is still moderate late in the fight. |
+| Tip | Clear the stronger Aggeloi of the second phase in a single push; as long as Triaggelos gets no chance to call a second wave, the phase is easy. |
+| Reason | Difficulty Ⅷ leaves no room for long Final Strike chains or damage from one spot; damage has to come in short bursts, round by round, which is why physical and Nature teams suit it best and have the easiest time. |
+| Tip | With three lives for Triaggelos and no Final Strikes to regain SP, damage comes slowly: about 6 minutes to clear with well-built operators, 7 to 8 with weaker ones. |
+| Tip | In the second phase, watch where the last summoned enemy is and finish it; only then can you start on Triaggelos. |
+| Tip | In the second phase, when Triaggelos casts its damage-over-time skill, stand in the middle of the arena: the damage covers the outer ring. |
+| Tip | As in a soulslike, wait for Triaggelos to commit: only when it starts charging its big attack do you go in and deal damage, hit once and back off. |
+| Tip | Tank the meteors rather than spend the Originium Sapling on them: keep it for the ultimate Triaggelos casts after three meteors, since that hit unblocked takes out the whole team and the attempt with it. |
+| Tip | By its last life the ATK gain no longer matters: drive Triaggelos into Stagger, then close with two ultimates. |
+
 ### Typhoeus team
 
 |  | 让你爱上学习 |
@@ -129,31 +166,6 @@ sources:
 | Tip | As with Laevatain, the only damage windows are the Stagger and the black-hole phase, and the black-hole phase invites fatal mistakes, so the margin for error is very small. |
 | Reason | The upside is that Yvonne hits hard enough to finish Triaggelos with one rotation during a Stagger. |
 
-|  | [大毛猴猴](https://www.bilibili.com/video/BV1QTkyzeEN3/) |
-| --- | --- |
-| Tip | Block the opening meteor with the Originium Sapling from Easy Tools. |
-| Tip | Typhoeus goes airborne with her battle skill and shoots from the air, dodging every ground wave. |
-| Tip | Purrchena deals especially heavy Stagger: after her battle skill blocks the red-circle attack, Triaggelos is soon Staggered. |
-| Reason | On difficulty Ⅷ here, reaching a Stagger Node forcibly interrupts the deadly special ultimate; the creator knocks Triaggelos out of it with Purrchena as it winds up. |
-| Tip | Phase 2 is the hardest, with at least two waves of adds to fight. |
-| Tip | Save Intellect Arcane's ultimate for phase 2 where you can. |
-| Tip | When the damage falls short, keep basic attacking, stay out of meteor range and use ultimates as soon as they are ready. |
-| Tip | After Typhoeus's combo skill, move out quickly to clear the range of the meteor about to land. |
-| Tip | Once clear of the meteor and after Kay's combo skill, go back and eat the Picnic Snack that Kay's ultimate dropped, which brings HP back to a healthy level. |
-| Tip | While the deadly skill charges, the screen is full of red effects; drop the Originium Sapling at the instant the effects clear and the screen flashes white, and it is avoided every time; do not rely on the sound cue, which the creator says is buggy. |
-| Tip | Take a meteor on Typhoeus's passive Protective Barrier while she is Hovering, or, without it, dodge it with an ultimate's invincibility frames. |
-| Reason | Two waves of adds is the steadiest way through phase 2, because killing the adds also takes HP off Triaggelos. |
-| Tip | Phase 2 has only two wide-area skills: when it plants four pillars where you stand, move outward; for the other wide-area attack, stay right next to it, where it cannot hit you. |
-| Tip | There is no need for pressure: the full rewards are easy, and new players can let the small extras go. |
-| Tip | Phase 3 fires a heavy barrage: jump over the bullet rain, then basic attack to break its stealth. |
-| Tip | The heavy barrage is Purrchena's moment: once the stealth is broken, have her charge straight in with a headbutt. |
-| Tip | After landing in phase 3, watch for the huge thick laser: block once with Purrchena's shield, hurry into the inner circle, then cast her battle skill again to put the shield back up, or you will not survive; this is the only tricky part to watch. |
-| Reason | In phase 3 only the big laser is nasty: it is so thick and wide that it blocks the view. |
-| Tip | The creator finds difficulty Ⅶ easier than Ⅵ and recommends everyone play Ⅶ: its ultimate is a free opening, since you can deal damage during it, and with the trick of watching the effects you dodge it every time. |
-| Tip | On difficulty Ⅷ, with no perfect dodge, lean more on Purrchena's shield to block the damage. |
-| Tip | When the big barrage comes, slow it with Intellect Arcane first, then have Purrchena block: without her block it is certain death, and her block stops the meteor and all the bullets. |
-| Reason | It has to go down during this Stagger: otherwise, after the third Stagger, Triaggelos hits far too hard to withstand. |
-
 ### Nature team
 
 |  | 大毛猴猴 |
@@ -171,18 +183,6 @@ sources:
 | Tip | Kay's ultimate is mainly for giving the healer SP back. |
 | Tip | Land the last arrow with both the Frontiers and the Eternal Xiranite damage buffs active. |
 | Tip | The rotation is not hard; if you can put this team together, it is well worth trying. |
-
-|  | [大毛猴猴](https://www.bilibili.com/video/BV1uv1CzMEp8/) |
-| --- | --- |
-| Tip | On difficulty Ⅷ, aim at its HP, use Final Strikes sparingly and avoid Staggering Triaggelos: every Stagger wipes its Arts Infliction and Vulnerability and permanently raises its ATK, so played this way its ATK is still moderate late in the fight. |
-| Tip | Clear the stronger Aggeloi of the second phase in a single push; as long as Triaggelos gets no chance to call a second wave, the phase is easy. |
-| Reason | Difficulty Ⅷ leaves no room for long Final Strike chains or damage from one spot; damage has to come in short bursts, round by round, which is why physical and Nature teams suit it best and have the easiest time. |
-| Tip | With three lives for Triaggelos and no Final Strikes to regain SP, damage comes slowly: about 6 minutes to clear with well-built operators, 7 to 8 with weaker ones. |
-| Tip | In the second phase, watch where the last summoned enemy is and finish it; only then can you start on Triaggelos. |
-| Tip | In the second phase, when Triaggelos casts its damage-over-time skill, stand in the middle of the arena: the damage covers the outer ring. |
-| Tip | As in a soulslike, wait for Triaggelos to commit: only when it starts charging its big attack do you go in and deal damage, hit once and back off. |
-| Tip | Tank the meteors rather than spend the Originium Sapling on them: keep it for the ultimate Triaggelos casts after three meteors, since that hit unblocked takes out the whole team and the attempt with it. |
-| Tip | By its last life the ATK gain no longer matters: drive Triaggelos into Stagger, then close with two ultimates. |
 
 ### Physical team
 
@@ -216,30 +216,6 @@ sources:
 | Tip | When a red circle appears under your feet, block it with Purrchena's shield, her battle skill I'M NOT SLEEPING!. |
 | Tip | To follow this approach, a Typhoeus team can swap Liino for Purrchena and control Purrchena in phase 3. |
 
-### Si–Arcane–Tangtang–Purrchena team
-
-|  | YZ-月咒 |
-| --- | --- |
-| Members | [Arcane](/operators/arcane/) + [Si](/operators/si/) + [Tangtang](/operators/tangtang/) + [Purrchena](/operators/purrchena/) |
-| Note | recommended for Difficulty Ⅷ and very easy to play; Arcane in Array Arcana: INT; all four are shown at level 90, Arcane, Si and Tangtang at Potential 0 and Purrchena at Potential 5 |
-| Rotation | the damage loop used from start to finish (an ultimate-charging rotation): Si: Battle skill (one Cryo Infliction stack); Tangtang: Combo skill; Tangtang: Battle skill (a second Cryo Infliction stack); Arcane: Combo skill; Arcane: Battle skill (detonates, turning the Cryo Infliction into Corrosion); Si: Combo skill (closes the loop) |
-| Rotation | the phase 1 Stagger burst: Arcane: Ultimate (as Nefarith is about to be Staggered); Si: Ultimate; Arcane: Final Strike (first a Finisher on Nefarith, then a Final Strike unlocks the second stage of Arcane's ultimate); Tangtang: Battle skill; Arcane: Ultimate (the second stage). Si's ball (Inksoul) bursts as well, and the fight goes straight into phase 2 |
-| Rotation | phase 2: Si: Battle skill (one Cryo Infliction stack); Tangtang: Battle skill (the second Cryo Infliction stack); Arcane: Combo skill. Arcane's battle skill can be held back; in phase 2 you can build up to 4 Cryo Infliction stacks and level-4 Corrosion |
-| Rotation | into the phase 2 Stagger: Tangtang: Battle skill; Arcane: Combo skill; Arcane: Battle skill; Arcane: Ultimate (as Nefarith is about to be Staggered); Purrchena: Ultimate (to push her into Stagger) |
-| Tip | The ultimates can be lined up with Nefarith's Stagger. |
-| Reason | As long as Purrchena wears the right gear, survival is hardly a concern. |
-| Reason | Getting hit by these skills is no problem: Purrchena keeps the team alive. |
-| Tip | During the fight you can pull out Si's ball (Inksoul). |
-| Reason | When you take damage, Purrchena's combo skill always lands and heals you. |
-| Reason | Purrchena is a powerful healer: in this gear, each heal brings back a large chunk of HP. |
-
-| Operator | Weapon (YZ-月咒) | Gear set | Note |
-| --- | --- | --- | --- |
-| Arcane | — | Hot Work | 3 Hot Work pieces plus LYNX Slab |
-| Si | — | Type 50 Yinglung | the Type 50 Yinglung set plus a slab (on screen the same LYNX Slab as Arcane's) |
-| Tangtang | — | Bonekrusha | the Bonekrusha set plus a slab (on screen the same LYNX Slab as Arcane's) |
-| Purrchena | — | LYNX | a full healing loadout: gloves with Will, Strength and Treatment Efficiency, both kits with Will and Treatment Efficiency, and a loose armor piece with Will and Treatment Efficiency; the LYNX 3-piece effect is active, for Treatment Efficiency +90.3% in all |
-
 |  | [大毛猴猴](https://www.bilibili.com/video/BV1eQCezmE4r/) |
 | --- | --- |
 | Tip | Ardelia is the top pick for this stage: here she is as good as a limited operator. |
@@ -257,35 +233,6 @@ sources:
 | Reason | Forget basic attacks in phase 3: they deal no damage; the creator says the point of bringing Ardelia is to waste less time. |
 | Tip | Phase 3 is actually the easiest: if the move falls short of range after you close in, don't worry, the cooldown is back almost at once. |
 | Tip | In phase 3, after breaking the red circle, a Dive Attack Finisher killed Nefarith outright; in the creator's run no damage had been dealt before it. |
-
-### budget ("refugee") team
-
-|  | 大毛猴猴 |
-| --- | --- |
-| Members | [Ardelia](/operators/ardelia/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
-| Note | the difficulty Ⅷ clear shown, with no limited 6-star at all, which the creator calls a 100% win rate; the screens show Endministrator, Chen Qianyu and Pogranichnik at level 90 and Ardelia at level 80 |
-| Rotation | the opening and the basic loop: open with the R-key take-off, then a Dive Attack to bring Nefarith down; Chen Qianyu: Battle skill; Chen Qianyu: Combo skill; Endministrator: Combo skill; Endministrator: Battle skill; Pogranichnik: Combo skill; Endministrator: Basic attack; Ardelia: Combo skill. the creator says this is all there is to it |
-| Rotation | the phase 2 double red circle and burst: Pogranichnik: Ultimate (breaks the first red circle); Chen Qianyu: Battle skill (breaks the second red circle); Endministrator: puts an Originium Crystal on; Chen Qianyu: Ultimate (with the Crystal's DMG Taken increase); Endministrator: Ultimate (shatters the Crystal); Endministrator: one more Crush. in the demo this burst takes off about a sixth of the HP |
-| Rotation | the burst after stopping the swoop: Endministrator: puts an Originium Crystal on; a Finisher with the DMG Taken increase active; Chen Qianyu: shatters the Crystal; Combo skill (fill in); Chen Qianyu: Ultimate; Chen Qianyu: Battle skill (up to three stacks); Endministrator: one Crush; Pogranichnik: Combo skill |
-| Reason | Two rounds of Ardelia's basic attacks free the Ankhor, because an Ankhor counts basic attack hits. |
-| Tip | These are all standard base operators the creator expects you to max; in the demo Endministrator and Chen Qianyu are fully built, and that investment counts as very low for this stage. |
-| Tip | When basic attacks have triggered Ardelia's combo skill and Nefarith is standing still, add Ardelia's battle skill to heal and apply a DMG Taken increase on the way. |
-| Reason | The team's margin for error is huge, because Ardelia's healing is off the charts. |
-| Reason | For the sake of the success rate, the team has to give up some numbers. |
-| Tip | Break the double red circle with Chen Qianyu's battle skill plus combo skill. |
-| Reason | Chen Qianyu is the key to breaking double red circles, Endministrator the key to damage, and Pogranichnik restores SP to keep the loop running smoothly. |
-| Tip | Phase 3 is fought with Ardelia under your control, so she must not lose too much HP. |
-| Tip | With a well-built Ardelia at close to 20,000 HP, you can make her the controlled operator, for a much larger margin for error. |
-| Tip | When Chen Qianyu is trapped by an Ankhor, react fast: if her combo skill is not up, quickly cast two battle skills to interrupt, then go and free her. |
-| Tip | In phase 3, stop Nefarith's swoop as soon as she flaps her wings, then have Ardelia use her ultimate right away. |
-| Tip | In phase 3, once HP is topped up, follow with Ardelia's flying kick and then a Dive Attack straight down; the cooldown comes back more than fast enough. |
-| Tip | In phase 3, one R-key take-off plus one Ardelia flying kick breaks the red circle again. |
-| Reason | This team has no limited 6-star, plays very easily and poses no difficulty in actual play. |
-| Tip | If your Ardelia is well built and you want to control her, control her in phase 2; it plays very well. |
-
-| Operator | Weapon (大毛猴猴) | Gear set | Note |
-| --- | --- | --- | --- |
-| Ardelia | — | LYNX | the LYNX set built for HP; on screen the 3-piece effect is active and the gear adds HP +82.8% |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1RiCqzsEZd/) |
 | --- | --- |
@@ -324,3 +271,56 @@ sources:
 | Tip | For the controlled operator in the final phase the creator recommends operators whose own battle skill triggers their own combo skill, such as Kay, Arcane and Argent Flow; or just roll over it with Ember. |
 | Tip | Players less sure of their control should bring an extra survival slot, or taking too many hits may let Combustion kill the controlled operator. |
 | Tip | In the creator's tests every team except the Typhoeus team clears it easily as long as it brings a healer and handles every red circle, so he gives no team recommendation. |
+
+### Si–Arcane–Tangtang–Purrchena team
+
+|  | YZ-月咒 |
+| --- | --- |
+| Members | [Arcane](/operators/arcane/) + [Si](/operators/si/) + [Tangtang](/operators/tangtang/) + [Purrchena](/operators/purrchena/) |
+| Note | recommended for Difficulty Ⅷ and very easy to play; Arcane in Array Arcana: INT; all four are shown at level 90, Arcane, Si and Tangtang at Potential 0 and Purrchena at Potential 5 |
+| Rotation | the damage loop used from start to finish (an ultimate-charging rotation): Si: Battle skill (one Cryo Infliction stack); Tangtang: Combo skill; Tangtang: Battle skill (a second Cryo Infliction stack); Arcane: Combo skill; Arcane: Battle skill (detonates, turning the Cryo Infliction into Corrosion); Si: Combo skill (closes the loop) |
+| Rotation | the phase 1 Stagger burst: Arcane: Ultimate (as Nefarith is about to be Staggered); Si: Ultimate; Arcane: Final Strike (first a Finisher on Nefarith, then a Final Strike unlocks the second stage of Arcane's ultimate); Tangtang: Battle skill; Arcane: Ultimate (the second stage). Si's ball (Inksoul) bursts as well, and the fight goes straight into phase 2 |
+| Rotation | phase 2: Si: Battle skill (one Cryo Infliction stack); Tangtang: Battle skill (the second Cryo Infliction stack); Arcane: Combo skill. Arcane's battle skill can be held back; in phase 2 you can build up to 4 Cryo Infliction stacks and level-4 Corrosion |
+| Rotation | into the phase 2 Stagger: Tangtang: Battle skill; Arcane: Combo skill; Arcane: Battle skill; Arcane: Ultimate (as Nefarith is about to be Staggered); Purrchena: Ultimate (to push her into Stagger) |
+| Tip | The ultimates can be lined up with Nefarith's Stagger. |
+| Reason | As long as Purrchena wears the right gear, survival is hardly a concern. |
+| Reason | Getting hit by these skills is no problem: Purrchena keeps the team alive. |
+| Tip | During the fight you can pull out Si's ball (Inksoul). |
+| Reason | When you take damage, Purrchena's combo skill always lands and heals you. |
+| Reason | Purrchena is a powerful healer: in this gear, each heal brings back a large chunk of HP. |
+
+| Operator | Weapon (YZ-月咒) | Gear set | Note |
+| --- | --- | --- | --- |
+| Arcane | — | Hot Work | 3 Hot Work pieces plus LYNX Slab |
+| Si | — | Type 50 Yinglung | the Type 50 Yinglung set plus a slab (on screen the same LYNX Slab as Arcane's) |
+| Tangtang | — | Bonekrusha | the Bonekrusha set plus a slab (on screen the same LYNX Slab as Arcane's) |
+| Purrchena | — | LYNX | a full healing loadout: gloves with Will, Strength and Treatment Efficiency, both kits with Will and Treatment Efficiency, and a loose armor piece with Will and Treatment Efficiency; the LYNX 3-piece effect is active, for Treatment Efficiency +90.3% in all |
+
+### budget ("refugee") team
+
+|  | 大毛猴猴 |
+| --- | --- |
+| Members | [Ardelia](/operators/ardelia/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | the difficulty Ⅷ clear shown, with no limited 6-star at all, which the creator calls a 100% win rate; the screens show Endministrator, Chen Qianyu and Pogranichnik at level 90 and Ardelia at level 80 |
+| Rotation | the opening and the basic loop: open with the R-key take-off, then a Dive Attack to bring Nefarith down; Chen Qianyu: Battle skill; Chen Qianyu: Combo skill; Endministrator: Combo skill; Endministrator: Battle skill; Pogranichnik: Combo skill; Endministrator: Basic attack; Ardelia: Combo skill. the creator says this is all there is to it |
+| Rotation | the phase 2 double red circle and burst: Pogranichnik: Ultimate (breaks the first red circle); Chen Qianyu: Battle skill (breaks the second red circle); Endministrator: puts an Originium Crystal on; Chen Qianyu: Ultimate (with the Crystal's DMG Taken increase); Endministrator: Ultimate (shatters the Crystal); Endministrator: one more Crush. in the demo this burst takes off about a sixth of the HP |
+| Rotation | the burst after stopping the swoop: Endministrator: puts an Originium Crystal on; a Finisher with the DMG Taken increase active; Chen Qianyu: shatters the Crystal; Combo skill (fill in); Chen Qianyu: Ultimate; Chen Qianyu: Battle skill (up to three stacks); Endministrator: one Crush; Pogranichnik: Combo skill |
+| Reason | Two rounds of Ardelia's basic attacks free the Ankhor, because an Ankhor counts basic attack hits. |
+| Tip | These are all standard base operators the creator expects you to max; in the demo Endministrator and Chen Qianyu are fully built, and that investment counts as very low for this stage. |
+| Tip | When basic attacks have triggered Ardelia's combo skill and Nefarith is standing still, add Ardelia's battle skill to heal and apply a DMG Taken increase on the way. |
+| Reason | The team's margin for error is huge, because Ardelia's healing is off the charts. |
+| Reason | For the sake of the success rate, the team has to give up some numbers. |
+| Tip | Break the double red circle with Chen Qianyu's battle skill plus combo skill. |
+| Reason | Chen Qianyu is the key to breaking double red circles, Endministrator the key to damage, and Pogranichnik restores SP to keep the loop running smoothly. |
+| Tip | Phase 3 is fought with Ardelia under your control, so she must not lose too much HP. |
+| Tip | With a well-built Ardelia at close to 20,000 HP, you can make her the controlled operator, for a much larger margin for error. |
+| Tip | When Chen Qianyu is trapped by an Ankhor, react fast: if her combo skill is not up, quickly cast two battle skills to interrupt, then go and free her. |
+| Tip | In phase 3, stop Nefarith's swoop as soon as she flaps her wings, then have Ardelia use her ultimate right away. |
+| Tip | In phase 3, once HP is topped up, follow with Ardelia's flying kick and then a Dive Attack straight down; the cooldown comes back more than fast enough. |
+| Tip | In phase 3, one R-key take-off plus one Ardelia flying kick breaks the red circle again. |
+| Reason | This team has no limited 6-star, plays very easily and poses no difficulty in actual play. |
+| Tip | If your Ardelia is well built and you want to control her, control her in phase 2; it plays very well. |
+
+| Operator | Weapon (大毛猴猴) | Gear set | Note |
+| --- | --- | --- | --- |
+| Ardelia | — | LYNX | the LYNX set built for HP; on screen the 3-piece effect is active and the gear adds HP +82.8% |

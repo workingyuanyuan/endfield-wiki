@@ -95,6 +95,12 @@ sources:
 
 ## Teams and rotations
 
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1twuj6EEYf/) |
+| --- | --- |
+| Reason | Where a team uses Gilberta and you lack her, Arcane in support form or Liino can fill in; lacking her signature Delivery Guaranteed, Arcane's signature Type 42: Solemn Phalanx can stand in: it is a swap of supports, and works in most cases. |
+| Reason | To replace Wulfgard, use Arcane in support form; Liino can replace Xaihi, but only when she supports Arcane as main damage dealer in a team that is not Cryo; in a team of Arcane, Tangtang, Xaihi and a fourth member, Liino replaces the fourth. |
+| Reason | In almost any team that has a fourth member, that member can be swapped for Liino as an ATK buffer and healer, easy and useful; but her Amp is Nature and Electric, so to get the most from her she is best kept on Zhuang Fangyi or Arcane. |
+
 ### Zhuang Fangyi Electric team
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1kguq6YEZU/) |
@@ -152,12 +158,6 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Liino](/operators/liino/) + [Perlica](/operators/perlica/) or [Xaihi](/operators/xaihi/) or [Akekuri](/operators/akekuri/) + [Wulfgard](/operators/wulfgard/) |
 | Note | without Zhuang Fangyi, with only Arcane and Liino |
-
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1twuj6EEYf/) |
-| --- | --- |
-| Reason | Where a team uses Gilberta and you lack her, Arcane in support form or Liino can fill in; lacking her signature Delivery Guaranteed, Arcane's signature Type 42: Solemn Phalanx can stand in: it is a swap of supports, and works in most cases. |
-| Reason | To replace Wulfgard, use Arcane in support form; Liino can replace Xaihi, but only when she supports Arcane as main damage dealer in a team that is not Cryo; in a team of Arcane, Tangtang, Xaihi and a fourth member, Liino replaces the fourth. |
-| Reason | In almost any team that has a fourth member, that member can be swapped for Liino as an ATK buffer and healer, easy and useful; but her Amp is Nature and Electric, so to get the most from her she is best kept on Zhuang Fangyi or Arcane. |
 
 ### Zhuang Fangyi Electric team
 

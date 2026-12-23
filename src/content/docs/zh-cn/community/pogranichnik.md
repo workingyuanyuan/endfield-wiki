@@ -53,17 +53,17 @@ sources:
 
 ## 配队与出招顺序
 
+|  | [Butterfly_Core](https://www.bilibili.com/video/BV1QJykzvEq2/) |
+| --- | --- |
+| 理由 | 以往的物理队里骏卫只是打碎甲的工具人，所以不怎么需要养；他一直没有合适的装备，打不了输出。 |
+| 技巧 | 没有明河时骏卫仍要打碎甲；新的拓荒部位里有带源石技艺强度的配件，比起从前多了些源石技艺强度来加强碎甲，对他也是加强。 |
+
 ### 物理队
 
 |  | [再见261](https://www.bilibili.com/video/BV15AymzQESE/) |
 | --- | --- |
 | 成员 | [明河](/zh-cn/operators/argent-flow/) + [管理员](/zh-cn/operators/endministrator/)或[弭弗](/zh-cn/operators/mi-fu/) + [陈千语](/zh-cn/operators/chen-qianyu/) + [骏卫](/zh-cn/operators/pogranichnik/) |
 | 备注 | 作者说新玩家都被推荐玩物理队；画面中的队伍是明河、管理员、陈千语与 80 级的骏卫，第二段实战与片尾由弭弗代替管理员 |
-
-|  | [Butterfly_Core](https://www.bilibili.com/video/BV1QJykzvEq2/) |
-| --- | --- |
-| 理由 | 以往的物理队里骏卫只是打碎甲的工具人，所以不怎么需要养；他一直没有合适的装备，打不了输出。 |
-| 技巧 | 没有明河时骏卫仍要打碎甲；新的拓荒部位里有带源石技艺强度的配件，比起从前多了些源石技艺强度来加强碎甲，对他也是加强。 |
 
 ### 明河物理队
 

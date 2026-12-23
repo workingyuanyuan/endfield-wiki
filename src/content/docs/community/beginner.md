@@ -25,7 +25,7 @@ sources:
 | If the beginner headhunting gives Ember or Lifeng, use the operator selector on Pogranichnik for the team. |
 | If the beginner headhunting gives Last Rite or Ardelia, still take Pogranichnik with the selector and put Perlica in the fourth slot. |
 | Whatever the beginner headhunting gives, taking Pogranichnik with the operator selector lets you start straight away with a physical team. |
-| On a new account, save pulls and only start on a banner once 120 pulls guarantee the operator you want. |
+| On a new account, save pulls and only start on a banner once 120 pulls guarantee the operator you want; consider putting 60 pulls into a banner only when your resource income is running steadily. |
 | Last Rite suits single-boss fights; early-game enemies have little HP, so her damage goes to waste and early progression with her is not very comfortable. |
 
 | Advice ([烈火燎原fdh](https://www.bilibili.com/video/BV1rd13zYEeU/)) |
@@ -39,15 +39,15 @@ sources:
 | Tip | Build order: Endministrator's level, weapon and skills come first and get all your resources; Chen Qianyu next; Pogranichnik and the fourth member can wait. |
 | Tip | Do not hoard skill materials: you will only get more of them, so level skills now to get through early progression. |
 | Tip | Endministrator's skills: max the combo skill first, then the battle skill and basic attack; the ultimate is of little use. |
-| Tip | Chen Qianyu is the physical team's indispensable stacker: max the combo skill first, then the ultimate and battle skill; the basic attack can be left alone. |
+| Tip | Chen Qianyu is the physical team's indispensable stacker: max the combo skill first, then the ultimate and battle skill; the basic attack can go without Mastery (level 9 on the card). |
 | Tip | Pogranichnik is the team's only source of Breach and also brings SP recovery and Thermite Cutter's damage bonus; his battle skill and ultimate restore the most at Mastery 1, so take Mastery 1 first, then max the combo skill for a shorter cooldown. |
-| Tip | Ember's combo skill gives Vulnerability for free and she survives well, but she does not need much investment. |
+| Tip | Ember's combo skill becomes available once the controlled operator is attacked and gives Vulnerability for free, and she survives well; she does not need much investment, as you can wait for Mimino. |
 
 ## Weapons and gear
 
 |  | [克劳德的第九艺术世界](https://www.bilibili.com/video/BV12u1LzHExi/) |
 | --- | --- |
-| Tip | With the materials and Stock Bills saved in the Valley, craft two sets of Miner Armor, Miner Gauntlets and Emergency Compression Core as stopgap gear for Endministrator and Chen Qianyu. |
+| Tip | With the materials and Stock Bills saved in the Valley, craft two sets of Miner Armor, Miner Gauntlets and Emergency Compression Core (two of the last per set) as stopgap gear for Endministrator and Chen Qianyu. |
 
 ## Teams and rotations
 
@@ -55,34 +55,35 @@ sources:
 | --- | --- |
 | Tip | A physical team is easy to put together early on; an Arts team is harder and needs limited operators. |
 | Tip | A physical team handles every mode; it is not the strongest, but it is comfortable to play. |
-| Tip | For early progression the choice is the Laevatain Heat team or a physical team; the physical team is the more comfortable one to recommend. |
+| Tip | For the early progression of a new or returning account the choice is the Laevatain Heat team or a physical team; the physical team is the more comfortable one to recommend. |
+
+|  | [烈火燎原fdh](https://www.bilibili.com/video/BV1rd13zYEeU/) |
+| --- | --- |
+| Tip | Argent Flow is teamed much like Rossi, also in mixed-damage teams, alongside Pogranichnik, Endministrator or even Rossi; a pure Arts team works as well. |
+| Tip | Kay is a Nature Vanguard who fits into some teams, but Typhoeus is her best partner; without Typhoeus, squeezing her into Rossi's mixed-damage team also works. |
 
 ### free physical team for new players
 
 |  | 克劳德的第九艺术世界 |
 | --- | --- |
 | Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) + [Ember](/operators/ember/) or [Lifeng](/operators/lifeng/) or [Mimino](/operators/mimino/) or [Perlica](/operators/perlica/) |
-| Note | the first three are fixed: Endministrator, Chen Qianyu and Pogranichnik; the pinned comment's team card puts Ember fourth and says Mimino or Lifeng can take that slot; in the video Perlica fills it when you have neither Ember nor Lifeng |
+| Note | Endministrator, Chen Qianyu and Pogranichnik with Ember; Mimino or Lifeng can also take the fourth slot |
 | Rotation | Chen Qianyu: Battle skill (keep an eye on Chen Qianyu's battle skill and combo skill throughout); Combo skill (Perlica only uses her combo skill); Endministrator: Battle skill (finish with Endministrator's battle skill (Crush) at 4 Vulnerability stacks on a boss; 2 stacks are enough on mobs). for Endministrator, Pogranichnik, Chen Qianyu and Perlica |
+| Reason | In the video the first three slots are fixed as Endministrator, Chen Qianyu and Pogranichnik; only the fourth depends on the operators you have, with Perlica when you have neither Ember nor Lifeng. |
 | Tip | Once you have Mimino, she replaces Perlica in the team. |
 | Tip | When Mimino joins a team of Endministrator, Chen Qianyu, Pogranichnik and Lifeng, she usually replaces Lifeng. |
 | Tip | Ember is a counter pick: use Mimino in the fourth slot when the pressure is low and bring Ember when it is high. |
 | Tip | Ember is very useful for survival in hard content, so building her is not a waste. |
-| Reason | Swapping Perlica for Ardelia is not advised: early enemies are weak, so there is little need for healing, and her combo skill needs an enemy without Vulnerability, which a physical team keeps up most of the time. |
+| Reason | Swapping Perlica for Ardelia is not advised: early enemies are weak, so there is little need for healing, and her combo skill needs the controlled operator's Final Strike to hit an enemy with neither Vulnerability nor Arts Infliction, while a physical team keeps Vulnerability up most of the time. |
 
 | Operator | Weapon (克劳德的第九艺术世界) | Gear set | Note |
 | --- | --- | --- | --- |
 | Endministrator | Grand Vision or Sundering Steel | — | as the team's main damage dealer, getting Grand Vision is recommended; if you would rather not spend money, the Sundering Steel from the node missions will still get you through early progression |
-| Chen Qianyu | Sundering Steel or Aspirant or Glorious Memory | — | Sundering Steel from the node missions once Endministrator has Grand Vision; otherwise Aspirant as a stopgap; switch to Glorious Memory once you get it |
+| Chen Qianyu | Sundering Steel or Aspirant or Prominent Edge or Glorious Memory | — | Sundering Steel from the node missions once Endministrator has Grand Vision; otherwise Aspirant or Prominent Edge as a stopgap; switch to Glorious Memory once you get it |
 | Pogranichnik | Thermite Cutter | — | taken from the weapon box given for 40 beginner headhunting pulls |
-| Ember | Finishing Call | — | she works off-field, using her combo skill for Vulnerability and healing |
+| Ember | Finishing Call | — | she stays off control; once the controlled operator has been attacked, her combo skill gives Vulnerability and healing |
 | Lifeng | Chimeric Justice | — | the one from the node missions |
 | Perlica | Wild Wanderer | — | the one from the node missions |
-
-|  | [烈火燎原fdh](https://www.bilibili.com/video/BV1rd13zYEeU/) |
-| --- | --- |
-| Tip | Argent Flow is teamed much like Rossi, also in mixed-damage teams, alongside Pogranichnik, Endministrator or even Rossi; a pure Arts team works as well. |
-| Tip | Kay is a Nature Vanguard who fits into some teams, but Typhoeus is her best partner; without Typhoeus, squeezing her into Rossi's mixed-damage team also works. |
 
 ### Physical team
 
@@ -114,7 +115,7 @@ sources:
 | Operator | Weapon (烈火燎原fdh) | Gear set | Note |
 | --- | --- | --- | --- |
 | Si | — | Type 50 Yinglung | so that combo skill damage makes up for the team's output |
-| Perlica | Stanza of Memorials | — | it also raises the team's damage |
+| Perlica | Stanza of Memorials | — | after Perlica casts her ultimate, it raises the Attack of teammates of a different element |
 
 ## Playing tips
 
@@ -122,12 +123,12 @@ sources:
 | --- | --- |
 | Tip | Through the Valley stage of the early game, lightly building Endministrator and Chen Qianyu is enough; they are the core of the free physical team later. |
 | Tip | At the Valley's outpost you can hand in materials for Stock Bills; a few thousand, enough for the stopgap gear to come, will do. |
-| Tip | Before the Rodan fight, raise Endministrator and Chen Qianyu and their weapons to about level 20; in the fight, stack Vulnerability with Chen Qianyu's battle skill and combo skill, and at 4 stacks use Endministrator's battle skill for Crush. |
+| Tip | Before the Rhodagn fight, raise Endministrator and Chen Qianyu and their weapons to about level 20; in the fight, stack Vulnerability with Chen Qianyu's battle skill and combo skill, and at 4 stacks use Endministrator's battle skill for Crush. |
 | Tip | After placing the system blueprint the tutorial asks for, place it on both sides of the base for much faster output; keep the line after the quest, since its materials go into stopgap gear later. |
 | Tip | On reaching Wuling, hold off on the main story and first assemble the four-member physical team with what you have. |
 | Tip | While pushing Wuling's main story, drop a few Xiranite Relays along the way to activate the ore points, ready for the AIC later. |
-| Tip | For Wuling deliveries, pick one delivered inside Wuling City, as the others are more trouble; you can deliver three times a day, and two runs usually give enough Stock Bills. |
-| Tip | Before copying blueprints, make sure every Wuling AIC technology except Combat Assistance is unlocked. |
+| Tip | To raise the starting funds for the first-stage Wuling base, pick a delivery inside Wuling City, as the others are more trouble; you can deliver three times a day, and two runs usually give enough Stock Bills. |
+| Tip | Before copying the first-stage blueprints, the creator unlocks every Wuling AIC technology open at that point, except the Combat category. |
 | Tip | Unlock Wuling first and work through its main story and AIC; come back to the Valley's once Wuling's AIC is complete. |
 | Tip | If Wuling runs short of power, build a few Thermal Banks in the base and feed them the Valley batteries you are given for temporary power, then dismantle them once Wuling batteries are being made. |
 | Tip | When the AIC produces no ore, activate the ore points first: they keep producing only once they are activated, which takes power lines. |

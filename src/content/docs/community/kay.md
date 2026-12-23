@@ -250,6 +250,58 @@ sources:
 | --- | --- |
 | Tip | With no other choice, Fluorite also works. |
 
+|  | [唐傀](https://www.bilibili.com/video/BV1oC1WzFEmV/) |
+| --- | --- |
+| Reason | Kay gives Typhoeus no extra damage; what she brings is smoother play, easier control and more margin for mistakes. |
+| Reason | Before, Typhoeus played smoothly only on a fixed rotation even with Arcane, and worse without her; with Kay, she is fairly pleasant without Arcane, and with Arcane even casual button presses deal good damage. |
+| Reason | Kay's Stagger rivals Gilberta's, which is also a big boost for Typhoeus. |
+| Tip | Kay's buffing is relatively low and Typhoeus's highest-ceiling rotation is still the Corrosion one; for more total damage, burst and kill thresholds, study the Typhoeus–Arcane–Xaihi–Liino or Typhoeus–Arcane–Kay–Xaihi teams. |
+
+|  | [让你爱上学习](https://www.bilibili.com/video/BV1Lb1wzcEv2/) |
+| --- | --- |
+| Reason | Kay is the dedicated after-sales service of Typhoeus's Nature team: Typhoeus used to need some resource tracking and technique, and with Kay she becomes simple and blunt to play. |
+| Reason | Kay's SP generation stands out: about as efficient as Camille's but more evenly paced, and it ends SP shortages in both Typhoeus and Yvonne teams. |
+| Reason | In version 1.7 the forced Combustion from consuming three Hot Edgy Naives stacks mainly triggers Liino's combo skill and charges her ultimate in Typhoeus teams, or triggers Gilberta's combo skill and Rossi's talent in teams with them; but Rossi with Kay plays very awkwardly and falls short of the teams developed before. |
+| Reason | Kay's teams are Typhoeus teams and the rest; the team where Kay supports Si needs no Arcane and is friendly to new players. |
+
+|  | [春风满马](https://www.bilibili.com/video/BV11syBz1E55/) |
+| --- | --- |
+| Reason | Kay can serve as the lubricant of an Arts team: she mainly restores SP, adds Nature Infliction and triggers Nature Bursts, and also gives some Arts DMG bonus and HP recovery. |
+| Reason | Kay is not limited to Nature teams: in another Arts team, as long as it can stack 2 Inflictions of one kind, the Arts Burst triggers her combo skill and the team gets her SP. |
+| Tip | Besides a little damage, the Combustion can trigger the combo skills of Gilberta, Liino and others and refill their Ultimate Energy; whether the team wants Combustion or Infliction depends on the team. |
+| Reason | Teams such as Rossi's and Argent Flow's can also consider Kay: her Arts DMG buff is not limited by element, and her SP supports their frequent battle skills; Rossi can use Kay's Combustion to trigger her talent's damage bonus, and Argent Flow can turn Nature Infliction into Electrification and keep stacking Sunderization. |
+| Tip | In those teams, though, Inflictions usually have a set purpose: when Kay applies Nature Infliction, when the main DPS consumes it and whether Kay's combo skill can trigger again afterwards all need a rotation of their own. |
+
+|  | [YZ-月咒](https://www.bilibili.com/video/BV15hyzzhECY/) |
+| --- | --- |
+| Reason | Most of Typhoeus's damage is Nature Burst: her airborne arrows trigger Kay's combo skill, whose hit forces another Nature Burst, which in turn triggers Typhoeus's talent for Sign points. |
+| Reason | In multi-wave fights Typhoeus used to waste arrows and fall behind on Signs when switching targets, and her team leaned on Arcane; with Kay these problems ease to some degree. |
+| Reason | Kay is still useful without Typhoeus: her combo skill has a very short cooldown and a loose trigger, so she is a steady SP-restoring Vanguard in other Arts teams too; her talent also raises the team's Arts DMG, and her weapon and gear add some damage buffs. |
+| Reason | Si fits poorly in a Yvonne Nature team: her combo skill triggers only by consuming Cryo or Heat Infliction, while a Yvonne Nature team mostly consumes Nature Infliction, so her combo skill does not fire; with Si, Yvonne should keep to the Cryo-consuming route. |
+| Reason | Kay also works in Rossi teams: in both of these teams her slot used to be Camille's, so she can stand in when you lack Camille. |
+
+|  | [梦轩dada](https://www.bilibili.com/video/BV1w5yzzGEYN/) |
+| --- | --- |
+| Reason | The creator casts Kay as an SP-restoring Vanguard who shines in Arts teams. |
+| Reason | The creator notes that Kay's ultimate and talent both drop picnic snacks that restore HP and SP, so she can also serve as half a survival slot and widen the team's margin for error. |
+| Reason | The creator sums Kay up as an all-round Vanguard: her battle skill and ultimate apply Infliction, her combo skill and ultimate restore SP, and her talent adds some margin for error. |
+| Reason | As a Nature Vanguard who applies Nature Infliction, Kay can join Typhoeus's and Yvonne's teams, in the creator's view. |
+
+|  | [大毛猴猴](https://www.bilibili.com/video/BV1CSyzz7ED5/) |
+| --- | --- |
+| Reason | Kay's numbers are low and her signature weapon's are ordinary, but in a full Nature team with Typhoeus, Arcane and Liino or Purrchena, she makes the team play far better, from Stagger efficiency to SP cycling. |
+| Reason | In a Typhoeus team, Kay's combo skill counts as an Arts Burst and adds Signs for Typhoeus. |
+| Tip | Bringing Purrchena makes picking up weapons very safe, a good pairing. |
+| Reason | Even leaving her SP recovery aside, Kay greatly shortens a Nature team's damage cycle, a real change in kind, but only if you have the full Nature team. |
+| Reason | Recovering three or more weapons with her battle skill adds a Combustion, though it is of little use in 1.7 teams. |
+
+|  | [猫冬MT](https://www.bilibili.com/video/BV1tpy6zREoj/) |
+| --- | --- |
+| Tip | When "Really Heavy Bash" consumes all three of her talent stacks it forces Combustion, which can meet the combo skill conditions of operators such as Liino and Gilberta. |
+| Reason | Kay is at her best in Nature teams, yet other Arts teams also work as long as her SP refills and Arts damage buff are put to use. |
+| Tip | Whether Kay fits: if the team's damage phase sets off an Arts Burst (the same Infliction applied twice) or applies Nature Infliction, she can join. |
+| Tip | The same goes for Cryo teams that stack Cryo Infliction to two or three and for Electric Burst and Heat Burst teams: any of these Arts teams short of an SP restorer can take Kay. |
+
 ### Typhoeus Nature team
 
 |  | 叫我棉被, 终末协约攻略组 |
@@ -295,13 +347,6 @@ sources:
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) |
 | Note | Argent Flow as sub-DPS; everyone's weapons and gear are the same as in the other two teams |
 
-|  | [唐傀](https://www.bilibili.com/video/BV1oC1WzFEmV/) |
-| --- | --- |
-| Reason | Kay gives Typhoeus no extra damage; what she brings is smoother play, easier control and more margin for mistakes. |
-| Reason | Before, Typhoeus played smoothly only on a fixed rotation even with Arcane, and worse without her; with Kay, she is fairly pleasant without Arcane, and with Arcane even casual button presses deal good damage. |
-| Reason | Kay's Stagger rivals Gilberta's, which is also a big boost for Typhoeus. |
-| Tip | Kay's buffing is relatively low and Typhoeus's highest-ceiling rotation is still the Corrosion one; for more total damage, burst and kill thresholds, study the Typhoeus–Arcane–Xaihi–Liino or Typhoeus–Arcane–Kay–Xaihi teams. |
-
 ### Typhoeus–Arcane–Kay–Liino
 
 |  | 唐傀 |
@@ -337,13 +382,6 @@ sources:
 | Members | [Si](/operators/si/) + [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) + [Kay](/operators/kay/) |
 | Note | a for-fun team with Kay dealing the damage |
 | Reason | The three-carry team of Si, Tangtang, Kay and Arcane in the Will form is fairly strong among fun teams: with Si, Arcane and Tangtang in it, whoever joins does fine. |
-
-|  | [让你爱上学习](https://www.bilibili.com/video/BV1Lb1wzcEv2/) |
-| --- | --- |
-| Reason | Kay is the dedicated after-sales service of Typhoeus's Nature team: Typhoeus used to need some resource tracking and technique, and with Kay she becomes simple and blunt to play. |
-| Reason | Kay's SP generation stands out: about as efficient as Camille's but more evenly paced, and it ends SP shortages in both Typhoeus and Yvonne teams. |
-| Reason | In version 1.7 the forced Combustion from consuming three Hot Edgy Naives stacks mainly triggers Liino's combo skill and charges her ultimate in Typhoeus teams, or triggers Gilberta's combo skill and Rossi's talent in teams with them; but Rossi with Kay plays very awkwardly and falls short of the teams developed before. |
-| Reason | Kay's teams are Typhoeus teams and the rest; the team where Kay supports Si needs no Arcane and is friendly to new players. |
 
 ### Fei-Ke Combo
 
@@ -426,14 +464,6 @@ sources:
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) or [Fluorite](/operators/fluorite/) + [Gilberta](/operators/gilberta/) |
 | Note | the pinned chart has Gilberta in the fourth slot, while the video has Liino or Xaihi; control Typhoeus on basic attacks, with SP mainly for Kay, Typhoeus and Arcane |
 
-|  | [春风满马](https://www.bilibili.com/video/BV11syBz1E55/) |
-| --- | --- |
-| Reason | Kay can serve as the lubricant of an Arts team: she mainly restores SP, adds Nature Infliction and triggers Nature Bursts, and also gives some Arts DMG bonus and HP recovery. |
-| Reason | Kay is not limited to Nature teams: in another Arts team, as long as it can stack 2 Inflictions of one kind, the Arts Burst triggers her combo skill and the team gets her SP. |
-| Tip | Besides a little damage, the Combustion can trigger the combo skills of Gilberta, Liino and others and refill their Ultimate Energy; whether the team wants Combustion or Infliction depends on the team. |
-| Reason | Teams such as Rossi's and Argent Flow's can also consider Kay: her Arts DMG buff is not limited by element, and her SP supports their frequent battle skills; Rossi can use Kay's Combustion to trigger her talent's damage bonus, and Argent Flow can turn Nature Infliction into Electrification and keep stacking Sunderization. |
-| Tip | In those teams, though, Inflictions usually have a set purpose: when Kay applies Nature Infliction, when the main DPS consumes it and whether Kay's combo skill can trigger again afterwards all need a rotation of their own. |
-
 ### Typhoeus main DPS team
 
 |  | 春风满马 |
@@ -477,14 +507,6 @@ sources:
 | Operator | Weapon (春风满马) | Gear set | Note |
 | --- | --- | --- | --- |
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | the same as in the Typhoeus main DPS team |
-
-|  | [YZ-月咒](https://www.bilibili.com/video/BV15hyzzhECY/) |
-| --- | --- |
-| Reason | Most of Typhoeus's damage is Nature Burst: her airborne arrows trigger Kay's combo skill, whose hit forces another Nature Burst, which in turn triggers Typhoeus's talent for Sign points. |
-| Reason | In multi-wave fights Typhoeus used to waste arrows and fall behind on Signs when switching targets, and her team leaned on Arcane; with Kay these problems ease to some degree. |
-| Reason | Kay is still useful without Typhoeus: her combo skill has a very short cooldown and a loose trigger, so she is a steady SP-restoring Vanguard in other Arts teams too; her talent also raises the team's Arts DMG, and her weapon and gear add some damage buffs. |
-| Reason | Si fits poorly in a Yvonne Nature team: her combo skill triggers only by consuming Cryo or Heat Infliction, while a Yvonne Nature team mostly consumes Nature Infliction, so her combo skill does not fire; with Si, Yvonne should keep to the Cryo-consuming route. |
-| Reason | Kay also works in Rossi teams: in both of these teams her slot used to be Camille's, so she can stand in when you lack Camille. |
 
 ### Typhoeus team
 
@@ -531,13 +553,6 @@ sources:
 | Members | [Rossi](/operators/rossi/) + [Kay](/operators/kay/) + [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) + [Pogranichnik](/operators/pogranichnik/) |
 | Note | the third slot is a Striker: Endministrator (female) or Mi Fu |
 
-|  | [梦轩dada](https://www.bilibili.com/video/BV1w5yzzGEYN/) |
-| --- | --- |
-| Reason | The creator casts Kay as an SP-restoring Vanguard who shines in Arts teams. |
-| Reason | The creator notes that Kay's ultimate and talent both drop picnic snacks that restore HP and SP, so she can also serve as half a survival slot and widen the team's margin for error. |
-| Reason | The creator sums Kay up as an all-round Vanguard: her battle skill and ultimate apply Infliction, her combo skill and ultimate restore SP, and her talent adds some margin for error. |
-| Reason | As a Nature Vanguard who applies Nature Infliction, Kay can join Typhoeus's and Yvonne's teams, in the creator's view. |
-
 ### Typhoeus team
 
 |  | 梦轩dada |
@@ -570,14 +585,6 @@ sources:
 | Ardelia | Dreams of the Starry Beach | LYNX or Eternal Xiranite | maximum healing against sudden deaths: Rift Trekker Light Armor, LYNX Gauntlets and two LYNX Aegis Injector, since in the creator's view Umbral Monument puts some pressure on survival; if no one else in the team wears Eternal Xiranite, Eternal Xiranite Light Armor, Eternal Xiranite Wraps and two Eternal Xiranite Power Core T1 also work; weapon: Dreams of the Starry Beach, which everyone has |
 | Gilberta | Delivery Guaranteed or Stanza of Memorials | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite Gloves T1, Eternal Xiranite Auxiliary Arm and Redeemer Seal; Delivery Guaranteed first, or Stanza of Memorials in an Yvonne team |
 
-|  | [大毛猴猴](https://www.bilibili.com/video/BV1CSyzz7ED5/) |
-| --- | --- |
-| Reason | Kay's numbers are low and her signature weapon's are ordinary, but in a full Nature team with Typhoeus, Arcane and Liino or Purrchena, she makes the team play far better, from Stagger efficiency to SP cycling. |
-| Reason | In a Typhoeus team, Kay's combo skill counts as an Arts Burst and adds Signs for Typhoeus. |
-| Tip | Bringing Purrchena makes picking up weapons very safe, a good pairing. |
-| Reason | Even leaving her SP recovery aside, Kay greatly shortens a Nature team's damage cycle, a real change in kind, but only if you have the full Nature team. |
-| Reason | Recovering three or more weapons with her battle skill adds a Combustion, though it is of little use in 1.7 teams. |
-
 ### Typhoeus team (with Arcane)
 
 |  | 大毛猴猴 |
@@ -593,13 +600,6 @@ sources:
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Purrchena](/operators/purrchena/) + [Xaihi](/operators/xaihi/) |
 | Note | its damage is decent too |
-
-|  | [猫冬MT](https://www.bilibili.com/video/BV1tpy6zREoj/) |
-| --- | --- |
-| Tip | When "Really Heavy Bash" consumes all three of her talent stacks it forces Combustion, which can meet the combo skill conditions of operators such as Liino and Gilberta. |
-| Reason | Kay is at her best in Nature teams, yet other Arts teams also work as long as her SP refills and Arts damage buff are put to use. |
-| Tip | Whether Kay fits: if the team's damage phase sets off an Arts Burst (the same Infliction applied twice) or applies Nature Infliction, she can join. |
-| Tip | The same goes for Cryo teams that stack Cryo Infliction to two or three and for Electric Burst and Heat Burst teams: any of these Arts teams short of an SP restorer can take Kay. |
 
 ### Typhoeus team
 

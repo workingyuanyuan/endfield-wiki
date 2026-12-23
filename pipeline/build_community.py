@@ -608,8 +608,10 @@ def main():
 
             def part_teams(s, mine, head, stage=None):
                 # Teams and rotations, in the order of the guide's own team list; a stage's part holds
-                # the teams for that stage, and this part the rest.
-                out = part_tips('stage:' + stage if stage else 'teams')(s, mine, head)
+                # the teams for that stage, and this part the rest. The advice that names no team
+                # (topic `teams` or the stage) is a phase of its own, before every guide's teams: after a
+                # team's heading (h3) it would read as advice on that team.
+                out = []
                 for tm in sorted([c for c in mine if c['kind'] == 'team' and c.get('stage') == stage], key=at):
                     key = tm['key']
                     rows = [[t['members'], ' + '.join(t['or_'].join(link_op(x) for x in slot) for slot in tm['slugs'])]]
@@ -631,31 +633,30 @@ def main():
 
             stages = {c['topic'][6:] for c in cs if c.get('topic', '').startswith('stage:')} | {c['stage'] for c in cs if c['kind'] == 'team' and 'stage' in c}
             parts = [('pull', part_pull), ('build', part_tips('build')), ('gear', part_gear)]
-            parts += [('stage:' + x, lambda s, mine, head, x=x: part_teams(s, mine, head, x)) for x in names.stage_order if x in stages]
-            parts += [('teams', part_teams)] + [(k, part_tips(k)) for k in TOPICS if k not in ('build', 'gear', 'teams')]
+            parts += [('stage:' + x, part_tips('stage:' + x), lambda s, mine, head, x=x: part_teams(s, mine, head, x)) for x in names.stage_order if x in stages]
+            parts += [('teams', part_tips('teams'), part_teams)] + [(k, part_tips(k)) for k in TOPICS if k not in ('build', 'gear', 'teams')]
 
             def heading(k):
                 return names.stage(k[6:])[lang] if k.startswith('stage:') else t[k]
             body = []
-            for key, part in parts:
-                got = []
-                for s in srcs:
-                    linked = []
-
-                    def head(s=s, linked=linked):
-                        """The source's name for a table header: a link the first time in a part (h2)."""
-                        if linked:
-                            return who(s)
-                        linked.append(True)
-                        return f"[{who(s)}]({s['url']})"
-                    got += part(s, [c for c in cs if c['source'] == s['id']], head)
+            for key, *phases in parts:
+                got, linked = [], set()
+                for phase in phases:
+                    for s in srcs:
+                        def head(s=s, linked=linked):
+                            """The source's name for a table header: a link the first time in a part (h2)."""
+                            if s['id'] in linked:
+                                return who(s)
+                            linked.add(s['id'])
+                            return f"[{who(s)}]({s['url']})"
+                        got += phase(s, [c for c in cs if c['source'] == s['id']], head)
                 if got:
                     body += [f"## {heading(key)}", ''] + got
             name = subj_names(subj)[lang]
             titles = [T[x]['title'].format(name=subj_names(subj)[x]) for x in LANGS] + [T['zh-tw']['title'].format(name=subj_names(subj)['zh-cn'])]
             if subj in TOPIC_PAGES:
                 titles += TOPIC_PAGES[subj]['aliases']
-                shown = [k for k, _ in parts if any(ln == f"## {heading(k)}" for ln in body)]
+                shown = [k for k, *_ in parts if any(ln == f"## {heading(k)}" for ln in body)]
                 desc = t['tdesc'].format(about=TOPIC_PAGES[subj]['about'][lang], platforms=platforms(srcs),
                                          topics=t['sep'].join(heading(k) if k.startswith('stage:') else PART_WORD[k][lang] for k in shown))
             topics = [k for k, hit in (
