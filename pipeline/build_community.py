@@ -8,6 +8,9 @@ en, zh-tw, ja and ko.
 Run it before scripts/to-zh-cn.py, which writes the zh-cn pages from the zh-tw ones as for every
 other page (names through names-voc.json and VOC). The claims carry no zh-cn text.
 
+A page with a rotation opens with the game's default keys (KEYS, the facts of systems/controls.md), and
+each rotation is a table with a row per step: the creator's action and the default PC key for it.
+
 records/community/sources.json holds one record per guide (a Bilibili video, or one operator's card
 of an NGA post): creator, platform, title, address (`mirror` is the creator's own upload of the same
 video elsewhere, the copy that was read), publication and reading dates, the game version and server
@@ -85,7 +88,7 @@ T = {
         pull='Pulls and potentials', build='Level and skills', gear='Weapons and gear', teams='Teams and rotations', play='Playing tips', aic='Production, power and trade', routes='Ziplines and mining routes', subject_t='Subject',
         advice='Advice ({who})', item='Item', gain='Gain ({who})', cond='Conditions', potential='Potential {n}',
         members='Members', rotation='Rotation', reason='Reason', tip='Tip', operator='Operator', weapon='Weapon ({who})', gearset='Gear set', note='Note',
-        step='{who}: {acts}', then=' → ', steps='; ', end='. '),
+        then=' → '),
     'zh-tw': dict(
         section='社群攻略', operators='幹員', sources='來源',
         creator='創作者', video='攻略', published='發布日期', server='伺服器', version='遊戲版本', subject='幹員',
@@ -101,7 +104,7 @@ T = {
         pull='抽取與潛能', build='等級與技能', gear='武器與裝備', teams='配隊與出招順序', play='操作技巧', aic='生產、電力與交易', routes='滑索與拉礦路線', subject_t='對象',
         advice='建議（{who}）', item='項目', gain='收益（{who}）', cond='條件', potential='潛能 {n}',
         members='成員', rotation='出招順序', reason='理由', tip='技巧', operator='幹員', weapon='武器（{who}）', gearset='裝備套裝', note='備註',
-        step='{who}：{acts}', then=' → ', steps='；', end='。'),
+        then=' → '),
     'ja': dict(
         section='コミュニティ攻略', operators='オペレーター', sources='出典',
         creator='投稿者', video='攻略（中国語）', published='投稿日', server='サーバー', version='ゲームバージョン', subject='オペレーター',
@@ -117,7 +120,7 @@ T = {
         pull='入手と潜在', build='レベルとスキル', gear='武器と装備', teams='編成とスキル回し', play='操作のコツ', aic='生産・電力・取引', routes='ジップラインと採掘ルート', subject_t='対象',
         advice='推奨（{who}）', item='項目', gain='効果（{who}）', cond='条件', potential='潜在{n}',
         members='メンバー', rotation='スキル回し', reason='理由', tip='コツ', operator='オペレーター', weapon='武器（{who}）', gearset='装備セット', note='注記',
-        step='{who}：{acts}', then=' → ', steps='；', end='。'),
+        then=' → '),
     'ko': dict(
         section='커뮤니티 공략', operators='오퍼레이터', sources='출처',
         creator='제작자', video='공략(중국어)', published='게시일', server='서버', version='게임 버전', subject='오퍼레이터',
@@ -133,7 +136,7 @@ T = {
         pull='획득과 잠재 능력', build='레벨과 스킬', gear='무기와 장비', teams='파티와 스킬 순서', play='조작 팁', aic='생산, 전력, 거래', routes='집라인과 채굴 경로', subject_t='대상',
         advice='추천({who})', item='항목', gain='효과({who})', cond='조건', potential='잠재 능력 {n}',
         members='멤버', rotation='스킬 순서', reason='이유', tip='팁', operator='오퍼레이터', weapon='무기({who})', gearset='장비 세트', note='비고',
-        step='{who}: {acts}', then=' → ', steps='; ', end='. '),
+        then=' → '),
 }
 # Words of a guide page's description, for the sections the page has.
 DESC_TOPIC = {
@@ -174,6 +177,73 @@ CREATORS = {  # creators' names as their channels write them; zh-tw converts the
     '春风满马': {'zh-tw': '春風滿馬'},
     '爱画画的暮雨': {'zh-tw': '愛畫畫的暮雨'},
 }
+
+
+# The default keys that open a guide page with a rotation, so that one page is enough to go from the
+# order of skills to the keys. The facts are those of systems/controls.md, where every key and its
+# sources are; a change there is made here too.
+KEY_SOURCES = [  # how their addresses begin; address and title are read from the controls page's source list
+    'https://github.com/rmxlinux/EndfieldData/',
+    'https://game8.co/games/Arknights-Endfield/archives/538343',
+    'https://volx.jp/arknights-endfield-keyboard-controller-setting/']
+KEYS = {
+    'en': dict(title='Default keys', device='Device', dodge='Dodge', switch='Switch to operator 1–4', click='left click', held='hold left click', tap='number key',
+               long='hold number key', hold='hold {b}', evade='right click or Left Shift', dpad='{b} + D-pad left, up, right, down', action='Action', keys='Keys (PC)', how='When and how ({who})',
+               notes=['The number is the operator\'s position in the team. All four operators\' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.',
+                      'A battle skill needs enough SP. E works while an operator\'s portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.',
+                      'The Final Strike is the last hit of the basic attack sequence and has no key of its own.',
+                      'A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).']),
+    'zh-tw': dict(title='預設按鍵', device='裝置', dodge='閃避', switch='切換到 1 至 4 號幹員', click='滑鼠左鍵', held='按住滑鼠左鍵', tap='數字鍵',
+                  long='長按數字鍵', hold='長按 {b}', evade='滑鼠右鍵或左 Shift', dpad='{b} + 方向鍵左、上、右、下', action='動作', keys='按鍵（PC）', how='時機與做法（{who}）',
+                  notes=['數字是該幹員在編隊中的位置。四名幹員的技能都不必切換就能施放；要用非主控幹員的普攻或重擊時，先用 F1 至 F4 切換。',
+                         '戰技需要足夠的技力。畫面中央有幹員頭像亮起時才能按 E。終結技需要終結技能量已滿。',
+                         '重擊是普通攻擊連段的最後一段，沒有專屬按鍵。',
+                         '敵人身邊出現紅圈時，用任何會造成傷害的技能打斷；攻擊即將命中的瞬間閃避（[操作方法](/zh-tw/systems/controls/)）。']),
+    'ja': dict(title='初期設定のキー', device='機器', dodge='回避', switch='オペレーター1〜4へ切り替え', click='左クリック', held='左クリック長押し', tap='数字キー',
+               long='数字キー長押し', hold='{b}長押し', evade='右クリックまたは左Shift', dpad='{b} + 方向キー左、上、右、下', action='操作', keys='キー（PC）', how='タイミングとやり方（{who}）',
+               notes=['数字は編成内のオペレーターの位置である。4人のスキルはどれも切り替えずに発動できる。操作していないオペレーターの通常攻撃や重攻撃を使うときは、先にF1〜F4で切り替える。',
+                      '戦技には足りるだけのSPが必要。Eは画面中央でオペレーターの顔アイコンが光っている間に使える。必殺技には満タンの必殺チャージが必要。',
+                      '重攻撃は通常攻撃の最終段で、専用のキーはない。',
+                      '敵の周りに赤い円が出たら、ダメージを与えるスキルならどれでも中断できる。攻撃が当たる瞬間に回避する（[操作方法](/ja/systems/controls/)）。']),
+    'ko': dict(title='기본 조작키', device='기기', dodge='회피', switch='1~4번 오퍼레이터로 전환', click='마우스 왼쪽 버튼', held='마우스 왼쪽 버튼 길게', tap='숫자 키',
+               long='숫자 키 길게', hold='{b} 길게', evade='마우스 오른쪽 버튼 또는 왼쪽 Shift', dpad='{b} + 방향키 왼쪽, 위, 오른쪽, 아래', action='동작', keys='키(PC)', how='시점과 방법({who})',
+               notes=['숫자는 팀 편성에서 오퍼레이터의 자리이다. 네 명의 스킬은 모두 전환하지 않고 쓸 수 있다. 조작하지 않는 오퍼레이터의 일반 공격이나 강력한 일격이 필요하면 먼저 F1~F4로 전환한다.',
+                      '배틀 스킬에는 충분한 스킬 게이지가 필요하다. E는 화면 가운데에 오퍼레이터의 초상화가 켜진 동안 쓸 수 있다. 궁극기에는 가득 찬 궁극기 에너지가 필요하다.',
+                      '강력한 일격은 일반 공격 연속기의 마지막 타격이며 전용 키가 없다.',
+                      '적 주위에 빨간 원이 나타나면 피해를 주는 어떤 스킬로든 끊을 수 있다. 공격이 맞는 순간에 회피한다([조작법](/ko/systems/controls/)).']),
+}
+HEAD_MAX = {'en': 62, 'zh-tw': 30, 'ja': 36, 'ko': 44}  # a longer variant goes into the table's first row
+# So does one that praises the rotation (最簡單的循環): under the creator's name it is the creator's word, as a heading the site's.
+PRAISE = re.compile('簡單|穩定|不背軸')
+
+
+def key_section(lang):
+    """The default keys of the actions a rotation names: one row per device."""
+    k, join = KEYS[lang], '、' if lang in CJK else ', '
+    up = lambda x: x[0].upper() + x[1:]
+    rows = [['PC', up(k['held']), join.join('1234'), 'E', up(k['hold'].format(b=join.join('1234'))), up(k['evade']), join.join(['F1', 'F2', 'F3', 'F4'])]]
+    for name, b, fire, combo, mod, evade in (('PlayStation', '□', '□△○✕', 'R1', 'L1', '○'), ('Xbox', 'X', 'XYBA', 'RB', 'LB', 'B')):
+        rows.append([name, up(k['hold'].format(b=b)), f'{mod} + {join.join(fire)}', combo, f"{mod} + {k['hold'].format(b=join.join(fire))}", evade, k['dpad'].format(b=mod)])
+    head = [k['device'], f"{SLOT['basic'][lang]}{'、' if lang in CJK else ', '}{FINAL[lang]}", SLOT['battle'][lang], SLOT['combo'][lang], SLOT['ultimate'][lang], k['dodge'], k['switch']]
+    return [f"## {k['title']}", '', table(head, rows), *[f'- {x}' for x in k['notes']], '']
+
+
+def key_sources(lang):
+    """[(title, url)] of KEY_SOURCES as the controls page of that language lists them."""
+    text = open(os.path.join(DOCS, PREFIX[lang] + 'systems', 'controls.md'), encoding='utf-8').read()
+    found = [(json.loads(t), u) for t, u in re.findall(r'^  - title: (".+")\n    url: (\S+)$', text, re.M)]
+    return [next(x for x in found if x[1].startswith(start)) for start in KEY_SOURCES]
+
+
+def press(do, lang):
+    """'一段战技>连携技' -> the default PC keys in order ('number key → E')."""
+    k, out = KEYS[lang], []
+    keys = {'basic': k['click'], 'final': k['held'], 'battle': k['tap'], 'combo': 'E', 'ultimate': k['long']}
+    for w in do.split('>'):
+        w, _, n = w.strip().partition('*')
+        out.append(keys[ACT_WORDS[w][0]] + (f' ×{n}' if n else ''))
+    text = T[lang]['then'].join(out)
+    return text[0].upper() + text[1:]
 
 
 # Korean particles that depend on whether the word before ends in a consonant: (after one, after a vowel).
@@ -524,7 +594,7 @@ def main():
                 dates=(one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1])),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
 
-        def front(title, desc, appl, caveat, srcs, aliases):
+        def front(title, desc, appl, caveat, srcs, aliases, facts=()):
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}', 'aliases:']
             fm += [f'  - {yaml_str(a)}' for a in aliases if a != title]
             fm += [f'appliesTo: {yaml_str(appl)}', f"lastVerified: {max(s['read'] for s in srcs)}", f'caveat: {yaml_str(caveat)}', 'sources:']
@@ -533,6 +603,8 @@ def main():
                 if s.get('mirror'):
                     mi = s['mirror']
                     fm += [f"  - title: {yaml_str(t['src_title'].format(title=mi['title'], platform=mi['platform'], creator=who(s), date=mi['published']))}", f"    url: {mi['url']}"]
+            for name_, url in facts:
+                fm += [f'  - title: {yaml_str(name_)}', f'    url: {url}']
             return fm + ['---', '']
 
         def write(rel, fm, body):
@@ -544,22 +616,24 @@ def main():
             cs = newest([c for c in claims if sources[c['source']]['subject'] == subj])
             srcs = sorted({c['source']: sources[c['source']] for c in cs}.values(), key=lambda s: s['published'], reverse=True)
 
-            def step(st):
-                done = acts(st['do'], lang) if st.get('do') else ''
-                note = fill(st['note'][lang], lang) if 'note' in st else ''
-                core = paren(done, note) if done and note else done or note
-                return t['step'].format(who=names.ops[names.op(st['who'])][lang], acts=core) if st.get('who') else core
+            def rotation(c, src):
+                """One rotation: its heading and a table with a row per step: the operator, the action, the default PC keys, when and how."""
+                k = KEYS[lang]
+                name = fill(c['variant'][lang], lang) if c.get('variant') else t['rotation']
+                lead, name = (name, t['rotation']) if len(name) > HEAD_MAX[lang] or (c.get('variant') and PRAISE.search(c['variant']['zh-tw'])) else ('', name)
+                rows = [[t['note'], '', '', '', lead]] if lead else []
+                rows += [[i, names.ops[names.op(st['who'])][lang] if st.get('who') else '', acts(st['do'], lang) if st.get('do') else '',
+                          press(st['do'], lang) if st.get('do') else '', fill(st['note'][lang], lang) if 'note' in st else '']
+                         for i, st in enumerate(c['steps'], 1)]
+                if c.get('note'):
+                    rows.append([t['note'], '', '', '', fill(c['note'][lang], lang)])
+                return [f'#### {name[0].upper() + name[1:]}', '', table(['', t['operator'], k['action'], k['keys'], k['how'].format(who=src)], rows)]
 
             def text(c):
-                if c['kind'] == 'rotation':
-                    steps = t['steps'].join(step(st) for st in c['steps'])
-                    lead = (fill(c['variant'][lang], lang) + ('：' if lang in CJK else ': ')) if c.get('variant') else ''
-                    tail = (t['end'] + fill(c['note'][lang], lang)) if c.get('note') else ''
-                    return lead + steps + tail
                 return fill(c['text'][lang], lang)
 
             def label(c):
-                return {'reason': t['reason'], 'tip': t['tip'], 'pull': t['tip'], 'rotation': t['rotation']}[c['kind']]
+                return {'reason': t['reason'], 'tip': t['tip'], 'pull': t['tip']}[c['kind']]
 
             def item_label(item):
                 if 'potential' in item:
@@ -615,11 +689,14 @@ def main():
                     rows = [[t['members'], ' + '.join(t['or_'].join(link_op(x) for x in slot) for slot in tm['slugs'])]]
                     if tm.get('note'):
                         rows.append([t['note'], fill(tm['note'][lang], lang)])
-                    rest = sorted([c for c in mine if c.get('team') == key and c['kind'] == 'rotation'], key=at)
-                    rest += sorted([c for c in mine if c.get('topic') == 'team:' + key], key=at)
-                    rows += [[label(c), text(c)] for c in rest]
+                    turns = sorted([c for c in mine if c.get('team') == key and c['kind'] == 'rotation'], key=at)
+                    rest = [[label(c), text(c)] for c in sorted([c for c in mine if c.get('topic') == 'team:' + key], key=at)]
                     heading = fill(tm['label'][lang], lang) if tm.get('label') else t['sep'].join(names.ops[x[0]][lang] for x in tm['slugs'])
-                    out += [f'### {heading}', '', table(['', head()], rows)]
+                    out += [f'### {heading}', '', table(['', head()], rows if turns else rows + rest)]
+                    for c in turns:
+                        out += rotation(c, head())
+                    if turns and rest:
+                        out += [table(['', head()], rest)]
                     builds = sorted([c for c in mine if c['kind'] == 'build' and c['team'] == key], key=lambda c: (tm['slugs'].index(next(sl for sl in tm['slugs'] if c['slug'] in sl)) if any(c['slug'] in sl for sl in tm['slugs']) else 99, at(c)))
                     if builds:
                         note = any(c.get('note') for c in builds)
@@ -664,7 +741,10 @@ def main():
                 ('teams', any(c['kind'] in ('team', 'rotation') or c.get('topic') == 'teams' for c in cs))) if hit]
             if subj not in TOPIC_PAGES:
                 desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC[k][lang] for k in topics))
-            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
+            facts = ()
+            if any(c['kind'] == 'rotation' for c in cs):
+                body, facts = key_section(lang) + body, key_sources(lang)
+            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)), facts)
             write(f'{subj}.md', fm, '\n'.join(body))
             for s in srcs:
                 shown_srcs[s['id']] = s

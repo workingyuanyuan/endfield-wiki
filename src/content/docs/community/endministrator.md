@@ -12,7 +12,26 @@ caveat: "Every figure is the creator's own estimate under the conditions in its 
 sources:
   - title: "【终末地】混伤大运！洛管明洁冷热启动轴分享 (Bilibili, 高蒯滇, 2026-12-05)"
     url: https://www.bilibili.com/video/BV1Hiktz6EHN/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in the team. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Weapons and gear
 
@@ -40,13 +59,103 @@ sources:
 | --- | --- |
 | Members | [Endministrator](/operators/endministrator/) + [Rossi](/operators/rossi/) + [Gilberta](/operators/gilberta/) + [Argent Flow](/operators/argent-flow/) |
 | Note | a mixed-damage team, shown with a cold-start and a warm-start rotation |
-| Rotation | cold start: first charge rotation: Argent Flow: Battle skill; Argent Flow: Combo skill; Endministrator: Combo skill; Rossi: Combo skill; Argent Flow: Battle skill move 2; Rossi: Combo skill (her second combo, cast together with Gilberta's combo skill); Gilberta: Combo skill. in the charge rotations the inflictions all go to Argent Flow; the first ends with Gilberta's combo skill, then wait for Argent Flow's combo skill to come off cooldown |
-| Rotation | cold start: second charge rotation: Rossi: Battle skill (opens with her enhanced battle skill); Argent Flow: Combo skill; Endministrator: Combo skill; Endministrator: Battle skill (after it, Argent Flow's ultimate is charged); Rossi: Combo skill; Argent Flow: Ultimate; Argent Flow: Battle skill move 2; Rossi: Combo skill (do not cast her second combo right away: as in the first round, wait until Argent Flow's second battle skill move triggers Gilberta's combo skill and cast them together); Gilberta: Combo skill. afterwards, wait for Argent Flow's combo skill to come off cooldown and go into the burst rotation |
-| Rotation | burst rotation: Rossi: Battle skill; Argent Flow: Combo skill; Endministrator: Combo skill; Gilberta: Ultimate (only after Argent Flow's combo skill has applied Electric Infliction, turning it into Corrosion); Rossi: Ultimate; Endministrator: Battle skill (Crush once Rossi's combo skill becomes available); Rossi: Combo skill. this lets level-3 Electrification cover Endministrator's ultimate, but very easily loses the ATK buff from shattering crystals |
-| Rotation | a steadier ending to the burst rotation: Rossi: Ultimate; Endministrator: Battle skill (Crush right after); Argent Flow: Battle skill move 2; Gilberta: Combo skill; Rossi: Combo skill (triggered by this) |
-| Rotation | charge rotation 1, variant: Rossi: Combo skill (hold her second combo until Argent Flow's and Endministrator's combo skills are ready; it consumes the Heat Infliction for Vulnerability and triggers both their combo skills); Argent Flow: Combo skill; Endministrator: Combo skill (once it hits, the ultimate is charged); Endministrator: Ultimate; Argent Flow: Battle skill move 2; Gilberta: Combo skill. after the cold start, loop charge rotation 2, the burst rotation and this variant of charge rotation 1 |
-| Rotation | warm start: first wave: Argent Flow: Ultimate; Argent Flow: Combo skill; Rossi: Combo skill; Endministrator: Combo skill; Endministrator: Ultimate (Endministrator's ultimate gains most when kept for this part (the variant of charge rotation 1)); Argent Flow: Battle skill; Rossi: Combo skill; Gilberta: Combo skill. the first wave needs adjusting; after it, loop starting from the burst rotation |
-| Rotation | a boss with phases, when its remaining HP is too low for a normal charge rotation 2: Rossi: Combo skill; Endministrator: Battle skill (Crush quickly after Rossi's combo skill); Argent Flow: Battle skill move 2 (after the phase change, to bring out Gilberta's combo skill); Gilberta: Combo skill; Argent Flow: Combo skill; Endministrator: Combo skill; Rossi: Combo skill; Endministrator: Battle skill (Crush after the combo skill hits); Rossi: Combo skill (cast her second combo straight away to waste it, without consuming this infliction). then wait for Argent Flow's combo skill and return to the opening rotation |
+
+#### Cold start: first charge rotation
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Argent Flow | Battle skill | Number key |  |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Endministrator | Combo skill | E |  |
+| 4 | Rossi | Combo skill | E |  |
+| 5 | Argent Flow | Battle skill move 2 | Number key |  |
+| 6 | Rossi | Combo skill | E | her second combo, cast together with Gilberta's combo skill |
+| 7 | Gilberta | Combo skill | E |  |
+| Note |  |  |  | in the charge rotations the inflictions all go to Argent Flow; the first ends with Gilberta's combo skill, then wait for Argent Flow's combo skill to come off cooldown |
+
+#### Cold start: second charge rotation
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key | opens with her enhanced battle skill |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Endministrator | Combo skill | E |  |
+| 4 | Endministrator | Battle skill | Number key | after it, Argent Flow's ultimate is charged |
+| 5 | Rossi | Combo skill | E |  |
+| 6 | Argent Flow | Ultimate | Hold number key |  |
+| 7 | Argent Flow | Battle skill move 2 | Number key |  |
+| 8 | Rossi | Combo skill | E | do not cast her second combo right away: as in the first round, wait until Argent Flow's second battle skill move triggers Gilberta's combo skill and cast them together |
+| 9 | Gilberta | Combo skill | E |  |
+| Note |  |  |  | afterwards, wait for Argent Flow's combo skill to come off cooldown and go into the burst rotation |
+
+#### Burst rotation
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key |  |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Endministrator | Combo skill | E |  |
+| 4 | Gilberta | Ultimate | Hold number key | only after Argent Flow's combo skill has applied Electric Infliction, turning it into Corrosion |
+| 5 | Rossi | Ultimate | Hold number key |  |
+| 6 | Endministrator | Battle skill | Number key | Crush once Rossi's combo skill becomes available |
+| 7 | Rossi | Combo skill | E |  |
+| Note |  |  |  | this lets level-3 Electrification cover Endministrator's ultimate, but very easily loses the ATK buff from shattering crystals |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | a steadier ending to the burst rotation |
+| 1 | Rossi | Ultimate | Hold number key |  |
+| 2 | Endministrator | Battle skill | Number key | Crush right after |
+| 3 | Argent Flow | Battle skill move 2 | Number key |  |
+| 4 | Gilberta | Combo skill | E |  |
+| 5 | Rossi | Combo skill | E | triggered by this |
+
+#### Charge rotation 1, variant
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Combo skill | E | hold her second combo until Argent Flow's and Endministrator's combo skills are ready; it consumes the Heat Infliction for Vulnerability and triggers both their combo skills |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Endministrator | Combo skill | E | once it hits, the ultimate is charged |
+| 4 | Endministrator | Ultimate | Hold number key |  |
+| 5 | Argent Flow | Battle skill move 2 | Number key |  |
+| 6 | Gilberta | Combo skill | E |  |
+| Note |  |  |  | after the cold start, loop charge rotation 2, the burst rotation and this variant of charge rotation 1 |
+
+#### Warm start: first wave
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Argent Flow | Ultimate | Hold number key |  |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Rossi | Combo skill | E |  |
+| 4 | Endministrator | Combo skill | E |  |
+| 5 | Endministrator | Ultimate | Hold number key | Endministrator's ultimate gains most when kept for this part (the variant of charge rotation 1) |
+| 6 | Argent Flow | Battle skill | Number key |  |
+| 7 | Rossi | Combo skill | E |  |
+| 8 | Gilberta | Combo skill | E |  |
+| Note |  |  |  | the first wave needs adjusting; after it, loop starting from the burst rotation |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | a boss with phases, when its remaining HP is too low for a normal charge rotation 2 |
+| 1 | Rossi | Combo skill | E |  |
+| 2 | Endministrator | Battle skill | Number key | Crush quickly after Rossi's combo skill |
+| 3 | Argent Flow | Battle skill move 2 | Number key | after the phase change, to bring out Gilberta's combo skill |
+| 4 | Gilberta | Combo skill | E |  |
+| 5 | Argent Flow | Combo skill | E |  |
+| 6 | Endministrator | Combo skill | E |  |
+| 7 | Rossi | Combo skill | E |  |
+| 8 | Endministrator | Battle skill | Number key | Crush after the combo skill hits |
+| 9 | Rossi | Combo skill | E | cast her second combo straight away to waste it, without consuming this infliction |
+| Note |  |  |  | then wait for Argent Flow's combo skill and return to the opening rotation |
+
+|  | 高蒯滇 |
+| --- | --- |
 | Reason | In this team Endministrator deals close to 50% of the damage, though the team is a little complex to play. |
 | Tip | Take care that Rossi does not consume Electric Infliction, and manage the Originium Crystals from Endministrator's combo skill. |
 | Reason | The rotation splits into three short rotations, two charge rotations and one burst rotation, each starting when Argent Flow's combo skill is off cooldown. |

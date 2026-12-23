@@ -14,7 +14,26 @@ sources:
     url: https://www.bilibili.com/video/BV1F5Kz6ZE4C/
   - title: "诀：万能术师，一诀双用！双形态技能讲解，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-07-16)"
     url: https://www.bilibili.com/video/BV1LfN669Ewt/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in the team. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -123,8 +142,37 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Xaihi](/operators/xaihi/) + [Tangtang](/operators/tangtang/) or [Last Rite](/operators/last-rite/) or [Snowshine](/operators/snowshine/) + [Perlica](/operators/perlica/) or [Gilberta](/operators/gilberta/) |
 | Note | the simplest to play; a long damage loop, but strong total damage and burst; Tangtang applies Cryo Infliction and can be swapped for Last Rite or Snowshine; Perlica can give way to Gilberta, but the controls get far harder and a potential-0 Gilberta deals not much more than a max-potential Perlica, so the swap is not really advised |
-| Rotation | charging loop: Tangtang: Battle skill (one Cryo Infliction stack); Tangtang: Combo skill; Xaihi: Battle skill; Perlica: Combo skill (always together with Xaihi's combo skill); Xaihi: Combo skill (the second Cryo Infliction stack); Arcane: Combo skill; Arcane: Battle skill (level-2 Corrosion). control Arcane and keep using Final Strikes, triggering Tangtang's combo skill as often as possible; three passes fill Arcane's ultimate |
-| Rotation | ultimate burst: Arcane: Combo skill (after the combo skill of the third loop); Xaihi: Ultimate; Perlica: Ultimate; Arcane: Ultimate (all three at once); Arcane: Battle skill (Corrosion, and the burst begins); Combo skill (any combo skill that is ready); Arcane: Final Strike (against a Staggered enemy use Finishers to trigger the ultimate's follow-ups; otherwise two rounds of Final Strikes); Tangtang: Battle skill → Ultimate (bursts inside Xaihi's Amp and triggers Arcane's combo skill once more); Arcane: Battle skill (if SP allows); Arcane: Ultimate (the second stage to finish) |
+
+#### Charging loop
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key | one Cryo Infliction stack |
+| 2 | Tangtang | Combo skill | E |  |
+| 3 | Xaihi | Battle skill | Number key |  |
+| 4 | Perlica | Combo skill | E | always together with Xaihi's combo skill |
+| 5 | Xaihi | Combo skill | E | the second Cryo Infliction stack |
+| 6 | Arcane | Combo skill | E |  |
+| 7 | Arcane | Battle skill | Number key | level-2 Corrosion |
+| Note |  |  |  | control Arcane and keep using Final Strikes, triggering Tangtang's combo skill as often as possible; three passes fill Arcane's ultimate |
+
+#### Ultimate burst
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Combo skill | E | after the combo skill of the third loop |
+| 2 | Xaihi | Ultimate | Hold number key |  |
+| 3 | Perlica | Ultimate | Hold number key |  |
+| 4 | Arcane | Ultimate | Hold number key | all three at once |
+| 5 | Arcane | Battle skill | Number key | Corrosion, and the burst begins |
+| 6 |  | Combo skill | E | any combo skill that is ready |
+| 7 | Arcane | Final Strike | Hold left click | against a Staggered enemy use Finishers to trigger the ultimate's follow-ups; otherwise two rounds of Final Strikes |
+| 8 | Tangtang | Battle skill → Ultimate | Number key → hold number key | bursts inside Xaihi's Amp and triggers Arcane's combo skill once more |
+| 9 | Arcane | Battle skill | Number key | if SP allows |
+| 10 | Arcane | Ultimate | Hold number key | the second stage to finish |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Tip | Without Tangtang, Last Rite can take her place, wearing the set recommended in the Last Rite Cryo team. |
 
 | Operator | Weapon (叫我棉被, 终末协约攻略组) | Gear set | Note |
@@ -142,9 +190,57 @@ sources:
 | --- | --- |
 | Members | [Yvonne](/operators/yvonne/) + [Xaihi](/operators/xaihi/) + [Gilberta](/operators/gilberta/) + [Arcane](/operators/arcane/) |
 | Note | Xaihi and Gilberta suit both Yvonne and Arcane; the INT form is the sub damage dealer: the slow from her combo skill makes Yvonne's combo skill hit more reliably and safely, and Corrosion adds to Yvonne's damage; its damage buff is below the WILL form's, but its own high damage makes up for it |
-| Rotation | first style: charging: Arcane: Battle skill (Nature Infliction); Yvonne: Battle skill (consumes it); Yvonne: Final Strike (readies Xaihi's combo skill); Xaihi: Combo skill (applies Cryo Infliction). control Yvonne and keep using Final Strikes, casting combo skills when ready |
-| Rotation | first style: burst: Arcane: Ultimate (right before Yvonne's Final Strike); Yvonne: Final Strike; Xaihi: Combo skill (the second Cryo Infliction stack); Arcane: Combo skill; Xaihi: Ultimate; Yvonne: Battle skill; Yvonne: Combo skill; Gilberta: Combo skill; Yvonne: Ultimate; Gilberta: Ultimate (after Yvonne turns around, cast with a long press); Arcane: Combo skill (triggered by Gilberta's hit); Arcane: Battle skill (extra damage); Arcane: Ultimate (the second stage to finish). in the burst round without Arcane's ultimate, simply drop her ultimate from the sequence |
-| Rotation | second style: burst rotation: Gilberta: Basic attack (hold Xaihi's second combo skill after the Final Strike, switch control to Gilberta and attack up to her 2nd hit); Xaihi: Combo skill → Ultimate; Arcane: Combo skill; Yvonne: Battle skill; Arcane: Ultimate (while Gilberta charges her Final Strike); Gilberta: Final Strike (the first charge toward the ultimate's second stage); Yvonne: Final Strike (switch back to Yvonne: the battle skill triggered her talent, so her next attack is a Final Strike that completes the charge); Gilberta: Combo skill; Yvonne: Combo skill; Yvonne: Ultimate; Gilberta: Ultimate (long press after Yvonne turns around); Arcane: Ultimate (the second stage to finish); Arcane: Combo skill → Battle skill. compared with the first style, all battle skills and Arcane's combo skills move outside the ultimates to secure charge |
+
+#### First style: charging
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Battle skill | Number key | Nature Infliction |
+| 2 | Yvonne | Battle skill | Number key | consumes it |
+| 3 | Yvonne | Final Strike | Hold left click | readies Xaihi's combo skill |
+| 4 | Xaihi | Combo skill | E | applies Cryo Infliction |
+| Note |  |  |  | control Yvonne and keep using Final Strikes, casting combo skills when ready |
+
+#### First style: burst
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Ultimate | Hold number key | right before Yvonne's Final Strike |
+| 2 | Yvonne | Final Strike | Hold left click |  |
+| 3 | Xaihi | Combo skill | E | the second Cryo Infliction stack |
+| 4 | Arcane | Combo skill | E |  |
+| 5 | Xaihi | Ultimate | Hold number key |  |
+| 6 | Yvonne | Battle skill | Number key |  |
+| 7 | Yvonne | Combo skill | E |  |
+| 8 | Gilberta | Combo skill | E |  |
+| 9 | Yvonne | Ultimate | Hold number key |  |
+| 10 | Gilberta | Ultimate | Hold number key | after Yvonne turns around, cast with a long press |
+| 11 | Arcane | Combo skill | E | triggered by Gilberta's hit |
+| 12 | Arcane | Battle skill | Number key | extra damage |
+| 13 | Arcane | Ultimate | Hold number key | the second stage to finish |
+| Note |  |  |  | in the burst round without Arcane's ultimate, simply drop her ultimate from the sequence |
+
+#### Second style: burst rotation
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Gilberta | Basic attack | Left click | hold Xaihi's second combo skill after the Final Strike, switch control to Gilberta and attack up to her 2nd hit |
+| 2 | Xaihi | Combo skill → Ultimate | E → hold number key |  |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Yvonne | Battle skill | Number key |  |
+| 5 | Arcane | Ultimate | Hold number key | while Gilberta charges her Final Strike |
+| 6 | Gilberta | Final Strike | Hold left click | the first charge toward the ultimate's second stage |
+| 7 | Yvonne | Final Strike | Hold left click | switch back to Yvonne: the battle skill triggered her talent, so her next attack is a Final Strike that completes the charge |
+| 8 | Gilberta | Combo skill | E |  |
+| 9 | Yvonne | Combo skill | E |  |
+| 10 | Yvonne | Ultimate | Hold number key |  |
+| 11 | Gilberta | Ultimate | Hold number key | long press after Yvonne turns around |
+| 12 | Arcane | Ultimate | Hold number key | the second stage to finish |
+| 13 | Arcane | Combo skill → Battle skill | E → number key |  |
+| Note |  |  |  | compared with the first style, all battle skills and Arcane's combo skills move outside the ultimates to secure charge |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Tip | The first style stacks all damage on Arcane and gives up charge: the team has two burst rounds, and from a cold start both Yvonne and Arcane cast their ultimates in the first, only Yvonne in the second. |
 | Tip | To run this loop perfectly, Yinglung Stance IV needs Mastery 3; otherwise its cooldown is not ready when Gilberta casts her ultimate, and it cannot trigger. |
 | Tip | On the second cast of Xaihi's battle skill, switch to Arcane first for one basic attack string to take the bonus from Xaihi's battle skill. |
@@ -168,8 +264,31 @@ sources:
 | --- | --- |
 | Members | [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) + [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) |
 | Note | a very high skill ceiling: frequent swaps and Final Strikes squeeze Last Rite's three combo skills and one ultimate into about 10 s, fully inside Xaihi's ultimate buff |
-| Rotation | charging: Tangtang: Battle skill; Last Rite: Battle skill; Xaihi: Combo skill; Arcane: Combo skill (4 Cryo Infliction stacks in all); Last Rite: Combo skill (consumes all Cryo Infliction for heavy damage; her talent applies Cryo Susceptibility and charges her ultimate). control Last Rite and keep using Final Strikes |
-| Rotation | burst: Xaihi: Ultimate (so Last Rite gets the Amp); Tangtang: Battle skill (Cryo Infliction and the Susceptibility buff); Arcane: Ultimate (the second Cryo stack); Last Rite: Ultimate; Tangtang: Battle skill → Combo skill → Ultimate; Last Rite: Combo skill (consumes all Cryo Infliction) |
+
+#### Charging
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key |  |
+| 2 | Last Rite | Battle skill | Number key |  |
+| 3 | Xaihi | Combo skill | E |  |
+| 4 | Arcane | Combo skill | E | 4 Cryo Infliction stacks in all |
+| 5 | Last Rite | Combo skill | E | consumes all Cryo Infliction for heavy damage; her talent applies Cryo Susceptibility and charges her ultimate |
+| Note |  |  |  | control Last Rite and keep using Final Strikes |
+
+#### Burst
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Xaihi | Ultimate | Hold number key | so Last Rite gets the Amp |
+| 2 | Tangtang | Battle skill | Number key | Cryo Infliction and the Susceptibility buff |
+| 3 | Arcane | Ultimate | Hold number key | the second Cryo stack |
+| 4 | Last Rite | Ultimate | Hold number key |  |
+| 5 | Tangtang | Battle skill → Combo skill → Ultimate | Number key → E → hold number key |  |
+| 6 | Last Rite | Combo skill | E | consumes all Cryo Infliction |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Tip | In this team the WILL form raises Yinglung Stance IV to Mastery 3 first, then Gloompurge, with Jadecrushing Grid and Artillery Interdiction level with each other. |
 | Tip | Last Rite charges her ultimate only from her own battle and combo skills; below Potential 4 she needs 3 battle skills plus 2 combo skills on 4 Cryo stacks to fill it; the sequence above has only 2 battle skills, so swap in a charge armor or replace Xaihi's combo skill in the first round with Last Rite's battle skill. |
 | Tip | A cold start needs two combo skills on 4 Cryo stacks; at the start hold Arcane's combo skill and cast it later together with Last Rite's so that Last Rite gets the Susceptibility. |
@@ -201,7 +320,17 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Wulfgard](/operators/wulfgard/) or [Tangtang](/operators/tangtang/) + [Akekuri](/operators/akekuri/) or [Camille](/operators/camille/) or [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) or [Liino](/operators/liino/) |
 | Note | a 1+2+1 shape: Arcane as main DPS, two Infliction slots, one support; new players can pull Liino to replace Xaihi, and Camille replaces Akekuri one for one; returning players with Tangtang can swap Wulfgard and Akekuri for Tangtang and Last Rite as sub-DPS |
-| Rotation | the simplest loop: Akekuri: Battle skill (applies Heat, readying Wulfgard's combo skill); Wulfgard: Combo skill (the second Heat Infliction stack, readying Arcane's combo skill); Arcane: Combo skill (puts the enemy in Imprisonment); Arcane: Battle skill (only one SP bar has been used, so cast it right away; ends Imprisonment early, deals extra damage and sets off level-2 Corrosion). handles 90% of situations easily; after that just apply a new Corrosion before the old one ends, and open Xaihi's ultimate before Arcane's second ultimate stage; no technique needed |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | the simplest loop |
+| 1 | Akekuri | Battle skill | Number key | applies Heat, readying Wulfgard's combo skill |
+| 2 | Wulfgard | Combo skill | E | the second Heat Infliction stack, readying Arcane's combo skill |
+| 3 | Arcane | Combo skill | E | puts the enemy in Imprisonment |
+| 4 | Arcane | Battle skill | Number key | only one SP bar has been used, so cast it right away; ends Imprisonment early, deals extra damage and sets off level-2 Corrosion |
+| Note |  |  |  | handles 90% of situations easily; after that just apply a new Corrosion before the old one ends, and open Xaihi's ultimate before Arcane's second ultimate stage; no technique needed |
 
 | Operator | Weapon (让你爱上学习) | Gear set | Note |
 | --- | --- | --- | --- |
@@ -216,7 +345,28 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Camille](/operators/camille/) or [Akekuri](/operators/akekuri/) + [Xaihi](/operators/xaihi/) or [Liino](/operators/liino/) + [Gilberta](/operators/gilberta/) |
 | Note | a burst-focused 1+1+2: Arcane as main DPS, Camille as Infliction slot and Link buffer, two supports; Akekuri for Camille loses some SP but buffs about as much; Xaihi can later give way to Liino, very likely with a higher ceiling |
-| Rotation | warm start: Arcane: Ultimate (at the start, forcing Corrosion; readies Gilberta's combo skill); Gilberta: Combo skill (hold it or cast it at once; Vulnerability); Final Strike (keep landing Final Strikes from here on); Camille: Battle skill (one Heat Infliction stack); Camille: Ultimate (the second Heat Infliction stack, readying Arcane's combo skill; do not cast it yet); Final Strike (after the second Final Strike, Arcane's ultimate turns to its second stage); Arcane: Combo skill; Camille: Camille's Hunter Pursuit first; Arcane: Battle skill (gets both the combo skill's extra damage and the Link; one Nature Infliction meets two Heat Inflictions and becomes level-2 Corrosion; the Heat is consumed, readying Camille's combo skill); Xaihi: Ultimate; Gilberta: Ultimate; Camille: Combo skill (long start-up: pause until the Link icon shows left of the HP bar); Arcane: Ultimate (the second stage, with Susceptibility, Amp and Link all up). wipes out a phase of almost any boss instantly |
+
+#### Warm start
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Ultimate | Hold number key | at the start, forcing Corrosion; readies Gilberta's combo skill |
+| 2 | Gilberta | Combo skill | E | hold it or cast it at once; Vulnerability |
+| 3 |  | Final Strike | Hold left click | keep landing Final Strikes from here on |
+| 4 | Camille | Battle skill | Number key | one Heat Infliction stack |
+| 5 | Camille | Ultimate | Hold number key | the second Heat Infliction stack, readying Arcane's combo skill; do not cast it yet |
+| 6 |  | Final Strike | Hold left click | after the second Final Strike, Arcane's ultimate turns to its second stage |
+| 7 | Arcane | Combo skill | E |  |
+| 8 | Camille |  |  | Camille's Hunter Pursuit first |
+| 9 | Arcane | Battle skill | Number key | gets both the combo skill's extra damage and the Link; one Nature Infliction meets two Heat Inflictions and becomes level-2 Corrosion; the Heat is consumed, readying Camille's combo skill |
+| 10 | Xaihi | Ultimate | Hold number key |  |
+| 11 | Gilberta | Ultimate | Hold number key |  |
+| 12 | Camille | Combo skill | E | long start-up: pause until the Link icon shows left of the HP bar |
+| 13 | Arcane | Ultimate | Hold number key | the second stage, with Susceptibility, Amp and Link all up |
+| Note |  |  |  | wipes out a phase of almost any boss instantly |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | With 5+6, Arcane deals much more damage, easily 2 million in one blast. |
 | Tip | Type 42: Solemn Phalanx suits Gilberta very well too: with a high-potential Oblivion and no signature weapon for Gilberta, give Arcane the crit set with Oblivion and Gilberta Type 42: Solemn Phalanx. |
 | Tip | The cold start plays much like the budget rotation, except that Camille's battle skill is used twice to stack Inflictions and Arcane's battle skill is followed by Camille's combo skill; the warm start with ultimates is the main event, and the hard part is fitting a chain of skills into the roughly 10 s window of Arcane's second ultimate stage. |
@@ -235,7 +385,24 @@ sources:
 | --- | --- |
 | Members | [Laevatain](/operators/laevatain/) + [Camille](/operators/camille/) + [Arcane](/operators/arcane/) + [Ardelia](/operators/ardelia/) or [Gilberta](/operators/gilberta/) |
 | Note | the newer Heat team: the traditional one (Laevatain, Akekuri, Wulfgard, Ardelia) with Camille for Akekuri and Arcane for Wulfgard; it lacks no Infliction at all, so slot 4 can even be Gilberta; with Arcane the rotation is the same as with Wulfgard |
-| Rotation | warm start, four Heat stacks in one strike: Camille: Battle skill (applies Heat, readying Arcane's combo skill); Arcane: Combo skill (the second Heat Infliction stack); Camille: Ultimate (together with Arcane's ultimate, one stack each); Arcane: Ultimate (the enemy suddenly has four Heat Infliction stacks); Laevatain: Final Strike (absorbs the four Heat Inflictions as four Melting Flame stacks); Laevatain: Ultimate (the Heat was absorbed, so Camille's combo skill is ready); Camille: Combo skill (Link); Camille: the Hunter Pursuit added after his ultimate; a second Link; Laevatain: Battle skill (the enhanced battle skill during her ultimate takes both Links, a 1.4× damage bonus). with Gilberta in slot 4, cast her ultimate right after Laevatain's enhanced battle skill so the strike also takes a very high Arts Susceptibility; with Ardelia, find a Final Strike to ready her combo skill for Corrosion and consume it with her battle skill for a long Susceptibility, for which Camille's SP recovery is enough |
+
+#### Warm start, four Heat stacks in one strike
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Camille | Battle skill | Number key | applies Heat, readying Arcane's combo skill |
+| 2 | Arcane | Combo skill | E | the second Heat Infliction stack |
+| 3 | Camille | Ultimate | Hold number key | together with Arcane's ultimate, one stack each |
+| 4 | Arcane | Ultimate | Hold number key | the enemy suddenly has four Heat Infliction stacks |
+| 5 | Laevatain | Final Strike | Hold left click | absorbs the four Heat Inflictions as four Melting Flame stacks |
+| 6 | Laevatain | Ultimate | Hold number key | the Heat was absorbed, so Camille's combo skill is ready |
+| 7 | Camille | Combo skill | E | Link |
+| 8 | Camille |  |  | the Hunter Pursuit added after his ultimate; a second Link |
+| 9 | Laevatain | Battle skill | Number key | the enhanced battle skill during her ultimate takes both Links, a 1.4× damage bonus |
+| Note |  |  |  | with Gilberta in slot 4, cast her ultimate right after Laevatain's enhanced battle skill so the strike also takes a very high Arts Susceptibility; with Ardelia, find a Final Strike to ready her combo skill for Corrosion and consume it with her battle skill for a long Susceptibility, for which Camille's SP recovery is enough |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Arcane's signature weapon adds a DMG Taken buff, her combo skill gives 6 s of slowed actions, and Eternal Xiranite covers the whole fight, a far bigger support gain than Wulfgard's. |
 | Tip | Inflictions and SP overflow in this team, so Arcane has many windows to apply Corrosion, all the more with Gilberta in slot 4. |
 | Tip | For the traditional Heat rotation, follow the Laevatain guide, with Camille and Arcane doing the parts of Akekuri and Wulfgard. |
@@ -255,8 +422,40 @@ sources:
 | --- | --- |
 | Members | [Yvonne](/operators/yvonne/) + [Tangtang](/operators/tangtang/) or [Xaihi](/operators/xaihi/) + [Arcane](/operators/arcane/) + [Gilberta](/operators/gilberta/) |
 | Note | the high-end Yvonne team; Yvonne's battle skill effect is set off by Cryo or Nature Infliction, so Arcane alone is really enough as the Infliction slot, and Xaihi can stand in for Tangtang |
-| Rotation | the opening: Tangtang: Battle skill (applies Cryo, readying Tangtang's and Arcane's combo skills); Tangtang: Combo skill; Arcane: Combo skill (two Cryo Infliction stacks and 6 s of slowed actions: the enemy can barely move); Yvonne: Battle skill (hits the stationary target, turning two Cryo stacks into level-2 Solidification; sets off Yvonne's passive and readies Gilberta's combo skill); Final Strike (a quick one readies Yvonne's combo skill); Yvonne: Combo skill; Gilberta: Combo skill (breaks the ice for a lot of Stagger). the cold-start opening for an Yvonne without potentials |
-| Rotation | the loop and the ultimates: Tangtang: Battle skill (applies Cryo, readying Tangtang's and Arcane's combo skills); Tangtang: Combo skill; Arcane: Combo skill (two Cryo stacks); Tangtang: Battle skill (the third Cryo Infliction stack); Yvonne: Battle skill (consumes the stacks; the ultimate is now charged); Final Strike (readies Yvonne's combo skill); Yvonne: Combo skill (together with Gilberta's); Gilberta: Combo skill; Tangtang: Ultimate (its plunging attack applies one Cryo stack; then everyone's ultimate); Arcane: Ultimate (Cryo Infliction up to two stacks); Yvonne: Ultimate (her combo skill has already been used, so the enemy is still Solidified at the end of her ultimate); Gilberta: Ultimate (after Yvonne's 2 s warm-up, so her final hits get the Susceptibility). this set deals very high damage |
+
+#### The opening
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key | applies Cryo, readying Tangtang's and Arcane's combo skills |
+| 2 | Tangtang | Combo skill | E |  |
+| 3 | Arcane | Combo skill | E | two Cryo Infliction stacks and 6 s of slowed actions: the enemy can barely move |
+| 4 | Yvonne | Battle skill | Number key | hits the stationary target, turning two Cryo stacks into level-2 Solidification; sets off Yvonne's passive and readies Gilberta's combo skill |
+| 5 |  | Final Strike | Hold left click | a quick one readies Yvonne's combo skill |
+| 6 | Yvonne | Combo skill | E |  |
+| 7 | Gilberta | Combo skill | E | breaks the ice for a lot of Stagger |
+| Note |  |  |  | the cold-start opening for an Yvonne without potentials |
+
+#### The loop and the ultimates
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key | applies Cryo, readying Tangtang's and Arcane's combo skills |
+| 2 | Tangtang | Combo skill | E |  |
+| 3 | Arcane | Combo skill | E | two Cryo stacks |
+| 4 | Tangtang | Battle skill | Number key | the third Cryo Infliction stack |
+| 5 | Yvonne | Battle skill | Number key | consumes the stacks; the ultimate is now charged |
+| 6 |  | Final Strike | Hold left click | readies Yvonne's combo skill |
+| 7 | Yvonne | Combo skill | E | together with Gilberta's |
+| 8 | Gilberta | Combo skill | E |  |
+| 9 | Tangtang | Ultimate | Hold number key | its plunging attack applies one Cryo stack; then everyone's ultimate |
+| 10 | Arcane | Ultimate | Hold number key | Cryo Infliction up to two stacks |
+| 11 | Yvonne | Ultimate | Hold number key | her combo skill has already been used, so the enemy is still Solidified at the end of her ultimate |
+| 12 | Gilberta | Ultimate | Hold number key | after Yvonne's 2 s warm-up, so her final hits get the Susceptibility |
+| Note |  |  |  | this set deals very high damage |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Tangtang still comes along because her own damage is not low and her ultimate stops time; Tangtang and Arcane together give very strong control, ideal for Yvonne to hit a stationary target. |
 
 | Operator | Weapon (让你爱上学习) | Gear set | Note |

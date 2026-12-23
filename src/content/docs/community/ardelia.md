@@ -14,7 +14,26 @@ sources:
     url: https://www.bilibili.com/video/BV1Qt6YBCEci/
   - title: "瞭解你的艾爾黛拉：萌新之友！武裝&配隊&打法全面講解 (YouTube, 让你爱上学习, 2026-06-12)"
     url: https://www.youtube.com/watch?v=fWQhyLYgIgo
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in the team. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -96,7 +115,19 @@ sources:
 | --- | --- |
 | Members | [Laevatain](/operators/laevatain/) + [Akekuri](/operators/akekuri/) + [Gilberta](/operators/gilberta/) + [Ardelia](/operators/ardelia/) |
 | Note | marked: use with care against bosses |
-| Rotation | Akekuri: Battle skill (together with Gilberta's battle skill, for quick Heat); Gilberta: Battle skill (groups enemies, then the delayed blast adds Nature Infliction and triggers Corrosion); Ardelia: Combo skill (triggers together with Laevatain's); Laevatain: Combo skill. this Corrosion lasts 15 s, which with Akekuri's SP cycling lasts until the next battle skill |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Akekuri | Battle skill | Number key | together with Gilberta's battle skill, for quick Heat |
+| 2 | Gilberta | Battle skill | Number key | groups enemies, then the delayed blast adds Nature Infliction and triggers Corrosion |
+| 3 | Ardelia | Combo skill | E | triggers together with Laevatain's |
+| 4 | Laevatain | Combo skill | E |  |
+| Note |  |  |  | this Corrosion lasts 15 s, which with Akekuri's SP cycling lasts until the next battle skill |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | It does produce Corrosion, but Laevatain's Melting Flame becomes the problem, so the team suits clearing everyday mobs and is risky against bosses. |
 
 ### Last Rite Cryo team
@@ -104,7 +135,27 @@ sources:
 |  | 让你爱上学习 |
 | --- | --- |
 | Members | [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) + [Perlica](/operators/perlica/) + [Ardelia](/operators/ardelia/) |
-| Rotation | Last Rite: Battle skill (before combat, together with Xaihi's: SP regenerates fast out of combat while the infusions tick down as usual, two SP bars for free); Xaihi: Battle skill; Final Strike (hold attack once in combat; the first Final Strike triggers Ardelia's and Perlica's combo skills and fires Last Rite's infusion for one Cryo Infliction stack; hold the combo skills for now); Final Strike (the second Final Strike); Xaihi: Combo skill (all three at once with Ardelia's and Perlica's: Corrosion, Electrification and a second Cryo Infliction stack); Ardelia: Combo skill; Perlica: Combo skill; Last Rite: Battle skill (infuses again); Final Strike (the third Final Strike adds the third Cryo Infliction stack); Ardelia: Battle skill; Last Rite: Combo skill (consumes all three Cryo Infliction stacks at once for huge damage and a large Ultimate Energy gain); Last Rite: Ultimate. the key sequence shown on screen is 12AAEEE13AE1, holding the last key |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Last Rite | Battle skill | Number key | before combat, together with Xaihi's: SP regenerates fast out of combat while the infusions tick down as usual, two SP bars for free |
+| 2 | Xaihi | Battle skill | Number key |  |
+| 3 |  | Final Strike | Hold left click | hold attack once in combat; the first Final Strike triggers Ardelia's and Perlica's combo skills and fires Last Rite's infusion for one Cryo Infliction stack; hold the combo skills for now |
+| 4 |  | Final Strike | Hold left click | the second Final Strike |
+| 5 | Xaihi | Combo skill | E | all three at once with Ardelia's and Perlica's: Corrosion, Electrification and a second Cryo Infliction stack |
+| 6 | Ardelia | Combo skill | E |  |
+| 7 | Perlica | Combo skill | E |  |
+| 8 | Last Rite | Battle skill | Number key | infuses again |
+| 9 |  | Final Strike | Hold left click | the third Final Strike adds the third Cryo Infliction stack |
+| 10 | Ardelia | Battle skill | Number key |  |
+| 11 | Last Rite | Combo skill | E | consumes all three Cryo Infliction stacks at once for huge damage and a large Ultimate Energy gain |
+| 12 | Last Rite | Ultimate | Hold number key |  |
+| Note |  |  |  | the key sequence shown on screen is 12AAEEE13AE1, holding the last key |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Last Rite's battle skill infuses the controlled operator's Final Strike, and its Cryo Infliction lands after the strike, so as in a Heat team it always triggers Ardelia's combo skill; Xaihi's battle skill also infuses the controlled operator, and after two Final Strikes her combo skill triggers and adds Cryo Infliction; Perlica can use her combo skill after any Final Strike, and its forced Electrification raises Arts damage. |
 | Reason | This loop fits the pattern exactly: it starts without needing inflictions and ends with them cleared, and Last Rite's buffed burst is exactly where Ardelia shines. |
 | Reason | Last Rite's talent amplifies Cryo Susceptibility when her ultimate deals damage, for example to 1.2×; Ardelia's Arts Susceptibility bundles Nature, Heat, Cryo and Electric Susceptibility, so it counts as Cryo Susceptibility and gets the same boost. |

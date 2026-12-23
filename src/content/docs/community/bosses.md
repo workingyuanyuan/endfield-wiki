@@ -29,7 +29,26 @@ sources:
     url: https://www.bilibili.com/video/BV1QTkyzeEN3/
   - title: "【终末地】暴君武装影拓丰碑原理攻略，如何用魂游思维解决问题 (Bilibili, 大毛猴猴, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1uv1CzMEp8/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in the team. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Nefarious Revealed: Triaggelos
 
@@ -160,9 +179,32 @@ sources:
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Purrchena](/operators/purrchena/) + [Arcane](/operators/arcane/) + [Kay](/operators/kay/) |
 | Note | a dual-carry team for a steady clear of difficulty Ⅷ, which the creator puts at about an 80% win rate; Arcane is built on Intellect; the screens show all four at level 90, with potentials Typhoeus 0, Arcane 0, Purrchena 5 and Kay 2 |
-| Rotation | the opening: Purrchena: Battle skill (to open); Combo skill ×2 (two combo skills put the buffs on); Typhoeus: Battle skill (goes airborne for the first round) |
-| Rotation | phase 3: Combo skill ×2 (repeat two combo skills); Typhoeus: Combo skill (stay airborne; the ground waves can be ignored for now) |
-| Rotation | the finish after a Stagger: Arcane: Combo skill (applies Susceptibility for the finisher to benefit from); the finisher; Typhoeus: Battle skill → Combo skill (go airborne, then the combo skills; try not to land, and take the meteor impact on her passive Protective Barrier) |
+
+#### The opening
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Purrchena | Battle skill | Number key | to open |
+| 2 |  | Combo skill ×2 | E ×2 | two combo skills put the buffs on |
+| 3 | Typhoeus | Battle skill | Number key | goes airborne for the first round |
+
+#### Phase 3
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 |  | Combo skill ×2 | E ×2 | repeat two combo skills |
+| 2 | Typhoeus | Combo skill | E | stay airborne; the ground waves can be ignored for now |
+
+#### The finish after a Stagger
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Combo skill | E | applies Susceptibility for the finisher to benefit from |
+| 2 |  |  |  | the finisher |
+| 3 | Typhoeus | Battle skill → Combo skill | Number key → E | go airborne, then the combo skills; try not to land, and take the meteor impact on her passive Protective Barrier |
+
+|  | 大毛猴猴 |
+| --- | --- |
 | Reason | The team has a very high margin for error: Purrchena blocks with her shield and Kay restores SP. |
 | Reason | Using skills nonstop makes Triaggelos keep launching meteors, but the team survives so well that it can take them. |
 | Reason | Kay's ultimate healing plus Purrchena's passive and combo skill healing make the stage very easy. |
@@ -190,7 +232,18 @@ sources:
 | --- | --- |
 | Members | [Mi Fu](/operators/mi-fu/) + [Pogranichnik](/operators/pogranichnik/) + [Chen Qianyu](/operators/chen-qianyu/) + [Argent Flow](/operators/argent-flow/) |
 | Note | the difficulty Ⅷ clear shown, with no healer and without Ember |
-| Rotation | the second-phase burst: Pogranichnik: Ultimate; Mi Fu: Ultimate (together with Pogranichnik's ultimate, adds some Vulnerability and puts Pogranichnik's effect on the enemy); Chen Qianyu: Ultimate (for damage). between Mi Fu's and Chen Qianyu's ultimates: regain SP, jump out of the red circle, dodge and jump back in |
+
+#### The second-phase burst
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key |  |
+| 2 | Mi Fu | Ultimate | Hold number key | together with Pogranichnik's ultimate, adds some Vulnerability and puts Pogranichnik's effect on the enemy |
+| 3 | Chen Qianyu | Ultimate | Hold number key | for damage |
+| Note |  |  |  | between Mi Fu's and Chen Qianyu's ultimates: regain SP, jump out of the red circle, dodge and jump back in |
+
+|  | 大毛猴猴 |
+| --- | --- |
 | Tip | In the second phase, use Frontline Sweep to add a Vulnerability stack, then Pogranichnik's combo skill to regain SP. |
 | Tip | The Mi Fu shown is at full potential; without full potential, or with Endministrator, the fight is harder. |
 | Tip | In the last phase, even with Mi Fu down, once its HP is low Pogranichnik's Breach plus the battle skills of Chen Qianyu and Argent Flow can grind Triaggelos down; the key is to make no mistakes. |
@@ -222,10 +275,51 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Si](/operators/si/) + [Tangtang](/operators/tangtang/) + [Purrchena](/operators/purrchena/) |
 | Note | recommended for Difficulty Ⅷ and very easy to play; Arcane in Array Arcana: INT; all four are shown at level 90, Arcane, Si and Tangtang at Potential 0 and Purrchena at Potential 5 |
-| Rotation | the damage loop used from start to finish (an ultimate-charging rotation): Si: Battle skill (one Cryo Infliction stack); Tangtang: Combo skill; Tangtang: Battle skill (a second Cryo Infliction stack); Arcane: Combo skill; Arcane: Battle skill (detonates, turning the Cryo Infliction into Corrosion); Si: Combo skill (closes the loop) |
-| Rotation | the phase 1 Stagger burst: Arcane: Ultimate (as Nefarith is about to be Staggered); Si: Ultimate; Arcane: Final Strike (first a Finisher on Nefarith, then a Final Strike unlocks the second stage of Arcane's ultimate); Tangtang: Battle skill; Arcane: Ultimate (the second stage). Si's ball (Inksoul) bursts as well, and the fight goes straight into phase 2 |
-| Rotation | phase 2: Si: Battle skill (one Cryo Infliction stack); Tangtang: Battle skill (the second Cryo Infliction stack); Arcane: Combo skill. Arcane's battle skill can be held back; in phase 2 you can build up to 4 Cryo Infliction stacks and level-4 Corrosion |
-| Rotation | into the phase 2 Stagger: Tangtang: Battle skill; Arcane: Combo skill; Arcane: Battle skill; Arcane: Ultimate (as Nefarith is about to be Staggered); Purrchena: Ultimate (to push her into Stagger) |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | the damage loop used from start to finish (an ultimate-charging rotation) |
+| 1 | Si | Battle skill | Number key | one Cryo Infliction stack |
+| 2 | Tangtang | Combo skill | E |  |
+| 3 | Tangtang | Battle skill | Number key | a second Cryo Infliction stack |
+| 4 | Arcane | Combo skill | E |  |
+| 5 | Arcane | Battle skill | Number key | detonates, turning the Cryo Infliction into Corrosion |
+| 6 | Si | Combo skill | E | closes the loop |
+
+#### The phase 1 Stagger burst
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Ultimate | Hold number key | as Nefarith is about to be Staggered |
+| 2 | Si | Ultimate | Hold number key |  |
+| 3 | Arcane | Final Strike | Hold left click | first a Finisher on Nefarith, then a Final Strike unlocks the second stage of Arcane's ultimate |
+| 4 | Tangtang | Battle skill | Number key |  |
+| 5 | Arcane | Ultimate | Hold number key | the second stage |
+| Note |  |  |  | Si's ball (Inksoul) bursts as well, and the fight goes straight into phase 2 |
+
+#### Phase 2
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | one Cryo Infliction stack |
+| 2 | Tangtang | Battle skill | Number key | the second Cryo Infliction stack |
+| 3 | Arcane | Combo skill | E |  |
+| Note |  |  |  | Arcane's battle skill can be held back; in phase 2 you can build up to 4 Cryo Infliction stacks and level-4 Corrosion |
+
+#### Into the phase 2 Stagger
+
+|  | Operator | Action | Keys (PC) | When and how (YZ-月咒) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key |  |
+| 2 | Arcane | Combo skill | E |  |
+| 3 | Arcane | Battle skill | Number key |  |
+| 4 | Arcane | Ultimate | Hold number key | as Nefarith is about to be Staggered |
+| 5 | Purrchena | Ultimate | Hold number key | to push her into Stagger |
+
+|  | YZ-月咒 |
+| --- | --- |
 | Tip | The ultimates can be lined up with Nefarith's Stagger. |
 | Reason | As long as Purrchena wears the right gear, survival is hardly a concern. |
 | Reason | Getting hit by these skills is no problem: Purrchena keeps the team alive. |
@@ -264,9 +358,48 @@ sources:
 | --- | --- |
 | Members | [Ardelia](/operators/ardelia/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
 | Note | the difficulty Ⅷ clear shown, with no limited 6-star at all, which the creator calls a 100% win rate; the screens show Endministrator, Chen Qianyu and Pogranichnik at level 90 and Ardelia at level 80 |
-| Rotation | the opening and the basic loop: open with the R-key take-off, then a Dive Attack to bring Nefarith down; Chen Qianyu: Battle skill; Chen Qianyu: Combo skill; Endministrator: Combo skill; Endministrator: Battle skill; Pogranichnik: Combo skill; Endministrator: Basic attack; Ardelia: Combo skill. the creator says this is all there is to it |
-| Rotation | the phase 2 double red circle and burst: Pogranichnik: Ultimate (breaks the first red circle); Chen Qianyu: Battle skill (breaks the second red circle); Endministrator: puts an Originium Crystal on; Chen Qianyu: Ultimate (with the Crystal's DMG Taken increase); Endministrator: Ultimate (shatters the Crystal); Endministrator: one more Crush. in the demo this burst takes off about a sixth of the HP |
-| Rotation | the burst after stopping the swoop: Endministrator: puts an Originium Crystal on; a Finisher with the DMG Taken increase active; Chen Qianyu: shatters the Crystal; Combo skill (fill in); Chen Qianyu: Ultimate; Chen Qianyu: Battle skill (up to three stacks); Endministrator: one Crush; Pogranichnik: Combo skill |
+
+#### The opening and the basic loop
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  | open with the R-key take-off, then a Dive Attack to bring Nefarith down |
+| 2 | Chen Qianyu | Battle skill | Number key |  |
+| 3 | Chen Qianyu | Combo skill | E |  |
+| 4 | Endministrator | Combo skill | E |  |
+| 5 | Endministrator | Battle skill | Number key |  |
+| 6 | Pogranichnik | Combo skill | E |  |
+| 7 | Endministrator | Basic attack | Left click |  |
+| 8 | Ardelia | Combo skill | E |  |
+| Note |  |  |  | the creator says this is all there is to it |
+
+#### The phase 2 double red circle and burst
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key | breaks the first red circle |
+| 2 | Chen Qianyu | Battle skill | Number key | breaks the second red circle |
+| 3 | Endministrator |  |  | puts an Originium Crystal on |
+| 4 | Chen Qianyu | Ultimate | Hold number key | with the Crystal's DMG Taken increase |
+| 5 | Endministrator | Ultimate | Hold number key | shatters the Crystal |
+| 6 | Endministrator |  |  | one more Crush |
+| Note |  |  |  | in the demo this burst takes off about a sixth of the HP |
+
+#### The burst after stopping the swoop
+
+|  | Operator | Action | Keys (PC) | When and how (大毛猴猴) |
+| --- | --- | --- | --- | --- |
+| 1 | Endministrator |  |  | puts an Originium Crystal on |
+| 2 |  |  |  | a Finisher with the DMG Taken increase active |
+| 3 | Chen Qianyu |  |  | shatters the Crystal |
+| 4 |  | Combo skill | E | fill in |
+| 5 | Chen Qianyu | Ultimate | Hold number key |  |
+| 6 | Chen Qianyu | Battle skill | Number key | up to three stacks |
+| 7 | Endministrator |  |  | one Crush |
+| 8 | Pogranichnik | Combo skill | E |  |
+
+|  | 大毛猴猴 |
+| --- | --- |
 | Reason | Two rounds of Ardelia's basic attacks free the Ankhor, because an Ankhor counts basic attack hits. |
 | Tip | These are all standard base operators the creator expects you to max; in the demo Endministrator and Chen Qianyu are fully built, and that investment counts as very low for this stage. |
 | Tip | When basic attacks have triggered Ardelia's combo skill and Nefarith is standing still, add Ardelia's battle skill to heal and apply a DMG Taken increase on the way. |

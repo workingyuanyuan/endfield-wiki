@@ -375,6 +375,50 @@
    "answer": "Stack L-Arrays from more Forges of Luminance so they overlap completely: T1 20%, T2 40%, T3 60%, T4 100% (T-Array the same; E-Array T1 40%, T2 80%).",
    "qualifier": "Arrays stack only when they overlap completely; an L-Array and a T-Array make an E-Array only after the AIC technology L/T Stacking.",
    "page": "aic/arrays"
+  },
+  {
+   "id": "q35",
+   "question": "Which key casts the combo skill in Endfield on PC, and when does it work?",
+   "variants": [
+    "終末地 PC 連攜技按哪個鍵？什麼時候能按？",
+    "终末地 PC 连携技按哪个键？"
+   ],
+   "answer": "E (R1 on PlayStation controllers, RB on Xbox controllers), while the operator's portrait is lit in the middle of the screen.",
+   "qualifier": "The operator's own trigger must be met and the cooldown over; it costs no SP. In AIC Mode E places a transport belt instead.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q36",
+   "question": "How do I use an operator's ultimate with the keyboard?",
+   "variants": [
+    "終結技（大招）鍵盤怎麼放？",
+    "终末地大招怎么按？"
+   ],
+   "answer": "Hold the number key (1 to 4) of that operator's position in the team; a tap casts the battle skill.",
+   "qualifier": "Ultimate Energy must be full and the cooldown over; no switch of the controlled operator is needed.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q37",
+   "question": "An enemy in Endfield has a circle around it. What should I press?",
+   "variants": [
+    "敵人身邊出現圈圈要按什麼？",
+    "终末地红圈怎么打断？"
+   ],
+   "answer": "When the circle is red, hit the enemy with any skill that deals damage (a number key, E, or a held number key) to interrupt it.",
+   "qualifier": "While the circle is white the enemy cannot be interrupted: wait until it turns red.",
+   "page": "systems/controls"
+  },
+  {
+   "id": "q38",
+   "question": "How do I switch the operator I control on PC and on a controller?",
+   "variants": [
+    "怎麼切換主控幹員？",
+    "终末地怎么切换干员？"
+   ],
+   "answer": "PC: F1 to F4 for operators 1 to 4, Q for the next one. Controller: L1/LB plus the D-pad, or D-pad left for the next one.",
+   "qualifier": "Sources disagree on which D-pad direction is which operator (left, up, right, down against up, left, down, right); some stages forbid switching once the battle begins.",
+   "page": "systems/controls"
   }
  ],
  "toWrite": [

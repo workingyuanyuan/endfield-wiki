@@ -16,7 +16,26 @@ sources:
     url: https://www.bilibili.com/video/BV1dD756jESM/
   - title: "卡繆：三相之力，火隊必練，幹員實戰講解，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-06-27)"
     url: https://www.youtube.com/watch?v=gSJ1AVlGItY
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in the team. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -112,9 +131,68 @@ sources:
 | --- | --- |
 | Members | [Laevatain](/operators/laevatain/) + [Ardelia](/operators/ardelia/) + [Camille](/operators/camille/) + [Antal](/operators/antal/) or [Wulfgard](/operators/wulfgard/) |
 | Note | Laevatain, Ardelia and Camille are fixed; for damage take Antal, whose battle skill puts a 60 s Focus with Heat Susceptibility on the enemy; for very demanding cold starts, Wulfgard, who applies Heat better |
-| Rotation | the simplified approach: Antal: Battle skill; Camille: Battle skill (until Laevatain's ultimate is ready, it builds Melting Flame); Camille: Combo skill (after Melting Flame reaches 4 stacks); Laevatain: Battle skill (the enhanced battle skill); Laevatain: Ultimate (when ready, then basic attacks with enhanced battle skills between them). Laevatain keeps attacking; everyone except Camille casts combo skills when ready; on a hot start, add Ardelia's battle skill after her combo skill for Arts Susceptibility |
-| Rotation | hot-start burst: Antal: Battle skill (Focus); Camille: Battle skill (Heat Susceptibility and Heat Infliction); Antal: Combo skill (one more Heat Infliction stack); Laevatain: Final Strike (absorbs 2 Heat Infliction stacks, readying Ardelia's and Camille's combo skills); Ardelia: Combo skill (Corrosion); Ardelia: Battle skill (consumes Corrosion for Arts Susceptibility); Laevatain: Ultimate; Laevatain: Combo skill; Antal: Ultimate (time it so it does not take the Link from Camille's combo skill); Camille: Combo skill; Laevatain: Basic attack ×3 (the 3rd hit applies Heat, the Final Strike absorbs it: exactly 4 Melting Flame); Laevatain: Battle skill (enhanced battle skill, using Link's separate 30% damage bonus); Camille: Ultimate (applies Heat and arms the enhanced combo); Camille: Combo skill (once the normal combo is off cooldown); Camille: Combo skill (the enhanced combo (Hunter Pursuit), cast with the battle skill button); Ardelia: Combo skill; Antal: Combo skill (Link is now at 2 stacks); Laevatain: Battle skill (the 4-stack enhanced battle skill for the final burst). fill any time left with Laevatain's basic attacks; after the ultimate, switch to charging, timing Antal's combo cooldown with Camille's battle skill to apply 2 Heat Infliction stacks at once |
-| Rotation | cold-start charging: Antal: Battle skill; Camille: Battle skill; Antal: Combo skill; Laevatain: Final Strike (absorbs Heat Infliction); Ardelia: Combo skill (Corrosion); Camille: Combo skill; Laevatain: Combo skill; Camille: Battle skill (applies Heat once 100 SP is saved); Laevatain: Final Strike (the 4th Melting Flame stack); Camille: Combo skill; Laevatain: Battle skill (the enhanced battle skill, once her combo skill is off cooldown); Laevatain: Combo skill; Camille: Battle skill (Heat once Antal's combo skill is off cooldown); Antal: Combo skill; Laevatain: Combo skill; Ardelia: Combo skill; Laevatain: Battle skill (with Melting Flame full, the enhanced battle skill fills her ultimate); Laevatain: Ultimate (the burst begins). Laevatain keeps attacking throughout |
+
+#### The simplified approach
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Antal | Battle skill | Number key |  |
+| 2 | Camille | Battle skill | Number key | until Laevatain's ultimate is ready, it builds Melting Flame |
+| 3 | Camille | Combo skill | E | after Melting Flame reaches 4 stacks |
+| 4 | Laevatain | Battle skill | Number key | the enhanced battle skill |
+| 5 | Laevatain | Ultimate | Hold number key | when ready, then basic attacks with enhanced battle skills between them |
+| Note |  |  |  | Laevatain keeps attacking; everyone except Camille casts combo skills when ready; on a hot start, add Ardelia's battle skill after her combo skill for Arts Susceptibility |
+
+#### Hot-start burst
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Antal | Battle skill | Number key | Focus |
+| 2 | Camille | Battle skill | Number key | Heat Susceptibility and Heat Infliction |
+| 3 | Antal | Combo skill | E | one more Heat Infliction stack |
+| 4 | Laevatain | Final Strike | Hold left click | absorbs 2 Heat Infliction stacks, readying Ardelia's and Camille's combo skills |
+| 5 | Ardelia | Combo skill | E | Corrosion |
+| 6 | Ardelia | Battle skill | Number key | consumes Corrosion for Arts Susceptibility |
+| 7 | Laevatain | Ultimate | Hold number key |  |
+| 8 | Laevatain | Combo skill | E |  |
+| 9 | Antal | Ultimate | Hold number key | time it so it does not take the Link from Camille's combo skill |
+| 10 | Camille | Combo skill | E |  |
+| 11 | Laevatain | Basic attack ×3 | Left click ×3 | the 3rd hit applies Heat, the Final Strike absorbs it: exactly 4 Melting Flame |
+| 12 | Laevatain | Battle skill | Number key | enhanced battle skill, using Link's separate 30% damage bonus |
+| 13 | Camille | Ultimate | Hold number key | applies Heat and arms the enhanced combo |
+| 14 | Camille | Combo skill | E | once the normal combo is off cooldown |
+| 15 | Camille | Combo skill | E | the enhanced combo (Hunter Pursuit), cast with the battle skill button |
+| 16 | Ardelia | Combo skill | E |  |
+| 17 | Antal | Combo skill | E | Link is now at 2 stacks |
+| 18 | Laevatain | Battle skill | Number key | the 4-stack enhanced battle skill for the final burst |
+| Note |  |  |  | fill any time left with Laevatain's basic attacks; after the ultimate, switch to charging, timing Antal's combo cooldown with Camille's battle skill to apply 2 Heat Infliction stacks at once |
+
+#### Cold-start charging
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Antal | Battle skill | Number key |  |
+| 2 | Camille | Battle skill | Number key |  |
+| 3 | Antal | Combo skill | E |  |
+| 4 | Laevatain | Final Strike | Hold left click | absorbs Heat Infliction |
+| 5 | Ardelia | Combo skill | E | Corrosion |
+| 6 | Camille | Combo skill | E |  |
+| 7 | Laevatain | Combo skill | E |  |
+| 8 | Camille | Battle skill | Number key | applies Heat once 100 SP is saved |
+| 9 | Laevatain | Final Strike | Hold left click | the 4th Melting Flame stack |
+| 10 | Camille | Combo skill | E |  |
+| 11 | Laevatain | Battle skill | Number key | the enhanced battle skill, once her combo skill is off cooldown |
+| 12 | Laevatain | Combo skill | E |  |
+| 13 | Camille | Battle skill | Number key | Heat once Antal's combo skill is off cooldown |
+| 14 | Antal | Combo skill | E |  |
+| 15 | Laevatain | Combo skill | E |  |
+| 16 | Ardelia | Combo skill | E |  |
+| 17 | Laevatain | Battle skill | Number key | with Melting Flame full, the enhanced battle skill fills her ultimate |
+| 18 | Laevatain | Ultimate | Hold number key | the burst begins |
+| Note |  |  |  | Laevatain keeps attacking throughout |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Reason | In most cases Camille applies enough Heat for Laevatain: his battle skill and ultimate each apply only 1 stack, but his SP recovery and mark transfer make up for it, and with his Susceptibility and Link the team's damage rises a lot. |
 | Tip | In the squad screen, put Ardelia before Camille: then Laevatain's Final Strike absorbing Heat Infliction triggers Ardelia's combo skill first for Corrosion, which her battle skill turns into Arts Susceptibility; if Camille's combo skill goes first, Ardelia's battle skill eats the Link. |
 
@@ -135,9 +213,76 @@ sources:
 | --- | --- |
 | Members | [Camille](/operators/camille/) + [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) + [Pogranichnik](/operators/pogranichnik/) or [Ardelia](/operators/ardelia/) or [Ember](/operators/ember/) |
 | Note | Pogranichnik and Camille make a double-Vanguard pair with nearly endless SP, and Pogranichnik adds buffs from his weapon and ultimate; Ardelia's battle skill gives both Physical and Arts Susceptibility, raising both Rossi and Mi Fu for higher total damage; Ember adds survival and free Vulnerability |
-| Rotation | hot-start damage (second round): Rossi: Battle skill (once her combo skill is off cooldown); Rossi: Combo skill; Mi Fu: Combo skill; Camille: Combo skill; Rossi: Battle skill (uses the Link); Mi Fu: Battle skill (4 Vulnerability stacks, to close); Pogranichnik: Combo skill; Camille: Ultimate; Pogranichnik: Ultimate; Rossi: Battle skill; Rossi: Combo skill (stacks Vulnerability); Rossi: Battle skill; Mi Fu: Combo skill; Camille: Combo skill; Camille: Combo skill (the enhanced combo (Hunter Pursuit), Link to 2 stacks); Rossi: Ultimate (completes the loop). cast combo skills whenever they light up |
-| Rotation | hot-start damage (first round): Pogranichnik: Ultimate; Mi Fu: Ultimate (the first Vulnerability stack); Rossi: Battle skill; Camille: Battle skill (Heat Infliction and the bat mark); Rossi: Combo skill; Camille: Ultimate; Rossi: Combo skill (the second combo stage, chained precisely); Mi Fu: Combo skill; Camille: Combo skill; Camille: Combo skill (the enhanced combo (Hunter Pursuit), for 2 Link stacks); Rossi: Ultimate; Mi Fu: Battle skill (the burst); Pogranichnik: Combo skill |
-| Rotation | cold-start damage: Rossi: Battle skill; Camille: Battle skill; Rossi: Combo skill (as soon as it is ready); Mi Fu: Combo skill; Camille: Combo skill; Rossi: Battle skill (uses the Link); Pogranichnik: Battle skill (a 4-stack Breach, for charge); Pogranichnik: Combo skill; Mi Fu: Battle skill (her combo skill unlocked move 2 but the enemy has no Vulnerability, so spend 50 SP to add one stack); Camille: Battle skill (Heat, just before Camille's combo skill is off cooldown); Rossi: Combo skill; Rossi: Battle skill; Camille: Combo skill; Rossi: Combo skill; Mi Fu: Combo skill; Camille: Combo skill; Rossi: Battle skill; Camille: Ultimate (all ultimates should now be full: everyone casts); Pogranichnik: Ultimate; Camille: Combo skill (the enhanced combo (Hunter Pursuit), cast with the battle skill button); Rossi: Ultimate (uses the Link for the burst). no free Vulnerability and no SP from ultimates; at 4 stacks either use Pogranichnik's Breach for charge (easier to line up ultimates with the Stagger burst; shown here) or keep the stacks for a Crush after Rossi's next combo skill |
+
+#### Hot-start damage (second round)
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key | once her combo skill is off cooldown |
+| 2 | Rossi | Combo skill | E |  |
+| 3 | Mi Fu | Combo skill | E |  |
+| 4 | Camille | Combo skill | E |  |
+| 5 | Rossi | Battle skill | Number key | uses the Link |
+| 6 | Mi Fu | Battle skill | Number key | 4 Vulnerability stacks, to close |
+| 7 | Pogranichnik | Combo skill | E |  |
+| 8 | Camille | Ultimate | Hold number key |  |
+| 9 | Pogranichnik | Ultimate | Hold number key |  |
+| 10 | Rossi | Battle skill | Number key |  |
+| 11 | Rossi | Combo skill | E | stacks Vulnerability |
+| 12 | Rossi | Battle skill | Number key |  |
+| 13 | Mi Fu | Combo skill | E |  |
+| 14 | Camille | Combo skill | E |  |
+| 15 | Camille | Combo skill | E | the enhanced combo (Hunter Pursuit), Link to 2 stacks |
+| 16 | Rossi | Ultimate | Hold number key | completes the loop |
+| Note |  |  |  | cast combo skills whenever they light up |
+
+#### Hot-start damage (first round)
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key |  |
+| 2 | Mi Fu | Ultimate | Hold number key | the first Vulnerability stack |
+| 3 | Rossi | Battle skill | Number key |  |
+| 4 | Camille | Battle skill | Number key | Heat Infliction and the bat mark |
+| 5 | Rossi | Combo skill | E |  |
+| 6 | Camille | Ultimate | Hold number key |  |
+| 7 | Rossi | Combo skill | E | the second combo stage, chained precisely |
+| 8 | Mi Fu | Combo skill | E |  |
+| 9 | Camille | Combo skill | E |  |
+| 10 | Camille | Combo skill | E | the enhanced combo (Hunter Pursuit), for 2 Link stacks |
+| 11 | Rossi | Ultimate | Hold number key |  |
+| 12 | Mi Fu | Battle skill | Number key | the burst |
+| 13 | Pogranichnik | Combo skill | E |  |
+
+#### Cold-start damage
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Rossi | Battle skill | Number key |  |
+| 2 | Camille | Battle skill | Number key |  |
+| 3 | Rossi | Combo skill | E | as soon as it is ready |
+| 4 | Mi Fu | Combo skill | E |  |
+| 5 | Camille | Combo skill | E |  |
+| 6 | Rossi | Battle skill | Number key | uses the Link |
+| 7 | Pogranichnik | Battle skill | Number key | a 4-stack Breach, for charge |
+| 8 | Pogranichnik | Combo skill | E |  |
+| 9 | Mi Fu | Battle skill | Number key | her combo skill unlocked move 2 but the enemy has no Vulnerability, so spend 50 SP to add one stack |
+| 10 | Camille | Battle skill | Number key | Heat, just before Camille's combo skill is off cooldown |
+| 11 | Rossi | Combo skill | E |  |
+| 12 | Rossi | Battle skill | Number key |  |
+| 13 | Camille | Combo skill | E |  |
+| 14 | Rossi | Combo skill | E |  |
+| 15 | Mi Fu | Combo skill | E |  |
+| 16 | Camille | Combo skill | E |  |
+| 17 | Rossi | Battle skill | Number key |  |
+| 18 | Camille | Ultimate | Hold number key | all ultimates should now be full: everyone casts |
+| 19 | Pogranichnik | Ultimate | Hold number key |  |
+| 20 | Camille | Combo skill | E | the enhanced combo (Hunter Pursuit), cast with the battle skill button |
+| 21 | Rossi | Ultimate | Hold number key | uses the Link for the burst |
+| Note |  |  |  | no free Vulnerability and no SP from ultimates; at 4 stacks either use Pogranichnik's Breach for charge (easier to line up ultimates with the Stagger burst; shown here) or keep the stacks for a Crush after Rossi's next combo skill |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Tip | The core is triggering Rossi's combo skill: control Rossi and keep using Final Strikes, pressing combo skills as they light up and ultimates when ready; if the enemy has no Vulnerability, cast Rossi's battle skill first, then Camille's to apply Heat, and spend all spare SP on Rossi's battle skill to stack Vulnerability. |
 | Reason | Rossi's combo skill consuming Heat Infliction readies Camille's combo skill; at 3 Vulnerability stacks Mi Fu's combo skill is ready, followed by her battle skill for the burst. |
 | Tip | With Ardelia in the fourth slot, just add her combo skill and battle skill to the sequence. |
@@ -168,7 +313,23 @@ sources:
 | --- | --- |
 | Members | [Laevatain](/operators/laevatain/) + [Camille](/operators/camille/) + [Wulfgard](/operators/wulfgard/) + [Ardelia](/operators/ardelia/) |
 | Note | the other two are any two of the usual Heat teammates Wulfgard, Akekuri, Antal and Ardelia, or Perlica or Gilberta for more buffs; the pick here is Wulfgard and Ardelia |
-| Rotation | one loop: Camille: Battle skill (Heat Infliction); Wulfgard: Battle skill (second Heat Infliction stack); Wulfgard: Combo skill (third stack); Laevatain: Final Strike (absorbs the three stacks for three Melting Flame stacks, and triggers the combo skills of Ardelia and Camille at once); Ardelia: Combo skill (applies Corrosion, which triggers Laevatain's combo skill); Camille: Combo skill (grants Link); Laevatain: Combo skill (fills Melting Flame to four stacks); Laevatain: Battle skill (the enhanced battle skill, with both Ardelia's Corrosion and Camille's Link). almost unchanged from the earlier loop, with one more Link from Camille |
+
+#### One loop
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Camille | Battle skill | Number key | Heat Infliction |
+| 2 | Wulfgard | Battle skill | Number key | second Heat Infliction stack |
+| 3 | Wulfgard | Combo skill | E | third stack |
+| 4 | Laevatain | Final Strike | Hold left click | absorbs the three stacks for three Melting Flame stacks, and triggers the combo skills of Ardelia and Camille at once |
+| 5 | Ardelia | Combo skill | E | applies Corrosion, which triggers Laevatain's combo skill |
+| 6 | Camille | Combo skill | E | grants Link |
+| 7 | Laevatain | Combo skill | E | fills Melting Flame to four stacks |
+| 8 | Laevatain | Battle skill | Number key | the enhanced battle skill, with both Ardelia's Corrosion and Camille's Link |
+| Note |  |  |  | almost unchanged from the earlier loop, with one more Link from Camille |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | The Traditional Heat team has Laevatain as main damage dealer and three Infliction or support slots, a typical three-supports-for-one team; Camille is both a Heat Infliction slot and a buff slot, and also restores SP. |
 | Tip | Do not cast Laevatain's ultimate while she has Link: Link only boosts ultimates that deal direct damage, and ultimates like those of Laevatain and Zhuang Fangyi, which put the operator in an enhanced state, just waste it. |
 
@@ -200,7 +361,27 @@ sources:
 | --- | --- |
 | Members | [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) + [Camille](/operators/camille/) + [Gilberta](/operators/gilberta/) |
 | Note | Rossi is the main damage dealer and Mi Fu the second; Camille and Gilberta both support Rossi |
-| Rotation | Mi Fu: Battle skill move 1 (pulls enemies together); Mi Fu: Battle skill move 2 (first Vulnerability stack); Camille: Battle skill (one Heat Infliction stack, which meets Rossi's combo trigger); Rossi: Combo skill (wait for SP if needed and cast when two thirds of the combo window have passed; the second sequence turns the Heat Infliction into two Vulnerability stacks, three in all, and triggers the combo skills of Camille and Mi Fu, which are held for now); Rossi: Battle skill (Vulnerability to four stacks); Gilberta: Ultimate (Susceptibility and Arts Susceptibility); Camille: Combo skill (the Link goes to Rossi's ultimate); Mi Fu: Combo skill (Physical Susceptibility); Rossi: Ultimate (takes the full peak Susceptibility from Gilberta; the last hit applies Heat Infliction, which combines with the Nature Infliction from Gilberta's ultimate into Combustion and triggers her combo skill); Mi Fu: Battle skill move 2 (turns four Vulnerability stacks into a level-4 Crush); Mi Fu: Battle skill move 3 (one more Crush); Gilberta: Combo skill (adds one Vulnerability stack). few enemies survive the whole sequence, and it can be looped again if one does |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Mi Fu | Battle skill move 1 | Number key | pulls enemies together |
+| 2 | Mi Fu | Battle skill move 2 | Number key | first Vulnerability stack |
+| 3 | Camille | Battle skill | Number key | one Heat Infliction stack, which meets Rossi's combo trigger |
+| 4 | Rossi | Combo skill | E | wait for SP if needed and cast when two thirds of the combo window have passed; the second sequence turns the Heat Infliction into two Vulnerability stacks, three in all, and triggers the combo skills of Camille and Mi Fu, which are held for now |
+| 5 | Rossi | Battle skill | Number key | Vulnerability to four stacks |
+| 6 | Gilberta | Ultimate | Hold number key | Susceptibility and Arts Susceptibility |
+| 7 | Camille | Combo skill | E | the Link goes to Rossi's ultimate |
+| 8 | Mi Fu | Combo skill | E | Physical Susceptibility |
+| 9 | Rossi | Ultimate | Hold number key | takes the full peak Susceptibility from Gilberta; the last hit applies Heat Infliction, which combines with the Nature Infliction from Gilberta's ultimate into Combustion and triggers her combo skill |
+| 10 | Mi Fu | Battle skill move 2 | Number key | turns four Vulnerability stacks into a level-4 Crush |
+| 11 | Mi Fu | Battle skill move 3 | Number key | one more Crush |
+| 12 | Gilberta | Combo skill | E | adds one Vulnerability stack |
+| Note |  |  |  | few enemies survive the whole sequence, and it can be looped again if one does |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | This team is very strong, and every resource is allotted precisely, with nothing wasted. |
 | Reason | The order lets Mi Fu's Crush benefit from the Physical Susceptibility of her own combo skill, which triggers her talent's 1.2× damage, and puts the Link from Camille's combo skill on Rossi's ultimate. |
 

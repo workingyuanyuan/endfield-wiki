@@ -29,7 +29,26 @@ sources:
     url: https://www.bilibili.com/video/BV1CSyzz7ED5/
   - title: "【明日方舟·终末地】小刻·角色攻略·武器/装备/配装/配队 一图流 (Bilibili, 猫冬MT, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1tpy6zREoj/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in the team. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -256,7 +275,25 @@ sources:
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) |
 | Note | Arcane in the Intellect form. Single-target burst falls to Typhoeus and group clearing mainly to Arcane, who also shares some single-target work; Kay brings SP and an Arts DMG bonus and helps Typhoeus fill her Signs faster; Liino covers the ATK buff, Nature Amp and survival; with Gilberta in that slot, Arts Susceptibility magnifies Typhoeus's burst instead |
-| Rotation | a simple flow with nothing to memorise: Liino: Battle skill (at the start); Typhoeus: Battle skill (1 SP bar each round, entering Hovering); Arcane: Combo skill → Battle skill (1 SP bar; cast the battle skill for burst once the combo skill has put Nature Susceptibility and Imprisonment on the enemy); Kay: Battle skill (the last SP bar; recovers her Weapons and applies Combustion to charge Liino); Kay: Ultimate (any time); Arcane: Ultimate; Liino: Ultimate; Arcane: Ultimate (the second-stage ultimate); Typhoeus: Ultimate. control Typhoeus and keep up basic attacks when there is nothing else to do; apart from Arcane's, cast combo skills as soon as they light up |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | a simple flow with nothing to memorise |
+| 1 | Liino | Battle skill | Number key | at the start |
+| 2 | Typhoeus | Battle skill | Number key | 1 SP bar each round, entering Hovering |
+| 3 | Arcane | Combo skill → Battle skill | E → number key | 1 SP bar; cast the battle skill for burst once the combo skill has put Nature Susceptibility and Imprisonment on the enemy |
+| 4 | Kay | Battle skill | Number key | the last SP bar; recovers her Weapons and applies Combustion to charge Liino |
+| 5 | Kay | Ultimate | Hold number key | any time |
+| 6 | Arcane | Ultimate | Hold number key |  |
+| 7 | Liino | Ultimate | Hold number key |  |
+| 8 | Arcane | Ultimate | Hold number key | the second-stage ultimate |
+| 9 | Typhoeus | Ultimate | Hold number key |  |
+| Note |  |  |  | control Typhoeus and keep up basic attacks when there is nothing else to do; apart from Arcane's, cast combo skills as soon as they light up |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Tip | Keep Kay's battle skill and Arcane's ultimate apart: that gives one more Corrosion and one more trigger of Liino's combo skill. |
 | Reason | While Typhoeus sits out gathering Signs, Kay and Arcane carry the damage, and once the Signs are in the team switches back to Kay with Typhoeus; splitting the work like this is possible because Kay returns enough SP for both sides. |
 | Tip | To simplify further: cast Typhoeus's combo skill when it is ready, then her battle skill; do the same with Arcane, combo skill first, then battle skill. |
@@ -276,7 +313,24 @@ sources:
 | --- | --- |
 | Members | [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) |
 | Note | Arcane in the Intellect form carries the damage; Argent Flow's combo skill takes up the Nature Infliction and turns it into Electrification; Gilberta gives a short, high Susceptibility buff; Kay supplies SP |
-| Rotation | a simple flow with nothing to memorise: Arcane: Battle skill (SP spent on damage); Kay: Battle skill (applies Combustion, triggering Gilberta's combo skill); Gilberta: Combo skill; Argent Flow: Combo skill (takes up the Nature Infliction and applies Electrification, buffing Arcane and stacking Sunderization for himself); Arcane: Ultimate (once Ultimate Energy is full, in this order); Gilberta: Ultimate (can go out whenever it is ready); Kay: Ultimate; Argent Flow: Ultimate. control Arcane, keep up basic attacks when there is nothing else to do, and cast combo skills as soon as they light up; apart from Arcane and Kay, the team spends almost no SP |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | a simple flow with nothing to memorise |
+| 1 | Arcane | Battle skill | Number key | SP spent on damage |
+| 2 | Kay | Battle skill | Number key | applies Combustion, triggering Gilberta's combo skill |
+| 3 | Gilberta | Combo skill | E |  |
+| 4 | Argent Flow | Combo skill | E | takes up the Nature Infliction and applies Electrification, buffing Arcane and stacking Sunderization for himself |
+| 5 | Arcane | Ultimate | Hold number key | once Ultimate Energy is full, in this order |
+| 6 | Gilberta | Ultimate | Hold number key | can go out whenever it is ready |
+| 7 | Kay | Ultimate | Hold number key |  |
+| 8 | Argent Flow | Ultimate | Hold number key |  |
+| Note |  |  |  | control Arcane, keep up basic attacks when there is nothing else to do, and cast combo skills as soon as they light up; apart from Arcane and Kay, the team spends almost no SP |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Reason | In one line: press Arcane's battle skill whenever it is available. The idea behind it: get Imprisonment and Nature Susceptibility onto the enemy, detonate early with Arcane's battle skill for Explosion DMG, then keep adding Nature Infliction to set off Nature Bursts. |
 | Tip | Cast Arcane's battle skill a little later, when about a quarter of the Imprisonment remains, and Kay's combo skill triggers more reliably. |
 | Tip | Without Argent Flow, consider Perlica. |
@@ -308,12 +362,114 @@ sources:
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Liino](/operators/liino/) |
 | Note | with Arcane in the Will form there is a simplified and an optimized rotation; with Arcane in the Intellect form, an advanced rotation |
-| Rotation | simplified rotation, Arcane in the Will form: charge phase: Liino: Battle skill (at the start only); Typhoeus: Battle skill (takes off and fires arrows); Kay: Combo skill; Typhoeus: Combo skill (only after her fourth arrow); Kay: Combo skill; Arcane: Battle skill (once Kay's combo skill is ready); Arcane: Combo skill; Kay: Combo skill; Kay: Battle skill (enhanced battle skill, applies Combustion; again once her combo skill is ready); Kay: Combo skill; Liino: Combo skill. timed to Kay's combo cooldown, cast the battle skills of Typhoeus, Arcane and Kay in that order, each triggering one Kay combo skill; every combo skill except Typhoeus's is pressed as soon as it lights up. After a second round Liino's ultimate is full too: go to the burst phase |
-| Rotation | simplified rotation, Arcane in the Will form: burst phase: Typhoeus: Combo skill (hold her battle skill afterwards and line up with Stagger); Arcane: Ultimate (adds the fourth Nature Infliction stack); Kay: Combo skill; Liino: Ultimate (knocks the enemy into Stagger); Typhoeus: Battle skill (takes off after the Finisher); Kay: Combo skill (can be cast as soon as her arrows trigger it); Kay: Ultimate (applies Nature Infliction); Typhoeus: Combo skill (after four arrows, never earlier); Arcane: Combo skill; Arcane: Ultimate (second stage, tops up Susceptibility); Kay: Battle skill (with spare SP, for Nature Infliction; do not let Kay's combo skill interrupt it); Kay: Combo skill; Typhoeus: Ultimate (after five more arrows); Arcane: Battle skill (with spare SP). she fires five last arrows and lands to end the burst; if the enemy still stands, go back to the start of the charge phase |
-| Rotation | optimized rotation, Arcane in the Will form: charge phase: Liino: Battle skill; Arcane: Battle skill (right at the start, also triggering Kay's combo skill); Arcane: Combo skill; Kay: Combo skill; Typhoeus: Final Strike (one Final Strike to line up with Kay's combo cooldown); Typhoeus: Battle skill (triggers Kay's combo skill three times and partly benefits from Arcane's combo Susceptibility); Typhoeus: Combo skill; Kay: Combo skill; Kay: Combo skill; Kay: Battle skill (once Kay's combo skill is ready, applies Combustion); Arcane: Combo skill; Kay: Combo skill; Liino: Combo skill; Typhoeus: Combo skill (wait a moment for its cooldown); Typhoeus: Battle skill (one round of arrows with every buff up); Kay: Combo skill. in the simplified rotation's charge phase Typhoeus misses Arcane's combo Susceptibility, so the battle-skill order 1-2-3, 1-2-3 becomes 2-1-3, 1-2-3; after that it is the same as the simplified rotation, with Arcane's battle skill once Kay's combo skill is ready |
-| Rotation | advanced rotation, Arcane in the Intellect form: opening: Liino: Battle skill; Typhoeus: Battle skill (slow shots, for three Kay combo skills); Kay: Combo skill; Typhoeus: Combo skill; Kay: Combo skill; Kay: Combo skill; Kay: Battle skill (once her combo skill is ready; triggers Arcane's combo skill); Arcane: Combo skill; Kay: Combo skill; Liino: Combo skill |
-| Rotation | advanced rotation, Arcane in the Intellect form: the loop: Arcane: Battle skill (enhanced battle skill, when Kay's combo skill is nearly ready, landing right at the end of Arcane's combo skill); Typhoeus: Combo skill; Kay: Combo skill; Typhoeus: Battle skill (one round of arrows; Kay gets her three combo skills again); Kay: Combo skill; Kay: Battle skill; Arcane: Combo skill; Kay: Combo skill; Liino: Combo skill. repeat this loop; keep Typhoeus's battle skill for the burst phase |
-| Rotation | advanced rotation, Arcane in the Intellect form: into the burst: Arcane: Battle skill; Kay: Combo skill; Typhoeus: Combo skill (do not follow with her battle skill yet); Kay: Ultimate (when Arcane's and Kay's combo skills are nearly ready; applies Nature Infliction); Arcane: Combo skill; Arcane: Ultimate; Kay: Combo skill; Liino: Combo skill (her ultimate is now full too); Arcane: Battle skill (enhanced battle skill for damage); Liino: Ultimate |
+
+#### Simplified rotation, Arcane in the Will form: charge phase
+
+|  | Operator | Action | Keys (PC) | When and how (唐傀) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | at the start only |
+| 2 | Typhoeus | Battle skill | Number key | takes off and fires arrows |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Typhoeus | Combo skill | E | only after her fourth arrow |
+| 5 | Kay | Combo skill | E |  |
+| 6 | Arcane | Battle skill | Number key | once Kay's combo skill is ready |
+| 7 | Arcane | Combo skill | E |  |
+| 8 | Kay | Combo skill | E |  |
+| 9 | Kay | Battle skill | Number key | enhanced battle skill, applies Combustion; again once her combo skill is ready |
+| 10 | Kay | Combo skill | E |  |
+| 11 | Liino | Combo skill | E |  |
+| Note |  |  |  | timed to Kay's combo cooldown, cast the battle skills of Typhoeus, Arcane and Kay in that order, each triggering one Kay combo skill; every combo skill except Typhoeus's is pressed as soon as it lights up. After a second round Liino's ultimate is full too: go to the burst phase |
+
+#### Simplified rotation, Arcane in the Will form: burst phase
+
+|  | Operator | Action | Keys (PC) | When and how (唐傀) |
+| --- | --- | --- | --- | --- |
+| 1 | Typhoeus | Combo skill | E | hold her battle skill afterwards and line up with Stagger |
+| 2 | Arcane | Ultimate | Hold number key | adds the fourth Nature Infliction stack |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Liino | Ultimate | Hold number key | knocks the enemy into Stagger |
+| 5 | Typhoeus | Battle skill | Number key | takes off after the Finisher |
+| 6 | Kay | Combo skill | E | can be cast as soon as her arrows trigger it |
+| 7 | Kay | Ultimate | Hold number key | applies Nature Infliction |
+| 8 | Typhoeus | Combo skill | E | after four arrows, never earlier |
+| 9 | Arcane | Combo skill | E |  |
+| 10 | Arcane | Ultimate | Hold number key | second stage, tops up Susceptibility |
+| 11 | Kay | Battle skill | Number key | with spare SP, for Nature Infliction; do not let Kay's combo skill interrupt it |
+| 12 | Kay | Combo skill | E |  |
+| 13 | Typhoeus | Ultimate | Hold number key | after five more arrows |
+| 14 | Arcane | Battle skill | Number key | with spare SP |
+| Note |  |  |  | she fires five last arrows and lands to end the burst; if the enemy still stands, go back to the start of the charge phase |
+
+#### Optimized rotation, Arcane in the Will form: charge phase
+
+|  | Operator | Action | Keys (PC) | When and how (唐傀) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key |  |
+| 2 | Arcane | Battle skill | Number key | right at the start, also triggering Kay's combo skill |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Kay | Combo skill | E |  |
+| 5 | Typhoeus | Final Strike | Hold left click | one Final Strike to line up with Kay's combo cooldown |
+| 6 | Typhoeus | Battle skill | Number key | triggers Kay's combo skill three times and partly benefits from Arcane's combo Susceptibility |
+| 7 | Typhoeus | Combo skill | E |  |
+| 8 | Kay | Combo skill | E |  |
+| 9 | Kay | Combo skill | E |  |
+| 10 | Kay | Battle skill | Number key | once Kay's combo skill is ready, applies Combustion |
+| 11 | Arcane | Combo skill | E |  |
+| 12 | Kay | Combo skill | E |  |
+| 13 | Liino | Combo skill | E |  |
+| 14 | Typhoeus | Combo skill | E | wait a moment for its cooldown |
+| 15 | Typhoeus | Battle skill | Number key | one round of arrows with every buff up |
+| 16 | Kay | Combo skill | E |  |
+| Note |  |  |  | in the simplified rotation's charge phase Typhoeus misses Arcane's combo Susceptibility, so the battle-skill order 1-2-3, 1-2-3 becomes 2-1-3, 1-2-3; after that it is the same as the simplified rotation, with Arcane's battle skill once Kay's combo skill is ready |
+
+#### Advanced rotation, Arcane in the Intellect form: opening
+
+|  | Operator | Action | Keys (PC) | When and how (唐傀) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key |  |
+| 2 | Typhoeus | Battle skill | Number key | slow shots, for three Kay combo skills |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Typhoeus | Combo skill | E |  |
+| 5 | Kay | Combo skill | E |  |
+| 6 | Kay | Combo skill | E |  |
+| 7 | Kay | Battle skill | Number key | once her combo skill is ready; triggers Arcane's combo skill |
+| 8 | Arcane | Combo skill | E |  |
+| 9 | Kay | Combo skill | E |  |
+| 10 | Liino | Combo skill | E |  |
+
+#### Advanced rotation, Arcane in the Intellect form: the loop
+
+|  | Operator | Action | Keys (PC) | When and how (唐傀) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Battle skill | Number key | enhanced battle skill, when Kay's combo skill is nearly ready, landing right at the end of Arcane's combo skill |
+| 2 | Typhoeus | Combo skill | E |  |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Typhoeus | Battle skill | Number key | one round of arrows; Kay gets her three combo skills again |
+| 5 | Kay | Combo skill | E |  |
+| 6 | Kay | Battle skill | Number key |  |
+| 7 | Arcane | Combo skill | E |  |
+| 8 | Kay | Combo skill | E |  |
+| 9 | Liino | Combo skill | E |  |
+| Note |  |  |  | repeat this loop; keep Typhoeus's battle skill for the burst phase |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (唐傀) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | advanced rotation, Arcane in the Intellect form: into the burst |
+| 1 | Arcane | Battle skill | Number key |  |
+| 2 | Kay | Combo skill | E |  |
+| 3 | Typhoeus | Combo skill | E | do not follow with her battle skill yet |
+| 4 | Kay | Ultimate | Hold number key | when Arcane's and Kay's combo skills are nearly ready; applies Nature Infliction |
+| 5 | Arcane | Combo skill | E |  |
+| 6 | Arcane | Ultimate | Hold number key |  |
+| 7 | Kay | Combo skill | E |  |
+| 8 | Liino | Combo skill | E | her ultimate is now full too |
+| 9 | Arcane | Battle skill | Number key | enhanced battle skill for damage |
+| 10 | Liino | Ultimate | Hold number key |  |
+
+|  | 唐傀 |
+| --- | --- |
 | Tip | The simplified rotation with Arcane in the Will form was the simplest and steadiest of four or five tested: about 5% less damage than the optimized one but far more forgiving; its one hard part is holding Typhoeus's combo skill until she has fired her arrows. |
 | Reason | In the stage shown, the Intellect form of Arcane is at a disadvantage: Typhoeus with Intellect-form Arcane uses a lot of SP and Kay makes up only part of it, though the team stays playable. |
 | Tip | The Intellect-form rotation opens with Typhoeus shooting slowly: she hovers briefly in the air and lands if she stops attacking, so space out her basic attacks to wait for Kay's combo cooldown and get three combos from one battle skill; find your own clicking rhythm. |
@@ -351,7 +507,29 @@ sources:
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Fluorite](/operators/fluorite/) + [Liino](/operators/liino/) or [Ardelia](/operators/ardelia/) or [Xaihi](/operators/xaihi/) or [Gilberta](/operators/gilberta/) |
 | Note | the strongest Typhoeus team of this version; Typhoeus and Kay in positions 1 and 2; Arcane at high potential can play in Array Arcana: INT; for survival and resistance to interruption, Purrchena can take slot 3 or 4 |
-| Rotation | cold start: Liino: Battle skill (ATK buff for everyone); Arcane: Battle skill (cast while you hold Typhoeus's basic attack chain; one Nature Infliction stack, triggering Kay's and Arcane's combo skills); Kay: Combo skill (use both right away); Arcane: Combo skill (second Nature Infliction stack and one Nature Burst); Typhoeus: Final Strike (waits for Kay's combo skill, so it lines up with each key shot); Typhoeus: Battle skill (fly up and hold the basic attack to keep shooting; with Nature Infliction on the enemy the first two shots get a bonus, and Sign fills before the Piercing Arrows run out); Typhoeus: Combo skill (no hurry when it is ready: wait for all four Piercing Arrows, then use it together with Kay's); Kay: Combo skill; Typhoeus: Final Strike (she stays aloft for four more Piercing Arrows and lands after a final extra Final Strike, whose Nature Burst triggers Kay's combo skill again); Kay: Combo skill (all her weapons are now thrown); Kay: Battle skill (once her combo skill is back: recalls all three weapons and consumes three Hot Edgy Naives stacks for the top multiplier, one Nature Infliction stack and a forced Combustion); Arcane: Combo skill (three combo skills trigger at once; use them together); Kay: Combo skill; Liino: Combo skill. despite all the wasted Nature Bursts, Typhoeus has full Sign again before her combo skill is back; from a warm start the team can also pull off the "18 swords in the air" combo, because combo cooldowns keep running during ultimate animations, and Kay's ultimate adds another Nature Infliction stack |
+
+#### Cold start
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | ATK buff for everyone |
+| 2 | Arcane | Battle skill | Number key | cast while you hold Typhoeus's basic attack chain; one Nature Infliction stack, triggering Kay's and Arcane's combo skills |
+| 3 | Kay | Combo skill | E | use both right away |
+| 4 | Arcane | Combo skill | E | second Nature Infliction stack and one Nature Burst |
+| 5 | Typhoeus | Final Strike | Hold left click | waits for Kay's combo skill, so it lines up with each key shot |
+| 6 | Typhoeus | Battle skill | Number key | fly up and hold the basic attack to keep shooting; with Nature Infliction on the enemy the first two shots get a bonus, and Sign fills before the Piercing Arrows run out |
+| 7 | Typhoeus | Combo skill | E | no hurry when it is ready: wait for all four Piercing Arrows, then use it together with Kay's |
+| 8 | Kay | Combo skill | E |  |
+| 9 | Typhoeus | Final Strike | Hold left click | she stays aloft for four more Piercing Arrows and lands after a final extra Final Strike, whose Nature Burst triggers Kay's combo skill again |
+| 10 | Kay | Combo skill | E | all her weapons are now thrown |
+| 11 | Kay | Battle skill | Number key | once her combo skill is back: recalls all three weapons and consumes three Hot Edgy Naives stacks for the top multiplier, one Nature Infliction stack and a forced Combustion |
+| 12 | Arcane | Combo skill | E | three combo skills trigger at once; use them together |
+| 13 | Kay | Combo skill | E |  |
+| 14 | Liino | Combo skill | E |  |
+| Note |  |  |  | despite all the wasted Nature Bursts, Typhoeus has full Sign again before her combo skill is back; from a warm start the team can also pull off the "18 swords in the air" combo, because combo cooldowns keep running during ultimate animations, and Kay's ultimate adds another Nature Infliction stack |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Typhoeus's Piercing Arrows basic attacks cause Nature Bursts that trigger Kay's combo skill, whose Nature Burst in turn gives Typhoeus Sign, so the two keep Sign flowing; but Typhoeus is limited above all by her combo skill cooldown, and a tightly planned Typhoeus team is not short of SP, so Kay adds only a modest gain and, like Camille, mainly smooths things out. |
 | Reason | Kay gives Typhoeus teams three things: much less resource tracking, with no need to watch Sign or slot Arcane's skills into the nine-sword sequence; far less dependence on Arcane, an important stand-in for players without her; and solid healing, which with Liino makes a very sturdy Arts team. |
 | Reason | No need to set their combo order: Arts Bursts usually take effect with a delay, and once Typhoeus's Sign is full many common actions trigger her combo skill, so her window usually opens before Kay's and a custom order cannot fix that; but the pair never lacks Sign or Nature Bursts, so wasting one or two Sign does not matter. |
@@ -374,8 +552,39 @@ sources:
 | --- | --- |
 | Members | [Yvonne](/operators/yvonne/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Fluorite](/operators/fluorite/) + [Gilberta](/operators/gilberta/) or [Ardelia](/operators/ardelia/) or [Si](/operators/si/) |
 | Note | Arcane plays in Array Arcana: WILL |
-| Rotation | short rotation: Arcane: Battle skill (one Nature Infliction stack, triggering both Arcane's and Kay's combo skills); Arcane: Combo skill; Kay: Combo skill (two Nature Infliction stacks on the enemy); Yvonne: Battle skill (on hit, consumes the Nature Infliction and turns it into Solidification); Yvonne: Final Strike (right after the Solidification); Gilberta: Combo skill; Yvonne: Combo skill (Shatter and a new Solidification). the most basic short rotation, done almost in an instant; twice fills Gilberta's ultimate, and one more Infliction stack fills Yvonne's too |
-| Rotation | long rotation with a short one inside, from a cold start: Arcane: Battle skill (Arcane's combo skill is not ready yet, so cast the battle skill alone); Kay: Combo skill; Arcane: Battle skill (again once Arcane's combo skill is ready, triggering both Kay's and Arcane's); Kay: Combo skill; Arcane: Combo skill (three Nature Infliction stacks on the enemy, and Kay has thrown all her weapons); Yvonne: Battle skill (consumes the stacks for level-3 Solidification); Yvonne: Final Strike; Gilberta: Combo skill; Yvonne: Combo skill; Yvonne: Ultimate; Gilberta: Ultimate (when Yvonne drops into her half-crouch during her ultimate). before applying Nature Infliction again for combo skills, recall the weapons with Kay's battle skill |
+
+#### Short rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Battle skill | Number key | one Nature Infliction stack, triggering both Arcane's and Kay's combo skills |
+| 2 | Arcane | Combo skill | E |  |
+| 3 | Kay | Combo skill | E | two Nature Infliction stacks on the enemy |
+| 4 | Yvonne | Battle skill | Number key | on hit, consumes the Nature Infliction and turns it into Solidification |
+| 5 | Yvonne | Final Strike | Hold left click | right after the Solidification |
+| 6 | Gilberta | Combo skill | E |  |
+| 7 | Yvonne | Combo skill | E | Shatter and a new Solidification |
+| Note |  |  |  | the most basic short rotation, done almost in an instant; twice fills Gilberta's ultimate, and one more Infliction stack fills Yvonne's too |
+
+#### Long rotation with a short one inside, from a cold start
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Battle skill | Number key | Arcane's combo skill is not ready yet, so cast the battle skill alone |
+| 2 | Kay | Combo skill | E |  |
+| 3 | Arcane | Battle skill | Number key | again once Arcane's combo skill is ready, triggering both Kay's and Arcane's |
+| 4 | Kay | Combo skill | E |  |
+| 5 | Arcane | Combo skill | E | three Nature Infliction stacks on the enemy, and Kay has thrown all her weapons |
+| 6 | Yvonne | Battle skill | Number key | consumes the stacks for level-3 Solidification |
+| 7 | Yvonne | Final Strike | Hold left click |  |
+| 8 | Gilberta | Combo skill | E |  |
+| 9 | Yvonne | Combo skill | E |  |
+| 10 | Yvonne | Ultimate | Hold number key |  |
+| 11 | Gilberta | Ultimate | Hold number key | when Yvonne drops into her half-crouch during her ultimate |
+| Note |  |  |  | before applying Nature Infliction again for combo skills, recall the weapons with Kay's battle skill |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Kay gives Yvonne teams three things: plenty of SP for a battle-skill-centered style; very frequent combo skills for faster Stagger; and decent healing from her ultimate to cover the team's weak survival; besides Yvonne, the team is usually all Nature operators, so mismatched Inflictions do not swallow each other, and it plays without stress. |
 | Reason | Slot 3 is Arcane first, far ahead in stacking speed, otherwise Fluorite; slot 4 is Gilberta first: Yvonne needs less time to burst than the long-airborne Typhoeus, and Gilberta's Arts Susceptibility, the highest multiplier in version 1.7, keeps her one of Yvonne's best partners. |
 | Reason | Without Gilberta, slot 4 can be Ardelia: she often could not reach her full buff for lack of SP, but with Kay she can use her battle skill more freely, and Yvonne's talent makes Final Strikes more frequent, so the wanted combo skills trigger easily; Si is also possible, but the rotation is fiddlier and the synergy thin, just raw power. |
@@ -393,7 +602,26 @@ sources:
 | --- | --- |
 | Members | [Si](/operators/si/) + [Kay](/operators/kay/) + [Tangtang](/operators/tangtang/) or [Fluorite](/operators/fluorite/) + [Xaihi](/operators/xaihi/) or [Liino](/operators/liino/) |
 | Note | needs neither Typhoeus nor Arcane, for players who started in recent versions; a lesser version of the Si triple-DPS team: Kay replaces Arcane to consume stacks for Corrosion, Xaihi replaces 6-star buffers like Liino, and Si is the damage core; with no true main DPS the team is a bit short of SP |
-| Rotation | basic loop: Xaihi: Battle skill (enchants and sets up the Auxiliary Crystal); Si: Battle skill (Immobilization and Cryo Infliction); Tangtang: Combo skill (leaves a Whirlpool on the field); Final Strike ×2 (triggers Xaihi's combo skill); Xaihi: Combo skill (second Cryo Infliction stack and a Cryo Burst, triggering both Kay's and Tangtang's combo skills); Kay: Combo skill; Tangtang: Combo skill (the Whirlpools are now full); Tangtang: Battle skill (once SP allows, consumes the Whirlpools; third Cryo Infliction stack); Kay: Combo skill; Kay: Battle skill (consumes the three Cryo stacks for level-3 Corrosion); Si: Combo skill (big damage). the loop runs past 20 s, so add another Si battle skill in the middle for maximum-level Corrosion and a full-multiplier Kay battle skill |
+
+#### Basic loop
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Xaihi | Battle skill | Number key | enchants and sets up the Auxiliary Crystal |
+| 2 | Si | Battle skill | Number key | Immobilization and Cryo Infliction |
+| 3 | Tangtang | Combo skill | E | leaves a Whirlpool on the field |
+| 4 |  | Final Strike ×2 | Hold left click ×2 | triggers Xaihi's combo skill |
+| 5 | Xaihi | Combo skill | E | second Cryo Infliction stack and a Cryo Burst, triggering both Kay's and Tangtang's combo skills |
+| 6 | Kay | Combo skill | E |  |
+| 7 | Tangtang | Combo skill | E | the Whirlpools are now full |
+| 8 | Tangtang | Battle skill | Number key | once SP allows, consumes the Whirlpools; third Cryo Infliction stack |
+| 9 | Kay | Combo skill | E |  |
+| 10 | Kay | Battle skill | Number key | consumes the three Cryo stacks for level-3 Corrosion |
+| 11 | Si | Combo skill | E | big damage |
+| Note |  |  |  | the loop runs past 20 s, so add another Si battle skill in the middle for maximum-level Corrosion and a full-multiplier Kay battle skill |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Tip | Ultimate rules are loose: Xaihi's and Si's just before or as Si's combo skill goes out; Tangtang's to add Infliction or interrupt an overly aggressive enemy; Kay's saved for healing, since using it often tends to wreck the rotation. |
 
 | Operator | Weapon (让你爱上学习) | Gear set | Note |
@@ -409,7 +637,20 @@ sources:
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) or [Fluorite](/operators/fluorite/) + [Kay](/operators/kay/) + [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) |
 | Note | Arcane in the Intellect form clears groups, with Purrchena or Fluorite in her place if you lack her; Typhoeus handles bosses; Liino gives damage buffs and healing, or Xaihi without her; Kay supplies SP |
-| Rotation | the basic play: Liino: Battle skill (at the start); Typhoeus: Battle skill (she starts with 4 Hunting Arrows); Arcane: Battle skill → Combo skill → Battle skill (repeat after Typhoeus lands); Kay: Battle skill (to recover her Weapons after 3 combo skills); Typhoeus: Combo skill → Battle skill (once 8 Signs are gathered and the combo skill lights up); Arcane: Ultimate (once Ultimate Energy is full, in this order); Liino: Ultimate; Kay: Ultimate. control Typhoeus and keep up basic attacks, casting everyone's combo skills as soon as they are ready; SP goes to Kay, Typhoeus and Arcane, with Kay's used mainly to recover her Weapons; Typhoeus can cast her battle skill for damage whenever she has arrows |
+
+#### The basic play
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | at the start |
+| 2 | Typhoeus | Battle skill | Number key | she starts with 4 Hunting Arrows |
+| 3 | Arcane | Battle skill → Combo skill → Battle skill | Number key → E → number key | repeat after Typhoeus lands |
+| 4 | Kay | Battle skill | Number key | to recover her Weapons after 3 combo skills |
+| 5 | Typhoeus | Combo skill → Battle skill | E → number key | once 8 Signs are gathered and the combo skill lights up |
+| 6 | Arcane | Ultimate | Hold number key | once Ultimate Energy is full, in this order |
+| 7 | Liino | Ultimate | Hold number key |  |
+| 8 | Kay | Ultimate | Hold number key |  |
+| Note |  |  |  | control Typhoeus and keep up basic attacks, casting everyone's combo skills as soon as they are ready; SP goes to Kay, Typhoeus and Arcane, with Kay's used mainly to recover her Weapons; Typhoeus can cast her battle skill for damage whenever she has arrows |
 
 ### Intellect Arcane team
 

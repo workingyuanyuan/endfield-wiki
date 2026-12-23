@@ -14,7 +14,26 @@ sources:
     url: https://www.bilibili.com/video/BV1EJfCBvEfk/
   - title: "了解你的伊冯：复杂核爆！武装&配队&打法全面讲解 (Bilibili, 让你爱上学习, 2026-02-22)"
     url: https://www.bilibili.com/video/BV1ScfFBZE4G/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in the team. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -116,8 +135,44 @@ sources:
 | --- | --- |
 | Members | [Yvonne](/operators/yvonne/) + [Xaihi](/operators/xaihi/) + [Gilberta](/operators/gilberta/) + [Alesh](/operators/alesh/) or [Fluorite](/operators/fluorite/) or [Estella](/operators/estella/) or [Last Rite](/operators/last-rite/) or [Snowshine](/operators/snowshine/) |
 | Note | Yvonne is the controlled operator and main damage dealer; Yvonne, Xaihi and Gilberta are all but fixed; for the fourth slot Alesh is the most versatile, then Fluorite and Estella; Last Rite also works for players who want a bigger ultimate burst and care little about the long loop, when both carries are well built and the fight starts with enough energy |
-| Rotation | simple to remember: Xaihi: Battle skill (to open); Gilberta: Battle skill (to open); Yvonne: Basic attack (keep up basic attacks); Yvonne: Battle skill (whenever the battle skill lights up); Yvonne: Ultimate; Xaihi: Ultimate (together with Yvonne's); Gilberta: Ultimate (together with Yvonne's). Yvonne controlled |
-| Rotation | a full loop: Xaihi: Battle skill (to open); Gilberta: Battle skill (pulls enemies in, Nature Infliction); Yvonne: Basic attack → Final Strike; Yvonne: Battle skill → Final Strike (Solidification, triggering the combo skills of Gilberta, Yvonne and Xaihi); Alesh: Ultimate (Cryo Infliction); Combo skill (every combo skill; Gilberta's forced Lift Shatters the enemy and triggers Alesh's combo skill; Stagger builds up); Xaihi: Battle skill (places the crystal; the Cryo Infliction comes from her combo skill after two Final Strikes); Yvonne: Battle skill → Final Strike (Solidification); Yvonne: Basic attack → Final Strike; Xaihi: Combo skill (Cryo Infliction); Yvonne: Battle skill → Final Strike (once there is enough SP, Yvonne's combo skill is ready and the boss is about to be Staggered); Combo skill (every combo skill); Yvonne: Ultimate (full damage); Xaihi: Ultimate; Gilberta: Ultimate (when Yvonne turns around, so Arts Susceptibility covers all the damage after it; 1 Nature Infliction stack stays on the enemy for the next loop). an ideal loop for hard content, in the order of the chart on screen; the narration puts one Final Strike after Xaihi's battle skill and before Yvonne's battle skill and Final Strike; Yvonne controlled |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | simple to remember |
+| 1 | Xaihi | Battle skill | Number key | to open |
+| 2 | Gilberta | Battle skill | Number key | to open |
+| 3 | Yvonne | Basic attack | Left click | keep up basic attacks |
+| 4 | Yvonne | Battle skill | Number key | whenever the battle skill lights up |
+| 5 | Yvonne | Ultimate | Hold number key |  |
+| 6 | Xaihi | Ultimate | Hold number key | together with Yvonne's |
+| 7 | Gilberta | Ultimate | Hold number key | together with Yvonne's |
+| Note |  |  |  | Yvonne controlled |
+
+#### A full loop
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Xaihi | Battle skill | Number key | to open |
+| 2 | Gilberta | Battle skill | Number key | pulls enemies in, Nature Infliction |
+| 3 | Yvonne | Basic attack → Final Strike | Left click → hold left click |  |
+| 4 | Yvonne | Battle skill → Final Strike | Number key → hold left click | Solidification, triggering the combo skills of Gilberta, Yvonne and Xaihi |
+| 5 | Alesh | Ultimate | Hold number key | Cryo Infliction |
+| 6 |  | Combo skill | E | every combo skill; Gilberta's forced Lift Shatters the enemy and triggers Alesh's combo skill; Stagger builds up |
+| 7 | Xaihi | Battle skill | Number key | places the crystal; the Cryo Infliction comes from her combo skill after two Final Strikes |
+| 8 | Yvonne | Battle skill → Final Strike | Number key → hold left click | Solidification |
+| 9 | Yvonne | Basic attack → Final Strike | Left click → hold left click |  |
+| 10 | Xaihi | Combo skill | E | Cryo Infliction |
+| 11 | Yvonne | Battle skill → Final Strike | Number key → hold left click | once there is enough SP, Yvonne's combo skill is ready and the boss is about to be Staggered |
+| 12 |  | Combo skill | E | every combo skill |
+| 13 | Yvonne | Ultimate | Hold number key | full damage |
+| 14 | Xaihi | Ultimate | Hold number key |  |
+| 15 | Gilberta | Ultimate | Hold number key | when Yvonne turns around, so Arts Susceptibility covers all the damage after it; 1 Nature Infliction stack stays on the enemy for the next loop |
+| Note |  |  |  | an ideal loop for hard content, in the order of the chart on screen; the narration puts one Final Strike after Xaihi's battle skill and before Yvonne's battle skill and Final Strike; Yvonne controlled |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Reason | Xaihi holds her slot with damage support no one else has: her battle skill's crystal heals when the controlled operator lands a Final Strike, up to twice, giving Arts Amp instead at full HP; after two Final Strikes the crystal is gone and her combo skill can trigger, applying Cryo Infliction. |
 | Tip | Needing two rounds of Final Strikes before Xaihi applies Cryo Infliction looks slow, but Yvonne can land a Final Strike the moment her battle skill freezes the enemy, so the Cryo Infliction is not hard to get. |
 | Tip | Throw out Xaihi's battle skill before engaging (the crystal stays 25 s) and enter the fight once SP has refilled to 2 bars, a free extra skill; in stages where the fight starts on entry, one more set of Final Strikes to recover SP keeps the same flow. |
@@ -157,7 +212,31 @@ sources:
 | --- | --- |
 | Members | [Yvonne](/operators/yvonne/) + [Xaihi](/operators/xaihi/) + [Alesh](/operators/alesh/) + [Estella](/operators/estella/) |
 | Note | not really recommended; against everyday groups it relies on the Shatter pair of Estella and Alesh: gather the enemies by moving around first, then use the small burst and heavy Stagger of Estella's Shatter to reach Finishers fast; against a single enemy that runs around, wait for it to be Staggered before dealing damage; loadouts as in the everyday team |
-| Rotation | against a single target: Xaihi: Battle skill; Estella: Battle skill (Cryo Infliction); Yvonne: Final Strike; Yvonne: Battle skill → Final Strike (Solidification); Estella: Combo skill (never press it first: wait until Yvonne has landed her Final Strike and the icon lights up, then cast it for Shatter); Combo skill (the combo skills of Yvonne, Xaihi and Alesh); Xaihi: Battle skill; Alesh: Ultimate (stacks Cryo Infliction); Yvonne: Final Strike; Yvonne: Battle skill → Final Strike (builds Ultimate Energy); Estella: Battle skill (once SP and combo skill cooldowns are back, with Yvonne's battle skill it Staggers the enemy); Yvonne: Battle skill; Xaihi: Ultimate; Yvonne: Basic attack → Final Strike (a Finisher, then a Final Strike); Combo skill (the combo skills of Estella, Yvonne and Alesh); Yvonne: Ultimate (to finish). Yvonne controlled |
+
+#### Against a single target
+
+|  | Operator | Action | Keys (PC) | When and how (叫我棉被, 终末协约攻略组) |
+| --- | --- | --- | --- | --- |
+| 1 | Xaihi | Battle skill | Number key |  |
+| 2 | Estella | Battle skill | Number key | Cryo Infliction |
+| 3 | Yvonne | Final Strike | Hold left click |  |
+| 4 | Yvonne | Battle skill → Final Strike | Number key → hold left click | Solidification |
+| 5 | Estella | Combo skill | E | never press it first: wait until Yvonne has landed her Final Strike and the icon lights up, then cast it for Shatter |
+| 6 |  | Combo skill | E | the combo skills of Yvonne, Xaihi and Alesh |
+| 7 | Xaihi | Battle skill | Number key |  |
+| 8 | Alesh | Ultimate | Hold number key | stacks Cryo Infliction |
+| 9 | Yvonne | Final Strike | Hold left click |  |
+| 10 | Yvonne | Battle skill → Final Strike | Number key → hold left click | builds Ultimate Energy |
+| 11 | Estella | Battle skill | Number key | once SP and combo skill cooldowns are back, with Yvonne's battle skill it Staggers the enemy |
+| 12 | Yvonne | Battle skill | Number key |  |
+| 13 | Xaihi | Ultimate | Hold number key |  |
+| 14 | Yvonne | Basic attack → Final Strike | Left click → hold left click | a Finisher, then a Final Strike |
+| 15 |  | Combo skill | E | the combo skills of Estella, Yvonne and Alesh |
+| 16 | Yvonne | Ultimate | Hold number key | to finish |
+| Note |  |  |  | Yvonne controlled |
+
+|  | 叫我棉被, 终末协约攻略组 |
+| --- | --- |
 | Reason | What Estella brings: against groups her combo skill and ultimate are high-multiplier area Shatter for faster clears; against bosses her battle skill can go any time, the easiest way to interrupt red-circle attacks, where other operators' skills have a delay, no damage, or trigger and timing limits, which is a headache against restless enemies. |
 
 ### boss team without Gilberta
@@ -221,7 +300,21 @@ sources:
 | --- | --- |
 | Members | [Yvonne](/operators/yvonne/) + [Estella](/operators/estella/) + [Alesh](/operators/alesh/) + [Xaihi](/operators/xaihi/) or [Gilberta](/operators/gilberta/) or [Snowshine](/operators/snowshine/) |
 | Note | essentially the first three combo off each other; the fourth slot is free |
-| Rotation | Estella: Battle skill (one Cryo Infliction stack); Yvonne: Battle skill (consumes the Infliction for Solidification; Estella's combo skill is now ready, but hold it); Yvonne: Final Strike (Barrage of Technology gives an immediate Final Strike after the Solidification: some SP back, and her own combo skill becomes ready); Yvonne: Combo skill (together with Estella's); Estella: Combo skill (its Lift adds Vulnerability to the Solidified enemy and Shatters it, consuming Solidification and applying Physical Susceptibility); Alesh: Combo skill (triggered by that; recovers SP). then loop; for more Infliction stacks, build them with Alesh's ultimate and Xaihi's battle skill before detonating |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Estella | Battle skill | Number key | one Cryo Infliction stack |
+| 2 | Yvonne | Battle skill | Number key | consumes the Infliction for Solidification; Estella's combo skill is now ready, but hold it |
+| 3 | Yvonne | Final Strike | Hold left click | Barrage of Technology gives an immediate Final Strike after the Solidification: some SP back, and her own combo skill becomes ready |
+| 4 | Yvonne | Combo skill | E | together with Estella's |
+| 5 | Estella | Combo skill | E | its Lift adds Vulnerability to the Solidified enemy and Shatters it, consuming Solidification and applying Physical Susceptibility |
+| 6 | Alesh | Combo skill | E | triggered by that; recovers SP |
+| Note |  |  |  | then loop; for more Infliction stacks, build them with Alesh's ultimate and Xaihi's battle skill before detonating |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Snowshine's ultimate forcibly applies Solidification for about 9–10 s and can renew it during Yvonne's ultimate; but the enemy must stay 3 s in Snowshine's frozen zone first, so it too only works on targets that stay put. |
 
 ### High-End Single-Core Yvonne team
@@ -229,7 +322,33 @@ sources:
 |  | 让你爱上学习 |
 | --- | --- |
 | Members | [Yvonne](/operators/yvonne/) + [Alesh](/operators/alesh/) + [Xaihi](/operators/xaihi/) + [Gilberta](/operators/gilberta/) |
-| Rotation | the "1+4" charge rotation: Xaihi: Battle skill (enchant); Final Strike ×2; Xaihi: Combo skill (one Cryo stack); Yvonne: Battle skill (detonates; Gilberta's combo skill is ready, but hold it); Yvonne: Final Strike (readies her own combo skill); Yvonne: Combo skill (together with Gilberta's); Gilberta: Combo skill (the Lift Shatters); Alesh: Combo skill (end of the first round); Xaihi: Battle skill (enchant, two Final Strikes trigger the combo skill for Cryo, repeated several times; add one Alesh ultimate in between to stack faster); Final Strike (with four Cryo Infliction stacks, watch the Stagger bar: if it is short, add Final Strikes; if it is close, one set of skills is enough to bring the enemy to its knees); Yvonne: Battle skill (detonates for a 9 s Solidification); Yvonne: Final Strike; Gilberta: Combo skill (together with Yvonne's); Yvonne: Combo skill; Alesh: Combo skill (triggered by the Shatter; the main point here is to trigger the Thermite Cutter and Frontiers buffs); Alesh: Ultimate (if ready, use it too: Thermite Cutter's team ATK buff stacks twice); Yvonne: Ultimate (energy is full by now; together with Xaihi's); Xaihi: Ultimate; Gilberta: Ultimate (after Yvonne's 2 s warm-up; damage peaks) |
+
+#### The "1+4" charge rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Xaihi | Battle skill | Number key | enchant |
+| 2 |  | Final Strike ×2 | Hold left click ×2 |  |
+| 3 | Xaihi | Combo skill | E | one Cryo stack |
+| 4 | Yvonne | Battle skill | Number key | detonates; Gilberta's combo skill is ready, but hold it |
+| 5 | Yvonne | Final Strike | Hold left click | readies her own combo skill |
+| 6 | Yvonne | Combo skill | E | together with Gilberta's |
+| 7 | Gilberta | Combo skill | E | the Lift Shatters |
+| 8 | Alesh | Combo skill | E | end of the first round |
+| 9 | Xaihi | Battle skill | Number key | enchant, two Final Strikes trigger the combo skill for Cryo, repeated several times; add one Alesh ultimate in between to stack faster |
+| 10 |  | Final Strike | Hold left click | with four Cryo Infliction stacks, watch the Stagger bar: if it is short, add Final Strikes; if it is close, one set of skills is enough to bring the enemy to its knees |
+| 11 | Yvonne | Battle skill | Number key | detonates for a 9 s Solidification |
+| 12 | Yvonne | Final Strike | Hold left click |  |
+| 13 | Gilberta | Combo skill | E | together with Yvonne's |
+| 14 | Yvonne | Combo skill | E |  |
+| 15 | Alesh | Combo skill | E | triggered by the Shatter; the main point here is to trigger the Thermite Cutter and Frontiers buffs |
+| 16 | Alesh | Ultimate | Hold number key | if ready, use it too: Thermite Cutter's team ATK buff stacks twice |
+| 17 | Yvonne | Ultimate | Hold number key | energy is full by now; together with Xaihi's |
+| 18 | Xaihi | Ultimate | Hold number key |  |
+| 19 | Gilberta | Ultimate | Hold number key | after Yvonne's 2 s warm-up; damage peaks |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | The stacking phase lands so many Final Strikes that this rotation is not short of SP, so the main reason to use Alesh's combo skill is to trigger the Thermite Cutter and Frontiers buffs. |
 | Tip | Two things can change: for the first one-stack detonation, use Gilberta's battle skill when you need a fast start against a group; and in the final burst, the order of Gilberta's and Alesh's ultimates: keep the order above for Corrosion, or cast Alesh's ultimate after Gilberta's to keep Solidification. |
 | Reason | Yvonne's combo skill applies Solidification too; Gilberta's combo skill is used mainly because her signature weapon boosts damage on Lift. |
@@ -246,7 +365,32 @@ sources:
 | --- | --- |
 | Members | [Yvonne](/operators/yvonne/) + [Last Rite](/operators/last-rite/) + [Xaihi](/operators/xaihi/) + [Gilberta](/operators/gilberta/) |
 | Note | needs Yvonne at Potential 1, and she must carry a kit giving 25.7% Ultimate Gain Efficiency |
-| Rotation | Last Rite: Battle skill (before the phase change, one Cryo Infliction stack); Last Rite: Battle skill (enchant together with Xaihi's battle skill); Xaihi: Battle skill; Final Strike (triggers Last Rite's battle skill effect for a Cryo stack); Last Rite: Battle skill (enchant again); Final Strike (Last Rite applies Cryo again, and Xaihi's combo skill adds the third stack); Xaihi: Combo skill; Last Rite: Battle skill (enchant; Xaihi's battle skill works too); Final Strike (the fourth Cryo stack); Yvonne: Battle skill (detonate while casting Last Rite's combo skill, which locks the enemy in place so the bomb lands); Last Rite: Combo skill; Gilberta: Combo skill; Yvonne: Combo skill (just enough Ultimate Energy); Xaihi: Ultimate; Yvonne: Finisher; Yvonne: Ultimate; Last Rite: Ultimate (extra damage); Gilberta: Ultimate (after Yvonne's 2 s warm-up) |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Last Rite | Battle skill | Number key | before the phase change, one Cryo Infliction stack |
+| 2 | Last Rite | Battle skill | Number key | enchant together with Xaihi's battle skill |
+| 3 | Xaihi | Battle skill | Number key |  |
+| 4 |  | Final Strike | Hold left click | triggers Last Rite's battle skill effect for a Cryo stack |
+| 5 | Last Rite | Battle skill | Number key | enchant again |
+| 6 |  | Final Strike | Hold left click | Last Rite applies Cryo again, and Xaihi's combo skill adds the third stack |
+| 7 | Xaihi | Combo skill | E |  |
+| 8 | Last Rite | Battle skill | Number key | enchant; Xaihi's battle skill works too |
+| 9 |  | Final Strike | Hold left click | the fourth Cryo stack |
+| 10 | Yvonne | Battle skill | Number key | detonate while casting Last Rite's combo skill, which locks the enemy in place so the bomb lands |
+| 11 | Last Rite | Combo skill | E |  |
+| 12 | Gilberta | Combo skill | E |  |
+| 13 | Yvonne | Combo skill | E | just enough Ultimate Energy |
+| 14 | Xaihi | Ultimate | Hold number key |  |
+| 15 | Yvonne |  |  | Finisher |
+| 16 | Yvonne | Ultimate | Hold number key |  |
+| 17 | Last Rite | Ultimate | Hold number key | extra damage |
+| 18 | Gilberta | Ultimate | Hold number key | after Yvonne's 2 s warm-up |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | This four-stack fast-charge rotation's strength is speed, suited to modes that start from zero; but it lacks buffs and charges too fast, so it is hard to line up with a boss's Stagger bar, and in version 1.0 it is only an idea; with new operators to strengthen it later, it has promise. |
 
 ## Playing tips

@@ -37,6 +37,11 @@ VOC = [
     ('網路', '网络'), ('資訊', '信息'), ('計畫', '计划'),
     # Dijiang terms of the game's Simplified text
     ('航太建材', '航天建材'), ('信賴值', '信赖度'),
+    # Devices, keys and actions (systems/controls), as the game's Simplified settings text writes them
+    ('滑鼠游標', '鼠标光标'), ('滑鼠', '鼠标'), ('空白鍵', '空格键'), ('觸控板', '触摸板'), ('觸控螢幕', '触控屏'), ('檢視鍵', '视图键'), ('選單', '菜单'),
+    ('| 裝置 |', '| 设备 |'), ('擺放傳送帶', '放置传送带'), ('擺放管道', '放置管道'), ('收回模式', '收纳模式'), ('| 下墜攻擊 |', '| 下落攻击 |'),
+    ('互動、拾取', '交互、拾取'), ('信箱 K', '邮箱 K'), ('圖示', '图标'), ('「設定」', '「设置」'), ('在設定中', '在设置中'), ('控制器設定「', '控制器设置「'), ('主畫面', '主界面'),
+    ('「控制器」分頁', '「控制器」标签页'),
 ]
 
 # Sentences that quote a Traditional Chinese name: put the name back after conversion.

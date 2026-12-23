@@ -12,7 +12,26 @@ caveat: "Every figure is the creator's own estimate under the conditions in its 
 sources:
   - title: "汤汤复刻：先攻冰法，多队通用！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-10-29)"
     url: https://www.bilibili.com/video/BV14Jsd6PEop/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
+
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in the team. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
 
@@ -60,7 +79,21 @@ sources:
 | --- | --- |
 | Members | [Last Rite](/operators/last-rite/) + [Tangtang](/operators/tangtang/) + [Xaihi](/operators/xaihi/) or [Fluorite](/operators/fluorite/) or [Arcane](/operators/arcane/) + [Si](/operators/si/) |
 | Note | a team even a new player with nothing can manage; Last Rite and Tangtang are fixed, slot 3 is a Cryo Infliction slot, and slot 4 is free: a follow-up supporter that fits the team's loop or a follow-up damage dealer such as Si |
-| Rotation | with Fluorite in slot 3: Tangtang: Battle skill (the first infliction, readying her own combo skill); Tangtang: Combo skill; Last Rite: Battle skill → Final Strike (once Tangtang's combo skill is off cooldown; the infused Final Strike applies the second infliction and readies Tangtang's combo skill); Tangtang: Combo skill; Fluorite: Combo skill (or her ultimate; the third infliction); Tangtang: Battle skill (consumes the Whirlpools, applying the fourth Cryo Infliction and Arts Susceptibility; her ultimate can replace it); Last Rite: Combo skill (the big hit; Xaihi's ultimate can boost it beforehand) |
+
+#### With Fluorite in slot 3
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key | the first infliction, readying her own combo skill |
+| 2 | Tangtang | Combo skill | E |  |
+| 3 | Last Rite | Battle skill → Final Strike | Number key → hold left click | once Tangtang's combo skill is off cooldown; the infused Final Strike applies the second infliction and readies Tangtang's combo skill |
+| 4 | Tangtang | Combo skill | E |  |
+| 5 | Fluorite | Combo skill | E | or her ultimate; the third infliction |
+| 6 | Tangtang | Battle skill | Number key | consumes the Whirlpools, applying the fourth Cryo Infliction and Arts Susceptibility; her ultimate can replace it |
+| 7 | Last Rite | Combo skill | E | the big hit; Xaihi's ultimate can boost it beforehand |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Tangtang needs Last Rite's infliction to ready her combo skill without spending a Whirlpool; Last Rite needs Tangtang to apply the first Cryo Infliction so that her own second one gets the Tide Surge set's buff. |
 | Tip | The damage logic is simple: build three or four Cryo Inflictions and trigger Last Rite's combo skill. |
 
@@ -75,7 +108,23 @@ sources:
 | --- | --- |
 | Members | [Yvonne](/operators/yvonne/) + [Tangtang](/operators/tangtang/) + [Xaihi](/operators/xaihi/) or [Arcane](/operators/arcane/) or [Si](/operators/si/) + [Gilberta](/operators/gilberta/) or [Ardelia](/operators/ardelia/) |
 | Note | slot 3 can be an infliction slot such as Xaihi or Arcane, or a sub-DPS such as Si; slot 4 is free |
-| Rotation | the basic two-Cryo Yvonne rotation, with Yvonne, Tangtang and Xaihi: Xaihi: Battle skill (places her support crystal); Tangtang: Battle skill (the first infliction); Tangtang: Combo skill; Yvonne: Final Strike ×2 (two Final Strikes while Tangtang's combo skill cools down); Xaihi: Combo skill (after Tangtang's combo skill is ready; the second infliction); Tangtang: Combo skill; Yvonne: Battle skill → Final Strike; Yvonne: Combo skill (the damage) |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| Note |  |  |  | the basic two-Cryo Yvonne rotation, with Yvonne, Tangtang and Xaihi |
+| 1 | Xaihi | Battle skill | Number key | places her support crystal |
+| 2 | Tangtang | Battle skill | Number key | the first infliction |
+| 3 | Tangtang | Combo skill | E |  |
+| 4 | Yvonne | Final Strike ×2 | Hold left click ×2 | two Final Strikes while Tangtang's combo skill cools down |
+| 5 | Xaihi | Combo skill | E | after Tangtang's combo skill is ready; the second infliction |
+| 6 | Tangtang | Combo skill | E |  |
+| 7 | Yvonne | Battle skill → Final Strike | Number key → hold left click |  |
+| 8 | Yvonne | Combo skill | E | the damage |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Yvonne's Cryo team works a little differently from Last Rite's: for the same SP, Last Rite's team deals its final damage with a combo skill, so it can lay three Cryo Inflictions; Yvonne deals hers with her own battle skill, which takes 100 more SP, so there is one fewer Cryo Infliction. |
 | Tip | From the two-Cryo rotation you can skip one Cryo Infliction for a quick one-Cryo rotation, or have Tangtang cast one more battle skill at the end to consume the Whirlpools and apply Arts Susceptibility before Yvonne's battle skill collects the stacks, which makes it a three-Cryo rotation. |
 
@@ -85,7 +134,21 @@ sources:
 | --- | --- |
 | Members | [Tangtang](/operators/tangtang/) + [Arcane](/operators/arcane/) + [Si](/operators/si/) + [Liino](/operators/liino/) |
 | Note | Arcane plays in Array Arcana: INT, and the three damage dealers all wear damage gear |
-| Rotation | Tangtang: Battle skill (applies the first infliction); Tangtang: Combo skill; Si: Battle skill (goes second, applying the second infliction); Arcane: Combo skill; Arcane: Battle skill (turns them into Corrosion); Si: Combo skill (follows up right away). in some cases add two more inflictions for level-4 Corrosion; all three deal damage |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (让你爱上学习) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key | applies the first infliction |
+| 2 | Tangtang | Combo skill | E |  |
+| 3 | Si | Battle skill | Number key | goes second, applying the second infliction |
+| 4 | Arcane | Combo skill | E |  |
+| 5 | Arcane | Battle skill | Number key | turns them into Corrosion |
+| 6 | Si | Combo skill | E | follows up right away |
+| Note |  |  |  | in some cases add two more inflictions for level-4 Corrosion; all three deal damage |
+
+|  | 让你爱上学习 |
+| --- | --- |
 | Reason | Arcane in Array Arcana: INT returns a lot of SP from the extra damage when her battle skill triggers her combo, complementing Tangtang so the team stops worrying about charge; her enhanced battle skill usually turns the stacks into Corrosion, and that consumption of inflictions meets Si's follow-up, which gives the Tangtang, Arcane, Si damage pattern. |
 
 | Operator | Weapon (让你爱上学习) | Gear set | Note |
