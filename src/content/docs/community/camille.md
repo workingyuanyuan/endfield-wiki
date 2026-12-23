@@ -32,7 +32,7 @@ sources:
 | PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
 | Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
 
-- The number is the operator's position in the team. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
 - A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
 - The Final Strike is the last hit of the basic attack sequence and has no key of its own.
 - A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
@@ -166,7 +166,7 @@ sources:
 | 12 | Laevatain | Battle skill | Number key | enhanced battle skill, using Link's separate 30% damage bonus |
 | 13 | Camille | Ultimate | Hold number key | applies Heat and arms the enhanced combo |
 | 14 | Camille | Combo skill | E | once the normal combo is off cooldown |
-| 15 | Camille | Combo skill | E | the enhanced combo (Hunter Pursuit), cast with the battle skill button |
+| 15 | Camille | Combo skill | Number key | the enhanced combo (Hunter Pursuit), cast with the battle skill button |
 | 16 | Ardelia | Combo skill | E |  |
 | 17 | Antal | Combo skill | E | Link is now at 2 stacks |
 | 18 | Laevatain | Battle skill | Number key | the 4-stack enhanced battle skill for the final burst |
@@ -237,7 +237,7 @@ sources:
 | 12 | Rossi | Battle skill | Number key |  |
 | 13 | Mi Fu | Combo skill | E |  |
 | 14 | Camille | Combo skill | E |  |
-| 15 | Camille | Combo skill | E | the enhanced combo (Hunter Pursuit), Link to 2 stacks |
+| 15 | Camille | Combo skill | Number key | the enhanced combo (Hunter Pursuit), Link to 2 stacks |
 | 16 | Rossi | Ultimate | Hold number key | completes the loop |
 | Note |  |  |  | cast combo skills whenever they light up |
 
@@ -254,7 +254,7 @@ sources:
 | 7 | Rossi | Combo skill | E | the second combo stage, chained precisely |
 | 8 | Mi Fu | Combo skill | E |  |
 | 9 | Camille | Combo skill | E |  |
-| 10 | Camille | Combo skill | E | the enhanced combo (Hunter Pursuit), for 2 Link stacks |
+| 10 | Camille | Combo skill | Number key | the enhanced combo (Hunter Pursuit), for 2 Link stacks |
 | 11 | Rossi | Ultimate | Hold number key |  |
 | 12 | Mi Fu | Battle skill | Number key | the burst |
 | 13 | Pogranichnik | Combo skill | E |  |
@@ -282,7 +282,7 @@ sources:
 | 17 | Rossi | Battle skill | Number key |  |
 | 18 | Camille | Ultimate | Hold number key | all ultimates should now be full: everyone casts |
 | 19 | Pogranichnik | Ultimate | Hold number key |  |
-| 20 | Camille | Combo skill | E | the enhanced combo (Hunter Pursuit), cast with the battle skill button |
+| 20 | Camille | Combo skill | Number key | the enhanced combo (Hunter Pursuit), cast with the battle skill button |
 | 21 | Rossi | Ultimate | Hold number key | uses the Link for the burst |
 | Note |  |  |  | no free Vulnerability and no SP from ultimates; at 4 stacks either use Pogranichnik's Breach for charge (easier to line up ultimates with the Stagger burst; shown here) or keep the stacks for a Crush after Rossi's next combo skill |
 

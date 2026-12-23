@@ -102,7 +102,7 @@ export function checkOpening(doc, id, fail) {
  * link text without a closing parenthesis. A table row that links another page of the section
  * (the index's list of topics) passes, and so does a list item that is nothing but such a link: the
  * judgments are on that page. A table or list right under the heading of the default keys holds
- * game facts of `systems/controls`, not a judgment: the section that links that page passes.
+ * game facts of `systems/controls`, not a judgment: the page's first section passes when it links that page.
  */
 export function checkCommunity(doc, id, fail, sources) {
 	const content = doc.querySelector('main .sl-markdown-content');
@@ -119,6 +119,7 @@ export function checkCommunity(doc, id, fail, sources) {
 		return false;
 	};
 	let inKeys = false;
+	let first = true;
 	// The names of the sources linked so far in the current h2 section.
 	let linked = [];
 	const names = (el) => {
@@ -129,7 +130,8 @@ export function checkCommunity(doc, id, fail, sources) {
 	for (const el of content.querySelectorAll('h2, table, li, p')) {
 		if (el.matches('h2')) {
 			linked = [];
-			inKeys = keys(el);
+			inKeys = first && keys(el);
+			first = false;
 			continue;
 		}
 		if (inKeys) continue;

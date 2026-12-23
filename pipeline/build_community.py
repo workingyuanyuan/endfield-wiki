@@ -189,25 +189,25 @@ KEY_SOURCES = [  # how their addresses begin; address and title are read from th
 KEYS = {
     'en': dict(title='Default keys', device='Device', dodge='Dodge', switch='Switch to operator 1–4', click='left click', held='hold left click', tap='number key',
                long='hold number key', hold='hold {b}', evade='right click or Left Shift', dpad='{b} + D-pad left, up, right, down', action='Action', keys='Keys (PC)', how='When and how ({who})',
-               notes=['The number is the operator\'s position in the team. All four operators\' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.',
+               notes=['The number is the operator\'s position in your own team, whatever order a guide names the members in. All four operators\' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.',
                       'A battle skill needs enough SP. E works while an operator\'s portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.',
                       'The Final Strike is the last hit of the basic attack sequence and has no key of its own.',
                       'A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).']),
     'zh-tw': dict(title='預設按鍵', device='裝置', dodge='閃避', switch='切換到 1 至 4 號幹員', click='滑鼠左鍵', held='按住滑鼠左鍵', tap='數字鍵',
                   long='長按數字鍵', hold='長按 {b}', evade='滑鼠右鍵或左 Shift', dpad='{b} + 方向鍵左、上、右、下', action='動作', keys='按鍵（PC）', how='時機與做法（{who}）',
-                  notes=['數字是該幹員在編隊中的位置。四名幹員的技能都不必切換就能施放；要用非主控幹員的普攻或重擊時，先用 F1 至 F4 切換。',
+                  notes=['數字是該幹員在你自己編隊中的位置，與攻略列出成員的先後無關。四名幹員的技能都不必切換就能施放；要用非主控幹員的普攻或重擊時，先用 F1 至 F4 切換。',
                          '戰技需要足夠的技力。畫面中央有幹員頭像亮起時才能按 E。終結技需要終結技能量已滿。',
                          '重擊是普通攻擊連段的最後一段，沒有專屬按鍵。',
                          '敵人身邊出現紅圈時，用任何會造成傷害的技能打斷；攻擊即將命中的瞬間閃避（[操作方法](/zh-tw/systems/controls/)）。']),
     'ja': dict(title='初期設定のキー', device='機器', dodge='回避', switch='オペレーター1〜4へ切り替え', click='左クリック', held='左クリック長押し', tap='数字キー',
                long='数字キー長押し', hold='{b}長押し', evade='右クリックまたは左Shift', dpad='{b} + 方向キー左、上、右、下', action='操作', keys='キー（PC）', how='タイミングとやり方（{who}）',
-               notes=['数字は編成内のオペレーターの位置である。4人のスキルはどれも切り替えずに発動できる。操作していないオペレーターの通常攻撃や重攻撃を使うときは、先にF1〜F4で切り替える。',
+               notes=['数字は自分の編成内でのオペレーターの位置で、攻略がメンバーを挙げる順番とは関係がない。4人のスキルはどれも切り替えずに発動できる。操作していないオペレーターの通常攻撃や重攻撃を使うときは、先にF1〜F4で切り替える。',
                       '戦技には足りるだけのSPが必要。Eは画面中央でオペレーターの顔アイコンが光っている間に使える。必殺技には満タンの必殺チャージが必要。',
                       '重攻撃は通常攻撃の最終段で、専用のキーはない。',
                       '敵の周りに赤い円が出たら、ダメージを与えるスキルならどれでも中断できる。攻撃が当たる瞬間に回避する（[操作方法](/ja/systems/controls/)）。']),
     'ko': dict(title='기본 조작키', device='기기', dodge='회피', switch='1~4번 오퍼레이터로 전환', click='마우스 왼쪽 버튼', held='마우스 왼쪽 버튼 길게', tap='숫자 키',
                long='숫자 키 길게', hold='{b} 길게', evade='마우스 오른쪽 버튼 또는 왼쪽 Shift', dpad='{b} + 방향키 왼쪽, 위, 오른쪽, 아래', action='동작', keys='키(PC)', how='시점과 방법({who})',
-               notes=['숫자는 팀 편성에서 오퍼레이터의 자리이다. 네 명의 스킬은 모두 전환하지 않고 쓸 수 있다. 조작하지 않는 오퍼레이터의 일반 공격이나 강력한 일격이 필요하면 먼저 F1~F4로 전환한다.',
+               notes=['숫자는 자신의 팀 편성에서 오퍼레이터의 자리이며, 공략이 멤버를 적은 순서와는 관계없다. 네 명의 스킬은 모두 전환하지 않고 쓸 수 있다. 조작하지 않는 오퍼레이터의 일반 공격이나 강력한 일격이 필요하면 먼저 F1~F4로 전환한다.',
                       '배틀 스킬에는 충분한 스킬 게이지가 필요하다. E는 화면 가운데에 오퍼레이터의 초상화가 켜진 동안 쓸 수 있다. 궁극기에는 가득 찬 궁극기 에너지가 필요하다.',
                       '강력한 일격은 일반 공격 연속기의 마지막 타격이며 전용 키가 없다.',
                       '적 주위에 빨간 원이 나타나면 피해를 주는 어떤 스킬로든 끊을 수 있다. 공격이 맞는 순간에 회피한다([조작법](/ko/systems/controls/)).']),
@@ -437,6 +437,8 @@ def validate(claims, sources, names, fill, acts):
                     names.op(st['who'])
                 if not st.get('do') and 'note' not in st:
                     die(f'a step needs do or note: {st}')
+                if any(w.strip().partition('*')[0] not in ACT_WORDS for w in st.get('press', '战技').split('>')):
+                    die(f'unknown action in press: {st}')
                 if 'note' in st and set(st['note']) != TEXT_LANGS:
                     die(f'a step note needs {sorted(TEXT_LANGS)}: {st}')
         if kind in ('reason', 'tip'):
@@ -623,7 +625,7 @@ def main():
                 lead, name = (name, t['rotation']) if len(name) > HEAD_MAX[lang] or (c.get('variant') and PRAISE.search(c['variant']['zh-tw'])) else ('', name)
                 rows = [[t['note'], '', '', '', lead]] if lead else []
                 rows += [[i, names.ops[names.op(st['who'])][lang] if st.get('who') else '', acts(st['do'], lang) if st.get('do') else '',
-                          press(st['do'], lang) if st.get('do') else '', fill(st['note'][lang], lang) if 'note' in st else '']
+                          press(st.get('press') or st['do'], lang) if st.get('press') or st.get('do') else '', fill(st['note'][lang], lang) if 'note' in st else '']
                          for i, st in enumerate(c['steps'], 1)]
                 if c.get('note'):
                     rows.append([t['note'], '', '', '', fill(c['note'][lang], lang)])

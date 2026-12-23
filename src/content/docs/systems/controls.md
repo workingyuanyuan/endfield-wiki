@@ -66,7 +66,7 @@ sources:
 
 - 1 to 4 are the operators' positions in the team.
 - For switching to operators 1 to 4 on a controller, Game8 and Destructoid give D-pad up, left, down, right instead.
-- Altema gives ○ as the default jump button on a PlayStation controller, with ✕ after a change in the settings.[^al]
+- For jump and dodge on a controller, Altema and trivia-fortress give the opposite default: ○ or B jumps, ✕ or A dodges. A setting swaps the two.[^al][^tf]
 
 ## When each skill can be used
 
@@ -75,14 +75,14 @@ sources:
 | Battle skill | Enough SP; no cooldown. The first cast costs 100 SP for almost every operator ([Combat mechanics](/systems/combat/)) | Four buttons at the lower right, one per operator. The SP bar above the HP bar has three segments, and each full one pays for one cast; without SP the icons turn translucent[^tf] | Tap the number |
 | Combo skill | The operator's own trigger is met and the cooldown is over; no SP | The operator's portrait lights up in the middle of the screen | E |
 | Ultimate | Ultimate Energy is full and the cooldown is over; no SP | The ring on the skill button closes and fills in[^tf] | Hold the number |
-| Finisher | The enemy is Staggered | The enemy's white Stagger bar is full and it stops moving | Left click |
+| Finisher | The enemy is Staggered | The enemy's white Stagger bar fills up, turns yellow and drains while the enemy cannot move[^gs] | Left click |
 
 SP refills over time. The controlled operator's Final Strike, a Finisher and a Perfect Dodge restore more.
 
 ## When to switch operators
 
 - All four operators' battle skills, combo skills and ultimates are cast without switching. The three who are not controlled attack on their own.
-- Only the controlled operator's Final Strike restores SP and deals Stagger, so keep the operator whose Final Strike is needed under control.
+- A Final Strike restores SP and deals Stagger only when the controlled operator lands it, so keep the operator whose Final Strike is needed under control.
 - The ultimates of [Laevatain](/operators/laevatain/) and [Yvonne](/operators/yvonne/) make them the controlled operator.
 - Some stages forbid switching the controlled operator once the battle begins.
 
@@ -124,7 +124,7 @@ Every dodge costs Stamina, which refills over time. A dodge does not break the b
 | Tap the same number again | [Liino](/operators/liino/) | Ends her stance early, for no SP |
 | Tap the number after the combo skill | [Argent Flow](/operators/argent-flow/) | Bolt Rush in place of the usual battle skill |
 | Tap the number after the ultimate | [Camille](/operators/camille/) | Hunter Pursuit, for no SP |
-| Tap the number, then left click | [Typhoeus](/operators/typhoeus/) | Up to five attacks in mid-air |
+| Tap the number, then left click | [Typhoeus](/operators/typhoeus/) | Up to five attacks in mid-air, while she is the controlled operator |
 | Hold the number again | [Arcane](/operators/arcane/) | Second form of the ultimate, after two Cluster Strikes |
 | Press E again | [Rossi](/operators/rossi/) | Second part of the combo skill; with precise timing it adds one stack of Vulnerability |
 
@@ -142,7 +142,7 @@ With a controller, basic attacks go on by themselves while the skill wheel (L1 o
 | Choose an Easy Tool | Hold R | Hold R2 | Hold RT |
 | Ride a zipline | F | △ | Y |
 
-On PC, Ctrl switches between walking and running, and right click leaves a zipline.[^dm]
+On PC, Ctrl switches between walking and running. Right click leaves a zipline.[^dm]
 
 Easy Tools include Scan, Camera, Fill, Spray and Industrial Explosives. Some boss fights put a special action, such as a high jump, on the same key.
 
@@ -200,5 +200,6 @@ AIC Mode cannot be entered during combat. In Top View Mode, W, A, S and D move t
 [^vo]: [Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)](https://volx.jp/arknights-endfield-keyboard-controller-setting/)
 [^al]: [Altema, controller settings (in Japanese)](https://altema.jp/akendfield/controller)
 [^tf]: [trivia-fortress, basic controls in combat (in Japanese, updated 2026-04-20)](https://trivia-fortress.com/others/arknights-ef/combat-basics/)
+[^gs]: [GamerSky, beginner guide, controls and combat (in Simplified Chinese, 2026-01-22)](https://www.gamersky.com/handbook/202601/2079685_3.shtml)
 [^dm]: [3DM, beginner guide (in Simplified Chinese, 2026-01-22)](https://www.3dmgame.com/gl/3976774.html)
 [^sh]: [shibu-lab, controller settings (in Japanese, 2026-12-02)](https://shibu-lab.com/5546/)

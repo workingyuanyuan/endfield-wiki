@@ -18,17 +18,17 @@ aliases:
   - "操作一覧"
   - "조작키"
   - "단축키"
-appliesTo: "《明日方舟：终末地》国际版；按键设定与教学取自游戏数据 1.7，默认按键取自 2026-01-22 至 2026-10-08 的攻略"
+appliesTo: "《明日方舟：终末地》国际版；按键设置与教学取自游戏数据 1.7，默认按键取自 2026-01-22 至 2026-10-08 的攻略"
 caveat: "以上为默认按键，PC 的按键大多可以更改。在工业模式中，E 是放置传送带、Q 是放置管道，不是连携技与切换干员。"
 lastVerified: 2026-12-23
 sources:
-  - title: "rmxlinux/EndfieldData，按键设定与游戏内教学（1.7，2026-12-16）"
+  - title: "rmxlinux/EndfieldData，按键设置与游戏内教学（1.7，2026-12-16）"
     url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Game8，按键列表（英文）"
     url: https://game8.co/games/Arknights-Endfield/archives/538343
   - title: "Destructoid，PC 与控制器按键（英文，2026-01-22）"
     url: https://www.destructoid.com/all-arknights-endfield-pc-and-controller-keybinds/
-  - title: "Raison Detre，键盘与控制器设定（日文，2026-10-08 更新）"
+  - title: "Raison Detre，键盘与控制器设置（日文，2026-10-08 更新）"
     url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
   - title: "游民星空，新手指南，操作与战斗（简体中文，2026-01-22）"
     url: https://www.gamersky.com/handbook/202601/2079685_3.shtml
@@ -38,11 +38,11 @@ sources:
     url: https://endfield.wiki.gg/wiki/User_Interface
   - title: "trivia-fortress，战斗操作基础（日文，2026-04-20 更新）"
     url: https://trivia-fortress.com/others/arknights-ef/combat-basics/
-  - title: "Altema，控制器设定（日文）"
+  - title: "Altema，控制器设置（日文）"
     url: https://altema.jp/akendfield/controller
-  - title: "shibu-lab，控制器设定（日文，2026-12-02）"
+  - title: "shibu-lab，控制器设置（日文，2026-12-02）"
     url: https://shibu-lab.com/5546/
-  - title: "GameWith，控制器设定（英文，2026-02-13）"
+  - title: "GameWith，控制器设置（英文，2026-02-13）"
     url: https://gamewith.net/akendfield/72601
   - title: "「春晓时」版本更新说明"
     url: https://endfield.gryphline.com/en-us/news/0751
@@ -66,7 +66,7 @@ sources:
 
 - 1 至 4 是干员在编队中的位置。
 - 用控制器切换到 1 至 4 号干员，Game8 与 Destructoid 写的是方向键上、左、下、右。
-- Altema 写 PlayStation 控制器的默认跳跃键是 ○，在设置中更改后才是 ✕。[^al]
+- 控制器的跳跃与闪避，Altema 与 trivia-fortress 写的默认相反：○ 或 B 是跳跃，✕ 或 A 是闪避。两者可以在设置中对调。[^al][^tf]
 
 ## 技能什么时候能按
 
@@ -75,14 +75,14 @@ sources:
 | 战技 | 技力足够，没有冷却时间。几乎所有干员的第一次施放都消耗 100 技力（[战斗机制](/zh-cn/systems/combat/)） | 右下角四个按钮，一名干员一个。生命值上方的技力条分三段，每满一段可以施放一次；没有技力时图标变半透明[^tf] | 短按数字键 |
 | 连携技 | 达成该干员自己的触发条件，且冷却结束；不消耗技力 | 该干员的头像在画面中央亮起 | E |
 | 终结技 | 终结技能量已满，且冷却结束；不消耗技力 | 技能按钮的圆环合拢并填满颜色[^tf] | 长按数字键 |
-| 处决 | 敌人处于失衡状态 | 敌人的白色失衡条已满，停止行动 | 鼠标左键 |
+| 处决 | 敌人处于失衡状态 | 敌人的白色失衡条集满后变黄并逐渐减少，这段期间敌人无法行动[^gs] | 鼠标左键 |
 
 技力随时间回复；主控干员的重击、处决与极限闪避会额外回复。
 
 ## 什么时候切换干员
 
 - 四名干员的战技、连携技与终结技都不必切换就能施放。其余三名非主控干员会自动普通攻击。
-- 只有主控干员的重击会回复技力并造成失衡，所以要用谁的重击，就主控谁。
+- 重击只有由主控干员打出时，才会回复技力并造成失衡，所以要用谁的重击，就主控谁。
 - [莱万汀](/zh-cn/operators/laevatain/)与[伊冯](/zh-cn/operators/yvonne/)施放终结技时，会自动成为主控干员。
 - 部分关卡在战斗开始后禁止切换主控干员。
 
@@ -124,7 +124,7 @@ sources:
 | 再短按同一个数字键 | [梨诺](/zh-cn/operators/liino/) | 提前结束姿态，不消耗技力 |
 | 放完连携技后短按数字键 | [明河](/zh-cn/operators/argent-flow/) | 奔霆，取代原本的战技 |
 | 放完终结技后短按数字键 | [卡缪](/zh-cn/operators/camille/) | 追猎，不消耗技力 |
-| 短按数字键，再按鼠标左键 | [提弗洛斯](/zh-cn/operators/typhoeus/) | 在空中最多攻击五次 |
+| 短按数字键，再按鼠标左键 | [提弗洛斯](/zh-cn/operators/typhoeus/) | 她是主控干员时，在空中最多攻击五次 |
 | 再长按数字键 | [诀](/zh-cn/operators/arcane/) | 终结技的第二形态，需先发动两次集束打击 |
 | 再按 E | [洛茜](/zh-cn/operators/rossi/) | 连携技的第二段；时机精准时多施加 1 层破防 |
 
@@ -142,7 +142,7 @@ sources:
 | 选择便捷工具 | 长按 R | 长按 R2 | 长按 RT |
 | 搭乘滑索 | F | △ | Y |
 
-在 PC 上，Ctrl 切换走与跑，鼠标右键离开滑索。[^dm]
+在 PC 上，Ctrl 切换走与跑。鼠标右键离开滑索。[^dm]
 
 便捷工具包括扫描、拍照、盛装、喷洒与工业爆炸物。部分首领战会把特殊动作（例如跃起）放在同一个键上。
 
@@ -180,7 +180,7 @@ sources:
 
 - PC：按 Esc，选「设置」，再选「按键」。每个动作都有按键1 与按键2。
 - 不能更改：移动、终结技的长按、展开便捷工具轮盘的长按、切换锁定目标的鼠标滚轮。
-- 只能设定按键2：普通攻击、锁定、行走、协议同步器、切换工业模式与探索模式。
+- 只能设置按键2：普通攻击、锁定、行走、协议同步器、切换工业模式与探索模式。
 - 指定已被占用的按键时，确认后会改给新的动作，原本的动作就失去该按键。
 - 控制器（1.2 版起）：在「设置」中开启「控制器」标签页，选探索模式或工业模式，指定按钮后按 △ 或 Y 保存。[^sh]
 - 控制器设置「启用终结技施放操作方式2」默认关闭；开启后，终结技改为 L1 + R1 + □、△、○ 或 ✕，不用长按。[^al]
@@ -197,8 +197,9 @@ sources:
 | 大招 | 终结技 | 长按该干员的数字键 |
 | 主控 | 由玩家操控的干员 | F1 至 F4，或 Q |
 
-[^vo]: [Raison Detre，键盘与控制器设定（日文，2026-10-08 更新）](https://volx.jp/arknights-endfield-keyboard-controller-setting/)
-[^al]: [Altema，控制器设定（日文）](https://altema.jp/akendfield/controller)
+[^vo]: [Raison Detre，键盘与控制器设置（日文，2026-10-08 更新）](https://volx.jp/arknights-endfield-keyboard-controller-setting/)
+[^al]: [Altema，控制器设置（日文）](https://altema.jp/akendfield/controller)
 [^tf]: [trivia-fortress，战斗操作基础（日文，2026-04-20 更新）](https://trivia-fortress.com/others/arknights-ef/combat-basics/)
+[^gs]: [游民星空，新手指南，操作与战斗（简体中文，2026-01-22）](https://www.gamersky.com/handbook/202601/2079685_3.shtml)
 [^dm]: [3DM，新手攻略（简体中文，2026-01-22）](https://www.3dmgame.com/gl/3976774.html)
-[^sh]: [shibu-lab，控制器设定（日文，2026-12-02）](https://shibu-lab.com/5546/)
+[^sh]: [shibu-lab，控制器设置（日文，2026-12-02）](https://shibu-lab.com/5546/)

@@ -16,11 +16,11 @@ sources:
     url: https://www.bilibili.com/video/BV1twuj6EEYf/
   - title: "梨诺：挂机流辅助，电诀抢着要！干员实战攻略，武器装备潜能配队全面测评（YouTube，让你爱上学习，2026-08-10）"
     url: https://www.youtube.com/watch?v=JdncyOd0cbc
-  - title: "rmxlinux/EndfieldData，按键设定与游戏内教学（1.7，2026-12-16）"
+  - title: "rmxlinux/EndfieldData，按键设置与游戏内教学（1.7，2026-12-16）"
     url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Game8，按键列表（英文）"
     url: https://game8.co/games/Arknights-Endfield/archives/538343
-  - title: "Raison Detre，键盘与控制器设定（日文，2026-10-08 更新）"
+  - title: "Raison Detre，键盘与控制器设置（日文，2026-10-08 更新）"
     url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
 
@@ -32,7 +32,7 @@ sources:
 | PlayStation | 长按 □ | L1 + □、△、○、✕ | R1 | L1 + 长按 □、△、○、✕ | ○ | L1 + 方向键左、上、右、下 |
 | Xbox | 长按 X | LB + X、Y、B、A | RB | LB + 长按 X、Y、B、A | B | LB + 方向键左、上、右、下 |
 
-- 数字是该干员在编队中的位置。四名干员的技能都不必切换就能施放；要用非主控干员的普攻或重击时，先用 F1 至 F4 切换。
+- 数字是该干员在你自己编队中的位置，与攻略列出成员的先后无关。四名干员的技能都不必切换就能施放；要用非主控干员的普攻或重击时，先用 F1 至 F4 切换。
 - 战技需要足够的技力。画面中央有干员头像亮起时才能按 E。终结技需要终结技能量已满。
 - 重击是普通攻击连段的最后一段，没有专属按键。
 - 敌人身边出现红圈时，用任何会造成伤害的技能打断；攻击即将命中的瞬间闪避（[操作方法](/zh-cn/systems/controls/)）。
@@ -221,7 +221,7 @@ sources:
 | 5 | 狼卫 | 终结技 | 长按数字键 |  |
 | 6 | 狼卫 | 连携技 | E |  |
 | 7 | 诀 | 连携技 | E |  |
-| 8 | 卡缪 | 连携技 | E | 强化连携技 |
+| 8 | 卡缪 | 连携技 | 数字键 | 强化连携技 |
 | 9 | 诀 | 战技 | 数字键 | 触发卡缪的连携技 |
 | 10 | 卡缪 | 连携技 | E |  |
 | 11 | 诀 | 终结技 | 长按数字键 | 二段终结技吃两层连击收尾 |
