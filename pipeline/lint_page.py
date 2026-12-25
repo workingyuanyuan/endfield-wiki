@@ -20,9 +20,8 @@ from notice_text import text_of  # noqa: E402
 
 REQUIRED = ['title', 'description', 'appliesTo', 'caveat', 'lastVerified', 'sources', 'aliases']
 DOCS = pathlib.Path(ROOT, 'src', 'content', 'docs')
-# Pages planned (records/pages.txt) and pages written, community/ included.
-PAGES = set(open(os.path.join(ROOT, 'records', 'pages.txt'), encoding='utf8').read().split())
-PAGES |= {str(f.relative_to(DOCS).with_suffix('')) for f in DOCS.rglob('*.md') if f.relative_to(DOCS).parts[0] not in ('zh-tw', 'zh-cn', 'ja', 'ko')}
+# Every page written, community/ included.
+PAGES = {str(f.relative_to(DOCS).with_suffix('')) for f in DOCS.rglob('*.md') if f.relative_to(DOCS).parts[0] not in ('zh-tw', 'zh-cn', 'ja', 'ko')}
 PENDING = {k: set(v) for k, v in json.load(open(os.path.join(ROOT, 'records', 'pending.json'), encoding='utf8')).items()}
 MAX_DESC = {'en': 110, 'zh-tw': 70, 'ja': 70, 'ko': 90}
 

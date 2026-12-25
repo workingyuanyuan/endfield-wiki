@@ -47,7 +47,7 @@ def entries():
                 walk(v, path)
     for f in sorted(glob.glob(os.path.join(bp.ROOT, 'records', '*.json'))):
         name = os.path.basename(f)
-        if name in ('names-jako.json', 'names-voc.json', 'pending.json', 'changes.json', 'pages.txt'):
+        if name in ('names-jako.json', 'names-voc.json', 'pending.json', 'changes.json'):
             continue
         walk(bp.load(name), name)
     for op in bp.OPS.values():

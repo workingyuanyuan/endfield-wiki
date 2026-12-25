@@ -53,7 +53,7 @@ After a change to a record: `names_jako.py` (when names changed), `build_pages.p
 | Path | Role |
 | --- | --- |
 | `pipeline/` | Scripts that read the cached sources, build the records and write the generated pages |
-| `records/` | The site's own data, committed; also `names-voc.json` (name pairs for the Simplified pages) and `pages.txt` (every page, for the link check of `lint_page.py`) |
+| `records/` | The site's own data, committed; also `names-voc.json` (name pairs for the Simplified pages) |
 | `cache/` | Copies of sources, not committed: `official/` (notices, operator list), `third/wf/` (warfarin.wiki), `third/wg/` (Endfield Talos Wiki), `third/ed/<commit>/` (game tables) |
 
 ## What the page scripts write
