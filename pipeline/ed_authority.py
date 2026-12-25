@@ -13,7 +13,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import ROOT, SOURCE, TEXT, names, table, term  # noqa: E402
+from ed_extract import ROOT, SOURCE, names, table, term, text  # noqa: E402
 
 EXP = 'item_adventureexp'
 TERMS = ['Authority Level', 'Exploration Level', 'Operational EXP', 'Operational Manual', 'Oroberyl', 'Sanity',
@@ -22,9 +22,8 @@ TERMS = ['Authority Level', 'Exploration Level', 'Operational EXP', 'Operational
 BY_AUTHORITY = 1
 
 
-def ui(key, lang='en'):
-    t = table('TextTable')[key]
-    return TEXT[lang].get(str(t['id']), '')
+def ui(key):
+    return text(table('TextTable')[key], 'en')
 
 
 def main():
