@@ -420,9 +420,7 @@ def dijiang(lang):
                '進駐的幹員會隨時間消耗心情；心情耗盡時會前往中央環廳休息，在心情恢復滿之前不提供進駐效果。後勤技能隨精英化解鎖，未精英化的幹員沒有後勤技能。',
                f"{asg_j}されたオペレーターは時間とともに{mood_j}を消耗する。{mood_j}が0になると{J('Central Ring')}で休み、{mood_j}が満タンに戻るまで効果を出さない。{bs_j}は昇進で解放されるため、{J('Promotion I')}未満のオペレーターには{bs_j}がない。",
                f"{asg_k}된 오퍼레이터는 시간이 지나면 {josa(mood_k, OBJ)} 소모한다. {josa(mood_k, SUBJ)} 0이 되면 {K('Central Ring')}에서 쉬며, {josa(mood_k, SUBJ)} 가득 찰 때까지 효과를 주지 않는다. {josa(bs_k, TOPIC)} 정예화로 잠금 해제되므로, {K('Promotion I')} 미만인 오퍼레이터에게는 {josa(bs_k, SUBJ)} 없다.")
-    sources = [(L('In-game tutorials on Dijiang, WikiTutorialPageTable (game data 1.7)', '遊戲內教學「帝江號」，WikiTutorialPageTable（遊戲資料 1.7）',
-                  f"ゲーム内チュートリアル「{dj}」、WikiTutorialPageTable（ゲームデータ 1.7）", f"게임 내 튜토리얼 「{dk}」, WikiTutorialPageTable(게임 데이터 1.7)"),
-                bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'),
+    sources = [table_source(lang, ('In-game tutorials on Dijiang', '遊戲內教學「帝江號」', f"ゲーム内チュートリアル「{dj}」", f"게임 내 튜토리얼 「{dk}」"), 'WikiTutorialPageTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
                (L('Endfield Talos Wiki, OMV Dijiang', 'Endfield Talos Wiki 的 OMV Dijiang 頁', 'Endfield Talos Wiki、OMV Dijiang', 'Endfield Talos Wiki, OMV Dijiang'), DIJIANG_WIKI)]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; tutorials, cabin levels, plans and base skills from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；教學、艙室等級、方案與後勤技能出自遊戲資料 1.7',
@@ -755,11 +753,8 @@ def sanity(lang):
                f'協議空間的等級 3、4、5 要到探索等級 {u3}、{u4}、{u5} 才開放。重度能量淤積點需要探索等級 {first_severe}；深潛模式是危境預演與危境再現唯一消耗理智的方式，需要探索等級 {dl}。',
                f'{ps}のレベル3・4・5は{el}{u3}・{u4}・{u5}で開放される。{sea}には{el}{first_severe}が必要で、{cd}と{rc}で{san}を使う唯一の方法である{dd}には{el}{dl}が必要である。',
                f'{ps}의 레벨 3·4·5는 {el} {u3}·{u4}·{u5}에서 열린다. {sea}에는 {josa(f"{el} {first_severe}", SUBJ)} 필요하고, {josa(cd, AND)} {rc}에서 {josa(san, OBJ)} 쓰는 유일한 방법인 {dd}에는 {josa(f"{el} {dl}", SUBJ)} 필요하다.')
-    tut = bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'
-    sources = [(L('In-game tutorials Sanity, Protocol Space and Energy Alluvium, WikiTutorialPageTable (game data 1.7)',
-                  '遊戲內教學「理智」「協議空間」「能量淤積點」，WikiTutorialPageTable（遊戲資料 1.7）',
-                  f'ゲーム内チュートリアル「{san}」「{ps}」「{sea}」、WikiTutorialPageTable（ゲームデータ 1.7）',
-                  f'게임 내 튜토리얼 「{san}」 「{ps}」 「{sea}」, WikiTutorialPageTable(게임 데이터 1.7)'), tut),
+    sources = [table_source(lang, ('In-game tutorials Sanity, Protocol Space and Energy Alluvium', '遊戲內教學「理智」「協議空間」「能量淤積點」',
+                                    f'ゲーム内チュートリアル「{san}」「{ps}」「{sea}」', f'게임 내 튜토리얼 「{san}」 「{ps}」 「{sea}」'), 'WikiTutorialPageTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
                (L('[Homecoming] Version Update Notes', '「向淵行」版本更新說明', '「向淵行」バージョンアップデートの説明', '「심연으로」 버전 업데이트 설명'),
                 'https://endfield.gryphline.com/en-us/news/5200'),
@@ -1161,11 +1156,8 @@ def authority(lang):
                f'{el}不會只隨主線任務提升：{g_from} 到 {g_to} 級要先分別達到{al} {gl}，再完成一項試煉任務。',
                f'{el}はメイン任務だけでは上がらない。レベル{g_from}〜{g_to}には、それぞれ先に{al}{gl}が必要で、そのうえで試練の任務を1つクリアする。',
                f'{josa(el, TOPIC)} 메인 임무만으로는 오르지 않는다. 레벨 {g_from}~{g_to}에는 각각 먼저 {al} {josa(gl, SUBJ)} 필요하고, 그다음 시련 임무 1개를 완료해야 한다.')
-    ui_src = bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/TextTable.json'
-    sources = [(L('In-game text of the Authority Level, Operational Manual and Exploration Level screens, TextTable (game data 1.7)',
-                  f'遊戲內{al}、{om}與{el}畫面的文字，TextTable（遊戲資料 1.7）',
-                  f'ゲーム内の{al}・{om}・{el}画面のテキスト、TextTable（ゲームデータ 1.7）',
-                  f'게임 내 {al}·{om}·{el} 화면 텍스트, TextTable(게임 데이터 1.7)'), ui_src),
+    sources = [table_source(lang, ('In-game text of the Authority Level, Operational Manual and Exploration Level screens', f'遊戲內{al}、{om}與{el}畫面的文字',
+                                    f'ゲーム内の{al}・{om}・{el}画面のテキスト', f'게임 내 {al}·{om}·{el} 화면 텍스트'), 'TextTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
                (L('Endfield Talos Wiki, Authority Level', 'Endfield Talos Wiki 的 Authority Level 頁', 'Endfield Talos Wiki、Authority Level', 'Endfield Talos Wiki, Authority Level'),
                 'https://endfield.wiki.gg/wiki/Authority_Level'),
@@ -1300,12 +1292,8 @@ def trust(lang):
                f'幹員只接受至少符合其一項{hob}的{gift}；{pref}類型也相同時給 {p} 點{tv}，否則只給 {o} 點。',
                f'オペレーターは{hob}の少なくとも1つに合う{gift}しか受け取らない。{pref}の種類も同じなら{tv}が{p}、そうでなければ{o}しか上がらない。',
                f'오퍼레이터는 {hob} 중 하나 이상에 맞는 {josa(gift, OBJ)} 받는다. {pref} 유형도 같으면 {josa(tv, SUBJ)} {p}, 아니면 {o}만 오른다.')
-    tut_src = bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'
-    ui_src = bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/TextTable.json'
-    sources = [(L('In-game tutorial on operator trust and gifts, WikiTutorialPageTable (game data 1.7)', '遊戲內幹員信賴值與送禮的教學，WikiTutorialPageTable（遊戲資料 1.7）',
-                  f'ゲーム内の{tv}と{gift}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {tv}·{gift} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), tut_src),
-               (L('In-game text of the trust and gift screens, TextTable (game data 1.7)', f'遊戲內{tv}與送禮畫面的文字，TextTable（遊戲資料 1.7）',
-                  f'ゲーム内の{tv}・{gift}画面のテキスト、TextTable（ゲームデータ 1.7）', f'게임 내 {tv}·{gift} 화면 텍스트, TextTable(게임 데이터 1.7)'), ui_src),
+    sources = [table_source(lang, ('In-game tutorial on operator trust and gifts', '遊戲內幹員信賴值與送禮的教學', f'ゲーム内の{tv}と{gift}のチュートリアル', f'게임 내 {tv}·{gift} 튜토리얼'), 'WikiTutorialPageTable'),
+               table_source(lang, ('In-game text of the trust and gift screens', f'遊戲內{tv}與送禮畫面的文字', f'ゲーム内の{tv}・{gift}画面のテキスト', f'게임 내 {tv}·{gift} 화면 텍스트'), 'TextTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
                (L('Endfield Talos Wiki, Trust', 'Endfield Talos Wiki 的 Trust 頁', 'Endfield Talos Wiki、Trust', 'Endfield Talos Wiki, Trust'), 'https://endfield.wiki.gg/wiki/Trust'),
                (L('Endfield Talos Wiki, Operator Gifts', 'Endfield Talos Wiki 的 Operator Gifts 頁', 'Endfield Talos Wiki、Operator Gifts', 'Endfield Talos Wiki, Operator Gifts'),
@@ -1431,15 +1419,11 @@ def etchspace(lang):
                f'{om}每階獎勵只能領一次；每週更新的是{fc}。',
                f'{om}の各段階の報酬は1回だけ受け取れる。毎週更新されるのは{fc}である。',
                f'{om} 단계별 보상은 한 번만 받을 수 있다. 매주 갱신되는 것은 {fc}이다.')
-    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
     wgg = 'https://endfield.wiki.gg/wiki/Etchspace_Salvage'
     wggc = 'https://endfield.wiki.gg/wiki/Etchspace_Salvage/Commissions'
-    sources = [(L(f'In-game tutorials on {es}, WikiTutorialPageTable (game data 1.7)', f'遊戲內{es}的教學，WikiTutorialPageTable（遊戲資料 1.7）',
-                  f'ゲーム内の{es}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {es} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), blob + '/WikiTutorialPageTable.json'),
-               (L(f'In-game rule notes of {es}, InstructionBook (game data 1.7)', f'遊戲內{es}的規則說明，InstructionBook（遊戲資料 1.7）',
-                  f'ゲーム内の{es}のルール説明、InstructionBook（ゲームデータ 1.7）', f'게임 내 {es} 규칙 설명, InstructionBook(게임 데이터 1.7)'), blob + '/InstructionBook.json'),
-               (L(f'In-game text of the {es} screens, TextTable (game data 1.7)', f'遊戲內{es}畫面的文字，TextTable（遊戲資料 1.7）',
-                  f'ゲーム内の{es}画面のテキスト、TextTable（ゲームデータ 1.7）', f'게임 내 {es} 화면 텍스트, TextTable(게임 데이터 1.7)'), blob + '/TextTable.json'),
+    sources = [table_source(lang, (f'In-game tutorials on {es}', f'遊戲內{es}的教學', f'ゲーム内の{es}のチュートリアル', f'게임 내 {es} 튜토리얼'), 'WikiTutorialPageTable'),
+               table_source(lang, (f'In-game rule notes of {es}', f'遊戲內{es}的規則說明', f'ゲーム内の{es}のルール説明', f'게임 내 {es} 규칙 설명'), 'InstructionBook'),
+               table_source(lang, (f'In-game text of the {es} screens', f'遊戲內{es}畫面的文字', f'ゲーム内の{es}画面のテキスト', f'게임 내 {es} 화면 텍스트'), 'TextTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
                (L('Endfield Talos Wiki, Etchspace Salvage', 'Endfield Talos Wiki 的 Etchspace Salvage 頁', 'Endfield Talos Wiki、Etchspace Salvage', 'Endfield Talos Wiki, Etchspace Salvage'), wgg),
                (L('Endfield Talos Wiki, Etchspace Salvage/Commissions', 'Endfield Talos Wiki 的 Etchspace Salvage/Commissions 頁', 'Endfield Talos Wiki、Etchspace Salvage/Commissions',
@@ -1636,19 +1620,14 @@ def innkeeping(lang):
                f'{ir} 3 與 4 除了{exp}，還分別要{stars}累計 {s3} 與 {s4}；評星來自{th}。',
                f'{ir}3と4には{exp}のほか、{stars}がそれぞれ{s3}と{s4}必要で、★は{th}で得る。',
                f'{ir} 3과 4에는 {exp} 외에 {josa(stars, SUBJ)} 각각 {s3}, {s4} 필요하며, 성급은 {th}에서 얻는다.')
-    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
     wg = {k: f'https://endfield.wiki.gg/wiki/{k}' for k in ('Innkeeping/Theme', 'Innkeeping/Recipe', 'Ranching', 'Innkeeping')}
     wl_ = lambda k: L(f'Endfield Talos Wiki, {k}', f'Endfield Talos Wiki 的 {k} 頁', f'Endfield Talos Wiki、{k}', f'Endfield Talos Wiki, {k}')  # noqa: E731
     nga_t = L(f'NGA forum thread on what the {af} loses at harvest (2026-10-17)', f'NGA 論壇討論串：{af}收穫時的損耗（2026-10-17）',
               f'NGA掲示板のスレッド：{af}の収穫時の損失（2026-10-17）', f'NGA 포럼 스레드: {af} 수확 시 손실(2026-10-17)')
-    sources = [(L(f'In-game tutorials on {ik}, the Ranch and planting, WikiTutorialPageTable (game data 1.7)', f'遊戲內{ik}、{ra}與種植的教學，WikiTutorialPageTable（遊戲資料 1.7）',
-                  f'ゲーム内の{ik}・{ra}・栽培のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {ik}·{ra}·재배 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), blob + '/WikiTutorialPageTable.json'),
-               (L(f'In-game rule notes of {ik} and the Ranch, InstructionBook (game data 1.7)', f'遊戲內{ik}與{ra}的規則說明，InstructionBook（遊戲資料 1.7）',
-                  f'ゲーム内の{ik}・{ra}のルール説明、InstructionBook（ゲームデータ 1.7）', f'게임 내 {ik}·{ra} 규칙 설명, InstructionBook(게임 데이터 1.7)'), blob + '/InstructionBook.json'),
-               (L(f'{af} storage per slot, FactorySoilConst (game data 1.7)', f'{af}每格的存放上限，FactorySoilConst（遊戲資料 1.7）',
-                  f'{af}の1枠あたりの保管上限、FactorySoilConst（ゲームデータ 1.7）', f'{af} 칸당 보관 상한, FactorySoilConst(게임 데이터 1.7)'), blob + '/FactorySoilConst.json'),
-               (L(f'{af} features, SoilMgrFeatureTable (game data 1.7)', f'{af}的功能說明，SoilMgrFeatureTable（遊戲資料 1.7）',
-                  f'{af}の機能説明、SoilMgrFeatureTable（ゲームデータ 1.7）', f'{af} 기능 설명, SoilMgrFeatureTable(게임 데이터 1.7)'), blob + '/SoilMgrFeatureTable.json'),
+    sources = [table_source(lang, (f'In-game tutorials on {ik}, the Ranch and planting', f'遊戲內{ik}、{ra}與種植的教學', f'ゲーム内の{ik}・{ra}・栽培のチュートリアル', f'게임 내 {ik}·{ra}·재배 튜토리얼'), 'WikiTutorialPageTable'),
+               table_source(lang, (f'In-game rule notes of {ik} and the Ranch', f'遊戲內{ik}與{ra}的規則說明', f'ゲーム内の{ik}・{ra}のルール説明', f'게임 내 {ik}·{ra} 규칙 설명'), 'InstructionBook'),
+               table_source(lang, (f'{af} storage per slot', f'{af}每格的存放上限', f'{af}の1枠あたりの保管上限', f'{af} 칸당 보관 상한'), 'FactorySoilConst'),
+               table_source(lang, (f'{af} features', f'{af}的功能說明', f'{af}の機能説明', f'{af} 기능 설명'), 'SoilMgrFeatureTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])] + [(wl_(k), wg[k]) for k in ('Innkeeping', 'Innkeeping/Theme', 'Innkeeping/Recipe', 'Ranching')] + [(nga_t, NGA_FARMER)]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
                                       f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
@@ -1944,11 +1923,8 @@ def glory(lang):
                f'若日後加入更高稀有度的{em}，原本獎章的{vf}會永久移除，轉移到新獎章上。',
                f'今後より高いレアリティの{em}が追加されると、元の勲章の{vf}は永久に取り消され、新しい勲章に移る。',
                f'이후 더 높은 희귀도의 {josa(em, SUBJ)} 추가되면 기존 훈장의 {josa(vf, TOPIC)} 영구히 사라지고 새 훈장으로 옮겨진다.')
-    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
-    sources = [(L(f'In-game tutorials on {pg} and the {pf}, WikiTutorialPageTable (game data 1.7)', f'遊戲內{pg}與{pf}的教學，WikiTutorialPageTable（遊戲資料 1.7）',
-                  f'ゲーム内の{pg}・{pf}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {pg}·{pf} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), blob + '/WikiTutorialPageTable.json'),
-               (L('Medals and their conditions, AchievementTable (game data 1.7)', '獎章與條件，AchievementTable（遊戲資料 1.7）',
-                  '勲章と条件、AchievementTable（ゲームデータ 1.7）', '훈장과 조건, AchievementTable(게임 데이터 1.7)'), blob + '/AchievementTable.json'),
+    sources = [table_source(lang, (f'In-game tutorials on {pg} and the {pf}', f'遊戲內{pg}與{pf}的教學', f'ゲーム内の{pg}・{pf}のチュートリアル', f'게임 내 {pg}·{pf} 튜토리얼'), 'WikiTutorialPageTable'),
+               table_source(lang, ('Medals and their conditions', '獎章與條件', '勲章と条件', '훈장과 조건'), 'AchievementTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; medals from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；獎章出自遊戲資料 1.7',
                                       f'{GAME[JA]}グローバル版、バージョン1.7。勲章はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 훈장은 게임 데이터 1.7 기준'),
@@ -2044,24 +2020,15 @@ def crafting(lang):
                f'戰術物品在一場戰鬥中的次數用盡後，只有標明「用盡後恢復次數」的會在 60 秒後恢復 1 次。',
                f'戦闘補助アイテムは1回の戦闘で使用回数を使い切ると、「すべて使い切ると回数が回復」と書かれたものだけが60秒後に1回分回復する。',
                f'전술 아이템은 한 전투에서 사용 횟수를 모두 쓰면, "소진 시 횟수 회복"이 표시된 것만 60초 후 1회 회복된다.')
-    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
     wiki_title = L('Endfield Talos Wiki, Crafting/Crafting Manual', 'Endfield Talos Wiki 的 Crafting/Crafting Manual 頁',
                    'Endfield Talos Wiki、Crafting/Crafting Manual', 'Endfield Talos Wiki, Crafting/Crafting Manual')
-    sources = [(L(f'In-game tutorials on {cr}, the {cm}, tacticals and personal devices, WikiTutorialPageTable (game data 1.7)',
-                  f'遊戲內{cr}、{cm}、{tac}與{dev}的教學，WikiTutorialPageTable（遊戲資料 1.7）',
-                  f'ゲーム内の{cr}・{cm}・{tac}・{dev}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）',
-                  f'게임 내 {cr}·{cm}·{tac}·{dev} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'), blob + '/WikiTutorialPageTable.json'),
-               (L('Recipes, FactoryManualCraftTable (game data 1.7)', '配方，FactoryManualCraftTable（遊戲資料 1.7）',
-                  'レシピ、FactoryManualCraftTable（ゲームデータ 1.7）', '레시피, FactoryManualCraftTable(게임 데이터 1.7)'), blob + '/FactoryManualCraftTable.json'),
-               (L(f'{cm} rewards, FactoryManualCraftFormulaUnlockTable (game data 1.7)', f'{cm}獎勵，FactoryManualCraftFormulaUnlockTable（遊戲資料 1.7）',
-                  f'{cm}の報酬、FactoryManualCraftFormulaUnlockTable（ゲームデータ 1.7）', f'{cm} 보상, FactoryManualCraftFormulaUnlockTable(게임 데이터 1.7)'),
-                blob + '/FactoryManualCraftFormulaUnlockTable.json'),
-               (L('Effects of usable items, UseItemTable (game data 1.7)', '道具的使用效果，UseItemTable（遊戲資料 1.7）',
-                  'アイテムの使用効果、UseItemTable（ゲームデータ 1.7）', '아이템 사용 효과, UseItemTable(게임 데이터 1.7)'), blob + '/UseItemTable.json'),
-               (L('Tactical triggers and uses per battle, EquipItemTable (game data 1.7)', '戰術物品的觸發條件與次數，EquipItemTable（遊戲資料 1.7）',
-                  '戦闘補助アイテムの発動条件と回数、EquipItemTable（ゲームデータ 1.7）', '전술 아이템 발동 조건과 횟수, EquipItemTable(게임 데이터 1.7)'), blob + '/EquipItemTable.json'),
-               (L('Personal devices, ItemPortableDeviceTable (game data 1.7)', '隨身裝置，ItemPortableDeviceTable（遊戲資料 1.7）',
-                  '携帯アイテム、ItemPortableDeviceTable（ゲームデータ 1.7）', '휴대 장치, ItemPortableDeviceTable(게임 데이터 1.7)'), blob + '/ItemPortableDeviceTable.json'),
+    sources = [table_source(lang, (f'In-game tutorials on {cr}, the {cm}, tacticals and personal devices', f'遊戲內{cr}、{cm}、{tac}與{dev}的教學',
+                                    f'ゲーム内の{cr}・{cm}・{tac}・{dev}のチュートリアル', f'게임 내 {cr}·{cm}·{tac}·{dev} 튜토리얼'), 'WikiTutorialPageTable'),
+               table_source(lang, ('Recipes', '配方', 'レシピ', '레시피'), 'FactoryManualCraftTable'),
+               table_source(lang, (f'{cm} rewards', f'{cm}獎勵', f'{cm}の報酬', f'{cm} 보상'), 'FactoryManualCraftFormulaUnlockTable'),
+               table_source(lang, ('Effects of usable items', '道具的使用效果', 'アイテムの使用効果', '아이템 사용 효과'), 'UseItemTable'),
+               table_source(lang, ('Tactical triggers and uses per battle', '戰術物品的觸發條件與次數', '戦闘補助アイテムの発動条件と回数', '전술 아이템 발동 조건과 횟수'), 'EquipItemTable'),
+               table_source(lang, ('Personal devices', '隨身裝置', '携帯アイテム', '휴대 장치'), 'ItemPortableDeviceTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
                (wiki_title, R['wikigg']['page'])]
     out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; recipes and effects from game data 1.7',
@@ -2214,11 +2181,7 @@ def swordmancy(lang):
                f'{bpt} 합계가 10을 넘으면 {josa(ovf, SUBJ)} 발생해 {bpt} 합계가 0으로 돌아가고, 뽑은 적의 레벨이 {S["overflow_levels"]} 오른다.')
     facility = L('Endfield Talos Wiki, Facility (Regional Development)', 'Endfield Talos Wiki 的 Facility (Regional Development) 頁',
                  'Endfield Talos Wiki、Facility (Regional Development)', 'Endfield Talos Wiki, Facility (Regional Development)')
-    sources = [(L(f'In-game tutorials and rule texts of {ts}, WikiTutorialPageTable (game data 1.7)',
-                  f'遊戲內{ts}的教學與規則文字，WikiTutorialPageTable（遊戲資料 1.7）',
-                  f'ゲーム内の{ts}のチュートリアルとルール文、WikiTutorialPageTable（ゲームデータ 1.7）',
-                  f'게임 내 {ts} 튜토리얼과 규칙 텍스트, WikiTutorialPageTable(게임 데이터 1.7)'),
-                bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'),
+    sources = [table_source(lang, (f'In-game tutorials and rule texts of {ts}', f'遊戲內{ts}的教學與規則文字', f'ゲーム内の{ts}のチュートリアルとルール文', f'게임 내 {ts} 튜토리얼과 규칙 텍스트'), 'WikiTutorialPageTable'),
                table_source(lang, ('Draws, trials per day, decks', '抽取張數、每日次數與牌庫', '引ける枚数・1日の回数・山札', '뽑기 수, 일일 횟수, 덱'),
                             'SimulationTrainingConst'),
                table_source(lang, (f'{arena} levels', f'{arena}等級', f'{arena}のレベル', f'{arena} 레벨'), 'SimulationTrainingLevelTable'),
@@ -2323,9 +2286,7 @@ def archery(lang):
     assert gates
     wiki = L("Endfield Talos Wiki, Typhoeus's Archery Range", "Endfield Talos Wiki 的 Typhoeus's Archery Range 頁",
              "Endfield Talos Wiki、Typhoeus's Archery Range", "Endfield Talos Wiki, Typhoeus's Archery Range")
-    sources = [(L(f'In-game tutorials of {rng}, WikiTutorialPageTable (game data 1.7)', f'遊戲內{rng}的教學，WikiTutorialPageTable（遊戲資料 1.7）',
-                  f'ゲーム内の{rng}のチュートリアル、WikiTutorialPageTable（ゲームデータ 1.7）', f'게임 내 {rng} 튜토리얼, WikiTutorialPageTable(게임 데이터 1.7)'),
-                bp.GAME_TABLES[0].replace('/tree/', '/blob/') + '/WikiTutorialPageTable.json'),
+    sources = [table_source(lang, (f'In-game tutorials of {rng}', f'遊戲內{rng}的教學', f'ゲーム内の{rng}のチュートリアル', f'게임 내 {rng} 튜토리얼'), 'WikiTutorialPageTable'),
                table_source(lang, ('Levels', '等級', 'レベル', '레벨'), 'TyphoeaArcheryLevelTable'),
                table_source(lang, (f'{chip}s', chip, chip, chip), 'TyphoeaArcheryChipTable'),
                table_source(lang, (f'{sim} stages', f'{sim}關卡', f'{sim}のステージ', f'{sim} 스테이지'), 'TyphoeaArcherySimulateTrainTable'),
