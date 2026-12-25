@@ -48,6 +48,13 @@ def front(lang, titles, desc, applies, caveat, effective, sources, verified=TODA
     return fm + ['---', '']
 
 
+def applies(lang, numbers=False):
+    return chooser(lang)(f"Arknights: Endfield, global service, Version 1.7; {'numbers from ' if numbers else ''}game data 1.7",
+                         f"《明日方舟：終末地》國際版，1.7 版；{'數值出自' if numbers else ''}遊戲資料 1.7",
+                         f"{GAME[JA]}グローバル版、バージョン1.7。{'数値は' if numbers else ''}ゲームデータ 1.7 による",
+                         f"{GAME[KO]} 글로벌 서비스, 1.7 버전. {'수치는 ' if numbers else ''}게임 데이터 1.7 기준")
+
+
 def write(section, slug, lang, lines):
     folder = os.path.join(bp.DOCS, FOLDER[lang], section)
     os.makedirs(folder, exist_ok=True)
@@ -768,9 +775,7 @@ def sanity(lang):
                 'https://endfield.wiki.gg/wiki/Protocol_Space'),
                (L('GameWith, Arknights: Endfield Sanity guide', 'GameWith 的 Arknights: Endfield 理智攻略（英文）', 'GameWith、Arknights: Endfield の理性攻略（英語）', 'GameWith, Arknights: Endfield 이성 공략(영어)'),
                 'https://gamewith.net/akendfield/72705')]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-12-16', sources, verified='2026-12-19')
+    out = front(lang, titles, desc, applies(lang, True), caveat, '2026-12-16', sources, verified='2026-12-19')
 
     def bundle(b, counts=True):
         return sep.join(f'{I(i)} ×{n:,}' if counts and n else I(i) for i, n in b['fixed'] if i != 'item_adventureexp')
@@ -964,9 +969,7 @@ def materials(lang):
                 'https://endfield.wiki.gg/wiki/Weapon'),
                (L('Endfield Talos Wiki, Operator (skill upgrade costs)', 'Endfield Talos Wiki 的 Operator 頁（技能升級花費）', 'Endfield Talos Wiki、Operator（スキル強化費用）', 'Endfield Talos Wiki, Operator(스킬 강화 비용)'),
                 'https://endfield.wiki.gg/wiki/Operator')]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-12-16', sources, verified='2026-12-19')
+    out = front(lang, titles, desc, applies(lang, True), caveat, '2026-12-16', sources, verified='2026-12-19')
 
     def ops_n(n):
         return L(f'{n} operator' + ('s' if n > 1 else ''), f'{n} 名幹員', f'{n}人', f'{n}명')
@@ -1165,9 +1168,7 @@ def authority(lang):
                 'https://endfield.wiki.gg/wiki/Operational_Manual'),
                (L('Endfield Talos Wiki, Exploration Level', 'Endfield Talos Wiki 的 Exploration Level 頁', 'Endfield Talos Wiki、Exploration Level', 'Endfield Talos Wiki, Exploration Level'),
                 'https://endfield.wiki.gg/wiki/Exploration_Level')]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-09')
+    out = front(lang, titles, desc, applies(lang, True), caveat, '2026-11-25', sources, verified='2026-12-09')
 
     # Authority Level
     oro_total = sum(n for x in lv for i, n in x['rewards'] if i == 'item_diamond')
@@ -1298,9 +1299,7 @@ def trust(lang):
                (L('Endfield Talos Wiki, Trust', 'Endfield Talos Wiki 的 Trust 頁', 'Endfield Talos Wiki、Trust', 'Endfield Talos Wiki, Trust'), 'https://endfield.wiki.gg/wiki/Trust'),
                (L('Endfield Talos Wiki, Operator Gifts', 'Endfield Talos Wiki 的 Operator Gifts 頁', 'Endfield Talos Wiki、Operator Gifts', 'Endfield Talos Wiki, Operator Gifts'),
                 'https://endfield.wiki.gg/wiki/Item/Operator_Gifts')]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-12-16', sources, verified='2026-12-19')
+    out = front(lang, titles, desc, applies(lang, True), caveat, '2026-12-16', sources, verified='2026-12-19')
 
     # Trust levels and what trust unlocks
     prog = link(lang, L('Operator progression', '幹員養成', 'オペレーター育成', '오퍼레이터 육성'), 'systems/operator-progression')
@@ -1428,9 +1427,7 @@ def etchspace(lang):
                (L('Endfield Talos Wiki, Etchspace Salvage', 'Endfield Talos Wiki 的 Etchspace Salvage 頁', 'Endfield Talos Wiki、Etchspace Salvage', 'Endfield Talos Wiki, Etchspace Salvage'), wgg),
                (L('Endfield Talos Wiki, Etchspace Salvage/Commissions', 'Endfield Talos Wiki 的 Etchspace Salvage/Commissions 頁', 'Endfield Talos Wiki、Etchspace Salvage/Commissions',
                   'Endfield Talos Wiki, Etchspace Salvage/Commissions'), wggc)]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-10')
+    out = front(lang, titles, desc, applies(lang, True), caveat, '2026-11-25', sources, verified='2026-12-10')
 
     W = R['wikigg']
     all_ = link(lang, al, 'systems/authority-level')
@@ -1629,9 +1626,7 @@ def innkeeping(lang):
                table_source(lang, (f'{af} storage per slot', f'{af}每格的存放上限', f'{af}の1枠あたりの保管上限', f'{af} 칸당 보관 상한'), 'FactorySoilConst'),
                table_source(lang, (f'{af} features', f'{af}的功能說明', f'{af}の機能説明', f'{af} 기능 설명'), 'SoilMgrFeatureTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0])] + [(wl_(k), wg[k]) for k in ('Innkeeping', 'Innkeeping/Theme', 'Innkeeping/Recipe', 'Ranching')] + [(nga_t, NGA_FARMER)]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-12-16', sources, verified='2026-12-19')
+    out = front(lang, titles, desc, applies(lang, True), caveat, '2026-12-16', sources, verified='2026-12-19')
 
     # Rules
     m1, m2 = T('A Painting Open for Business'), T('Paint with Fresh Ink')
@@ -2189,11 +2184,7 @@ def swordmancy(lang):
                table_source(lang, ('Decks', '牌庫', '山札', '덱'), 'SimulationTrainingCardPoolTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
                (facility, WIKIGG_FACILITY)]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; game data 1.7',
-                                      '《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。ゲームデータ 1.7 による',
-                                      f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-10')
+    out = front(lang, titles, desc, applies(lang), caveat, '2026-11-25', sources, verified='2026-12-10')
     mission, vault, act = T('Trial of Swordmancy'), T('Deep Vaulted Steel'), T('Activate Trial Arena')
     out += [L('## Rules', '## 規則', '## ルール', '## 규칙'), '',
             L(f'- {ts} opens when the side mission [{mission}] reaches [{act}]. Complete the side mission [{vault}] to unlock [{mission}].',
@@ -2295,11 +2286,7 @@ def archery(lang):
                table_source(lang, (first, first, first, first), 'RewardTable'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
                (wiki, WIKIGG_ARCHERY)]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; game data 1.7',
-                                      '《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。ゲームデータ 1.7 による',
-                                      f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-10')
+    out = front(lang, titles, desc, applies(lang), caveat, '2026-11-25', sources, verified='2026-12-10')
     cr = link(lang, CRAFT['terms']['Crafting'][lang], 'systems/crafting')
     out += [L('## Rules', '## 規則', '## ルール', '## 규칙'), '',
             L(f'- {bill}s raise the level of {rng}; each level opens more stages.',
@@ -2406,11 +2393,7 @@ def collectibles(lang):
                   '勲章と条件、AchievementTable（ゲームデータ 1.7）', '훈장과 조건, AchievementTable(게임 데이터 1.7)'), f'{blob}/TableCfg/AchievementTable.json'),
                (bp.GAME_TABLES[1][lang], bp.GAME_TABLES[0]),
                (qingbo_src, WIKIGG_QINGBO)]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; game data 1.7',
-                                      '《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。ゲームデータ 1.7 による',
-                                      f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-10')
+    out = front(lang, titles, desc, applies(lang), caveat, '2026-11-25', sources, verified='2026-12-10')
     head_area = L('Area', '地區', 'エリア', '지역')
     total_cell = L('**Total**', '**合計**', '**合計**', '**합계**')
     for r in R['regions']:
@@ -2504,11 +2487,7 @@ def monument(lang):
             url = st['numbers'][key]['url']
             sources.append((L(f'{what[0]}, {url.rsplit("/", 1)[1][:-5]} (game data 1.7)', f'{what[1]}，{url.rsplit("/", 1)[1][:-5]}（遊戲資料 1.7）',
                               f'{what[2]}、{url.rsplit("/", 1)[1][:-5]}（ゲームデータ 1.7）', f'{what[3]}, {url.rsplit("/", 1)[1][:-5]}(게임 데이터 1.7)'), url))
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; game data 1.7',
-                                      '《明日方舟：終末地》國際版，1.7 版；遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。ゲームデータ 1.7 による',
-                                      f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-11')
+    out = front(lang, titles, desc, applies(lang), caveat, '2026-11-25', sources, verified='2026-12-11')
     # Every Normal and Agony stage gives the same first-clear reward, and its Agony mode opens the same way.
     regular = [m for s in pairs for st in s['stages'] for m in st['modes']]
     (bundle,) = {tuple((b['id'], b['count']) for b in m['reward']) for m in regular}
@@ -2650,9 +2629,7 @@ def shops(lang):
                wg('Acquisition Center', 'Acquisition Center', 'Acquisition Center', 'Acquisition Center', 'Acquisition_Center'),
                wg('Credits', 'Credits', 'Credits', 'Credits', 'Credits'),
                wg('Innkeeping', 'Innkeeping', 'Innkeeping', 'Innkeeping', 'Innkeeping')]
-    out = front(lang, titles, desc, L('Arknights: Endfield, global service, Version 1.7; numbers from game data 1.7', '《明日方舟：終末地》國際版，1.7 版；數值出自遊戲資料 1.7',
-                                      f'{GAME[JA]}グローバル版、バージョン1.7。数値はゲームデータ 1.7 による', f'{GAME[KO]} 글로벌 서비스, 1.7 버전. 수치는 게임 데이터 1.7 기준'),
-                caveat, '2026-11-25', sources, verified='2026-12-11')
+    out = front(lang, titles, desc, applies(lang, True), caveat, '2026-11-25', sources, verified='2026-12-11')
     wiki = L('The English fan wiki', '英文玩家維基', '英語のファンWiki', '영어 팬 위키')
 
     # Overview
