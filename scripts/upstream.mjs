@@ -285,7 +285,7 @@ async function main() {
 		await attempt(async () => {
 			const text = await noticeText(cid, JSDOM);
 			if (text === null) return differences.push(`cited notice gone: ${cid}: ${by(cid)}`);
-			cited[cid] = { title: n.title, sha256: sha256(text), characters: text.length };
+			cited[cid] = { title: n.title, sha256: sha256(text) };
 			if (!oldCited[cid]) differences.push(`not in the manifest: ${cid}: ${n.title}, ${by(cid)}`);
 			else if (oldCited[cid].sha256 !== cited[cid].sha256) differences.push(`cited notice changed: ${cid}: text, ${n.title}, ${by(cid)}`);
 			await pause(1_000);
@@ -400,7 +400,6 @@ async function main() {
 		const recorded = operators.flatMap((e) => (!heldIds.has(e.key) ? [e] : oldOperators.has(e.key) ? [oldOperators.get(e.key)] : []));
 		for (const key of heldIds) if (oldOperators.has(key) && !operators.some((e) => e.key === key)) recorded.push(oldOperators.get(key));
 		const manifest = {
-			api: `${API}?${QUERY}`,
 			read: new Date().toISOString().slice(0, 10),
 			notices: [...notices.values(), ...[...citedBy.keys()].filter((cid) => !notices.has(cid) && oldNotices.has(cid)).map((cid) => oldNotices.get(cid))].sort((a, b) => b.date.localeCompare(a.date) || b.cid.localeCompare(a.cid)),
 			cited,
