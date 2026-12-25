@@ -238,7 +238,7 @@ sources:
 | Tip | Using Mi Fu instead of Endministrator gives little damage advantage in a mixed-damage team, though it is simpler to play; this rotation cannot take him as a straight swap, and forcing it works but costs more SP. |
 | Tip | Endministrator can be swapped for Da Pan, but the rotation has to change, and Da Pan brings few buffs, so overall damage drops somewhat. |
 | Tip | Without Gilberta, if you use Pogranichnik instead, swapping Endministrator for Mi Fu deals more damage; this rotation cannot take a straight swap, or each round has only three Vulnerability stacks. |
-| Reason | By SP use this rotation is 8 + 6 battle skills, but four of Endministrator's battle skills shatter crystals and return SP, so the real cost is 7 + 5. |
+| Reason | By SP use this rotation is 8 + 6 battle skills, but four of Endministrator's battle skills shatter crystals and return SP (with Endministrator at potential 1 or higher), so the real cost is 7 + 5. |
 | Tip | In the warm-start loop the first round needs special handling, the second is the cold start's burst rotation, and after that it loops like the cold start: charge rotation 1 variant, charge rotation 2, burst; for multi-phase enemies use the rotation in the video. |
 | Tip | If damage falls short, the key points are level-3 Electrification in the burst, the buff from Rossi's combo skill and the 16-stack signature weapon buff; cast Gilberta's ultimate only once Electric Infliction is on, or you lose Corrosion and level-3 Electrification and much damage. |
 | Tip | Endministrator can also Crush after Gilberta's ultimate and before Rossi's; shattering after Rossi's ultimate only keeps Vulnerability for her combo skill and squeezes out Corrosion's resistance cut, which normal play need not chase. |
