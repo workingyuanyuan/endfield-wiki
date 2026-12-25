@@ -23,7 +23,7 @@ sources:
 | Tip | Before stage 1, unlock the three Wuling City base upgrades for 190,000 Wuling Stock Bills in total; after the first round of Stock Redistribution and Environment Monitoring photo missions you will hold more than that. Bills are tight early on, so do not spend them loosely. |
 | Tip | Do not spend early tech points on turret technology, or progress is likely to stall later. |
 | Tip | Wuling City layout: turn the view so the river is at the bottom, move the PAC to the top right corner, put stage 1 blueprint 1 in the bottom left, then 2 and 3. Blueprint 1 must sit flush against the yellow border: one cell off and later ones will not fit. |
-| Tip | Use the blueprint codes in the video description. If the game calls one invalid, there is usually an extra space in it: delete it. |
+| Tip | Use the blueprint codes in the video description or its comments. If the game calls one invalid, there is usually an extra space in it: delete it. |
 | Tip | After stage 1, some machines sit idle and some belts and pipes lead nowhere. That is normal: this base only ever adds and never dismantles, and later blueprints connect them, so leave them alone. |
 | Tip | Connect each Fluid Pump to its own inlet and check that every pump has power. The creator says wrong output mostly comes from wrongly connected water. |
 | Tip | What stage 2 needs to start: at least 200 Originium Ore and 150 Cuprium Ore per minute; 730,000 Wuling Stock Bills in all for base expansions and Depot Bus upgrades in Wuling City, Jingyu Valley and Yinglung Pass; and nearly the whole tech tree except turrets and rebuilding. |
@@ -31,7 +31,7 @@ sources:
 | Tip | Jingyu Valley layout: with the water at the bottom, move the Sub-PAC to the bottom left, put blueprint 1 at the top, 2 flush in the bottom right, then 3. If the six Fluid Pumps are hard to connect from the top view, connect them on foot. |
 | Tip | Exploring the Test Area unlocks four more Forges of the Sky: go back to Wuling City and add the four-Forge module in the space left for it. Until then the gap in the middle is normal. |
 | Tip | The Old Dam needs no expansion, only one Depot Bus upgrade. Its three blueprints go down one at a time: after each, wait about half a day until its goods are delivered and the mission is done before placing the next. |
-| Tip | After the third Old Dam blueprint, finish at the Marker Stone: place two more blueprints there and connect five water pipes and one line of Inergen. The video description lists only one Marker Stone code per server and does not say which of the two it is. |
+| Tip | After the third Old Dam blueprint, finish at the Marker Stone: place two more blueprints there and connect five water pipes and one line of Inergen. The video description lists only one Marker Stone code per server and does not say which of the two it is; a viewer's comment lists both codes for the mainland server, numbered 1 and 2. |
 | Reason | The final output is plenty for a new player, but the creator does not rank it high among finished bases; once outposts and ore are maxed, a stronger set of blueprints is an option. |
 | Tip | Returning players can tell their stage from how far the Wuling story is open. Delete the old base entirely, and leave the PAC out of the selection, or the deletion will not work. |
 | Tip | If Backup Power runs out before the base recovers, place two or three Thermal Banks, load about 150 of the gifted batteries, and remove the banks once the base runs by itself. |
