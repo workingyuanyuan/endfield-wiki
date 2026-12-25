@@ -414,20 +414,6 @@ def stage_name(p, lang):
     return {EN: f'Promotion {ROMAN[p]}', ZH: f'精英化{ROMAN[p]}', JA: J(f'Promotion {ROMAN[p]}'), KO: K(f'Promotion {ROMAN[p]}')}[lang]
 
 
-def unlock(promotions, lang):
-    first = {EN: 'Default', ZH: '預設', JA: '初期', KO: '기본'}[lang] if promotions[0] == 0 else stage_name(promotions[0], lang)
-    later = [stage_name(p, lang) for p in promotions[1:]]
-    if not later:
-        return first
-    if lang == ZH:
-        return f"{first}；{'、'.join(later)} 時提升"
-    if lang == JA:
-        return f"{first}（{'、'.join(later)}で強化）"
-    if lang == KO:
-        return f"{first}({', '.join(later)}에서 강화)"
-    return f"{first}; upgraded at {' and '.join(later)}"
-
-
 def quote(value):
     return '"' + value.replace('\\', '\\\\').replace('"', '\\"') + '"'
 
