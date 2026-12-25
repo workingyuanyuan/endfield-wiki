@@ -5,12 +5,12 @@ milestones, the pens and beasts of the Ranch, feed, the Auto-Farmer levels, plan
 
 Usage: python3 -I pipeline/ed_inn.py
 Reads cache/third/ed/<commit>/ (the commit of ed_extract.py). Tables: InnManagementConst, InnLevelTable,
-InnExpansionTable, InnTopicTable, InnRequirementTable, InnDishTable, InnDrinkTable, InnDishCategoryTable,
+InnExpansionTable, InnTopicTable, InnDishTable, InnDrinkTable, InnDishCategoryTable,
 InnAffixTable, InnSkillTable, InnCharSkillTable, InnMilestoneTable, InnMilestoneLevelTable,
 InnRanchAnimalTable, InnRanchFeedTable, InnRanchStableGroupTable, RanchConst, SoilMgrTable,
 FactorySoilConst, SoilMgrFeatureTable,
-PlantingDataTable, FertilizeDataTable, FertilizeIncreaseTable, CropObtainWayTable, CharacterTable,
-CharacterTagTable, TagDataTable, RewardTable, ItemTable, WikiTutorialPageTable, InstructionBook and the
+PlantingDataTable, FertilizeDataTable, CropObtainWayTable, CharacterTable,
+CharacterTagTable, TagDataTable, RewardTable, ItemTable, WikiTutorialPageTable and the
 text tables.
 """
 import json
@@ -149,7 +149,6 @@ def main():
     dish_rows = table('InnDishTable')
     recipe_of = {v['recipeId']: k for k, v in dish_rows.items()}
     topics = table('InnTopicTable')
-    reqs = table('InnRequirementTable')
     themes = []
     star_recipe = {}
     for k, v in sorted(topics.items(), key=lambda kv: kv[1]['sortId']):
@@ -290,7 +289,6 @@ def main():
     plots.sort(key=lambda p: (-p['growSeconds'], p['id']))
     for k, v in obtain.items():
         assert any(g['id'] == k for p in plots for g in p['yield'] + p.get('refined', [])), k
-    incr = {int(k): (v['param']['valueIntList'][0] if v['param'] else 0) for k, v in table('FertilizeIncreaseTable').items()}
     fertilizers = []
     for k, v in table('FertilizeDataTable').items():
         if k in NO_SOURCE:
@@ -322,7 +320,7 @@ def main():
            'categories': categories, 'tags': tags, 'levels': levels, 'renovations': renos, 'themes': themes,
            'effects': effect, 'dishes': dishes, 'drinks': drinks, 'bonuses': bonus, 'operators': ops, 'phases': phases, 'tasks': tasks,
            'pens': pens, 'penNames': pen_names, 'beasts': beasts, 'feeds': feeds, 'farms': farms, 'slotLimit': soil['SoilMgrDepotItemLimit'], 'plots': plots,
-           'fertilizers': fertilizers, 'increase': incr, 'terms': terms, 'wikigg': WIKIGG,
+           'fertilizers': fertilizers, 'terms': terms, 'wikigg': WIKIGG,
            'items': {i: names(items[i]['name']) for i in sorted(used)}}
     json.dump(out, open(os.path.join(ROOT, 'records', 'inn.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(f"{len(levels)} Inn Rating levels, {len(renos)} renovations, {len(themes)} themes, {len(dishes)} dishes, "
