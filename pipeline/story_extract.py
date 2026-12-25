@@ -22,20 +22,14 @@ import os
 import re
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-COMMIT = '54b0ea00fc2f4b005b2017b95047385deb9a9755'
-ED = os.path.join(ROOT, 'cache', 'third', 'ed', COMMIT)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gametext import COMMIT, LANGS, ROOT, RUBY, table  # noqa: E402
+
 OUT = os.path.join(ROOT, 'records', 'story')
-LANGS = {'en': 'EN', 'zh-TW': 'TC', 'zh-CN': 'CN', 'ja': 'JP', 'ko': 'KR'}
-RUBY = re.compile(r'<p="[^"]*" padding=0>(.*?)</p>')
 # Markup of the game's rich text: <color=…>, </color>, <@style>, </>, <i>, <b>.
 TAG = re.compile(r'</?(?:color|size|b|i|u)(?:=[^>]*)?>|<@[\w.]+>|</>')
 # A sticker inside a chat line; a line that is only a sticker is left out.
 IMAGE = re.compile(r'<image="[^"]*">')
-
-
-def table(name):
-    return json.load(open(os.path.join(ED, name + '.json'), encoding='utf8'))
 
 
 TEXT = {lang: table('I18nTextTable_' + code) for lang, code in LANGS.items()}

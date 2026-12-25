@@ -74,7 +74,6 @@
 	:is(
 		.unofficial,
 		.sidebar-content .large,
-		starlight-toc h2,
 		mobile-starlight-toc .toggle,
 		theme-buttons button,
 		site-search button[data-open-modal],
@@ -589,11 +588,9 @@ theme-buttons button[aria-pressed='true'] {
 	clear: both;
 	border: 0;
 	border-top: 4px solid var(--sl-color-white);
-	background: var(--ef-panel);
 	box-shadow: none;
 }
 .sl-markdown-content .facts dt {
-	color: var(--ef-muted);
 	font-family: var(--ef-display);
 	font-size: 0.72rem;
 	letter-spacing: 0.06em;
@@ -615,8 +612,7 @@ theme-buttons button[aria-pressed='true'] {
 		background: transparent;
 	}
 }
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--ef-display);
 	font-size: 0.75rem;
 	font-weight: 600;
@@ -626,16 +622,13 @@ theme-buttons button[aria-pressed='true'] {
 .sidebar-content a {
 	font-size: var(--sl-text-sm);
 }
-.sidebar-content a[aria-current='page'],
-.sidebar-content a[aria-current='page']:hover,
-.sidebar-content a[aria-current='page']:focus {
+.sidebar-content a[aria-current='page'] {
 	background: var(--ef-yellow);
 	color: var(--ef-ink);
 	font-weight: 700;
 }
 
 /* Table of contents. */
-starlight-toc h2,
 mobile-starlight-toc .toggle {
 	font-family: var(--ef-display);
 	font-size: 0.75rem;
@@ -793,7 +786,6 @@ starlight-toc a[aria-current='true'] {
 	.sidebar-content a,
 	starlight-toc a,
 	theme-buttons button,
-	nav.outputs a,
 	.sl-markdown-content :is(th, td) {
 		transition:
 			background-color 0.2s ease,

@@ -112,10 +112,8 @@ def main():
         assert {g2 for g2 in g['primAttrTermIds']} == {'gat_passive_attr_agi', 'gat_passive_attr_str', 'gat_passive_attr_will',
                                                        'gat_passive_attr_wisd', 'gat_passive_attr_main'}, gid
         sites.append({'id': gid, 'name': names(severe['gameName']), 'region': REGION[severe['levelId'][:5]],
-                      'permit': item(g['gemCustomItemId']),
                       'secondary': [gem[t]['tagId'] for t in g['secAttrTermIds']],
                       'skill': [gem[t]['tagId'] for t in g['skillTermIds']]})
-    severe_terms = names(next(p for p in points.values() if p['costStamina'])['gameName'])
 
     levels = []
     for v in sorted(table('AdventureWorldLevelTable').values(), key=lambda v: v['level']):
@@ -129,7 +127,7 @@ def main():
 
     out = {'source': SOURCE, 'sanity': sanity, 'terms': {t: term(t) for t in TERMS},
            'series': [series(s) for s in SERIES], 'advanced': [series(s) for s in ADVANCED], 'recrisis': [series(s) for s in RECRISIS],
-           'explorationLevels': levels, 'alluvium': sites, 'severeExample': severe_terms}
+           'explorationLevels': levels, 'alluvium': sites}
     out['items'] = {i: names(items[i]['name']) for i in sorted(used)}
     with open(os.path.join(ROOT, 'records', 'sanity.json'), 'w', encoding='utf8') as f:
         json.dump(out, f, ensure_ascii=False, indent=1)

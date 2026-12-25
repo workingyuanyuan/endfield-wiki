@@ -51,6 +51,34 @@ def term(en):
     return {lang: TEXT[lang][best] for lang in TEXT}
 
 
+def clean_names(ref):
+    """The text of a reference in every language, without markup."""
+    out = {lang: clean(TEXT[lang].get(str(ref['id']), '')) for lang in TEXT}
+    assert all(out.values()), ref
+    return out
+
+
+def plain_term(en, zh=None):
+    """Of the text ids that carry an English term, the one whose texts carry no markup (and, where given,
+    whose Traditional Chinese is zh)."""
+    ids = sorted(k for k, v in TEXT['en'].items() if v.strip() == en and (zh is None or TEXT['zh-TW'].get(k) == zh))
+    assert ids, en
+    plain = [k for k in ids if all('<' not in TEXT[lang].get(k, '<') for lang in TEXT)]
+    k = (plain or ids)[0]
+    return {lang: clean(TEXT[lang][k]) for lang in TEXT}
+
+
+def check_rules(rules, tutorial={}):
+    """Stops when an English text of the game (rules: by text id; tutorial: by tutorial page) lacks one of its parts."""
+    texts = {key: TEXT['en'][key].replace('\n', ' ') for key in rules}
+    if tutorial:
+        tut = table('WikiTutorialPageTable')
+        texts |= {key: TEXT['en'][str(tut[key]['content']['id'])] for key in tutorial}
+    for key, parts in {**rules, **tutorial}.items():
+        for p in parts:
+            assert p.lower() in texts[key].lower(), (key, p, texts[key])
+
+
 OPS = {}
 for path in glob.glob(os.path.join(ROOT, 'records', 'operators', '*.json')):
     rec = json.load(open(path, encoding='utf8'))

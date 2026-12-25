@@ -41,14 +41,13 @@ import re
 import sys
 from collections import defaultdict
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ED = '54b0ea00fc2f4b005b2017b95047385deb9a9755'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gametext import COMMIT as ED, ED as TABLES, LANGS, ROOT, RUBY, table  # noqa: E402
+
 BGD = '95c0c97b73ca4d978182eb460efaab8c7707b9f8'
-TABLES = os.path.join(ROOT, 'cache', 'third', 'ed', ED)
 JSON = os.path.join(ROOT, 'cache', 'third', 'ed-lsd', 'Json')
 TREES = os.path.join(ROOT, 'cache', 'third', 'bgd', BGD, 'json', 'mission')
 OUT = os.path.join(ROOT, 'records', 'missions')
-LANGS = {'en': 'EN', 'zh-TW': 'TC', 'zh-CN': 'CN', 'ja': 'JP', 'ko': 'KR'}
 
 # Chapters and processes of the main story, in the game's order. The names are the game's
 # (TextTable chapter<n>_num / _name, ep_num<n>, ep<n>_name). Which missions a process holds is in
@@ -75,17 +74,12 @@ PROCESSES = [
     {'chapter': 2, 'ep': 12, 'num': 8, 'missions': [f'e12m{n}' for n in range(1, 6)]},
 ]
 
-RUBY = re.compile(r'<p="[^"]*" padding=0>(.*?)</p>')
 TAG = re.compile(r'</?(?:color|size|b|i|u)(?:=[^>]*)?>|<@[\w.]+>|</>|<entry=[^>]*>')
 IMAGE = re.compile(r'<image="[^"]*">')
 
 
 def load(path):
     return json.load(open(path, encoding='utf8'))
-
-
-def table(name):
-    return load(os.path.join(TABLES, name + '.json'))
 
 
 TEXT = {lang: table('I18nTextTable_' + code) for lang, code in LANGS.items()}
@@ -490,12 +484,6 @@ def main():
         if mid not in wanted:
             continue
         k = mains.index(mid)
-        if os.environ.get('KEEP_GOING'):
-            try:
-                mission_record(mid, process, None, None)
-            except Exception as e:  # noqa: BLE001
-                print('FAIL', mid, type(e).__name__, str(e)[:300])
-                continue
         rec = mission_record(mid, process, mains[k - 1] if k else None, mains[k + 1] if k + 1 < len(mains) else None)
         json.dump(rec, open(os.path.join(OUT, mid + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
         placed = sum(len(g['items']) for s in rec['steps'] for g in s['dialogues'])

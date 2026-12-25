@@ -19,7 +19,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import ROOT, SOURCE, TEXT, table  # noqa: E402
+from ed_extract import ROOT, SOURCE, TEXT, clean_names as text, table  # noqa: E402
 from gametext import clean  # noqa: E402
 
 TABS = [17, 19, 20, 25, 26]  # FactoryCraftShowingTypeTable: the sections of the crafting screen
@@ -50,12 +50,6 @@ WIKIGG = {'page': 'https://endfield.wiki.gg/wiki/Crafting/Crafting_Manual',
           'differ': {'item_formula_agrange_1_erhound_1_sp_1_1': 20, 'item_formula_bottled_insec1_2': 50,
                      'item_levelup_agfly_1_agmelee_1_moss_2_1': 20}}
 HOLE = re.compile(r'\{([^{}:]+):([^{}]*)\}')
-
-
-def text(ref):
-    out = {lang: clean(TEXT[lang].get(str(ref['id']), '')) for lang in TEXT}
-    assert all(out.values()), ref
-    return out
 
 
 def one_line(t):
@@ -144,7 +138,6 @@ def main():
         assert r['showingType'] in TABS and not r['defaultUnlock'] and len(r['outcomes']) == 1, r['id']
         out = r['outcomes'][0]
         formulas = [u for u in r['unlockItemIds'] if u.startswith('item_formula')]
-        unlock = {}
         if r['showingType'] == 20:
             # A plot: the tutorial says acquiring the plant unlocks it.
             assert not formulas and any(u.startswith(('item_plant', 'item_corp')) for u in r['unlockItemIds']), r['id']
@@ -205,7 +198,6 @@ def main():
             params = {f'param{i + 1}': float(p) for i, p in enumerate(e['condParams']) if re.fullmatch(r'[\d.]+', p)}
             params['count'] = e['chargeCount']
             row['equip'] = one_line(filled(e['equipDesc'], {'': params}, k))
-            row['uses'] = e['chargeCount']
             if k in upgrade_of:
                 assert e['levelUpChargeCount'] == e['chargeCount'] + 1, k
                 row['upgrade'] = upgrade_of[k]

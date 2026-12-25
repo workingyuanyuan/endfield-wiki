@@ -5,12 +5,12 @@ milestones, the pens and beasts of the Ranch, feed, the Auto-Farmer levels, plan
 
 Usage: python3 -I pipeline/ed_inn.py
 Reads cache/third/ed/<commit>/ (the commit of ed_extract.py). Tables: InnManagementConst, InnLevelTable,
-InnExpansionTable, InnTopicTable, InnRequirementTable, InnDishTable, InnDrinkTable, InnDishCategoryTable,
+InnExpansionTable, InnTopicTable, InnDishTable, InnDrinkTable, InnDishCategoryTable,
 InnAffixTable, InnSkillTable, InnCharSkillTable, InnMilestoneTable, InnMilestoneLevelTable,
 InnRanchAnimalTable, InnRanchFeedTable, InnRanchStableGroupTable, RanchConst, SoilMgrTable,
 FactorySoilConst, SoilMgrFeatureTable,
-PlantingDataTable, FertilizeDataTable, FertilizeIncreaseTable, CropObtainWayTable, CharacterTable,
-CharacterTagTable, TagDataTable, RewardTable, ItemTable, WikiTutorialPageTable, InstructionBook and the
+PlantingDataTable, FertilizeDataTable, CropObtainWayTable, CharacterTable,
+CharacterTagTable, TagDataTable, RewardTable, ItemTable, WikiTutorialPageTable and the
 text tables.
 """
 import json
@@ -19,7 +19,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import OPS, ROOT, SOURCE, TEXT, table  # noqa: E402
+from ed_extract import OPS, ROOT, SOURCE, TEXT, check_rules, clean_names as names, plain_term as term, table  # noqa: E402
 from gametext import clean  # noqa: E402
 
 TERMS = ['A Day to Remember', 'Innkeeping EXP', 'Choice', 'Plot', 'Kitchen', 'Innkeeping', 'Yuanyuan Manor Inn', "Si's Painting", 'Wuling', 'Inn Rating', 'Spirit Money', 'Gourmand',
@@ -72,26 +72,8 @@ IMAGE = re.compile(r'<image="[^"]*"(?: scale=[\d.]+)?>\s*')
 ITEM = re.compile(r'<itemId=([\w#]+)>')
 
 
-def term(en, zh=None):
-    """Of the text ids that carry an English term, the one whose texts carry no markup (and, where given,
-    whose Traditional Chinese is zh)."""
-    ids = sorted(k for k, v in TEXT['en'].items() if v.strip() == en and (zh is None or TEXT['zh-TW'].get(k) == zh))
-    assert ids, en
-    plain = [k for k in ids if all('<' not in TEXT[lang].get(k, '<') for lang in TEXT)]
-    k = (plain or ids)[0]
-    return {lang: clean(TEXT[lang][k]) for lang in TEXT}
-
-
 def main():
-    for key, parts in RULES.items():
-        t = TEXT['en'][key].replace('\n', ' ')
-        for p in parts:
-            assert p.lower() in t.lower(), (key, p, t)
-    tut = table('WikiTutorialPageTable')
-    for key, parts in TUTORIAL.items():
-        t = TEXT['en'][str(tut[key]['content']['id'])]
-        for p in parts:
-            assert p.lower() in t.lower(), (key, p, t)
+    check_rules(RULES, TUTORIAL)
 
     items = table('ItemTable')
     rewards = table('RewardTable')
@@ -105,11 +87,6 @@ def main():
         assert i in items, i
         used.add(i)
         return i
-
-    def names(ref):
-        out = {lang: clean(TEXT[lang].get(str(ref['id']), '')) for lang in TEXT}
-        assert all(out.values()), ref
-        return out
 
     def game(ref):
         """Game text of a rule or a request, its icons dropped and its item links named."""
@@ -172,7 +149,6 @@ def main():
     dish_rows = table('InnDishTable')
     recipe_of = {v['recipeId']: k for k, v in dish_rows.items()}
     topics = table('InnTopicTable')
-    reqs = table('InnRequirementTable')
     themes = []
     star_recipe = {}
     for k, v in sorted(topics.items(), key=lambda kv: kv[1]['sortId']):
@@ -313,7 +289,6 @@ def main():
     plots.sort(key=lambda p: (-p['growSeconds'], p['id']))
     for k, v in obtain.items():
         assert any(g['id'] == k for p in plots for g in p['yield'] + p.get('refined', [])), k
-    incr = {int(k): (v['param']['valueIntList'][0] if v['param'] else 0) for k, v in table('FertilizeIncreaseTable').items()}
     fertilizers = []
     for k, v in table('FertilizeDataTable').items():
         if k in NO_SOURCE:
@@ -345,7 +320,7 @@ def main():
            'categories': categories, 'tags': tags, 'levels': levels, 'renovations': renos, 'themes': themes,
            'effects': effect, 'dishes': dishes, 'drinks': drinks, 'bonuses': bonus, 'operators': ops, 'phases': phases, 'tasks': tasks,
            'pens': pens, 'penNames': pen_names, 'beasts': beasts, 'feeds': feeds, 'farms': farms, 'slotLimit': soil['SoilMgrDepotItemLimit'], 'plots': plots,
-           'fertilizers': fertilizers, 'increase': incr, 'terms': terms, 'wikigg': WIKIGG,
+           'fertilizers': fertilizers, 'terms': terms, 'wikigg': WIKIGG,
            'items': {i: names(items[i]['name']) for i in sorted(used)}}
     json.dump(out, open(os.path.join(ROOT, 'records', 'inn.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     print(f"{len(levels)} Inn Rating levels, {len(renos)} renovations, {len(themes)} themes, {len(dishes)} dishes, "

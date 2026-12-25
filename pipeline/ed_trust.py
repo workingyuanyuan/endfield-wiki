@@ -11,7 +11,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import OPS, ROOT, SOURCE, TEXT, names, table  # noqa: E402
+from ed_extract import OPS, ROOT, SOURCE, TEXT, check_rules, names, table  # noqa: E402
 
 # Terms by their English and Traditional Chinese text, where one English word has several texts.
 TERMS = {'Trust': '信賴值', 'Attribute Increase': '能力值提升', 'Ability Matrix': '天賦陣列', 'Stock Redistribution': '物資調度',
@@ -42,10 +42,7 @@ def main():
     tags = table('TagDataTable')
     groups = table('TagGroupDataTable')
 
-    for key, parts in RULES.items():
-        t = TEXT['en'][key].replace('\n', ' ')
-        for p in parts:
-            assert p.lower() in t.lower(), (key, p, t)
+    check_rules(RULES)
 
     levels = [{'level': v['relationLevel'], 'trust': v['favorability'], 'name': names(v['favorDesc'])}
               for v in sorted(table('SpaceshipCharRelationLevelTable').values(), key=lambda v: v['relationLevel'])]

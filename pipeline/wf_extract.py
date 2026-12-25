@@ -181,11 +181,9 @@ def extract(path):
         'faction': tag(tags.get('blocTagId')), 'factionId': tags.get('blocTagId'),
         'race': tag(tags.get('raceTagId')), 'raceId': tags.get('raceTagId'),
         'cv': {k[:3].lower(): v for k, v in c['cvName'].items() if k.endswith('CVName')},
-        'desc': D['itemTable']['desc'],
         'skills': skills, 'talents': talents, 'potentials': potentials,
         'stats': {'1': stats(c['attributes'][0]), '90': stats(level90)},
         'promotions': promotions,
-        'banners': route.get('banners') or [],
     }
 
 

@@ -15,8 +15,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import ROOT, SOURCE, TEXT, table  # noqa: E402
-from gametext import clean  # noqa: E402
+from ed_extract import ROOT, SOURCE, TEXT, check_rules, clean_names as names, plain_term as term, table  # noqa: E402
 
 RAID = 'dung01_wrdg001'
 TERMS = ['Etchspace Salvage', "Valley's Aberrants", 'Derangement', 'Derangement Limit', 'Operation Metrics',
@@ -46,35 +45,12 @@ TUTORIAL = {'wiki_tut_adv_weekly_raid_disorder_2': ['Derangement will stop incre
             'wiki_tut_adv_weekly_raid_disorder_3': ['Derangement increases at different rates in different areas']}
 
 
-def names(ref):
-    out = {lang: clean(TEXT[lang].get(str(ref['id']), '')) for lang in TEXT}
-    assert all(out.values()), ref
-    return out
-
-
-def term(en):
-    """Of the text ids that carry an English term, the one whose texts carry no markup."""
-    ids = sorted(k for k, v in TEXT['en'].items() if v.strip() == en)
-    assert ids, en
-    plain = [k for k in ids if all('<' not in TEXT[lang].get(k, '<') for lang in TEXT)]
-    k = (plain or ids)[0]
-    return {lang: clean(TEXT[lang][k]) for lang in TEXT}
-
-
 def num(s):
     return [int(x) for x in re.findall(r'\d+', s)]
 
 
 def main():
-    for key, parts in RULES.items():
-        t =TEXT['en'][key].replace('\n', ' ')
-        for p in parts:
-            assert p.lower() in t.lower(), (key, p, t)
-    tut = table('WikiTutorialPageTable')
-    for key, parts in TUTORIAL.items():
-        t = TEXT['en'][str(tut[key]['content']['id'])]
-        for p in parts:
-            assert p.lower() in t.lower(), (key, p, t)
+    check_rules(RULES, TUTORIAL)
 
     items = table('ItemTable')
     rewards = table('RewardTable')

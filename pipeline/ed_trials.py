@@ -19,12 +19,11 @@ no table read here ties to a day.
 """
 import json
 import os
-import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ed_extract import ROOT, SOURCE, TEXT, table  # noqa: E402
-from gametext import clean  # noqa: E402
+from ed_monument import text  # noqa: E402
 
 # Words of the pages, each the game's own text (text id).
 TERMS = {
@@ -82,13 +81,6 @@ PAGE_TERMS = {
     'archery-range': ['Arrow Chip', 'Simulation', 'Daily Exercise', 'Set Chip', '1st Clear Rewards', 'Wuling Stock Bill',
                       'Regional Development Metric'],
 }
-
-
-def text(ref):
-    key = str(ref['id']) if isinstance(ref, dict) else str(ref)
-    out = {lang: re.sub(r'\s*\n\s*', ' ' if lang in ('en', 'ko') else '', clean(TEXT[lang].get(key, ''))) for lang in TEXT}
-    assert all(out.values()), ref
-    return out
 
 
 def main():

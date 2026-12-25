@@ -293,9 +293,6 @@ class Names:
         for slug, op in bp.OPS.items():
             for key in (slug, op['name']['en'], op['name']['zh-TW'], op['name']['zh-CN']):
                 self.op_by[norm(key)] = slug
-        alias = json.load(open(os.path.join(REC, 'names.json'), encoding='utf-8')) if os.path.exists(os.path.join(REC, 'names.json')) else {}
-        for k, v in alias.get('operators', {}).items():
-            self.op_by[norm(k)] = v
         self.weapons = self._table(bp.load('weapons.json'))
         self.gear = self._table(bp.load('gear-sets.json'))
         self.pieces = self._table(bp.load('gear-pieces.json')['pieces'])

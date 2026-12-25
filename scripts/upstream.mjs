@@ -25,8 +25,8 @@
 // endfield.wiki.gg, Game8 and NGA are not watched (upstream/README.md says why).
 
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -172,12 +172,11 @@ async function noticeText(cid, JSDOM) {
 	if (res?.code !== 0 || typeof html !== 'string' || html.trim() === '') throw new Error(`notice ${cid}: unexpected answer`);
 	const marked = html.replace(/<\/(td|th)>/gi, ' | </$1>').replace(/<(br|\/p|\/div|\/li|\/tr|\/h\d)\b[^>]*>/gi, '\n$&');
 	const body = new JSDOM(`<body>${marked}</body>`).window.document.body.textContent;
-	const text = `${res.data.title}\n${body}`
+	return `${res.data.title}\n${body}`
 		.split('\n')
 		.map((line) => line.replace(/\s+/g, ' ').trim())
 		.filter(Boolean)
 		.join('\n');
-	return text;
 }
 
 /** The blob SHA of every file in TableCfg/ at a commit. */
@@ -285,7 +284,7 @@ async function main() {
 		await attempt(async () => {
 			const text = await noticeText(cid, JSDOM);
 			if (text === null) return differences.push(`cited notice gone: ${cid}: ${by(cid)}`);
-			cited[cid] = { title: n.title, sha256: sha256(text), characters: text.length };
+			cited[cid] = { title: n.title, sha256: sha256(text) };
 			if (!oldCited[cid]) differences.push(`not in the manifest: ${cid}: ${n.title}, ${by(cid)}`);
 			else if (oldCited[cid].sha256 !== cited[cid].sha256) differences.push(`cited notice changed: ${cid}: text, ${n.title}, ${by(cid)}`);
 			await pause(1_000);
@@ -400,13 +399,11 @@ async function main() {
 		const recorded = operators.flatMap((e) => (!heldIds.has(e.key) ? [e] : oldOperators.has(e.key) ? [oldOperators.get(e.key)] : []));
 		for (const key of heldIds) if (oldOperators.has(key) && !operators.some((e) => e.key === key)) recorded.push(oldOperators.get(key));
 		const manifest = {
-			api: `${API}?${QUERY}`,
 			read: new Date().toISOString().slice(0, 10),
 			notices: [...notices.values(), ...[...citedBy.keys()].filter((cid) => !notices.has(cid) && oldNotices.has(cid)).map((cid) => oldNotices.get(cid))].sort((a, b) => b.date.localeCompare(a.date) || b.cid.localeCompare(a.cid)),
 			cited,
 			operators: recorded,
 		};
-		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(manifest, null, '\t') + '\n');
 		console.log('manifest updated.');
 		return 0;

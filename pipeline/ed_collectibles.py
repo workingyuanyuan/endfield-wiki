@@ -30,7 +30,7 @@ import sys
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import COMMIT, ROOT, SOURCE, TEXT, table  # noqa: E402
+from ed_extract import COMMIT, ROOT, SOURCE, names, table  # noqa: E402
 
 JSON = os.path.join(ROOT, 'cache', 'third', 'ed-lsd', 'Json')
 # The collection groups counted, in the page's order, with the map mark that shows each.
@@ -55,12 +55,6 @@ MEDALS = {
 COIN_MEDAL = re.compile(r'gather (\d+) Aurylenes|Gather (\d+) Aurylenes')
 ROBOT_MEDAL = re.compile(r'repair (\d+) Delta [Rr]obots')
 CRATE_MEDAL = re.compile(r'open (\d+) (?:storage )?crates', re.I)
-
-
-def text_of(ref):
-    out = {lang: TEXT[lang].get(str(ref['id']), '') for lang in TEXT}
-    assert all(out.values()), ref
-    return out
 
 
 def load(rel):
@@ -118,8 +112,8 @@ def main():
 
     regions = []
     for map_id, ss in AREAS:
-        areas = [{'id': s, 'name': text_of(levels[s]['showName']), 'counts': {g: counts[s][g] for g, _ in KINDS}} for s in ss]
-        regions.append({'id': map_id, 'name': text_of(maps[map_id]['showName']), 'areas': areas})
+        areas = [{'id': s, 'name': names(levels[s]['showName']), 'counts': {g: counts[s][g] for g, _ in KINDS}} for s in ss]
+        regions.append({'id': map_id, 'name': names(maps[map_id]['showName']), 'areas': areas})
     name_of = {a['name']['en']: a['id'] for r in regions for a in r['areas']}
 
     glory = json.load(open(os.path.join(ROOT, 'records', 'glory.json'), encoding='utf8'))
@@ -153,8 +147,8 @@ def main():
 
     kinds = []
     for g, mark in KINDS:
-        kinds.append({'id': g, 'mark': mark, 'name': text_of(marks_t[mark]['name'])})
-    supply_name = text_of(table('TextTable')['guide_text_trchest_supplybox_title'])
+        kinds.append({'id': g, 'mark': mark, 'name': names(marks_t[mark]['name'])})
+    supply_name = names(table('TextTable')['guide_text_trchest_supplybox_title'])
     out = {'source': SOURCE, 'commit': COMMIT, 'kinds': kinds, 'regions': regions,
            'supply': {'name': supply_name, 'areas': {s: n for s, n in supply.items() if n}}, 'medals': medals}
     json.dump(out, open(os.path.join(ROOT, 'records', 'collectibles.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)

@@ -43,9 +43,6 @@ export default defineConfig({
 				root: { label: 'English', lang: 'en' },
 				'zh-tw': { label: '繁體中文', lang: 'zh-TW' },
 				'zh-cn': { label: '简体中文', lang: 'zh-CN' },
-				// Partial for now: records/pending.json lists the pages they lack. Starlight builds an
-				// English fallback at those addresses; src/routeData.ts marks it noindex and keeps it
-				// out of the sidebar and the hreflang links.
 				ja: { label: '日本語', lang: 'ja' },
 				ko: { label: '한국어', lang: 'ko' },
 			},
@@ -101,14 +98,6 @@ export default defineConfig({
 			routeMiddleware: './src/routeData.ts',
 			credits: false,
 			pagination: false,
-			expressiveCode: {
-				themes: ['night-owl', 'github-light'],
-				// `patch` gets diff colours but keeps the literal +/- in the page text.
-				// The `diff` language is not used: Expressive Code draws its +/- with CSS,
-				// so an agent reading the HTML would not see which lines were added or removed.
-				shiki: { langAlias: { patch: 'diff' } },
-				styleOverrides: { borderRadius: '0', borderWidth: '1px', frames: { shadowColor: 'transparent' } },
-			},
 			plugins: [
 				starlightLinksValidator({
 					exclude: ['/**/*.md', '/*.md', '/llms.txt', '/**/llms.txt', '/index.json', '/**/index.json', '/**/art/**'],

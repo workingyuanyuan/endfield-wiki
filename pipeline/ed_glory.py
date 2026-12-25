@@ -13,7 +13,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import ROOT, SOURCE, TEXT, table  # noqa: E402
+from ed_extract import ROOT, SOURCE, TEXT, check_rules, clean_names as names, plain_term as term, table  # noqa: E402
 from gametext import clean  # noqa: E402
 
 EVENT = 'achv_type_event'
@@ -37,21 +37,6 @@ RULE_TERMS = {
 IMAGE = re.compile(r'<image="[^"]*"[^>]*>\s*')
 
 
-def term(en):
-    """Of the text ids that carry an English term, the one whose texts carry no markup."""
-    ids = sorted(k for k, v in TEXT['en'].items() if v.strip() == en)
-    assert ids, en
-    plain = [k for k in ids if all('<' not in TEXT[lang].get(k, '<') for lang in TEXT)]
-    k = (plain or ids)[0]
-    return {lang: clean(TEXT[lang][k]) for lang in TEXT}
-
-
-def names(ref):
-    out = {lang: clean(TEXT[lang].get(str(ref['id']), '')) for lang in TEXT}
-    assert all(out.values()), ref
-    return out
-
-
 def game(ref):
     out = {lang: re.sub(r'\s+', ' ', clean(IMAGE.sub('', TEXT[lang].get(str(ref['id']), '')))).strip() for lang in TEXT}
     assert all(out.values()), ref
@@ -69,10 +54,7 @@ def conditions(conds):
 
 
 def main():
-    for key, parts in RULES.items():
-        t = TEXT['en'][key].replace('\n', ' ')
-        for p in parts:
-            assert p.lower() in t.lower(), (key, p, t)
+    check_rules(RULES)
     types = table('AchievementTypeTable')
     medals = table('AchievementTable')
     group_of = {}

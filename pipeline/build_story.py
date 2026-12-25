@@ -17,6 +17,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_pages as bp  # noqa: E402
+from gametext import esc, inline, quoted  # noqa: E402
 
 ROOT = bp.ROOT
 DOCS = bp.DOCS
@@ -36,30 +37,18 @@ def L(lang, en, zh, cn, ja, ko):
     return {EN: en, ZH: zh, CN: cn, JA: ja, KO: ko}[lang]
 
 
-def esc(s):
-    """Markdown escaping of game text: the characters Markdown would read as markup."""
-    for ch in '\\`*_[]<>|':
-        s = s.replace(ch, '\\' + ch)
-    out = []
-    for line in s.split('\n'):
-        if line[:1] in '#+-=' or (line[:1].isdigit() and line.lstrip('0123456789')[:1] in '.)'):
-            line = '\\' + line
-        out.append(line)
-    return '\n'.join(out)
+def caveat(lang):
+    return L(lang, "Each language has the game's own text in that language; the editions do not always match line for line.",
+             '各語言是遊戲各自的版本，句子不一定逐句對應。', '各语言是游戏各自的版本，句子不一定逐句对应。',
+             '各言語のテキストはゲームのその言語版であり、文ごとに一致するとは限らない。',
+             '각 언어의 텍스트는 게임의 해당 언어판이며, 문장 단위로 일치하지 않을 수 있다.')
 
 
-def quoted(s):
-    """Game text as a block quote, its line breaks kept."""
-    out = []
-    for para in s.split('\n\n'):
-        lines = esc(para.rstrip(' ')).split('\n')
-        out.append('\n'.join('> ' + x + ('\\' if k < len(lines) - 1 and x else '') for k, x in enumerate(lines)))
-    return '\n>\n'.join(out)
-
-
-def inline(s):
-    """Game text on one line (a table cell or a list item): line breaks become spaces."""
-    return ' '.join(esc(s).split('\n'))
+def applies(lang):
+    return L(lang, 'Arknights: Endfield, global service; text of game data 1.7 in English',
+             '《明日方舟：終末地》國際版；遊戲資料 1.7 的繁體中文文字', '《明日方舟：终末地》；游戏资料 1.7 的简体中文文字',
+             '『アークナイツ：エンドフィールド』グローバル版。ゲームデータ1.7の日本語テキスト',
+             '《명일방주: 엔드필드》 글로벌 서비스. 게임 데이터 1.7의 한국어 텍스트')
 
 
 def unlock_text(u, op, lang):
@@ -79,22 +68,18 @@ def title_of(op, lang):
     return L(lang, f"{n}'s file", f'{n}的檔案', f'{n}的档案', f'{n}のプロファイル', f'{n}의 파일')
 
 
-def speaker(who, op, lang):
-    return who[lang] if isinstance(who, dict) else ''
-
-
-def chat_lines(items, op, lang, depth=0):
+def chat_lines(items, lang, depth=0):
     pad = '  ' * depth
     out = []
     for it in items:
         if 'choice' in it:
             for k, branch in enumerate(it['choice'], 1):
                 out.append(pad + '- ' + L(lang, f'Reply {k}', f'回覆{k}', f'回复{k}', f'返信{k}', f'답장 {k}'))
-                out += chat_lines(branch, op, lang, depth + 1)
+                out += chat_lines(branch, lang, depth + 1)
         elif it['speaker'] == 'system':
             out.append(f"{pad}- *{inline(it['text'][lang])}*")
         else:
-            out.append(f"{pad}- **{speaker(it['speaker'], op, lang)}**{L(lang, ': ', '：', '：', '：', ': ')}{inline(it['text'][lang])}")
+            out.append(f"{pad}- **{it['speaker'][lang]}**{L(lang, ': ', '：', '：', '：', ': ')}{inline(it['text'][lang])}")
     return out
 
 
@@ -126,18 +111,10 @@ def page(st, op, lang):
                  f'「{ft}」起的档案，信赖度达到 {values} 才解锁。',
                  f'「{ft}」以降のプロファイルは信頼度{values}で解放される。',
                  f"'{ft}'부터의 파일은 신뢰도 {values}에 도달해야 해제된다. ")
-    caveat = lock + L(lang, "Each language has the game's own text in that language; the editions do not always match line for line.",
-                      '各語言是遊戲各自的版本，句子不一定逐句對應。', '各语言是游戏各自的版本，句子不一定逐句对应。',
-                      '各言語のテキストはゲームのその言語版であり、文ごとに一致するとは限らない。',
-                      '각 언어의 텍스트는 게임의 해당 언어판이며, 문장 단위로 일치하지 않을 수 있다.')
-    applies = L(lang, 'Arknights: Endfield, global service; text of game data 1.7 in English',
-                '《明日方舟：終末地》國際版；遊戲資料 1.7 的繁體中文文字', '《明日方舟：终末地》；游戏资料 1.7 的简体中文文字',
-                '『アークナイツ：エンドフィールド』グローバル版。ゲームデータ1.7の日本語テキスト',
-                '《명일방주: 엔드필드》 글로벌 서비스. 게임 데이터 1.7의 한국어 텍스트')
     titles = {x: title_of(op, x) for x in LANGS}
     aliases = bp.aliases_of(titles, title)
-    fm = ['---', f'title: {bp.quote(title)}', f'description: {bp.quote(desc)}', f'appliesTo: {bp.quote(applies)}',
-          f'caveat: {bp.quote(caveat.strip())}', f'lastVerified: {TODAY}', 'aliases:']
+    fm = ['---', f'title: {bp.quote(title)}', f'description: {bp.quote(desc)}', f'appliesTo: {bp.quote(applies(lang))}',
+          f'caveat: {bp.quote(lock + caveat(lang))}', f'lastVerified: {TODAY}', 'aliases:']
     fm += [f'  - {bp.quote(a)}' for a in aliases]
     fm += ['sources:', f'  - title: {bp.quote(SOURCE_TITLE[lang])}', f"    url: {st['source']}", '---']
 
@@ -157,7 +134,7 @@ def page(st, op, lang):
         body += ['', '## ' + L(lang, 'Chats', '聊天', '聊天', 'チャット', '채팅'), '']
         for c in st['chats']:
             body += ['### ' + esc(c['topic'][lang]), '']
-            body += chat_lines(c['lines'], op, lang)
+            body += chat_lines(c['lines'], lang)
             body.append('')
     return '\n'.join(fm + body).rstrip('\n') + '\n'
 
@@ -174,15 +151,11 @@ def index_page(stories, ops, lang):
              f'『アークナイツ：エンドフィールド』のオペレーター{k}人のプロファイル、ボイス、チャット。',
              f'《명일방주: 엔드필드》 오퍼레이터 {k}명의 파일, 음성, 채팅.')
     assert len(desc) <= MAX_DESC[lang], (lang, len(desc))
-    caveat = L(lang, "Each language has the game's own text in that language; the editions do not always match line for line.",
-               '各語言是遊戲各自的版本，句子不一定逐句對應。', '各语言是游戏各自的版本，句子不一定逐句对应。',
-               '各言語のテキストはゲームのその言語版であり、文ごとに一致するとは限らない。',
-               '각 언어의 텍스트는 게임의 해당 언어판이며, 문장 단위로 일치하지 않을 수 있다.')
-    applies = L(lang, 'Arknights: Endfield, global service; text of game data 1.7', '《明日方舟：終末地》國際版；遊戲資料 1.7 的文字',
+    scope = L(lang, 'Arknights: Endfield, global service; text of game data 1.7', '《明日方舟：終末地》國際版；遊戲資料 1.7 的文字',
                 '《明日方舟：终末地》；游戏资料 1.7 的文字', '『アークナイツ：エンドフィールド』グローバル版。ゲームデータ1.7のテキスト',
                 '《명일방주: 엔드필드》 글로벌 서비스. 게임 데이터 1.7의 텍스트')
-    fm = ['---', f'title: {bp.quote(title)}', f'description: {bp.quote(desc)}', f'appliesTo: {bp.quote(applies)}',
-          f'caveat: {bp.quote(caveat)}', f'lastVerified: {TODAY}', 'aliases:']
+    fm = ['---', f'title: {bp.quote(title)}', f'description: {bp.quote(desc)}', f'appliesTo: {bp.quote(scope)}',
+          f'caveat: {bp.quote(caveat(lang))}', f'lastVerified: {TODAY}', 'aliases:']
     fm += [f'  - {bp.quote(a)}' for a in bp.aliases_of(titles, title)]
     fm += ['sources:', f'  - title: {bp.quote(SOURCE_TITLE[lang])}', f"    url: {stories[0]['source']}", '---']
     body = ['', L(lang, '| Operator | Files | Voice lines | Chats |', '| 幹員 | 檔案 | 語音 | 聊天 |', '| 干员 | 档案 | 语音 | 聊天 |',

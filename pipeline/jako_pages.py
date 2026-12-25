@@ -28,9 +28,9 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gametext import ED, ROOT  # noqa: E402
 from lint_page import frontmatter  # noqa: E402
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, 'src', 'content', 'docs')
 ART = os.path.join(ROOT, 'cache', 'official', 'art')
 LIMIT = {'ja': 70, 'ko': 90}
@@ -60,9 +60,6 @@ def all_names():
     names += [e for e in jako['names'] if e.get('ja') and e.get('ko')]
     names += [{'en': en, 'zh-TW': v['zh-TW'], 'ja': v['ja'], 'ko': v['ko']} for en, v in jako['terms'].items()]
     return names
-
-
-ED = os.path.join(ROOT, 'cache', 'third', 'ed', '54b0ea00fc2f4b005b2017b95047385deb9a9755')
 
 
 def _strip(s):

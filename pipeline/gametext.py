@@ -67,7 +67,7 @@ def quoted(s):
     """Game text as a block quote, its line breaks kept."""
     out = []
     for para in re.split(r'\n\s*\n', s):
-        lines = esc(para).split('\n')
+        lines = esc(para.rstrip(' ')).split('\n')
         out.append('\n'.join('> ' + x + ('\\' if k < len(lines) - 1 and x else '') for k, x in enumerate(lines)))
     return '\n>\n'.join(out)
 
@@ -75,11 +75,6 @@ def quoted(s):
 def inline(s):
     """Game text on one line (a table cell): line breaks become spaces."""
     return ' '.join(x for x in esc(s).split('\n') if x)
-
-
-def lines_of(s):
-    """The lines of a game text, as a check looks for them in a page."""
-    return [x for x in (y.strip() for y in s.split('\n')) if x]
 
 
 def page_texts(rel):
