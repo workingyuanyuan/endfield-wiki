@@ -41,14 +41,13 @@ import re
 import sys
 from collections import defaultdict
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ED = '54b0ea00fc2f4b005b2017b95047385deb9a9755'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gametext import COMMIT as ED, ED as TABLES, LANGS, ROOT, RUBY, table  # noqa: E402
+
 BGD = '95c0c97b73ca4d978182eb460efaab8c7707b9f8'
-TABLES = os.path.join(ROOT, 'cache', 'third', 'ed', ED)
 JSON = os.path.join(ROOT, 'cache', 'third', 'ed-lsd', 'Json')
 TREES = os.path.join(ROOT, 'cache', 'third', 'bgd', BGD, 'json', 'mission')
 OUT = os.path.join(ROOT, 'records', 'missions')
-LANGS = {'en': 'EN', 'zh-TW': 'TC', 'zh-CN': 'CN', 'ja': 'JP', 'ko': 'KR'}
 
 # Chapters and processes of the main story, in the game's order. The names are the game's
 # (TextTable chapter<n>_num / _name, ep_num<n>, ep<n>_name). Which missions a process holds is in
@@ -75,17 +74,12 @@ PROCESSES = [
     {'chapter': 2, 'ep': 12, 'num': 8, 'missions': [f'e12m{n}' for n in range(1, 6)]},
 ]
 
-RUBY = re.compile(r'<p="[^"]*" padding=0>(.*?)</p>')
 TAG = re.compile(r'</?(?:color|size|b|i|u)(?:=[^>]*)?>|<@[\w.]+>|</>|<entry=[^>]*>')
 IMAGE = re.compile(r'<image="[^"]*">')
 
 
 def load(path):
     return json.load(open(path, encoding='utf8'))
-
-
-def table(name):
-    return load(os.path.join(TABLES, name + '.json'))
 
 
 TEXT = {lang: table('I18nTextTable_' + code) for lang, code in LANGS.items()}
