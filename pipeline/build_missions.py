@@ -143,7 +143,6 @@ def page(rec, lang, have):
     # The longest that fits: with the process name and the mission before it, then without one.
     desc = next(d for d in (describe(pn, True), describe('', True), describe(pn, False), describe('', False))
                 if len(d) <= MAX_DESC[lang])
-    assert len(desc) <= MAX_DESC[lang], (rec['id'], lang, len(desc), desc)
     titles = {x: rec['name'][x] for x in LANGS}
     fm = ['---', f'title: {bp.quote(title)}', f'description: {bp.quote(desc)}', f'appliesTo: {bp.quote(applies(lang))}',
           f'caveat: {bp.quote(caveat(lang))}', f'lastVerified: {TODAY}', 'aliases:']
