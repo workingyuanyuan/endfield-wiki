@@ -1728,7 +1728,6 @@ def innkeeping(lang):
             '| --- | --- | --- | --- | --- |']
     for t in sorted(R['themes'], key=lambda t: (t['type'], t['level'])):
         out.append(f"| {t['name'][lang]} | {t['level']} | {inline(t['menu'][lang])} | {hot(t)} | {inline(t['effect'][lang]) if t['effect'] else '–'} |")
-    recipe_name = {d['id']: I(d['id']) for d in R['dishes']}
     out += ['', L(f'Each star of a {th} needs the score shown. A {th} gives a recipe at 2 stars and another at 4, and other rewards that add up over the five stars:',
                   f'每顆評星需要達到表中分數。{th}在 2 星與 4 星各給一份食譜，其他獎勵為五顆星合計：',
                   f'★ごとに表のスコアが必要。{th}は★2と★4でレシピを1つずつ与え、その他の報酬は★5つ分の合計である。',
@@ -1745,7 +1744,7 @@ def innkeeping(lang):
             for r in s:
                 if not r['id'].startswith('item_inn_recipe_'):
                     tot[r['id']] = tot.get(r['id'], 0) + r['count']
-        rec = sep.join(f"{recipe_name[d['id']]} ★{d['star']}" for d in sorted(dish_of.get(t['id'], []), key=lambda d: d['star']))
+        rec = sep.join(f"{I(d['id'])} ★{d['star']}" for d in sorted(dish_of.get(t['id'], []), key=lambda d: d['star']))
         oth = sep.join(f'{I(i)} {n(c)}' for i, c in sorted(tot.items(), key=lambda kv: (kv[0] != R['inn']['currency'], kv[0])))
         out.append(f"| {t['name'][lang]} | {' / '.join(n(s) for s in t['scores'])} | {rec} | {oth} | {inline(t['bonus'][lang]) if t['bonus'] else '–'} |")
 
