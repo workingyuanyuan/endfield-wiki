@@ -1046,13 +1046,12 @@ def materials(lang):
     assert len(extraction) == 1, extraction
     ext = extraction.pop()
     gc = T('Growth Chamber')
-    st = seed
     out += ['', f'## {T("Rare Materials")}', '',
-            L(f'Every plant also grows in the {gc} of the Dijiang from its {st}; a {st} comes only from extraction in the {gc} ({ext}).',
-              f'每種植物都能在帝江號的{gc}由對應的{st}種出；{st}只能在{gc}提取（{ext}）。',
-              f'どの植物も帝江号の{gc}で対応する{st}から育てられ、{st}は{gc}での抽出でのみ手に入る（{ext}）。',
-              f'모든 식물은 제강호 {gc}에서 해당 {st}로 키울 수 있으며, {josa(st, TOPIC)} {gc} 추출로만 얻는다({ext}).'), '',
-            L('| Plant | Rarity | Seed | Use | Obtained from |', f'| 植物 | 稀有度 | {st} | 用途 | 取得方式 |', f'| 植物 | レア度 | {st} | 用途 | 入手方法 |', f'| 식물 | 희귀도 | {st} | 용도 | 획득 방법 |'),
+            L(f'Every plant also grows in the {gc} of the Dijiang from its {seed}; a {seed} comes only from extraction in the {gc} ({ext}).',
+              f'每種植物都能在帝江號的{gc}由對應的{seed}種出；{seed}只能在{gc}提取（{ext}）。',
+              f'どの植物も帝江号の{gc}で対応する{seed}から育てられ、{seed}は{gc}での抽出でのみ手に入る（{ext}）。',
+              f'모든 식물은 제강호 {gc}에서 해당 {seed}로 키울 수 있으며, {josa(seed, TOPIC)} {gc} 추출로만 얻는다({ext}).'), '',
+            L('| Plant | Rarity | Seed | Use | Obtained from |', f'| 植物 | 稀有度 | {seed} | 用途 | 取得方式 |', f'| 植物 | レア度 | {seed} | 用途 | 入手方法 |', f'| 식물 | 희귀도 | {seed} | 용도 | 획득 방법 |'),
             '| --- | --- | --- | --- | --- |']
     out += [f"| {I(i)} | {M[i]['rarity']} | {I(M[i]['seed'])} | {uses(i)} | {obtained(i)} |" for i in plants]
 
