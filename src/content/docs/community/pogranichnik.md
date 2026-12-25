@@ -6,10 +6,12 @@ aliases:
   - "ポグラニチニク攻略"
   - "포그라니치니크 공략"
   - "骏卫攻略"
-appliesTo: "Version 1.7, CN server; 2 guides by 再见261, Butterfly_Core (Bilibili, published 2026-11-25 to 2026-11-26; read 2026-12-09, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.7, CN server; 3 guides by APEX_银澜, 再见261, Butterfly_Core (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-12-09, 2026-12-16, 2026-12-25)"
+lastVerified: 2026-12-25
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【银澜/终末地】1.7上半物理队攻略 (Bilibili, APEX_银澜, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV12z1uziEzS/
   - title: "配上新装备后，骏卫直接变成终末地 2.0 的角色！ (Bilibili, 再见261, 2026-11-26)"
     url: https://www.bilibili.com/video/BV15AymzQESE/
   - title: "骏卫超级加强 (Bilibili, Butterfly_Core, 2026-11-25)"
@@ -17,6 +19,14 @@ sources:
 ---
 
 ## Weapons and gear
+
+|  | [APEX_银澜](https://www.bilibili.com/video/BV12z1uziEzS/) |
+| --- | --- |
+| Reason | The creator advises against Thunderberge on Ember, because it gets in the way of her own combo skill. |
+| Tip | The fourth piece beside Grizzled Edge on Endministrator: Bonekrusha Mask if you time bursts to the Stagger, Æthertech Stabilizer if you do not. |
+| Reason | From the creator's tests of two weapons on Pogranichnik: Never Rest at high potential gives slightly more team damage, at low potential Thermite Cutter may be slightly ahead; the first raises his own damage a lot, the second buffs the team a little more. |
+| Reason | With neither of them, Pogranichnik can use Fortmaker for its energy, but its main attribute does not match, and the creator finds it no longer fits the new gear well. |
+| Tip | Argent Flow takes his signature weapon or the pass weapon; an Arts Intensity set or a damage set makes little difference. |
 
 |  | [再见261](https://www.bilibili.com/video/BV15AymzQESE/) |
 | --- | --- |
@@ -57,6 +67,33 @@ sources:
 | --- | --- |
 | Reason | In the old physical teams Pogranichnik was just a tool for applying Breach, so he needed little investment; he never had fitting gear and could not deal damage. |
 | Tip | Without Argent Flow, Pogranichnik still has to apply Breach; the new Frontiers pieces include a kit with Arts Intensity, which adds some Arts Intensity over before to strengthen Breach, so it is a buff for him there too. |
+
+### Endministrator and Da Pan dual-DPS team
+
+|  | [APEX_银澜](https://www.bilibili.com/video/BV12z1uziEzS/) |
+| --- | --- |
+| Members | [Ember](/operators/ember/) + [Endministrator](/operators/endministrator/) + [Da Pan](/operators/da-pan/) or [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | Ember is the controlled operator in the demo; if you do not want Da Pan, keep Endministrator as the only damage dealer and bring Chen Qianyu |
+| Tip | If ultimates are ready at the start, open with Pogranichnik's and then Da Pan's; the creator's reason is that Da Pan's shortens the cooldown of his next combo skill. That comes from his talent Salty or Mild, unlocked at Promotion II: the last sequence of the ultimate has to hit to give Prep Ingredients, and the combo skill then has to hit while he has it. |
+| Tip | Let Pogranichnik apply Breach first and place Endministrator's Originium Crystal after it; the damage is very high at that point. |
+| Reason | This team needs little energy, so cold and warm starts are much the same, at most two Vulnerability stacks apart. |
+
+| Operator | Weapon (APEX_银澜) | Gear set | Note |
+| --- | --- | --- | --- |
+| Ember | Phantom Pain or Sundered Prince or Exemplar | Swordmancer or LYNX | pick an offensive weapon if you can, as defensive ones cost a lot of damage; for survival Former Finery beats Finishing Call. If she is not sturdy enough, switch to LYNX for damage reduction |
+| Endministrator | Grand Vision or Eminent Repute | Type 50 Yinglung or Grizzled Edge | as sub-DPS built around the ultimate, take Chen Qianyu's Type 50 Yinglung gear and use only Grand Vision, since the effect of Eminent Repute does not trigger; as main DPS wear Grizzled Edge, and the two weapons are close |
+| Da Pan | Exemplar | Æthertech or Swordmancer or Grizzled Edge | Æthertech Plating, two Æthertech Analysis Band and Hot Work gloves; Swordmancer if Stagger builds too slowly, or borrow Mi Fu's Grizzled Edge set |
+| Pogranichnik | Never Rest or Thermite Cutter or Fortmaker | Frontiers | Frontiers LITE Armor and two Frontiers Compressed Slab; the gloves depend on his potential: Frontiers LITE Gloves if he needs energy, Deep Rampart Gauntlets for Arts Intensity if he does not |
+
+### With Argent Flow
+
+|  | APEX_银澜 |
+| --- | --- |
+| Members | [Argent Flow](/operators/argent-flow/) + [Endministrator](/operators/endministrator/) or [Arcane](/operators/arcane/) + [Da Pan](/operators/da-pan/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | Argent Flow replaces Ember; when running Argent Flow, Arcane can also take the place of Endministrator, in any gear that puts her in the Will form |
+| Reason | The swap suits you if Vulnerability is not short, but the creator says it is: without his ultimate, Argent Flow adds far fewer stacks per round than Ember. |
+| Tip | Argent Flow's enhanced battle skill must not be interrupted. |
+| Reason | For everyday play the creator prefers the Ember team: the Argent Flow team hits a little harder but has no sustain and he is fragile, which makes restless bosses hard; with Ember you can all but ignore what the boss does. |
 
 ### physical team
 

@@ -5,12 +5,14 @@ aliases:
   - "提弗洛斯攻略"
   - "ティフォロス攻略"
   - "티프로스 공략"
-appliesTo: "Version 1.7, CN server; 2 guides by YZ-月咒 (Bilibili, published 2026-11-26 to 2026-11-28; read 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.7, CN server; 3 guides by YZ-月咒, 春风满马 (Bilibili, published 2026-11-26 to 2026-11-28; read 2026-12-16, 2026-12-24)"
+lastVerified: 2026-12-24
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【无诀自然队】提弗洛斯x小刻x佩丽卡x梨诺| 懒人公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1xo1KztEmF/
+  - title: "【明日方舟终末地】降龙十四箭！提诀双C队的最佳润滑！小刻懒人轴手法教学 (Bilibili, 春风满马, 2026-11-27)"
+    url: https://www.bilibili.com/video/BV1Ey1xzMEy7/
   - title: "【新自然队】提弗洛斯x小刻x诀x梨诺| 懒人公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1zFySzaEFF/
   - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
@@ -43,6 +45,13 @@ sources:
 | Reason | The creator points out that Liino's Eternal Xiranite and Kay's Frontiers both give Typhoeus a damage-bonus multiplier, a very sizeable gain. |
 | Tip | With Gilberta in place of Liino, the creator suggests the Eternal Xiranite charge set with Detonation Unit or her signature weapon; or Swordmancer (a charge armor and other charge pieces), again with Detonation Unit or the signature weapon. |
 
+|  | [春风满马](https://www.bilibili.com/video/BV1Ey1xzMEy7/) |
+| --- | --- |
+| Tip | With Sweet Deal Kay charges a little slowly, but three Frontiers pieces and Rift Trekker Silver Blade keep up; to avoid crafting a new piece, Redeemer Seal still works. The Frontiers blueprints have to be obtained again. |
+| Tip | Typhoeus need not stack Ultimate Gain Efficiency on purpose; the creator's reason is that each airborne arrow that consumes Nature Infliction gives her 12 extra Ultimate Energy, so the infliction also decides whether her ultimate is ready in time. |
+| Reason | This team has little Corrosion, so the creator puts Arcane in Tide Surge, whose set effect is active almost throughout. |
+| Reason | Liino can keep her two main-attribute plates; the creator's reason is that three combo skills already give plenty of Ultimate Energy, so meeting the charge requirement is enough. |
+
 | Item | Gain ([YZ-月咒](https://www.bilibili.com/video/BV1zFySzaEFF/)) | Conditions |
 | --- | --- | --- |
 | Umbra of Frigid Eventide | at max potential, team strength is about 125%–130% of that with the signature weapon at potential 0 | relative: Umbra of Frigid Eventide at potential 0 counted as 100%; Typhoeus's signature weapon |
@@ -56,6 +65,10 @@ sources:
 | Tip | Typhoeus's gauntlet can be swapped for a non-set one with Agility and Nature DMG. |
 
 ## Teams and rotations
+
+|  | [春风满马](https://www.bilibili.com/video/BV1Ey1xzMEy7/) |
+| --- | --- |
+| Reason | The creator finds that Kay does her job of returning SP, adding inflictions and raising Arts DMG, but that the lift she gives a team is not dramatic; she is more of an all-round support. |
 
 ### Nature team without Jue
 
@@ -132,6 +145,95 @@ sources:
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA (or Frontiers Analyzer) and Rift Trekker Silver Blade, cutting her combo cooldown to the minimum, combo skill to Mastery 3 first (6 s cooldown); the signature or the pass weapon, Beacon of Duty if you have neither, while JET cannot meet her charge needs; the charge minimum on screen (affected by Liino at potential 1; her own 100% plus gear): 201.82%/206.33% at potential 0, 171.54%/175.38% at potential 4 |
 | Perlica | Stanza of Memorials | Qingbo | Qingbo Light Armor, Hot Work Gloves (or Æthertech Gloves) and two Qingbo Cask; her skills need not be raised; artifice: Arts Intensity first; charge minimum (affected by Liino at potential 1; her own 100% plus gear): 115.40%/118.17% at potential 0, 100.00%/100.44% at potential 2 |
 | Liino | Bedazzling Night Debut or Golden Age | Eternal Xiranite | in this team, three Eternal Xiranite pieces plus LYNX Slab: Eternal Xiranite Light Armor, Eternal Xiranite Hands, LYNX Slab and Eternal Xiranite Bracing Slab T1; at max potential the signature weapon gives about 110% of the team strength with it at potential 0, Golden Age about 84% at potential 0 and 85% at max; skill priority: battle skill = ultimate > combo skill > basic attack, battle skill and ultimate to Mastery 3, where the ATK bonus and the amplification peak; artifice: Ultimate Gain Efficiency = Will = main attribute > Agility; charge minimum: 161.09% at potential 0, 163.77% at potential 1, 136.92% at potential 4 |
+
+### Typhoeus, Arcane, Kay and Liino
+
+|  | 春风满马 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Liino](/operators/liino/) |
+| Note | Arcane in the Intellect form |
+
+#### Cold start, first charge round: 9 arrows
+
+|  | Operator | Action | Keys (PC) | When and how (春风满马) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key |  |
+| 2 | Arcane | Battle skill | Number key | triggers Kay's combo skill |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Arcane | Combo skill | E | wait about 2 s first, until Kay's combo cooldown is half over |
+| 5 | Arcane | Battle skill | Number key | the enhanced battle skill, which triggers Kay's combo skill again |
+| 6 | Kay | Combo skill | E |  |
+| 7 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off and fire 4 arrows |
+| 8 | Typhoeus | Combo skill → Basic attack | E → left click | 5 more arrows |
+| 9 | Kay | Combo skill | E | as soon as it is ready during the flight; three of Kay's Weapons are then on the field |
+
+#### Cold start, second charge round: 5 arrows
+
+|  | Operator | Action | Keys (PC) | When and how (春风满马) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill | Number key | after a few basic attacks by Typhoeus, once Kay's combo skill is ready; salvages the 3 Weapons and applies Combustion, triggering the combo skills of Kay, Arcane and Liino |
+| 2 | Kay | Combo skill | E |  |
+| 3 | Arcane | Combo skill | E | about 2 s late, to give Kay's combo cooldown time |
+| 4 | Liino | Combo skill | E |  |
+| 5 | Arcane | Battle skill | Number key | the enhanced battle skill, which triggers Kay's combo skill again |
+| 6 | Kay | Combo skill | E |  |
+| 7 | Typhoeus | Combo skill | E | once it is off cooldown; use basic attacks or reposition until then |
+| 8 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off and fire 5 arrows |
+| 9 | Kay | Combo skill | E | as soon as it triggers |
+
+#### Cold start, end of the charging
+
+|  | Operator | Action | Keys (PC) | When and how (春风满马) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill | Number key | after Typhoeus lands and Kay has thrown 3 Weapons again; triggers the combo skills of Arcane and Liino |
+| 2 | Arcane | Combo skill | E |  |
+| 3 | Liino | Combo skill | E |  |
+| 4 | Arcane | Battle skill | Number key |  |
+| 5 | Typhoeus | Combo skill | E | as soon as it is ready, but do not take off yet |
+
+#### Cold start, burst: 14 arrows
+
+|  | Operator | Action | Keys (PC) | When and how (春风满马) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Ultimate | Hold number key | once Liino's combo skill is off cooldown; its Corrosion triggers that skill |
+| 2 | Liino | Combo skill | E |  |
+| 3 | Kay | Ultimate | Hold number key | triggers Arcane's combo skill |
+| 4 | Arcane | Combo skill → Battle skill | E → number key |  |
+| 5 | Liino | Ultimate | Hold number key |  |
+| 6 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off and fire 4 arrows |
+| 7 | Typhoeus | Combo skill → Basic attack | E → left click | 5 more arrows |
+| 8 | Typhoeus | Ultimate → Basic attack | Hold number key → left click | another 5 arrows |
+| Note |  |  |  | Arcane's second ultimate cast can go in at any point here |
+
+#### Warm start
+
+|  | Operator | Action | Keys (PC) | When and how (春风满马) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Ultimate | Hold number key | close in on the boss first |
+| 2 | Arcane | Ultimate | Hold number key |  |
+| 3 | Kay | Ultimate | Hold number key |  |
+| 4 | Kay | Combo skill | E | use up every combo skill that triggers |
+| 5 | Arcane | Combo skill | E |  |
+| 6 | Arcane | Battle skill | Number key | the enhanced battle skill |
+| 7 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off and fire 4 arrows |
+| 8 | Typhoeus | Combo skill → Basic attack | E → left click | 5 arrows after the reset |
+| 9 | Typhoeus | Ultimate → Basic attack | Hold number key → left click | the moment the last arrow leaves; stay airborne for 5 more |
+| Note |  |  |  | if Arcane's second ultimate cast is still available, finish with it |
+
+|  | 春风满马 |
+| --- | --- |
+| Reason | Kay's combo skill triggers often, which together with the inflictions from Arcane and Typhoeus's firing rhythm makes a fairly complete loop. |
+| Tip | If Typhoeus's ultimate looks slightly short of energy during the burst, use Arcane's battle skill once more; the extra Nature Infliction also gives Typhoeus a little more damage. |
+| Tip | The creator's rules of thumb: use Kay's combo skill as soon as it is ready rather than holding it, and delay Arcane's by about 2 s where possible so that Kay's next one lines up. |
+| Reason | The second charge round fires only 5 arrows, to fill in damage and top up the energy the ultimate needs. |
+| Tip | If the boss survives the warm start, go back to the cold-start loop: after every three of Kay's combo skills her battle skill can salvage the Weapons, and the other skills follow as they come off cooldown. |
+
+| Operator | Weapon (春风满马) | Gear set | Note |
+| --- | --- | --- | --- |
+| Typhoeus | Umbra of Frigid Eventide or Suffering's End | Deep Rampart | Deep Rampart Armor, Deep Rampart Gauntlets, Deep Rampart Comms and LYNX Slab |
+| Arcane | Type 42: Solemn Phalanx or Junction Point | Tide Surge | Tide Fall Light Armor T1, Deepsink Gloves, Turbid Cutting Torch T1 and LYNX Slab |
+| Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA, plus Rift Trekker Silver Blade or Redeemer Seal |
+| Liino | Bedazzling Night Debut or Golden Age | — | Eternal Xiranite Light Armor, Eternal Xiranite Hands and two LYNX Slab |
 
 ### new Nature team
 

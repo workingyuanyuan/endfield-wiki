@@ -6,10 +6,12 @@ aliases:
   - "管理人攻略"
   - "관리자 공략"
   - "管理员攻略"
-appliesTo: "Version 1.7, CN server; 1 guide by 高蒯滇 (Bilibili, published 2026-12-05; read 2026-12-17)"
-lastVerified: 2026-12-17
+appliesTo: "Version 1.7, CN server; 2 guides by 塔里木香giao, 高蒯滇 (Bilibili, published 2026-12-05 to 2026-12-18; read 2026-12-17, 2026-12-25)"
+lastVerified: 2026-12-25
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【思路详解】带你从0认识物理队 (Bilibili, 塔里木香giao, 2026-12-18)"
+    url: https://www.bilibili.com/video/BV1qBUbzSEdb/
   - title: "【终末地】混伤大运！洛管明洁冷热启动轴分享 (Bilibili, 高蒯滇, 2026-12-05)"
     url: https://www.bilibili.com/video/BV1Hiktz6EHN/
   - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
@@ -35,6 +37,13 @@ sources:
 
 ## Weapons and gear
 
+|  | [塔里木香giao](https://www.bilibili.com/video/BV1qBUbzSEdb/) |
+| --- | --- |
+| Tip | Argent Flow wears Pulser Labs as standard; his combo skill has a long cooldown that slows a Physical team's loop, so Qingbo is worth considering to shorten it. |
+| Tip | Mi Fu: Grizzled Edge plus one Swordmancer piece, with her signature Amaranthine Tassel first and Exemplar second; Da Pan: three Æthertech pieces plus Hot Work gloves, with Exemplar, or Ancient Canal without it. |
+| Reason | The creator does not favor Never Rest on Pogranichnik: it mainly raises damage, his own is low, and the team gains less than from Thermite Cutter; the energy and Arts Intensity of Fortmaker are also more comfortable. It is usable if he is not short of energy, but getting the most from it takes a very well-built Pogranichnik. |
+| Tip | In a later comment the creator adds, after looking into it a little, that Grizzled Edge also works on Da Pan. |
+
 |  | [高蒯滇](https://www.bilibili.com/video/BV1Hiktz6EHN/) |
 | --- | --- |
 | Reason | The burst rotation applies one Corrosion, so Arts Intensity on Gilberta has some value. |
@@ -49,9 +58,70 @@ sources:
 
 ## Teams and rotations
 
+|  | [塔里木香giao](https://www.bilibili.com/video/BV1qBUbzSEdb/) |
+| --- | --- |
+| Reason | How the creator sums up Physical damage: stack Vulnerability, spend it on Breach so the enemy takes more Physical damage, stack it again, then spend it all on Crush; skipping Breach and going straight from stacks to Crush also works. |
+| Tip | Get the most Vulnerability stacks for the least SP: before casting a battle skill, check whether a teammate's combo skill is off cooldown, unless SP is overflowing. |
+| Reason | The creator rates Lifeng below the five-star Mimino here: his battle skill adds Vulnerability only on the last hit and is easy to miss, at potential 0 its Physical Susceptibility needs a target without Vulnerability, and he is short of energy and damage. |
+| Tip | A Physical team that has Argent Flow always brings him, in place of Pogranichnik; the creator says SP then gets tight, and if it runs short, replace Mimino instead. |
+| Reason | Mi Fu fills the same role as Endministrator and is much simpler to play: at 3 Vulnerability stacks her combo skill is up, then the battle skill goes straight into Crush, with no crystal to manage. |
+| Reason | Da Pan's Crush comes from his combo skill, which costs no SP but has a cooldown to wait for, so bad timing wastes Vulnerability; the creator adds that they have not played him much. |
+| Tip | Ember and Catcher are survival picks, for when staying alive is the problem; Ember is the easier of the two, since her combo skill triggers when the controlled operator is hit. |
+| Reason | On damage alone the creator sees little between Mi Fu and Endministrator; Endministrator needs a planned rotation, and with a poor one falls behind Mi Fu, who needs none. |
+| Reason | The creator advises against Rossi in a pure Physical team: she gains little from its buffs and gives the team less than other Physical operators. |
+
 |  | [高蒯滇](https://www.bilibili.com/video/BV1Hiktz6EHN/) |
 | --- | --- |
 | Reason | This team certainly out-damages the team of Rossi, Tangtang, Gilberta and Perlica, which wins on being simple to play. |
+
+### Starter Physical team
+
+|  | 塔里木香giao |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | new and returning players can build it from free operators; Pogranichnik is a standard six-star, available from the standard selector if you have not pulled him |
+
+#### 444 rotation: a 4-stack Breach, then two 4-stack Crushes
+
+|  | Operator | Action | Keys (PC) | When and how (塔里木香giao) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key |  |
+| 2 | Chen Qianyu | Battle skill | Number key | with the combo skills it triggers, 3 Vulnerability stacks; this round goes to Breach, so losing the crystal does not matter |
+| 3 | Chen Qianyu | Battle skill | Number key | once her combo skill is ready again; brings it to 4 stacks |
+| 4 | Pogranichnik | Battle skill | Number key | 4-stack Breach, which also triggers his combo skill |
+| 5 | Pogranichnik | Combo skill | E | hold it until after the Breach; adds 1 stack |
+| 6 |  |  |  | wait for Chen Qianyu's combo skill, then add 3 more stacks with her and Mimino's battle and combo skills |
+| 7 | Mimino | Battle skill | Number key | prepares the next 4-stack Crush and fills her ultimate |
+| 8 | Chen Qianyu | Ultimate | Hold number key |  |
+| 9 | Endministrator | Battle skill | Number key | first 4-stack Crush |
+| 10 | Pogranichnik | Ultimate | Hold number key | whenever it is ready |
+| 11 | Chen Qianyu | Battle skill → Combo skill | Number key → E | wait until Mimino's combo skill is off cooldown; this triggers it |
+| 12 | Mimino | Combo skill | E | 3 stacks |
+| 13 | Mimino | Ultimate | Hold number key | 4 stacks |
+| 14 | Endministrator | Battle skill | Number key | second 4-stack Crush, before the Breach effect runs out |
+| Note |  |  |  | Pogranichnik has max potential in the demo; at potential 0 the creator says a change of gear is enough. Combo skills are best maxed, or cooldowns get in the way. The creator calls it advanced and not well suited to beginners |
+
+|  | 塔里木香giao |
+| --- | --- |
+| Reason | The creator calls Chen Qianyu the core of the team, the last one to swap out: well built, her combo skill has a very short cooldown, so it keeps adding Vulnerability and triggers teammates' combo skills. |
+| Tip | Short rotation: Mimino sticks her bomb on with the battle skill, Chen Qianyu's battle and combo skills add two Vulnerability stacks and trigger Mimino's combo skill for the third, then Endministrator uses Crush. |
+| Tip | Set the combo skill priority on the team screen, or change the order of the team, so that Mimino's combo skill goes before Endministrator's and does not use up the crystal; when the stacks go to Breach first, this does not matter. |
+| Tip | Use Pogranichnik's ultimate as soon as it is ready; keep Mimino's for just before Endministrator's burst, where it adds Vulnerability and raises the damage. |
+| Reason | The 44 rotation (one 4-stack Breach, one 4-stack Crush) is normally enough; 443 and 444 are advanced: they need Chen Qianyu at max potential with a maxed combo skill, short combo cooldowns on the others, and enough energy, and fitting the second 4-stack Crush inside the Breach is still tight. |
+
+| Operator | Weapon (塔里木香giao) | Gear set | Note |
+| --- | --- | --- | --- |
+| Endministrator | Grand Vision | Grizzled Edge or Swordmancer or Bonekrusha | three Grizzled Edge pieces and Æthertech Gloves for damage; three Swordmancer pieces until you unlock them. Bonekrusha is for bursting inside the Stagger window, which has to be timed; the creator calls it a fun option |
+| Chen Qianyu | Lupine Scarlet or Glorious Memory or Rapid Ascent or Sundering Steel | Swordmancer or Qingbo or Type 50 Yinglung | three Swordmancer pieces and Redeemer Gloves for ultimate damage and some Stagger; Qingbo shortens the combo cooldown; Type 50 Yinglung trades Stagger for damage and deals the most of the three |
+| Mimino | Star of Tomorrow | Eternal Xiranite | the creator's own mix, built for ultimate energy; the free signature weapon is all she needs |
+| Pogranichnik | Thermite Cutter or Fortmaker | Frontiers or Hot Work | Hot Work until Frontiers is unlocked; for the biggest burst, three Hot Work pieces stack Arts Intensity, which strengthens Breach |
+
+### Mi Fu Physical team
+
+|  | 塔里木香giao |
+| --- | --- |
+| Members | [Mi Fu](/operators/mi-fu/) + [Argent Flow](/operators/argent-flow/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) |
+| Note | without Pogranichnik and Endministrator there is no Breach window or crystal to track: apply the buffs and use Crush; SP runs short, so land more Final Strikes |
 
 ### Rossi, Endministrator, Argent Flow and Gilberta
 
@@ -181,3 +251,11 @@ sources:
 | Rossi | — | MI Security | for everyday play two Crit Rate kits, since crits are steadier; for maximum damage, Ultimate DMG Bonus kits from Type 50 Yinglung or Swordmancer |
 | Gilberta | — | Eternal Xiranite | three Eternal Xiranite pieces with Ultimate Gain Efficiency plus a Hot Work kit with Arts Intensity |
 | Argent Flow | Lunar Calling | Frontiers | the Frontiers set, two pieces with Ultimate Gain Efficiency and one with Arts Intensity; for a cold start the fourth piece is a Pulser Labs charge kit, and for a warm start it can be an Arts Intensity kit |
+
+## Playing tips
+
+|  | [塔里木香giao](https://www.bilibili.com/video/BV1qBUbzSEdb/) |
+| --- | --- |
+| Tip | When Endministrator's combo skill lights up, do not cast it at once: let teammates stack enough Vulnerability first, then place the Originium Crystal and use the battle skill to break it and spend the stacks in one hit. |
+| Tip | Chen Qianyu's ultimate does not break the Originium Crystal, so place the crystal, use her ultimate, and only then let Endministrator break it with the battle skill. |
+| Tip | Endministrator's ultimate can be used whenever it is ready, or to break the crystal for the ATK bonus before the battle skill. |

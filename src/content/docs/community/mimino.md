@@ -6,8 +6,8 @@ aliases:
   - "ミミノ攻略"
   - "미미노 공략"
   - "米米诺攻略"
-appliesTo: "Version 1.7, CN server; 6 guides by YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, 春风满马, 梦轩dada, 大毛猴猴 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22, 2026-12-23)"
-lastVerified: 2026-12-23
+appliesTo: "Version 1.7, CN server; 7 guides by YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, APEX_银澜, 春风满马, 梦轩dada, 大毛猴猴 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24)"
+lastVerified: 2026-12-24
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 萌新-blbl, InorI_望, 2026-12-19)"
@@ -16,6 +16,8 @@ sources:
     url: https://www.bilibili.com/video/BV1rtU7zoE8t/
   - title: "【明日方舟·终末地】米米诺·角色攻略·武器/装备/配装/配队 一图流 (Bilibili, 猫冬MT, 2026-12-18)"
     url: https://www.bilibili.com/video/BV1XGUhzLE3V/
+  - title: "【终末地】学会这套，你也能随手百万核爆！米米诺物理队冷、热启动教学 (Bilibili, APEX_银澜, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1udmRzgELg/
   - title: "【明日方舟终末地】免费物理补强？萌新必组！米米诺上手攻略一图流 含技能解析 武器装备 配队推荐 (Bilibili, 春风满马, 2026-12-16)"
     url: https://www.bilibili.com/video/BV17nm2zwEVy/
   - title: "【终末地】米米诺首发攻略！物理队踢谁？还能进什么队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎么获取 (Bilibili, 梦轩dada, 2026-12-16)"
@@ -113,6 +115,14 @@ sources:
 | Tip | Artificing targets: Eternal Xiranite Light Armor at Will +3 and ultimate charge +3; Eternal Xiranite HVY Gauntlets at Will +3, Strength 1+ and ultimate charge +3. |
 | Tip | Artificing targets: Eternal Xiranite Bracing Slab at Will +3 and secondary attribute +3; Pulser Labs Armor Slab at Will +3, Strength 1+ and ultimate charge +3. |
 
+|  | [APEX_银澜](https://www.bilibili.com/video/BV1udmRzgELg/) |
+| --- | --- |
+| Reason | With four fully artificed Eternal Xiranite pieces and a max-potential Star of Tomorrow, Mimino lands right on 600 Will, enough for the full extra Physical Susceptibility of her ultimate. |
+| Tip | With Pulser Labs Armor Slab swapped in but nothing artificed, Pogranichnik has 157.4% Ultimate Gain Efficiency in total (base 100% included), a little short of 165%; make up the rest by artificing that stat. |
+| Tip | For Pogranichnik's total Ultimate Gain Efficiency the creator suggests 140% or more at potential 4 to 5 and 165% or more at potential 0 to 3; this is an estimate for a single target and a cold start, with both openings hitting and one combo skill from Pogranichnik. |
+| Tip | To check in a fight whether the energy is enough, watch the second half: if the ultimates of Mimino and Pogranichnik light up together, it is. |
+| Tip | Without his signature weapon, the pass weapon will do for Argent Flow. |
+
 | Item | Gain ([春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/)) | Conditions |
 | --- | --- | --- |
 | Star of Tomorrow | a team-wide Physical and Arts DMG bonus of up to 18.2% | with full stats; for 20 s after the wearer applies Vulnerability or Arts Infliction to an enemy |
@@ -152,6 +162,10 @@ sources:
 | Reason | Mimino's job is giving a Physical team Amp and Susceptibility; taken together with Chen Qianyu she slots into nearly any Physical team, needs modest investment that suits free players, and gets a working Physical team together fast. |
 | Tip | To make Mimino's combo skill trigger reliably, a Physical team needs one sub-DPS who applies Lift, Knock Down, Immobilization or Solidification to the enemy carrying her Defender (Lift and Knock Down need a Vulnerability stack on it first); her own battle skill refunds 50 SP, and her ultimate applies Vulnerability and a Force Lift. |
 | Tip | In a mixed Physical and Arts team (such as Argent Flow or Rossi with Mimino) she still gives the Physical half a decent boost, enough to make do when you really lack operators; to get all she offers, though, build around Physical damage. |
+
+|  | [APEX_银澜](https://www.bilibili.com/video/BV1udmRzgELg/) |
+| --- | --- |
+| Reason | Between Chen Qianyu and Endministrator the creator now leans to Endministrator: Argent Flow boosts Crush, which separates two operators who used to be close, and Chen Qianyu has to wait for Mimino's combo skill, so her own short combo cooldown is hard to exploit. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/) |
 | --- | --- |
@@ -406,6 +420,92 @@ sources:
 | --- | --- |
 | Members | [Endministrator](/operators/endministrator/) or [Da Pan](/operators/da-pan/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Ardelia](/operators/ardelia/) or [Catcher](/operators/catcher/) or [Ember](/operators/ember/) |
 | Note | the main team goes for maximum damage; early in the game or when you keep dying, keep Chen Qianyu and Mimino and give slot four to someone who heals or shields, such as Ardelia, Ember or the 4-star Catcher |
+
+### Mimino Physical team
+
+|  | APEX_银澜 |
+| --- | --- |
+| Members | [Argent Flow](/operators/argent-flow/) + [Mimino](/operators/mimino/) + [Endministrator](/operators/endministrator/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | Mimino is the controlled operator in the demo |
+
+#### Cold start, first half
+
+|  | Operator | Action | Keys (PC) | When and how (APEX_银澜) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | stick the Portable Defender on the target and check for the purple mark |
+| 2 | Argent Flow | Battle skill | Number key | the normal form: the target is not Vulnerable yet, so it applies stack 1 and triggers Argent Flow's combo skill |
+| 3 | Argent Flow | Combo skill | E |  |
+| 4 | Endministrator | Combo skill | E |  |
+| 5 | Argent Flow | Battle skill | Number key | Bolt Rush, which the combo skill switches it to |
+| 6 | Argent Flow | Battle skill | Number key | the normal form again; its Lift triggers Mimino's combo skill |
+| 7 | Mimino | Combo skill | E | wait for the enhanced Defender to explode, which brings Vulnerability to 4 stacks |
+| 8 | Pogranichnik | Battle skill | Number key | Breach, which returns SP |
+| 9 | Pogranichnik | Combo skill | E |  |
+
+#### Cold start, second half
+
+|  | Operator | Action | Keys (PC) | When and how (APEX_银澜) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | stick the Portable Defender on the target and check for the purple mark |
+| 2 | Argent Flow | Battle skill | Number key | the normal form: the target is not Vulnerable yet, so it applies stack 1 and triggers Argent Flow's combo skill |
+| 3 | Argent Flow | Combo skill | E |  |
+| 4 | Endministrator | Combo skill | E |  |
+| 5 | Argent Flow | Battle skill | Number key | Bolt Rush, which the combo skill switches it to |
+| 6 | Mimino | Ultimate | Hold number key | Lifts the target, which triggers her own combo skill |
+| 7 | Pogranichnik | Ultimate | Hold number key |  |
+| 8 | Mimino | Combo skill | E | hold Endministrator's skills until the DEF-Zone opens and Vulnerability reaches 4 stacks |
+| 9 | Endministrator | Battle skill | Number key | Crush, standing inside the DEF-Zone |
+| 10 | Endministrator | Combo skill | E | puts on an Originium Crystal |
+| 11 | Pogranichnik | Combo skill | E | the extra step used in real fights |
+| 12 | Endministrator | Ultimate | Hold number key | shatters the Originium Crystal |
+| 13 | Argent Flow | Ultimate | Hold number key | applies Vulnerability stack 1 for the next loop |
+| Note |  |  |  | the next loop resumes at Argent Flow's combo skill, then his normal battle skill, then Mimino's battle skill to stick the Defender on |
+
+#### Recovery opening when the Defender misses
+
+|  | Operator | Action | Keys (PC) | When and how (APEX_银澜) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | misses, but the blast on the ground still catches the target |
+| 2 | Argent Flow | Combo skill | E |  |
+| 3 | Endministrator | Combo skill | E |  |
+| 4 | Argent Flow | Battle skill | Number key | Bolt Rush |
+| 5 | Mimino | Battle skill | Number key | stick it on again; this one has to hit |
+| Note |  |  |  | works in either half; carry on with the normal order afterwards |
+
+#### Warm start
+
+|  | Operator | Action | Keys (PC) | When and how (APEX_银澜) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key |  |
+| 2 | Argent Flow | Ultimate | Hold number key |  |
+| 3 | Argent Flow | Combo skill | E |  |
+| 4 | Endministrator | Combo skill | E | press it quickly |
+| 5 | Argent Flow | Battle skill | Number key | Bolt Rush |
+| 6 | Mimino | Battle skill | Number key |  |
+| 7 | Mimino | Ultimate | Hold number key |  |
+| 8 | Mimino | Combo skill | E | wait until the DEF-Zone is fully open before the next step |
+| 9 | Endministrator | Battle skill | Number key | Crush |
+| 10 | Pogranichnik | Combo skill | E |  |
+| 11 | Endministrator | Combo skill | E |  |
+| 12 | Endministrator | Ultimate | Hold number key |  |
+
+|  | APEX_银澜 |
+| --- | --- |
+| Tip | Once the target is Lifted with the Defender on it, do not press Mimino's battle skill again by reflex: that sets it off early. Use her combo skill to shoot it down enhanced. |
+| Reason | Keep Endministrator's combo skill until after the Crush; the creator's reason is that an Originium Crystal placed early is used up by the Vulnerability from Mimino's explosion and is gone before the ultimate. |
+| Reason | The creator credits the size of Endministrator's Crush to three things: the Physical Susceptibility from Mimino's ultimate, the Physical Amp of her enhanced DEF-Zone, and the separate multiplier of Argent Flow's Sunderization. |
+| Tip | If the Defender misses and does not even trigger Argent Flow's combo skill, all you can do is wait for SP and stick it on again. |
+| Tip | In the cold and the warm start alike, hold the Crush until Mimino's DEF-Zone has opened, or it misses the Physical Amp. |
+| Tip | The controlled operator need not be Mimino; pick whoever feels right. |
+| Tip | Mi Fu can replace Endministrator: possibly a little less damage, but a smoother flow. |
+| Reason | Do not save the crystal for the Crush: spent early, Pogranichnik's combo skill after the Crush can bring out a new one for Endministrator's ultimate to shatter, which gives the ultimate a chance at the effects of Grand Vision and Grizzled Edge; the creator considers this the better deal overall. |
+
+| Operator | Weapon (APEX_银澜) | Gear set | Note |
+| --- | --- | --- | --- |
+| Argent Flow | Lunar Calling | Pulser Labs | Pulser Labs Light Armor, Pulser Labs Light Gauntlets, Pulser Labs Armor Slab and LYNX Slab |
+| Mimino | Star of Tomorrow | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Eternal Xiranite Heavy Slab; make sure the ultimate is ready in time first, then look at 600 Will |
+| Endministrator | Grand Vision | Grizzled Edge | Grizzled Edge Armor T1, Grizzled Edge Gauntlets T1, Grizzled Edge Push Knife T1 and Æthertech Stabilizer |
+| Pogranichnik | Never Rest or Thermite Cutter | Frontiers | Frontiers LITE Armor, Frontiers LITE Gloves and two Frontiers Compressed Slab; at potential 0 to 3, swap one Frontiers Compressed Slab for Pulser Labs Armor Slab |
 
 ### New-player team
 
