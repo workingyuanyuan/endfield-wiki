@@ -121,7 +121,6 @@ def page(rec, lang, have):
     title = rec['name'][lang]
     pn = rec['process']['name'][lang]
     where = process_label(rec, lang)
-    # The mission before it tells two missions of one process apart.
     before = rec['prev']['name'][lang] if rec['prev'] else ''
     # The answer line names the mission as its subject; the mission before it tells two missions
     # of one process apart. Too long with the process name: the number of the process says where.
