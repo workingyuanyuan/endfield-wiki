@@ -79,22 +79,18 @@ def title_of(op, lang):
     return L(lang, f"{n}'s file", f'{n}的檔案', f'{n}的档案', f'{n}のプロファイル', f'{n}의 파일')
 
 
-def speaker(who, op, lang):
-    return who[lang] if isinstance(who, dict) else ''
-
-
-def chat_lines(items, op, lang, depth=0):
+def chat_lines(items, lang, depth=0):
     pad = '  ' * depth
     out = []
     for it in items:
         if 'choice' in it:
             for k, branch in enumerate(it['choice'], 1):
                 out.append(pad + '- ' + L(lang, f'Reply {k}', f'回覆{k}', f'回复{k}', f'返信{k}', f'답장 {k}'))
-                out += chat_lines(branch, op, lang, depth + 1)
+                out += chat_lines(branch, lang, depth + 1)
         elif it['speaker'] == 'system':
             out.append(f"{pad}- *{inline(it['text'][lang])}*")
         else:
-            out.append(f"{pad}- **{speaker(it['speaker'], op, lang)}**{L(lang, ': ', '：', '：', '：', ': ')}{inline(it['text'][lang])}")
+            out.append(f"{pad}- **{it['speaker'][lang]}**{L(lang, ': ', '：', '：', '：', ': ')}{inline(it['text'][lang])}")
     return out
 
 
@@ -157,7 +153,7 @@ def page(st, op, lang):
         body += ['', '## ' + L(lang, 'Chats', '聊天', '聊天', 'チャット', '채팅'), '']
         for c in st['chats']:
             body += ['### ' + esc(c['topic'][lang]), '']
-            body += chat_lines(c['lines'], op, lang)
+            body += chat_lines(c['lines'], lang)
             body.append('')
     return '\n'.join(fm + body).rstrip('\n') + '\n'
 
