@@ -2521,7 +2521,6 @@ def monument(lang):
                f'關卡不消耗{sanity}，每個模式或難度只在首次通關時給予獎勵。',
                f'ステージは{sanity}を消費せず、報酬は各モード・難易度の初回クリア時のみ。',
                f'스테이지는 {josa(sanity, OBJ)} 소모하지 않으며, 보상은 모드나 난이도마다 첫 클리어 때만 준다.')
-    blob = bp.GAME_TABLES[0].replace('/tree/', '/blob/')
     notes = []
     for v in sorted({s['version'] for s in series} - {'1.0'}):
         vv = VERSIONS[v]
