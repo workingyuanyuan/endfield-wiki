@@ -433,7 +433,7 @@ sources:
 |  | Operator | Action | Keys (PC) | When and how (APEX_银澜) |
 | --- | --- | --- | --- | --- |
 | 1 | Mimino | Battle skill | Number key | stick the Portable Defender on the target and check for the purple mark |
-| 2 | Argent Flow | Battle skill | Number key | the normal form: Lift |
+| 2 | Argent Flow | Battle skill | Number key | the normal form: the target is not Vulnerable yet, so it applies stack 1 and triggers Argent Flow's combo skill |
 | 3 | Argent Flow | Combo skill | E |  |
 | 4 | Endministrator | Combo skill | E |  |
 | 5 | Argent Flow | Battle skill | Number key | Bolt Rush, which the combo skill switches it to |
@@ -447,7 +447,7 @@ sources:
 |  | Operator | Action | Keys (PC) | When and how (APEX_银澜) |
 | --- | --- | --- | --- | --- |
 | 1 | Mimino | Battle skill | Number key | stick the Portable Defender on the target and check for the purple mark |
-| 2 | Argent Flow | Battle skill | Number key | the normal form: Lift |
+| 2 | Argent Flow | Battle skill | Number key | the normal form: the target is not Vulnerable yet, so it applies stack 1 and triggers Argent Flow's combo skill |
 | 3 | Argent Flow | Combo skill | E |  |
 | 4 | Endministrator | Combo skill | E |  |
 | 5 | Argent Flow | Battle skill | Number key | Bolt Rush, which the combo skill switches it to |

@@ -74,7 +74,7 @@ sources:
 | --- | --- |
 | Members | [Ember](/operators/ember/) + [Endministrator](/operators/endministrator/) + [Da Pan](/operators/da-pan/) or [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) |
 | Note | Ember is the controlled operator in the demo; if you do not want Da Pan, keep Endministrator as the only damage dealer and bring Chen Qianyu |
-| Tip | If ultimates are ready at the start, open with Pogranichnik's and then Da Pan's; the creator's reason is that Da Pan's shortens the cooldown after his next combo skill. |
+| Tip | If ultimates are ready at the start, open with Pogranichnik's and then Da Pan's; the creator's reason is that Da Pan's shortens the cooldown of his next combo skill. That comes from his talent Salty or Mild, unlocked at Promotion II: the last sequence of the ultimate has to hit to give Prep Ingredients, and the combo skill then has to hit while he has it. |
 | Tip | Let Pogranichnik apply Breach first and place Endministrator's Originium Crystal after it; the damage is very high at that point. |
 | Reason | This team needs little energy, so cold and warm starts are much the same, at most two Vulnerability stacks apart. |
 
@@ -82,7 +82,7 @@ sources:
 | --- | --- | --- | --- |
 | Ember | Phantom Pain or Sundered Prince or Exemplar | Swordmancer or LYNX | pick an offensive weapon if you can, as defensive ones cost a lot of damage; for survival Former Finery beats Finishing Call. If she is not sturdy enough, switch to LYNX for damage reduction |
 | Endministrator | Grand Vision or Eminent Repute | Type 50 Yinglung or Grizzled Edge | as sub-DPS built around the ultimate, take Chen Qianyu's Type 50 Yinglung gear and use only Grand Vision, since the effect of Eminent Repute does not trigger; as main DPS wear Grizzled Edge, and the two weapons are close |
-| Da Pan | Exemplar or Ancient Canal | Æthertech or Swordmancer or Grizzled Edge | Æthertech Plating, two Æthertech Analysis Band and Hot Work gloves; Swordmancer if Stagger builds too slowly, or borrow Mi Fu's Grizzled Edge set |
+| Da Pan | Exemplar | Æthertech or Swordmancer or Grizzled Edge | Æthertech Plating, two Æthertech Analysis Band and Hot Work gloves; Swordmancer if Stagger builds too slowly, or borrow Mi Fu's Grizzled Edge set |
 | Pogranichnik | Never Rest or Thermite Cutter or Fortmaker | Frontiers | Frontiers LITE Armor and two Frontiers Compressed Slab; the gloves depend on his potential: Frontiers LITE Gloves if he needs energy, Deep Rampart Gauntlets for Arts Intensity if he does not |
 
 ### With Argent Flow

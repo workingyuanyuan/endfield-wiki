@@ -80,7 +80,7 @@ sources:
 | Reason | Gilberta is fine with the 5-star Stanza of Memorials: the creator's reason is that her energy need is low to begin with and she can wear four pieces of energy gear, so ordinary rotations do not run short without her signature weapon. |
 | Tip | The exceptions: some rotations that chase the ceiling want Gilberta on Arts Intensity, and some Typhoeus teams use her ultimate like a battle skill; there the energy of her signature weapon is badly needed. |
 | Tip | For more damage from Si, she can wear Type 50 Yinglung and play three charge rounds to one burst; the energy still falls slightly short, so use the burst order of the two-round version to make it up. At potential 4 the armor is Type 50 Yinglung Soft Armor. |
-| Tip | With the other opening for the charge rounds, Si wears Type 50 Yinglung Soft Armor, Type 50 Yinglung Hands PPE, Type 50 Yinglung Beacon and Redeemer Seal. |
+| Tip | In the demo of the other opening for the charge rounds, Si wears Type 50 Yinglung Soft Armor, Type 50 Yinglung Hands PPE, Type 50 Yinglung Beacon and Redeemer Seal; the creator's build chart marks Type 50 Yinglung Soft Armor as the armor for potential 4 and otherwise shows Type 50 Yinglung Heavy Armor T1. |
 
 ## Teams and rotations
 
@@ -145,10 +145,10 @@ sources:
 
 |  | Operator | Action | Keys (PC) | When and how (不才但不柴) |
 | --- | --- | --- | --- | --- |
-| 1 | Si | Battle skill | Number key |  |
-| 2 | Rossi | Battle skill | Number key |  |
+| 1 | Rossi | Battle skill | Number key |  |
+| 2 | Si | Battle skill | Number key |  |
 | 3 |  | Combo skill | E | keep pressing the combo skills as they light up |
-| Note |  |  |  | three rounds still fill the ultimates, no extra Si battle skill is needed before the burst, and Si can wear her standard gear for more damage |
+| Note |  |  |  | three rounds still fill the ultimates, no extra Si battle skill is needed before the burst, and Si can wear her standard gear for more damage. At the start of part 2 the creator names Si first and Rossi second, but the later explanation and all three charge rounds of the demo go Rossi first, Si second |
 
 |  | 不才但不柴 |
 | --- | --- |
@@ -163,8 +163,8 @@ sources:
 | Reason | Leave Argent Flow's first triggered combo skill unused in the warm start; the creator's reason is that you would still have to wait for SP afterwards, and Electrification easily runs out meanwhile. |
 | Tip | The warm start can also be just one Si battle skill and then all four ultimates, which leaves the SP for charging, but the damage is much lower. |
 | Reason | The creator explains that the ultimates only hit hard after SP is spent on setup: Sunderization and Electrification for Argent Flow, Vulnerability stacks to raise the Susceptibility of Gilberta's ultimate, the second combo sequence for the crit bonus of Rossi's signature weapon, and Artful Intent from Si. |
-| Reason | Opening the charge rounds with Si's battle skill costs two Sunderization stacks, one level of Electrification and the Corrosion from Gilberta in the burst; on the demo boss both versions take about 2 min 15 s. |
-| Tip | Without Si, Antal can fill in, wearing Qingbo for a shorter combo cooldown. His battle skill puts Focus on the target for 60 s, and an infliction applied in that time triggers his combo skill. Place him to the right of Argent Flow, or change the combo trigger order: from the second charge round both combo skills light up when Rossi's battle skill hits, so press them one at a time, Argent Flow's first. |
+| Reason | The other opening for the charge rounds costs two Sunderization stacks, one level of Electrification and the Corrosion from Gilberta in the burst; on the demo boss both versions take about 2 min 15 s. |
+| Tip | Without Si, Antal can fill in, wearing Qingbo for a shorter combo cooldown. His battle skill puts Focus on the target for 60 s, and an infliction or Vulnerability applied in that time triggers his combo skill. Place him to the right of Argent Flow, or change the combo trigger order: from the second charge round both combo skills light up when Rossi's battle skill hits, so press them one at a time, Argent Flow's first. |
 | Tip | Think twice about Perlica beside Argent Flow: the Electrification from Perlica easily replaces his. |
 
 | Operator | Weapon (不才但不柴) | Gear set | Note |

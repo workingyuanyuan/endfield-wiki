@@ -30,12 +30,12 @@ sources:
 | Tip | Jingyu Valley layout: with the water at the bottom, move the Sub-PAC to the bottom left, put blueprint 1 at the top, 2 flush in the bottom right, then 3. If the six Fluid Pumps are hard to connect from the top view, connect them on foot. |
 | Tip | Exploring the Test Area unlocks four more Forges of the Sky: go back to Wuling City and add the four-Forge module in the space left for it. Until then the gap in the middle is normal. |
 | Tip | The Old Dam needs no expansion, only one Depot Bus upgrade. Its three blueprints go down one at a time: after each, wait about half a day until its goods are delivered and the mission is done before placing the next. |
-| Tip | After the third Old Dam blueprint, finish at the Marker Stone: place its blueprints (the video places two, the description lists one code) and connect five water pipes and one line of Inergen. |
+| Tip | After the third Old Dam blueprint, finish at the Marker Stone: place two more blueprints there and connect five water pipes and one line of Inergen. |
 | Reason | The final output is plenty for a new player, but the creator does not rank it high among finished bases; once outposts and ore are maxed, a stronger set of blueprints is an option. |
 | Tip | Returning players can tell their stage from how far the Wuling story is open. Delete the old base entirely, and leave the PAC out of the selection, or the deletion will not work. |
 | Tip | If Backup Power runs out before the base recovers, place two or three Thermal Banks, load about 150 of the gifted batteries, and remove the banks once the base runs by itself. |
 | Tip | Power is tight early on, so do not connect turrets to the grid: one battery in each lasts a long time. |
-| Tip | The video description lists the blueprint codes, which differ by server. If the game calls one invalid, there is usually a trailing space: delete it. Do not copy codes from screenshots with AI image recognition, as it easily misreads letters. |
+| Tip | Use the blueprint codes in the video description. If the game calls one invalid, there is usually a trailing space from copying: delete it. |
 | Tip | Make one or two thousand Xiranite Pylons and Relays before stage 2: Xiranite stock can hit zero for a while on the new lines, and without them you cannot power new mines. |
 | Tip | Cuprium Parts, Hetonite Parts and medicine are made in limited amounts: keep Cuprium Parts for mining rigs, turrets and other machines. Selling them pays badly and can leave you unable to build later. |
 | Tip | The stage 2 blueprints span Wuling City, Jingyu Valley and Yinglung Pass and supply one another, so place them all; copying only the Wuling City part ends in a blackout. |
@@ -45,11 +45,11 @@ sources:
 
 |  | [金乌___](https://www.bilibili.com/video/BV1xV1KzoEb6/) |
 | --- | --- |
-| Tip | Stage 1 powers itself from 90 Originium Ore per minute, mined nearby in Jingyu Valley; full speed takes 180. At first the base runs on Backup Power for about 30 minutes, so there is no need to worry. |
+| Tip | Stage 1 powers itself from 90 Originium Ore per minute, mined nearby in Jingyu Valley; full speed takes 180. At first the base runs on Backup Power for about 30 minutes. |
 | Tip | Yinglung Pass takes one blueprint and no expansion: connect two separate pumps of water, one pump of Precipitation Acid, and all the Xiragen from the field. Inergen is plentiful in the field, so tap only what you use. |
 | Tip | The blueprints work at any Regional Development Level, and output follows the ore: less ore only means a slower base. To raise the level, open the Regional Overview and look for what is not upgraded yet. |
 | Tip | The creator's ore needs per minute (Originium / Cuprium / Ferrium): stage 2 at least 200 / 150 / 90 and 540 / 510 / 120 at full speed; stage 3 at least 300 / 300 / 90 and 600 / 600 / 120 at full speed. |
 | Tip | One Conduit Inlet carries gas from at most six gas nodes. Gather gas with a converger, not the similar-looking splitter, or the gas backs up outside. |
 | Tip | The Yinglung Pass line uses only 150 Xiragen per minute, exactly what the North Wuling Exclusion Zone and the Snowy Forest supply; connecting more does not raise output. |
-| Tip | The Old Dam has only two Xiragen sources, and both must be piped to the Sub-PAC. |
+| Tip | The Old Dam has only two Xiragen sources, and both must be piped to a spot beside the Sub-PAC. |
 | Tip | Where you can, mine with water carried by Conduits rather than power lines (the creator's chart still powers some nodes by wire): pumps by the base send water to the ore, and one Pipe Splitter there runs several Hydro Mining Rigs. If a Conduit is too short, join an outlet to a new inlet to reset the length limit. |

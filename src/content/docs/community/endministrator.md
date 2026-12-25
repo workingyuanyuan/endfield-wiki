@@ -40,8 +40,9 @@ sources:
 |  | [塔里木香giao](https://www.bilibili.com/video/BV1qBUbzSEdb/) |
 | --- | --- |
 | Tip | Argent Flow wears Pulser Labs as standard; his combo skill has a long cooldown that slows a Physical team's loop, so Qingbo is worth considering to shorten it. |
-| Tip | Mi Fu: Grizzled Edge plus one Swordmancer piece, with her signature Amaranthine Tassel first and Exemplar second; Da Pan: three Æthertech pieces plus Hot Work gloves, with Exemplar, or Ancient Canal without it. In a later comment the creator admits not knowing Da Pan well and adds that Grizzled Edge works on him. |
+| Tip | Mi Fu: Grizzled Edge plus one Swordmancer piece, with her signature Amaranthine Tassel first and Exemplar second; Da Pan: three Æthertech pieces plus Hot Work gloves, with Exemplar, or Ancient Canal without it. |
 | Reason | The creator does not favor Never Rest on Pogranichnik: it mainly raises damage, his own is low, and the team gains less than from Thermite Cutter; the energy and Arts Intensity of Fortmaker are also more comfortable. It is usable if he is not short of energy, but getting the most from it takes a very well-built Pogranichnik. |
+| Tip | In a later comment the creator adds, after looking into it a little, that Grizzled Edge also works on Da Pan. |
 
 |  | [高蒯滇](https://www.bilibili.com/video/BV1Hiktz6EHN/) |
 | --- | --- |
