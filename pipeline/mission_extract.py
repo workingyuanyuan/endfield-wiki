@@ -490,12 +490,6 @@ def main():
         if mid not in wanted:
             continue
         k = mains.index(mid)
-        if os.environ.get('KEEP_GOING'):
-            try:
-                mission_record(mid, process, None, None)
-            except Exception as e:  # noqa: BLE001
-                print('FAIL', mid, type(e).__name__, str(e)[:300])
-                continue
         rec = mission_record(mid, process, mains[k - 1] if k else None, mains[k + 1] if k + 1 < len(mains) else None)
         json.dump(rec, open(os.path.join(OUT, mid + '.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
         placed = sum(len(g['items']) for s in rec['steps'] for g in s['dialogues'])
