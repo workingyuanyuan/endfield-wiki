@@ -19,7 +19,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import OPS, ROOT, SOURCE, TEXT, plain_term as term, table  # noqa: E402
+from ed_extract import OPS, ROOT, SOURCE, TEXT, clean_names as names, plain_term as term, table  # noqa: E402
 from gametext import clean  # noqa: E402
 
 TERMS = ['A Day to Remember', 'Innkeeping EXP', 'Choice', 'Plot', 'Kitchen', 'Innkeeping', 'Yuanyuan Manor Inn', "Si's Painting", 'Wuling', 'Inn Rating', 'Spirit Money', 'Gourmand',
@@ -95,11 +95,6 @@ def main():
         assert i in items, i
         used.add(i)
         return i
-
-    def names(ref):
-        out = {lang: clean(TEXT[lang].get(str(ref['id']), '')) for lang in TEXT}
-        assert all(out.values()), ref
-        return out
 
     def game(ref):
         """Game text of a rule or a request, its icons dropped and its item links named."""
