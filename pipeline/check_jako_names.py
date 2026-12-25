@@ -88,10 +88,7 @@ def outside_chinese(body):
         if line.startswith('|'):
             cells = line.strip().strip('|').split('|')
             if not drop and not set(line) <= set('|- '):
-                header = cells
-                drop = {i for i, c in enumerate(header) if CHINESE_HEAD.search(c)}
-                keep.append('|'.join(c for i, c in enumerate(cells) if i not in drop))
-                continue
+                drop = {i for i, c in enumerate(cells) if CHINESE_HEAD.search(c)}
             keep.append('|'.join(c for i, c in enumerate(cells) if i not in drop))
         else:
             drop = set()
