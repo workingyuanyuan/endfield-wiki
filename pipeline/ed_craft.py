@@ -138,7 +138,6 @@ def main():
         assert r['showingType'] in TABS and not r['defaultUnlock'] and len(r['outcomes']) == 1, r['id']
         out = r['outcomes'][0]
         formulas = [u for u in r['unlockItemIds'] if u.startswith('item_formula')]
-        unlock = {}
         if r['showingType'] == 20:
             # A plot: the tutorial says acquiring the plant unlocks it.
             assert not formulas and any(u.startswith(('item_plant', 'item_corp')) for u in r['unlockItemIds']), r['id']
