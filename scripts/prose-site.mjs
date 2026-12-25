@@ -15,6 +15,11 @@ const json = (rel) => {
 	return records.get(rel);
 };
 const lines = (texts, lang) => texts.flatMap((t) => (t?.[lang] || '').split('\n')).filter(Boolean);
+/** Every { en, zh-TW, ... } object inside a value. */
+const namesIn = (o) => {
+	if (!o || typeof o !== 'object') return [];
+	return 'en' in o && 'zh-TW' in o ? [o] : Object.values(o).flatMap(namesIn);
+};
 
 export default {
 	derived: ['zh-cn'],
@@ -59,15 +64,7 @@ export default {
 			// Enemy, area and drop names, and the Fine F&M recipes that use a drop: all the game's.
 			const rec = json('records/enemies.json');
 			const c = json('records/crafting.json');
-			const names = [];
-			const walk = (o) => {
-				if (Array.isArray(o)) o.forEach(walk);
-				else if (o && typeof o === 'object') {
-					if ('en' in o && 'zh-TW' in o) names.push(o);
-					else Object.values(o).forEach(walk);
-				}
-			};
-			walk({ ...rec, areas: {}, terms: {} });
+			const names = namesIn({ ...rec, areas: {}, terms: {} });
 			names.push(rec.terms.map01, rec.terms.map02, rec.terms.deliver); // the resistances are shown without the word
 			// An Energy Alluvium point is shown by the part of its name after the dot.
 			for (const [k, v] of Object.entries(rec.areas)) {
@@ -81,16 +78,7 @@ export default {
 		if (bare === 'systems/shops/' || bare === 'systems/dijiang/') {
 			// Every name in the record is the game's: shops, tabs, areas, terminals, goods, unlock texts;
 			// cabins, items, terms and level texts of Dijiang.
-			const names = [];
-			const walk = (o) => {
-				if (Array.isArray(o)) o.forEach(walk);
-				else if (o && typeof o === 'object') {
-					if ('en' in o && 'zh-TW' in o) names.push(o);
-					else Object.values(o).forEach(walk);
-				}
-			};
-			walk(json(bare === 'systems/shops/' ? 'records/shops.json' : 'records/dijiang.json'));
-			return lines(names, lang);
+			return lines(namesIn(json(bare === 'systems/shops/' ? 'records/shops.json' : 'records/dijiang.json')), lang);
 		}
 		if (bare === 'systems/trial-of-swordmancy/' || bare === 'systems/archery-range/') {
 			const t = json('records/trials.json');
