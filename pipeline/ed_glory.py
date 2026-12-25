@@ -13,7 +13,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import ROOT, SOURCE, TEXT, table  # noqa: E402
+from ed_extract import ROOT, SOURCE, TEXT, clean_names as names, plain_term as term, table  # noqa: E402
 from gametext import clean  # noqa: E402
 
 EVENT = 'achv_type_event'
@@ -35,21 +35,6 @@ RULE_TERMS = {
     'Trim': ('-704491279447290548', {'en': 'Trim', 'zh-TW': '鍍層', 'zh-CN': '镀层', 'ja': '加工', 'ko': '코팅'}),
 }
 IMAGE = re.compile(r'<image="[^"]*"[^>]*>\s*')
-
-
-def term(en):
-    """Of the text ids that carry an English term, the one whose texts carry no markup."""
-    ids = sorted(k for k, v in TEXT['en'].items() if v.strip() == en)
-    assert ids, en
-    plain = [k for k in ids if all('<' not in TEXT[lang].get(k, '<') for lang in TEXT)]
-    k = (plain or ids)[0]
-    return {lang: clean(TEXT[lang][k]) for lang in TEXT}
-
-
-def names(ref):
-    out = {lang: clean(TEXT[lang].get(str(ref['id']), '')) for lang in TEXT}
-    assert all(out.values()), ref
-    return out
 
 
 def game(ref):

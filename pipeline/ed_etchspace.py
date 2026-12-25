@@ -15,8 +15,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import ROOT, SOURCE, TEXT, table  # noqa: E402
-from gametext import clean  # noqa: E402
+from ed_extract import ROOT, SOURCE, TEXT, clean_names as names, plain_term as term, table  # noqa: E402
 
 RAID = 'dung01_wrdg001'
 TERMS = ['Etchspace Salvage', "Valley's Aberrants", 'Derangement', 'Derangement Limit', 'Operation Metrics',
@@ -44,21 +43,6 @@ RULES = {
 }
 TUTORIAL = {'wiki_tut_adv_weekly_raid_disorder_2': ['Derangement will stop increasing when staying in a safe zone'],
             'wiki_tut_adv_weekly_raid_disorder_3': ['Derangement increases at different rates in different areas']}
-
-
-def names(ref):
-    out = {lang: clean(TEXT[lang].get(str(ref['id']), '')) for lang in TEXT}
-    assert all(out.values()), ref
-    return out
-
-
-def term(en):
-    """Of the text ids that carry an English term, the one whose texts carry no markup."""
-    ids = sorted(k for k, v in TEXT['en'].items() if v.strip() == en)
-    assert ids, en
-    plain = [k for k in ids if all('<' not in TEXT[lang].get(k, '<') for lang in TEXT)]
-    k = (plain or ids)[0]
-    return {lang: clean(TEXT[lang][k]) for lang in TEXT}
 
 
 def num(s):

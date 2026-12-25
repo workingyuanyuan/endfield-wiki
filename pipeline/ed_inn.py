@@ -19,7 +19,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import OPS, ROOT, SOURCE, TEXT, table  # noqa: E402
+from ed_extract import OPS, ROOT, SOURCE, TEXT, plain_term as term, table  # noqa: E402
 from gametext import clean  # noqa: E402
 
 TERMS = ['A Day to Remember', 'Innkeeping EXP', 'Choice', 'Plot', 'Kitchen', 'Innkeeping', 'Yuanyuan Manor Inn', "Si's Painting", 'Wuling', 'Inn Rating', 'Spirit Money', 'Gourmand',
@@ -70,16 +70,6 @@ FUNCS = {1: ('Tray Size', 'addFoodTraySize'), 2: ('Kitchens', 'addKitchenNum'), 
 BRACKET = re.compile(r'[\[［【「]([^\]］】」]+)[\]］】」]')
 IMAGE = re.compile(r'<image="[^"]*"(?: scale=[\d.]+)?>\s*')
 ITEM = re.compile(r'<itemId=([\w#]+)>')
-
-
-def term(en, zh=None):
-    """Of the text ids that carry an English term, the one whose texts carry no markup (and, where given,
-    whose Traditional Chinese is zh)."""
-    ids = sorted(k for k, v in TEXT['en'].items() if v.strip() == en and (zh is None or TEXT['zh-TW'].get(k) == zh))
-    assert ids, en
-    plain = [k for k in ids if all('<' not in TEXT[lang].get(k, '<') for lang in TEXT)]
-    k = (plain or ids)[0]
-    return {lang: clean(TEXT[lang][k]) for lang in TEXT}
 
 
 def main():
