@@ -5,14 +5,16 @@ aliases:
   - "小刻攻略"
   - "ケーちゃん攻略"
   - "케르 공략"
-appliesTo: "Version 1.7, CN server; 9 guides by 叫我棉被, 终末协约攻略组, 唐傀, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16, 2026-12-17, 2026-12-18)"
-lastVerified: 2026-12-18
+appliesTo: "Version 1.7, CN server; 10 guides by 叫我棉被, 终末协约攻略组, 唐傀, 小羊早睡不遭罪, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1jL1TzLEyt/
   - title: "【小刻】飞升轮椅境！最简单好玩的提弗自然队 从轮椅到进阶 排轴与实战教学 (Bilibili, 唐傀, 2026-11-27)"
     url: https://www.bilibili.com/video/BV1oC1WzFEmV/
+  - title: "【终末地配队】小刻也能玩？小刻无诀队：提刻赛梨 (Bilibili, 小羊早睡不遭罪, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1diy1znEQi/
   - title: "小刻：飞刻时代，沸腾期待！干员实战攻略，武器装备潜能配队全面测评 (Bilibili, 让你爱上学习, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1Lb1wzcEv2/
   - title: "小刻：飛刻時代，沸騰期待！幹員實戰攻略，武器裝備潛能配隊全面測評 (YouTube, 让你爱上学习, 2026-11-28)"
@@ -538,6 +540,50 @@ sources:
 | Members | [Si](/operators/si/) + [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) + [Kay](/operators/kay/) |
 | Note | a for-fun team with Kay dealing the damage |
 | Reason | The three-carry team of Si, Tangtang, Kay and Arcane in the Will form is fairly strong among fun teams: with Si, Arcane and Tangtang in it, whoever joins does fine. |
+
+### Nature team without Arcane
+
+|  | [小羊早睡不遭罪](https://www.bilibili.com/video/BV1diy1znEQi/) |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Xaihi](/operators/xaihi/) + [Liino](/operators/liino/) |
+| Note | the creator picks Xaihi and Liino to maximise buffs during the burst and concentrate damage in the Stagger window |
+
+#### From the opening to the Stagger burst
+
+|  | Operator | Action | Keys (PC) | When and how (小羊早睡不遭罪) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key |  |
+| 2 | Typhoeus | Final Strike | Hold left click | to bank SP |
+| 3 | Xaihi | Battle skill | Number key |  |
+| 4 | Typhoeus | Battle skill | Number key | slow basic attacks in the air, triggering Kay's combo skill twice |
+| 5 | Typhoeus | Combo skill | E | after landing, to store arrows |
+| 6 | Typhoeus | Final Strike | Hold left click | triggers Xaihi's combo skill, which applies Cryo Infliction |
+| 7 | Typhoeus | Basic attack | Left click | keep attacking so that Xaihi adds another Cryo Infliction stack; this triggers Kay's third combo skill and unlocks her enhanced battle skill |
+| 8 | Xaihi | Battle skill | Number key | then land one Final Strike |
+| 9 | Kay | Battle skill | Number key | enhanced; applies Corrosion and Combustion and triggers her own and Liino's combo skills |
+| 10 | Xaihi | Ultimate | Hold number key |  |
+| 11 | Typhoeus | Battle skill | Number key | a small burst, during which the second combo skill of Kay's second round triggers |
+| 12 | Typhoeus | Combo skill | E | after landing |
+| 13 | Xaihi | Combo skill | E |  |
+| 14 | Xaihi | Battle skill | Number key |  |
+| 15 | Xaihi | Combo skill | E | triggers Kay's third combo skill |
+| 16 | Kay | Battle skill | Number key | enhanced; applies Corrosion and Combustion |
+| 17 | Liino | Combo skill | E | the enemy is Staggered |
+| 18 | Liino | Ultimate | Hold number key |  |
+| 19 | Xaihi | Ultimate | Hold number key |  |
+| 20 | Kay | Ultimate | Hold number key |  |
+| 21 | Typhoeus | Battle skill | Number key | takes off for the main burst |
+
+|  | 小羊早睡不遭罪 |
+| --- | --- |
+| Reason | The creator finds Kay a huge gain for Typhoeus when you do not have Arcane, though reasonable damage still takes some rotation planning. |
+
+| Operator | Weapon (小羊早睡不遭罪) | Gear set | Note |
+| --- | --- | --- | --- |
+| Typhoeus | Umbra of Frigid Eventide | Deep Rampart |  |
+| Kay | Raid Comet | Frontiers | two pieces with charge and two with Arts Intensity, because she is the one who applies Corrosion |
+| Xaihi | Detonation Unit | — | the creator gives her one Seal kit; the four pieces shown form no set |
+| Liino | Bedazzling Night Debut | Eternal Xiranite |  |
 
 ### Fei-Ke Combo
 
