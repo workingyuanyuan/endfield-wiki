@@ -77,11 +77,6 @@ def inline(s):
     return ' '.join(x for x in esc(s).split('\n') if x)
 
 
-def lines_of(s):
-    """The lines of a game text, as a check looks for them in a page."""
-    return [x for x in (y.strip() for y in s.split('\n')) if x]
-
-
 def page_texts(rel):
     """The game texts a page shows, as (texts by language, 'quoted' or 'inline'): what
     build_pages.py writes, what scripts/to-zh-cn.py swaps for the game's Simplified
