@@ -1422,8 +1422,7 @@ def etchspace(lang):
     dtech = next(t for t in R['techs'] if t['type'] == 2)
     btech = next(t for t in R['techs'] if t['type'] == 1)
     assert raid['sanity'] == 0
-    titles = {EN: 'Etchspace Salvage', ZH: R['terms']['Etchspace Salvage'][ZH], CN: R['terms']['Etchspace Salvage'][CN],
-              JA: R['terms']['Etchspace Salvage'][JA], KO: R['terms']['Etchspace Salvage'][KO]}
+    titles = {x: R['terms']['Etchspace Salvage'][x] for x in (EN, ZH, CN, JA, KO)}
     desc = L(f"Etchspace Salvage is a {T('Sanity')}-free mode: loot the {va} and get out before {dr} maxes out.",
              f'{es}是在{va}收集物品、趕在{dr}到達上限前撤離的玩法，不消耗{T("Sanity")}。',
              f'{es}は{va}で物資を集め、{dr}が上限に達する前に撤退するモードで、{T("Sanity")}を消費しない。',
@@ -1627,8 +1626,7 @@ def innkeeping(lang):
     lv = R['levels']
     W = R['wikigg']
     inn = R['inn']
-    titles = {EN: 'Innkeeping', ZH: T('Innkeeping') if lang == ZH else R['terms']['Innkeeping'][ZH],
-              CN: R['terms']['Innkeeping'][CN], JA: R['terms']['Innkeeping'][JA], KO: R['terms']['Innkeeping'][KO]}
+    titles = {x: R['terms']['Innkeeping'][x] for x in (EN, ZH, CN, JA, KO)}
     desc = L(f"Innkeeping is a restaurant mode at {inn_} in {sp}, Wuling, stocked by a Ranch and farms.",
              f'{ik}是武陵{sp}中{inn_}的餐館經營玩法，食材來自{ra}與農田。',
              f'{ik}は武陵の{sp}にある{inn_}で店を切り盛りするモードで、食材は{ra}と畑で育てる。',
@@ -1939,8 +1937,7 @@ def glory(lang):
     n_rf = sum(len(m['levels']) > 1 for m in medals)
     n_tr = sum('trim' in m for m in medals)
     fin = [m for m in medals if m.get('finality')]
-    titles = {EN: 'Path of Glory', ZH: R['terms']['Path of Glory'][ZH], 'zh-CN': R['terms']['Path of Glory']['zh-CN'],
-              JA: R['terms']['Path of Glory'][JA], KO: R['terms']['Path of Glory'][KO]}
+    titles = {x: R['terms']['Path of Glory'][x] for x in (EN, ZH, CN, JA, KO)}
     desc = L(f'Path of Glory is the achievement system: {total} engraved medals in {len(cats)} categories, each earned by a condition.',
              f'{pg}是成就系統，共 {len(cats)} 類 {total} 枚{em}，各自達成條件後獲得。',
              f'{pg}は実績システムで、{len(cats)}種類・計{total}個の{em}があり、条件を達成すると入手できる。',
@@ -2040,8 +2037,7 @@ def crafting(lang):
     cons = [u for u in usables if u['type'] == 'consumable']
     ups = [u for u in tacs if 'upgrade' in u]
     oro = I('item_diamond')
-    titles = {EN: 'Crafting', ZH: R['terms']['Crafting'][ZH], 'zh-CN': R['terms']['Crafting']['zh-CN'],
-              JA: R['terms']['Crafting'][JA], KO: R['terms']['Crafting'][KO]}
+    titles = {x: R['terms']['Crafting'][x] for x in (EN, ZH, CN, JA, KO)}
     desc = L(f'Crafting makes items from the backpack: {len(recipes)} recipes for tacticals, consumables, plots and personal devices.',
              f'{cr}在背包中製作物品，共 {len(recipes)} 個配方，可做{tac}、{con}、田塊與{dev}。',
              f'{cr}はバックパックでアイテムを作る機能で、{len(recipes)}個のレシピがある。',
