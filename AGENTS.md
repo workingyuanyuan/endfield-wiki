@@ -64,5 +64,5 @@ After a change to a record or new game data, run the scripts in the order `pipel
 
 - The skin is `src/styles/endfield.css`. Heading font: Lexend (SIL OFL 1.1); Chinese, Japanese and Korean use system fonts per language, so kanji never take Chinese glyph forms; Japanese breaks lines with `line-break: strict`, Korean by word.
 - In the light theme yellow is a ground colour only (highlight under links, selected row, marks); text accents are ink. In the dark theme yellow carries links.
-- Text drawn with CSS `content`: the double slash before `h2` (pattern in check 5 of `scripts/check-dist.mjs`).
+- Text drawn with CSS `content`: the double slash before `h2` (pattern in `DECORATION` of `scripts/check-page.mjs`).
 - Overrides: `SiteTitle`, `MarkdownContent`, `ThemeSelect`. The header links the five sections in the sidebar's order (versions, operators, systems, AIC, community guides last); the sidebar keeps the operators group collapsed. Check 11 of `check-dist.mjs` covers the header and the page notes.
