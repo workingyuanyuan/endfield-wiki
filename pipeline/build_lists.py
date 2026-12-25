@@ -1908,8 +1908,7 @@ def innkeeping(lang):
     yes = L('yes', '是', 'あり', '있음')
     for f in R['fertilizers']:
         out.append(f"| {I(f['id'])} | {hr(f['faster']) if f.get('faster') else '–'} | {yes if f.get('more') else '–'} |")
-    out += ['', L(f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})", f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})",
-                  f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})", f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})"),
+    out += ['', f"[^1]: [{wl_('Innkeeping/Theme')}]({wg['Innkeeping/Theme']})",
             f"[^2]: [{wl_('Innkeeping/Recipe')}]({wg['Innkeeping/Recipe']})",
             f"[^3]: [{wl_('Ranching')}]({wg['Ranching']})", f"[^4]: [{nga_t}]({NGA_FARMER})"]
     write('systems', 'innkeeping', lang, out)
