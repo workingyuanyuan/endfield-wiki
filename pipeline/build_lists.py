@@ -2425,9 +2425,8 @@ def collectibles(lang):
              f'{vi}與{wl}的 {n_areas} 個地區共有 {c_all} 個{crate}、{a_all} 個{coin}與 {s_all} 個{star}。',
              f'{vi}と{wl}の{n_areas}エリアに{crate}{c_all}個、{coin}{a_all}個、{star}{s_all}個がある。',
              f'{josa(vi, AND)} {wl}의 {n_areas}개 지역에 {crate} {c_all}개, {coin} {a_all}개, {star} {s_all}개가 있다.')
-    pg = link(lang, L('Path of Glory', GLORY['terms']['Path of Glory'][ZH], GLORY['terms']['Path of Glory'][JA], GLORY['terms']['Path of Glory'][KO]),
-              'systems/path-of-glory')
-    pg_plain = L('Path of Glory', GLORY['terms']['Path of Glory'][ZH], GLORY['terms']['Path of Glory'][JA], GLORY['terms']['Path of Glory'][KO])
+    pg_plain = GLORY['terms']['Path of Glory'][lang]
+    pg = link(lang, pg_plain, 'systems/path-of-glory')
     caveat = L(f'The map shows {supply}s with the {crate} icon, but the {crate} counts and the crate medals of the {pg_plain} leave them out.',
                f'地圖用{crate}的圖示標出{supply}，但{crate}的數量和{pg_plain}的儲藏箱獎章都不計入。',
                f'マップは{supply}を{crate}のアイコンで示すが、{crate}の数にも、{crate}を集める勲章の条件にも含まれない。',
