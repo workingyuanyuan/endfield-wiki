@@ -6,8 +6,8 @@ aliases:
   - "ミミノ攻略"
   - "미미노 공략"
   - "米米诺攻略"
-appliesTo: "Version 1.7, CN server; 7 guides by YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, APEX_银澜, 春风满马, 梦轩dada, 大毛猴猴 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24)"
-lastVerified: 2026-12-24
+appliesTo: "Version 1.7, CN server; 9 guides by YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, APEX_银澜, 克劳德的第九艺术世界, 春风满马, 梦轩dada, 大毛猴猴, 巴晓白 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-26)"
+lastVerified: 2026-12-26
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 萌新-blbl, InorI_望, 2026-12-19)"
@@ -18,12 +18,16 @@ sources:
     url: https://www.bilibili.com/video/BV1XGUhzLE3V/
   - title: "【终末地】学会这套，你也能随手百万核爆！米米诺物理队冷、热启动教学 (Bilibili, APEX_银澜, 2026-12-17)"
     url: https://www.bilibili.com/video/BV1udmRzgELg/
+  - title: "【终末地】最完美的开荒队伍 全员免费打穿所有玩法 最合适的入坑时机！米米诺免费物理队全面攻略 从入门到精通 米米诺/管理员/骏卫/陈千语——「穿越甚大蘑境」 (Bilibili, 克劳德的第九艺术世界, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1GimDzqEZ3/
   - title: "【明日方舟终末地】免费物理补强？萌新必组！米米诺上手攻略一图流 含技能解析 武器装备 配队推荐 (Bilibili, 春风满马, 2026-12-16)"
     url: https://www.bilibili.com/video/BV17nm2zwEVy/
   - title: "【终末地】米米诺首发攻略！物理队踢谁？还能进什么队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎么获取 (Bilibili, 梦轩dada, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1QVmmzRED9/
   - title: "【真的很强】米米诺原理攻略，实战排轴+详解，看完物理队飞升 (Bilibili, 大毛猴猴, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1xKmUzJEnd/
+  - title: "【终末地】米米诺+弭弗+陈千语+骏卫轮椅配队养成攻略！装备推荐指南，懒人循环教学输出手法简单好抄~ (Bilibili, 巴晓白, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1aimUzfEkM/
   - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
     url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Game8, List of Controls and Keybinds"
@@ -85,6 +89,13 @@ sources:
 | Tip | Ignore Direct LoS Firing's damage, but it drives her Physical Susceptibility, so take it to Mastery 3 if you can; Mimino's support matters more than her skill damage. |
 | Tip | Recommended: take Mimino to Promotion IV, level 81/90. |
 
+|  | [克劳德的第九艺术世界](https://www.bilibili.com/video/BV1GimDzqEZ3/) |
+| --- | --- |
+| Tip | Mimino: max the combo skill first, since its cooldown is long and maxing it takes off 2 seconds; then max the battle skill and the ultimate; the basic attack can stay unlevelled. |
+| Tip | Endministrator: max the combo skill first, which makes the Originium Crystal last longer; then the battle skill; as the controlled operator, max the basic attack too; the ultimate last. |
+| Tip | Pogranichnik: battle skill and ultimate to Mastery 1 first, where their SP recovery peaks; then max the combo skill for 1 second off its cooldown; the basic attack can stay unlevelled. |
+| Tip | Chen Qianyu: max the ultimate first, then the combo and battle skills; the basic attack can stay unlevelled if you do not control her. |
+
 |  | [春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/) |
 | --- | --- |
 | Tip | Skill order: Counter-Assault Tactic = Direct LoS Firing > Concentrating Fusillade > CQB Tactics. |
@@ -93,6 +104,10 @@ sources:
 | --- | --- |
 | Tip | Skills, marked by the creator as a guess: ultimate > battle skill > combo skill. |
 | Tip | Basic attack as needed; but since Mimino is the Physical team's first ranged operator, the creator thinks playing her as your controlled operator is worth a try. |
+
+|  | [巴晓白](https://www.bilibili.com/video/BV1aimUzfEkM/) |
+| --- | --- |
+| Tip | For Mimino, level the ultimate and the battle skill: those are her two main support skills. |
 
 ## Weapons and gear
 
@@ -122,6 +137,13 @@ sources:
 | Tip | For Pogranichnik's total Ultimate Gain Efficiency the creator suggests 140% or more at potential 4 to 5 and 165% or more at potential 0 to 3; this is an estimate for a single target and a cold start, with both openings hitting and one combo skill from Pogranichnik. |
 | Tip | To check in a fight whether the energy is enough, watch the second half: if the ultimates of Mimino and Pogranichnik light up together, it is. |
 | Tip | Without his signature weapon, the pass weapon will do for Argent Flow. |
+
+|  | [克劳德的第九艺术世界](https://www.bilibili.com/video/BV1GimDzqEZ3/) |
+| --- | --- |
+| Tip | The first gold set is only a stopgap: artificing materials are scarce, so leave it unartificed and save them for the second set. |
+| Tip | Before gold gear is unlocked, only Endministrator and Chen Qianyu need purple gear: a Roving MSGR set with Agility and Strength. |
+| Tip | The creator tried Frontiers on Mimino: in an Endministrator team the shorter combo cooldown makes it harder to keep up with the battle skills, so it was back to Eternal Xiranite. |
+| Tip | The creator's build charts also list Never Rest for Pogranichnik, and Rapid Ascent and Lupine Scarlet for Chen Qianyu. |
 
 | Item | Gain ([春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/)) | Conditions |
 | --- | --- | --- |
@@ -166,6 +188,10 @@ sources:
 |  | [APEX_银澜](https://www.bilibili.com/video/BV1udmRzgELg/) |
 | --- | --- |
 | Reason | Between Chen Qianyu and Endministrator the creator now leans to Endministrator: Argent Flow boosts Crush, which separates two operators who used to be close, and Chen Qianyu has to wait for Mimino's combo skill, so her own short combo cooldown is hard to exploit. |
+
+|  | [克劳德的第九艺术世界](https://www.bilibili.com/video/BV1GimDzqEZ3/) |
+| --- | --- |
+| Tip | Between Mimino and Lifeng the creator recommends Mimino: even at max potential Lifeng takes more handling. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/) |
 | --- | --- |
@@ -507,6 +533,111 @@ sources:
 | Endministrator | Grand Vision | Grizzled Edge | Grizzled Edge Armor T1, Grizzled Edge Gauntlets T1, Grizzled Edge Push Knife T1 and Æthertech Stabilizer |
 | Pogranichnik | Never Rest or Thermite Cutter | Frontiers | Frontiers LITE Armor, Frontiers LITE Gloves and two Frontiers Compressed Slab; at potential 0 to 3, swap one Frontiers Compressed Slab for Pulser Labs Armor Slab |
 
+### Free Physical team
+
+|  | 克劳德的第九艺术世界 |
+| --- | --- |
+| Members | [Mimino](/operators/mimino/) + [Endministrator](/operators/endministrator/) + [Pogranichnik](/operators/pogranichnik/) or [Ember](/operators/ember/) + [Chen Qianyu](/operators/chen-qianyu/) |
+| Note | the creator calls it the cheapest team to get and the best fit for a new account |
+
+#### Cold start 1: Crush on 3 Vulnerability stacks
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | sticks the bomb on |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E | triggers Mimino's combo skill |
+| 3 | Mimino | Combo skill | E |  |
+| 4 | Endministrator | Combo skill → Battle skill | E → number key | only once the bomb has landed and the Amp zone is up; lands the Crush |
+| 5 | Pogranichnik | Combo skill | E | triggered by the Crush |
+| 6 |  | Basic attack | Left click | keep attacking until Mimino's combo skill is ready again |
+| Note |  |  |  | about 12 seconds; the aim is to get every combo skill out quickly and start charging the ultimates |
+
+#### Cold start 2: 4-stack Breach
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | stick it on shortly before her combo skill is off cooldown |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E | triggers Mimino's combo skill |
+| 3 | Mimino | Combo skill | E | hold Endministrator's combo skill |
+| 4 | Chen Qianyu | Battle skill | Number key | brings Vulnerability to 4 stacks |
+| 5 | Endministrator | Combo skill | E |  |
+| 6 | Pogranichnik | Battle skill → Combo skill | Number key → E | puts a 4-stack Breach on the boss |
+| Note |  |  |  | about 25 seconds; prepares Breach for the burst while Mimino's ultimate fills |
+
+#### Cold start 3: burst with a Crush on 4 Vulnerability stacks
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | stick it on shortly before her combo skill is off cooldown |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E | triggers Mimino's combo skill |
+| 3 | Mimino | Combo skill → Ultimate | E → hold number key | ultimate the moment the combo skill is out, since it does not cut the combo skill's effect short; Vulnerability reaches 4 stacks |
+| 4 | Endministrator | Combo skill | E | no Crush yet: the Originium Crystal stays until Chen Qianyu's ultimate ends, for the full damage bonus from Endministrator's talent |
+| 5 | Chen Qianyu | Ultimate | Hold number key |  |
+| 6 | Endministrator | Battle skill | Number key | Crush |
+| 7 | Pogranichnik | Combo skill | E | finishes the burst |
+| Note |  |  |  | about 20 seconds, under the Physical Susceptibility from Mimino's ultimate and the boss's Stagger |
+
+#### Cold start 4: if the boss is still standing
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key |  |
+| 2 | Mimino | Battle skill | Number key | sticks the bomb on |
+| 3 | Chen Qianyu | Battle skill → Combo skill | Number key → E | triggers Mimino's combo skill |
+| 4 | Mimino | Combo skill | E |  |
+| 5 | Endministrator | Combo skill → Ultimate | E → hold number key | the ultimate sets off the Originium Crystal |
+| 6 | Endministrator | Battle skill | Number key | one more Crush while the 4-stack Breach lasts |
+| 7 | Mimino | Battle skill | Number key | stick it on shortly before her combo skill is off cooldown |
+| 8 | Chen Qianyu | Battle skill → Combo skill | Number key → E | triggers Mimino's combo skill |
+| 9 | Mimino | Combo skill → Ultimate | E → hold number key | adds the fourth Vulnerability stack |
+| 10 | Endministrator | Battle skill | Number key | Crush |
+
+#### Warm start
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | sticks the bomb on |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E |  |
+| 3 | Mimino | Combo skill → Ultimate | E → hold number key | brings Vulnerability to 4 stacks |
+| 4 | Endministrator | Combo skill → Ultimate | E → hold number key | after Mimino's zone has opened |
+| 5 | Pogranichnik | Ultimate | Hold number key |  |
+| 6 | Pogranichnik | Battle skill → Combo skill | Number key → E | applies a 4-stack Breach |
+| 7 | Chen Qianyu | Ultimate | Hold number key | before the Physical Susceptibility from Mimino's ultimate runs out |
+| 8 | Mimino | Battle skill | Number key | her combo skill kept cooling down during the ultimate animation and is ready by now |
+| 9 | Chen Qianyu | Battle skill → Combo skill | Number key → E |  |
+| 10 | Mimino | Combo skill | E |  |
+| 11 | Chen Qianyu | Battle skill | Number key | tops Vulnerability up to 4 stacks |
+| 12 | Endministrator | Combo skill → Battle skill | E → number key | ends with the Crush |
+
+#### Daily resource stages: two waves
+
+|  | Operator | Action | Keys (PC) | When and how (克劳德的第九艺术世界) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key | once the elite has appeared, to pull the enemies together |
+| 2 | Mimino | Battle skill | Number key | sticks the bomb on |
+| 3 | Chen Qianyu | Battle skill → Combo skill | Number key → E |  |
+| 4 | Mimino | Combo skill | E |  |
+| 5 | Endministrator | Combo skill → Battle skill | E → number key | clears the wave once the zone has opened |
+| 6 | Mimino | Ultimate | Hold number key | standing in the zone, once the second wave's boss appears |
+| 7 | Chen Qianyu | Ultimate | Hold number key |  |
+
+|  | 克劳德的第九艺术世界 |
+| --- | --- |
+| Tip | Use Pogranichnik for everyday clearing: more offence, but the team then has no survivability. For high-pressure stages where medicine is not allowed, swap in Ember, who brings survival and adds Vulnerability with her combo skill, which triggers only when she is hit. |
+| Tip | Use Endministrator's ultimate only while an Originium Crystal is attached; without one it loses much of its multiplier. |
+| Reason | The creator's view: the loop can be adapted to the fight at any time, but moving between loops is fiddly, and damage comes in segments around each Crush rather than from a fixed loop with every ultimate fired at once, as in some Arts teams. |
+| Tip | Choose between Breach and Crush by the fight: Breach first on a boss with high HP, straight to Crush on one with little. |
+| Tip | If the boss has enough HP for a second ultimate from Mimino, swap Eternal Xiranite Bracing Slab for Eternal Xiranite Auxiliary Arm to gain charge: Will drops to 472 and her ultimate gives 2.56% less Physical Susceptibility than at 600 Will, but you get one more Crush on 4 Vulnerability stacks out of it. |
+| Tip | With Ember in place of Pogranichnik, skip Breach and go for a Crush on 4 Vulnerability stacks throughout. Ember has to take hits on purpose to trigger her combo skill; the rest plays much like the Pogranichnik version. |
+| Tip | Change the combo skill order on the team screen so that Mimino comes before Endministrator. |
+
+| Operator | Weapon (克劳德的第九艺术世界) | Gear set | Note |
+| --- | --- | --- | --- |
+| Mimino | Star of Tomorrow | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Pulser Labs Armor Slab: reaches the 600 Will cap with over 210 charge. Stopgap: AIC Fieldwork Vest, Eternal Xiranite Gloves T1 and two Eternal Xiranite Auxiliary Arm, about 350 Will |
+| Endministrator | Grand Vision or Sundering Steel | Grizzled Edge | Grizzled Edge Armor T1, Grizzled Edge Gauntlets T1, Grizzled Edge Push Knife T1 and Æthertech Stabilizer, with as much Arts Intensity as possible for Crush damage. Stopgap: Swordmancer Heavy Armor, Æthertech Gloves and two Swordmancer Flint. Sundering Steel if you would rather not pay for Grand Vision, at some cost in damage |
+| Pogranichnik | Thermite Cutter or Fortmaker | Frontiers | With Breach in the rotation: Frontiers LITE Armor, Deep Rampart Gauntlets and two Frontiers Compressed Slab, stacking Arts Intensity to strengthen Breach. Without Breach: Frontiers LITE Gloves on the hands and Rift Trekker Silver Blade for one kit, for more charge. Stopgap: Frontiers Protection Suit, Hot Work Gloves and two Hot Work Power Cartridge (the Hot Work set) |
+| Chen Qianyu | Glorious Memory or Sundering Steel | Swordmancer | Swordmancer Heavy Armor T1, two Swordmancer Dagger and Redeemer Gloves, for as much ultimate damage as possible. Stopgap: Swordmancer Heavy Armor, Æthertech Gloves and two Swordmancer Flint. Use Sundering Steel until you can get Glorious Memory |
+
 ### New-player team
 
 |  | 春风满马 |
@@ -609,6 +740,72 @@ sources:
 | --- | --- | --- | --- |
 | Mimino | Star of Tomorrow | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Heavy Slab and Eternal Xiranite Bracing Slab |
 
+### Mi Fu Physical team
+
+|  | [巴晓白](https://www.bilibili.com/video/BV1aimUzfEkM/) |
+| --- | --- |
+| Members | [Mi Fu](/operators/mi-fu/) or [Endministrator](/operators/endministrator/) + [Mimino](/operators/mimino/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) or [Argent Flow](/operators/argent-flow/) |
+| Note | the creator finds that Mimino makes Physical teams feel much better to play, and that this one is very simple |
+
+#### Short rotation
+
+|  | Operator | Action | Keys (PC) | When and how (巴晓白) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key |  |
+| 2 | Chen Qianyu | Battle skill | Number key |  |
+| 3 |  | Combo skill | E | the combo skills of Chen Qianyu, Mimino and Mi Fu, all of them as they light up; the enemy ends up with 3 Vulnerability stacks |
+| 4 | Mi Fu | Battle skill move 2 → Battle skill move 3 | Number key → number key |  |
+
+#### Long boss fight
+
+|  | Operator | Action | Keys (PC) | When and how (巴晓白) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key |  |
+| 2 | Chen Qianyu | Battle skill | Number key |  |
+| 3 |  | Combo skill | E | the combo skills of Chen Qianyu, Mimino and Mi Fu, all of them as they light up; the enemy ends up with 3 Vulnerability stacks |
+| 4 | Chen Qianyu | Battle skill | Number key | brings Vulnerability to 4 stacks |
+| 5 | Pogranichnik | Battle skill | Number key | turns the 4 Vulnerability stacks into Breach |
+| 6 | Mimino | Battle skill | Number key | the second burst starts here |
+| 7 | Chen Qianyu | Battle skill | Number key |  |
+| 8 |  | Combo skill | E | the combo skills of Chen Qianyu, Mimino and Mi Fu, all of them as they light up; the enemy ends up with 3 Vulnerability stacks |
+| 9 | Mimino | Ultimate | Hold number key | takes Vulnerability from 3 stacks to 4 |
+| 10 | Mi Fu | Battle skill move 2 → Battle skill move 3 | Number key → number key |  |
+| 11 | Chen Qianyu | Battle skill → Combo skill | Number key → E |  |
+| 12 | Chen Qianyu | Ultimate | Hold number key |  |
+
+#### Delaying Pogranichnik's battle skill
+
+|  | Operator | Action | Keys (PC) | When and how (巴晓白) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key |  |
+| 2 | Chen Qianyu | Battle skill | Number key |  |
+| 3 |  | Combo skill | E | the combo skills of Chen Qianyu, Mimino and Mi Fu, all of them as they light up; the enemy ends up with 3 Vulnerability stacks |
+| 4 | Chen Qianyu | Battle skill | Number key | adds one more Vulnerability stack |
+| 5 | Pogranichnik | Battle skill | Number key | not at once: wait until the combo skills of Mi Fu, Mimino and Chen Qianyu are off cooldown; applies a 4-stack Breach |
+| 6 | Mimino | Battle skill | Number key | right after Breach lands |
+| 7 | Chen Qianyu | Battle skill | Number key |  |
+| 8 |  | Combo skill | E | the combo skills of Chen Qianyu, Mimino and Mi Fu, all of them as they light up; the enemy ends up with 3 Vulnerability stacks |
+| 9 | Mimino | Ultimate | Hold number key | brings Vulnerability to 4 stacks |
+| 10 | Mi Fu | Battle skill move 2 → Battle skill move 3 | Number key → number key |  |
+| 11 | Mimino | Battle skill | Number key |  |
+| 12 | Chen Qianyu | Combo skill | E | once Mimino's combo skill is off cooldown |
+| 13 | Chen Qianyu | Ultimate | Hold number key |  |
+| 14 | Mi Fu | Combo skill | E |  |
+| 15 | Mi Fu | Battle skill move 2 → Battle skill move 3 | Number key → number key |  |
+| Note |  |  |  | both later bursts land under Pogranichnik's Breach; the timing is tight, and the creator says it takes practice |
+
+|  | 巴晓白 |
+| --- | --- |
+| Tip | To trigger Mimino's combo skill, cast her battle skill first, then a skill that Lifts: Mi Fu's ultimate works, and without it use Chen Qianyu's battle skill. |
+| Reason | Pogranichnik's ultimate is not essential and can go out at any time, so the creator gives him no charge gear. |
+
+| Operator | Weapon (巴晓白) | Gear set | Note |
+| --- | --- | --- | --- |
+| Mi Fu | Amaranthine Tassel or Phantom Pain or Exemplar or Sundered Prince | Grizzled Edge | Grizzled Edge Armor, Grizzled Edge Gauntlets, Grizzled Edge Push Knife and Swordmancer NAV Beacon. Amaranthine Tassel first, then Phantom Pain and Exemplar; failing those, Sundered Prince works too. The creator finds no 5-star that suits her especially well |
+| Mimino | Star of Tomorrow | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets and two Eternal Xiranite Heavy Slab |
+| Chen Qianyu | Rapid Ascent or Glorious Memory or Lupine Scarlet or Aspirant or Sundering Steel | Swordmancer | Swordmancer Heavy Armor T1, two Swordmancer Dagger and Redeemer Gloves, built for the burst during her ultimate. Lupine Scarlet is also an option if you are willing to control her; without any of the first three, use whichever of Aspirant and Sundering Steel has the higher potential as a stopgap |
+| Pogranichnik | Thermite Cutter | Frontiers | Frontiers LITE Armor, two Frontiers Compressed Slab and Hot Work Gloves; any gloves with Strength, Will and Arts Intensity will do |
+
 ## Playing tips
 
 |  | [小羊早睡不遭罪, Mr风痕](https://www.bilibili.com/video/BV1rtU7zoE8t/) |
@@ -621,6 +818,10 @@ sources:
 | Tip | Detonate the Defender from Counter-Assault Tactic with Concentrating Fusillade instead of the manual second cast: it costs no extra 50 SP, and the zone is larger, lasts longer and gives stronger Physical Amp and Protection, while still adding the Vulnerability stack. |
 | Tip | To fire Concentrating Fusillade right away when it is off cooldown, cast Direct LoS Firing on the enemy carrying her Defender: its Force Lift works without Vulnerability stacks, whereas ordinary Physical Lift or Knock Down only counts once the enemy already has one. |
 | Tip | In combat you mostly open the enhanced zone from the Concentrating Fusillade detonation; the manually detonated zone is worth knowing but rarely used. |
+
+|  | [克劳德的第九艺术世界](https://www.bilibili.com/video/BV1GimDzqEZ3/) |
+| --- | --- |
+| Tip | Mimino's bomb does not home in and misses fairly often. Throw it when the boss has stopped moving; after a miss her combo skill cannot be triggered. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/) |
 | --- | --- |
