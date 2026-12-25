@@ -15,7 +15,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import ROOT, SOURCE, TEXT, clean_names as names, plain_term as term, table  # noqa: E402
+from ed_extract import ROOT, SOURCE, TEXT, check_rules, clean_names as names, plain_term as term, table  # noqa: E402
 
 RAID = 'dung01_wrdg001'
 TERMS = ['Etchspace Salvage', "Valley's Aberrants", 'Derangement', 'Derangement Limit', 'Operation Metrics',
@@ -50,15 +50,7 @@ def num(s):
 
 
 def main():
-    for key, parts in RULES.items():
-        t =TEXT['en'][key].replace('\n', ' ')
-        for p in parts:
-            assert p.lower() in t.lower(), (key, p, t)
-    tut = table('WikiTutorialPageTable')
-    for key, parts in TUTORIAL.items():
-        t = TEXT['en'][str(tut[key]['content']['id'])]
-        for p in parts:
-            assert p.lower() in t.lower(), (key, p, t)
+    check_rules(RULES, TUTORIAL)
 
     items = table('ItemTable')
     rewards = table('RewardTable')

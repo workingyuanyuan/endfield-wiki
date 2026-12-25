@@ -68,6 +68,17 @@ def plain_term(en, zh=None):
     return {lang: clean(TEXT[lang][k]) for lang in TEXT}
 
 
+def check_rules(rules, tutorial={}):
+    """Stops when an English text of the game (rules: by text id; tutorial: by tutorial page) lacks one of its parts."""
+    texts = {key: TEXT['en'][key].replace('\n', ' ') for key in rules}
+    if tutorial:
+        tut = table('WikiTutorialPageTable')
+        texts |= {key: TEXT['en'][str(tut[key]['content']['id'])] for key in tutorial}
+    for key, parts in {**rules, **tutorial}.items():
+        for p in parts:
+            assert p.lower() in texts[key].lower(), (key, p, texts[key])
+
+
 OPS = {}
 for path in glob.glob(os.path.join(ROOT, 'records', 'operators', '*.json')):
     rec = json.load(open(path, encoding='utf8'))

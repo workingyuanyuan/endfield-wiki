@@ -13,7 +13,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from ed_extract import ROOT, SOURCE, TEXT, clean_names as names, plain_term as term, table  # noqa: E402
+from ed_extract import ROOT, SOURCE, TEXT, check_rules, clean_names as names, plain_term as term, table  # noqa: E402
 from gametext import clean  # noqa: E402
 
 EVENT = 'achv_type_event'
@@ -54,10 +54,7 @@ def conditions(conds):
 
 
 def main():
-    for key, parts in RULES.items():
-        t = TEXT['en'][key].replace('\n', ' ')
-        for p in parts:
-            assert p.lower() in t.lower(), (key, p, t)
+    check_rules(RULES)
     types = table('AchievementTypeTable')
     medals = table('AchievementTable')
     group_of = {}
