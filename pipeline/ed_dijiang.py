@@ -86,7 +86,6 @@ def main():
         nexus.append({'level': lv, 'operators': c['stationMaxCount'], 'cost': cost(row),
                       'build': ROOM.get(c['unlockRoomType']),
                       'area': names(c['unlockAreaText']) if c['unlockArea'] else None,
-                      'areaId': c['unlockArea'] or None,
                       'opens': names(c['roomDisplayLevel']) if c['roomDisplayLevel']['id'] else None})
     assert [n['level'] for n in nexus] == [1, 2, 3, 4, 5]
     assert {n['build'] for n in nexus} >= {'manufacturing', 'growth'}
@@ -117,7 +116,6 @@ def main():
                 r.update(base=v['baseCreditReward'], perFriend=v['extraCreditPerRole'], friends=v['maxCalcRoleCount'])
             rows.append(r)
         rooms[kind] = rows
-    rooms['reception'][0]['story'] = True
     assert len(rooms['growth'][-1]['plans']) + sum(len(r['plans']) for r in rooms['growth'][:-1]) == len(gf)
     assert sum(len(r['plans']) for r in rooms['manufacturing']) == len(mf)
 

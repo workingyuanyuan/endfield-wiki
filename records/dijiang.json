@@ -16,7 +16,6 @@
     "ja": "多機能エリア1",
     "ko": "다기능 구역 1"
    },
-   "areaId": "construction_area_1",
    "opens": null
   },
   {
@@ -38,7 +37,6 @@
    ],
    "build": "growth",
    "area": null,
-   "areaId": null,
    "opens": {
     "en": "Manufacturing Cabin Lv.2 upgrade available",
     "zh-TW": "製造艙可升至2級",
@@ -72,7 +70,6 @@
     "ja": "多機能エリア2",
     "ko": "다기능 구역 2"
    },
-   "areaId": "construction_area_2",
    "opens": {
     "en": "Growth Chamber Lv.2 upgrade available",
     "zh-TW": "培養艙可升至2級",
@@ -104,7 +101,6 @@
    ],
    "build": null,
    "area": null,
-   "areaId": null,
    "opens": {
     "en": "Manufacturing Cabin Lv.3 and Reception Room Lv.2 upgrades available",
     "zh-TW": "製造艙可升至3級，會客室可升至2級",
@@ -136,7 +132,6 @@
    ],
    "build": null,
    "area": null,
-   "areaId": null,
    "opens": {
     "en": "Growth Chamber Lv.3 and Reception Room Lv.3 upgrades available",
     "zh-TW": "培養艙可升至3級，會客室可升至3級",
@@ -293,8 +288,7 @@
     "cost": [],
     "base": 200,
     "perFriend": 15,
-    "friends": 10,
-    "story": true
+    "friends": 10
    },
    {
     "level": 2,
