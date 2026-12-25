@@ -13,7 +13,6 @@ Markdown escaping. The labels and sentences around it are ours.
 import glob
 import json
 import os
-import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -38,7 +37,7 @@ def chapter_link(c, lang):
     return f"[{c['num'][lang]} {esc(c['name'][lang])}]({PRE[lang]}/missions/{CHAPTER_SLUG[c['n']]}/)"
 
 
-def source_titles(lang, mid='', parts=()):
+def source_titles(lang, parts=()):
     return [
         L(lang, 'rmxlinux/EndfieldData, game tables (1.7, 2026-12-16)', 'rmxlinux/EndfieldData 遊戲資料表（1.7，2026-12-16）',
           'rmxlinux/EndfieldData 游戏资料表（1.7，2026-12-16）', 'rmxlinux/EndfieldData、ゲームデータテーブル（1.7、2026-12-16）',
