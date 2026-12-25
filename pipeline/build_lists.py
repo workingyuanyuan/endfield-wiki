@@ -2258,12 +2258,10 @@ def archery(lang):
              f'{rng}是武陵的射箭玩法，以{chip}擊破標靶，有{sim}與{daily}兩類關卡。',
              f'{rng}は武陵の弓術モードで、{chip}で的を壊す{sim}と{daily}のステージがある。',
              f'{josa(rng, TOPIC)} 무릉의 활쏘기 모드로, {chip}으로 표적을 부수는 {josa(sim, AND)} {daily} 스테이지가 있다.')
-    gates = sep.join(f"{lv['level']}" for lv in A['levels'][1:])
     caveat = L(f'Each {rng} level above 1 needs the previous {daily} stage cleared as well as {bill}s.',
                f'{rng}升到 2 級以上，除了{bill}，還要先通關前一個{daily}關卡。',
                f'{rng}をレベル2以上に上げるには、{bill}のほかに前の{daily}のクリアが必要。',
                f'{josa(rng, OBJ)} 2레벨 이상으로 올리려면 {bill} 외에 이전 {daily} 클리어가 필요하다.')
-    assert gates
     wiki = wiki_source(lang, "Typhoeus's Archery Range", WIKIGG_ARCHERY)[0]
     sources = [table_source(lang, (f'In-game tutorials of {rng}', f'遊戲內{rng}的教學', f'ゲーム内の{rng}のチュートリアル', f'게임 내 {rng} 튜토리얼'), 'WikiTutorialPageTable'),
                table_source(lang, ('Levels', '等級', 'レベル', '레벨'), 'TyphoeaArcheryLevelTable'),
