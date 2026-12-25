@@ -90,7 +90,7 @@ sources:
 |  | APEX_银澜 |
 | --- | --- |
 | Members | [Argent Flow](/operators/argent-flow/) + [Endministrator](/operators/endministrator/) or [Arcane](/operators/arcane/) + [Da Pan](/operators/da-pan/) + [Pogranichnik](/operators/pogranichnik/) |
-| Note | Argent Flow replaces Ember; when running Argent Flow, Arcane can also take the place of Endministrator, in any gear |
+| Note | Argent Flow replaces Ember; when running Argent Flow, Arcane can also take the place of Endministrator, in any gear that puts her in the Will form |
 | Reason | The swap suits you if Vulnerability is not short, but the creator says it is: without his ultimate, Argent Flow adds far fewer stacks per round than Ember. |
 | Tip | Argent Flow's enhanced battle skill must not be interrupted. |
 | Reason | For everyday play the creator prefers the Ember team: the Argent Flow team hits a little harder but has no sustain and he is fragile, which makes restless bosses hard; with Ember you can all but ignore what the boss does. |
