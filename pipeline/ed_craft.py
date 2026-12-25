@@ -198,7 +198,6 @@ def main():
             params = {f'param{i + 1}': float(p) for i, p in enumerate(e['condParams']) if re.fullmatch(r'[\d.]+', p)}
             params['count'] = e['chargeCount']
             row['equip'] = one_line(filled(e['equipDesc'], {'': params}, k))
-            row['uses'] = e['chargeCount']
             if k in upgrade_of:
                 assert e['levelUpChargeCount'] == e['chargeCount'] + 1, k
                 row['upgrade'] = upgrade_of[k]
