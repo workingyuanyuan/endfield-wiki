@@ -67,7 +67,7 @@ def quoted(s):
     """Game text as a block quote, its line breaks kept."""
     out = []
     for para in re.split(r'\n\s*\n', s):
-        lines = esc(para).split('\n')
+        lines = esc(para.rstrip(' ')).split('\n')
         out.append('\n'.join('> ' + x + ('\\' if k < len(lines) - 1 and x else '') for k, x in enumerate(lines)))
     return '\n>\n'.join(out)
 

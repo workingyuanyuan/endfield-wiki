@@ -17,6 +17,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_pages as bp  # noqa: E402
+from gametext import esc, inline, quoted  # noqa: E402
 
 ROOT = bp.ROOT
 DOCS = bp.DOCS
@@ -48,32 +49,6 @@ def applies(lang):
              '《明日方舟：終末地》國際版；遊戲資料 1.7 的繁體中文文字', '《明日方舟：终末地》；游戏资料 1.7 的简体中文文字',
              '『アークナイツ：エンドフィールド』グローバル版。ゲームデータ1.7の日本語テキスト',
              '《명일방주: 엔드필드》 글로벌 서비스. 게임 데이터 1.7의 한국어 텍스트')
-
-
-def esc(s):
-    """Markdown escaping of game text: the characters Markdown would read as markup."""
-    for ch in '\\`*_[]<>|':
-        s = s.replace(ch, '\\' + ch)
-    out = []
-    for line in s.split('\n'):
-        if line[:1] in '#+-=' or (line[:1].isdigit() and line.lstrip('0123456789')[:1] in '.)'):
-            line = '\\' + line
-        out.append(line)
-    return '\n'.join(out)
-
-
-def quoted(s):
-    """Game text as a block quote, its line breaks kept."""
-    out = []
-    for para in s.split('\n\n'):
-        lines = esc(para.rstrip(' ')).split('\n')
-        out.append('\n'.join('> ' + x + ('\\' if k < len(lines) - 1 and x else '') for k, x in enumerate(lines)))
-    return '\n>\n'.join(out)
-
-
-def inline(s):
-    """Game text on one line (a table cell or a list item): line breaks become spaces."""
-    return ' '.join(esc(s).split('\n'))
 
 
 def unlock_text(u, op, lang):
