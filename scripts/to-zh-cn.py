@@ -51,8 +51,7 @@ VOC = [
 # (written by pipeline/names_voc.py from the records). Longest first, before the wording list.
 import json  # noqa: E402
 _names = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'records', 'names-voc.json')
-if os.path.exists(_names):
-    VOC = [tuple(p) for p in json.load(open(_names, encoding='utf-8')) if tuple(p) not in VOC] + VOC
+VOC = [tuple(p) for p in json.load(open(_names, encoding='utf-8')) if tuple(p) not in VOC] + VOC
 
 FIXES = {
     'operators/index.md': [('繁体中文名是洛茜，简体中文名是洛茜', '繁体中文名是洛西，简体中文名是洛茜')],
