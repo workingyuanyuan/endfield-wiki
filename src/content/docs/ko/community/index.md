@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "명일방주: 엔드필드 플레이어 공략: Bilibili, NGA 공략 77건이 오퍼레이터 34명과 주제 3개에 준 조언."
+description: "명일방주: 엔드필드 플레이어 공략: Bilibili, NGA 공략 81건이 오퍼레이터 34명과 주제 3개에 준 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "1.0 버전, 1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 중국 서버; 克劳德的第九艺术世界, 让你爱上学习, 不才但不柴, 再见261, 叫我棉被, 终末协约攻略组, 安格的A卡, 高蒯滇, 塔里木香giao, 爱画画的暮雨, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 小羊早睡不遭罪, 唐傀, bluemushoom, 流曳, Butterfly_Core, APEX_银澜, 巴晓白, 萌新-blbl, InorI_望, Mr风痕, 烈火燎原fdh, 金乌___의 공략 77건(Bilibili, NGA, 2026-01-30~2026-12-21 게시, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26 확인)"
-lastVerified: 2026-12-26
+appliesTo: "1.0 버전, 1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 중국 서버; 克劳德的第九艺术世界, 让你爱上学习, 不才但不柴, 再见261, 叫我棉被, 终末协约攻略组, 安格的A卡, 高蒯滇, 塔里木香giao, 爱画画的暮雨, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 小羊早睡不遭罪, 唐傀, 靡弦, bluemushoom, 流曳, Butterfly_Core, APEX_银澜, 巴晓白, 萌新-blbl, InorI_望, Mr风痕, 烈火燎原fdh, 金乌___, MR流星飞, SSnighter, 萧然Q의 공략 81건(Bilibili, NGA, 2026-01-30~2026-12-21 게시, 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27 확인)"
+lastVerified: 2026-12-27
 caveat: "모든 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 한 추천이며 게임 데이터가 아니다."
 sources:
   - title: "【终末地】智诀割草 明河核爆 塔卫二一个能打的都没有！智诀明河小刻杰哥全能核爆队全面攻略 从入门到精通 智诀/明河/小刻/杰尔佩塔 ——「锻砧、行囊与蜜糖」 (Bilibili, 克劳德的第九艺术世界, 2026-11-26)"
@@ -60,6 +60,10 @@ sources:
     url: https://www.bilibili.com/video/BV1oC1WzFEmV/
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1jL1TzLEyt/
+  - title: "【终末地】小刻单限定也能玩？刻管陈钓配队分享 (Bilibili, 高蒯滇, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1m31bz4ETf/
+  - title: "小刻战技隐藏2400%倍率？飞刻就该打输出！ 动火小刻输出轴教学丨 配队/配装/输出循环 (Bilibili, 靡弦, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1bg1MzqEeW/
   - title: "【终末地】开服回坑必看！莱万汀 原理攻略，火队全配队详解 (Bilibili, 大毛猴猴, 2026-10-21)"
     url: https://www.bilibili.com/video/BV19eni67Eov/
   - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-10-15)"
@@ -168,6 +172,8 @@ sources:
     url: https://www.bilibili.com/video/BV1rd13zYEeU/
   - title: "【快人一步】1.7全网最强新人入坑基建！三步轻松毕业，入坑回坑最佳时机！ (Bilibili, 金乌___, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1xV1KzoEb6/
+  - title: "【终末地】武陵毕业基建优化版本！好抄省心到最后！ (Bilibili, MR流星飞, SSnighter, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1TX1BznEP2/
   - title: "【终末地】暴君武装影拓丰碑原理攻略，如何用魂游思维解决问题 (Bilibili, 大毛猴猴, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1uv1CzMEp8/
   - title: "影拓丰碑暴君武装满级镀层攻略：三位一体 (Bilibili, 让你爱上学习, 2026-12-03)"
@@ -176,6 +182,8 @@ sources:
     url: https://www.youtube.com/watch?v=97dIiWvtoQ4
   - title: "【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说 (Bilibili, 大毛猴猴, 2026-12-03)"
     url: https://www.bilibili.com/video/BV1QTkyzeEN3/
+  - title: "【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略 (Bilibili, 萧然Q, 2026-12-04)"
+    url: https://www.bilibili.com/video/BV1Q3kWz3EGe/
   - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略 (Bilibili, YZ-月咒, 2026-12-09)"
     url: https://www.bilibili.com/video/BV19VCezCEDc/
   - title: "【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略 (Bilibili, 大毛猴猴, 2026-12-09)"
@@ -252,6 +260,8 @@ sources:
 | 小羊早睡不遭罪 | [【终末地配队】小刻也能玩？小刻无诀队：提刻赛梨](https://www.bilibili.com/video/BV1diy1znEQi/) | 2026-11-26 | 중국 서버 | 1.7 버전 | [케르](/ko/operators/kay/) |
 | 唐傀 | [【小刻】飞升轮椅境！最简单好玩的提弗自然队 从轮椅到进阶 排轴与实战教学](https://www.bilibili.com/video/BV1oC1WzFEmV/) | 2026-11-27 | 중국 서버 | 1.7 버전 | [케르](/ko/operators/kay/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解](https://www.bilibili.com/video/BV1jL1TzLEyt/) | 2026-11-28 | 중국 서버 | 1.7 버전 | [케르](/ko/operators/kay/) |
+| 高蒯滇 | [【终末地】小刻单限定也能玩？刻管陈钓配队分享](https://www.bilibili.com/video/BV1m31bz4ETf/) | 2026-11-28 | 중국 서버 | 1.7 버전 | [케르](/ko/operators/kay/) |
+| 靡弦 | [小刻战技隐藏2400%倍率？飞刻就该打输出！ 动火小刻输出轴教学丨 配队/配装/输出循环](https://www.bilibili.com/video/BV1bg1MzqEeW/) | 2026-11-28 | 중국 서버 | 1.7 버전 | [케르](/ko/operators/kay/) |
 | 大毛猴猴 | [【终末地】开服回坑必看！莱万汀 原理攻略，火队全配队详解](https://www.bilibili.com/video/BV19eni67Eov/) | 2026-10-21 | 중국 서버 | 1.6 버전 | [레바테인](/ko/operators/laevatain/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-10-15 | 중국 서버 | 1.6 버전 | [라스트 라이트](/ko/operators/last-rite/) |
 | bluemushoom, 流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-06-05 | 중국 서버 | 1.3 버전 | [여풍](/ko/operators/lifeng/) |
@@ -302,9 +312,11 @@ sources:
 | 克劳德的第九艺术世界 | [【终末地】从0开始 手把手带你入坑终末地 备战2.0！主线 基建 开荒阵容配队 手法 前期资源投入优先级 新手池和自选干员选择](https://www.bilibili.com/video/BV12u1LzHExi/) | 2026-11-29 | 중국 서버 | 1.7 버전 | [초보자 공략](/ko/community/beginner/) |
 | 烈火燎原fdh | [【终末地】1.7版本入坑队伍推荐！快速成体系！混伤队/物理队/法术队推荐](https://www.bilibili.com/video/BV1rd13zYEeU/) | 2026-11-29 | 중국 서버 | 1.7 버전 | [초보자 공략](/ko/community/beginner/) |
 | 金乌___ | [【快人一步】1.7全网最强新人入坑基建！三步轻松毕业，入坑回坑最佳时机！](https://www.bilibili.com/video/BV1xV1KzoEb6/) | 2026-11-28 | 중국 서버 | 1.7 버전 | [통합 공업 공략](/ko/community/aic/) |
+| MR流星飞, SSnighter | [【终末地】武陵毕业基建优化版本！好抄省心到最后！](https://www.bilibili.com/video/BV1TX1BznEP2/) | 2026-12-02 | 중국 서버 | 1.7 버전 | [통합 공업 공략](/ko/community/aic/) |
 | 大毛猴猴 | [【终末地】暴君武装影拓丰碑原理攻略，如何用魂游思维解决问题](https://www.bilibili.com/video/BV1uv1CzMEp8/) | 2026-12-02 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
 | 让你爱上学习 | [影拓丰碑暴君武装满级镀层攻略：三位一体](https://www.bilibili.com/video/BV1tLkyzFEqR/)([YouTube](https://www.youtube.com/watch?v=97dIiWvtoQ4)) | 2026-12-03 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
 | 大毛猴猴 | [【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说](https://www.bilibili.com/video/BV1QTkyzeEN3/) | 2026-12-03 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
+| 萧然Q | [【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略](https://www.bilibili.com/video/BV1Q3kWz3EGe/) | 2026-12-04 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
 | YZ-月咒 | [【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略](https://www.bilibili.com/video/BV19VCezCEDc/) | 2026-12-09 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
 | 大毛猴猴 | [【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略](https://www.bilibili.com/video/BV1eQCezmE4r/) | 2026-12-09 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |
 | 让你爱上学习 | [影拓丰碑暴君武装满级镀层攻略：聂菲斯](https://www.bilibili.com/video/BV1RiCqzsEZd/) | 2026-12-09 | 중국 서버 | 1.7 버전 | [보스전 공략](/ko/community/bosses/) |

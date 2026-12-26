@@ -11,8 +11,8 @@ aliases:
   - "影拓丰碑攻略"
   - "影拓豐碑攻略"
   - "Umbral Monument guide"
-appliesTo: "Version 1.7, CN server; 6 guides by YZ-月咒, 大毛猴猴, 让你爱上学习 (Bilibili, published 2026-12-02 to 2026-12-09; read 2026-12-10, 2026-12-14, 2026-12-16)"
-lastVerified: 2026-12-16
+appliesTo: "Version 1.7, CN server; 7 guides by YZ-月咒, 大毛猴猴, 让你爱上学习, 萧然Q (Bilibili, published 2026-12-02 to 2026-12-09; read 2026-12-10, 2026-12-14, 2026-12-16, 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略 (Bilibili, YZ-月咒, 2026-12-09)"
@@ -21,6 +21,8 @@ sources:
     url: https://www.bilibili.com/video/BV1eQCezmE4r/
   - title: "影拓丰碑暴君武装满级镀层攻略：聂菲斯 (Bilibili, 让你爱上学习, 2026-12-09)"
     url: https://www.bilibili.com/video/BV1RiCqzsEZd/
+  - title: "【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略 (Bilibili, 萧然Q, 2026-12-04)"
+    url: https://www.bilibili.com/video/BV1Q3kWz3EGe/
   - title: "影拓丰碑暴君武装满级镀层攻略：三位一体 (Bilibili, 让你爱上学习, 2026-12-03)"
     url: https://www.bilibili.com/video/BV1tLkyzFEqR/
   - title: "影拓豐碑暴君武裝滿級鍍層攻略：三位一體 (YouTube, 让你爱上学习, 2026-12-04)"
@@ -51,6 +53,14 @@ sources:
 - A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Nefarious Revealed: Triaggelos
+
+|  | [萧然Q](https://www.bilibili.com/video/BV1Q3kWz3EGe/) |
+| --- | --- |
+| Tip | The engraved medal only asks for difficulty Ⅵ; go for Ⅷ if you want the challenge. |
+| Tip | Three battle or combo skills bring one meteor down on you, and after three meteors Triaggelos casts a full-screen attack that kills outright. Raise the shield (R by default) only once the black hole has grown to cover your whole body. |
+| Tip | Time the shield by eye, not by the sound cue: Arcane's combo skill and the hit-stop of basic attacks slow the attack down. |
+| Tip | Kill phase two as fast as you can: a second wave of adds is harder to deal with. If your damage is too low for that, grind on patiently; it costs about a minute. |
+| Tip | In phase three the boss also has a full-screen ultimate: move well away, since its orb can kill you outright. |
 
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1tLkyzFEqR/) |
 | --- | --- |
@@ -117,6 +127,42 @@ sources:
 | Tip | As in a soulslike, wait for Triaggelos to commit: only when it starts charging its big attack do you go in and deal damage, hit once and back off. |
 | Tip | Tank the meteors rather than spend the Originium Sapling on them: keep it for the ultimate Triaggelos casts after three meteors, since that hit unblocked takes out the whole team and the attempt with it. |
 | Tip | By its last life the ATK gain no longer matters: drive Triaggelos into Stagger, then close with two ultimates. |
+
+### Arcane as the only carry
+
+|  | 萧然Q |
+| --- | --- |
+| Members | [Purrchena](/operators/purrchena/) or [Ember](/operators/ember/) or [Snowshine](/operators/snowshine/) + [Arcane](/operators/arcane/) + [Liino](/operators/liino/) + [Perlica](/operators/perlica/) or [Kay](/operators/kay/) |
+| Note | Arcane, built on Intellect, deals all the damage; control a sturdy Defender. A difficulty Ⅷ clear in about 5 minutes, which the creator calls forgiving |
+
+#### Normal play
+
+|  | Operator | Action | Keys (PC) | When and how (萧然Q) |
+| --- | --- | --- | --- | --- |
+| 1 | Purrchena | Basic attack | Left click | as the controlled operator, keep attacking throughout |
+| 2 | Arcane | Battle skill → Combo skill → Battle skill | Number key → E → number key | at 200 SP |
+
+#### Burst
+
+|  | Operator | Action | Keys (PC) | When and how (萧然Q) |
+| --- | --- | --- | --- | --- |
+| 1 | Arcane | Battle skill → Combo skill | Number key → E |  |
+| 2 |  |  |  | everyone's ultimates, once all are ready |
+| 3 | Arcane |  |  | switch to Arcane for the Finisher when the boss is Staggered: it hits harder |
+
+|  | 萧然Q |
+| --- | --- |
+| Tip | Dodge whenever you can: uninterrupted attacks mean more Final Strikes. |
+| Tip | When Triaggelos summons a crowd of adds, clear them with Arcane's battle skill, combo skill, battle skill. |
+| Tip | Keep Purrchena's ultimate for Triaggelos itself, to build Stagger. |
+| Tip | Recast Liino's battle skill whenever it runs out. |
+
+| Operator | Weapon (萧然Q) | Gear set | Note |
+| --- | --- | --- | --- |
+| Purrchena | — | LYNX | armor and gloves with Will and Treatment, one HP kit and one Treatment kit; any weapon, but raise Purrchena enough not to be killed |
+| Arcane | Type 42: Solemn Phalanx | Tide Surge | raise everything to the maximum, since all the damage comes from here |
+| Liino | Bedazzling Night Debut | LYNX | three pieces, with Will, Agility and charge |
+| Perlica | Stanza of Memorials | Pulser Labs |  |
 
 ### Typhoeus team
 

@@ -7,15 +7,34 @@ aliases:
   - "集成工业攻略"
   - "基建攻略"
   - "基建"
-appliesTo: "Version 1.7, CN server; 1 guide by 金乌___ (Bilibili, published 2026-11-28; read 2026-12-25)"
-lastVerified: 2026-12-25
+appliesTo: "Version 1.7, CN server; 2 guides by MR流星飞, SSnighter, 金乌___ (Bilibili, published 2026-11-28 to 2026-12-02; read 2026-12-25, 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】武陵毕业基建优化版本！好抄省心到最后！ (Bilibili, MR流星飞, SSnighter, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1TX1BznEP2/
   - title: "【快人一步】1.7全网最强新人入坑基建！三步轻松毕业，入坑回坑最佳时机！ (Bilibili, 金乌___, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1xV1KzoEb6/
 ---
 
 ## Production, power and trade
+
+|  | [MR流星飞, SSnighter](https://www.bilibili.com/video/BV1TX1BznEP2/) |
+| --- | --- |
+| Reason | These finished-base blueprints for Wuling replace the creator's earlier set, which caused blackouts and low output for many players; this one tolerates more mistakes. |
+| Tip | Before placing them: finish phase 2 of Exclusion Zone Rebuilding, collect the Protocol Dataloggers, unlock all tech but turrets, and raise the Jingyu Valley outpost to level 3. The description adds that phase 3 must have unlocked Equiranite, or no batteries are made. |
+| Tip | Stock up to start: 500 each of Yazhen, Jincao and Sandleaf, 1,000 each of Cuprium Parts and Xiranite for the machines, and 50 SC Wuling Batteries. Without batteries, Backup Power runs only for a while; Thermal Banks with other batteries also work. |
+| Tip | The set uses Wuling City, the Old Dam and Yinglung Pass, all fully expanded with their Depot Bus Sections. Clear the old bases first: Forges of the Sky are limited in number, so leftovers can block the new blueprints. |
+| Tip | Wuling City: river at the bottom, PAC in the top left. Blueprint 1 goes flush into the bottom right, 2 to its left on the bottom edge, 3 around the left side and top of 2 with the top inlets aligned, 4 in the top right, and 5, the wastewater part, last. |
+| Tip | Wuling City water, the most tedious step: 15 Fluid Pumps, six on the right and nine on the left, with one pipe per pump, all of them powered. |
+| Tip | Yinglung Pass: city wall at the top, Sub-PAC in the bottom left. Blueprint 1 is a pipe system, so delete nothing in it; blueprint 2 goes over it, slightly to the right. |
+| Tip | Yinglung Pass water: four Fluid Pumps, converged in pairs into the multi-port Conduit. With fewer than four, water runs short. |
+| Tip | Old Dam: river at the top, Sub-PAC in the bottom left. Blueprint 1 goes flush into the top left, 2 on the right, 3 at the bottom fitted to the corner, 4 in the bottom right. Its six inlets at the top take six powered Fluid Pumps. |
+| Tip | If you connect the Xiragen late while Xiranite and Cuprium are full in the Depot, the Protocol Stashes can fill up and stop: sell or delete some of both and the line starts again. |
+| Tip | The rebuilding mission that asks for a tier 2 E-Array is not covered by the blueprints. At the tier 4 T-Array in the top right corner, switch the Forges of Luminance on its left and right to L; once the mission completes, switch both back to T. |
+| Reason | Once running, it generates about 13,000 power. Its main goods are SC and HC Wuling Batteries, Pyrrolite Parts and Heavy Xiranite; Ferrium below the maximum is fine, as it only adds a little medicine. |
+| Tip | Trade Pyrrolite Parts, Heavy Xiranite and SC Wuling Batteries to the outposts, and keep the medicine for yourself. Goods that fill up stop by themselves and resume when needed. |
+| Tip | If you copied the creator's previous version and it runs normally, it is fine to keep. |
 
 |  | [金乌___](https://www.bilibili.com/video/BV1xV1KzoEb6/) |
 | --- | --- |
@@ -42,6 +61,12 @@ sources:
 | Tip | Sell low-tier goods to the Sky King Flats Construction Site first. At low levels it takes only those, and until level 3 the outpost's reserve of bills keeps growing, which is normal; do not change the lines to sell more. |
 
 ## Ziplines and mining routes
+
+|  | [MR流星飞, SSnighter](https://www.bilibili.com/video/BV1TX1BznEP2/) |
+| --- | --- |
+| Tip | Full speed takes 600 Originium Ore, 600 Cuprium Ore and 120 Ferrium Ore per minute, which needs Regional Development Level 31. With less, the base only runs slower, and catches up once you add ore. |
+| Tip | Yinglung Pass takes four lines of Xiragen, three from the North Wuling Exclusion Zone and one from the Snowy Forest. Spread them over the upper and lower inlets, since one line of a multi-port Conduit carries only 120. It also needs acid from the pool to the east and Inergen from just south of the base. |
+| Tip | Old Dam gas: four lines of Xiragen on site, plus one from the gas node by the abandoned shed to the east, converged there and brought in by Conduit; one line per inlet. |
 
 |  | [金乌___](https://www.bilibili.com/video/BV1xV1KzoEb6/) |
 | --- | --- |

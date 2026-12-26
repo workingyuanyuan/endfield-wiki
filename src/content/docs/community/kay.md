@@ -5,12 +5,16 @@ aliases:
   - "小刻攻略"
   - "ケーちゃん攻略"
   - "케르 공략"
-appliesTo: "Version 1.7, CN server; 10 guides by 叫我棉被, 终末协约攻略组, 唐傀, 小羊早睡不遭罪, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-26)"
-lastVerified: 2026-12-26
+appliesTo: "Version 1.7, CN server; 12 guides by 叫我棉被, 终末协约攻略组, 高蒯滇, 靡弦, 唐傀, 小羊早睡不遭罪, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-26, 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1jL1TzLEyt/
+  - title: "【终末地】小刻单限定也能玩？刻管陈钓配队分享 (Bilibili, 高蒯滇, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1m31bz4ETf/
+  - title: "小刻战技隐藏2400%倍率？飞刻就该打输出！ 动火小刻输出轴教学丨 配队/配装/输出循环 (Bilibili, 靡弦, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1bg1MzqEeW/
   - title: "【小刻】飞升轮椅境！最简单好玩的提弗自然队 从轮椅到进阶 排轴与实战教学 (Bilibili, 唐傀, 2026-11-27)"
     url: https://www.bilibili.com/video/BV1oC1WzFEmV/
   - title: "【终末地配队】小刻也能玩？小刻无诀队：提刻赛梨 (Bilibili, 小羊早睡不遭罪, 2026-11-26)"
@@ -134,6 +138,10 @@ sources:
 | --- | --- |
 | Tip | Skill order: "Really Kwik Smash" (Mastery 3) > "Really Sweet Combi-Bonker!" > "Really Heavy Bash" > Wild Wacky-Whack. |
 
+|  | [靡弦](https://www.bilibili.com/video/BV1bg1MzqEeW/) |
+| --- | --- |
+| Reason | By the creator's figures, at 210 Arts Intensity a level 4 Corrosion is worth about 1803% at the moment it lands, and Kay's whole hammer blow about 2400% with three stacks of Hot Edgy Naives. |
+
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1Lb1wzcEv2/) |
 | --- | --- |
 | Reason | "Really Kwik Smash" is Kay's core skill, used mainly to build Typhoeus's Sign with Nature Bursts, so its damage is very low (only 70% at Mastery 3, below her later basic attack hits) and there is no point stacking Arts Intensity for Nature Burst damage. |
@@ -177,6 +185,17 @@ sources:
 | Tip | Recommended weapons: Sweet Deal and Raid Comet. |
 | Tip | Gear: Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Redeemer Seal, for a shorter combo skill cooldown and more damage for the whole team; forge Strength, Agility and Ultimate charge efficiency. |
 | Tip | For Kay's kit, Rift Trekker Silver Blade and Redeemer Seal both work. |
+
+|  | [高蒯滇](https://www.bilibili.com/video/BV1m31bz4ETf/) |
+| --- | --- |
+| Reason | The point of Hot Work in this team is its Arts Intensity, which raises Nature Burst damage, more than its set effect: the rotation has four of Kay's battle skills triggering eight Arts Bursts. She deals under a quarter of the damage, though, so any set you have already artificed is fine. |
+| Tip | For Kay, use JET if you own it; the pass weapon is also acceptable. The creator would wait a few versions before pulling for her signature weapon. |
+
+|  | [靡弦](https://www.bilibili.com/video/BV1bg1MzqEeW/) |
+| --- | --- |
+| Reason | That big Corrosion hit does not benefit from the 50% Nature DMG of Hot Work that it triggers itself. Applying level 1 first and level 4 after would fix this, but doing both within 10 s is very tight. |
+| Tip | Pull Kay's signature weapon only if you mainly play Typhoeus. Otherwise use the pass weapon when she needs charge and JET when she needs damage. |
+| Reason | With Typhoeus, the signature weapon gives the whole team more damage: JET raises Kay's share, but Typhoeus drops. To play Kay for damage there, the creator suggests the signature weapon with Rift Trekker armor and three AIC Fieldwork pieces with Arts Intensity. |
 
 | Item | Gain ([唐傀](https://www.bilibili.com/video/BV1oC1WzFEmV/)) | Conditions |
 | --- | --- | --- |
@@ -402,6 +421,159 @@ sources:
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) |
 | Note | Argent Flow as sub-DPS; everyone's weapons and gear are the same as in the other two teams |
+
+### Kay team with one limited operator
+
+|  | [高蒯滇](https://www.bilibili.com/video/BV1m31bz4ETf/) |
+| --- | --- |
+| Members | [Kay](/operators/kay/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Alesh](/operators/alesh/) |
+| Note | a team for the sake of playing Kay, with no other limited operator: strength on the low side, and not few inputs |
+
+#### Cold start: charging round 1
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill → Combo skill | Number key → E |  |
+| 2 | Endministrator | Combo skill → Battle skill | E → number key | the battle skill breaks the crystals and applies the first Vulnerability stack |
+| 3 | Chen Qianyu | Combo skill | E |  |
+| 4 | Alesh | Combo skill | E |  |
+| 5 | Kay | Battle skill → Combo skill | Number key → E | wait until her combo skill is ready before the battle skill |
+| Note |  |  |  | wait for Endministrator's combo skill before the next round |
+
+#### Charging round 2
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill → Combo skill | Number key → E |  |
+| 2 | Endministrator | Combo skill | E |  |
+| 3 | Chen Qianyu | Battle skill | Number key | breaks the crystals for the third Vulnerability stack; wait until half of the crystal ATK buff has run out |
+| 4 | Alesh | Combo skill | E |  |
+| 5 | Chen Qianyu | Combo skill | E |  |
+
+#### Burst round
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill → Combo skill | Number key → E | the battle skill finishes charging the ultimates of Chen Qianyu and Alesh |
+| 2 | Endministrator | Combo skill | E |  |
+| 3 | Alesh | Ultimate | Hold number key |  |
+| 4 | Chen Qianyu | Ultimate | Hold number key |  |
+| 5 | Endministrator | Battle skill | Number key | as soon as Chen Qianyu's ultimate ends |
+| 6 | Alesh | Combo skill | E |  |
+
+#### After the burst: charging round 1, variant
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Chen Qianyu | Battle skill → Combo skill | Number key → E | Endministrator's battle skill works too; it applies the first Vulnerability stack |
+| 2 | Endministrator | Combo skill → Ultimate | E → hold number key | the ultimate breaks the crystals |
+| 3 | Alesh | Combo skill | E |  |
+| 4 | Kay | Battle skill → Combo skill | Number key → E |  |
+| Note |  |  |  | then loop: charging round 2, burst, this round |
+
+#### Warm start: first burst
+
+|  | Operator | Action | Keys (PC) | When and how (高蒯滇) |
+| --- | --- | --- | --- | --- |
+| 1 | Alesh | Ultimate | Hold number key |  |
+| 2 | Kay | Battle skill → Combo skill | Number key → E | applies Corrosion, using her high Arts Intensity |
+| 3 | Endministrator | Combo skill | E |  |
+| 4 | Chen Qianyu | Ultimate | Hold number key |  |
+| 5 | Endministrator | Ultimate | Hold number key |  |
+| 6 | Chen Qianyu | Battle skill → Combo skill | Number key → E |  |
+| 7 | Alesh | Combo skill | E |  |
+| 8 | Kay | Ultimate → Combo skill | Hold number key → E | hold the combo skill until Endministrator's is ready, then go straight into charging round 2 |
+
+|  | 高蒯滇 |
+| --- | --- |
+| Reason | Kay stacks Nature Infliction and deals her damage through Nature Bursts; Alesh then turns the four stacks into Solidification, which sets up Endministrator's damage. Kay deals close to a quarter of the total. |
+| Tip | If you are not practised, your Final Strikes are easily interrupted: wait until you hold two SP bars before starting the next round. |
+| Reason | Endministrator's ATK buff from consuming crystals lasts only 15 s; holding Chen Qianyu's battle skill back in charging round 2 lets it cover the burst. |
+| Tip | In the burst, Kay's combo skill triggers once more off her previous one; playing the ultimates of Chen Qianyu and Alesh back to back buys the time for it, for extra damage and SP. |
+| Tip | In full damage gear Kay's ultimate charges very slowly: leave it out of the loop and use it whenever it is ready. |
+| Tip | With gear that brings Kay to 151.4% Ultimate Gain Efficiency, her ultimate fits into the middle of charging round 2 for one more Infliction stack. Damage stays about the same, but the extra SP smooths the loop. |
+| Reason | Alesh's ultimate is not there for damage: it only adds the Cryo Infliction that turns four Nature stacks into level 4 Solidification. The damage comes from Chen Qianyu's ultimate and the Crush of Endministrator's battle skill. |
+| Tip | In the creator's view, all of this team's buffing rests on Alesh, so that slot is hard to replace: with a substitute the rotation has to change, or SP runs short, and total damage is probably somewhat lower. |
+
+| Operator | Weapon (高蒯滇) | Gear set | Note |
+| --- | --- | --- | --- |
+| Kay | JET or Sweet Deal | Hot Work | all damage, with Bonekrusha gloves; JET or the signature weapon, whichever you own |
+| Endministrator | — | Grizzled Edge | the set plus Swordmancer armor with Physical DMG |
+| Chen Qianyu | Glorious Memory or Sundering Steel or Lupine Scarlet or Rapid Ascent | Swordmancer or Type 50 Yinglung | Swordmancer builds Stagger fast and is the creator's pick; Type 50 Yinglung deals the most damage. Wear armor with charge. A max-potential Glorious Memory is best, and the other weapons all work |
+| Alesh | — | Frontiers | has more charge than the team needs |
+
+### Si–Tangtang–Arcane–Kay team
+
+|  | [靡弦](https://www.bilibili.com/video/BV1bg1MzqEeW/) |
+| --- | --- |
+| Members | [Si](/operators/si/) + [Tangtang](/operators/tangtang/) or [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) + [Arcane](/operators/arcane/) + [Kay](/operators/kay/) |
+| Note | Arcane in Array Arcana: WILL; the clear shown takes 1:36 with Kay at potential 0. In Tangtang's slot Liino is simpler but slower, and Xaihi fits but is harder to play |
+
+#### Opening
+
+|  | Operator | Action | Keys (PC) | When and how (靡弦) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | applies Artful Intent |
+| 2 | Tangtang | Combo skill | E |  |
+| 3 | Arcane | Combo skill | E |  |
+| 4 | Kay | Combo skill | E |  |
+| 5 | Kay | Battle skill | Number key | cast it shortly before her combo skill comes back: the leap delays the hit |
+| 6 | Kay | Combo skill | E |  |
+| 7 | Si | Combo skill | E |  |
+| 8 | Tangtang | Combo skill | E | lights up about 1 s after Kay's combo skill |
+
+#### Second round, up to the Stagger
+
+|  | Operator | Action | Keys (PC) | When and how (靡弦) |
+| --- | --- | --- | --- | --- |
+| 1 | Tangtang | Battle skill | Number key | with two Whirlpools, once Arcane's combo skill is ready |
+| 2 | Arcane | Combo skill | E |  |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Tangtang | Combo skill | E | about 1 s later |
+| 5 | Si | Battle skill | Number key | a little early, so Kay's combo skill comes back sooner |
+| 6 | Kay | Combo skill | E |  |
+| 7 | Kay | Battle skill | Number key | must land before Arcane's combo skill is ready, the one hard spot |
+| 8 | Si | Combo skill | E |  |
+| 9 | Kay | Combo skill | E |  |
+| 10 | Tangtang | Combo skill | E |  |
+| 11 | Tangtang | Battle skill | Number key | once Arcane's combo skill is ready |
+| 12 | Arcane | Combo skill | E |  |
+| 13 | Kay | Combo skill | E |  |
+
+#### Stagger burst
+
+|  | Operator | Action | Keys (PC) | When and how (靡弦) |
+| --- | --- | --- | --- | --- |
+| 1 | Si |  |  | Finisher, best done by Si, who has the highest ATK |
+| 2 | Tangtang | Combo skill | E |  |
+| 3 | Arcane | Ultimate | Hold number key | adds one Cryo Infliction stack |
+| 4 | Si | Battle skill | Number key |  |
+| 5 | Kay | Battle skill | Number key | level 4 Corrosion |
+| 6 | Tangtang | Battle skill | Number key | once Arcane's combo skill is ready |
+| 7 | Arcane | Combo skill | E |  |
+| 8 | Arcane | Ultimate | Hold number key | second stage, at any time, for 10 s of Susceptibility |
+| 9 | Kay | Battle skill | Number key | SP is short here, so only two stacks are turned into Corrosion |
+| 10 | Si | Combo skill | E |  |
+| 11 | Kay | Combo skill | E |  |
+| 12 | Si | Ultimate | Hold number key | together with Tangtang's ultimate; refreshes her own combo skill |
+| 13 | Tangtang | Ultimate | Hold number key |  |
+| 14 |  |  |  | once Arcane's combo skill is ready, jump with the controlled operator for a dive attack that adds two more stacks |
+| 15 | Kay | Battle skill | Number key |  |
+| 16 | Si | Combo skill | E |  |
+
+|  | 靡弦 |
+| --- | --- |
+| Reason | The creator finds a damage-built Kay more comfortable than one in Frontiers, and offers the team to players who already own her, without claiming she is stronger in it than Liino or others. |
+| Tip | Arts Bursts leave a long trigger window: by the creator's feel, any combo skill that comes off cooldown within about 2 s of one can still be triggered. |
+| Tip | If Arcane's combo skill lights up before Kay's battle skill lands, do not cast it at once, or it turns into Nature Infliction: cast Tangtang's battle skill first, then the combo skill. |
+| Tip | Arts Bursts come with a delay, so skills can go out slightly early; do not interrupt Kay's battle skill with her combo skill. |
+| Reason | Kay's loop rhythm clashes with bursting in the Stagger window: one combo skill each of Kay and Tangtang is lost, and Tangtang's next battle skill lacks its two Whirlpools. |
+| Reason | It is a workable way to play Kay without Typhoeus, but she still cannot serve as the main damage dealer. |
+| Reason | Without Arcane the frequent Arts Bursts this team relies on are hard to keep up. |
+
+| Operator | Weapon (靡弦) | Gear set | Note |
+| --- | --- | --- | --- |
+| Kay | JET | Hot Work | built for damage; the clear shown uses a potential 5 JET |
 
 ### Typhoeus–Arcane–Kay–Liino
 

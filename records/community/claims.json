@@ -72146,6 +72146,1435 @@
      }
     }
    ]
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "team",
+   "at": 29,
+   "key": "刻管陈钓",
+   "label": {
+    "en": "{op:小刻} team with one limited operator",
+    "zh-tw": "刻管陳釣（單限定）",
+    "ja": "{op:小刻}以外は恒常の編成",
+    "ko": "한정은 {op:小刻}뿐인 파티"
+   },
+   "members": [
+    [
+     "小刻"
+    ],
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "阿列什"
+    ]
+   ],
+   "note": {
+    "en": "a team for the sake of playing {op:小刻}, with no other limited operator: strength on the low side, and not few inputs",
+    "zh-tw": "為用{op:小刻}而組的隊，沒有其他限定幹員：強度偏低，操作量不低",
+    "ja": "{op:小刻}を使うための編成で、ほかに限定オペレーターはいない。強さは低めで、操作量は少なくない",
+    "ko": "{op:小刻}를 쓰기 위해 짠 파티로 다른 한정 오퍼레이터가 없다. 강도는 낮은 편이고 조작량은 적지 않다"
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "reason",
+   "at": 37,
+   "topic": "team:刻管陈钓",
+   "text": {
+    "en": "{op:小刻} stacks Nature Infliction and deals her damage through Nature Bursts; {op:阿列什} then turns the four stacks into Solidification, which sets up {op:管理员}'s damage. {op:小刻} deals close to a quarter of the total.",
+    "zh-tw": "{op:小刻}疊自然附著，靠自然爆發輸出；最後由{op:阿列什}把 4 層附著轉成凍結，供{op:管理员}輸出。{op:小刻}約占接近四分之一的傷害。",
+    "ja": "{op:小刻}が自然付着を重ね、自然爆発でダメージを出す。最後に{op:阿列什}が4段階の付着を凍結に変え、{op:管理员}の火力につなげる。{op:小刻}のダメージは全体の4分の1近く。",
+    "ko": "{op:小刻}가 자연 부착을 쌓아 자연 폭발로 피해를 준다. 마지막에 {op:阿列什}가 4스택을 동결로 바꿔 {op:管理员}의 딜로 잇는다. {op:小刻}의 피해는 전체의 4분의 1에 가깝다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "reason",
+   "reply": 325873907472,
+   "topic": "team:刻管陈钓",
+   "text": {
+    "en": "{op:阿列什}'s ultimate is not there for damage: it only adds the Cryo Infliction that turns four Nature stacks into level 4 Solidification. The damage comes from {op:陈千语}'s ultimate and the Crush of {op:管理员}'s battle skill.",
+    "zh-tw": "{op:阿列什}的終結技不負責輸出，只是補一層寒冷附著，把 4 層自然附著轉成 4 級凍結；傷害來自{op:陈千语}的終結技與{op:管理员}戰技的猛擊。",
+    "ja": "{op:阿列什}の必殺技は火力役ではなく、寒冷付着を1段階付けて自然付着4段階をレベル4の凍結に変えるだけ。ダメージは{op:陈千语}の必殺技と{op:管理员}の戦技による猛撃が出す。",
+    "ko": "{op:阿列什}의 궁극기는 딜용이 아니라 냉기 부착 1스택을 더해 자연 부착 4스택을 4레벨 동결로 바꾸는 역할만 한다. 피해는 {op:陈千语}의 궁극기와 {op:管理员} 배틀 스킬의 강타에서 나온다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "tip",
+   "reply": 325913875008,
+   "topic": "team:刻管陈钓",
+   "text": {
+    "en": "In the creator's view, all of this team's buffing rests on {op:阿列什}, so that slot is hard to replace: with a substitute the rotation has to change, or SP runs short, and total damage is probably somewhat lower.",
+    "zh-tw": "作者認為全隊的增益都靠{op:阿列什}，很難找人替代；換人的話排軸要調整，否則會比較缺技力，總傷大概也會差一點。",
+    "ja": "作者は、チームのバフが{op:阿列什}に集中していて代わりは見つけにくいと見る。替える場合はスキル回しを調整しないとSPが不足しやすく、総ダメージも少し落ちそうだという。",
+    "ko": "제작자는 파티의 버프가 {op:阿列什}에게 몰려 있어 대체하기 어렵다고 본다. 다른 오퍼레이터로 바꾸면 스킬 순서를 조정해야 하고, 그러지 않으면 스킬 게이지가 모자라기 쉽다. 총 피해도 조금 떨어질 것이라고 한다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "rotation",
+   "at": 49,
+   "team": "刻管陈钓",
+   "variant": {
+    "en": "Cold start: charging round 1",
+    "zh-tw": "冷啟動：充能軸 1",
+    "ja": "コールドスタート：チャージ1周目",
+    "ko": "콜드 스타트: 충전 1라운드"
+   },
+   "steps": [
+    {
+     "who": "小刻",
+     "do": "战技>连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技>战技",
+     "note": {
+      "en": "the battle skill breaks the crystals and applies the first Vulnerability stack",
+      "zh-tw": "戰技打碎結晶，上第一層破防",
+      "ja": "戦技で結晶を砕き、クラッシュ1段階目を付ける",
+      "ko": "배틀 스킬로 결정을 깨 방어 불능 1스택을 건다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "阿列什",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技>连携技",
+     "note": {
+      "en": "wait until her combo skill is ready before the battle skill",
+      "zh-tw": "等她的連攜技轉好再放戰技",
+      "ja": "連携技が使えるようになってから戦技を撃つ",
+      "ko": "연계 스킬이 준비된 뒤 배틀 스킬을 쓴다"
+     }
+    }
+   ],
+   "note": {
+    "en": "wait for {op:管理员}'s combo skill before the next round",
+    "zh-tw": "等{op:管理员}的連攜技轉好再進下一輪",
+    "ja": "{op:管理员}の連携技が戻ってから次の周に入る",
+    "ko": "{op:管理员}의 연계 스킬이 돌아오면 다음 라운드로 넘어간다"
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "rotation",
+   "at": 76,
+   "team": "刻管陈钓",
+   "variant": {
+    "en": "Charging round 2",
+    "zh-tw": "充能軸 2",
+    "ja": "チャージ2周目",
+    "ko": "충전 2라운드"
+   },
+   "steps": [
+    {
+     "who": "小刻",
+     "do": "战技>连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "en": "breaks the crystals for the third Vulnerability stack; wait until half of the crystal ATK buff has run out",
+      "zh-tw": "打碎結晶，疊第三層破防；等結晶加攻的 buff 條走一半再放",
+      "ja": "結晶を砕いてクラッシュ3段階目。結晶の攻撃力バフのゲージが半分減ってから撃つ",
+      "ko": "결정을 깨 방어 불능 3스택. 결정 공격력 버프 막대가 절반 줄었을 때 쓴다"
+     }
+    },
+    {
+     "who": "阿列什",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "rotation",
+   "at": 97,
+   "team": "刻管陈钓",
+   "variant": {
+    "en": "Burst round",
+    "zh-tw": "爆發軸",
+    "ja": "バースト",
+    "ko": "폭딜 라운드"
+   },
+   "steps": [
+    {
+     "who": "小刻",
+     "do": "战技>连携技",
+     "note": {
+      "en": "the battle skill finishes charging the ultimates of {op:陈千语} and {op:阿列什}",
+      "zh-tw": "放完戰技，{op:陈千语}與{op:阿列什}的終結技充能完畢",
+      "ja": "戦技を撃つと{op:陈千语}と{op:阿列什}の必殺技がたまる",
+      "ko": "배틀 스킬을 쓰면 {op:陈千语}와 {op:阿列什}의 궁극기가 다 찬다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": "阿列什",
+     "do": "终结技"
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "en": "as soon as {op:陈千语}'s ultimate ends",
+      "zh-tw": "{op:陈千语}的終結技打完就接",
+      "ja": "{op:陈千语}の必殺技が終わったらすぐ",
+      "ko": "{op:陈千语}의 궁극기가 끝나면 바로"
+     }
+    },
+    {
+     "who": "阿列什",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "rotation",
+   "at": 126,
+   "team": "刻管陈钓",
+   "variant": {
+    "en": "After the burst: charging round 1, variant",
+    "zh-tw": "爆發後：變體充能軸 1",
+    "ja": "バースト後：チャージ1周目の変形",
+    "ko": "폭딜 후: 충전 1라운드 변형"
+   },
+   "steps": [
+    {
+     "who": "陈千语",
+     "do": "战技>连携技",
+     "note": {
+      "en": "{op:管理员}'s battle skill works too; it applies the first Vulnerability stack",
+      "zh-tw": "也可用{op:管理员}的戰技；上第一層破防",
+      "ja": "{op:管理员}の戦技でもよい。クラッシュ1段階目を付ける",
+      "ko": "{op:管理员}의 배틀 스킬도 된다. 방어 불능 1스택을 건다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技>终结技",
+     "note": {
+      "en": "the ultimate breaks the crystals",
+      "zh-tw": "用終結技打碎結晶",
+      "ja": "必殺技で結晶を砕く",
+      "ko": "궁극기로 결정을 깬다"
+     }
+    },
+    {
+     "who": "阿列什",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技>连携技"
+    }
+   ],
+   "note": {
+    "en": "then loop: charging round 2, burst, this round",
+    "zh-tw": "之後循環：充能軸 2、爆發軸、本軸",
+    "ja": "以後はチャージ2周目、バースト、この周を繰り返す",
+    "ko": "이후 충전 2라운드, 폭딜, 이 라운드를 반복한다"
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "rotation",
+   "at": 265,
+   "team": "刻管陈钓",
+   "variant": {
+    "en": "Warm start: first burst",
+    "zh-tw": "熱啟動：首輪爆發",
+    "ja": "ホットスタート：最初のバースト",
+    "ko": "핫 스타트: 첫 폭딜"
+   },
+   "steps": [
+    {
+     "who": "阿列什",
+     "do": "终结技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技>连携技",
+     "note": {
+      "en": "applies Corrosion, using her high Arts Intensity",
+      "zh-tw": "上腐蝕，利用她的高源石技藝強度",
+      "ja": "高いアーツ強度を生かして腐食を付ける",
+      "ko": "높은 오리지늄 아츠 강도를 살려 부식을 건다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技"
+    },
+    {
+     "who": "管理员",
+     "do": "终结技"
+    },
+    {
+     "who": "陈千语",
+     "do": "战技>连携技"
+    },
+    {
+     "who": "阿列什",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "终结技>连携技",
+     "note": {
+      "en": "hold the combo skill until {op:管理员}'s is ready, then go straight into charging round 2",
+      "zh-tw": "連攜技等到{op:管理员}的連攜技轉好再放，直接進充能軸 2",
+      "ja": "連携技は{op:管理员}の連携技が戻るまで待って撃ち、そのままチャージ2周目に入る",
+      "ko": "연계 스킬은 {op:管理员}의 연계 스킬이 돌아올 때까지 기다렸다 쓰고 바로 충전 2라운드로 들어간다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "tip",
+   "at": 69,
+   "topic": "team:刻管陈钓",
+   "text": {
+    "en": "If you are not practised, your Final Strikes are easily interrupted: wait until you hold two SP bars before starting the next round.",
+    "zh-tw": "操作不熟練時重擊容易被打斷，建議等技力有兩格再開始下一輪。",
+    "ja": "慣れないうちは重攻撃が中断されやすいので、SPが2本たまってから次の周を始める。",
+    "ko": "손에 익지 않으면 강력한 일격이 쉽게 끊기므로, 스킬 게이지가 두 칸 찬 뒤 다음 라운드를 시작한다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "reason",
+   "at": 82,
+   "topic": "team:刻管陈钓",
+   "text": {
+    "en": "{op:管理员}'s ATK buff from consuming crystals lasts only 15 s; holding {op:陈千语}'s battle skill back in charging round 2 lets it cover the burst.",
+    "zh-tw": "{op:管理员}消耗結晶的攻擊力加成只有 15 秒；充能軸 2 晚點放{op:陈千语}的戰技，加成才能蓋到爆發軸。",
+    "ja": "{op:管理员}が結晶を消費して得る攻撃力バフは15秒しか続かない。チャージ2周目で{op:陈千语}の戦技を遅らせると、バーストまで届く。",
+    "ko": "{op:管理员}가 결정을 소모해 얻는 공격력 버프는 15초뿐이다. 충전 2라운드에서 {op:陈千语}의 배틀 스킬을 늦추면 폭딜까지 이어진다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "tip",
+   "at": 110,
+   "topic": "team:刻管陈钓",
+   "text": {
+    "en": "In the burst, {op:小刻}'s combo skill triggers once more off her previous one; playing the ultimates of {op:陈千语} and {op:阿列什} back to back buys the time for it, for extra damage and SP.",
+    "zh-tw": "爆發軸裡{op:小刻}的連攜技會被上一次連攜再觸發一次；連放{op:陈千语}與{op:阿列什}的終結技拖時間，可多拿一點傷害和技力。",
+    "ja": "バースト中、{op:小刻}の連携技は前回の連携技によってもう一度発動する。{op:陈千语}と{op:阿列什}の必殺技を続けて撃って時間を稼ぐと、ダメージとSPを少し余分に取れる。",
+    "ko": "폭딜 중에 {op:小刻}의 연계 스킬은 직전 연계 스킬로 한 번 더 발동한다. {op:陈千语}와 {op:阿列什}의 궁극기를 이어 써서 시간을 끌면 피해와 스킬 게이지를 조금 더 얻는다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "tip",
+   "at": 203,
+   "topic": "team:刻管陈钓",
+   "text": {
+    "en": "In full damage gear {op:小刻}'s ultimate charges very slowly: leave it out of the loop and use it whenever it is ready.",
+    "zh-tw": "{op:小刻}穿全輸出裝時終結技充能非常慢，不排進循環，任何時候插入都行。",
+    "ja": "火力装備で固めた{op:小刻}の必殺技はたまるのが非常に遅い。ループには入れず、好きなところで挟む。",
+    "ko": "딜 장비로만 맞춘 {op:小刻}의 궁극기는 매우 느리게 찬다. 루프에 넣지 말고 아무 때나 끼워 쓴다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "tip",
+   "at": 249,
+   "topic": "team:刻管陈钓",
+   "text": {
+    "en": "With gear that brings {op:小刻} to 151.4% Ultimate Gain Efficiency, her ultimate fits into the middle of charging round 2 for one more Infliction stack. Damage stays about the same, but the extra SP smooths the loop.",
+    "zh-tw": "調整裝備讓{op:小刻}的終結技充能效率達 151.4%，就能在充能軸 2 中間插入終結技多上一層附著；輸出差距不大，但多回的技力讓循環更順。",
+    "ja": "装備を調整して{op:小刻}の必殺チャージ効率を151.4%にすると、チャージ2周目の途中に必殺技を挟み、付着をもう1段階付けられる。ダメージはあまり変わらないが、余分なSPでループが滑らかになる。",
+    "ko": "장비를 조정해 {op:小刻}의 궁극기 충전 효율을 151.4%로 맞추면 충전 2라운드 중간에 궁극기를 넣어 부착을 1스택 더 걸 수 있다. 피해 차이는 크지 않지만 스킬 게이지가 더 돌아와 루프가 매끄러워진다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "build",
+   "at": 387,
+   "team": "刻管陈钓",
+   "operator": "小刻",
+   "weapons": [
+    "J.E.T.",
+    "甜美交易"
+   ],
+   "gear": [
+    "动火用"
+   ],
+   "note": {
+    "en": "all damage, with {gear:碾骨} gloves; {weapon:J.E.T.} or the signature weapon, whichever you own",
+    "zh-tw": "全堆輸出，手部用{gear:碾骨}；{weapon:J.E.T.}與專武有哪個帶哪個",
+    "ja": "すべて火力に振り、腕は{gear:碾骨}。{weapon:J.E.T.}と専用武器は持っているほうでよい",
+    "ko": "모두 딜로 맞추고 장갑은 {gear:碾骨}. {weapon:J.E.T.}와 전용 무기 중 가진 것을 쓴다"
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "reason",
+   "reply": 327794109088,
+   "topic": "gear",
+   "text": {
+    "en": "The point of {gear:动火用} in this team is its Arts Intensity, which raises Nature Burst damage, more than its set effect: the rotation has four of {op:小刻}'s battle skills triggering eight Arts Bursts. She deals under a quarter of the damage, though, so any set you have already artificed is fine.",
+    "zh-tw": "這隊用{gear:动火用}，重點是源石技藝強度能提高自然爆發的傷害，而不是套裝效果：整個軸裡{op:小刻}放 4 次戰技、觸發 8 次法術爆發。不過她的傷害不到四分之一，已經精鍛哪一套就用哪一套。",
+    "ja": "この編成で{gear:动火用}を使う狙いは、セット効果よりも自然爆発のダメージを伸ばすアーツ強度にある。1回しで{op:小刻}は戦技を4回撃ち、アーツ爆発が8回起きる。ただし彼女のダメージは4分の1に満たないので、すでに精錬したセットがあればそれでよい。",
+    "ko": "이 파티에서 {gear:动火用}를 쓰는 핵심은 세트 효과보다 자연 폭발 피해를 올리는 오리지늄 아츠 강도다. 한 사이클에 {op:小刻}가 배틀 스킬을 4번 써서 아츠 폭발이 8번 일어난다. 다만 피해 비중이 4분의 1이 안 되므로 이미 단조한 세트가 있으면 그것을 써도 된다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "tip",
+   "reply": 326446367552,
+   "topic": "gear",
+   "text": {
+    "en": "For {op:小刻}, use {weapon:J.E.T.} if you own it; the pass weapon is also acceptable. The creator would wait a few versions before pulling for her signature weapon.",
+    "zh-tw": "{op:小刻}的武器：有{weapon:J.E.T.}就用，沒有的話通行證武器也還行；專武可以先觀望幾期再抽。",
+    "ja": "{op:小刻}の武器は、{weapon:J.E.T.}があればそれを使い、なければパス武器でも悪くない。専用武器は数期様子を見てから引けばよいという。",
+    "ko": "{op:小刻}의 무기는 {weapon:J.E.T.}가 있으면 쓰고, 없으면 패스 무기도 괜찮다. 전용 무기는 몇 번 더 지켜본 뒤 뽑아도 된다고 한다."
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "build",
+   "at": 383,
+   "team": "刻管陈钓",
+   "operator": "管理员",
+   "gear": [
+    "旧锋"
+   ],
+   "note": {
+    "en": "the set plus {gear:点剑} armor with Physical DMG",
+    "zh-tw": "套裝加{gear:点剑}的物理傷害護甲",
+    "ja": "セットに{gear:点剑}の物理ダメージの胴を合わせる",
+    "ko": "세트에 물리 피해가 붙은 {gear:点剑} 방어구를 더한다"
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "build",
+   "at": 407,
+   "team": "刻管陈钓",
+   "operator": "阿列什",
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "en": "has more charge than the team needs",
+    "zh-tw": "充能有溢出",
+    "ja": "チャージは余る",
+    "ko": "충전이 남는다"
+   }
+  },
+  {
+   "source": "gaokuaidian-kay",
+   "kind": "build",
+   "at": 411,
+   "team": "刻管陈钓",
+   "operator": "陈千语",
+   "weapons": [
+    "光荣记忆",
+    "钢铁余音",
+    "狼之绯",
+    "扶摇"
+   ],
+   "gear": [
+    "点剑",
+    "50式应龙"
+   ],
+   "note": {
+    "en": "{gear:点剑} builds Stagger fast and is the creator's pick; {gear:50式应龙} deals the most damage. Wear armor with charge. A max-potential {weapon:光荣记忆} is best, and the other weapons all work",
+    "zh-tw": "{gear:点剑}打失衡快，作者建議帶它；{gear:50式应龙}傷害最高。記得穿充能護甲。武器以滿潛能的{weapon:光荣记忆}最佳，其餘都可以",
+    "ja": "{gear:点剑}はブレイクが速く、作者のおすすめ。ダメージは{gear:50式应龙}が最も高い。胴はチャージ付きにする。武器は潜在最大の{weapon:光荣记忆}が最良で、ほかもすべて使える",
+    "ko": "{gear:点剑}는 불균형을 빨리 쌓아 제작자가 추천하고, 피해는 {gear:50式应龙}이 가장 높다. 방어구는 충전이 붙은 것을 입는다. 무기는 잠재 최대 {weapon:光荣记忆}이 가장 좋고 나머지도 모두 쓸 수 있다"
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "team",
+   "at": 114,
+   "key": "祀汤诀刻",
+   "label": {
+    "en": "{op:祀}–{op:汤汤}–{op:诀}–{op:小刻} team",
+    "zh-tw": "祀湯訣刻",
+    "ja": "{op:祀}・{op:汤汤}・{op:诀}・{op:小刻}チーム",
+    "ko": "{op:祀}·{op:汤汤}·{op:诀}·{op:小刻} 파티"
+   },
+   "members": [
+    [
+     "祀"
+    ],
+    [
+     "汤汤",
+     "梨诺",
+     "赛希"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "小刻"
+    ]
+   ],
+   "note": {
+    "en": "{op:诀} in Array Arcana: WILL; the clear shown takes 1:36 with {op:小刻} at potential 0. In {op:汤汤}'s slot {op:梨诺} is simpler but slower, and {op:赛希} fits but is harder to play",
+    "zh-tw": "{op:诀}用陣訣·意；示範通關 1 分 36 秒，{op:小刻}潛能 0。{op:汤汤}可換{op:梨诺}（簡單但較慢）或{op:赛希}（適配但較複雜）",
+    "ja": "{op:诀}は陣訣・意。実演は{op:小刻}潜在0で1分36秒のクリア。{op:汤汤}の枠は{op:梨诺}（簡単だが遅い）か{op:赛希}（相性は良いが複雑）に替えられる",
+    "ko": "{op:诀}는 진결 · 의지. 시연은 {op:小刻} 잠재 0으로 1분 36초 클리어. {op:汤汤} 자리는 {op:梨诺}(쉽지만 느림)나 {op:赛希}(잘 맞지만 복잡)로 바꿀 수 있다"
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "reason",
+   "at": 74,
+   "topic": "team:祀汤诀刻",
+   "text": {
+    "en": "The creator finds a damage-built {op:小刻} more comfortable than one in {gear:拓荒}, and offers the team to players who already own her, without claiming she is stronger in it than {op:梨诺} or others.",
+    "zh-tw": "作者覺得輸出向的{op:小刻}比{gear:拓荒}的更舒服，這隊供已抽到她、想讓她上場的玩家參考，並不是說她在隊裡比{op:梨诺}等人強。",
+    "ja": "作者は火力型の{op:小刻}を{gear:拓荒}の場合より快適だと感じている。この編成はすでに引いていて使いたい人向けの参考で、編成内で{op:小刻}が{op:梨诺}などより強いとは言っていない。",
+    "ko": "제작자는 딜용 {op:小刻}가 {gear:拓荒}를 입었을 때보다 편하다고 느낀다. 이 파티는 이미 뽑았고 써 보고 싶은 사람을 위한 참고이며, 파티 안에서 {op:小刻}가 {op:梨诺} 등보다 강하다는 뜻은 아니라고 한다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "reason",
+   "reply": 325667875344,
+   "topic": "team:祀汤诀刻",
+   "text": {
+    "en": "It is a workable way to play {op:小刻} without {op:提弗洛斯}, but she still cannot serve as the main damage dealer.",
+    "zh-tw": "這是沒有{op:提弗洛斯}時可行的玩法，但{op:小刻}還是不能當主 C。",
+    "ja": "{op:提弗洛斯}がいない場合に成り立つ遊び方だが、{op:小刻}をメインアタッカーにはできない。",
+    "ko": "{op:提弗洛斯}가 없을 때 쓸 만한 방법이지만, {op:小刻}를 메인 딜러로 쓸 수는 없다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "reason",
+   "at": 23,
+   "topic": "build",
+   "text": {
+    "en": "By the creator's figures, at 210 Arts Intensity a level 4 Corrosion is worth about 1803% at the moment it lands, and {op:小刻}'s whole hammer blow about 2400% with three stacks of Hot Edgy Naives.",
+    "zh-tw": "依作者計算，源石技藝強度 210 時，4 級腐蝕在觸發的那一刻約等於 1803% 倍率；連同 3 層熱切天性的戰技本身，{op:小刻}這一錘合計約 2400%。",
+    "ja": "作者の計算では、アーツ強度210のときレベル4の腐食は発生の瞬間に約1803%相当。熱き天性3段階の戦技そのものを合わせると、{op:小刻}のこの一撃は約2400%になる。",
+    "ko": "제작자의 계산으로는 오리지늄 아츠 강도 210에서 4레벨 부식은 걸리는 순간 약 1803%에 해당하고, 뜨겁고 날카로운 천성 3스택의 배틀 스킬까지 합치면 {op:小刻}의 이 한 방은 약 2400%다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "reason",
+   "at": 54,
+   "topic": "gear",
+   "text": {
+    "en": "That big Corrosion hit does not benefit from the 50% Nature DMG of {gear:动火用} that it triggers itself. Applying level 1 first and level 4 after would fix this, but doing both within 10 s is very tight.",
+    "zh-tw": "這筆腐蝕大傷害吃不到{gear:动火用}當次觸發的 50% 自然傷害加成；可以先打 1 級腐蝕再轉 4 級，但 10 秒內完成相當極限。",
+    "ja": "この大きな腐食ダメージには、同時に発動する{gear:动火用}の自然ダメージ+50%が乗らない。先にレベル1を付けてからレベル4にすれば乗るが、10秒以内に済ませるのはかなり厳しい。",
+    "ko": "이 큰 부식 피해는 그때 발동하는 {gear:动火用}의 자연 피해 50%를 받지 못한다. 1레벨을 먼저 걸고 4레벨로 바꾸면 되지만, 10초 안에 해내기는 매우 빠듯하다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "build",
+   "at": 51,
+   "team": "祀汤诀刻",
+   "operator": "小刻",
+   "weapons": [
+    "J.E.T."
+   ],
+   "gear": [
+    "动火用"
+   ],
+   "note": {
+    "en": "built for damage; the clear shown uses a potential 5 {weapon:J.E.T.}",
+    "zh-tw": "輸出向；示範用滿潛能的{weapon:J.E.T.}",
+    "ja": "火力型。実演は潜在5の{weapon:J.E.T.}",
+    "ko": "딜 세팅. 시연은 잠재 5 {weapon:J.E.T.}"
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "tip",
+   "reply": 325406861200,
+   "topic": "gear",
+   "text": {
+    "en": "Pull {op:小刻}'s signature weapon only if you mainly play {op:提弗洛斯}. Otherwise use the pass weapon when she needs charge and {weapon:J.E.T.} when she needs damage.",
+    "zh-tw": "主玩{op:提弗洛斯}才需要抽{op:小刻}的專武；不然需要充能就用通行證武器，需要輸出就用{weapon:J.E.T.}。",
+    "ja": "{op:小刻}の専用武器を引くのは{op:提弗洛斯}を主に使う場合だけでよい。それ以外は、チャージが要るならパス武器、火力が要るなら{weapon:J.E.T.}。",
+    "ko": "{op:小刻}의 전용 무기는 {op:提弗洛斯}를 주로 쓸 때만 뽑으면 된다. 아니라면 충전이 필요할 때는 패스 무기, 딜이 필요할 때는 {weapon:J.E.T.}를 쓴다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "reason",
+   "reply": 325383051328,
+   "topic": "gear",
+   "text": {
+    "en": "With {op:提弗洛斯}, the signature weapon gives the whole team more damage: {weapon:J.E.T.} raises {op:小刻}'s share, but {op:提弗洛斯} drops. To play {op:小刻} for damage there, the creator suggests the signature weapon with Rift Trekker armor and three {gear:集成实训} pieces with Arts Intensity.",
+    "zh-tw": "在{op:提弗洛斯}隊裡，{op:小刻}帶專武的全隊總傷更高：{weapon:J.E.T.}會提高她的占比，但{op:提弗洛斯}會掉。想在這隊玩輸出{op:小刻}，作者推薦專武、涉淵的護甲加三件源石技藝強度的{gear:集成实训}。",
+    "ja": "{op:提弗洛斯}のチームでは、専用武器のほうがチーム全体のダメージが高い。{weapon:J.E.T.}だと{op:小刻}の割合は上がるが{op:提弗洛斯}が下がる。このチームで火力型にするなら、専用武器、渡淵の胴、アーツ強度の{gear:集成实训}3部位を勧めている。",
+    "ko": "{op:提弗洛斯} 파티에서는 전용 무기 쪽이 파티 전체 피해가 더 높다. {weapon:J.E.T.}는 {op:小刻}의 비중을 올리지만 {op:提弗洛斯}가 떨어진다. 이 파티에서 딜용 {op:小刻}를 하려면 전용 무기, 심연을 건너는 자 방어구, 오리지늄 아츠 강도의 {gear:集成实训} 세 부위를 추천한다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "rotation",
+   "at": 114,
+   "team": "祀汤诀刻",
+   "variant": {
+    "en": "Opening",
+    "zh-tw": "開局",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "祀",
+     "do": "战技",
+     "note": {
+      "en": "applies Artful Intent",
+      "zh-tw": "掛筆意",
+      "ja": "筆意を付ける",
+      "ko": "필의를 건다"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "en": "cast it shortly before her combo skill comes back: the leap delays the hit",
+      "zh-tw": "連攜技快轉好時就放：起飛動作會延遲出傷",
+      "ja": "連携技が戻る少し前に撃つ。跳び上がる動作の分、命中が遅れる",
+      "ko": "연계 스킬이 돌아오기 조금 전에 쓴다. 뛰어오르는 동작 때문에 피해가 늦게 들어간다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "祀",
+     "do": "连携技"
+    },
+    {
+     "who": "汤汤",
+     "do": "连携技",
+     "note": {
+      "en": "lights up about 1 s after {op:小刻}'s combo skill",
+      "zh-tw": "{op:小刻}的連攜技後約 1 秒觸發",
+      "ja": "{op:小刻}の連携技の約1秒後に発動",
+      "ko": "{op:小刻}의 연계 스킬 약 1초 뒤에 발동"
+     }
+    }
+   ]
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "rotation",
+   "at": 137,
+   "team": "祀汤诀刻",
+   "variant": {
+    "en": "Second round, up to the Stagger",
+    "zh-tw": "第二輪，打到失衡",
+    "ja": "2周目、ブレイクまで",
+    "ko": "두 번째 라운드, 불균형까지"
+   },
+   "steps": [
+    {
+     "who": "汤汤",
+     "do": "战技",
+     "note": {
+      "en": "with two Whirlpools, once {op:诀}'s combo skill is ready",
+      "zh-tw": "等{op:诀}的連攜技轉好，帶雙渦流放",
+      "ja": "{op:诀}の連携技が戻ってから、湍水2つの状態で撃つ",
+      "ko": "{op:诀}의 연계 스킬이 돌아온 뒤 와류 2개 상태로 쓴다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "汤汤",
+     "do": "连携技",
+     "note": {
+      "en": "about 1 s later",
+      "zh-tw": "約 1 秒後",
+      "ja": "約1秒後",
+      "ko": "약 1초 뒤"
+     }
+    },
+    {
+     "who": "祀",
+     "do": "战技",
+     "note": {
+      "en": "a little early, so {op:小刻}'s combo skill comes back sooner",
+      "zh-tw": "稍微提前放，{op:小刻}的連攜技能更快轉好",
+      "ja": "少し早めに撃つと{op:小刻}の連携技が早く戻る",
+      "ko": "조금 일찍 쓰면 {op:小刻}의 연계 스킬이 더 빨리 돌아온다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "en": "must land before {op:诀}'s combo skill is ready, the one hard spot",
+      "zh-tw": "要在{op:诀}的連攜技轉好前打到，是唯一的難點",
+      "ja": "{op:诀}の連携技が戻る前に当てる。唯一の難所",
+      "ko": "{op:诀}의 연계 스킬이 돌아오기 전에 맞혀야 한다. 유일하게 어려운 부분"
+     }
+    },
+    {
+     "who": "祀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "汤汤",
+     "do": "连携技"
+    },
+    {
+     "who": "汤汤",
+     "do": "战技",
+     "note": {
+      "en": "once {op:诀}'s combo skill is ready",
+      "zh-tw": "等{op:诀}的連攜技轉好",
+      "ja": "{op:诀}の連携技が戻ってから",
+      "ko": "{op:诀}의 연계 스킬이 돌아온 뒤"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "rotation",
+   "at": 187,
+   "team": "祀汤诀刻",
+   "variant": {
+    "en": "Stagger burst",
+    "zh-tw": "失衡爆發",
+    "ja": "ブレイク中のバースト",
+    "ko": "불균형 폭딜"
+   },
+   "steps": [
+    {
+     "who": "祀",
+     "note": {
+      "en": "Finisher, best done by {op:祀}, who has the highest ATK",
+      "zh-tw": "處決最好由攻擊力最高的{op:祀}來打",
+      "ja": "終撃は攻撃力が最も高い{op:祀}で行うのが最良",
+      "ko": "처형은 공격력이 가장 높은 {op:祀}로 하는 것이 가장 좋다"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "en": "adds one Cryo Infliction stack",
+      "zh-tw": "補一層寒冷附著",
+      "ja": "寒冷付着を1段階足す",
+      "ko": "냉기 부착 1스택 추가"
+     }
+    },
+    {
+     "who": "祀",
+     "do": "战技"
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "en": "level 4 Corrosion",
+      "zh-tw": "打出 4 級腐蝕",
+      "ja": "レベル4の腐食",
+      "ko": "4레벨 부식"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "战技",
+     "note": {
+      "en": "once {op:诀}'s combo skill is ready",
+      "zh-tw": "等{op:诀}的連攜技轉好",
+      "ja": "{op:诀}の連携技が戻ってから",
+      "ko": "{op:诀}의 연계 스킬이 돌아온 뒤"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技"
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "en": "second stage, at any time, for 10 s of Susceptibility",
+      "zh-tw": "二段終結技，何時放都行，給 10 秒脆弱",
+      "ja": "2段階目の必殺技。いつ撃ってもよく、10秒間の脆弱を付ける",
+      "ko": "2단계 궁극기. 언제 써도 되며 10초간 취약을 건다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "en": "SP is short here, so only two stacks are turned into Corrosion",
+      "zh-tw": "技力不夠，直接用 2 層轉腐蝕",
+      "ja": "SPが足りないので2段階のまま腐食に変える",
+      "ko": "스킬 게이지가 부족해 2스택만으로 부식으로 바꾼다"
+     }
+    },
+    {
+     "who": "祀",
+     "do": "连携技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "祀",
+     "do": "终结技",
+     "note": {
+      "en": "together with {op:汤汤}'s ultimate; refreshes her own combo skill",
+      "zh-tw": "與{op:汤汤}的終結技一起開，刷新自己的連攜技",
+      "ja": "{op:汤汤}の必殺技と同時に撃ち、自身の連携技を戻す",
+      "ko": "{op:汤汤}의 궁극기와 함께 쓰며 자신의 연계 스킬을 초기화한다"
+     }
+    },
+    {
+     "who": "汤汤",
+     "do": "终结技"
+    },
+    {
+     "who": null,
+     "note": {
+      "en": "once {op:诀}'s combo skill is ready, jump with the controlled operator for a dive attack that adds two more stacks",
+      "zh-tw": "等{op:诀}的連攜技轉好，主控跳起下落攻擊，再掛 2 層",
+      "ja": "{op:诀}の連携技が戻ったら操作中のオペレーターで跳んで落下攻撃し、さらに2段階付ける",
+      "ko": "{op:诀}의 연계 스킬이 돌아오면 메인 컨트롤 오퍼레이터로 뛰어올라 낙하 공격해 2스택을 더 건다"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "战技"
+    },
+    {
+     "who": "祀",
+     "do": "连携技"
+    }
+   ]
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "tip",
+   "at": 170,
+   "topic": "team:祀汤诀刻",
+   "text": {
+    "en": "If {op:诀}'s combo skill lights up before {op:小刻}'s battle skill lands, do not cast it at once, or it turns into Nature Infliction: cast {op:汤汤}'s battle skill first, then the combo skill.",
+    "zh-tw": "若{op:小刻}的戰技打到前就觸發了{op:诀}的連攜技，不要直接放，否則會變成自然附著；先放{op:汤汤}的戰技，再放{op:诀}的連攜技。",
+    "ja": "{op:小刻}の戦技が当たる前に{op:诀}の連携技が点灯しても、すぐには撃たない。自然付着になってしまう。先に{op:汤汤}の戦技、それから{op:诀}の連携技を撃つ。",
+    "ko": "{op:小刻}의 배틀 스킬이 맞기 전에 {op:诀}의 연계 스킬이 켜져도 바로 쓰지 않는다. 자연 부착이 되어 버린다. {op:汤汤}의 배틀 스킬을 먼저 쓰고 {op:诀}의 연계 스킬을 쓴다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "tip",
+   "at": 105,
+   "topic": "team:祀汤诀刻",
+   "text": {
+    "en": "Arts Bursts leave a long trigger window: by the creator's feel, any combo skill that comes off cooldown within about 2 s of one can still be triggered.",
+    "zh-tw": "法術爆發的觸發窗口很長：作者的體感是爆發後約 2 秒內，連攜技只要轉好都能被觸發。",
+    "ja": "アーツ爆発の発動受付は長い。作者の体感では、爆発から約2秒以内に連携技が戻れば発動できる。",
+    "ko": "아츠 폭발의 발동 가능 시간은 길다. 제작자의 체감으로는 폭발 후 약 2초 안에 연계 스킬이 돌아오면 발동된다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "tip",
+   "at": 239,
+   "topic": "team:祀汤诀刻",
+   "text": {
+    "en": "Arts Bursts come with a delay, so skills can go out slightly early; do not interrupt {op:小刻}'s battle skill with her combo skill.",
+    "zh-tw": "法術爆發有延遲，技能可以稍微提早放；不要用{op:小刻}的連攜技打斷她的戰技。",
+    "ja": "アーツ爆発には遅れがあるので、スキルは少し早めに撃ってよい。{op:小刻}の連携技で彼女の戦技を中断しない。",
+    "ko": "아츠 폭발에는 지연이 있어 스킬을 조금 일찍 써도 된다. {op:小刻}의 연계 스킬로 배틀 스킬을 끊지 않는다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "reason",
+   "at": 244,
+   "topic": "team:祀汤诀刻",
+   "text": {
+    "en": "{op:小刻}'s loop rhythm clashes with bursting in the Stagger window: one combo skill each of {op:小刻} and {op:汤汤} is lost, and {op:汤汤}'s next battle skill lacks its two Whirlpools.",
+    "zh-tw": "{op:小刻}的循環節奏和失衡期爆發有衝突：會少一次{op:小刻}與{op:汤汤}的連攜技，{op:汤汤}下次戰技也就沒有雙渦流。",
+    "ja": "{op:小刻}のループはブレイク中のバーストとかみ合わない。{op:小刻}と{op:汤汤}の連携技が1回ずつ減り、{op:汤汤}の次の戦技は湍水2つにならない。",
+    "ko": "{op:小刻}의 루프는 불균형 폭딜과 박자가 어긋난다. {op:小刻}와 {op:汤汤}의 연계 스킬이 한 번씩 줄고, {op:汤汤}의 다음 배틀 스킬에는 와류 2개가 없다."
+   }
+  },
+  {
+   "source": "mixian-kay",
+   "kind": "reason",
+   "reply": 325383460816,
+   "topic": "team:祀汤诀刻",
+   "text": {
+    "en": "Without {op:诀} the frequent Arts Bursts this team relies on are hard to keep up.",
+    "zh-tw": "沒有{op:诀}，這隊頻繁的法術爆發就很難成立。",
+    "ja": "{op:诀}がいないと、このチームが頼る頻繁なアーツ爆発は成り立ちにくい。",
+    "ko": "{op:诀}가 없으면 이 파티가 기대는 잦은 아츠 폭발이 성립하기 어렵다."
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "team",
+   "at": 63,
+   "key": "智诀单C",
+   "stage": "indie_hard034",
+   "label": {
+    "en": "{op:诀} as the only carry",
+    "zh-tw": "智訣單 C",
+    "ja": "{op:诀}単独アタッカー",
+    "ko": "{op:诀} 단독 딜러 파티"
+   },
+   "members": [
+    [
+     "噗切娜",
+     "余烬",
+     "昼雪"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "梨诺"
+    ],
+    [
+     "佩丽卡",
+     "小刻"
+    ]
+   ],
+   "note": {
+    "en": "{op:诀}, built on Intellect, deals all the damage; control a sturdy Defender. A difficulty Ⅷ clear in about 5 minutes, which the creator calls forgiving",
+    "zh-tw": "{op:诀}走智識，傷害全靠{op:诀}；主控帶一個比較肉的重裝。約 5 分鐘通過難度 Ⅷ，作者說容錯挺高",
+    "ja": "知性型の{op:诀}がダメージをすべて担い、操作は硬い重装のオペレーターで行う。難度Ⅷを約5分でクリアし、作者は余裕が大きいと言う",
+    "ko": "지능으로 키운 {op:诀}가 모든 딜을 맡고, 메인 컨트롤은 튼튼한 디펜더로 한다. 난이도 Ⅷ를 약 5분에 클리어하며 제작자는 여유가 크다고 한다"
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "build",
+   "at": 74,
+   "team": "智诀单C",
+   "operator": "噗切娜",
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "en": "armor and gloves with Will and Treatment, one HP kit and one Treatment kit; any weapon, but raise {op:噗切娜} enough not to be killed",
+    "zh-tw": "護甲與護手選意志、治療效率，配件一個生命值、一個治療效率；武器隨便帶，練度拉高一點以免被打死",
+    "ja": "胴と腕は意志と治療効率、アクセサリーは生命力と治療効率を1つずつ。武器は何でもよいが、倒されないようしっかり育てる",
+    "ko": "방어구와 장갑은 의지와 치유 효율, 부품은 생명력과 치유 효율 하나씩. 무기는 아무거나 되지만 쓰러지지 않게 충분히 키운다"
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "build",
+   "at": 96,
+   "team": "智诀单C",
+   "operator": "诀",
+   "weapons": [
+    "四二式·肃阵"
+   ],
+   "gear": [
+    "潮涌"
+   ],
+   "note": {
+    "en": "raise everything to the maximum, since all the damage comes from here",
+    "zh-tw": "最好全部拉滿，因為傷害全在{op:诀}身上",
+    "ja": "ダメージはすべてここから出るので、できる限り最大まで育てる",
+    "ko": "피해가 모두 여기서 나오므로 되도록 전부 최대로 키운다"
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "build",
+   "at": 108,
+   "team": "智诀单C",
+   "operator": "梨诺",
+   "weapons": [
+    "曜夜的首演"
+   ],
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "en": "three pieces, with Will, Agility and charge",
+    "zh-tw": "三件套，詞條為意志、敏捷、充能",
+    "ja": "3部位で、意志・敏捷・チャージ",
+    "ko": "세 부위, 의지·민첩·충전"
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "build",
+   "at": 126,
+   "team": "智诀单C",
+   "operator": "佩丽卡",
+   "weapons": [
+    "悼亡诗"
+   ],
+   "gear": [
+    "脉冲式"
+   ]
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "rotation",
+   "at": 137,
+   "team": "智诀单C",
+   "variant": {
+    "en": "Normal play",
+    "zh-tw": "平時",
+    "ja": "通常時",
+    "ko": "평소"
+   },
+   "steps": [
+    {
+     "who": "噗切娜",
+     "do": "普攻",
+     "note": {
+      "en": "as the controlled operator, keep attacking throughout",
+      "zh-tw": "主控，全程一直普攻",
+      "ja": "操作役としてずっと通常攻撃を続ける",
+      "ko": "메인 컨트롤로 계속 일반 공격한다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技>连携技>战技",
+     "note": {
+      "en": "at 200 SP",
+      "zh-tw": "技力到 200 時",
+      "ja": "SPが200になったら",
+      "ko": "스킬 게이지가 200일 때"
+     }
+    }
+   ]
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "rotation",
+   "at": 217,
+   "team": "智诀单C",
+   "variant": {
+    "en": "Burst",
+    "zh-tw": "爆發",
+    "ja": "バースト",
+    "ko": "폭딜"
+   },
+   "steps": [
+    {
+     "who": "诀",
+     "do": "战技>连携技"
+    },
+    {
+     "who": null,
+     "note": {
+      "en": "everyone's ultimates, once all are ready",
+      "zh-tw": "全員終結技都好了就一起開",
+      "ja": "全員の必殺技がそろったら一斉に撃つ",
+      "ko": "전원의 궁극기가 준비되면 한꺼번에 쓴다"
+     }
+    },
+    {
+     "who": "诀",
+     "note": {
+      "en": "switch to {op:诀} for the Finisher when the boss is Staggered: it hits harder",
+      "zh-tw": "首領失衡時切{op:诀}打處決，傷害更高",
+      "ja": "ボスがブレイクしたら{op:诀}に切り替えて終撃。ダメージが高い",
+      "ko": "보스가 불균형에 빠지면 {op:诀}로 바꿔 처형한다. 피해가 더 높다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "tip",
+   "at": 7,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "en": "The engraved medal only asks for difficulty Ⅵ; go for Ⅷ if you want the challenge.",
+    "zh-tw": "蝕刻章只要求難度 Ⅵ；手法好再挑戰 Ⅷ。",
+    "ja": "勲章に必要なのは難度Ⅵまで。腕に自信があればⅧに挑む。",
+    "ko": "식각 훈장은 난이도 Ⅵ까지만 요구한다. 실력에 자신이 있으면 Ⅷ에 도전한다."
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "tip",
+   "at": 33,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "en": "Three battle or combo skills bring one meteor down on you, and after three meteors {enemy:三位一体} casts a full-screen attack that kills outright. Raise the shield (R by default) only once the black hole has grown to cover your whole body.",
+    "zh-tw": "戰技與連攜技累積 3 次就落一顆隕石，滿 3 顆後{enemy:三位一体}會放全螢幕秒殺招；等黑洞擴大到包住全身，再按護盾（預設 R 鍵）抵消。",
+    "ja": "戦技と連携技を合計3回使うと隕石が1つ落ち、3つたまると{enemy:三位一体}が画面全体の即死攻撃を放つ。黒い穴が全身を包むまで広がってから、シールド（初期設定はRキー）を張る。",
+    "ko": "배틀 스킬과 연계 스킬을 합쳐 3번 쓰면 운석이 하나 떨어지고, 3개가 차면 {enemy:三位一体}가 화면 전체 즉사 공격을 한다. 검은 구멍이 온몸을 감쌀 만큼 커진 뒤 보호막(기본 R 키)을 켠다."
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "tip",
+   "at": 50,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "en": "Time the shield by eye, not by the sound cue: {op:诀}'s combo skill and the hit-stop of basic attacks slow the attack down.",
+    "zh-tw": "開護盾要用看的，不要聽音效：{op:诀}的連攜技和普攻的卡肉都會讓這招變慢。",
+    "ja": "シールドは音ではなく目で見て合わせる。{op:诀}の連携技や通常攻撃のヒットストップで、この攻撃は遅くなる。",
+    "ko": "보호막은 소리가 아니라 눈으로 보고 맞춘다. {op:诀}의 연계 스킬과 일반 공격의 역경직이 이 공격을 늦춘다."
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "tip",
+   "at": 180,
+   "topic": "team:智诀单C",
+   "text": {
+    "en": "Dodge whenever you can: uninterrupted attacks mean more Final Strikes.",
+    "zh-tw": "能閃避就儘量閃避，免得被打斷，也能多打重擊。",
+    "ja": "できるだけ回避する。中断されなければ重攻撃を多く出せる。",
+    "ko": "되도록 회피한다. 공격이 끊기지 않으면 강력한 일격을 더 넣을 수 있다."
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "tip",
+   "at": 250,
+   "topic": "team:智诀单C",
+   "text": {
+    "en": "When {enemy:三位一体} summons a crowd of adds, clear them with {op:诀}'s battle skill, combo skill, battle skill.",
+    "zh-tw": "{enemy:三位一体}召出一堆小怪時，用{op:诀}的戰技、連攜技、戰技清掉。",
+    "ja": "{enemy:三位一体}が雑魚を大量に呼んだら、{op:诀}の戦技、連携技、戦技で片付ける。",
+    "ko": "{enemy:三位一体}가 잡몹을 잔뜩 부르면 {op:诀}의 배틀 스킬, 연계 스킬, 배틀 스킬로 정리한다."
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "tip",
+   "at": 260,
+   "topic": "team:智诀单C",
+   "text": {
+    "en": "Keep {op:噗切娜}'s ultimate for {enemy:三位一体} itself, to build Stagger.",
+    "zh-tw": "{op:噗切娜}的終結技留給{enemy:三位一体}本體，用來打失衡。",
+    "ja": "{op:噗切娜}の必殺技は{enemy:三位一体}本体に残し、ブレイク値をためるのに使う。",
+    "ko": "{op:噗切娜}의 궁극기는 {enemy:三位一体} 본체에 아껴 불균형을 쌓는 데 쓴다."
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "tip",
+   "at": 317,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "en": "Kill phase two as fast as you can: a second wave of adds is harder to deal with. If your damage is too low for that, grind on patiently; it costs about a minute.",
+    "zh-tw": "二階段最好速殺，第二波小怪比較麻煩；傷害不夠就慢慢磨，大約多花 1 分鐘。",
+    "ja": "第2段階はできるだけ速く倒す。雑魚の第2波は厄介だ。火力が足りなければじっくり削ればよく、1分ほど余計にかかる。",
+    "ko": "2페이즈는 되도록 빨리 끝낸다. 두 번째 잡몹 무리는 처리하기 까다롭다. 피해가 모자라면 천천히 깎으면 되고 1분쯤 더 걸린다."
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "tip",
+   "at": 327,
+   "topic": "team:智诀单C",
+   "text": {
+    "en": "Recast {op:梨诺}'s battle skill whenever it runs out.",
+    "zh-tw": "{op:梨诺}的戰技沒了就記得續上。",
+    "ja": "{op:梨诺}の戦技の効果が切れたら掛け直す。",
+    "ko": "{op:梨诺}의 배틀 스킬 효과가 끝나면 다시 쓴다."
+   }
+  },
+  {
+   "source": "xiaoran-trinity",
+   "kind": "tip",
+   "at": 417,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "en": "In phase three the boss also has a full-screen ultimate: move well away, since its orb can kill you outright.",
+    "zh-tw": "三階段首領還會放全螢幕攻擊的大招，離遠一點，它的球能直接秒殺。",
+    "ja": "第3段階ではボスが画面全体の大技も使う。球に当たると即死しうるので、大きく離れる。",
+    "ko": "3페이즈에서는 보스가 화면 전체를 공격하는 큰 기술도 쓴다. 구체에 바로 죽을 수 있으니 멀리 떨어진다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "reason",
+   "at": 7,
+   "topic": "aic",
+   "text": {
+    "en": "These finished-base blueprints for Wuling replace the creator's earlier set, which caused blackouts and low output for many players; this one tolerates more mistakes.",
+    "zh-tw": "這套武陵畢業基建藍圖取代作者的上一版：上一版讓不少人停電或產速不足，這版容錯更高。",
+    "ja": "武陵の完成形基地の設計図で、投稿者の旧版に代わるもの。旧版では停電や産出不足が多く起きたが、こちらはミスに強い。",
+    "ko": "무릉 완성형 기지 설계도로, 제작자의 이전 판을 대신한다. 이전 판은 정전이나 생산량 부족이 많았지만 이번 판은 실수에 더 강하다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "reply": 321916071793,
+   "topic": "aic",
+   "text": {
+    "en": "If you copied the creator's previous version and it runs normally, it is fine to keep.",
+    "zh-tw": "已照上一版擺好、也能正常運行的話，繼續用也可行。",
+    "ja": "旧版を写して正常に動いているなら、そのまま使ってよい。",
+    "ko": "이전 판을 그대로 놓았고 정상으로 돌아간다면 계속 써도 된다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 30,
+   "topic": "aic",
+   "text": {
+    "en": "Before placing them: finish phase 2 of Exclusion Zone Rebuilding, collect the Protocol Dataloggers, unlock all tech but turrets, and raise the Jingyu Valley outpost to level 3. The description adds that phase 3 must have unlocked Equiranite, or no batteries are made.",
+    "zh-tw": "放藍圖前：完成重建禁區第二階段，收集協議採錄樁，點滿炮塔以外的科技，景玉谷據點至少 3 級。簡介補充：要推進到第三階段解鎖衡息壤，否則不產電池。",
+    "ja": "置く前に、封鎖区域再建の第2段階を終え、協約測定装置を集め、砲台以外の技術をすべて解放し、景玉谷の拠点をレベル3以上にする。さらに第3段階で衡息壌を解放していないと、バッテリーが作られない（概要欄の補足）。",
+    "ko": "놓기 전에 금지 구역 재건 2단계를 마치고, 프로토콜 데이터 수집기를 모으고, 포탑 외 기술을 모두 찍고, 경옥 골짜기 거점을 3레벨 이상으로 올린다. 또 3단계에서 형식양을 해금하지 않으면 배터리가 생산되지 않는다(설명란의 보충)."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 44,
+   "topic": "routes",
+   "text": {
+    "en": "Full speed takes 600 Originium Ore, 600 Cuprium Ore and 120 Ferrium Ore per minute, which needs Regional Development Level 31. With less, the base only runs slower, and catches up once you add ore.",
+    "zh-tw": "滿速需要每分鐘源礦 600、赤銅礦 600、藍鐵礦 120，礦產全滿要地區建設等級 31；礦不夠只會按比例變慢，之後補上即可。",
+    "ja": "フル稼働には毎分、源石鉱物600、赤銅鉱物600、青鉄鉱物120が必要で、採掘を最大にするには地域建設レベル31が要る。足りなくても割合に応じて遅くなるだけで、後から足せばよい。",
+    "ko": "최대 가동에는 분당 오리지늄 광물 600, 적동 광석 600, 페리움 광석 120이 필요하고, 채굴을 최대로 하려면 지역 건설 레벨 31이어야 한다. 모자라면 그 비율만큼 느려질 뿐이니 나중에 채우면 된다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 56,
+   "topic": "aic",
+   "text": {
+    "en": "Stock up to start: 500 each of Yazhen, Jincao and Sandleaf, 1,000 each of Cuprium Parts and Xiranite for the machines, and 50 SC Wuling Batteries. Without batteries, Backup Power runs only for a while; Thermal Banks with other batteries also work.",
+    "zh-tw": "啟動前備好：芽針、錦草、砂葉各 500，做設備的赤銅零件與息壤各 1,000，中容量武陵電池 50。缺電池時備用電源只撐一段時間，也可放熱能池用其他電池啟動。",
+    "ja": "起動用に、芽針・錦草・サンドリーフを各500、設備用の赤銅部品と息壌を各1,000、中容量武陵バッテリーを50用意する。バッテリーがないと予備電源は一時しかもたない。発電機に別のバッテリーを入れて起動してもよい。",
+    "ko": "가동용으로 야침·금초·샌드리프 각 500, 설비용 적동 부품과 식양 각 1,000, 중용량 무릉 배터리 50을 준비한다. 배터리가 없으면 예비 전원은 한동안만 버틴다. 열에너지 뱅크에 다른 배터리를 넣어 가동해도 된다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 70,
+   "topic": "aic",
+   "text": {
+    "en": "The set uses Wuling City, the Old Dam and Yinglung Pass, all fully expanded with their Depot Bus Sections. Clear the old bases first: Forges of the Sky are limited in number, so leftovers can block the new blueprints.",
+    "zh-tw": "用到武陵城、舊水壩、應龍關三個基地，都要擴到最大並點滿倉庫存取線基段；先清空舊基建，天有洪爐數量有限，沒刪乾淨可能放不下。",
+    "ja": "武陵城、廃ダム、応龍関の3つを使い、どれも最大まで拡張して倉庫連結ハブの数も増やす。先に古い基地をすべて撤去する。天有洪炉は数に限りがあり、残っていると置けないことがある。",
+    "ko": "무릉성, 옛 댐, 응룡 관문 세 곳을 쓰며 모두 최대로 확장하고 창고 입출력 라인 수도 늘린다. 먼저 이전 기지를 모두 철거한다. 천화로는 수가 제한되어 남아 있으면 새 설계도가 놓이지 않을 수 있다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 90,
+   "topic": "aic",
+   "text": {
+    "en": "Wuling City: river at the bottom, PAC in the top left. Blueprint 1 goes flush into the bottom right, 2 to its left on the bottom edge, 3 around the left side and top of 2 with the top inlets aligned, 4 in the top right, and 5, the wastewater part, last.",
+    "zh-tw": "武陵城：河道朝下，協議核心放左上角。1 號貼右下角，2 號在其左、貼底邊，3 號呈 L 形包住 2 號的左側與上方、頂端入口對齊，4 號在右上角，最後放 5 號汙水處理。",
+    "ja": "武陵城：川を下にし、協約核心を左上に置く。1番は右下の隅に付け、2番はその左で下端に付け、3番は2番の左側と上側をL字に囲んで上端の入口をそろえ、4番は右上、最後に汚水処理の5番を置く。",
+    "ko": "무릉성: 강을 아래로 두고 프로토콜 코어를 왼쪽 위에 놓는다. 1번은 오른쪽 아래 구석, 2번은 그 왼쪽 아래 변에 붙이고, 3번은 2번의 왼쪽과 위를 L자 모양으로 감싸며 위쪽 입구를 맞추고, 4번은 오른쪽 위, 마지막으로 폐수 처리용 5번을 놓는다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 170,
+   "topic": "aic",
+   "text": {
+    "en": "Wuling City water, the most tedious step: 15 Fluid Pumps, six on the right and nine on the left, with one pipe per pump, all of them powered.",
+    "zh-tw": "武陵城接水最麻煩：共 15 個水泵，右邊 6 個、左邊 9 個，一條水管對一個水泵，全部要通電。",
+    "ja": "武陵城で最も面倒なのが水。液体ポンプは右に6台、左に9台の計15台で、パイプ1本にポンプ1台をつなぎ、すべてに電力を通す。",
+    "ko": "무릉성에서 가장 번거로운 것은 물이다. 양수기는 오른쪽 6대, 왼쪽 9대로 모두 15대이며, 파이프 하나에 양수기 하나를 연결하고 전부 전력을 공급한다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 220,
+   "topic": "aic",
+   "text": {
+    "en": "Yinglung Pass: city wall at the top, Sub-PAC in the bottom left. Blueprint 1 is a pipe system, so delete nothing in it; blueprint 2 goes over it, slightly to the right.",
+    "zh-tw": "應龍關：城牆朝上，次級核心放左下角。1 號是管道系統，不要亂刪；2 號疊在上面、略偏右。",
+    "ja": "応龍関：城壁を上にし、サブ協約核心を左下に置く。1番はパイプ系統なので何も消さない。2番はその上に、少し右寄りに重ねる。",
+    "ko": "응룡 관문: 성벽을 위로 두고 서브 코어를 왼쪽 아래에 놓는다. 1번은 파이프 시스템이니 아무것도 지우지 않고, 2번은 그 위에 약간 오른쪽으로 겹쳐 놓는다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 251,
+   "topic": "routes",
+   "text": {
+    "en": "Yinglung Pass takes four lines of Xiragen, three from the North Wuling Exclusion Zone and one from the Snowy Forest. Spread them over the upper and lower inlets, since one line of a multi-port Conduit carries only 120. It also needs acid from the pool to the east and Inergen from just south of the base.",
+    "zh-tw": "應龍關接四路息壤氣：北部禁區三路、雪松林一路。上下接口都要分配，因為多口暗管單管物流只有 120。另接地圖右邊酸液池的酸和基地下方的惰氣。",
+    "ja": "応龍関には息壌ガスを4本引く。北部封鎖区域から3本、雪松林から1本。複数口の地下配管は1本あたり120しか運べないので、上下の入口に分ける。ほかに、地図右側の酸の池と基地のすぐ下の不活性ガスもつなぐ。",
+    "ko": "응룡 관문에는 기체 식양을 네 줄 연결한다. 북쪽 금지 구역 세 줄, 눈 덮인 소나무 숲 한 줄이다. 다구 매립형 파이프는 한 줄에 120만 나르므로 위아래 입구에 나눠 꽂는다. 지도 오른쪽 산성 웅덩이의 산과 기지 바로 아래의 비활성 기체도 연결한다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 304,
+   "topic": "aic",
+   "text": {
+    "en": "Yinglung Pass water: four Fluid Pumps, converged in pairs into the multi-port Conduit. With fewer than four, water runs short.",
+    "zh-tw": "應龍關接水：四個水泵兩兩匯流，接進多口暗管；少於四個水就不夠用。",
+    "ja": "応龍関の水：液体ポンプ4台を2台ずつ合流させ、複数口の地下配管につなぐ。4台ないと水が足りない。",
+    "ko": "응룡 관문 물: 양수기 4대를 두 대씩 합류시켜 다구 매립형 파이프에 연결한다. 4대가 안 되면 물이 모자란다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 377,
+   "topic": "aic",
+   "text": {
+    "en": "Old Dam: river at the top, Sub-PAC in the bottom left. Blueprint 1 goes flush into the top left, 2 on the right, 3 at the bottom fitted to the corner, 4 in the bottom right. Its six inlets at the top take six powered Fluid Pumps.",
+    "zh-tw": "舊水壩：河道朝上，次級核心放左下角。1 號貼左上角，2 號靠右，3 號在下方對準拐角，4 號在右下角。頂端六個水口對六個水泵，記得通電。",
+    "ja": "廃ダム：川を上にし、サブ協約核心を左下に置く。1番は左上の隅、2番は右側、3番は下側で角に合わせ、4番は右下。上端の6つの入口に液体ポンプを6台つなぎ、電力を通す。",
+    "ko": "옛 댐: 강을 위로 두고 서브 코어를 왼쪽 아래에 놓는다. 1번은 왼쪽 위 구석, 2번은 오른쪽, 3번은 아래쪽 모퉁이에 맞추고, 4번은 오른쪽 아래. 위쪽 입구 6개에 양수기 6대를 연결하고 전력을 공급한다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 447,
+   "topic": "routes",
+   "text": {
+    "en": "Old Dam gas: four lines of Xiragen on site, plus one from the gas node by the abandoned shed to the east, converged there and brought in by Conduit; one line per inlet.",
+    "zh-tw": "舊水壩的氣：四路息壤氣，再加一路從東邊廢棄工棚旁的氣礦匯流後用暗管拉來，一管對一口。",
+    "ja": "廃ダムのガス：その場の息壌ガス4本に、東の廃小屋のそばのガス鉱脈で合流させて地下配管で引く1本を足し、入口1つに1本ずつつなぐ。",
+    "ko": "옛 댐의 기체: 현장의 기체 식양 네 줄에, 동쪽 폐작업장 옆 기체 광맥에서 합류시켜 매립형 파이프로 끌어온 한 줄을 더해 입구 하나에 한 줄씩 연결한다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 481,
+   "topic": "aic",
+   "text": {
+    "en": "If you connect the Xiragen late while Xiranite and Cuprium are full in the Depot, the Protocol Stashes can fill up and stop: sell or delete some of both and the line starts again.",
+    "zh-tw": "息壤氣接得太晚，倉庫的息壤和赤銅塊又爆倉時，協議儲存箱可能塞滿；賣掉或刪掉一些，就會重新運轉。",
+    "ja": "息壌ガスをつなぐのが遅れ、倉庫の息壌と赤銅塊が満杯だと、協約貯蔵箱が詰まることがある。両方を少し売るか削除すれば動き出す。",
+    "ko": "기체 식양을 늦게 연결했는데 창고의 식양과 적동 조각이 가득 차 있으면 프로토콜 저장함이 막힐 수 있다. 둘을 조금 팔거나 삭제하면 다시 돌아간다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 526,
+   "topic": "aic",
+   "text": {
+    "en": "The rebuilding mission that asks for a tier 2 E-Array is not covered by the blueprints. At the tier 4 T-Array in the top right corner, switch the Forges of Luminance on its left and right to L; once the mission completes, switch both back to T.",
+    "zh-tw": "重建禁區有個二階陣列·衡的任務，藍圖沒有做：把右上角四階陣列·晦左右兩台明晦爐都調成明，任務完成後再調回晦。",
+    "ja": "封鎖区域再建のLv.2の衡の陣を求める任務は設計図に入っていない。右上の晦の陣Lv.4の左右にある晦明炉をどちらも明に切り替え、任務が完了したら晦に戻す。",
+    "ko": "금지 구역 재건의 2단계 배열 · 형 임무는 설계도에 들어 있지 않다. 오른쪽 위 4단계 배열 · 회의 좌우 명회로를 모두 '명'으로 바꾸고, 임무가 끝나면 둘 다 '회'로 되돌린다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "reason",
+   "at": 588,
+   "topic": "aic",
+   "text": {
+    "en": "Once running, it generates about 13,000 power. Its main goods are SC and HC Wuling Batteries, Pyrrolite Parts and Heavy Xiranite; Ferrium below the maximum is fine, as it only adds a little medicine.",
+    "zh-tw": "跑起來後發電量約 1.3 萬；主要產出中容量與高容量武陵電池、灼銅零件、重息壤。藍鐵不滿也沒關係，只影響一點藥。",
+    "ja": "稼働後の発電量は約13,000。主な産物は中容量・大容量の武陵バッテリー、焔銅部品、重息壌。青鉄は最大でなくても、薬が少し減るだけで問題ない。",
+    "ko": "가동 후 발전량은 약 13,000이다. 주요 생산물은 중용량·대용량 무릉 배터리, 작동 부품, 중식양이다. 페리움은 최대가 아니어도 약이 조금 줄 뿐이라 괜찮다."
+   }
+  },
+  {
+   "source": "liuxingfei-aic",
+   "kind": "tip",
+   "at": 638,
+   "topic": "aic",
+   "text": {
+    "en": "Trade Pyrrolite Parts, Heavy Xiranite and SC Wuling Batteries to the outposts, and keep the medicine for yourself. Goods that fill up stop by themselves and resume when needed.",
+    "zh-tw": "據點交易用灼銅零件、重息壤、中容量武陵電池，藥留著自己吃；產物爆倉會自動停機，有需求再恢復。",
+    "ja": "拠点には焔銅部品、重息壌、中容量武陵バッテリーを売り、薬は自分用に残す。満杯になった品は自動で止まり、必要になると再開する。",
+    "ko": "거점에는 작동 부품, 중식양, 중용량 무릉 배터리를 거래하고 약은 직접 쓴다. 가득 찬 물자는 저절로 멈추고 필요해지면 다시 생산된다."
+   }
   }
  ]
 }
