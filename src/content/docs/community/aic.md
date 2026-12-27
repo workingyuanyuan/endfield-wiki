@@ -22,10 +22,11 @@ sources:
 |  | [MR流星飞, SSnighter](https://www.bilibili.com/video/BV1TX1BznEP2/) |
 | --- | --- |
 | Reason | These finished-base blueprints for Wuling replace the creator's earlier set, which caused blackouts and low output for many players; this one tolerates more mistakes. |
-| Tip | Before placing them: finish phase 2 of Exclusion Zone Rebuilding, collect the Protocol Dataloggers, unlock all tech but turrets, and raise the Jingyu Valley outpost to level 3. The description adds that phase 3 must have unlocked Equiranite, or no batteries are made. |
-| Tip | Stock up to start: 500 each of Yazhen, Jincao and Sandleaf, 1,000 each of Cuprium Parts and Xiranite for the machines, and 50 SC Wuling Batteries. Without batteries, Backup Power runs only for a while; Thermal Banks with other batteries also work. |
+| Tip | Before placing them: finish phase 2 of Exclusion Zone Rebuilding, collect the Protocol Dataloggers, unlock all tech but turrets, and raise the Jingyu Valley outpost to level 3. MR流星飞 notes that the HC Wuling Battery line needs Equiranite from phase 3. |
+| Tip | Stock up to start: 500 each of Yazhen, Jincao and Sandleaf, Cuprium Parts and Xiranite for the machines (the chart labels the pair “1,000”), and 50 SC Wuling Batteries. Without batteries, Backup Power runs only for a while; Thermal Banks with other batteries also work. |
 | Tip | The set uses Wuling City, the Old Dam and Yinglung Pass, all fully expanded with their Depot Bus Sections. Clear the old bases first: Forges of the Sky are limited in number, so leftovers can block the new blueprints. |
 | Tip | Wuling City: river at the bottom, PAC in the top left. Blueprint 1 goes flush into the bottom right, 2 to its left on the bottom edge, 3 around the left side and top of 2 with the top inlets aligned, 4 in the top right, and 5, the wastewater part, last. |
+| Tip | In the upper right of Wuling City, MR流星飞 connects the gas pipes from the pumps and checks that the Inergen streams merge and flow into the pipeline. |
 | Tip | Wuling City water, the most tedious step: 15 Fluid Pumps, six on the right and nine on the left, with one pipe per pump, all of them powered. |
 | Tip | Yinglung Pass: city wall at the top, Sub-PAC in the bottom left. Blueprint 1 is a pipe system, so delete nothing in it; blueprint 2 goes over it, slightly to the right. |
 | Tip | Yinglung Pass water: four Fluid Pumps, converged in pairs into the multi-port Conduit. With fewer than four, water runs short. |

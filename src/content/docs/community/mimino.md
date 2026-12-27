@@ -623,12 +623,12 @@ sources:
 
 |  | 克劳德的第九艺术世界 |
 | --- | --- |
-| Tip | Use Pogranichnik for everyday clearing: more offence, but the team then has no survivability. For high-pressure stages where medicine is not allowed, swap in Ember, who brings survival and adds Vulnerability with her combo skill, which triggers only when she is hit. |
+| Tip | For routine clears the creator favors Pogranichnik for offense. On tougher stages that ban medicine, he switches to Ember for healing and extra Vulnerability from her combo skill when the controlled operator is attacked. |
 | Tip | Use Endministrator's ultimate only while an Originium Crystal is attached; without one it loses much of its multiplier. |
 | Reason | The creator's view: the loop can be adapted to the fight at any time, but moving between loops is fiddly, and damage comes in segments around each Crush rather than from a fixed loop with every ultimate fired at once, as in some Arts teams. |
 | Tip | Choose between Breach and Crush by the fight: Breach first on a boss with high HP, straight to Crush on one with little. |
-| Tip | If the boss has enough HP for a second ultimate from Mimino, swap Eternal Xiranite Bracing Slab for Eternal Xiranite Auxiliary Arm to gain charge: Will drops to 472 and her ultimate gives 2.56% less Physical Susceptibility than at 600 Will, but you get one more Crush on 4 Vulnerability stacks out of it. |
-| Tip | With Ember in place of Pogranichnik, skip Breach and go for a Crush on 4 Vulnerability stacks throughout. Ember has to take hits on purpose to trigger her combo skill; the rest plays much like the Pogranichnik version. |
+| Tip | If the boss has enough HP for a second ultimate from Mimino, swap Eternal Xiranite Bracing Slab for Eternal Xiranite Auxiliary Arm to gain charge: Will drops to 472 and her ultimate gives 2.56 percentage points less Physical Susceptibility than at 600 Will, but you get one more Crush on 4 Vulnerability stacks out of it. |
+| Tip | With Ember replacing Pogranichnik, the creator skips Breach and uses Crush at 4 Vulnerability stacks throughout. An attack on the controlled operator enables Ember's combo skill. The rest plays much like the Pogranichnik version. |
 | Tip | Change the combo skill order on the team screen so that Mimino comes before Endministrator. |
 
 | Operator | Weapon (克劳德的第九艺术世界) | Gear set | Note |
@@ -796,7 +796,7 @@ sources:
 
 |  | 巴晓白 |
 | --- | --- |
-| Tip | To trigger Mimino's combo skill, cast her battle skill first, then a skill that Lifts: Mi Fu's ultimate works, and without it use Chen Qianyu's battle skill. |
+| Tip | The creator follows Mimino's battle skill with Mi Fu's ultimate to Lift the target and trigger Mimino's combo skill. Without the ultimate, Chen Qianyu's battle skill can Lift the target only if it already has Vulnerability. |
 | Reason | Pogranichnik's ultimate is not essential and can go out at any time, so the creator gives him no charge gear. |
 
 | Operator | Weapon (巴晓白) | Gear set | Note |

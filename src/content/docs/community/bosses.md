@@ -57,7 +57,7 @@ sources:
 |  | [萧然Q](https://www.bilibili.com/video/BV1Q3kWz3EGe/) |
 | --- | --- |
 | Tip | The engraved medal only asks for difficulty Ⅵ; go for Ⅷ if you want the challenge. |
-| Tip | Three battle or combo skills bring one meteor down on you, and after three meteors Triaggelos casts a full-screen attack that kills outright. Raise the shield (R by default) only once the black hole has grown to cover your whole body. |
+| Tip | In difficulty VIII, 萧然Q counts one meteor per three battle or combo skills. After three meteors, Triaggelos launches a lethal attack. 萧然Q waits for the black hole to envelop the boss before using Easy Tools (R by default) to summon an Originium Sapling for protection. |
 | Tip | Time the shield by eye, not by the sound cue: Arcane's combo skill and the hit-stop of basic attacks slow the attack down. |
 | Tip | Kill phase two as fast as you can: a second wave of adds is harder to deal with. If your damage is too low for that, grind on patiently; it costs about a minute. |
 | Tip | In phase three the boss also has a full-screen ultimate: move well away, since its orb can kill you outright. |
