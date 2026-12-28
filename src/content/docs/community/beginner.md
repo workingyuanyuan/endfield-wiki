@@ -7,10 +7,14 @@ aliases:
   - "초보자 공략"
   - "入坑攻略"
   - "Endfield beginner guide"
-appliesTo: "Version 1.7, CN server; 2 guides by 克劳德的第九艺术世界, 烈火燎原fdh (Bilibili, published 2026-11-29; read 2026-12-22)"
-lastVerified: 2026-12-22
+appliesTo: "Version 1.7, CN server; 4 guides by 塔里木香giao, 烈火燎原fdh, 克劳德的第九艺术世界 (Bilibili, published 2026-11-29 to 2026-12-22; read 2026-12-22, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "最性价比选择！萌新不知道玩啥就玩碎冰队 (Bilibili, 塔里木香giao, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1rRUrz4Era/
+  - title: "【终末地】无需抽卡！最适合萌新的队伍！1.7版本入坑免费物理队完美过渡 很适合攒资源/推主线/开荒 (Bilibili, 烈火燎原fdh, 2026-12-17)"
+    url: https://www.bilibili.com/video/BV1oKmfzFEyV/
   - title: "【终末地】从0开始 手把手带你入坑终末地 备战2.0！主线 基建 开荒阵容配队 手法 前期资源投入优先级 新手池和自选干员选择 (Bilibili, 克劳德的第九艺术世界, 2026-11-29)"
     url: https://www.bilibili.com/video/BV12u1LzHExi/
   - title: "【终末地】1.7版本入坑队伍推荐！快速成体系！混伤队/物理队/法术队推荐 (Bilibili, 烈火燎原fdh, 2026-11-29)"
@@ -53,6 +57,15 @@ sources:
 
 ## Level and skills
 
+|  | [塔里木香giao](https://www.bilibili.com/video/BV1rRUrz4Era/) |
+| --- | --- |
+| Tip | In the Shatter team only Endministrator needs real investment; the other three work with whatever gear you have, until you can field another team and swap this one out. |
+| Tip | To raise the Shatter damage, invest in Estella. |
+
+|  | [烈火燎原fdh](https://www.bilibili.com/video/BV1oKmfzFEyV/) |
+| --- | --- |
+| Tip | Mimino's combo skill has a long cooldown; take it to Mastery 3 to shorten it. |
+
 |  | [克劳德的第九艺术世界](https://www.bilibili.com/video/BV12u1LzHExi/) |
 | --- | --- |
 | Tip | Build order: Endministrator's level, weapon and skills come first and get all your resources; Chen Qianyu next; Pogranichnik and the fourth member can wait. |
@@ -70,6 +83,14 @@ sources:
 
 ## Teams and rotations
 
+|  | [塔里木香giao](https://www.bilibili.com/video/BV1rRUrz4Era/) |
+| --- | --- |
+| Tip | Asked whether Si, Alesh, Argent Flow and Endministrator work as a team, the creator replies that they do, but will be very short of SP. |
+
+|  | [烈火燎原fdh](https://www.bilibili.com/video/BV1oKmfzFEyV/) |
+| --- | --- |
+| Tip | Mimino can also join Argent Flow or Rossi in a mixed-damage team, which needs just one limited 6-star operator; in the creator's view, a damage dealer, someone to build stacks and a Vanguard are enough to make such a team work. |
+
 |  | [克劳德的第九艺术世界](https://www.bilibili.com/video/BV12u1LzHExi/) |
 | --- | --- |
 | Tip | A physical team is easy to put together early on; an Arts team is harder and needs limited operators. |
@@ -80,6 +101,77 @@ sources:
 | --- | --- |
 | Tip | Argent Flow is teamed much like Rossi, also in mixed-damage teams, alongside Pogranichnik, Endministrator or even Rossi; a pure Arts team works as well. |
 | Tip | Kay is a Nature Vanguard who fits into some teams, but Typhoeus is her best partner; without Typhoeus, squeezing her into Rossi's mixed-damage team also works. |
+
+### Shatter team
+
+|  | 塔里木香giao |
+| --- | --- |
+| Members | [Estella](/operators/estella/) + [Alesh](/operators/alesh/) + [Mimino](/operators/mimino/) + [Endministrator](/operators/endministrator/) |
+| Note | the creator calls it the cheapest and best-value team in version 1.7; only Endministrator deals the damage, which suits a transition while you save resources |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (塔里木香giao) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | opens |
+| 2 | Estella | Battle skill | Number key | once you have two bars of SP; applies Cryo Infliction |
+| 3 | Alesh | Battle skill | Number key | turns the Cryo Infliction into Solidification |
+| 4 | Estella | Combo skill | E | as soon as it lights up |
+| 5 | Mimino | Combo skill | E | as soon as it lights up |
+| 6 | Endministrator | Combo skill → Battle skill | E → number key | only after the Vulnerability stacks are on and the SP is back |
+
+|  | 塔里木香giao |
+| --- | --- |
+| Reason | The creator's explanation: Alesh's battle skill turns Cryo Infliction into Solidification, which brings out Estella's combo skill for a Force Lift, 1 Vulnerability stack and a little Physical Susceptibility; a Physical Status landing on Solidification then triggers Shatter for extra damage. |
+| Reason | Both Estella's Force Lift and Alesh's Solidification can trigger Mimino's combo skill, which together with her battle skill adds another Vulnerability stack; Endministrator's combo skill into battle skill finishes. |
+| Tip | Ultimates: Estella's goes after the combo skill of the same operator and adds 1 Vulnerability stack; Alesh's gives 1 Cryo Infliction stack, saving the SP Estella would spend on it; Mimino's goes before Endministrator deals damage. With the ultimates of both Mimino and Estella, the total comes to 4 Vulnerability stacks. |
+| Tip | Endministrator's ultimate can be used freely; for damage, cast it after the combo skill. |
+
+| Operator | Weapon (塔里木香giao) | Gear set | Note |
+| --- | --- | --- | --- |
+| Estella | Chimeric Justice | AIC Fieldwork |  |
+| Alesh | Fortmaker | AIC Fieldwork |  |
+| Mimino | Star of Tomorrow | AIC Fieldwork | the weapon given away with her is enough |
+| Endministrator | Grand Vision or Sundering Steel | Grizzled Edge or Swordmancer | three Grizzled Edge pieces and Æthertech Gloves; before those are unlocked, three Swordmancer pieces; without the signature weapon, Sundering Steel will do |
+
+### Free Physical team
+
+|  | 烈火燎原fdh |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) + [Mimino](/operators/mimino/) |
+| Note | no pulls needed; in the creator's own tests it clears boss, material and event stages smoothly, and it suits a transition, the main story and saving resources |
+
+#### Three-stack Breach, restoring SP
+
+|  | Operator | Action | Keys (PC) | When and how (烈火燎原fdh) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | opens |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E |  |
+| 3 | Mimino | Combo skill | E |  |
+| 4 | Endministrator | Combo skill | E |  |
+| 5 | Pogranichnik | Battle skill | Number key | consumes three Vulnerability stacks for Breach |
+| 6 | Pogranichnik | Combo skill | E | restores some SP |
+
+#### Three-stack Crush
+
+|  | Operator | Action | Keys (PC) | When and how (烈火燎原fdh) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | opens |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E |  |
+| 3 | Mimino | Combo skill | E |  |
+| 4 | Endministrator | Combo skill | E | three Vulnerability stacks are on by now |
+| 5 | Endministrator | Battle skill | Number key | Crush, breaking the crystal |
+
+|  | 烈火燎原fdh |
+| --- | --- |
+| Reason | The creator goes for a three-stack Breach and a three-stack Crush because the loop is quick and forgiving; doing both at four stacks takes too long, and new players may not get used to it. |
+| Tip | First, in the combo skill order on the team screen, put Endministrator's last: the Originium Crystal is then left for Endministrator's Crush to break, which pays off more. |
+| Tip | For a four-stack Breach and Crush, fit in one more battle skill from Chen Qianyu or use Mimino's ultimate, which also raises damage. |
+| Tip | Use Pogranichnik's ultimate whenever it is ready; Endministrator's ultimate also benefits from the Originium Crystal, so cast it as needed. |
+
+| Operator | Weapon (烈火燎原fdh) | Gear set | Note |
+| --- | --- | --- | --- |
+| Pogranichnik | — | Frontiers | the creator finds the set's stats a perfect fit |
 
 ### free physical team for new players
 

@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《明日方舟：终末地》玩家攻略：Bilibili、NGA 上 81 份攻略对 34 名干员与 3 个主题的建议。"
+description: "《明日方舟：终末地》玩家攻略：Bilibili、NGA 上 85 份攻略对 34 名干员与 3 个主题的建议。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "1.0 版、1.1 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版，国服；克劳德的第九艺术世界、让你爱上学习、不才但不柴、再见261、叫我棉被、终末协约攻略组、安格的A卡、高蒯滇、塔里木香giao、爱画画的暮雨、春风满马、YZ-月咒、梦轩dada、大毛猴猴、猫冬MT、小羊早睡不遭罪、唐傀、靡弦、bluemushoom、流曳、Butterfly_Core、APEX_银澜、巴晓白、萌新-blbl、InorI_望、Mr风痕、烈火燎原fdh、金乌___、MR流星飞、SSnighter、萧然Q的 81 份攻略（Bilibili、NGA，2026-01-30 至 2026-12-21 发布，2026-11-29、2026-11-30、2026-12-01、2026-12-04、2026-12-05、2026-12-09、2026-12-10、2026-12-14、2026-12-15、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25、2026-12-26、2026-12-27 读取）"
-lastVerified: 2026-12-27
+appliesTo: "1.0 版、1.1 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版，国服；克劳德的第九艺术世界、让你爱上学习、不才但不柴、再见261、叫我棉被、终末协约攻略组、安格的A卡、高蒯滇、塔里木香giao、爱画画的暮雨、春风满马、YZ-月咒、梦轩dada、大毛猴猴、猫冬MT、小羊早睡不遭罪、唐傀、靡弦、bluemushoom、流曳、Butterfly_Core、APEX_银澜、巴晓白、泡串串、萌新-blbl、InorI_望、Mr风痕、烈火燎原fdh、金乌___、MR流星飞、SSnighter、萧然Q的 85 份攻略（Bilibili、NGA，2026-01-30 至 2026-12-22 发布，2026-11-29、2026-11-30、2026-12-01、2026-12-04、2026-12-05、2026-12-09、2026-12-10、2026-12-14、2026-12-15、2026-12-16、2026-12-17、2026-12-18、2026-12-21、2026-12-22、2026-12-23、2026-12-24、2026-12-25、2026-12-26、2026-12-27、2026-12-29 读取）"
+lastVerified: 2026-12-29
 caveat: "每项建议都是具名创作者对其所玩版本与服务器的推荐，不是游戏数据。"
 sources:
   - title: "【终末地】智诀割草 明河核爆 塔卫二一个能打的都没有！智诀明河小刻杰哥全能核爆队全面攻略 从入门到精通 智诀/明河/小刻/杰尔佩塔 ——「锻砧、行囊与蜜糖」（Bilibili，克劳德的第九艺术世界，2026-11-26）"
@@ -140,10 +140,14 @@ sources:
     url: https://www.bilibili.com/video/BV1xKmUzJEnd/
   - title: "【终末地】米米诺+弭弗+陈千语+骏卫轮椅配队养成攻略！装备推荐指南，懒人循环教学输出手法简单好抄~（Bilibili，巴晓白，2026-12-16）"
     url: https://www.bilibili.com/video/BV1aimUzfEkM/
+  - title: "物理队米米诺一图流！又送专武级别的满潜武器！最适合入坑的版本原来是说这个？（Bilibili，靡弦，2026-12-16）"
+    url: https://www.bilibili.com/video/BV1s2m2z5Evr/
   - title: "【终末地】学会这套，你也能随手百万核爆！米米诺物理队冷、热启动教学（Bilibili，APEX_银澜，2026-12-17）"
     url: https://www.bilibili.com/video/BV1udmRzgELg/
   - title: "【终末地】最完美的开荒队伍 全员免费打穿所有玩法 最合适的入坑时机！米米诺免费物理队全面攻略 从入门到精通 米米诺/管理员/骏卫/陈千语——「穿越甚大蘑境」（Bilibili，克劳德的第九艺术世界，2026-12-17）"
     url: https://www.bilibili.com/video/BV1GimDzqEZ3/
+  - title: "【米米诺物理队】管陈米骏懒人轮椅轴/管理员/陈千语/米米诺/骏卫/米米诺配队（Bilibili，泡串串，2026-12-17）"
+    url: https://www.bilibili.com/video/BV19GmSzPEQ7/
   - title: "【明日方舟·终末地】米米诺·角色攻略·武器/装备/配装/配队 一图流（Bilibili，猫冬MT，2026-12-18）"
     url: https://www.bilibili.com/video/BV1XGUhzLE3V/
   - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐（Bilibili，YZ-月咒、萌新-blbl、InorI_望，2026-12-19）"
@@ -170,6 +174,10 @@ sources:
     url: https://www.bilibili.com/video/BV12u1LzHExi/
   - title: "【终末地】1.7版本入坑队伍推荐！快速成体系！混伤队/物理队/法术队推荐（Bilibili，烈火燎原fdh，2026-11-29）"
     url: https://www.bilibili.com/video/BV1rd13zYEeU/
+  - title: "【终末地】无需抽卡！最适合萌新的队伍！1.7版本入坑免费物理队完美过渡 很适合攒资源/推主线/开荒（Bilibili，烈火燎原fdh，2026-12-17）"
+    url: https://www.bilibili.com/video/BV1oKmfzFEyV/
+  - title: "最性价比选择！萌新不知道玩啥就玩碎冰队（Bilibili，塔里木香giao，2026-12-22）"
+    url: https://www.bilibili.com/video/BV1rRUrz4Era/
   - title: "【快人一步】1.7全网最强新人入坑基建！三步轻松毕业，入坑回坑最佳时机！（Bilibili，金乌___，2026-11-28）"
     url: https://www.bilibili.com/video/BV1xV1KzoEb6/
   - title: "【终末地】武陵毕业基建优化版本！好抄省心到最后！（Bilibili，MR流星飞、SSnighter，2026-12-02）"
@@ -296,8 +304,10 @@ sources:
 | 梦轩dada | [【终末地】米米诺首发攻略！物理队踢谁？还能进什幺队？技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地 怎幺获取](https://www.bilibili.com/video/BV1QVmmzRED9/) | 2026-12-16 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
 | 大毛猴猴 | [【真的很强】米米诺原理攻略，实战排轴+详解，看完物理队飞升](https://www.bilibili.com/video/BV1xKmUzJEnd/) | 2026-12-16 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
 | 巴晓白 | [【终末地】米米诺+弭弗+陈千语+骏卫轮椅配队养成攻略！装备推荐指南，懒人循环教学输出手法简单好抄~](https://www.bilibili.com/video/BV1aimUzfEkM/) | 2026-12-16 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
+| 靡弦 | [物理队米米诺一图流！又送专武级别的满潜武器！最适合入坑的版本原来是说这个？](https://www.bilibili.com/video/BV1s2m2z5Evr/) | 2026-12-16 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
 | APEX_银澜 | [【终末地】学会这套，你也能随手百万核爆！米米诺物理队冷、热启动教学](https://www.bilibili.com/video/BV1udmRzgELg/) | 2026-12-17 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
 | 克劳德的第九艺术世界 | [【终末地】最完美的开荒队伍 全员免费打穿所有玩法 最合适的入坑时机！米米诺免费物理队全面攻略 从入门到精通 米米诺/管理员/骏卫/陈千语——「穿越甚大蘑境」](https://www.bilibili.com/video/BV1GimDzqEZ3/) | 2026-12-17 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
+| 泡串串 | [【米米诺物理队】管陈米骏懒人轮椅轴/管理员/陈千语/米米诺/骏卫/米米诺配队](https://www.bilibili.com/video/BV19GmSzPEQ7/) | 2026-12-17 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
 | 猫冬MT | [【明日方舟·终末地】米米诺·角色攻略·武器/装备/配装/配队 一图流](https://www.bilibili.com/video/BV1XGUhzLE3V/) | 2026-12-18 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
 | YZ-月咒、萌新-blbl、InorI_望 | [【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 ／ 434公式化连招&装备养成推荐](https://www.bilibili.com/video/BV1c1U5zUEE5/) | 2026-12-19 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
 | 小羊早睡不遭罪、Mr风痕 | [【物理队从入门到入土#1】最强6元队！新人入坑的最佳选择！](https://www.bilibili.com/video/BV1rtU7zoE8t/) | 2026-12-19 | 国服 | 1.7 版 | [米米诺](/zh-cn/operators/mimino/) |
@@ -311,6 +321,8 @@ sources:
 | bluemushoom、流曳 | [[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队](https://bbs.nga.cn/read.php?tid=46216467) | 2026-10-16 | 国服 | 1.6 版 | [萤石](/zh-cn/operators/fluorite/) |
 | 克劳德的第九艺术世界 | [【终末地】从0开始 手把手带你入坑终末地 备战2.0！主线 基建 开荒阵容配队 手法 前期资源投入优先级 新手池和自选干员选择](https://www.bilibili.com/video/BV12u1LzHExi/) | 2026-11-29 | 国服 | 1.7 版 | [新手攻略](/zh-cn/community/beginner/) |
 | 烈火燎原fdh | [【终末地】1.7版本入坑队伍推荐！快速成体系！混伤队/物理队/法术队推荐](https://www.bilibili.com/video/BV1rd13zYEeU/) | 2026-11-29 | 国服 | 1.7 版 | [新手攻略](/zh-cn/community/beginner/) |
+| 烈火燎原fdh | [【终末地】无需抽卡！最适合萌新的队伍！1.7版本入坑免费物理队完美过渡 很适合攒资源/推主线/开荒](https://www.bilibili.com/video/BV1oKmfzFEyV/) | 2026-12-17 | 国服 | 1.7 版 | [新手攻略](/zh-cn/community/beginner/) |
+| 塔里木香giao | [最性价比选择！萌新不知道玩啥就玩碎冰队](https://www.bilibili.com/video/BV1rRUrz4Era/) | 2026-12-22 | 国服 | 1.7 版 | [新手攻略](/zh-cn/community/beginner/) |
 | 金乌___ | [【快人一步】1.7全网最强新人入坑基建！三步轻松毕业，入坑回坑最佳时机！](https://www.bilibili.com/video/BV1xV1KzoEb6/) | 2026-11-28 | 国服 | 1.7 版 | [集成工业攻略](/zh-cn/community/aic/) |
 | MR流星飞、SSnighter | [【终末地】武陵毕业基建优化版本！好抄省心到最后！](https://www.bilibili.com/video/BV1TX1BznEP2/) | 2026-12-02 | 国服 | 1.7 版 | [集成工业攻略](/zh-cn/community/aic/) |
 | 大毛猴猴 | [【终末地】暴君武装影拓丰碑原理攻略，如何用魂游思维解决问题](https://www.bilibili.com/video/BV1uv1CzMEp8/) | 2026-12-02 | 国服 | 1.7 版 | [Boss 战攻略](/zh-cn/community/bosses/) |
