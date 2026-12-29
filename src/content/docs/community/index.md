@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Arknights: Endfield player guides: advice on 34 operators and 3 topics from 85 guides on Bilibili and NGA."
+description: "Arknights: Endfield player guides: advice on 34 operators and 3 topics from 89 guides on Bilibili and NGA."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -8,8 +8,8 @@ aliases:
   - "Endfield guides"
   - "終末地攻略"
   - "终末地攻略"
-appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, CN server; 85 guides by 克劳德的第九艺术世界, 让你爱上学习, 不才但不柴, 再见261, 叫我棉被, 终末协约攻略组, 安格的A卡, 高蒯滇, 塔里木香giao, 爱画画的暮雨, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 小羊早睡不遭罪, 唐傀, 靡弦, bluemushoom, 流曳, Butterfly_Core, APEX_银澜, 巴晓白, 泡串串, 萌新-blbl, InorI_望, Mr风痕, 烈火燎原fdh, 金乌___, MR流星飞, SSnighter, 萧然Q (Bilibili and NGA, published 2026-01-30 to 2026-12-22; read 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.0, Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, CN server; 89 guides by 克劳德的第九艺术世界, 让你爱上学习, 不才但不柴, 再见261, 叫我棉被, 终末协约攻略组, 安格的A卡, 高蒯滇, 塔里木香giao, 爱画画的暮雨, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点, 靡弦, bluemushoom, 流曳, Butterfly_Core, 泡串串, APEX_银澜, 巴晓白, 萌新-blbl, InorI_望, Mr风痕, 烈火燎原fdh, 金乌___, MR流星飞, SSnighter, 萧然Q, Throne_ICE (Bilibili and NGA, published 2026-01-30 to 2026-12-22; read 2026-11-29, 2026-11-30, 2026-12-01, 2026-12-04, 2026-12-05, 2026-12-09, 2026-12-10, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【终末地】智诀割草 明河核爆 塔卫二一个能打的都没有！智诀明河小刻杰哥全能核爆队全面攻略 从入门到精通 智诀/明河/小刻/杰尔佩塔 ——「锻砧、行囊与蜜糖」 (Bilibili, 克劳德的第九艺术世界, 2026-11-26)"
@@ -54,6 +54,8 @@ sources:
     url: https://www.bilibili.com/video/BV1CSyzz7ED5/
   - title: "【明日方舟·终末地】小刻·角色攻略·武器/装备/配装/配队 一图流 (Bilibili, 猫冬MT, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1tpy6zREoj/
+  - title: "【终末地首日攻略#4】小刻攻略 (Bilibili, 血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV1Auyzz1Ey2/
   - title: "【终末地配队】小刻也能玩？小刻无诀队：提刻赛梨 (Bilibili, 小羊早睡不遭罪, 2026-11-26)"
     url: https://www.bilibili.com/video/BV1diy1znEQi/
   - title: "【小刻】飞升轮椅境！最简单好玩的提弗自然队 从轮椅到进阶 排轴与实战教学 (Bilibili, 唐傀, 2026-11-27)"
@@ -86,6 +88,8 @@ sources:
     url: https://www.bilibili.com/video/BV1QJykzvEq2/
   - title: "配上新装备后，骏卫直接变成终末地 2.0 的角色！ (Bilibili, 再见261, 2026-11-26)"
     url: https://www.bilibili.com/video/BV15AymzQESE/
+  - title: "骏卫完美适配的拓荒套！终末地1.7版本骏卫装备推荐 (Bilibili, 泡串串, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1bhy2zCEQu/
   - title: "【银澜/终末地】1.7上半物理队攻略 (Bilibili, APEX_银澜, 2026-11-28)"
     url: https://www.bilibili.com/video/BV12z1uziEzS/
   - title: "【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-11-23)"
@@ -142,6 +146,8 @@ sources:
     url: https://www.bilibili.com/video/BV1aimUzfEkM/
   - title: "物理队米米诺一图流！又送专武级别的满潜武器！最适合入坑的版本原来是说这个？ (Bilibili, 靡弦, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1s2m2z5Evr/
+  - title: "【终末地】米米诺，低星战神免费满潜，物理队新秀，配队，养成攻略，四分钟速览 (Bilibili, 爱画画的暮雨, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1QRmmzoE89/
   - title: "【终末地】学会这套，你也能随手百万核爆！米米诺物理队冷、热启动教学 (Bilibili, APEX_银澜, 2026-12-17)"
     url: https://www.bilibili.com/video/BV1udmRzgELg/
   - title: "【终末地】最完美的开荒队伍 全员免费打穿所有玩法 最合适的入坑时机！米米诺免费物理队全面攻略 从入门到精通 米米诺/管理员/骏卫/陈千语——「穿越甚大蘑境」 (Bilibili, 克劳德的第九艺术世界, 2026-12-17)"
@@ -192,6 +198,8 @@ sources:
     url: https://www.bilibili.com/video/BV1QTkyzeEN3/
   - title: "【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略 (Bilibili, 萧然Q, 2026-12-04)"
     url: https://www.bilibili.com/video/BV1Q3kWz3EGe/
+  - title: "【轻松轮椅】全网最好抄的三位一体难度8教程，还有朋友打不过直接把视频转给他 (Bilibili, Throne_ICE, 2026-12-05)"
+    url: https://www.bilibili.com/video/BV1m9kYzYEzq/
   - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略 (Bilibili, YZ-月咒, 2026-12-09)"
     url: https://www.bilibili.com/video/BV19VCezCEDc/
   - title: "【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略 (Bilibili, 大毛猴猴, 2026-12-09)"
@@ -265,6 +273,7 @@ sources:
 | 梦轩dada | [【终末地】小刻首发攻略！法术队回点辅 提弗洛斯售后！技能武器+装备配队+操作思路+基质升级差距+抽取建议！小刻全方位强度养成攻略！明日方舟终末地](https://www.bilibili.com/video/BV1w5yzzGEYN/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 大毛猴猴 | [【终末地】小刻真不弱！小刻原理解析+实战攻略，看完轻松上手](https://www.bilibili.com/video/BV1CSyzz7ED5/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 猫冬MT | [【明日方舟·终末地】小刻·角色攻略·武器/装备/配装/配队 一图流](https://www.bilibili.com/video/BV1tpy6zREoj/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
+| 血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点 | [【终末地首日攻略#4】小刻攻略](https://www.bilibili.com/video/BV1Auyzz1Ey2/) | 2026-11-25 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 小羊早睡不遭罪 | [【终末地配队】小刻也能玩？小刻无诀队：提刻赛梨](https://www.bilibili.com/video/BV1diy1znEQi/) | 2026-11-26 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 唐傀 | [【小刻】飞升轮椅境！最简单好玩的提弗自然队 从轮椅到进阶 排轴与实战教学](https://www.bilibili.com/video/BV1oC1WzFEmV/) | 2026-11-27 | CN server | Version 1.7 | [Kay](/operators/kay/) |
 | 叫我棉被, 终末协约攻略组 | [【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解](https://www.bilibili.com/video/BV1jL1TzLEyt/) | 2026-11-28 | CN server | Version 1.7 | [Kay](/operators/kay/) |
@@ -279,6 +288,7 @@ sources:
 | 叫我棉被, 终末协约攻略组 | [【终末地】弭弗攻略 新时代物理大C 最佳配队推荐+细节养成作业 物理队/物法混伤队/碎冰队](https://www.bilibili.com/video/BV1UeE46zE99/) | 2026-06-07 | CN server | Version 1.3 | [Mi Fu](/operators/mi-fu/) |
 | Butterfly_Core | [骏卫超级加强](https://www.bilibili.com/video/BV1QJykzvEq2/) | 2026-11-25 | CN server | Version 1.7 | [Pogranichnik](/operators/pogranichnik/) |
 | 再见261 | [配上新装备后，骏卫直接变成终末地 2.0 的角色！](https://www.bilibili.com/video/BV15AymzQESE/) | 2026-11-26 | CN server | Version 1.7 | [Pogranichnik](/operators/pogranichnik/) |
+| 泡串串 | [骏卫完美适配的拓荒套！终末地1.7版本骏卫装备推荐](https://www.bilibili.com/video/BV1bhy2zCEQu/) | 2026-11-26 | CN server | Version 1.7 | [Pogranichnik](/operators/pogranichnik/) |
 | APEX_银澜 | [【银澜/终末地】1.7上半物理队攻略](https://www.bilibili.com/video/BV12z1uziEzS/) | 2026-11-28 | CN server | Version 1.7 | [Pogranichnik](/operators/pogranichnik/) |
 | 爱画画的暮雨 | [【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？](https://www.bilibili.com/video/BV1BJyDzqEmz/) | 2026-11-23 | CN server | Version 1.7 | [Rossi](/operators/rossi/) |
 | 让你爱上学习 | [洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学](https://www.bilibili.com/video/BV1uiyAzHE1Z/) | 2026-12-12 | CN server | Version 1.7 | [Rossi](/operators/rossi/) |
@@ -305,6 +315,7 @@ sources:
 | 大毛猴猴 | [【真的很强】米米诺原理攻略，实战排轴+详解，看完物理队飞升](https://www.bilibili.com/video/BV1xKmUzJEnd/) | 2026-12-16 | CN server | Version 1.7 | [Mimino](/operators/mimino/) |
 | 巴晓白 | [【终末地】米米诺+弭弗+陈千语+骏卫轮椅配队养成攻略！装备推荐指南，懒人循环教学输出手法简单好抄~](https://www.bilibili.com/video/BV1aimUzfEkM/) | 2026-12-16 | CN server | Version 1.7 | [Mimino](/operators/mimino/) |
 | 靡弦 | [物理队米米诺一图流！又送专武级别的满潜武器！最适合入坑的版本原来是说这个？](https://www.bilibili.com/video/BV1s2m2z5Evr/) | 2026-12-16 | CN server | Version 1.7 | [Mimino](/operators/mimino/) |
+| 爱画画的暮雨 | [【终末地】米米诺，低星战神免费满潜，物理队新秀，配队，养成攻略，四分钟速览](https://www.bilibili.com/video/BV1QRmmzoE89/) | 2026-12-16 | CN server | Version 1.7 | [Mimino](/operators/mimino/) |
 | APEX_银澜 | [【终末地】学会这套，你也能随手百万核爆！米米诺物理队冷、热启动教学](https://www.bilibili.com/video/BV1udmRzgELg/) | 2026-12-17 | CN server | Version 1.7 | [Mimino](/operators/mimino/) |
 | 克劳德的第九艺术世界 | [【终末地】最完美的开荒队伍 全员免费打穿所有玩法 最合适的入坑时机！米米诺免费物理队全面攻略 从入门到精通 米米诺/管理员/骏卫/陈千语——「穿越甚大蘑境」](https://www.bilibili.com/video/BV1GimDzqEZ3/) | 2026-12-17 | CN server | Version 1.7 | [Mimino](/operators/mimino/) |
 | 泡串串 | [【米米诺物理队】管陈米骏懒人轮椅轴/管理员/陈千语/米米诺/骏卫/米米诺配队](https://www.bilibili.com/video/BV19GmSzPEQ7/) | 2026-12-17 | CN server | Version 1.7 | [Mimino](/operators/mimino/) |
@@ -329,6 +340,7 @@ sources:
 | 让你爱上学习 | [影拓丰碑暴君武装满级镀层攻略：三位一体](https://www.bilibili.com/video/BV1tLkyzFEqR/) ([YouTube](https://www.youtube.com/watch?v=97dIiWvtoQ4)) | 2026-12-03 | CN server | Version 1.7 | [Boss fight guide](/community/bosses/) |
 | 大毛猴猴 | [【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说](https://www.bilibili.com/video/BV1QTkyzeEN3/) | 2026-12-03 | CN server | Version 1.7 | [Boss fight guide](/community/bosses/) |
 | 萧然Q | [【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略](https://www.bilibili.com/video/BV1Q3kWz3EGe/) | 2026-12-04 | CN server | Version 1.7 | [Boss fight guide](/community/bosses/) |
+| Throne_ICE | [【轻松轮椅】全网最好抄的三位一体难度8教程，还有朋友打不过直接把视频转给他](https://www.bilibili.com/video/BV1m9kYzYEzq/) | 2026-12-05 | CN server | Version 1.7 | [Boss fight guide](/community/bosses/) |
 | YZ-月咒 | [【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略](https://www.bilibili.com/video/BV19VCezCEDc/) | 2026-12-09 | CN server | Version 1.7 | [Boss fight guide](/community/bosses/) |
 | 大毛猴猴 | [【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略](https://www.bilibili.com/video/BV1eQCezmE4r/) | 2026-12-09 | CN server | Version 1.7 | [Boss fight guide](/community/bosses/) |
 | 让你爱上学习 | [影拓丰碑暴君武装满级镀层攻略：聂菲斯](https://www.bilibili.com/video/BV1RiCqzsEZd/) | 2026-12-09 | CN server | Version 1.7 | [Boss fight guide](/community/bosses/) |

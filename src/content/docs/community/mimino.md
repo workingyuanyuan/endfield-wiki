@@ -6,8 +6,8 @@ aliases:
   - "ミミノ攻略"
   - "미미노 공략"
   - "米米诺攻略"
-appliesTo: "Version 1.7, CN server; 11 guides by YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, APEX_银澜, 克劳德的第九艺术世界, 泡串串, 春风满马, 梦轩dada, 大毛猴猴, 巴晓白, 靡弦 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-26, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.7, CN server; 12 guides by YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, APEX_银澜, 克劳德的第九艺术世界, 泡串串, 春风满马, 梦轩dada, 大毛猴猴, 巴晓白, 靡弦, 爱画画的暮雨 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-26, 2026-12-29, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 萌新-blbl, InorI_望, 2026-12-19)"
@@ -32,6 +32,8 @@ sources:
     url: https://www.bilibili.com/video/BV1aimUzfEkM/
   - title: "物理队米米诺一图流！又送专武级别的满潜武器！最适合入坑的版本原来是说这个？ (Bilibili, 靡弦, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1s2m2z5Evr/
+  - title: "【终末地】米米诺，低星战神免费满潜，物理队新秀，配队，养成攻略，四分钟速览 (Bilibili, 爱画画的暮雨, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV1QRmmzoE89/
   - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
     url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Game8, List of Controls and Keybinds"
@@ -129,6 +131,10 @@ sources:
 | --- | --- |
 | Tip | Level the battle skill and ultimate first, then the combo skill; the basic attack is optional. With potential 3 and the combo skill at Mastery 3, its cooldown is 19 s. |
 
+|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1QRmmzoE89/) |
+| --- | --- |
+| Tip | As a support, she needs the skills that give buffs, the battle skill and the ultimate, raised first and to Mastery 3; the order is ultimate ≥ battle skill > combo skill > basic attack. |
+
 ## Weapons and gear
 
 |  | [YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/) |
@@ -197,6 +203,15 @@ sources:
 | Tip | The other set aims for full Susceptibility: Eternal Xiranite Bracing Slab in place of Eternal Xiranite Heavy Slab, the rest unchanged. Under the same conditions: about 610 Will, 211.8% Ultimate Gain Efficiency and 24.2% Physical Susceptibility; the ultimate takes 7 battle skills and 1 combo skill. |
 | Reason | Why the energy set comes first: Mimino's ultimate matters in real rotations, and giving up about 3 percentage points of Physical Susceptibility makes the build more widely usable. |
 
+|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1QRmmzoE89/) |
+| --- | --- |
+| Tip | Star of Tomorrow is the only weapon recommended: in Version 1.7 the other 5- and 6-star handcannons are all tied to Arts DMG and suit Mimino badly; if you must take another, only OBJ Velocitous is left, for a little charge efficiency. |
+| Reason | The buff of Star of Tomorrow is sizeable, very easy to trigger and not limited to Physical DMG, so giving it to Wulfgard is also an option. |
+| Tip | Her gear is either the support build with Eternal Xiranite or the damage build with Swordmancer; most players should simply take the support build. |
+| Reason | Her gear has to serve both Will and charge efficiency: the buff of her ultimate scales with Will, her secondary attribute, and the full 12% Physical Susceptibility takes 600 Will, while charge also matters for a support. |
+| Tip | The all-purpose loadout is Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Pulser Labs Armor Slab: it reaches 600 Will and keeps up charge efficiency (gear bonuses on screen: +293 Will, +67.4% Ultimate Gain Efficiency), and it fits the great majority of teams. |
+| Tip | The damage loadout is Swordmancer Light Armor, Swordmancer TAC Gauntlets, Swordmancer Micro Filter and Pulser Labs Armor Slab; the creator notes that playing her as a sub-DPS merely makes use of the high multiplier of her ultimate and is for reference only. |
+
 ## Teams and rotations
 
 |  | [小羊早睡不遭罪, Mr风痕](https://www.bilibili.com/video/BV1rtU7zoE8t/) |
@@ -244,6 +259,12 @@ sources:
 |  | [靡弦](https://www.bilibili.com/video/BV1s2m2z5Evr/) |
 | --- | --- |
 | Tip | Mi Fu can take Endministrator's place as the Crush dealer: the battle skill groups enemies, and the ultimate's Force Lift also triggers Mimino's combo skill. |
+
+|  | [爱画画的暮雨](https://www.bilibili.com/video/BV1QRmmzoE89/) |
+| --- | --- |
+| Reason | One advantage of Mimino in Physical teams is her range: the controlled operator of such a team otherwise has to stay right up against the enemy; and the Protection from her battle skill gives new players more room for error. |
+| Reason | She supplies two multipliers, Physical Amp and Physical Susceptibility, which are not easily diluted; her buffs cover a wide area and trigger reliably, without the conditions of Lifeng, whose skills also miss easily. |
+| Tip | If Lifeng is already raised, there is no need to force Mimino in: her Susceptibility comes from the ultimate, while Lifeng has it on the battle skill, which is more flexible, and can also gather enemies; still, raising one more 5-star does not cost much. |
 
 ### Physical team with no limited operator
 
@@ -908,6 +929,59 @@ sources:
 | Operator | Weapon (靡弦) | Gear set | Note |
 | --- | --- | --- | --- |
 | Argent Flow | Lunar Calling or White Night Nova | Pulser Labs | Eternal Xiranite Light Armor, Pulser Labs Light Gauntlets, Pulser Labs Armor Slab, Pulser Labs Calibrator |
+
+### No-pull Physical team
+
+|  | 爱画画的暮雨 |
+| --- | --- |
+| Members | [Mimino](/operators/mimino/) + [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Pogranichnik](/operators/pogranichnik/) or [Ardelia](/operators/ardelia/) or [Purrchena](/operators/purrchena/) |
+| Note | new players can start with the first three; if the 6-star selector is still unused, Pogranichnik fills the fourth slot; without Pogranichnik, Ardelia or Purrchena serves as healer for survival |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (爱画画的暮雨) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | to open, attaches her device |
+| 2 |  | Battle skill | Number key | by either Endministrator or Chen Qianyu, for one Vulnerability stack |
+| 3 |  | Combo skill ×3 | E ×3 | three combo skills trigger one after another, bringing the enemy to 3 Vulnerability stacks |
+| 4 | Endministrator | Battle skill | Number key | consumes the 3 stacks |
+| 5 | Pogranichnik | Combo skill | E | restores SP |
+
+### High-investment Physical team
+
+|  | 爱画画的暮雨 |
+| --- | --- |
+| Members | [Mimino](/operators/mimino/) + [Mi Fu](/operators/mi-fu/) + [Chen Qianyu](/operators/chen-qianyu/) + [Argent Flow](/operators/argent-flow/) |
+| Note | the no-pull team with Argent Flow for Pogranichnik and Mi Fu for Endministrator; the creator calls it half a mixed-damage team |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (爱画画的暮雨) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | to open, attaches her device |
+| 2 | Chen Qianyu | Battle skill | Number key | right after; sets off all four combo skills in a chain |
+| 3 |  | Combo skill ×4 | E ×4 |  |
+| 4 | Argent Flow | Battle skill | Number key | the enhanced battle skill, which adds the 4th Vulnerability stack and Sunderization |
+| 5 | Mi Fu | Battle skill | Number key | to finish |
+
+### Rossi mixed-damage team
+
+|  | 爱画画的暮雨 |
+| --- | --- |
+| Members | [Mimino](/operators/mimino/) + [Rossi](/operators/rossi/) + [Si](/operators/si/) + [Mi Fu](/operators/mi-fu/) |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (爱画画的暮雨) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | to open |
+| 2 | Si | Battle skill | Number key | sets off all four combo skills in a chain |
+| 3 |  | Combo skill ×4 | E ×4 |  |
+| 4 | Mi Fu | Battle skill | Number key | consumes 3 Vulnerability stacks, which ends one short loop |
+
+|  | 爱画画的暮雨 |
+| --- | --- |
+| Reason | Si fits this team: Mimino's combo skill can also be triggered by Solidification and by immobilizing, so Si starts both Rossi and Mimino, and when Rossi consumes the infliction, that in turn triggers Si's own combo skill. |
 
 ## Playing tips
 

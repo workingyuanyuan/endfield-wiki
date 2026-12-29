@@ -74690,6 +74690,1343 @@
     "ja": "{piece:长息轻护甲}、{piece:脉冲式轻护手}、{piece:脉冲式护甲板}、{piece:脉冲式校准器}",
     "ko": "{piece:长息轻护甲}, {piece:脉冲式轻护手}, {piece:脉冲式护甲板}, {piece:脉冲式校准器}"
    }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "tip",
+   "at": 10,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:骏卫}穿{gear:拓荒}三件，護甲選{piece:拓荒减重护甲}，護手選{piece:拓荒减重护手}，兩件都帶意志、敏捷與終結技充能效率。",
+    "en": "{op:骏卫} wears three pieces of {gear:拓荒}, with {piece:拓荒减重护甲} as the armor and {piece:拓荒减重护手} as the gloves; both carry Will, Agility and Ultimate Gain Efficiency.",
+    "ja": "{op:骏卫}には{gear:拓荒}を3部位。防具は{piece:拓荒减重护甲}、グローブは{piece:拓荒减重护手}で、どちらも意志・敏捷・必殺技チャージ効率が付く。",
+    "ko": "{op:骏卫}는 {gear:拓荒} 3부위를 쓴다. 방어구는 {piece:拓荒减重护甲}, 글러브는 {piece:拓荒减重护手}이며, 둘 다 의지, 민첩, 궁극기 충전 효율이 붙는다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "tip",
+   "at": 25,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "第三件{gear:拓荒}看打法：不愛打碎甲就用舊的{piece:拓荒供氧栓}；喜歡打碎甲就用新的{piece:拓荒压合板}，屬性對得上，還加源石技藝強度。",
+    "en": "The third {gear:拓荒} piece depends on how you play: if you do not care for Breach, the older {piece:拓荒供氧栓}; if you like using Breach, the new {piece:拓荒压合板}, whose attributes fit him and which adds Arts Intensity.",
+    "ja": "{gear:拓荒}の3部位目は遊び方で選ぶ。破砕をあまり使わないなら従来の{piece:拓荒供氧栓}、破砕を使うのが好きなら新しい{piece:拓荒压合板}。後者は能力値が合ううえ、アーツ強度も上がる。",
+    "ko": "{gear:拓荒} 세 번째 부위는 플레이 방식에 따라 고른다. 갑옷 파괴를 즐겨 쓰지 않으면 기존의 {piece:拓荒供氧栓}, 즐겨 쓰면 새로 나온 {piece:拓荒压合板}을 쓴다. 후자는 능력치가 맞고 오리지늄 아츠 강도도 올려 준다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "tip",
+   "at": 36,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "最後一個配件選{piece:涉渊白刃}，帶副能力敏捷與終結技充能效率。",
+    "en": "The last kit is {piece:涉渊白刃}, for Agility, his secondary attribute, and Ultimate Gain Efficiency.",
+    "ja": "最後のアクセサリーは{piece:涉渊白刃}。サブ能力の敏捷と必殺技チャージ効率が付く。",
+    "ko": "마지막 부품은 {piece:涉渊白刃}이다. 보조 능력치인 민첩과 궁극기 충전 효율이 붙는다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "tip",
+   "at": 52,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "畫面中的成套配裝是{piece:拓荒减重护甲}、{piece:拓荒减重护手}、{piece:拓荒供氧栓}與{piece:涉渊白刃}，裝備加成為終結技充能效率 +76.1%、物理傷害 +29.9%。",
+    "en": "The full loadout on screen is {piece:拓荒减重护甲}, {piece:拓荒减重护手}, {piece:拓荒供氧栓} and {piece:涉渊白刃}, for gear bonuses of +76.1% Ultimate Gain Efficiency and +29.9% Physical DMG.",
+    "ja": "画面の装備一式は{piece:拓荒减重护甲}、{piece:拓荒减重护手}、{piece:拓荒供氧栓}、{piece:涉渊白刃}で、装備ボーナスは必殺技チャージ効率+76.1%、物理ダメージ+29.9%。",
+    "ko": "화면에 나온 전체 장비는 {piece:拓荒减重护甲}, {piece:拓荒减重护手}, {piece:拓荒供氧栓}, {piece:涉渊白刃}이며, 장비 보너스는 궁극기 충전 효율 +76.1%, 물리 피해 +29.9%다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "reason",
+   "reply": 325311328576,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "在{piece:涉渊白刃}與帶意志的長息板子之間，作者選{piece:涉渊白刃}，因為{op:骏卫}的終結技基本上一好就放，多出的 1.4% 充能在實戰中可能就是終結技好與沒好的差別。",
+    "en": "Between {piece:涉渊白刃} and the Eternal Xiranite slab with Will, the creator picks {piece:涉渊白刃}, because {op:骏卫} casts his ultimate practically whenever it is ready, and its extra 1.4% charge can decide in a fight whether the ultimate is up.",
+    "ja": "{piece:涉渊白刃}と意志の付く流転の板では、投稿者は{piece:涉渊白刃}を選ぶ。{op:骏卫}の必殺技はたまればほぼすぐ撃つので、1.4%多いチャージが実戦で必殺技が間に合うかどうかを分けることがあるため。",
+    "ko": "{piece:涉渊白刃}와 의지가 붙은 식양의 숨결 판 중에서 제작자는 {piece:涉渊白刃}를 고른다. {op:骏卫}의 궁극기는 차는 대로 거의 바로 쓰므로, 1.4% 더 높은 충전이 실전에서 궁극기가 제때 차느냐를 가를 수 있기 때문이다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "tip",
+   "reply": 325309017824,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "潛能 4 的{op:骏卫}不帶充能單件也行，但作者認為帶了更好：他的終結技轉得越快越好。",
+    "en": "At Potential 4 {op:骏卫} can do without the single charge piece, but the creator thinks it better to keep it: the faster his ultimate comes round, the better.",
+    "ja": "潜在4の{op:骏卫}はチャージ用の単品がなくてもよいが、投稿者は付けたほうがよいと考える。必殺技の回転は速いほどよいからである。",
+    "ko": "잠재 능력 4인 {op:骏卫}는 충전용 단품이 없어도 되지만, 제작자는 끼는 편이 낫다고 본다. 궁극기 회전은 빠를수록 좋기 때문이다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "tip",
+   "reply": 325254751456,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "沒有{weapon:热熔切割器}時，{op:骏卫}可以用{weapon:坚城铸造者}。",
+    "en": "Without {weapon:热熔切割器}, {op:骏卫} can use {weapon:坚城铸造者}.",
+    "ja": "{weapon:热熔切割器}がなければ、{op:骏卫}には{weapon:坚城铸造者}を使える。",
+    "ko": "{weapon:热熔切割器}가 없으면 {op:骏卫}에게 {weapon:坚城铸造者}를 쓸 수 있다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "reason",
+   "reply": 325309033328,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:热熔切割器}與{weapon:坚城铸造者}差得多，因為前者有攻擊力增益。",
+    "en": "{weapon:热熔切割器} is far ahead of {weapon:坚城铸造者}, because it has an ATK buff.",
+    "ja": "{weapon:热熔切割器}と{weapon:坚城铸造者}の差は大きい。前者には攻撃力バフがあるため。",
+    "ko": "{weapon:热熔切割器}와 {weapon:坚城铸造者}는 차이가 크다. 전자에는 공격력 버프가 있기 때문이다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "tip",
+   "reply": 325167726368,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "不需要為{op:骏卫}再去抽{weapon:不知归}，作者認為{weapon:热熔切割器}更好。",
+    "en": "There is no need to pull {weapon:不知归} for {op:骏卫}: the creator considers {weapon:热熔切割器} better.",
+    "ja": "{op:骏卫}のために{weapon:不知归}を引く必要はない。投稿者は{weapon:热熔切割器}のほうがよいと考えている。",
+    "ko": "{op:骏卫}를 위해 {weapon:不知归}를 뽑을 필요는 없다. 제작자는 {weapon:热熔切割器}가 더 낫다고 본다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "reason",
+   "reply": 325167808928,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "在{op:明河}物理隊裡，{op:骏卫}也照影片的配裝，不要全堆充能：全充能就湊不齊三件{gear:拓荒}，會少掉對隊伍的增益。",
+    "en": "In an {op:明河} Physical team too, {op:骏卫} wears the loadout of the video rather than all charge pieces: with those he cannot complete three pieces of {gear:拓荒}, and the team loses that buff.",
+    "ja": "{op:明河}の物理チームでも、{op:骏卫}は動画どおりの装備にし、チャージだけを積まない。チャージで固めると{gear:拓荒}が3部位そろわず、チームへのバフが減る。",
+    "ko": "{op:明河} 물리 파티에서도 {op:骏卫}는 영상의 장비를 그대로 쓰고 충전만 몰아주지 않는다. 충전으로만 채우면 {gear:拓荒} 3부위를 맞추지 못해 파티 버프가 줄어든다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "tip",
+   "reply": 325254741408,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:明河}、{op:弭弗}、{op:陈千语}與{op:骏卫}的隊伍裡，{op:骏卫}也是這樣帶。",
+    "en": "In the team of {op:明河}, {op:弭弗}, {op:陈千语} and {op:骏卫}, he wears the same gear.",
+    "ja": "{op:明河}・{op:弭弗}・{op:陈千语}・{op:骏卫}のチームでも、{op:骏卫}の装備は同じでよい。",
+    "ko": "{op:明河}, {op:弭弗}, {op:陈千语}, {op:骏卫} 파티에서도 {op:骏卫}의 장비는 똑같다."
+   }
+  },
+  {
+   "source": "paochuan-pogranichnik",
+   "kind": "tip",
+   "reply": 325280587168,
+   "topic": "play",
+   "text": {
+    "zh-tw": "{op:骏卫}換上新裝備後，出招順序沒有任何變化。",
+    "en": "The new gear changes nothing in the rotation of {op:骏卫}.",
+    "ja": "{op:骏卫}の装備を新しくしても、スキル回しは何も変わらない。",
+    "ko": "{op:骏卫}의 장비를 새것으로 바꿔도 스킬 순서는 전혀 달라지지 않는다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "tip",
+   "at": 41,
+   "topic": "build",
+   "text": {
+    "zh-tw": "作為輔助，優先把能提供增益的戰技與終結技升到專精 3；順序是終結技 ≥ 戰技 > 連攜技 > 普通攻擊。",
+    "en": "As a support, she needs the skills that give buffs, the battle skill and the ultimate, raised first and to Mastery 3; the order is ultimate ≥ battle skill > combo skill > basic attack.",
+    "ja": "支援役なので、バフを出す戦技と必殺技を優先して特化3まで上げる。順番は必殺技 ≧ 戦技 > 連携技 > 通常攻撃。",
+    "ko": "서포터이므로 버프를 주는 배틀 스킬과 궁극기를 먼저 마스터리 3까지 올린다. 순서는 궁극기 ≥ 배틀 스킬 > 연계 스킬 > 일반 공격이다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "tip",
+   "at": 49,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器只推薦{weapon:明日之星}：1.7 版的其他 5、6 星手銃都與法術傷害有關，和{op:米米诺}不合；真要另選，只能用{weapon:O.B.J.迅极}補一點充能效率。",
+    "en": "{weapon:明日之星} is the only weapon recommended: in Version 1.7 the other 5- and 6-star handcannons are all tied to Arts DMG and suit {op:米米诺} badly; if you must take another, only {weapon:O.B.J.迅极} is left, for a little charge efficiency.",
+    "ja": "武器は{weapon:明日之星}だけを勧める。バージョン1.7のほかの星5・星6の拳銃はどれもアーツダメージ関連で{op:米米诺}と相性が悪い。どうしても別のものなら、チャージ効率を少し補う{weapon:O.B.J.迅极}しかない。",
+    "ko": "무기는 {weapon:明日之星}만 추천한다. 1.7 버전의 다른 5·6성 권총은 모두 아츠 피해와 관련되어 {op:米米诺}와 맞지 않는다. 굳이 다른 것을 고른다면 충전 효율을 조금 채워 주는 {weapon:O.B.J.迅极}뿐이다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "reason",
+   "at": 66,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{weapon:明日之星}的增益可觀又極易觸發，而且不限於物理傷害，所以給{op:狼卫}用也不失為一種選擇。",
+    "en": "The buff of {weapon:明日之星} is sizeable, very easy to trigger and not limited to Physical DMG, so giving it to {op:狼卫} is also an option.",
+    "ja": "{weapon:明日之星}のバフは大きく、とても発動しやすいうえ、物理に限定されないので、{op:狼卫}に持たせるのも選択肢になる。",
+    "ko": "{weapon:明日之星}의 버프는 상당히 크고 발동하기 아주 쉬우며 물리 피해에만 한정되지 않아서, {op:狼卫}에게 주는 것도 하나의 선택지다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "tip",
+   "at": 76,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "裝備分{gear:长息}輔助套與{gear:点剑}輸出套，一般玩家選輔助套就好。",
+    "en": "Her gear is either the support build with {gear:长息} or the damage build with {gear:点剑}; most players should simply take the support build.",
+    "ja": "装備は{gear:长息}の支援型と{gear:点剑}の火力型があり、一般のプレイヤーは支援型を選べばよい。",
+    "ko": "장비는 {gear:长息} 서포트 세팅과 {gear:点剑} 딜 세팅으로 나뉘며, 일반 플레이어는 서포트 세팅을 고르면 된다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "reason",
+   "at": 80,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "配裝要兼顧意志與充能效率：終結技的增益與副能力意志相關，要吃滿 12% 物理脆弱需要 600 點意志，而她作為輔助，充能也很重要。",
+    "en": "Her gear has to serve both Will and charge efficiency: the buff of her ultimate scales with Will, her secondary attribute, and the full 12% Physical Susceptibility takes 600 Will, while charge also matters for a support.",
+    "ja": "装備は意志とチャージ効率の両方を考える。必殺技のバフはサブ能力の意志に応じて伸び、物理脆弱を上限の12%にするには意志600が必要で、支援役としてはチャージも重要である。",
+    "ko": "장비는 의지와 충전 효율을 함께 챙겨야 한다. 궁극기의 버프는 보조 능력치인 의지와 연관되어 물리 취약 12%를 모두 받으려면 의지 600이 필요하고, 서포터라 충전도 중요하다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "tip",
+   "at": 92,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "通用配裝是{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板}與{piece:脉冲式护甲板}：達到 600 點意志，同時保證充能效率（畫面中裝備加成為意志 +293、終結技充能效率 +67.4%），適用於絕大多數隊伍。",
+    "en": "The all-purpose loadout is {piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板} and {piece:脉冲式护甲板}: it reaches 600 Will and keeps up charge efficiency (gear bonuses on screen: +293 Will, +67.4% Ultimate Gain Efficiency), and it fits the great majority of teams.",
+    "ja": "汎用の装備は{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板}、{piece:脉冲式护甲板}。意志600に届き、チャージ効率も確保でき（画面の装備ボーナスは意志+293、必殺技チャージ効率+67.4%）、ほとんどのチームに合う。",
+    "ko": "범용 장비는 {piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板}, {piece:脉冲式护甲板}다. 의지 600을 채우면서 충전 효율도 확보하고(화면의 장비 보너스는 의지 +293, 궁극기 충전 효율 +67.4%), 대부분의 파티에 맞는다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "tip",
+   "at": 104,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "輸出配裝是{piece:点剑轻装甲}、{piece:点剑战术手甲}、{piece:点剑微型滤芯}與{piece:脉冲式护甲板}；作者註明副 C 玩法只是利用終結技的高倍率，僅供參考。",
+    "en": "The damage loadout is {piece:点剑轻装甲}, {piece:点剑战术手甲}, {piece:点剑微型滤芯} and {piece:脉冲式护甲板}; the creator notes that playing her as a sub-DPS merely makes use of the high multiplier of her ultimate and is for reference only.",
+    "ja": "火力型の装備は{piece:点剑轻装甲}、{piece:点剑战术手甲}、{piece:点剑微型滤芯}、{piece:脉冲式护甲板}。投稿者は、サブアタッカーとしての運用は必殺技の高倍率を利用するだけのもので、参考程度だと断っている。",
+    "ko": "딜 세팅은 {piece:点剑轻装甲}, {piece:点剑战术手甲}, {piece:点剑微型滤芯}, {piece:脉冲式护甲板}다. 제작자는 서브 딜러 운용이 궁극기의 높은 배율을 이용하는 것일 뿐이니 참고만 하라고 덧붙인다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "team",
+   "at": 117,
+   "key": "暮雨零抽物理队",
+   "label": {
+    "zh-tw": "零抽物理隊",
+    "en": "No-pull Physical team",
+    "ja": "ガチャなし物理チーム",
+    "ko": "무뽑기 물리 파티"
+   },
+   "members": [
+    [
+     "米米诺"
+    ],
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "骏卫",
+     "艾尔黛拉",
+     "噗切娜"
+    ]
+   ],
+   "note": {
+    "zh-tw": "新手可先用前三人；6 星自選還沒用的話，四號位補{op:骏卫}；不用{op:骏卫}時，以{op:艾尔黛拉}或{op:噗切娜}當治療生存位",
+    "en": "new players can start with the first three; if the 6-star selector is still unused, {op:骏卫} fills the fourth slot; without {op:骏卫}, {op:艾尔黛拉} or {op:噗切娜} serves as healer for survival",
+    "ja": "初心者はまず前の3人だけでよい。星6の選択権が残っていれば4枠目に{op:骏卫}。{op:骏卫}を使わないなら、{op:艾尔黛拉}か{op:噗切娜}を回復・生存枠にする",
+    "ko": "초보자는 앞의 세 명만으로 시작해도 된다. 6성 선택권이 남아 있다면 네 번째 자리에 {op:骏卫}를 넣고, {op:骏卫}를 쓰지 않으면 {op:艾尔黛拉}나 {op:噗切娜}를 회복·생존 담당으로 쓴다"
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "rotation",
+   "at": 129,
+   "team": "暮雨零抽物理队",
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "開場先貼上裝置",
+      "en": "to open, attaches her device",
+      "ja": "開幕に装置を付ける",
+      "ko": "시작하자마자 장치를 붙인다"
+     }
+    },
+    {
+     "who": null,
+     "do": "战技",
+     "note": {
+      "zh-tw": "{op:管理员}或{op:陈千语}其中一人，上 1 層破防",
+      "en": "by either {op:管理员} or {op:陈千语}, for one Vulnerability stack",
+      "ja": "{op:管理员}か{op:陈千语}のどちらか。クラッシュ1段階を付ける",
+      "ko": "{op:管理员}나 {op:陈千语} 중 한 명. 방어 불능 1스택을 건다"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技*3",
+     "note": {
+      "zh-tw": "三個連攜技依次觸發，敵人達到 3 層破防",
+      "en": "three combo skills trigger one after another, bringing the enemy to 3 Vulnerability stacks",
+      "ja": "連携技3つが順に発動し、敵はクラッシュ3段階になる",
+      "ko": "연계 스킬 세 개가 차례로 발동해 적이 방어 불능 3스택이 된다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "吃掉 3 層破防",
+      "en": "consumes the 3 stacks",
+      "ja": "3段階を消費する",
+      "ko": "3스택을 소모한다"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "恢復技力",
+      "en": "restores SP",
+      "ja": "SPを回復する",
+      "ko": "스킬 게이지를 회복한다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "team",
+   "at": 148,
+   "key": "暮雨明河弭弗队",
+   "label": {
+    "zh-tw": "高配物理隊",
+    "en": "High-investment Physical team",
+    "ja": "高編成の物理チーム",
+    "ko": "고투자 물리 파티"
+   },
+   "members": [
+    [
+     "米米诺"
+    ],
+    [
+     "弭弗"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "明河"
+    ]
+   ],
+   "note": {
+    "zh-tw": "由零抽物理隊把{op:骏卫}換成{op:明河}、{op:管理员}換成{op:弭弗}；作者說可以算半個混傷隊",
+    "en": "the no-pull team with {op:明河} for {op:骏卫} and {op:弭弗} for {op:管理员}; the creator calls it half a mixed-damage team",
+    "ja": "ガチャなし物理チームの{op:骏卫}を{op:明河}に、{op:管理员}を{op:弭弗}に替えたもの。投稿者は半分は混合ダメージチームだと言う",
+    "ko": "무뽑기 물리 파티에서 {op:骏卫}를 {op:明河}로, {op:管理员}를 {op:弭弗}로 바꾼 파티. 제작자는 반쯤 혼합 피해 파티라고 한다"
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "rotation",
+   "at": 156,
+   "team": "暮雨明河弭弗队",
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "開場先貼上裝置",
+      "en": "to open, attaches her device",
+      "ja": "開幕に装置を付ける",
+      "ko": "시작하자마자 장치를 붙인다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "緊接著放，一連串觸發四個人的連攜技",
+      "en": "right after; sets off all four combo skills in a chain",
+      "ja": "すぐ続けて撃つ。4人の連携技が連鎖して発動する",
+      "ko": "바로 이어서 쓴다. 네 명의 연계 스킬이 연달아 발동한다"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技*4"
+    },
+    {
+     "who": "明河",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技，補上第 4 層破防並附上殷雷",
+      "en": "the enhanced battle skill, which adds the 4th Vulnerability stack and Sunderization",
+      "ja": "強化戦技。クラッシュ4段階目と雷勢を付ける",
+      "ko": "강화 배틀 스킬. 방어 불능 4스택째와 우레를 건다"
+     }
+    },
+    {
+     "who": "弭弗",
+     "do": "战技",
+     "note": {
+      "zh-tw": "收尾",
+      "en": "to finish",
+      "ja": "締め",
+      "ko": "마무리"
+     }
+    }
+   ]
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "team",
+   "at": 172,
+   "key": "暮雨洛茜米米诺队",
+   "label": {
+    "zh-tw": "{op:洛茜}混傷隊",
+    "en": "{op:洛茜} mixed-damage team",
+    "ja": "{op:洛茜}混合ダメージチーム",
+    "ko": "{op:洛茜} 혼합 피해 파티"
+   },
+   "members": [
+    [
+     "米米诺"
+    ],
+    [
+     "洛茜"
+    ],
+    [
+     "祀"
+    ],
+    [
+     "弭弗"
+    ]
+   ]
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "reason",
+   "at": 168,
+   "topic": "team:暮雨洛茜米米诺队",
+   "text": {
+    "zh-tw": "{op:祀}適合這隊：{op:米米诺}的連攜技也能由凍結與定身觸發，{op:祀}因此能同時啟動{op:洛茜}和{op:米米诺}，{op:洛茜}消耗附著後又會觸發{op:祀}自己的連攜技。",
+    "en": "{op:祀} fits this team: {op:米米诺}'s combo skill can also be triggered by Solidification and by immobilizing, so {op:祀} starts both {op:洛茜} and {op:米米诺}, and when {op:洛茜} consumes the infliction, that in turn triggers {op:祀}'s own combo skill.",
+    "ja": "{op:祀}はこのチームに合う。{op:米米诺}の連携技は凍結や行動停止でも発動するので、{op:祀}は{op:洛茜}と{op:米米诺}を同時に起動でき、{op:洛茜}が付着を消費すると今度は{op:祀}自身の連携技が発動する。",
+    "ko": "{op:祀}는 이 파티에 잘 맞는다. {op:米米诺}의 연계 스킬은 동결과 속박으로도 발동하므로 {op:祀}가 {op:洛茜}와 {op:米米诺}를 동시에 가동시킬 수 있고, {op:洛茜}가 부착을 소모하면 다시 {op:祀} 자신의 연계 스킬이 발동한다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "rotation",
+   "at": 180,
+   "team": "暮雨洛茜米米诺队",
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手",
+      "en": "to open",
+      "ja": "起点",
+      "ko": "시작"
+     }
+    },
+    {
+     "who": "祀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "一連串觸發四個人的連攜技",
+      "en": "sets off all four combo skills in a chain",
+      "ja": "4人の連携技が連鎖して発動する",
+      "ko": "네 명의 연계 스킬이 연달아 발동한다"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技*4"
+    },
+    {
+     "who": "弭弗",
+     "do": "战技",
+     "note": {
+      "zh-tw": "吃掉 3 層破防，完成一輪小循環",
+      "en": "consumes 3 Vulnerability stacks, which ends one short loop",
+      "ja": "クラッシュ3段階を消費し、短いループ1周が終わる",
+      "ko": "방어 불능 3스택을 소모해 짧은 순환 한 바퀴를 마친다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "reason",
+   "at": 187,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{op:米米诺}在物理隊的優點之一是遠程：物理隊的主控本來得貼著敵人打，她能改善這點；戰技的庇護也讓新手有較高的容錯。",
+    "en": "One advantage of {op:米米诺} in Physical teams is her range: the controlled operator of such a team otherwise has to stay right up against the enemy; and the Protection from her battle skill gives new players more room for error.",
+    "ja": "物理チームでの{op:米米诺}の利点の一つは遠距離であること。操作キャラが敵に張り付かざるを得ない物理チームの戦い方を改善できる。戦技の加護効果は、初心者のミスの許容範囲も広げる。",
+    "ko": "물리 파티에서 {op:米米诺}의 장점 하나는 원거리라는 점이다. 조작 캐릭터가 적에게 바짝 붙어야 하는 물리 파티의 전투를 개선해 준다. 배틀 스킬의 비호 효과는 초보자의 실수 여유도 넓혀 준다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "reason",
+   "at": 194,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "她同時提供物理增幅與物理脆弱兩個乘區，不易被稀釋；增益範圍大、觸發穩定，不像{op:黎风}有條件限制又容易打空。",
+    "en": "She supplies two multipliers, Physical Amp and Physical Susceptibility, which are not easily diluted; her buffs cover a wide area and trigger reliably, without the conditions of {op:黎风}, whose skills also miss easily.",
+    "ja": "物理増幅と物理脆弱という2つの乗算枠を同時に出せて薄まりにくい。バフの範囲が広く発動も安定していて、条件があり空振りしやすい{op:黎风}とは違う。",
+    "ko": "물리 증폭과 물리 취약이라는 두 곱연산 항목을 함께 주어 잘 희석되지 않는다. 버프 범위가 넓고 발동도 안정적이어서, 조건이 붙고 빗나가기도 쉬운 {op:黎风}와는 다르다."
+   }
+  },
+  {
+   "source": "muyu-mimino",
+   "kind": "tip",
+   "at": 207,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "已經練了{op:黎风}就不必硬換成{op:米米诺}：{op:米米诺}的脆弱來自終結技，{op:黎风}的戰技就有，更靈活，還能聚怪；不過多練一個 5 星也花不了太多資源。",
+    "en": "If {op:黎风} is already raised, there is no need to force {op:米米诺} in: her Susceptibility comes from the ultimate, while {op:黎风} has it on the battle skill, which is more flexible, and can also gather enemies; still, raising one more 5-star does not cost much.",
+    "ja": "すでに{op:黎风}を育てているなら、無理に{op:米米诺}へ替える必要はない。{op:米米诺}の脆弱は必殺技によるものだが、{op:黎风}は戦技で付けられるので融通が利き、敵を集めることもできる。とはいえ星5をもう1人育てても、リソースはそれほどかからない。",
+    "ko": "이미 {op:黎风}를 키웠다면 억지로 {op:米米诺}로 바꿀 필요는 없다. {op:米米诺}의 취약은 궁극기에서 나오지만 {op:黎风}는 배틀 스킬에 있어 더 유연하고, 적을 모으는 역할도 한다. 다만 5성 한 명을 더 키워도 자원이 그리 많이 들지는 않는다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "team",
+   "at": 71,
+   "key": "逛街流",
+   "stage": "indie_hard034",
+   "label": {
+    "zh-tw": "逛街流",
+    "en": "\"Stroll\" team",
+    "ja": "「散歩」チーム",
+    "ko": "‘산책’ 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "梨诺"
+    ],
+    [
+     "余烬",
+     "噗切娜",
+     "昼雪"
+    ]
+   ],
+   "note": {
+    "zh-tw": "難度 Ⅷ；{op:诀}為意志形態；{op:梨诺}可換成任何增益輔助，{op:余烬}可換成{op:噗切娜}或{op:昼雪}；示範中{op:余烬} 80 級，其餘三人 90 級",
+    "en": "difficulty Ⅷ; {op:诀} in the Will form; any buffer can replace {op:梨诺}, and {op:噗切娜} or {op:昼雪} can replace {op:余烬}; in the demo {op:余烬} is level 80, the other three level 90",
+    "ja": "難易度Ⅷ。{op:诀}は意志形態。{op:梨诺}はどのバフ役に替えてもよく、{op:余烬}は{op:噗切娜}や{op:昼雪}に替えられる。実演では{op:余烬}がLv.80、ほかの3人はLv.90",
+    "ko": "난이도 Ⅷ. {op:诀}은 의지 형태. {op:梨诺}는 어떤 버퍼로든, {op:余烬}는 {op:噗切娜}나 {op:昼雪}로 바꿀 수 있다. 시연에서 {op:余烬}는 80레벨, 나머지 세 명은 90레벨이다"
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "build",
+   "at": 77,
+   "team": "逛街流",
+   "operator": "诀",
+   "weapons": [
+    "四二式·肃阵"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "{piece:长息轻护甲}、{piece:长息手套}、{piece:长息加固板}、{piece:长息辅助臂}",
+    "en": "{piece:长息轻护甲}, {piece:长息手套}, {piece:长息加固板}, {piece:长息辅助臂}",
+    "ja": "{piece:长息轻护甲}、{piece:长息手套}、{piece:长息加固板}、{piece:长息辅助臂}",
+    "ko": "{piece:长息轻护甲}, {piece:长息手套}, {piece:长息加固板}, {piece:长息辅助臂}"
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "build",
+   "at": 87,
+   "team": "逛街流",
+   "operator": "梨诺",
+   "weapons": [
+    "曜夜的首演"
+   ],
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "{piece:生物辅助胸甲}、{piece:生物辅助手甲}、{piece:生物辅助护盾针}、{piece:涉渊护甲板}",
+    "en": "{piece:生物辅助胸甲}, {piece:生物辅助手甲}, {piece:生物辅助护盾针}, {piece:涉渊护甲板}",
+    "ja": "{piece:生物辅助胸甲}、{piece:生物辅助手甲}、{piece:生物辅助护盾针}、{piece:涉渊护甲板}",
+    "ko": "{piece:生物辅助胸甲}, {piece:生物辅助手甲}, {piece:生物辅助护盾针}, {piece:涉渊护甲板}"
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "build",
+   "at": 97,
+   "team": "逛街流",
+   "operator": "余烬",
+   "weapons": [
+    "终点之声"
+   ],
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "{piece:生物辅助重甲}、{piece:生物辅助臂甲}、{piece:生物辅助接驳器·壹型}（兩件）；畫面中生命值 15,905",
+    "en": "{piece:生物辅助重甲}, {piece:生物辅助臂甲}, {piece:生物辅助接驳器·壹型} (two of them); 15,905 HP on screen",
+    "ja": "{piece:生物辅助重甲}、{piece:生物辅助臂甲}、{piece:生物辅助接驳器·壹型}（2個）。画面のHPは15,905",
+    "ko": "{piece:生物辅助重甲}, {piece:生物辅助臂甲}, {piece:生物辅助接驳器·壹型}(두 개). 화면의 생명력은 15,905"
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "reason",
+   "at": 72,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "{op:提弗洛斯}和{op:诀}是輸出核心；{op:梨诺}堆治療量、{op:余烬}堆生命值，用來保證容錯。",
+    "en": "{op:提弗洛斯} and {op:诀} are the core of the damage; {op:梨诺} is built for healing and {op:余烬} for HP, to leave room for error.",
+    "ja": "{op:提弗洛斯}と{op:诀}が火力の核。{op:梨诺}は回復量、{op:余烬}はHPを積み、ミスの許容範囲を確保する。",
+    "ko": "{op:提弗洛斯}와 {op:诀}이 딜의 핵심이다. {op:梨诺}는 치유량, {op:余烬}는 생명력을 쌓아 실수 여유를 확보한다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "reason",
+   "at": 90,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "主 C 選{op:提弗洛斯}，是因為大多數主 C 打出的失衡都比她高，用這個打法不會有這麼省心的效果。",
+    "en": "{op:提弗洛斯} is the main DPS because most others build up more Stagger than she does, which would make this approach less effortless.",
+    "ja": "メインアタッカーが{op:提弗洛斯}なのは、ほかの多くのメインアタッカーのほうがブレイク値を多く与えてしまい、この戦法がここまで楽にならないため。",
+    "ko": "메인 딜러가 {op:提弗洛斯}인 이유는 다른 메인 딜러 대부분이 불균형 수치를 더 많이 쌓아 이 방식이 이만큼 편하지 않기 때문이다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 23,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "zh-tw": "難度 Ⅷ 的{enemy:三位一体}每次失衡都會永久提升攻擊力，所以盡量不要讓牠失衡，也就是盡可能少打重擊。",
+    "en": "On difficulty Ⅷ every Stagger permanently raises the ATK of {enemy:三位一体}, so avoid staggering it as far as you can, which means landing as few Final Strikes as possible.",
+    "ja": "難易度Ⅷの{enemy:三位一体}はブレイクのたびに攻撃力が永続的に上がるので、できるだけブレイクさせない。つまり重攻撃をなるべく減らす。",
+    "ko": "난이도 Ⅷ의 {enemy:三位一体}는 불균형에 빠질 때마다 공격력이 영구적으로 오르므로 되도록 불균형을 내지 않는다. 즉 강력한 일격을 최대한 줄인다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 34,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "zh-tw": "每次放戰技或連攜技都會累積隕石計數，所以少帶連攜技頻繁的幹員，例如{op:小刻}、{op:弧光}。",
+    "en": "Each battle skill or combo skill adds to the meteor count, so avoid operators with frequent combo skills, such as {op:小刻} and {op:弧光}.",
+    "ja": "戦技や連携技を撃つたびに隕石のカウントがたまるので、{op:小刻}や{op:弧光}のように連携技が頻繁なオペレーターはなるべく入れない。",
+    "ko": "배틀 스킬이나 연계 스킬을 쓸 때마다 운석 횟수가 쌓이므로, {op:小刻}나 {op:弧光}처럼 연계 스킬이 잦은 오퍼레이터는 되도록 넣지 않는다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 54,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "這套打法的核心：{op:提弗洛斯}的連攜技還沒好時，切到{op:余烬}到處走，什麼都不做，專心躲傷害。",
+    "en": "The core of this approach: while {op:提弗洛斯}'s combo skill is not ready, switch to {op:余烬} and just walk around, doing nothing but avoiding damage.",
+    "ja": "この戦法の核は、{op:提弗洛斯}の連携技が使えない間は{op:余烬}に切り替えて歩き回り、ほかには何もせず攻撃を避けるのに専念すること。",
+    "ko": "이 방식의 핵심은 {op:提弗洛斯}의 연계 스킬이 준비되지 않은 동안 {op:余烬}로 전환해 돌아다니며, 다른 것은 하지 않고 피해를 피하는 데만 집중하는 것이다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 102,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "開局先切到{op:余烬}跑動；{enemy:三位一体}的第一招似乎固定是衝刺，等牠打完再切到{op:提弗洛斯}開始循環。",
+    "en": "At the start switch to {op:余烬} and run; the first move of {enemy:三位一体} always seems to be a dash, so wait for it to finish, then switch to {op:提弗洛斯} and begin the loop.",
+    "ja": "開幕は{op:余烬}に切り替えて走る。{enemy:三位一体}の最初の攻撃は突進で固定のようなので、それが終わってから{op:提弗洛斯}に切り替えてループを始める。",
+    "ko": "시작하면 먼저 {op:余烬}로 전환해 달린다. {enemy:三位一体}의 첫 공격은 돌진으로 고정된 듯하니, 끝난 뒤 {op:提弗洛斯}로 전환해 순환을 시작한다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "rotation",
+   "at": 112,
+   "team": "逛街流",
+   "variant": {
+    "zh-tw": "循環",
+    "en": "Loop",
+    "ja": "ループ",
+    "ko": "순환"
+   },
+   "steps": [
+    {
+     "who": "梨诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "一直開著",
+      "en": "kept on all the time",
+      "ja": "常に維持する",
+      "ko": "계속 켜 둔다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": null,
+     "note": {
+      "zh-tw": "疊 2 層附著",
+      "en": "builds two infliction stacks",
+      "ja": "付着を2段階重ねる",
+      "ko": "부착을 2스택 쌓는다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>普攻",
+     "note": {
+      "zh-tw": "升空射 5 箭後直接落地",
+      "en": "take off, fire 5 arrows, then land at once",
+      "ja": "飛び上がって5矢を撃ち、すぐ着地する",
+      "ko": "날아올라 화살 5발을 쏘고 바로 착지한다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "落地之後再放",
+      "en": "only after landing",
+      "ja": "着地してから撃つ",
+      "ko": "착지한 뒤에 쓴다"
+     }
+    },
+    {
+     "who": "余烬",
+     "do": null,
+     "note": {
+      "zh-tw": "切到她開始走動躲避，直到下一輪",
+      "en": "switch to her and walk around avoiding attacks until the next round",
+      "ja": "切り替えて歩き回り、次の周まで攻撃を避ける",
+      "ko": "전환해서 돌아다니며 다음 바퀴까지 공격을 피한다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "reason",
+   "at": 126,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "每一輪只消耗 200 技力，這段時間自然恢復就有約 160，加上空中第 5 箭打出的重擊，技力足以自給。",
+    "en": "Each round costs only 200 SP; about 160 comes back by itself in that time, and with the Final Strike of the fifth airborne arrow the loop pays for itself.",
+    "ja": "1周で使うSPは200だけ。その間の自然回復が約160あり、空中の5矢目で出る重攻撃の分を足せば、SPは自給できる。",
+    "ko": "한 바퀴에 드는 스킬 게이지는 200뿐이다. 그동안 자연 회복이 약 160이고, 공중 5번째 화살이 내는 강력한 일격까지 더하면 스킬 게이지가 자급된다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "reason",
+   "at": 136,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "就算每輪另外放一些連攜技回血，最多也只用 6 次技能，{enemy:三位一体}的終極技能因此被大幅延後，也減少了失誤被打死的機會。",
+    "en": "Even with some extra combo skills for healing, a round uses six skills at most, so the ultimate of {enemy:三位一体} is put off for much longer and there are fewer chances to die to a mistake.",
+    "ja": "回復のために連携技をいくらか足しても、1周で使うスキルは多くて6回。そのため{enemy:三位一体}の必殺技が大幅に遅れ、ミスで倒される機会も減る。",
+    "ko": "회복을 위해 연계 스킬을 조금 더 써도 한 바퀴에 쓰는 스킬은 많아야 6번이다. 그래서 {enemy:三位一体}의 궁극기가 크게 늦춰지고, 실수로 쓰러질 기회도 줄어든다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 158,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "zh-tw": "終極技能這樣躲：{enemy:三位一体}升空時盯著牠中心的黑球，黑球會擴張到最大，再收縮一次後爆炸；在它最大時放出源石樹苗的保護。",
+    "en": "To survive the ultimate, watch the black ball at the center of {enemy:三位一体} while it is airborne: the ball grows to its largest, contracts once, then explodes; bring out the protection of the Originium Sapling when it is at its largest.",
+    "ja": "必殺技のかわし方：{enemy:三位一体}が浮いている間、中心の黒い球を見る。球は最大まで膨らみ、一度縮んでから爆発するので、最大になったときに源石樹の苗木の保護を出す。",
+    "ko": "궁극기를 피하는 법: {enemy:三位一体}가 떠 있는 동안 중심의 검은 구체를 본다. 구체는 최대로 커졌다가 한 번 줄어든 뒤 폭발하므로, 가장 커졌을 때 작은 오리지늄 나무의 보호를 켠다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 192,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "第二階段正常放完技能後，把{op:诀}和{op:提弗洛斯}的終結技都開了，比較快清掉小怪。",
+    "en": "In phase 2, after the usual skills, use both {op:诀}'s and {op:提弗洛斯}'s ultimates to kill the adds faster.",
+    "ja": "第2段階では、普段どおりスキルを撃ち終えたら{op:诀}と{op:提弗洛斯}の必殺技を両方使い、雑魚を速く倒す。",
+    "ko": "2페이즈에서는 평소대로 스킬을 다 쓴 뒤 {op:诀}과 {op:提弗洛斯}의 궁극기를 모두 써서 잡몹을 더 빨리 처리한다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 199,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "中途啟示斷了也不用急：打一個重擊，再一直放{op:诀}的戰技，等自然附著的層數和缺少的啟示一樣多時，{op:提弗洛斯}就起飛吃掉，回到原本的循環。",
+    "en": "If the Signs run out midway, do not panic: land a Final Strike, keep casting {op:诀}'s battle skill, and once there are as many Nature Infliction stacks as Signs missing, take off with {op:提弗洛斯} to consume them and return to the loop.",
+    "ja": "途中で啓示が途切れても焦らない。重攻撃を1回当て、{op:诀}の戦技を撃ち続け、自然付着の段階数が足りない啓示の数と同じになったら{op:提弗洛斯}で飛び上がって消費し、元のループに戻る。",
+    "ko": "도중에 계시가 끊겨도 서두르지 않는다. 강력한 일격을 한 번 치고 {op:诀}의 배틀 스킬을 계속 쓰다가, 자연 부착 스택이 모자란 계시 수와 같아지면 {op:提弗洛斯}로 날아올라 소모하고 원래 순환으로 돌아간다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "reason",
+   "at": 219,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "因為一直沒把{enemy:三位一体}打到失衡，第三階段牠的攻擊力很低，大雷射和小砲彈都只讓{op:余烬}掉一點血。",
+    "en": "Since {enemy:三位一体} was never staggered, its ATK is very low in phase 3, and neither the big laser nor the small shells take more than a little HP off {op:余烬}.",
+    "ja": "{enemy:三位一体}を一度もブレイクさせていないので、第3段階でも攻撃力はとても低く、大レーザーも小さな砲弾も{op:余烬}のHPを少し削るだけである。",
+    "ko": "{enemy:三位一体}를 계속 불균형에 빠뜨리지 않았기 때문에 3페이즈에서도 공격력이 매우 낮아, 큰 레이저도 작은 포탄도 {op:余烬}의 생명력을 조금 깎을 뿐이다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 233,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "zh-tw": "第三階段不會躲的話，牠放技能時就往遠離牠的方向跑，等牠不放了再回去打。",
+    "en": "If you cannot dodge its attacks in phase 3, run directly away from it while it casts, and go back to attacking once it stops.",
+    "ja": "第3段階の攻撃をかわせないなら、技を出している間は離れる方向へ走り、出し終わってから攻撃に戻る。",
+    "ko": "3페이즈의 공격을 피하지 못하겠으면, 기술을 쓰는 동안 멀어지는 방향으로 달리고 끝나면 다시 공격한다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 251,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "收尾時先把幾人的終結技都充滿，再用一套{op:提弗洛斯}常規的 12 箭爆發打倒牠。",
+    "en": "To finish, charge everyone's ultimate first, then bring it down with {op:提弗洛斯}'s usual 12-arrow burst.",
+    "ja": "締めは、まず全員の必殺チャージを満タンにし、{op:提弗洛斯}のいつもの12矢バーストで倒しきる。",
+    "ko": "마무리는 먼저 모두의 궁극기를 채운 뒤 {op:提弗洛斯}의 평소 12발 폭딜로 쓰러뜨린다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "at": 262,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "作者中途有失誤，通關時仍剩約 1 分鐘，四個人幾乎滿血；傷害不夠的話，把{op:梨诺}的治療裝備換一些成充能，多開幾次終結技。",
+    "en": "Despite mistakes the creator cleared with about a minute left and all four operators at nearly full HP; if your damage falls short, swap some of {op:梨诺}'s healing gear for charge and use more ultimates.",
+    "ja": "投稿者は途中でミスをしながらも、約1分を残し、4人ともほぼHP満タンでクリアした。火力が足りなければ、{op:梨诺}の回復装備の一部をチャージに替え、必殺技の回数を増やす。",
+    "ko": "제작자는 도중에 실수가 있었는데도 약 1분을 남기고 네 명 모두 거의 최대 생명력으로 클리어했다. 피해가 모자라면 {op:梨诺}의 치유 장비 일부를 충전으로 바꿔 궁극기를 더 쓴다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "reply": 326115743520,
+   "topic": "stage:indie_hard034",
+   "text": {
+    "zh-tw": "有觀眾提到，{op:诀}這類減速會拖慢終極技能，使樹苗的保護撐不到爆炸；作者因此推薦在黑球往內收縮的那一下放樹苗，被減速也不怕。",
+    "en": "A viewer noted that a slow such as {op:诀}'s delays the ultimate, so that the Sapling's protection runs out before the explosion; the creator therefore recommends placing the Sapling at the moment the black ball contracts, which is safe even with a slow.",
+    "ja": "{op:诀}などの減速が入ると必殺技が遅れ、爆発の前に苗木の保護が切れるという視聴者の指摘に対し、投稿者は黒い球が内側へ縮む瞬間に苗木を出すことを勧める。そこなら減速が入っていても問題ない。",
+    "ko": "{op:诀} 같은 감속이 걸리면 궁극기가 늦어져 폭발 전에 나무의 보호가 끝난다는 시청자의 지적에, 제작자는 검은 구체가 안쪽으로 줄어드는 순간에 나무를 소환하라고 권한다. 그때라면 감속이 걸려 있어도 괜찮다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "reply": 326115756880,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "被問到{op:诀}能換成誰時，作者建議試試{op:噗切娜}。",
+    "en": "Asked who could replace {op:诀}, the creator suggests trying {op:噗切娜}.",
+    "ja": "{op:诀}の代わりを尋ねられ、投稿者は{op:噗切娜}を試すよう勧めている。",
+    "ko": "{op:诀}을 누구로 바꿀 수 있느냐는 질문에 제작자는 {op:噗切娜}를 써 보라고 권한다."
+   }
+  },
+  {
+   "source": "throneice-trinity",
+   "kind": "tip",
+   "reply": 326107401456,
+   "topic": "team:逛街流",
+   "text": {
+    "zh-tw": "觀眾問把{op:提弗洛斯}和意志形態的{op:诀}換成智識形態的{op:诀}加一名重裝行不行，作者回覆可以，並強調這是一種玩法，不是固定的隊伍。",
+    "en": "Asked about replacing {op:提弗洛斯} and the Will-form {op:诀} with {op:诀} in the Intellect form plus a Defender, the creator says that works, and stresses that this is a way of playing, not a fixed team.",
+    "ja": "{op:提弗洛斯}と意志形態の{op:诀}を、知性形態の{op:诀}と重装1人に替えてもよいかという質問に、投稿者はそれでもよいと答え、これは遊び方の一つであって固定の編成ではないと強調する。",
+    "ko": "{op:提弗洛斯}와 의지 형태 {op:诀}을 지능 형태 {op:诀}과 디펜더 한 명으로 바꿔도 되느냐는 질문에, 제작자는 된다고 답하며 이것이 하나의 플레이 방식이지 고정된 파티가 아니라고 강조한다."
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "reason",
+   "at": 19,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者的定位：{op:小刻}在{op:提弗洛斯}或智識形態{op:诀}的隊伍裡起潤滑作用，在其他法術隊一般也能恢復技力，有一定泛用性；她給的增益數值較小。",
+    "en": "How the creator places her: {op:小刻} smooths out teams of {op:提弗洛斯} or {op:诀} in the Intellect form, and in other Arts teams she can generally restore SP too, so she is fairly versatile; the buffs she gives are small.",
+    "ja": "投稿者の位置づけでは、{op:小刻}は{op:提弗洛斯}や知性形態の{op:诀}のチームの潤滑油で、ほかのアーツチームでもたいていSP回復役になれ、ある程度の汎用性がある。与えるバフの数値は小さめである。",
+    "ko": "제작자의 평가로는 {op:小刻}는 {op:提弗洛斯}나 지능 형태 {op:诀} 파티의 윤활유 역할을 하고, 다른 아츠 파티에서도 대체로 스킬 게이지를 회복할 수 있어 어느 정도 범용성이 있다. 주는 버프 수치는 작은 편이다."
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "tip",
+   "at": 32,
+   "topic": "build",
+   "text": {
+    "zh-tw": "優先專精連攜技和終結技，提高技力恢復量，專精 3 達到最大值；戰技和普攻只補少量傷害，酌情升級即可。",
+    "en": "Master the combo skill and the ultimate first: that raises the SP they restore, which peaks at Mastery 3; the battle skill and basic attack add only a little damage, so level them as you see fit.",
+    "ja": "連携技と必殺技の特化を優先する。SP回復量が上がり、特化3で最大になる。戦技と通常攻撃は少しダメージを足すだけなので、余裕に応じて上げればよい。",
+    "ko": "연계 스킬과 궁극기의 마스터리를 우선한다. 스킬 게이지 회복량이 올라 마스터리 3에서 최대가 된다. 배틀 스킬과 일반 공격은 피해를 조금 보탤 뿐이니 여유에 따라 올리면 된다."
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "tip",
+   "at": 42,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "通用配裝是{gear:拓荒}三件（{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒多层钢板}），第四件可帶充能散件{piece:涉渊白刃}。",
+    "en": "The all-purpose loadout is three pieces of {gear:拓荒} ({piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板}), with {piece:涉渊白刃}, a single piece with charge, as the fourth.",
+    "ja": "汎用の装備は{gear:拓荒}3部位（{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒多层钢板}）で、4部位目にはチャージの付く単品{piece:涉渊白刃}を付けられる。",
+    "ko": "범용 장비는 {gear:拓荒} 3부위({piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板})이며, 네 번째 부위로 충전이 붙은 단품 {piece:涉渊白刃}를 낄 수 있다."
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "gain",
+   "at": 59,
+   "item": {
+    "weapon": "甜美交易"
+   },
+   "value": {
+    "zh-tw": "武器潛能 0：基準 100%；武器潛能 5：隊伍傷害 107.39%，{op:小刻}自身傷害 109.35%",
+    "en": "weapon Potential 0: the 100% baseline; weapon Potential 5: team damage 107.39%, {op:小刻}'s own damage 109.35%",
+    "ja": "武器潜在0：基準の100%。武器潜在5：チームダメージ107.39%、{op:小刻}自身のダメージ109.35%",
+    "ko": "무기 잠재 능력 0: 기준 100%. 무기 잠재 능력 5: 파티 피해 107.39%, {op:小刻} 자신의 피해 109.35%"
+   },
+   "cond": {
+    "zh-tw": "{op:提弗洛斯}、{op:诀}、{op:小刻}、{op:梨诺}的隊伍，常規輸出流程；以潛能 0 的{op:小刻}帶潛能 0 的{weapon:甜美交易}為 100%",
+    "en": "team of {op:提弗洛斯}, {op:诀}, {op:小刻} and {op:梨诺}, standard rotation; 100% is {op:小刻} at Potential 0 with {weapon:甜美交易} at Potential 0",
+    "ja": "{op:提弗洛斯}・{op:诀}・{op:小刻}・{op:梨诺}のチーム、通常のスキル回し。潜在0の{op:小刻}に潜在0の{weapon:甜美交易}を持たせた場合が100%",
+    "ko": "{op:提弗洛斯}, {op:诀}, {op:小刻}, {op:梨诺} 파티, 일반 딜 순서. 잠재 능력 0인 {op:小刻}가 잠재 능력 0인 {weapon:甜美交易}를 들었을 때가 100%"
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "gain",
+   "at": 59,
+   "item": {
+    "weapon": "突击流星"
+   },
+   "value": {
+    "zh-tw": "武器潛能 0：隊伍傷害 90.74%，{op:小刻}自身傷害 83.08%；武器潛能 5：92.82% 與 90.99%",
+    "en": "weapon Potential 0: team damage 90.74%, {op:小刻}'s own damage 83.08%; weapon Potential 5: 92.82% and 90.99%",
+    "ja": "武器潜在0：チームダメージ90.74%、{op:小刻}自身のダメージ83.08%。武器潜在5：92.82%と90.99%",
+    "ko": "무기 잠재 능력 0: 파티 피해 90.74%, {op:小刻} 자신의 피해 83.08%. 무기 잠재 능력 5: 92.82%와 90.99%"
+   },
+   "cond": {
+    "zh-tw": "{op:提弗洛斯}、{op:诀}、{op:小刻}、{op:梨诺}的隊伍，常規輸出流程；以潛能 0 的{op:小刻}帶潛能 0 的{weapon:甜美交易}為 100%",
+    "en": "team of {op:提弗洛斯}, {op:诀}, {op:小刻} and {op:梨诺}, standard rotation; 100% is {op:小刻} at Potential 0 with {weapon:甜美交易} at Potential 0",
+    "ja": "{op:提弗洛斯}・{op:诀}・{op:小刻}・{op:梨诺}のチーム、通常のスキル回し。潜在0の{op:小刻}に潜在0の{weapon:甜美交易}を持たせた場合が100%",
+    "ko": "{op:提弗洛斯}, {op:诀}, {op:小刻}, {op:梨诺} 파티, 일반 딜 순서. 잠재 능력 0인 {op:小刻}가 잠재 능력 0인 {weapon:甜美交易}를 들었을 때가 100%"
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "gain",
+   "at": 59,
+   "item": {
+    "potential": 1
+   },
+   "value": {
+    "zh-tw": "隊伍傷害 104.28%，{op:小刻}自身傷害 104.11%",
+    "en": "team damage 104.28%, {op:小刻}'s own damage 104.11%",
+    "ja": "チームダメージ104.28%、{op:小刻}自身のダメージ104.11%",
+    "ko": "파티 피해 104.28%, {op:小刻} 자신의 피해 104.11%"
+   },
+   "cond": {
+    "zh-tw": "{op:提弗洛斯}、{op:诀}、{op:小刻}、{op:梨诺}的隊伍，常規輸出流程；以潛能 0 的{op:小刻}帶潛能 0 的{weapon:甜美交易}為 100%",
+    "en": "team of {op:提弗洛斯}, {op:诀}, {op:小刻} and {op:梨诺}, standard rotation; 100% is {op:小刻} at Potential 0 with {weapon:甜美交易} at Potential 0",
+    "ja": "{op:提弗洛斯}・{op:诀}・{op:小刻}・{op:梨诺}のチーム、通常のスキル回し。潜在0の{op:小刻}に潜在0の{weapon:甜美交易}を持たせた場合が100%",
+    "ko": "{op:提弗洛斯}, {op:诀}, {op:小刻}, {op:梨诺} 파티, 일반 딜 순서. 잠재 능력 0인 {op:小刻}가 잠재 능력 0인 {weapon:甜美交易}를 들었을 때가 100%"
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "gain",
+   "at": 59,
+   "item": {
+    "potential": 2
+   },
+   "value": {
+    "zh-tw": "隊伍傷害 105.10%，{op:小刻}自身傷害 109.83%",
+    "en": "team damage 105.10%, {op:小刻}'s own damage 109.83%",
+    "ja": "チームダメージ105.10%、{op:小刻}自身のダメージ109.83%",
+    "ko": "파티 피해 105.10%, {op:小刻} 자신의 피해 109.83%"
+   },
+   "cond": {
+    "zh-tw": "{op:提弗洛斯}、{op:诀}、{op:小刻}、{op:梨诺}的隊伍，常規輸出流程；以潛能 0 的{op:小刻}帶潛能 0 的{weapon:甜美交易}為 100%",
+    "en": "team of {op:提弗洛斯}, {op:诀}, {op:小刻} and {op:梨诺}, standard rotation; 100% is {op:小刻} at Potential 0 with {weapon:甜美交易} at Potential 0",
+    "ja": "{op:提弗洛斯}・{op:诀}・{op:小刻}・{op:梨诺}のチーム、通常のスキル回し。潜在0の{op:小刻}に潜在0の{weapon:甜美交易}を持たせた場合が100%",
+    "ko": "{op:提弗洛斯}, {op:诀}, {op:小刻}, {op:梨诺} 파티, 일반 딜 순서. 잠재 능력 0인 {op:小刻}가 잠재 능력 0인 {weapon:甜美交易}를 들었을 때가 100%"
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "gain",
+   "at": 59,
+   "item": {
+    "potential": 3
+   },
+   "value": {
+    "zh-tw": "隊伍傷害 105.96%，{op:小刻}自身傷害 115.72%",
+    "en": "team damage 105.96%, {op:小刻}'s own damage 115.72%",
+    "ja": "チームダメージ105.96%、{op:小刻}自身のダメージ115.72%",
+    "ko": "파티 피해 105.96%, {op:小刻} 자신의 피해 115.72%"
+   },
+   "cond": {
+    "zh-tw": "{op:提弗洛斯}、{op:诀}、{op:小刻}、{op:梨诺}的隊伍，常規輸出流程；以潛能 0 的{op:小刻}帶潛能 0 的{weapon:甜美交易}為 100%",
+    "en": "team of {op:提弗洛斯}, {op:诀}, {op:小刻} and {op:梨诺}, standard rotation; 100% is {op:小刻} at Potential 0 with {weapon:甜美交易} at Potential 0",
+    "ja": "{op:提弗洛斯}・{op:诀}・{op:小刻}・{op:梨诺}のチーム、通常のスキル回し。潜在0の{op:小刻}に潜在0の{weapon:甜美交易}を持たせた場合が100%",
+    "ko": "{op:提弗洛斯}, {op:诀}, {op:小刻}, {op:梨诺} 파티, 일반 딜 순서. 잠재 능력 0인 {op:小刻}가 잠재 능력 0인 {weapon:甜美交易}를 들었을 때가 100%"
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "gain",
+   "at": 59,
+   "item": {
+    "potential": 5
+   },
+   "value": {
+    "zh-tw": "隊伍傷害 106.22%，{op:小刻}自身傷害 117.51%",
+    "en": "team damage 106.22%, {op:小刻}'s own damage 117.51%",
+    "ja": "チームダメージ106.22%、{op:小刻}自身のダメージ117.51%",
+    "ko": "파티 피해 106.22%, {op:小刻} 자신의 피해 117.51%"
+   },
+   "cond": {
+    "zh-tw": "{op:提弗洛斯}、{op:诀}、{op:小刻}、{op:梨诺}的隊伍，常規輸出流程；以潛能 0 的{op:小刻}帶潛能 0 的{weapon:甜美交易}為 100%",
+    "en": "team of {op:提弗洛斯}, {op:诀}, {op:小刻} and {op:梨诺}, standard rotation; 100% is {op:小刻} at Potential 0 with {weapon:甜美交易} at Potential 0",
+    "ja": "{op:提弗洛斯}・{op:诀}・{op:小刻}・{op:梨诺}のチーム、通常のスキル回し。潜在0の{op:小刻}に潜在0の{weapon:甜美交易}を持たせた場合が100%",
+    "ko": "{op:提弗洛斯}, {op:诀}, {op:小刻}, {op:梨诺} 파티, 일반 딜 순서. 잠재 능력 0인 {op:小刻}가 잠재 능력 0인 {weapon:甜美交易}를 들었을 때가 100%"
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "pull",
+   "at": 231,
+   "text": {
+    "zh-tw": "潛能 1 提高她給全隊的增益；潛能 2、3、5 主要提高{op:小刻}自己的傷害，對隊伍總傷影響較小。",
+    "en": "Potential 1 raises the buff she gives the whole team; Potentials 2, 3 and 5 mainly raise {op:小刻}'s own damage and matter less for the team's total.",
+    "ja": "潜在1はチーム全体へのバフを高める。潜在2・3・5は主に{op:小刻}自身のダメージを上げるもので、チームの総ダメージへの影響は小さめ。",
+    "ko": "잠재 능력 1은 파티 전체에 주는 버프를 높인다. 잠재 능력 2, 3, 5는 주로 {op:小刻} 자신의 피해를 높여 파티 총피해에 미치는 영향은 작은 편이다."
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "tip",
+   "at": 182,
+   "topic": "play",
+   "text": {
+    "zh-tw": "消耗 3 層熱切天性的戰技會強制施加燃燒，可以用來觸發{op:梨诺}和{op:洁尔佩塔}的連攜技，幫隊友充能。",
+    "en": "Her battle skill at three Hot Edgy Naive stacks forces Combustion, which can trigger the combo skills of {op:梨诺} and {op:洁尔佩塔} and so help them charge.",
+    "ja": "熱き天性を3段階消費した戦技は燃焼を強制的に付けるので、{op:梨诺}や{op:洁尔佩塔}の連携技を発動させ、味方のチャージを助けられる。",
+    "ko": "뜨겁고 날카로운 천성 3스택을 소모한 배틀 스킬은 연소를 강제로 걸어, {op:梨诺}와 {op:洁尔佩塔}의 연계 스킬을 발동시켜 팀원의 충전을 도울 수 있다."
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "tip",
+   "at": 189,
+   "topic": "play",
+   "text": {
+    "zh-tw": "武器散落在各處時，用戰技一次收回全部，是取得全隊增傷的好辦法。",
+    "en": "When her weapons lie scattered about, recalling them all at once with the battle skill is a good way to get the team's damage bonus.",
+    "ja": "武器があちこちに散らばっているときは、戦技でまとめて回収するのが、チーム全体の与ダメージアップを得るよい方法である。",
+    "ko": "무기가 여기저기 흩어져 있을 때 배틀 스킬로 한 번에 모두 회수하는 것이 파티 전체 피해 증가를 얻는 좋은 방법이다."
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "team",
+   "at": 253,
+   "key": "血狼提弗洛斯队",
+   "label": {
+    "zh-tw": "{op:提弗洛斯}隊",
+    "en": "{op:提弗洛斯} team",
+    "ja": "{op:提弗洛斯}チーム",
+    "ko": "{op:提弗洛斯} 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "梨诺",
+     "洁尔佩塔",
+     "赛希"
+    ]
+   ],
+   "note": {
+    "zh-tw": "帶先鋒後技力更充足，{op:诀}可以從意志形態換成智識形態",
+    "en": "with a Vanguard there is more SP, so {op:诀} can move from the Will form to the Intellect form",
+    "ja": "先鋒が入ってSPに余裕ができるので、{op:诀}を意志形態から知性形態に替えられる",
+    "ko": "뱅가드가 들어가 스킬 게이지가 넉넉해지므로 {op:诀}을 의지 형태에서 지능 형태로 바꿀 수 있다"
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "rotation",
+   "at": 264,
+   "team": "血狼提弗洛斯队",
+   "variant": {
+    "zh-tw": "循環起手",
+    "en": "Opening",
+    "ja": "開幕",
+    "ko": "시작"
+   },
+   "steps": [
+    {
+     "who": "梨诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "常駐開啟",
+      "en": "kept on all the time",
+      "ja": "常に維持する",
+      "ko": "계속 켜 둔다"
+     }
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>普攻",
+     "note": {
+      "zh-tw": "升空射出 5 箭",
+      "en": "take off and fire 5 arrows",
+      "ja": "飛び上がって5矢",
+      "ko": "날아올라 화살 5발"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "期間觸發就放",
+      "en": "during this, whenever it triggers",
+      "ja": "この間、発動したらすぐ撃つ",
+      "ko": "그동안 발동하는 대로 쓴다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "打完後是 0 箭 8 啟示，由此進入短循環",
+    "en": "this ends at 0 arrows and 8 Signs, where the short loop begins",
+    "ja": "終わると矢0・啓示8になり、ここから短いループに入る",
+    "ko": "끝나면 화살 0발, 계시 8이며 여기서 짧은 순환으로 들어간다"
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "rotation",
+   "at": 273,
+   "team": "血狼提弗洛斯队",
+   "variant": {
+    "zh-tw": "常規短循環",
+    "en": "Standard short loop",
+    "ja": "通常の短いループ",
+    "ko": "일반 짧은 순환"
+   },
+   "steps": [
+    {
+     "who": "提弗洛斯",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "轉為 4 箭 0 啟示",
+      "en": "turns into 4 arrows and 0 Signs",
+      "ja": "矢4・啓示0に変わる",
+      "ko": "화살 4발, 계시 0으로 바뀐다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "战技>连携技>战技"
+    },
+    {
+     "who": "小刻",
+     "do": "连携技"
+    },
+    {
+     "who": "提弗洛斯",
+     "do": "战技>普攻",
+     "note": {
+      "zh-tw": "等技力到 100 再放，升空射出 5 箭",
+      "en": "once SP reaches 100; take off and fire 5 arrows",
+      "ja": "SPが100たまってから。飛び上がって5矢",
+      "ko": "스킬 게이지가 100이 되면 날아올라 화살 5발"
+     }
+    },
+    {
+     "who": "小刻",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "在射箭途中觸發",
+      "en": "triggers while the arrows are being fired",
+      "ja": "矢を撃っている途中で発動する",
+      "ko": "화살을 쏘는 도중에 발동한다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "一輪消耗 2 次自然附著、觸發 8 次自然爆發，最多恢復 10 點啟示，所以{op:提弗洛斯}空放 2 次也能循環",
+    "en": "one round uses 2 Nature Inflictions, sets off 8 Nature Bursts and restores up to 10 Signs, so the loop holds even if {op:提弗洛斯} casts to no effect twice",
+    "ja": "1周で自然付着を2回消費し、自然爆発を8回起こし、啓示を最大10回復するので、{op:提弗洛斯}が2回空振りしてもループできる",
+    "ko": "한 바퀴에 자연 부착 2회를 소모하고 자연 폭발 8회를 일으켜 계시를 최대 10 회복하므로, {op:提弗洛斯}가 2번 헛치더라도 순환된다"
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "rotation",
+   "at": 297,
+   "team": "血狼提弗洛斯队",
+   "variant": {
+    "zh-tw": "{op:小刻}疊滿 3 層時",
+    "en": "{op:小刻} at three stacks",
+    "ja": "{op:小刻}が3段階たまったとき",
+    "ko": "{op:小刻}가 3스택일 때"
+   },
+   "steps": [
+    {
+     "who": "小刻",
+     "do": "战技",
+     "note": {
+      "zh-tw": "強化戰技，代替{op:诀}的第一個戰技起手",
+      "en": "the enhanced battle skill, in place of {op:诀}'s first battle skill",
+      "ja": "強化戦技。{op:诀}の1回目の戦技の代わりに使う",
+      "ko": "강화 배틀 스킬. {op:诀}의 첫 배틀 스킬 대신 쓴다"
+     }
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "由燃燒觸發",
+      "en": "triggered by the Combustion",
+      "ja": "燃焼で発動する",
+      "ko": "연소로 발동한다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "接回常規循環",
+      "en": "back into the standard loop",
+      "ja": "通常のループに戻る",
+      "ko": "일반 순환으로 돌아간다"
+     }
+    },
+    {
+     "who": "诀",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "在有終結技的爆發輪，強制腐蝕再觸發一次{op:梨诺}的連攜技",
+      "en": "in the burst round, when it is ready: the forced Corrosion triggers {op:梨诺}'s combo skill once more",
+      "ja": "必殺技のあるバーストの周で。強制腐食が{op:梨诺}の連携技をもう一度発動させる",
+      "ko": "궁극기가 준비된 폭딜 바퀴에서 쓴다. 강제 부식이 {op:梨诺}의 연계 스킬을 한 번 더 발동시킨다"
+     }
+    },
+    {
+     "who": "梨诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "即可充滿她的終結技，讓爆發輪吃到大量增幅",
+      "en": "fills her ultimate, so that the burst round gets a large amplification",
+      "ja": "必殺技が満タンになり、バーストの周が大きな増幅を受けられる",
+      "ko": "궁극기가 가득 차서 폭딜 바퀴가 큰 증폭을 받는다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "tip",
+   "at": 315,
+   "topic": "team:血狼提弗洛斯队",
+   "text": {
+    "zh-tw": "{op:诀}和{op:提弗洛斯}每次輸出通常只能各觸發一次{op:小刻}的連攜技，把間隔拉長就能觸發兩次：{op:提弗洛斯}在每次普攻之間停一下；用智識形態的{op:诀}時，先放{op:小刻}的連攜技，等幾秒再放{op:诀}的連攜技和戰技。",
+    "en": "Each time {op:诀} or {op:提弗洛斯} attacks, {op:小刻}'s combo skill usually triggers only once; spacing the actions out makes it two: pause briefly between {op:提弗洛斯}'s basic attacks; with {op:诀} in the Intellect form, cast {op:小刻}'s combo skill first, wait a few seconds, then use {op:诀}'s combo skill and battle skill.",
+    "ja": "{op:诀}と{op:提弗洛斯}の攻撃1回ごとに{op:小刻}の連携技は普通1回しか発動しないが、間隔を延ばせば2回発動する。{op:提弗洛斯}は通常攻撃の合間に少し止まる。知性形態の{op:诀}を使うときは、先に{op:小刻}の連携技を撃ち、数秒待ってから{op:诀}の連携技と戦技を撃つ。",
+    "ko": "{op:诀}과 {op:提弗洛斯}가 한 번 공격할 때 {op:小刻}의 연계 스킬은 보통 한 번만 발동하지만, 간격을 늘리면 두 번 발동한다. {op:提弗洛斯}는 일반 공격 사이마다 잠깐 멈춘다. 지능 형태 {op:诀}을 쓸 때는 먼저 {op:小刻}의 연계 스킬을 쓰고 몇 초 기다렸다가 {op:诀}의 연계 스킬과 배틀 스킬을 쓴다."
+   }
+  },
+  {
+   "source": "xuelang-kay",
+   "kind": "team",
+   "at": 342,
+   "key": "血狼无诀队",
+   "label": {
+    "zh-tw": "無{op:诀}配隊",
+    "en": "Team without {op:诀}",
+    "ja": "{op:诀}なしの編成",
+    "ko": "{op:诀} 없는 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "萤石",
+     "噗切娜"
+    ],
+    [
+     "梨诺",
+     "洁尔佩塔",
+     "艾尔黛拉",
+     "赛希"
+    ]
+   ],
+   "note": {
+    "zh-tw": "以往缺{op:诀}時{op:提弗洛斯}玩起來相當難受，現在{op:提弗洛斯}和{op:小刻}兩人就能自轉；{op:萤石}、{op:噗切娜}是附著位的下位替代",
+    "en": "without {op:诀}, {op:提弗洛斯} used to be quite awkward to play; now she and {op:小刻} keep the loop going by themselves; {op:萤石} and {op:噗切娜} are lesser substitutes for the infliction slot",
+    "ja": "以前は{op:诀}がいないと{op:提弗洛斯}はかなり扱いづらかったが、今は{op:提弗洛斯}と{op:小刻}の2人だけで回る。{op:萤石}と{op:噗切娜}は付着枠の下位代替",
+    "ko": "예전에는 {op:诀}이 없으면 {op:提弗洛斯}를 다루기 꽤 힘들었지만, 이제는 {op:提弗洛斯}와 {op:小刻} 둘만으로 순환된다. {op:萤石}와 {op:噗切娜}는 부착 자리의 하위 대체"
+   }
   }
  ]
 }

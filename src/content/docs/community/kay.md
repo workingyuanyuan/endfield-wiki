@@ -5,8 +5,8 @@ aliases:
   - "小刻攻略"
   - "ケーちゃん攻略"
   - "케르 공략"
-appliesTo: "Version 1.7, CN server; 12 guides by 叫我棉被, 终末协约攻略组, 高蒯滇, 靡弦, 唐傀, 小羊早睡不遭罪, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-26, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.7, CN server; 13 guides by 叫我棉被, 终末协约攻略组, 高蒯滇, 靡弦, 唐傀, 小羊早睡不遭罪, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 血狼破军, 景景勇敢一点 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
@@ -35,6 +35,8 @@ sources:
     url: https://www.bilibili.com/video/BV1CSyzz7ED5/
   - title: "【明日方舟·终末地】小刻·角色攻略·武器/装备/配装/配队 一图流 (Bilibili, 猫冬MT, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1tpy6zREoj/
+  - title: "【终末地首日攻略#4】小刻攻略 (Bilibili, 血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV1Auyzz1Ey2/
   - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
     url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Game8, List of Controls and Keybinds"
@@ -132,6 +134,17 @@ sources:
 | Potential 2 (Expert Roamer) | not very important, since her own damage is not the point | — |
 | Potential 5 ("Kwikker Smash") | some practical value: at Mastery 3 her "Really Kwik Smash" cooldown drops from 6 s to 5 s | — |
 
+| Advice ([血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点](https://www.bilibili.com/video/BV1Auyzz1Ey2/)) |
+| --- |
+| Potential 1 raises the buff she gives the whole team; Potentials 2, 3 and 5 mainly raise Kay's own damage and matter less for the team's total. |
+
+| Item | Gain (血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Wildness Ignited) | team damage 104.28%, Kay's own damage 104.11% | team of Typhoeus, Arcane, Kay and Liino, standard rotation; 100% is Kay at Potential 0 with Sweet Deal at Potential 0 |
+| Potential 2 (Expert Roamer) | team damage 105.10%, Kay's own damage 109.83% | team of Typhoeus, Arcane, Kay and Liino, standard rotation; 100% is Kay at Potential 0 with Sweet Deal at Potential 0 |
+| Potential 3 (Picnic Prep) | team damage 105.96%, Kay's own damage 115.72% | team of Typhoeus, Arcane, Kay and Liino, standard rotation; 100% is Kay at Potential 0 with Sweet Deal at Potential 0 |
+| Potential 5 ("Kwikker Smash") | team damage 106.22%, Kay's own damage 117.51% | team of Typhoeus, Arcane, Kay and Liino, standard rotation; 100% is Kay at Potential 0 with Sweet Deal at Potential 0 |
+
 ## Level and skills
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -177,6 +190,10 @@ sources:
 | Reason | Restoring SP with "Really Kwik Smash" is her core job as a Vanguard, and it also triggers the team damage buffs of Frontiers and some weapons. |
 | Tip | Skill levels: Wild Wacky-Whack and "Really Heavy Bash" at 9 or higher, "Really Kwik Smash" and "Really Sweet Combi-Bonker!" at Mastery 3; Mastery 3 cuts "Really Kwik Smash"'s cooldown by 1 s. |
 | Tip | Recommended: take Kay to Promotion IV, level 81/90. |
+
+|  | [血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点](https://www.bilibili.com/video/BV1Auyzz1Ey2/) |
+| --- | --- |
+| Tip | Master the combo skill and the ultimate first: that raises the SP they restore, which peaks at Mastery 3; the battle skill and basic attack add only a little damage, so level them as you see fit. |
 
 ## Weapons and gear
 
@@ -284,6 +301,15 @@ sources:
 | Tip | Artificing targets: Frontiers HVY Steel Plate and Frontiers HVY Gauntlets both at Agility 1+, Strength 1+ and Ultimate Gain Efficiency +3. |
 | Tip | Artificing targets: Frontiers Composite RHA at Agility, Strength and secondary attribute 1+ each; Rift Trekker Silver Blade at Agility 1+ and Ultimate Gain Efficiency +3. |
 
+| Item | Gain ([血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点](https://www.bilibili.com/video/BV1Auyzz1Ey2/)) | Conditions |
+| --- | --- | --- |
+| Sweet Deal | weapon Potential 0: the 100% baseline; weapon Potential 5: team damage 107.39%, Kay's own damage 109.35% | team of Typhoeus, Arcane, Kay and Liino, standard rotation; 100% is Kay at Potential 0 with Sweet Deal at Potential 0 |
+| Raid Comet | weapon Potential 0: team damage 90.74%, Kay's own damage 83.08%; weapon Potential 5: 92.82% and 90.99% | team of Typhoeus, Arcane, Kay and Liino, standard rotation; 100% is Kay at Potential 0 with Sweet Deal at Potential 0 |
+
+|  | 血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点 |
+| --- | --- |
+| Tip | The all-purpose loadout is three pieces of Frontiers (Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA), with Rift Trekker Silver Blade, a single piece with charge, as the fourth. |
+
 ## Teams and rotations
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -341,6 +367,10 @@ sources:
 | Reason | Kay is at her best in Nature teams, yet other Arts teams also work as long as her SP refills and Arts damage buff are put to use. |
 | Tip | Whether Kay fits: if the team's damage phase sets off an Arts Burst (the same Infliction applied twice) or applies Nature Infliction, she can join. |
 | Tip | The same goes for Cryo teams that stack Cryo Infliction to two or three and for Electric Burst and Heat Burst teams: any of these Arts teams short of an SP restorer can take Kay. |
+
+|  | [血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点](https://www.bilibili.com/video/BV1Auyzz1Ey2/) |
+| --- | --- |
+| Reason | How the creator places her: Kay smooths out teams of Typhoeus or Arcane in the Intellect form, and in other Arts teams she can generally restore SP too, so she is fairly versatile; the buffs she gives are small. |
 
 ### Typhoeus Nature team
 
@@ -1087,6 +1117,54 @@ sources:
 | --- | --- | --- | --- |
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty or Chimeric Justice | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Rift Trekker Silver Blade |
 
+### Typhoeus team
+
+|  | 血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Kay](/operators/kay/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) or [Xaihi](/operators/xaihi/) |
+| Note | with a Vanguard there is more SP, so Arcane can move from the Will form to the Intellect form |
+
+#### Opening
+
+|  | Operator | Action | Keys (PC) | When and how (血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | kept on all the time |
+| 2 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off and fire 5 arrows |
+| 3 | Kay | Combo skill | E | during this, whenever it triggers |
+| Note |  |  |  | this ends at 0 arrows and 8 Signs, where the short loop begins |
+
+#### Standard short loop
+
+|  | Operator | Action | Keys (PC) | When and how (血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点) |
+| --- | --- | --- | --- | --- |
+| 1 | Typhoeus | Combo skill | E | turns into 4 arrows and 0 Signs |
+| 2 | Arcane | Battle skill → Combo skill → Battle skill | Number key → E → number key |  |
+| 3 | Kay | Combo skill | E |  |
+| 4 | Typhoeus | Battle skill → Basic attack | Number key → left click | once SP reaches 100; take off and fire 5 arrows |
+| 5 | Kay | Combo skill | E | triggers while the arrows are being fired |
+| Note |  |  |  | one round uses 2 Nature Inflictions, sets off 8 Nature Bursts and restores up to 10 Signs, so the loop holds even if Typhoeus casts to no effect twice |
+
+#### Kay at three stacks
+
+|  | Operator | Action | Keys (PC) | When and how (血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点) |
+| --- | --- | --- | --- | --- |
+| 1 | Kay | Battle skill | Number key | the enhanced battle skill, in place of Arcane's first battle skill |
+| 2 | Liino | Combo skill | E | triggered by the Combustion |
+| 3 | Arcane | Combo skill | E | back into the standard loop |
+| 4 | Arcane | Ultimate | Hold number key | in the burst round, when it is ready: the forced Corrosion triggers Liino's combo skill once more |
+| 5 | Liino | Combo skill | E | fills her ultimate, so that the burst round gets a large amplification |
+
+|  | 血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点 |
+| --- | --- |
+| Tip | Each time Arcane or Typhoeus attacks, Kay's combo skill usually triggers only once; spacing the actions out makes it two: pause briefly between Typhoeus's basic attacks; with Arcane in the Intellect form, cast Kay's combo skill first, wait a few seconds, then use Arcane's combo skill and battle skill. |
+
+### Team without Arcane
+
+|  | 血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Fluorite](/operators/fluorite/) or [Purrchena](/operators/purrchena/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) or [Ardelia](/operators/ardelia/) or [Xaihi](/operators/xaihi/) |
+| Note | without Arcane, Typhoeus used to be quite awkward to play; now she and Kay keep the loop going by themselves; Fluorite and Purrchena are lesser substitutes for the infliction slot |
+
 ## Playing tips
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -1134,3 +1212,8 @@ sources:
 |  | [猫冬MT](https://www.bilibili.com/video/BV1tpy6zREoj/) |
 | --- | --- |
 | Tip | Kay is usually not the first choice for the operator you control, so her basic attack needs little attention. |
+
+|  | [血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点](https://www.bilibili.com/video/BV1Auyzz1Ey2/) |
+| --- | --- |
+| Tip | Her battle skill at three Hot Edgy Naive stacks forces Combustion, which can trigger the combo skills of Liino and Gilberta and so help them charge. |
+| Tip | When her weapons lie scattered about, recalling them all at once with the battle skill is a good way to get the team's damage bonus. |
