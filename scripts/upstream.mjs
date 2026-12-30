@@ -317,8 +317,10 @@ async function main() {
 		for (const name of names) {
 			if (!before.has(name)) throw new Error(`${name}: not in TableCfg at ${pinned.slice(0, 7)}`);
 			if (before.get(name) === after.get(name)) continue;
+			// The id carries both blobs, so that a held line is reported again when either side of the comparison changes.
+			const id = TEXT_TABLE.test(name) ? name : `${name}@${before.get(name).slice(0, 7)}..${after.get(name)?.slice(0, 7)}`;
 			const line = after.has(name)
-				? `${name}: ${pinned.slice(0, 7)}..${head.slice(0, 7)} https://github.com/${REPO}/compare/${pinned.slice(0, 7)}...${head.slice(0, 7)}`
+				? `${id}: ${pinned.slice(0, 7)}..${head.slice(0, 7)} https://github.com/${REPO}/compare/${pinned.slice(0, 7)}...${head.slice(0, 7)}`
 				: `${name}: gone at ${head.slice(0, 7)} (pages cite ${pinned.slice(0, 7)})`;
 			if (TEXT_TABLE.test(name)) notes.push(`note: game text changed: ${line}`);
 			else differences.push(`game data changed: ${line}`);

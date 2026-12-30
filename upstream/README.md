@@ -71,7 +71,7 @@ A headhunting banner: add it to `records/banners.json` (dates in UTC+8, the 6-st
 
 ## Held lines
 
-`upstream/held.json`, where it exists, maps the first two fields of a line (`"<kind>: <id>"`) to what the line waits on: the owner under a rule, a change to the scripts, a tool the unattended run lacks. A held line prints as `held: <line> — <reason>` and does not count as a difference, and `--write` records neither its notice as known, nor its fingerprint, nor its operator entry. An entry whose line is no longer reported prints as `note: held, not reported: <key>`; remove it then, and when what it waited on is done. A report with held lines only exits 0, so the daily check closes its issue.
+`upstream/held.json`, where it exists, maps the first two fields of a line (`"<kind>: <id>"`) to what the line waits on: the owner under a rule, a change to the scripts, a tool the unattended run lacks. A held line prints as `held: <line> — <reason>` and does not count as a difference, and `--write` records neither its notice as known, nor its fingerprint, nor its operator entry. An entry whose line is no longer reported prints as `note: held, not reported: <key>`; remove it then, and when what it waited on is done. The id of a `game data changed` line is `<table>@<old blob>..<new blob>`: it holds that one comparison, and a change of the table at either commit is reported again. A report with held lines only exits 0, so the daily check closes its issue.
 
 ## Unattended runs
 
