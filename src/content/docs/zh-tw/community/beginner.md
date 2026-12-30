@@ -107,7 +107,7 @@ sources:
 |  | 塔里木香giao |
 | --- | --- |
 | 成員 | [埃特拉](/zh-tw/operators/estella/) + [阿列什](/zh-tw/operators/alesh/) + [米米諾](/zh-tw/operators/mimino/) + [管理員](/zh-tw/operators/endministrator/) |
-| 備註 | 作者稱它是 1.7 版造價最低、CP 值最高的隊伍；只靠管理員輸出，適合過渡並存資源 |
+| 備註 | 作者向新手推薦這套造價低的隊伍；只靠管理員輸出，適合過渡並存資源 |
 
 #### 出招順序
 

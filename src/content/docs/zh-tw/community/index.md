@@ -198,7 +198,7 @@ sources:
     url: https://www.bilibili.com/video/BV1QTkyzeEN3/
   - title: "【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略（Bilibili，萧然Q，2026-12-04）"
     url: https://www.bilibili.com/video/BV1Q3kWz3EGe/
-  - title: "【轻松轮椅】全网最好抄的三位一体难度8教程，还有朋友打不过直接把视频转给他（Bilibili，Throne_ICE，2026-12-05）"
+  - title: "三位一体难度8教程（Bilibili，Throne_ICE，2026-12-05）"
     url: https://www.bilibili.com/video/BV1m9kYzYEzq/
   - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略（Bilibili，YZ-月咒，2026-12-09）"
     url: https://www.bilibili.com/video/BV19VCezCEDc/
@@ -340,7 +340,7 @@ sources:
 | 讓你愛上學習 | [影拓丰碑暴君武装满级镀层攻略：三位一体](https://www.bilibili.com/video/BV1tLkyzFEqR/)（[YouTube](https://www.youtube.com/watch?v=97dIiWvtoQ4)） | 2026-12-03 | 國服 | 1.7 版 | [Boss 戰攻略](/zh-tw/community/bosses/) |
 | 大毛猴猴 | [【终末地】影拓丰碑N8三位一体，超轮椅配队打法解说](https://www.bilibili.com/video/BV1QTkyzeEN3/) | 2026-12-03 | 國服 | 1.7 版 | [Boss 戰攻略](/zh-tw/community/bosses/) |
 | 萧然Q | [【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略](https://www.bilibili.com/video/BV1Q3kWz3EGe/) | 2026-12-04 | 國服 | 1.7 版 | [Boss 戰攻略](/zh-tw/community/bosses/) |
-| Throne_ICE | [【轻松轮椅】全网最好抄的三位一体难度8教程，还有朋友打不过直接把视频转给他](https://www.bilibili.com/video/BV1m9kYzYEzq/) | 2026-12-05 | 國服 | 1.7 版 | [Boss 戰攻略](/zh-tw/community/bosses/) |
+| Throne_ICE | [三位一体难度8教程](https://www.bilibili.com/video/BV1m9kYzYEzq/) | 2026-12-05 | 國服 | 1.7 版 | [Boss 戰攻略](/zh-tw/community/bosses/) |
 | YZ-月咒 | [【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略](https://www.bilibili.com/video/BV19VCezCEDc/) | 2026-12-09 | 國服 | 1.7 版 | [Boss 戰攻略](/zh-tw/community/bosses/) |
 | 大毛猴猴 | [【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略](https://www.bilibili.com/video/BV1eQCezmE4r/) | 2026-12-09 | 國服 | 1.7 版 | [Boss 戰攻略](/zh-tw/community/bosses/) |
 | 讓你愛上學習 | [影拓丰碑暴君武装满级镀层攻略：聂菲斯](https://www.bilibili.com/video/BV1RiCqzsEZd/) | 2026-12-09 | 國服 | 1.7 版 | [Boss 戰攻略](/zh-tw/community/bosses/) |

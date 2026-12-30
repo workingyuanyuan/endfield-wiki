@@ -21,7 +21,7 @@ sources:
     url: https://www.bilibili.com/video/BV1eQCezmE4r/
   - title: "影拓丰碑暴君武装满级镀层攻略：聂菲斯 (Bilibili, 让你爱上学习, 2026-12-09)"
     url: https://www.bilibili.com/video/BV1RiCqzsEZd/
-  - title: "【轻松轮椅】全网最好抄的三位一体难度8教程，还有朋友打不过直接把视频转给他 (Bilibili, Throne_ICE, 2026-12-05)"
+  - title: "三位一体难度8教程 (Bilibili, Throne_ICE, 2026-12-05)"
     url: https://www.bilibili.com/video/BV1m9kYzYEzq/
   - title: "【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略 (Bilibili, 萧然Q, 2026-12-04)"
     url: https://www.bilibili.com/video/BV1Q3kWz3EGe/
@@ -169,7 +169,6 @@ sources:
 | 팁 | 마무리는 먼저 모두의 궁극기를 채운 뒤 티프로스의 평소 12발 폭딜로 쓰러뜨린다. |
 | 팁 | 제작자는 도중에 실수가 있었는데도 약 1분을 남기고 네 명 모두 거의 최대 생명력으로 클리어했다. 피해가 모자라면 리노의 치유 장비 일부를 충전으로 바꿔 궁극기를 더 쓴다. |
 | 팁 | 결을 누구로 바꿀 수 있느냐는 질문에 제작자는 푸치나를 써 보라고 권한다. |
-| 팁 | 티프로스와 의지 형태 결을 지능 형태 결과 디펜더 한 명으로 바꿔도 되느냐는 질문에, 제작자는 된다고 답하며 이것이 하나의 플레이 방식이지 고정된 파티가 아니라고 강조한다. |
 
 | 오퍼레이터 | 무기(Throne_ICE) | 장비 세트 | 비고 |
 | --- | --- | --- | --- |

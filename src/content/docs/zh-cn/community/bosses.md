@@ -21,7 +21,7 @@ sources:
     url: https://www.bilibili.com/video/BV1eQCezmE4r/
   - title: "影拓丰碑暴君武装满级镀层攻略：聂菲斯（Bilibili，让你爱上学习，2026-12-09）"
     url: https://www.bilibili.com/video/BV1RiCqzsEZd/
-  - title: "【轻松轮椅】全网最好抄的三位一体难度8教程，还有朋友打不过直接把视频转给他（Bilibili，Throne_ICE，2026-12-05）"
+  - title: "三位一体难度8教程（Bilibili，Throne_ICE，2026-12-05）"
     url: https://www.bilibili.com/video/BV1m9kYzYEzq/
   - title: "【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略（Bilibili，萧然Q，2026-12-04）"
     url: https://www.bilibili.com/video/BV1Q3kWz3EGe/
@@ -169,7 +169,6 @@ sources:
 | 技巧 | 收尾时先把几人的终结技都充满，再用一套提弗洛斯常规的 12 箭爆发打倒牠。 |
 | 技巧 | 作者中途有失误，通关时仍剩约 1 分钟，四个人几乎满血；伤害不够的话，把梨诺的治疗装备换一些成充能，多开几次终结技。 |
 | 技巧 | 被问到诀能换成谁时，作者建议试试噗切娜。 |
-| 技巧 | 观众问把提弗洛斯和意志形态的诀换成智识形态的诀加一名重装行不行，作者回复可以，并强调这是一种玩法，不是固定的队伍。 |
 
 | 干员 | 武器（Throne_ICE） | 装备套装 | 备注 |
 | --- | --- | --- | --- |

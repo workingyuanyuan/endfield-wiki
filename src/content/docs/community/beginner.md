@@ -107,7 +107,7 @@ sources:
 |  | 塔里木香giao |
 | --- | --- |
 | Members | [Estella](/operators/estella/) + [Alesh](/operators/alesh/) + [Mimino](/operators/mimino/) + [Endministrator](/operators/endministrator/) |
-| Note | the creator calls it the cheapest and best-value team in version 1.7; only Endministrator deals the damage, which suits a transition while you save resources |
+| Note | the creator recommends this low-cost team to new players; only Endministrator deals the damage, which suits a transition while you save resources |
 
 #### Rotation
 

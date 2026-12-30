@@ -21,7 +21,7 @@ sources:
     url: https://www.bilibili.com/video/BV1eQCezmE4r/
   - title: "影拓丰碑暴君武装满级镀层攻略：聂菲斯 (Bilibili, 让你爱上学习, 2026-12-09)"
     url: https://www.bilibili.com/video/BV1RiCqzsEZd/
-  - title: "【轻松轮椅】全网最好抄的三位一体难度8教程，还有朋友打不过直接把视频转给他 (Bilibili, Throne_ICE, 2026-12-05)"
+  - title: "三位一体难度8教程 (Bilibili, Throne_ICE, 2026-12-05)"
     url: https://www.bilibili.com/video/BV1m9kYzYEzq/
   - title: "【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略 (Bilibili, 萧然Q, 2026-12-04)"
     url: https://www.bilibili.com/video/BV1Q3kWz3EGe/
@@ -169,7 +169,6 @@ sources:
 | Tip | To finish, charge everyone's ultimate first, then bring it down with Typhoeus's usual 12-arrow burst. |
 | Tip | Despite mistakes the creator cleared with about a minute left and all four operators at nearly full HP; if your damage falls short, swap some of Liino's healing gear for charge and use more ultimates. |
 | Tip | Asked who could replace Arcane, the creator suggests trying Purrchena. |
-| Tip | Asked about replacing Typhoeus and the Will-form Arcane with Arcane in the Intellect form plus a Defender, the creator says that works, and stresses that this is a way of playing, not a fixed team. |
 
 | Operator | Weapon (Throne_ICE) | Gear set | Note |
 | --- | --- | --- | --- |

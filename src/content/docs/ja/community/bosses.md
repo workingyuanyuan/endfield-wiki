@@ -21,7 +21,7 @@ sources:
     url: https://www.bilibili.com/video/BV1eQCezmE4r/
   - title: "影拓丰碑暴君武装满级镀层攻略：聂菲斯（Bilibili、让你爱上学习、2026-12-09）"
     url: https://www.bilibili.com/video/BV1RiCqzsEZd/
-  - title: "【轻松轮椅】全网最好抄的三位一体难度8教程，还有朋友打不过直接把视频转给他（Bilibili、Throne_ICE、2026-12-05）"
+  - title: "三位一体难度8教程（Bilibili、Throne_ICE、2026-12-05）"
     url: https://www.bilibili.com/video/BV1m9kYzYEzq/
   - title: "【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略（Bilibili、萧然Q、2026-12-04）"
     url: https://www.bilibili.com/video/BV1Q3kWz3EGe/
@@ -169,7 +169,6 @@ sources:
 | コツ | 締めは、まず全員の必殺チャージを満タンにし、ティフォロスのいつもの12矢バーストで倒しきる。 |
 | コツ | 投稿者は途中でミスをしながらも、約1分を残し、4人ともほぼHP満タンでクリアした。火力が足りなければ、リーノの回復装備の一部をチャージに替え、必殺技の回数を増やす。 |
 | コツ | オクギの代わりを尋ねられ、投稿者はプチエナを試すよう勧めている。 |
-| コツ | ティフォロスと意志形態のオクギを、知性形態のオクギと重装1人に替えてもよいかという質問に、投稿者はそれでもよいと答え、これは遊び方の一つであって固定の編成ではないと強調する。 |
 
 | オペレーター | 武器（Throne_ICE） | 装備セット | 注記 |
 | --- | --- | --- | --- |
