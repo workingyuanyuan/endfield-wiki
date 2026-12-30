@@ -317,8 +317,8 @@ async function main() {
 		for (const name of names) {
 			if (!before.has(name)) throw new Error(`${name}: not in TableCfg at ${pinned.slice(0, 7)}`);
 			if (before.get(name) === after.get(name)) continue;
-			// The id carries the new blob, so that a held line is reported again when the table changes once more.
-			const id = TEXT_TABLE.test(name) ? name : `${name}@${after.get(name)?.slice(0, 7)}`;
+			// The id carries both blobs, so that a held line is reported again when either side of the comparison changes.
+			const id = TEXT_TABLE.test(name) ? name : `${name}@${before.get(name).slice(0, 7)}..${after.get(name)?.slice(0, 7)}`;
 			const line = after.has(name)
 				? `${id}: ${pinned.slice(0, 7)}..${head.slice(0, 7)} https://github.com/${REPO}/compare/${pinned.slice(0, 7)}...${head.slice(0, 7)}`
 				: `${name}: gone at ${head.slice(0, 7)} (pages cite ${pinned.slice(0, 7)})`;
