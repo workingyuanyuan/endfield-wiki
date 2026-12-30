@@ -7,14 +7,16 @@ aliases:
   - "集成工业攻略"
   - "基建攻略"
   - "基建"
-appliesTo: "Version 1.7, CN server; 2 guides by MR流星飞, SSnighter, 金乌___ (Bilibili, published 2026-11-28 to 2026-12-02; read 2026-12-25, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.7, CN server; 3 guides by MR流星飞, SSnighter, 金乌___, 萧然Q (Bilibili, published 2026-11-28 to 2026-12-02; read 2026-12-25, 2026-12-27, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【终末地】武陵毕业基建优化版本！好抄省心到最后！ (Bilibili, MR流星飞, SSnighter, 2026-12-02)"
     url: https://www.bilibili.com/video/BV1TX1BznEP2/
   - title: "【快人一步】1.7全网最强新人入坑基建！三步轻松毕业，入坑回坑最佳时机！ (Bilibili, 金乌___, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1xV1KzoEb6/
+  - title: "【终末地】武陵最终毕业基建 摆完挂机 简单好抄 高容武陵电池/灼铜零件/灼铜装备原件/重息壤/辉铜能量块 (Bilibili, 萧然Q, 2026-11-28)"
+    url: https://www.bilibili.com/video/BV1B11AzMEef/
 ---
 
 ## Production, power and trade
@@ -61,6 +63,26 @@ sources:
 | Tip | The stage 2 blueprints span Wuling City, Jingyu Valley and Yinglung Pass and supply one another, so place them all; copying only the Wuling City part ends in a blackout. |
 | Tip | Sell low-tier goods to the Sky King Flats Construction Site first. At low levels it takes only those, and until level 3 the outpost's reserve of bills keeps growing, which is normal; do not change the lines to sell more. |
 
+|  | [萧然Q](https://www.bilibili.com/video/BV1B11AzMEef/) |
+| --- | --- |
+| Tip | This finished Wuling base makes every item that trades for Stock Bills and all the goods that Exclusion Zone Rebuilding needs for Routine Maintenance; once placed, it runs unattended. |
+| Tip | Before placing anything: reach phase 3 of Exclusion Zone Rebuilding, unlock every Wuling AIC plan (including the fourth Forge expansion from the Test Area quest, for 16 Forges of the Sky in all), and expand every Wuling base to the maximum. |
+| Tip | Before starting, have more than 1,000 each of Cuprium Parts, Xiranite, Yazhen, Jincao and SC Wuling Batteries. |
+| Tip | Delete the lines of every Wuling base first, or you will hit the limit on Forges of the Sky; but keep the Conduits that carry Xiragen, which are used again later. |
+| Tip | Wuling City: turn the view so the pumps are on the left, put the PAC in the top right corner and place the five blueprints in number order. Connect 15 Fluid Pumps on the left, one per inlet, and the Inergen from three Gas Extractors at the lower right. |
+| Tip | Power generation reads high right after the start, then settles at about 13,000. |
+| Tip | Jingyu Valley: pumps on the left, Sub-PAC in the bottom left corner. Place the Yuanyuan Manor blueprint first, then the overflow blueprint in the top left, and connect four Fluid Pumps on the left. |
+| Tip | Marker Stone: pumps on the left, Sub-PAC in the bottom right corner, the upper blueprint first and then the lower one; connect seven Fluid Pumps of water and one line of Precipitation Acid on the left. The top left pump is awkward: keep rotating the view and nudging it, or walk over and place it on foot. |
+| Tip | Yinglung Pass: turn the view so the Conduits are on the left, Sub-PAC in the top right corner, the upper blueprint first and then the lower. The left side takes all the Xiragen of the North Wuling Exclusion Zone and the Snowy Forest, plus one pump of Precipitation Acid and one of water, both brought by Conduit from the right side of the map. |
+| Tip | Old Dam: pumps on the left. Move the Sub-PAC aside and place the top left blueprint, then set the Sub-PAC at the middle of the left side and place the other three. Connect three Fluid Pumps at the lower left and, at the upper left, both Xiragen sources of the Old Dam: one at the abandoned shed, one beside the base. |
+| Tip | Output per minute once everything is placed: 510 Xiranite, 60 Heavy Xiranite, 6 each of SC and HC Wuling Batteries, and around 16 Pyrrolite Parts. Check your own base against these. |
+| Tip | For Stock Bills, trade Heavy Xiranite at Sky King Flats and Pyrrolite Parts at the other two outposts, and top up with other goods if that is not enough. |
+| Tip | If your output does not match the video, the Xiragen, a pump or a water pipe is most likely connected wrongly: see whether the Forges of Luminance are working; an exclamation mark over a machine always means the Xiragen. |
+| Tip | If the Old Dam lacks Protocol Capacity, use the creator's optimized blueprints: the layout is the same, but delete about 10,000 Cuprium and Xiranite from the Depot before starting so that nothing jams, and delete them again after fixing any wrongly connected Xiragen. |
+| Reason | Dense Originium Powder is consumed faster than it is made on purpose: the extra goes into LC Wuling Batteries and affects neither the base nor its power, so leave it alone. |
+| Reason | If the base blacks out after a while, the creator blames wrongly connected Xiragen: without enough Equiranite the HC Wuling Batteries stop, and they are what generates the power. |
+| Tip | To a viewer whose Cuprium ran down faster than it was made, the creator replied that one Fluid Pump was missing. |
+
 ## Ziplines and mining routes
 
 |  | [MR流星飞, SSnighter](https://www.bilibili.com/video/BV1TX1BznEP2/) |
@@ -79,3 +101,9 @@ sources:
 | Tip | The Yinglung Pass line uses only 150 Xiragen per minute, exactly what the North Wuling Exclusion Zone and the Snowy Forest supply; connecting more does not raise output. |
 | Tip | The Old Dam has only two Xiragen sources, and both must be piped to a spot beside the Sub-PAC. |
 | Tip | Where you can, mine with water carried by Conduits rather than power lines (the creator's chart still powers some nodes by wire): pumps by the base send water to the ore, and one Pipe Splitter there runs several Hydro Mining Rigs. If a Conduit is too short, join an outlet to a new inlet to reset the length limit. |
+
+|  | [萧然Q](https://www.bilibili.com/video/BV1B11AzMEef/) |
+| --- | --- |
+| Tip | Ore target per minute: 600 Originium Ore, 600 Cuprium Ore and 120 Ferrium Ore. With less, the lines simply lower their output. |
+| Tip | If a Conduit is too far to connect, teleport to a nearer waypoint, place a Conduit Outlet there and connect it, then pipe from it into a new Conduit Inlet and carry on, relay by relay, back to the base. |
+| Tip | The black arrow on a pipe converger marks its outlet, so check the direction before placing it; keep it some distance from the Gas Extractors, or the pipes tend to clog or miss a connection. When relaying, also leave space between a Conduit Outlet and the next Conduit Inlet. |

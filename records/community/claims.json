@@ -45561,7 +45561,7 @@
    "key": "提弗洛斯自然队（无诀）",
    "label": {
     "zh-tw": "{op:提弗洛斯}自然隊（無{op:诀}）",
-    "en": "{op:提弗洛斯} Nature team (without {op:诀})",
+    "en": "{op:提弗洛斯} Nature team (no {op:诀})",
     "ja": "{op:提弗洛斯}自然チーム（{op:诀}なし）",
     "ko": "{op:提弗洛斯} 자연 파티({op:诀} 없음)"
    },
@@ -47328,7 +47328,7 @@
    "key": "提诀双C队",
    "label": {
     "zh-tw": "{op:提弗洛斯}{op:诀}雙C隊",
-    "en": "{op:提弗洛斯} and {op:诀} double DPS team",
+    "en": "{op:提弗洛斯}–{op:诀} double DPS team",
     "ja": "{op:提弗洛斯}・{op:诀}ダブルアタッカーチーム",
     "ko": "{op:提弗洛斯}·{op:诀} 더블 딜러 파티"
    },
@@ -52061,7 +52061,7 @@
    "key": "伊冯队（无诀）",
    "label": {
     "zh-tw": "{op:伊冯}隊（無{op:诀}）",
-    "en": "{op:伊冯} team (without {op:诀})",
+    "en": "{op:伊冯} team (no {op:诀})",
     "ja": "{op:伊冯}チーム（{op:诀}なし）",
     "ko": "{op:伊冯} 파티({op:诀} 없음)"
    },
@@ -57902,7 +57902,7 @@
    "key": "无诀提弗洛斯队",
    "label": {
     "zh-tw": "{op:提弗洛斯}隊（無{op:诀}）",
-    "en": "{op:提弗洛斯} team (without {op:诀})",
+    "en": "{op:提弗洛斯} team (no {op:诀})",
     "ja": "{op:提弗洛斯}チーム（{op:诀}なし）",
     "ko": "{op:提弗洛斯} 파티({op:诀} 없음)"
    },
@@ -59528,7 +59528,7 @@
    "key": "其他法术队",
    "label": {
     "zh-tw": "其他法術隊（例：{op:伊冯}自然／寒冷隊）",
-    "en": "Other Arts teams (e.g. {op:伊冯} Nature/Cryo team)",
+    "en": "Other Arts teams (e.g. {op:伊冯})",
     "ja": "その他のアーツチーム（例：{op:伊冯}の自然／寒冷チーム）",
     "ko": "기타 아츠 파티(예: {op:伊冯} 자연/냉기 파티)"
    },
@@ -76014,6 +76014,1113 @@
     "en": "without {op:诀}, {op:提弗洛斯} used to be quite awkward to play; now she and {op:小刻} keep the loop going by themselves; {op:萤石} and {op:噗切娜} are lesser substitutes for the infliction slot",
     "ja": "以前は{op:诀}がいないと{op:提弗洛斯}はかなり扱いづらかったが、今は{op:提弗洛斯}と{op:小刻}の2人だけで回る。{op:萤石}と{op:噗切娜}は付着枠の下位代替",
     "ko": "예전에는 {op:诀}이 없으면 {op:提弗洛斯}를 다루기 꽤 힘들었지만, 이제는 {op:提弗洛斯}와 {op:小刻} 둘만으로 순환된다. {op:萤石}와 {op:噗切娜}는 부착 자리의 하위 대체"
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "team",
+   "at": 2,
+   "key": "白送战队",
+   "label": {
+    "zh-tw": "全員免費物理隊",
+    "en": "All-free physical team",
+    "ja": "全員無料の物理チーム",
+    "ko": "전원 무료 물리 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "米米诺"
+    ],
+    [
+     "噗切娜",
+     "骏卫",
+     "梨诺",
+     "余烬",
+     "昼雪"
+    ]
+   ],
+   "note": {
+    "zh-tw": "最後一位可以彈性替換：{op:骏卫}、{op:梨诺}、{op:余烬}、{op:昼雪}都是{op:噗切娜}的上位替代",
+    "en": "the last slot is flexible: {op:骏卫}, {op:梨诺}, {op:余烬} and {op:昼雪} are all stronger replacements for {op:噗切娜}",
+    "ja": "最後の1枠は入れ替えがきく。{op:骏卫}・{op:梨诺}・{op:余烬}・{op:昼雪}はいずれも{op:噗切娜}の上位互換",
+    "ko": "마지막 자리는 바꿀 수 있다. {op:骏卫}, {op:梨诺}, {op:余烬}, {op:昼雪} 모두 {op:噗切娜}의 상위 대체다"
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "tip",
+   "at": 251,
+   "topic": "team:白送战队",
+   "text": {
+    "zh-tw": "{op:噗切娜}的連攜技有時會打出傷害，打亂{op:管理员}的連攜技；不想多費心思的話可以換成{op:昼雪}，生存能力也很強。",
+    "en": "{op:噗切娜}'s combo skill sometimes rolls damage and upsets {op:管理员}'s combo skill; if you would rather not think about it, swap in {op:昼雪}, who is also a strong survival pick.",
+    "ja": "{op:噗切娜}の連携技はときどきダメージが出て、{op:管理员}の連携技を乱す。考えたくなければ{op:昼雪}に替えるとよく、生存役としても強い。",
+    "ko": "{op:噗切娜}의 연계 스킬은 가끔 피해가 나와 {op:管理员}의 연계 스킬을 흐트러뜨린다. 신경 쓰기 싫다면 {op:昼雪}로 바꿔도 되며, 생존 담당으로도 강하다."
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "reason",
+   "at": 5,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者認為{op:米米诺}大幅加強了以{op:管理员}為核心的開荒隊：回技力、庇護、脆弱與治療都有了。",
+    "en": "In the creator's view {op:米米诺} greatly strengthens the early-game team built on {op:管理员}: it now has SP recovery, Protection, Susceptibility and healing.",
+    "ja": "投稿者は、{op:米米诺}の加入で{op:管理员}を軸とする序盤チームが大きく強化されたと見る。SP回復・加護・脆弱・治療がそろった。",
+    "ko": "제작자는 {op:米米诺}가 {op:管理员} 중심의 초반 파티를 크게 강화했다고 본다. 스킬 게이지 회복, 비호, 취약, 치유가 모두 갖춰졌다."
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "build",
+   "at": 20,
+   "team": "白送战队",
+   "operator": "管理员",
+   "gear": [
+    "旧锋"
+   ],
+   "note": {
+    "zh-tw": "第四件用{piece:轻超域稳定盘}；主要打猛擊傷害",
+    "en": "{piece:轻超域稳定盘} as the fourth piece; Crush is the main damage",
+    "ja": "4部位目は{piece:轻超域稳定盘}。主なダメージは猛撃",
+    "ko": "네 번째 부위는 {piece:轻超域稳定盘}. 주된 피해는 강타"
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "build",
+   "at": 27,
+   "team": "白送战队",
+   "operator": "陈千语",
+   "gear": [
+    "50式应龙",
+    "点剑"
+   ],
+   "note": {
+    "zh-tw": "兩套都是一件帶終結技充能的護甲，其餘三件全選終結技傷害加成；{gear:点剑}套的配件用{piece:点剑短刃}",
+    "en": "either set takes one armor with ultimate charge and three pieces with Ultimate DMG; the {gear:点剑} version uses {piece:点剑短刃} for its kits",
+    "ja": "どちらのセットも、胴1つに必殺チャージ、残り3部位はすべて必殺技ダメージUPにする。{gear:点剑}のアクセサリーは{piece:点剑短刃}",
+    "ko": "두 세트 모두 방어구 하나만 궁극기 충전, 나머지 세 부위는 전부 궁극기 피해 증가로 맞춘다. {gear:点剑} 세트의 부품은 {piece:点剑短刃}"
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "build",
+   "at": 66,
+   "team": "白送战队",
+   "operator": "米米诺",
+   "weapons": [
+    "明日之星"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "四件都用{gear:长息}；武器的第二詞條是充能",
+    "en": "all four pieces are {gear:长息}; the weapon's second stat gives charge",
+    "ja": "4部位すべて{gear:长息}。武器の2つ目の効果がチャージ",
+    "ko": "네 부위 모두 {gear:长息}. 무기의 두 번째 옵션이 충전"
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "build",
+   "at": 94,
+   "team": "白送战队",
+   "operator": "噗切娜",
+   "gear": [
+    "生物辅助"
+   ],
+   "note": {
+    "zh-tw": "{gear:长息}已經給了{op:米米诺}，所以改穿治療套，當成小{op:余烬}用：不靠終結技也不靠防禦，只放連攜技",
+    "en": "{op:米米诺} already wears {gear:长息}, hence this healing set; played as a small {op:余烬}: relies on neither her ultimate nor DEF, only on the combo skill",
+    "ja": "{gear:长息}は{op:米米诺}が使うので治療用のこのセットにし、小さな{op:余烬}として使う。必殺技にも防御力にも頼らず、連携技だけを撃つ",
+    "ko": "{gear:长息}는 {op:米米诺}가 쓰므로 치유용인 이 세트를 입혀 작은 {op:余烬}처럼 쓴다. 궁극기에도 방어력에도 기대지 않고 연계 스킬만 쓴다"
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "reason",
+   "at": 37,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:陈千语}穿{gear:50式应龙}圖的是 15% 攻擊力，這隊沒有別的攻擊力增益，所以特別有用；套裝的其餘效果對她幾乎等於沒有。",
+    "en": "{op:陈千语} wears {gear:50式应龙} for its 15% ATK, which matters because nobody else in this team raises ATK; the rest of the set effect does next to nothing for her.",
+    "ja": "{op:陈千语}に{gear:50式应龙}を着せる狙いは攻撃力15%である。このチームにはほかに攻撃力バフがないので特に効く。セット効果の残りは彼女にはほぼ無意味である。",
+    "ko": "{op:陈千语}에게 {gear:50式应龙}를 입히는 이유는 공격력 15%다. 이 파티에는 다른 공격력 버프가 없어 특히 유용하다. 세트 효과의 나머지는 그녀에게 거의 없는 것이나 같다."
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "reason",
+   "at": 56,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:陈千语}穿{gear:点剑}更適合需要對齊失衡或清雜兵的場合，但失衡期間的極限輸出比{gear:50式应龙}低約 10%，可依喜好選。",
+    "en": "On {op:陈千语}, {gear:点剑} is better when you need to line up the Stagger or clear small enemies, but her peak damage during Stagger is about 10% lower than with {gear:50式应龙}; choose by taste.",
+    "ja": "{op:陈千语}の{gear:点剑}は、ブレイクに合わせたいときや雑魚を片付けるときに向くが、ブレイク中の最大火力は{gear:50式应龙}より約10%低い。好みで選べばよい。",
+    "ko": "{op:陈千语}의 {gear:点剑}는 불균형 타이밍을 맞추거나 잡몹을 정리할 때 더 좋지만, 불균형 중 최대 딜은 {gear:50式应龙}보다 약 10% 낮다. 취향대로 고르면 된다."
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "reason",
+   "at": 77,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "作者給{op:米米诺}的配件選副能力而不選充能：終結技的物理脆弱吃意志，600 點吃滿；充能只是為了跟上{op:陈千语}的終結技，這樣已經夠用。",
+    "en": "The creator picks secondary-attribute kits over charge for {op:米米诺}: her ultimate's Physical Susceptibility scales with Will and caps at 600, and charge only has to keep pace with {op:陈千语}'s ultimate, which this loadout already does.",
+    "ja": "投稿者は{op:米米诺}のアクセサリーにチャージではなくサブ能力を選ぶ。必殺技の物理脆弱は意志で伸びて600で上限になり、チャージは{op:陈千语}の必殺技に合わせられれば足りるからで、この構成で十分である。",
+    "ko": "제작자는 {op:米米诺}의 부품으로 충전 대신 보조 능력치를 고른다. 궁극기의 물리 취약은 의지에 따라 올라 600에서 최대가 되고, 충전은 {op:陈千语}의 궁극기에 맞추기만 하면 되는데 이 세팅으로 충분하기 때문이다."
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "tip",
+   "reply": 323368676177,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "有觀眾問要不要留著多的{weapon:明日之星}，作者回覆直接升滿，換人時輪流用就好：它的增益不能疊加，一隊不太可能帶兩把。",
+    "en": "Asked whether to save spare copies of {weapon:明日之星}, the creator says to max one out and pass it between operators: its buff does not stack, so a team is unlikely to carry two.",
+    "ja": "余った{weapon:明日之星}を取っておくべきかという質問に、投稿者は最大まで上げて使い回せばよいと答えている。バフは重複しないので、1チームに2丁持たせることはまずない。",
+    "ko": "남는 {weapon:明日之星}를 아껴 둘지 묻는 질문에 제작자는 최대로 올려 돌려 쓰면 된다고 답한다. 버프가 중첩되지 않아 한 파티에 두 자루를 들 일은 거의 없다."
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "tip",
+   "at": 115,
+   "topic": "team:白送战队",
+   "text": {
+    "zh-tw": "開打前把{op:米米诺}的連攜技優先級調到高於{op:管理员}。",
+    "en": "Before the fight, set {op:米米诺}'s combo skill to a higher priority than {op:管理员}'s.",
+    "ja": "戦闘の前に、{op:米米诺}の連携技の優先度を{op:管理员}より高くしておく。",
+    "ko": "전투 전에 {op:米米诺}의 연계 스킬 우선순위를 {op:管理员}보다 높게 둔다."
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "rotation",
+   "at": 120,
+   "team": "白送战队",
+   "variant": {
+    "zh-tw": "基礎猛擊輪（打兩輪）",
+    "en": "basic Crush round (twice)",
+    "ja": "基本の猛撃の回し（2周）",
+    "ko": "기본 강타 순서(두 바퀴)"
+   },
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "半格技力，給目標黏上炸彈",
+      "en": "half a bar of SP; sticks the bomb to the target",
+      "ja": "SP半ゲージで、敵に爆弾を付ける",
+      "ko": "스킬 게이지 반 칸으로 적에게 폭탄을 붙인다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "造成擊飛與 2 層破防，觸發{op:米米诺}和{op:管理员}的連攜技",
+      "en": "Lift and two Vulnerability stacks, which trigger the combo skills of {op:米米诺} and {op:管理员}",
+      "ja": "浮遊とクラッシュ2段階を与え、{op:米米诺}と{op:管理员}の連携技を発動させる",
+      "ko": "띄우기와 방어 불능 2스택으로 {op:米米诺}와 {op:管理员}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "等炸彈引爆、場域展開，破防到第 3 層",
+      "en": "wait for the bomb to go off and the field to open: Vulnerability reaches three stacks",
+      "ja": "爆弾が爆発してフィールドが広がるのを待つ。クラッシュは3段階になる",
+      "ko": "폭탄이 터지고 필드가 펼쳐지길 기다린다. 방어 불능이 3스택이 된다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "炸彈引爆之後才放，上源石結晶",
+      "en": "only after the bomb has gone off; adds Originium Crystals",
+      "ja": "爆弾の爆発後に撃ち、源石結晶を付ける",
+      "ko": "폭탄이 터진 뒤에 써서 오리지늄 결정을 붙인다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "3 層猛擊收尾",
+      "en": "finishes with a three-stack Crush",
+      "ja": "3段階の猛撃で締める",
+      "ko": "3스택 강타로 마무리한다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "rotation",
+   "at": 191,
+   "team": "白送战队",
+   "variant": {
+    "zh-tw": "終結技爆發輪（第三輪）",
+    "en": "ultimate burst round (the third)",
+    "ja": "必殺技バーストの回し（3周目）",
+    "ko": "궁극기 폭딜 순서(세 번째 바퀴)"
+   },
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "半格技力，給目標黏上炸彈",
+      "en": "half a bar of SP; sticks the bomb to the target",
+      "ja": "SP半ゲージで、敵に爆弾を付ける",
+      "ko": "스킬 게이지 반 칸으로 적에게 폭탄을 붙인다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "造成擊飛與 2 層破防，觸發{op:米米诺}和{op:管理员}的連攜技",
+      "en": "Lift and two Vulnerability stacks, which trigger the combo skills of {op:米米诺} and {op:管理员}",
+      "ja": "浮遊とクラッシュ2段階を与え、{op:米米诺}と{op:管理员}の連携技を発動させる",
+      "ko": "띄우기와 방어 불능 2스택으로 {op:米米诺}와 {op:管理员}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "等炸彈引爆、場域展開，破防到第 3 層",
+      "en": "wait for the bomb to go off and the field to open: Vulnerability reaches three stacks",
+      "ja": "爆弾が爆発してフィールドが広がるのを待つ。クラッシュは3段階になる",
+      "ko": "폭탄이 터지고 필드가 펼쳐지길 기다린다. 방어 불능이 3스택이 된다"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "上物理脆弱，並附帶一次擊飛，破防到第 4 層",
+      "en": "Physical Susceptibility plus a Lift, which brings Vulnerability to four stacks",
+      "ja": "物理脆弱に加えて浮遊も起こし、クラッシュは4段階になる",
+      "ko": "물리 취약과 함께 띄우기도 일으켜 방어 불능이 4스택이 된다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "先擱著，等{op:米米诺}的終結技放完再放",
+      "en": "held back until {op:米米诺}'s ultimate is done",
+      "ja": "{op:米米诺}の必殺技が終わるまで取っておく",
+      "ko": "{op:米米诺}의 궁극기가 끝날 때까지 아껴 둔다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "吃到場域增幅、脆弱與結晶增傷",
+      "en": "gets the field's Amp, the Susceptibility and the crystals' bonus",
+      "ja": "フィールドの増幅・脆弱・結晶の与ダメージアップがすべて乗る",
+      "ko": "필드의 증폭, 취약, 결정의 피해 증가를 모두 받는다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "4 層猛擊收尾",
+      "en": "finishes with a four-stack Crush",
+      "ja": "4段階の猛撃で締める",
+      "ko": "4스택 강타로 마무리한다"
+     }
+    }
+   ],
+   "note": {
+    "zh-tw": "打完回到兩輪基礎猛擊輪；{op:管理员}和最後一位的終結技不參與循環，隨時可放",
+    "en": "then back to two basic Crush rounds; the ultimates of {op:管理员} and the fourth member are not part of the loop, so use them whenever ready",
+    "ja": "終わったら基本の猛撃の回し2周に戻る。{op:管理员}と4人目の必殺技はループに含まれず、いつ撃ってもよい",
+    "ko": "끝나면 기본 강타 순서 두 바퀴로 돌아간다. {op:管理员}와 네 번째 멤버의 궁극기는 순환에 들지 않으니 아무 때나 쓴다"
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "reason",
+   "at": 162,
+   "topic": "team:白送战队",
+   "text": {
+    "zh-tw": "{op:管理员}的連攜技不能搶先放：作者的理由是源石結晶會被{op:米米诺}的炸彈提前炸掉，少一段增傷；爆發輪裡{op:米米诺}終結技的擊飛也會引爆結晶，所以要先放終結技。",
+    "en": "Never rush {op:管理员}'s combo skill: the creator's reason is that {op:米米诺}'s bomb would shatter the Originium Crystals early and waste their damage bonus; in the burst round the Lift of {op:米米诺}'s ultimate does the same, so her ultimate goes first.",
+    "ja": "{op:管理员}の連携技を急いで撃ってはいけない。投稿者の理由は、{op:米米诺}の爆弾が源石結晶を先に砕き、与ダメージアップを1回分失うこと。バーストの回しでは{op:米米诺}の必殺技の浮遊でも結晶が砕けるので、必殺技を先に撃つ。",
+    "ko": "{op:管理员}의 연계 스킬을 서둘러 쓰면 안 된다. 제작자의 이유는 {op:米米诺}의 폭탄이 오리지늄 결정을 먼저 깨뜨려 피해 증가를 한 번 잃는다는 것이다. 폭딜 순서에서는 {op:米米诺} 궁극기의 띄우기도 결정을 깨뜨리므로 궁극기를 먼저 쓴다."
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "reason",
+   "at": 148,
+   "topic": "team:白送战队",
+   "text": {
+    "zh-tw": "基礎猛擊輪看似要三個戰技的技力，實際只花 200 點：{op:米米诺}和{op:管理员}的戰技各返還 50 點（作者在簡介更正了影片中的 220 點）。技力很充裕，限制節奏的是{op:米米诺}連攜技的冷卻。",
+    "en": "The basic Crush round looks like three battle skills but costs only 200 SP, since those of {op:米米诺} and {op:管理员} each return 50 (the description corrects the 220 said in the video). SP is plentiful; what sets the pace is {op:米米诺}'s combo skill cooldown.",
+    "ja": "基本の猛撃の回しは戦技3回分に見えて、実際のSP消費は200である。{op:米米诺}と{op:管理员}の戦技がそれぞれ50返すため（動画内の220は概要欄で訂正されている）。SPは余裕があり、周期を決めるのは{op:米米诺}の連携技のクールタイムである。",
+    "ko": "기본 강타 순서는 배틀 스킬 세 번처럼 보이지만 실제로는 스킬 게이지 200만 든다. {op:米米诺}와 {op:管理员}의 배틀 스킬이 각각 50을 돌려주기 때문이다(영상 속 220은 설명란에서 정정했다). 스킬 게이지는 넉넉하고, 속도를 정하는 것은 {op:米米诺}의 연계 스킬 쿨타임이다."
+   }
+  },
+  {
+   "source": "yishushu-mimino",
+   "kind": "tip",
+   "at": 186,
+   "topic": "team:白送战队",
+   "text": {
+    "zh-tw": "等冷卻時多打重擊，爭取提前把 boss 打進失衡，爆發輪就能多打一些傷害。",
+    "en": "While waiting for cooldowns, lean on Final Strikes to Stagger the boss early, so that the burst round deals more.",
+    "ja": "クールタイムを待つ間は重攻撃を多めに入れ、ボスを早めにブレイクさせると、バーストの回しのダメージが伸びる。",
+    "ko": "쿨타임을 기다리는 동안 강력한 일격을 많이 넣어 보스를 일찍 불균형에 빠뜨리면 폭딜 순서의 피해가 늘어난다."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "pull",
+   "at": 1411,
+   "text": {
+    "zh-tw": "作者的建議是只抽本體，或者直接抽滿潛能：潛能 1 和 3 有提升但不大，性價比不高，潛能 5 提升最大。作者自己是 0 潛能加專武{weapon:狼之绯}。",
+    "en": "The creator advises pulling either just {op:洛茜} herself or all the way to max potential: potentials 1 and 3 help only a little for their price, and potential 5 helps most. The creator plays her at potential 0 with the signature {weapon:狼之绯}.",
+    "ja": "投稿者の勧めは、本体だけ引くか潜在最大まで引くかのどちらか。潜在1と3の伸びは小さくて割高であり、潜在5が最も大きい。投稿者自身は潜在0に専用武器{weapon:狼之绯}を合わせている。",
+    "ko": "제작자는 본체만 뽑거나 아예 최대 잠재까지 뽑으라고 권한다. 잠재 1과 3은 향상이 작아 가성비가 낮고, 잠재 5가 가장 크다. 제작자 자신은 잠재 0에 전용 무기 {weapon:狼之绯}를 쓴다."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "tip",
+   "at": 1036,
+   "topic": "build",
+   "text": {
+    "zh-tw": "作者建議先把終結技升到專精 3；連攜技和戰技資源夠就升滿，不夠就先升到 9 級；普攻可點可不點，資源多也可以直接升滿。",
+    "en": "Take the ultimate to Mastery 3 first; max the combo and battle skills if you can afford it, otherwise stop at level 9; the basic attack is optional, or max it too if resources are plentiful.",
+    "ja": "まず必殺技を特化3にする。連携技と戦技は素材があれば最大まで、なければレベル9まで。通常攻撃は上げても上げなくてもよく、素材が豊富なら最大にしてよい。",
+    "ko": "궁극기를 먼저 마스터리 3까지 올린다. 연계 스킬과 배틀 스킬은 재화가 넉넉하면 최대로, 아니면 9레벨까지 올린다. 일반 공격은 올려도 그만 안 올려도 그만이며, 재화가 많으면 최대로 올려도 된다."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "reason",
+   "at": 1054,
+   "topic": "build",
+   "text": {
+    "zh-tw": "作者不太主控{op:洛茜}，所以不急著升普攻：普攻的位移太長，有時會造成失誤。",
+    "en": "The creator rarely controls {op:洛茜} directly and so does not rush her basic attack: it moves her so far that it sometimes causes mistakes.",
+    "ja": "投稿者は{op:洛茜}をあまり操作キャラにしないので、通常攻撃を急いで上げない。移動距離が長すぎて、ミスにつながることがあるからである。",
+    "ko": "제작자는 {op:洛茜}를 메인 컨트롤로 잘 쓰지 않아 일반 공격을 서둘러 올리지 않는다. 이동 거리가 너무 길어 실수로 이어질 때가 있기 때문이다."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "tip",
+   "at": 1222,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "武器優先順序：專武{weapon:狼之绯}，其次{weapon:光荣记忆}和{weapon:扶摇}，都沒有就用{weapon:钢铁余音}。",
+    "en": "Weapon order: the signature {weapon:狼之绯}, then {weapon:光荣记忆} and {weapon:扶摇}, and {weapon:钢铁余音} if you have none of them.",
+    "ja": "武器の優先順位：専用武器の{weapon:狼之绯}、次に{weapon:光荣记忆}と{weapon:扶摇}、どれもなければ{weapon:钢铁余音}。",
+    "ko": "무기 우선순위: 전용 무기 {weapon:狼之绯}, 그다음 {weapon:光荣记忆}와 {weapon:扶摇}, 모두 없으면 {weapon:钢铁余音}."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "tip",
+   "at": 1257,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "泛用配裝：{piece:M.I.警用护甲·壹型}、兩個{piece:M.I.警用瞄具·壹型}，加散件{piece:纾难护手}（精鍛滿為 58.5% 終結技傷害加成）；特殊隊伍可能要另外調整。",
+    "en": "All-purpose loadout: {piece:M.I.警用护甲·壹型}, two {piece:M.I.警用瞄具·壹型} and the single piece {piece:纾难护手} (58.5% Ultimate DMG when fully artificed); special teams may need something else.",
+    "ja": "汎用の装備：{piece:M.I.警用护甲·壹型}、{piece:M.I.警用瞄具·壹型}2つ、単品の{piece:纾难护手}（加工強化最大で必殺技ダメージ+58.5%）。特殊な編成では替える必要があるかもしれない。",
+    "ko": "범용 장비: {piece:M.I.警用护甲·壹型}, {piece:M.I.警用瞄具·壹型} 두 개, 단품 {piece:纾难护手}(정밀 단조 최대 시 궁극기 피해 58.5%). 특수한 파티에서는 바꿔야 할 수도 있다."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "reason",
+   "at": 1274,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "選{gear:M.I.警用}套的理由是它加暴擊率，而{op:洛茜}的終結技暴擊時收益很高。",
+    "en": "The reason for the {gear:M.I.警用} set is its CRIT Rate: {op:洛茜}'s ultimate gains a lot from crits.",
+    "ja": "{gear:M.I.警用}を選ぶ理由は会心率が上がること。{op:洛茜}の必殺技は会心時の伸びが大きい。",
+    "ko": "{gear:M.I.警用} 세트를 고르는 이유는 치명타 확률이다. {op:洛茜}의 궁극기는 치명타가 터질 때 이득이 크다."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "tip",
+   "at": 927,
+   "topic": "play",
+   "text": {
+    "zh-tw": "終結技一定要在連攜技之後放：第二段連攜給的暴擊率和暴擊傷害，能讓終結技的收益最大。",
+    "en": "Always cast the ultimate after the combo skill: the CRIT Rate and CRIT DMG from the second combo sequence make the most of it.",
+    "ja": "必殺技は必ず連携技の後に撃つ。連携技2段目で得る会心率と会心ダメージが、必殺技の効果を最大にする。",
+    "ko": "궁극기는 반드시 연계 스킬 뒤에 쓴다. 연계 스킬 두 번째 단이 주는 치명타 확률과 치명타 피해가 궁극기의 이득을 최대로 만든다."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "tip",
+   "at": 824,
+   "topic": "play",
+   "text": {
+    "zh-tw": "實戰中不一定要追求第二段連攜的精準銜接：作者的體感是只少一層破防，傷害差不多。",
+    "en": "In real fights there is no need to insist on the precise follow-up of the second combo sequence: by the creator's feel it costs only one Vulnerability stack and the damage is about the same.",
+    "ja": "実戦では連携技2段目の精密なつなぎにこだわらなくてよい。投稿者の体感では、クラッシュが1段階減るだけでダメージはほぼ変わらない。",
+    "ko": "실전에서는 연계 스킬 두 번째 단의 정확한 연결을 고집하지 않아도 된다. 제작자의 체감으로는 방어 불능이 1스택 줄 뿐 피해는 비슷하다."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "tip",
+   "at": 726,
+   "topic": "play",
+   "text": {
+    "zh-tw": "第一段連攜會穿過敵人，時機抓得好可以順便躲掉一些技能；第二段不會穿過。",
+    "en": "The first combo sequence passes through the enemy, so with good timing it also dodges some attacks; the second does not pass through.",
+    "ja": "連携技の1段目は敵をすり抜けるので、タイミングが合えば攻撃をかわすのにも使える。2段目はすり抜けない。",
+    "ko": "연계 스킬 첫 번째 단은 적을 통과하므로 타이밍이 맞으면 일부 공격을 피하는 데도 쓸 수 있다. 두 번째 단은 통과하지 않는다."
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "team",
+   "at": 1457,
+   "key": "677懒人队",
+   "label": {
+    "zh-tw": "{op:祀}＋{op:诀}懶人隊",
+    "en": "Easy team with {op:祀} and {op:诀}",
+    "ja": "{op:祀}＋{op:诀}の簡単チーム",
+    "ko": "{op:祀} + {op:诀} 간편 파티"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "祀",
+     "汤汤"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "洁尔佩塔"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:诀}用意志形態；作者認為在 1.7 版可能算頂配。沒有{op:祀}時，作者回覆說可以帶{op:汤汤}",
+    "en": "{op:诀} in the Will form; probably the top lineup of version 1.7 in the creator's view. Without {op:祀}, a reply says {op:汤汤} can fill in",
+    "ja": "{op:诀}は意志形態。投稿者はバージョン1.7ではおそらく最上位の編成と見る。{op:祀}がいなければ{op:汤汤}でもよいと返信している",
+    "ko": "{op:诀}은 의지 형태. 제작자는 1.7 버전에서 아마 최상위 편성일 것으로 본다. {op:祀}가 없으면 {op:汤汤}를 넣어도 된다고 답글에서 말한다"
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "team",
+   "at": 1531,
+   "key": "677汤汤懒人队",
+   "label": {
+    "zh-tw": "{op:汤汤}＋{op:佩丽卡}懶人隊",
+    "en": "Easy team with {op:汤汤} and {op:佩丽卡}",
+    "ja": "{op:汤汤}＋{op:佩丽卡}の簡単チーム",
+    "ko": "{op:汤汤} + {op:佩丽卡} 간편 파티"
+   },
+   "members": [
+    [
+     "洛茜"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "洁尔佩塔"
+    ],
+    [
+     "佩丽卡"
+    ]
+   ],
+   "note": {
+    "zh-tw": "{op:祀}推出之前的懶人隊",
+    "en": "the easy team from before {op:祀} was released",
+    "ja": "{op:祀}が登場する前の簡単チーム",
+    "ko": "{op:祀} 출시 전의 간편 파티"
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "rotation",
+   "at": 1611,
+   "team": "677懒人队",
+   "variant": {
+    "zh-tw": "充能軸（打兩次）",
+    "en": "charge round (twice)",
+    "ja": "チャージの回し（2回）",
+    "ko": "충전 순서(두 번)"
+   },
+   "steps": [
+    {
+     "who": "祀",
+     "do": "战技"
+    },
+    {
+     "who": "诀",
+     "do": "战技",
+     "note": {
+      "zh-tw": "接著觸發四個人的連攜技",
+      "en": "this triggers the combo skills of all four",
+      "ja": "続けて4人全員の連携技が発動する",
+      "ko": "이어서 네 명의 연계 스킬이 발동한다"
+     }
+    },
+    {
+     "who": null,
+     "do": "连携技*4",
+     "note": {
+      "zh-tw": "亮了就直接按",
+      "en": "press as they light up",
+      "ja": "光ったらそのまま押す",
+      "ko": "켜지는 대로 누른다"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "第二段連攜",
+      "en": "the second combo sequence",
+      "ja": "連携技の2段目",
+      "ko": "연계 스킬 두 번째 단"
+     }
+    },
+    {
+     "who": "洛茜",
+     "do": "战技"
+    }
+   ],
+   "note": {
+    "zh-tw": "作者說這套軸是參考別的 UP 主學來的",
+    "en": "the creator says it was learned from another uploader",
+    "ja": "投稿者は、ほかの投稿者を参考にした回しだと述べている",
+    "ko": "제작자는 다른 업로더를 참고해 배운 순서라고 말한다"
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "rotation",
+   "at": 1722,
+   "team": "677懒人队",
+   "variant": {
+    "zh-tw": "爆發軸",
+    "en": "burst round",
+    "ja": "バーストの回し",
+    "ko": "폭딜 순서"
+   },
+   "steps": [
+    {
+     "who": "祀",
+     "do": "终结技"
+    },
+    {
+     "who": "洛茜",
+     "do": "终结技"
+    },
+    {
+     "who": "洁尔佩塔",
+     "do": "终结技"
+    }
+   ],
+   "note": {
+    "zh-tw": "{op:诀}的終結技可放可不放，能多一點增益或多上一層附著，作者習慣四個都放；期間觸發的連攜技亮了就按；放完回到充能軸",
+    "en": "{op:诀}'s ultimate is optional, for a little more buff or one more Arts Infliction stack; the creator usually casts all four. Press any combo skill that lights up on the way, then return to the charge round",
+    "ja": "{op:诀}の必殺技は撃っても撃たなくてもよく、バフを少し足すか付着を1段階増やせる。投稿者は普段4人とも撃つ。途中で発動できる連携技は光ったら押し、終わったらチャージの回しに戻る",
+    "ko": "{op:诀}의 궁극기는 선택이며, 버프를 조금 더하거나 부착을 1스택 더 걸 수 있다. 제작자는 보통 네 명 모두 쓴다. 도중에 켜지는 연계 스킬은 바로 누르고, 끝나면 충전 순서로 돌아간다"
+   }
+  },
+  {
+   "source": "liuqiqi-rossi",
+   "kind": "tip",
+   "at": 1632,
+   "topic": "team:677懒人队",
+   "text": {
+    "zh-tw": "下一輪充能軸要等技力有兩格、四個人的連攜技都冷卻好才開始，冷卻看角色頭像下方的灰色條；空檔打普攻回技力、躲技能。",
+    "en": "Start the next charge round only with two bars of SP and all four combo skills off cooldown, shown by the grey bar under each portrait; in between, basic attack to regain SP and dodge.",
+    "ja": "次のチャージの回しは、SPが2ゲージあり、4人の連携技がすべて戻ってから始める。クールタイムはキャラアイコンの下の灰色のバーで分かる。合間は通常攻撃でSPを回復し、攻撃を避ける。",
+    "ko": "다음 충전 순서는 스킬 게이지가 두 칸이고 네 명의 연계 스킬 쿨타임이 모두 끝난 뒤 시작한다. 쿨타임은 캐릭터 초상화 아래 회색 막대로 확인한다. 그 사이에는 일반 공격으로 스킬 게이지를 회복하고 공격을 피한다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "reason",
+   "reply": 325061886576,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者在留言中總結：在出現需要法術爆發的主 C 之前，{op:小刻}主要是替自然隊補強。",
+    "en": "The creator sums up in a comment: until a main DPS who needs Arts Bursts appears, {op:小刻} mainly shores up Nature teams.",
+    "ja": "投稿者はコメントで、アーツ爆発を必要とするメインアタッカーが出るまで、{op:小刻}は主に自然チームの補強役だとまとめている。",
+    "ko": "제작자는 댓글에서 아츠 폭발이 필요한 메인 딜러가 나오기 전까지 {op:小刻}는 주로 자연 파티를 보강하는 역할이라고 정리한다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "gain",
+   "at": 89,
+   "item": {
+    "potential": 1
+   },
+   "value": {
+    "zh-tw": "全隊增傷最高 21%，持續時間也更長",
+    "en": "team damage bonus of up to 21%, and it lasts longer",
+    "ja": "チーム全体の与ダメージアップが最大21%になり、持続時間も延びる",
+    "ko": "파티 전체 피해 증가가 최대 21%가 되고 지속 시간도 늘어난다"
+   },
+   "cond": {
+    "zh-tw": "熱切天性疊滿 3 層；21% 是自然傷害，其他法術傷害依畫面數值為 10.5%；作者提醒 1 潛後要留意疊層",
+    "en": "at three stacks of Hot Edgy Naives; 21% is for Nature damage, and by the figures on screen other Arts damage gets 10.5%; from potential 1 on, the creator says, watch the stacks",
+    "ja": "熱き天性3段階のとき。21%は自然ダメージの値で、画面の数値ではほかのアーツダメージは10.5%。潜在1からは段階数に気を配るよう投稿者は勧める",
+    "ko": "뜨겁고 날카로운 천성 3스택 기준. 21%는 자연 피해 수치이며, 화면 수치로는 다른 아츠 피해는 10.5%다. 제작자는 잠재 1부터 스택에 신경 쓰라고 한다"
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "tip",
+   "at": 5,
+   "topic": "build",
+   "text": {
+    "zh-tw": "技能優先級：連攜技≈終結技＞戰技＞普攻；連攜技和終結技專精 3，戰技 9 級，不主控她時普攻可以不點。",
+    "en": "Skill priority: combo skill ≈ ultimate > battle skill > basic attack. Combo skill and ultimate to Mastery 3, battle skill to level 9; skip the basic attack unless you control her.",
+    "ja": "スキルの優先度：連携技≒必殺技＞戦技＞通常攻撃。連携技と必殺技は特化3、戦技はレベル9。操作キャラにしないなら通常攻撃は上げなくてよい。",
+    "ko": "스킬 우선순위: 연계 스킬 ≈ 궁극기 > 배틀 스킬 > 일반 공격. 연계 스킬과 궁극기는 마스터리 3, 배틀 스킬은 9레벨. 메인 컨트롤로 쓰지 않으면 일반 공격은 올리지 않아도 된다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "tip",
+   "at": 164,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "有資源就抽專武{weapon:甜美交易}，它比{weapon:突击流星}強；作者在留言中說，沒有專武就直接用{weapon:灯火使命}，差距不大。在輸出型{op:小刻}的玩法開發出來之前，沒有專武就用{weapon:灯火使命}或{weapon:突击流星}，純當充能用；開頭的圖把{weapon:J.E.T.}列為其他下位選擇。只看增益的話，專武對隊伍的提升有限。",
+    "en": "With resources to spare, pull the signature {weapon:甜美交易}, which beats {weapon:突击流星}; a comment by the creator says to use {weapon:灯火使命} without it, as the gap is small. Until a damage build for {op:小刻} is worked out, use {weapon:灯火使命} or {weapon:突击流星} purely for charge; the opening chart lists {weapon:J.E.T.} as another lower choice. Counting only buffs, the signature adds little to the team.",
+    "ja": "余裕があれば専用武器の{weapon:甜美交易}を引く。{weapon:突击流星}より強い。投稿者はコメントで、なければ{weapon:灯火使命}でよく、差は大きくないとしている。火力型の{op:小刻}の使い方が開拓されるまでは、{weapon:灯火使命}か{weapon:突击流星}を純粋にチャージ目的で使う。冒頭の図は{weapon:J.E.T.}をその他の下位候補に挙げている。バフだけを見れば、専用武器によるチームの伸びは限られる。",
+    "ko": "여유가 있으면 전용 무기 {weapon:甜美交易}를 뽑는다. {weapon:突击流星}보다 강하다. 제작자는 댓글에서 없으면 {weapon:灯火使命}를 쓰면 되고 차이가 크지 않다고 한다. 딜러형 {op:小刻} 운용이 개발되기 전까지는 {weapon:灯火使命}이나 {weapon:突击流星}를 순전히 충전용으로 쓴다. 첫머리의 표는 {weapon:J.E.T.}를 그 밖의 하위 선택지로 꼽는다. 버프만 보면 전용 무기가 파티에 주는 향상은 제한적이다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "reason",
+   "at": 143,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "作者的理由：{op:小刻}終結技的充能需求太高，帶{weapon:灯火使命}也很難讓它快速進入循環，專武幾乎常駐的 9.6% 攻擊力與 9.6% 法術傷害反而更有感；{weapon:突击流星}滿潛能也只有 5.6% 全隊法術增益，作者覺得不如和{op:卡缪}共用一把{weapon:灯火使命}。",
+    "en": "The creator's reason: {op:小刻}'s ultimate needs so much charge that even {weapon:灯火使命} can hardly fit it into the loop, so the signature's near-permanent 9.6% ATK and 9.6% Arts DMG are felt more; {weapon:突击流星} gives the team only a 5.6% Arts bonus even at max potential, so the creator would rather share one {weapon:灯火使命} with {op:卡缪}.",
+    "ja": "投稿者の理由：{op:小刻}の必殺技は必要チャージが多すぎ、{weapon:灯火使命}でも早くループに組み込むのは難しい。むしろ専用武器のほぼ常時続く攻撃力9.6%とアーツダメージ9.6%のほうが実感できる。{weapon:突击流星}は潜在最大でもチームのアーツバフが5.6%しかなく、それなら{op:卡缪}と{weapon:灯火使命}を1本共用するほうがよいという。",
+    "ko": "제작자의 이유: {op:小刻}의 궁극기는 충전 요구량이 너무 높아 {weapon:灯火使命}를 들어도 빠르게 순환에 넣기 어렵다. 오히려 거의 상시 유지되는 전용 무기의 공격력 9.6%와 아츠 피해 9.6%가 더 체감된다. {weapon:突击流星}는 최대 잠재라도 파티 아츠 버프가 5.6%뿐이라, 차라리 {op:卡缪}와 {weapon:灯火使命} 하나를 함께 쓰는 편이 낫다고 한다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "tip",
+   "reply": 325179987200,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "專武只能抽一把時，{op:小刻}和{op:洁尔佩塔}該給誰？作者回覆兩把都不是很必要，資源不多可以省下來。",
+    "en": "Asked whether {op:小刻} or {op:洁尔佩塔} should get the only signature weapon you can afford, the creator replies that neither is really necessary: if resources are short, save them.",
+    "ja": "専用武器を1つしか引けないなら{op:小刻}と{op:洁尔佩塔}のどちらかという質問に、投稿者はどちらもそれほど必要ではなく、余裕がなければ節約してよいと答えている。",
+    "ko": "전용 무기를 하나만 뽑을 수 있다면 {op:小刻}와 {op:洁尔佩塔} 중 누구냐는 질문에, 제작자는 둘 다 꼭 필요하지는 않으니 재화가 적으면 아껴도 된다고 답한다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "tip",
+   "at": 6,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "裝備推薦{piece:拓荒增重钢甲}、{piece:拓荒增重手甲}、{piece:拓荒多层钢板}加{piece:纾难印章}；前期的藍裝和紫裝都先用{gear:蚀电屏蔽}。",
+    "en": "Recommended gear: {piece:拓荒增重钢甲}, {piece:拓荒增重手甲} and {piece:拓荒多层钢板} plus {piece:纾难印章}; early on, use {gear:蚀电屏蔽} in both blue and purple quality.",
+    "ja": "おすすめの装備は{piece:拓荒增重钢甲}・{piece:拓荒增重手甲}・{piece:拓荒多层钢板}に{piece:纾难印章}。序盤は青も紫も{gear:蚀电屏蔽}でつなぐ。",
+    "ko": "추천 장비는 {piece:拓荒增重钢甲}, {piece:拓荒增重手甲}, {piece:拓荒多层钢板}에 {piece:纾难印章}. 초반에는 파란색도 보라색도 {gear:蚀电屏蔽}를 쓴다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "tip",
+   "reply": 325566446128,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "第四件也可以不用{piece:纾难印章}：有觀眾提出{piece:涉渊白刃}更好，作者回覆同意，用它就行。",
+    "en": "The fourth piece need not be {piece:纾难印章}: a viewer suggested {piece:涉渊白刃} as the better choice, and the creator agreed that it does the job.",
+    "ja": "4部位目は{piece:纾难印章}でなくてもよい。{piece:涉渊白刃}のほうがよいのではという視聴者に、投稿者は同意し、それで十分だと答えている。",
+    "ko": "네 번째 부위는 {piece:纾难印章}가 아니어도 된다. {piece:涉渊白刃}가 더 낫지 않냐는 시청자에게 제작자는 동의하며 그것이면 된다고 답한다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "reason",
+   "at": 176,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "作者認為{gear:拓荒}最泛用：雖然沒有新的充能配件，但沒有更好的選擇，而且套裝效果的增傷比{op:小刻}天賦給的還多。",
+    "en": "The creator rates {gear:拓荒} the most versatile: it has no new kit with charge, but nothing better exists, and its set effect gives more damage bonus than {op:小刻}'s talent.",
+    "ja": "投稿者は{gear:拓荒}を最も汎用的とする。チャージの付く新しいアクセサリーはないが、これより良い選択肢もなく、セット効果の与ダメージアップは{op:小刻}の素質より大きい。",
+    "ko": "제작자는 {gear:拓荒}를 가장 범용적이라고 본다. 충전이 붙은 새 부품은 없지만 더 나은 선택지도 없고, 세트 효과의 피해 증가가 {op:小刻}의 재능보다 크다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "tip",
+   "at": 114,
+   "topic": "play",
+   "text": {
+    "zh-tw": "最省事的打法：每放三次連攜技把武器丟完，再用戰技一次收回，同時拿到最高的法術增傷並讓敵人燃燒。",
+    "en": "The least effort: throw all three weapons with three combo skills, then recall them at once with the battle skill, which gives the full Arts DMG bonus and Combusts the enemy.",
+    "ja": "最も楽な使い方：連携技3回で武器を投げ切り、戦技でまとめて回収する。最大のアーツ与ダメージアップを得ると同時に、敵を燃焼させられる。",
+    "ko": "가장 편한 방법: 연계 스킬 세 번으로 무기를 다 던진 뒤 배틀 스킬로 한 번에 회수한다. 최대 아츠 피해 증가를 얻으면서 적을 연소시킨다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "team",
+   "at": 5,
+   "key": "靡弦提弗队",
+   "label": {
+    "zh-tw": "{op:提弗洛斯}隊",
+    "en": "{op:提弗洛斯} team",
+    "ja": "{op:提弗洛斯}チーム",
+    "ko": "{op:提弗洛斯} 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "小刻"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "梨诺",
+     "赛希"
+    ]
+   ],
+   "note": {
+    "zh-tw": "核心是{op:提弗洛斯}和{op:小刻}，另外兩位也可從{op:噗切娜}、{op:洁尔佩塔}、{op:佩丽卡}裡選",
+    "en": "{op:提弗洛斯} and {op:小刻} are the core; the other two can also come from {op:噗切娜}, {op:洁尔佩塔} and {op:佩丽卡}",
+    "ja": "軸は{op:提弗洛斯}と{op:小刻}。残り2人は{op:噗切娜}・{op:洁尔佩塔}・{op:佩丽卡}から選んでもよい",
+    "ko": "핵심은 {op:提弗洛斯}와 {op:小刻}. 나머지 둘은 {op:噗切娜}, {op:洁尔佩塔}, {op:佩丽卡} 중에서 골라도 된다"
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "team",
+   "at": 6,
+   "key": "靡弦诀汤队",
+   "label": {
+    "zh-tw": "{op:诀}＋{op:汤汤}隊",
+    "en": "{op:汤汤} team",
+    "ja": "{op:诀}＋{op:汤汤}チーム",
+    "ko": "{op:诀} + {op:汤汤} 파티"
+   },
+   "members": [
+    [
+     "小刻"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "汤汤"
+    ],
+    [
+     "梨诺",
+     "赛希"
+    ]
+   ]
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "reason",
+   "at": 190,
+   "topic": "team:靡弦提弗队",
+   "text": {
+    "zh-tw": "{op:小刻}最大的幫助是讓{op:提弗洛斯}不再那麼依賴{op:诀}的附著；作者的理由是她的連攜技冷卻極短，能頻繁替{op:提弗洛斯}補啟示。",
+    "en": "{op:小刻}'s biggest help is that {op:提弗洛斯} no longer depends so much on {op:诀}'s Nature Infliction; the creator's reason is that her combo skill has a very short cooldown and keeps refilling {op:提弗洛斯}'s Signs.",
+    "ja": "{op:小刻}の最大の貢献は、{op:提弗洛斯}が{op:诀}の付着にそれほど頼らなくて済むようになること。投稿者の理由は、連携技のクールタイムが極めて短く、{op:提弗洛斯}の啓示を頻繁に補えることである。",
+    "ko": "{op:小刻}의 가장 큰 도움은 {op:提弗洛斯}가 {op:诀}의 부착에 덜 의존하게 된다는 점이다. 제작자의 이유는 연계 스킬 쿨타임이 매우 짧아 {op:提弗洛斯}의 계시를 자주 채워 준다는 것이다."
+   }
+  },
+  {
+   "source": "mixian-kay-2",
+   "kind": "reason",
+   "at": 202,
+   "topic": "team:靡弦提弗队",
+   "text": {
+    "zh-tw": "這隊也能打成智識形態的{op:诀}與{op:提弗洛斯}雙主 C：過去缺技力和附著，真空期長，{op:小刻}現在補上了這兩項。",
+    "en": "This team also works with {op:诀} in the Intellect form and {op:提弗洛斯} as two main DPS: it used to lack SP and Nature Infliction, leaving long gaps, and {op:小刻} now supplies both.",
+    "ja": "このチームは、知性形態の{op:诀}と{op:提弗洛斯}のダブルメインアタッカーでも戦える。以前はSPと付着が足りず空白が長かったが、{op:小刻}がその両方を補う。",
+    "ko": "이 파티는 지능 형태 {op:诀}과 {op:提弗洛斯}의 더블 메인 딜러로도 굴릴 수 있다. 예전에는 스킬 게이지와 부착이 모자라 공백이 길었지만, 이제 {op:小刻}가 둘 다 채운다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 4,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "這套武陵畢業基建生產所有能換調度券的物品，也包辦重建禁區持續維護所需的物資，擺完就能掛機。",
+    "en": "This finished Wuling base makes every item that trades for Stock Bills and all the goods that Exclusion Zone Rebuilding needs for Routine Maintenance; once placed, it runs unattended.",
+    "ja": "この武陵の完成形基地は、取引券に換えられる品をすべて生産し、封鎖区域再建の長期運営に必要な物資もまかなう。置き終えれば放置できる。",
+    "ko": "이 무릉 완성형 기지는 관리권으로 바꿀 수 있는 물품을 모두 생산하고, 금지 구역 재건의 지속 유지에 필요한 물자도 댄다. 다 놓으면 방치해도 된다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 29,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "放藍圖前的條件：重建禁區推到第三階段、武陵工業計劃全部解鎖（含實驗園區任務給的烘爐擴展 IV，共 16 座天有洪爐）、武陵所有基地擴到最大。",
+    "en": "Before placing anything: reach phase 3 of Exclusion Zone Rebuilding, unlock every Wuling AIC plan (including the fourth Forge expansion from the Test Area quest, for 16 Forges of the Sky in all), and expand every Wuling base to the maximum.",
+    "ja": "置く前の条件：封鎖区域再建を第3段階まで進め、武陵の工業計画をすべて解放し（実験エリアの任務で得る炉の拡張IVを含め、天有洪炉は計16基）、武陵のすべての基地を最大まで拡張する。",
+    "ko": "놓기 전 조건: 금지 구역 재건을 3단계까지 진행하고, 무릉 공업 계획을 모두 해금하며(실험 구역 임무의 화로 확장 IV 포함, 천화로 총 16개), 무릉의 모든 기지를 최대로 확장한다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 44,
+   "topic": "routes",
+   "text": {
+    "zh-tw": "採礦目標每分鐘：源礦 600、赤銅礦 600、藍鐵礦 120；達不到時產線會自動降低產量，不會壞掉。",
+    "en": "Ore target per minute: 600 Originium Ore, 600 Cuprium Ore and 120 Ferrium Ore. With less, the lines simply lower their output.",
+    "ja": "採掘の目標は毎分、源石鉱物600、赤銅鉱物600、青鉄鉱物120。届かなくても生産ラインが自動で産出を落とすだけである。",
+    "ko": "채굴 목표는 분당 오리지늄 광물 600, 적동 광석 600, 페리움 광석 120이다. 모자라면 생산 라인이 알아서 생산량을 낮출 뿐이다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 64,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "啟動前備好 1,000 個以上的赤銅零件、息壤、芽針、錦草和中容量武陵電池。",
+    "en": "Before starting, have more than 1,000 each of Cuprium Parts, Xiranite, Yazhen, Jincao and SC Wuling Batteries.",
+    "ja": "起動用に、赤銅部品・息壌・芽針・錦草・中容量武陵バッテリーをそれぞれ1,000以上用意する。",
+    "ko": "가동용으로 적동 부품, 식양, 야침, 금초, 중용량 무릉 배터리를 각각 1,000개 이상 준비한다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 70,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "先把武陵所有基地的產線刪掉再放，否則會碰到天有洪爐的數量上限；但別刪息壤氣的暗管，後面還要用。",
+    "en": "Delete the lines of every Wuling base first, or you will hit the limit on Forges of the Sky; but keep the Conduits that carry Xiragen, which are used again later.",
+    "ja": "先に武陵のすべての基地の生産ラインを消す。残すと天有洪炉の数の上限に引っかかる。ただし息壌ガスの地下配管は後で使うので消さない。",
+    "ko": "먼저 무릉 모든 기지의 생산 라인을 삭제한다. 남겨 두면 천화로 수 제한에 걸린다. 다만 기체 식양용 매립형 파이프는 뒤에 다시 쓰니 지우지 않는다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 82,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "武陵城：轉到水泵在左邊的視角，協議核心放右上角，依序號放五張藍圖。左邊 15 個水泵一對一接上入口，右下再接三個氣體收集泵的惰氣。",
+    "en": "Wuling City: turn the view so the pumps are on the left, put the PAC in the top right corner and place the five blueprints in number order. Connect 15 Fluid Pumps on the left, one per inlet, and the Inergen from three Gas Extractors at the lower right.",
+    "ja": "武陵城：ポンプが左に来る向きにし、協約核心を右上の隅に置き、設計図5枚を番号順に置く。左側の液体ポンプ15台を入口に1台ずつつなぎ、右下にはガス収集ポンプ3台分の不活性ガスをつなぐ。",
+    "ko": "무릉성: 양수기가 왼쪽에 오도록 시점을 돌리고 프로토콜 코어를 오른쪽 위에 둔 뒤, 설계도 다섯 장을 번호순으로 놓는다. 왼쪽 양수기 15대를 입구에 하나씩 연결하고, 오른쪽 아래에는 기체 수집기 3대분의 비활성 기체를 연결한다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 157,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "剛啟動時顯示的發電量會偏高，之後穩定在約 1.3 萬。",
+    "en": "Power generation reads high right after the start, then settles at about 13,000.",
+    "ja": "起動直後の発電量は高めに出るが、その後は約13,000で安定する。",
+    "ko": "막 가동했을 때는 발전량이 높게 나오지만, 이후 약 13,000에서 안정된다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 162,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "景玉谷：水泵在左的視角，次級核心放左下角，先放緣緣莊產線，左上再放防爆倉產線，左邊接四個水泵。",
+    "en": "Jingyu Valley: pumps on the left, Sub-PAC in the bottom left corner. Place the Yuanyuan Manor blueprint first, then the overflow blueprint in the top left, and connect four Fluid Pumps on the left.",
+    "ja": "景玉谷：ポンプが左に来る向きで、サブ協約核心は左下の隅。先に縁縁荘用の設計図、次に左上へあふれ防止用の設計図を置き、左側に液体ポンプ4台をつなぐ。",
+    "ko": "경옥 골짜기: 양수기가 왼쪽에 오도록 시점을 돌리고 서브 코어를 왼쪽 아래에 둔다. 먼저 인연 마을용 설계도를, 이어서 왼쪽 위에 창고 넘침 방지 설계도를 놓고, 왼쪽에 양수기 4대를 연결한다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 193,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "首墩：水泵在左的視角，次級核心放右下角，先放上面那張、再放下面那張；左邊接七個水泵的水和一條沉積酸。左上角的水泵不好放，轉動視角慢慢挪，還是不行就走過去放。",
+    "en": "Marker Stone: pumps on the left, Sub-PAC in the bottom right corner, the upper blueprint first and then the lower one; connect seven Fluid Pumps of water and one line of Precipitation Acid on the left. The top left pump is awkward: keep rotating the view and nudging it, or walk over and place it on foot.",
+    "ja": "首礎：ポンプが左に来る向きで、サブ協約核心は右下の隅。上の設計図、下の設計図の順に置き、左側に水の液体ポンプ7台と沈殿酸1本をつなぐ。左上のポンプは置きにくいので、視点を回しながら少しずつ寄せ、だめなら歩いて行って置く。",
+    "ko": "수돈: 양수기가 왼쪽에 오도록 시점을 돌리고 서브 코어를 오른쪽 아래에 두고, 위쪽 설계도, 아래쪽 설계도 순으로 놓는다. 왼쪽에 물 양수기 7대와 산성 침적물 한 줄을 연결한다. 왼쪽 위 양수기는 놓기 까다로우니 시점을 돌려 가며 조금씩 옮기고, 그래도 안 되면 걸어가서 놓는다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 243,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "應龍關：轉到暗管在左邊的視角，次級核心放右上角，先放上面那張、再放下面那張；左邊接北部禁區和雪松林的全部息壤氣，再接一個水泵的沉積酸和一個水泵的水，酸和水都在地圖右邊，用暗管拉過來。",
+    "en": "Yinglung Pass: turn the view so the Conduits are on the left, Sub-PAC in the top right corner, the upper blueprint first and then the lower. The left side takes all the Xiragen of the North Wuling Exclusion Zone and the Snowy Forest, plus one pump of Precipitation Acid and one of water, both brought by Conduit from the right side of the map.",
+    "ja": "応龍関：地下配管が左に来る向きにし、サブ協約核心を右上の隅に置き、上の設計図、下の設計図の順に置く。左側には北部封鎖区域と雪松林の息壌ガスをすべてつなぎ、さらに沈殿酸のポンプ1台と水のポンプ1台をつなぐ。酸も水もマップの右側にあり、地下配管で引いてくる。",
+    "ko": "응룡 관문: 매립형 파이프가 왼쪽에 오도록 시점을 돌리고 서브 코어를 오른쪽 위에 둔 뒤, 위쪽 설계도, 아래쪽 설계도 순으로 놓는다. 왼쪽에는 북쪽 금지 구역과 눈 덮인 소나무 숲의 기체 식양을 모두 연결하고, 산성 침적물 펌프 1대와 물 펌프 1대도 연결한다. 둘 다 지도 오른쪽에 있어 매립형 파이프로 끌어온다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 330,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "舊水壩：水泵在左的視角，先把次級核心挪到一邊放左上那張，再把核心移到左邊中間，接著放其餘三張；左下接三個水泵，左上接舊水壩的兩處息壤氣，一處在廢棄工棚，一處在基地旁。",
+    "en": "Old Dam: pumps on the left. Move the Sub-PAC aside and place the top left blueprint, then set the Sub-PAC at the middle of the left side and place the other three. Connect three Fluid Pumps at the lower left and, at the upper left, both Xiragen sources of the Old Dam: one at the abandoned shed, one beside the base.",
+    "ja": "廃ダム：ポンプが左に来る向き。サブ協約核心をいったん脇にどけて左上の設計図を置き、次に核心を左側の中央へ移して残り3枚を置く。左下に液体ポンプ3台、左上に廃ダムの息壌ガス2か所（廃小屋と基地のそば）をつなぐ。",
+    "ko": "옛 댐: 양수기가 왼쪽에 오도록 시점을 돌린다. 서브 코어를 한쪽으로 치우고 왼쪽 위 설계도를 놓은 다음, 코어를 왼쪽 가운데로 옮기고 나머지 세 장을 놓는다. 왼쪽 아래에 양수기 3대, 왼쪽 위에 옛 댐의 기체 식양 두 곳(폐작업장과 기지 옆)을 연결한다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 313,
+   "topic": "routes",
+   "text": {
+    "zh-tw": "暗管顯示連接距離過遠時，傳送到較近的傳送點，先放一個暗管出口接上，再從出口拉管道到新的暗管入口繼續連，一路這樣接回基地。",
+    "en": "If a Conduit is too far to connect, teleport to a nearer waypoint, place a Conduit Outlet there and connect it, then pipe from it into a new Conduit Inlet and carry on, relay by relay, back to the base.",
+    "ja": "地下配管の接続距離が遠すぎると出たら、近い転送ポイントへ移動して出口を1つ置いてつなぎ、その出口から新しい入口へ配管して続ける。これを繰り返して基地まで引く。",
+    "ko": "매립형 파이프 연결 거리가 너무 멀다고 나오면 가까운 순간이동 지점으로 가서 출구를 하나 놓아 연결하고, 그 출구에서 새 입구로 파이프를 이어 계속한다. 이렇게 기지까지 이어 온다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 369,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "全部放完後的每分鐘產量：息壤 510、重息壤 60、中容量和高容量武陵電池各 6，灼銅零件在 16 上下浮動。拿這些數字檢查有沒有接錯。",
+    "en": "Output per minute once everything is placed: 510 Xiranite, 60 Heavy Xiranite, 6 each of SC and HC Wuling Batteries, and around 16 Pyrrolite Parts. Check your own base against these.",
+    "ja": "すべて置いた後の毎分の産出：息壌510、重息壌60、中容量と大容量の武陵バッテリーが各6、焔銅部品は16前後。この数字と比べて接続ミスを確かめる。",
+    "ko": "모두 놓은 뒤의 분당 생산량: 식양 510, 중식양 60, 중용량과 대용량 무릉 배터리 각 6, 작동 부품은 16 안팎. 이 수치와 비교해 잘못 연결한 곳이 없는지 확인한다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 380,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "換調度券時，天王坪用重息壤，另外兩個地區用灼銅零件，不夠再用其他物品補。",
+    "en": "For Stock Bills, trade Heavy Xiranite at Sky King Flats and Pyrrolite Parts at the other two outposts, and top up with other goods if that is not enough.",
+    "ja": "取引券に換えるときは、天王原には重息壌、ほかの2か所には焔銅部品を使い、足りなければほかの品で補う。",
+    "ko": "관리권으로 바꿀 때 천왕 평지에는 중식양, 나머지 두 곳에는 작동 부품을 쓰고, 모자라면 다른 물품으로 채운다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "reason",
+   "reply": 321936748849,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "緻密源石粉末的消耗大於產出是刻意的設計，多出的消耗拿去做低容量武陵電池，不影響運作和供電，不要改動。",
+    "en": "Dense Originium Powder is consumed faster than it is made on purpose: the extra goes into LC Wuling Batteries and affects neither the base nor its power, so leave it alone.",
+    "ja": "高密度源石粉末の消費が生産を上回るのは意図した設計で、余分な消費は小容量武陵バッテリーに回っている。稼働にも電力にも影響しないので、いじらない。",
+    "ko": "고밀도 오리지늄 가루의 소모가 생산보다 많은 것은 의도한 설계다. 추가 소모분은 저용량 무릉 배터리를 만드는 데 쓰이며 가동과 전력에 영향을 주지 않으니 손대지 않는다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 6,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "產量和影片對不上，多半是息壤氣、水泵或水管接錯：看明晦爐有沒有在正常運作，機器頭上出現驚嘆號就一定是息壤氣接錯了。",
+    "en": "If your output does not match the video, the Xiragen, a pump or a water pipe is most likely connected wrongly: see whether the Forges of Luminance are working; an exclamation mark over a machine always means the Xiragen.",
+    "ja": "産出が動画と合わないなら、息壌ガス・ポンプ・水の配管のつなぎ間違いがほとんどである。晦明炉が正常に動いているか確かめる。機械の上に感嘆符が出ていれば、必ず息壌ガスのつなぎ間違いである。",
+    "ko": "생산량이 영상과 다르면 대부분 기체 식양, 양수기, 물 파이프를 잘못 연결한 것이다. 명회로가 정상으로 돌아가는지 본다. 기계 위에 느낌표가 뜨면 반드시 기체 식양을 잘못 연결한 것이다."
+   },
+   "part": 2
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "reason",
+   "reply": 321592026673,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "跑一陣子就大停電時，作者的判斷是息壤氣沒接對：衡息壤不夠，高容量武陵電池就停產，而發電靠的正是它。",
+    "en": "If the base blacks out after a while, the creator blames wrongly connected Xiragen: without enough Equiranite the HC Wuling Batteries stop, and they are what generates the power.",
+    "ja": "しばらくして大停電になる場合、投稿者は息壌ガスのつなぎ間違いと見る。衡息壌が足りないと大容量武陵バッテリーの生産が止まり、発電はそのバッテリーに頼っているからである。",
+    "ko": "한동안 돌다가 대정전이 나면 제작자는 기체 식양을 잘못 연결한 탓으로 본다. 형식양이 모자라면 대용량 무릉 배터리 생산이 멈추는데, 발전이 바로 그 배터리에 달려 있기 때문이다."
+   }
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 31,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "舊水壩協議容量不夠時，改用作者的優化版藍圖，擺法相同，但啟動前要從倉庫刪掉約 1 萬個赤銅塊和息壤，以免爆倉堵住；息壤氣接錯並改正後，還要再刪一次。",
+    "en": "If the Old Dam lacks Protocol Capacity, use the creator's optimized blueprints: the layout is the same, but delete about 10,000 Cuprium and Xiranite from the Depot before starting so that nothing jams, and delete them again after fixing any wrongly connected Xiragen.",
+    "ja": "廃ダムの協約容量が足りないときは、投稿者の最適化版の設計図を使う。置き方は同じだが、起動前に倉庫の赤銅塊と息壌を約1万個削除して詰まりを防ぐ。息壌ガスのつなぎ間違いを直した後も、もう一度削除する。",
+    "ko": "옛 댐의 프로토콜 용량이 모자라면 제작자의 최적화판 설계도를 쓴다. 놓는 방법은 같지만, 가동 전에 창고의 적동 조각과 식양을 약 1만 개 삭제해 막힘을 막아야 한다. 기체 식양을 잘못 연결했다가 고친 뒤에도 한 번 더 삭제한다."
+   },
+   "part": 2
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "at": 119,
+   "topic": "routes",
+   "text": {
+    "zh-tw": "管道匯流器的黑色箭頭是出口，放之前確認方向；匯流器別離氣體收集泵太近，否則容易堵住或漏接。中繼時，新的暗管入口也要離暗管出口遠一點。",
+    "en": "The black arrow on a pipe converger marks its outlet, so check the direction before placing it; keep it some distance from the Gas Extractors, or the pipes tend to clog or miss a connection. When relaying, also leave space between a Conduit Outlet and the next Conduit Inlet.",
+    "ja": "管の合流器の黒い矢印は出口なので、置く前に向きを確かめる。ガス収集ポンプに近すぎると、詰まったり接続漏れが起きたりしやすい。中継するときは、地下配管の出口と次の入口の間も空ける。",
+    "ko": "파이프 합류기의 검은 화살표는 출구이니 놓기 전에 방향을 확인한다. 합류기를 기체 수집기에 너무 가까이 두면 막히거나 연결이 빠지기 쉽다. 중계할 때는 매립형 파이프 출구와 다음 입구 사이도 띄운다."
+   },
+   "part": 2
+  },
+  {
+   "source": "xiaoran-aic",
+   "kind": "tip",
+   "reply": 321532241793,
+   "topic": "aic",
+   "text": {
+    "zh-tw": "有觀眾問赤銅塊為什麼入不敷出，作者回覆是少接了一個水泵。",
+    "en": "To a viewer whose Cuprium ran down faster than it was made, the creator replied that one Fluid Pump was missing.",
+    "ja": "赤銅塊の消費が生産を上回るという視聴者に、投稿者は液体ポンプを1台つなぎ忘れていると答えている。",
+    "ko": "적동 조각이 만드는 것보다 빨리 줄어든다는 시청자에게 제작자는 양수기를 하나 덜 연결했다고 답한다."
    }
   }
  ]

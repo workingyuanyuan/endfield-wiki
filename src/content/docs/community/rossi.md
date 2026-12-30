@@ -6,8 +6,8 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "Version 1.7, CN server; 6 guides by YZ-月咒, 唐傀, 大毛猴猴, 爱画画的暮雨, 让你爱上学习 (Bilibili, published 2026-11-23 to 2026-12-21; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22, 2026-12-23)"
-lastVerified: 2026-12-23
+appliesTo: "Version 1.7, CN server; 7 guides by YZ-月咒, 唐傀, 大毛猴猴, 爱画画的暮雨, 让你爱上学习, 677不是六七七 (Bilibili, published 2026-11-23 to 2026-12-21; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22, 2026-12-23, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【超级轮椅】洛茜 x 明河 x 意诀 x 洁尔佩塔| 懒人宝宝核爆轴&装备养成推荐 (Bilibili, YZ-月咒, 2026-12-21)"
@@ -20,6 +20,8 @@ sources:
     url: https://www.bilibili.com/video/BV1egC1zLEXd/
   - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-12-12)"
     url: https://www.bilibili.com/video/BV1uiyAzHE1Z/
+  - title: "【终末地】洛茜保姆级攻略丨技能机制，武器装备，潜能抽取，配队玩法，懒人轴 (Bilibili, 677不是六七七, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV12WCnzbEr6/
   - title: "【终末地】1.7洁尔佩塔&洛茜，复刻抽取攻略，万金油辅助混伤中继器，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-11-23)"
     url: https://www.bilibili.com/video/BV1BJyDzqEmz/
   - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
@@ -60,6 +62,10 @@ sources:
 | Rossi's signature Lupine Scarlet is very strong, and the creator advises players who want to run Rossi teams to pull one copy. |
 | The creator finds one copy of Rossi enough; to get real value from potentials you would have to go all the way to max potential, since her damage sits almost entirely on her ultimate. |
 
+| Advice ([677不是六七七](https://www.bilibili.com/video/BV12WCnzbEr6/)) |
+| --- |
+| The creator advises pulling either just Rossi herself or all the way to max potential: potentials 1 and 3 help only a little for their price, and potential 5 helps most. The creator plays her at potential 0 with the signature Lupine Scarlet. |
+
 | Advice ([爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/)) |
 | --- |
 | Rossi finds good use in mixed teams; she is all the more recommended for players who already have Gilberta. |
@@ -90,6 +96,11 @@ sources:
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
 | Tip | Rossi's skill order: ultimate > combo skill > battle skill > basic attack; with plenty of resources max them all, otherwise take the ultimate and the combo skill to Mastery 3 first. |
+
+|  | [677不是六七七](https://www.bilibili.com/video/BV12WCnzbEr6/) |
+| --- | --- |
+| Tip | Take the ultimate to Mastery 3 first; max the combo and battle skills if you can afford it, otherwise stop at level 9; the basic attack is optional, or max it too if resources are plentiful. |
+| Reason | The creator rarely controls Rossi directly and so does not rush her basic attack: it moves her so far that it sometimes causes mistakes. |
 
 ## Weapons and gear
 
@@ -126,6 +137,12 @@ sources:
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
 | --- | --- |
 | Tip | Rossi's weapons and gear are unchanged: Lupine Scarlet or Glorious Memory; MI Security Armor T1, MI Security Gloves T1 and MI Security Scope T1 make the crit set, and the fourth piece is chosen for main attribute (LYNX Slab) or Ultimate DMG Bonus (Type 50 Yinglung Radar T1). |
+
+|  | [677不是六七七](https://www.bilibili.com/video/BV12WCnzbEr6/) |
+| --- | --- |
+| Tip | Weapon order: the signature Lupine Scarlet, then Glorious Memory and Rapid Ascent, and Sundering Steel if you have none of them. |
+| Tip | All-purpose loadout: MI Security Armor T1, two MI Security Scope T1 and the single piece Redeemer Gloves (58.5% Ultimate DMG when fully artificed); special teams may need something else. |
+| Reason | The reason for the MI Security set is its CRIT Rate: Rossi's ultimate gains a lot from crits. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
@@ -515,6 +532,44 @@ sources:
 | Members | [Rossi](/operators/rossi/) + [Gilberta](/operators/gilberta/) + [Perlica](/operators/perlica/) or [Ardelia](/operators/ardelia/) or [Argent Flow](/operators/argent-flow/) |
 | Reason | Rossi and Gilberta are good teammates who benefit each other, but they still need a way to produce Arts status effects as a bridge between them. |
 
+### Easy team with Si and Arcane
+
+|  | [677不是六七七](https://www.bilibili.com/video/BV12WCnzbEr6/) |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Si](/operators/si/) or [Tangtang](/operators/tangtang/) + [Arcane](/operators/arcane/) + [Gilberta](/operators/gilberta/) |
+| Note | Arcane in the Will form; probably the top lineup of version 1.7 in the creator's view. Without Si, a reply says Tangtang can fill in |
+
+#### Charge round (twice)
+
+|  | Operator | Action | Keys (PC) | When and how (677不是六七七) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key |  |
+| 2 | Arcane | Battle skill | Number key | this triggers the combo skills of all four |
+| 3 |  | Combo skill ×4 | E ×4 | press as they light up |
+| 4 | Rossi | Combo skill | E | the second combo sequence |
+| 5 | Rossi | Battle skill | Number key |  |
+| Note |  |  |  | the creator says it was learned from another uploader |
+
+#### Burst round
+
+|  | Operator | Action | Keys (PC) | When and how (677不是六七七) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Ultimate | Hold number key |  |
+| 2 | Rossi | Ultimate | Hold number key |  |
+| 3 | Gilberta | Ultimate | Hold number key |  |
+| Note |  |  |  | Arcane's ultimate is optional, for a little more buff or one more Arts Infliction stack; the creator usually casts all four. Press any combo skill that lights up on the way, then return to the charge round |
+
+|  | 677不是六七七 |
+| --- | --- |
+| Tip | Start the next charge round only with two bars of SP and all four combo skills off cooldown, shown by the grey bar under each portrait; in between, basic attack to regain SP and dodge. |
+
+### Easy team with Tangtang and Perlica
+
+|  | 677不是六七七 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Tangtang](/operators/tangtang/) + [Gilberta](/operators/gilberta/) + [Perlica](/operators/perlica/) |
+| Note | the easy team from before Si was released |
+
 ### Newest team
 
 |  | 爱画画的暮雨 |
@@ -572,6 +627,12 @@ sources:
 |  | [让你爱上学习](https://www.bilibili.com/video/BV1uiyAzHE1Z/) |
 | --- | --- |
 | Tip | In a physical-Arts link team, Rossi uses her crits and the buffs she takes to be an executioner who kills with one move: with enough ultimate energy and Vulnerability plus any Arts Infliction present at once, one ultimate can delete the target; if it does not, that is awkward. |
+
+|  | [677不是六七七](https://www.bilibili.com/video/BV12WCnzbEr6/) |
+| --- | --- |
+| Tip | The first combo sequence passes through the enemy, so with good timing it also dodges some attacks; the second does not pass through. |
+| Tip | In real fights there is no need to insist on the precise follow-up of the second combo sequence: by the creator's feel it costs only one Vulnerability stack and the damage is about the same. |
+| Tip | Always cast the ultimate after the combo skill: the CRIT Rate and CRIT DMG from the second combo sequence make the most of it. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1BJyDzqEmz/) |
 | --- | --- |
