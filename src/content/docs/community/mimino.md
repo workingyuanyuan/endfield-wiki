@@ -112,7 +112,7 @@ sources:
 
 |  | [泡串串](https://www.bilibili.com/video/BV19GmSzPEQ7/) |
 | --- | --- |
-| Tip | The creator recommends Mastery 3 for Mimino's combo skill, which cuts its cooldown by 2 seconds, and starts with level 7 on her battle skill and ultimate. |
+| Tip | The creator recommends Mastery 3 for Mimino's combo skill (21s cooldown, down from 23s at level 1), and starts with level 7 on her battle skill and ultimate. |
 
 |  | [春风满马](https://www.bilibili.com/video/BV17nm2zwEVy/) |
 | --- | --- |

@@ -106,3 +106,7 @@ The rule that came of the first entry is in `AGENTS.md` (Decisions: Strategy).
 ## 2026-12-27: attended source review
 
 GPT-6.3 Astra corrected Ember's trigger, Protect, Lift, the 2.56 percentage points, Wuling gas routing, the equipment label, the HC battery line and the Triaggelos VIII shield cue. Gemini 4 Neon and GPT-6.2 Sol reviewed both batches (seven guides), including the earlier edits, against game records, creator replies, charts, captions and sampled gameplay. The 17–22 s equipment excerpt confirms one Seal and no set bonus. Its variant is unresolved.
+
+## 2026-12-30: review of the community batch before merging
+
+Claude Opus 5.6 corrected the batch from its records, the game data and two reviews by GPT-6.2 Sol. No video was opened again. The Mimino claims say no more than the records support, the inferred reply on substitutes for the Triaggelos team was removed, and the combo skill's cooldown is given as 23 s at level 1 and 21 s at Mastery 3. A source may carry a `label`, used where its title does not name the guide. The December 30 unattended entry records four corrections and three small rewordings that had no second check against the source evidence.
