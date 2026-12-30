@@ -11,8 +11,8 @@ aliases:
   - "影拓丰碑攻略"
   - "影拓豐碑攻略"
   - "Umbral Monument guide"
-appliesTo: "Version 1.7, CN server; 7 guides by YZ-月咒, 大毛猴猴, 让你爱上学习, 萧然Q (Bilibili, published 2026-12-02 to 2026-12-09; read 2026-12-10, 2026-12-14, 2026-12-16, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.7, CN server; 8 guides by YZ-月咒, 大毛猴猴, 让你爱上学习, Throne_ICE, 萧然Q (Bilibili, published 2026-12-02 to 2026-12-09; read 2026-12-10, 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略 (Bilibili, YZ-月咒, 2026-12-09)"
@@ -21,6 +21,8 @@ sources:
     url: https://www.bilibili.com/video/BV1eQCezmE4r/
   - title: "影拓丰碑暴君武装满级镀层攻略：聂菲斯 (Bilibili, 让你爱上学习, 2026-12-09)"
     url: https://www.bilibili.com/video/BV1RiCqzsEZd/
+  - title: "三位一体难度8教程 (Bilibili, Throne_ICE, 2026-12-05)"
+    url: https://www.bilibili.com/video/BV1m9kYzYEzq/
   - title: "【终末地】影拓丰碑·暴君武装 三位一体 8Ⅷ难度 凶行揭明  智诀单c无脑阵容通关攻略 (Bilibili, 萧然Q, 2026-12-04)"
     url: https://www.bilibili.com/video/BV1Q3kWz3EGe/
   - title: "影拓丰碑暴君武装满级镀层攻略：三位一体 (Bilibili, 让你爱上学习, 2026-12-03)"
@@ -53,6 +55,14 @@ sources:
 - A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Nefarious Revealed: Triaggelos
+
+|  | [Throne_ICE](https://www.bilibili.com/video/BV1m9kYzYEzq/) |
+| --- | --- |
+| Tip | On difficulty Ⅷ every Stagger permanently raises the ATK of Triaggelos, so avoid staggering it as far as you can, which means landing as few Final Strikes as possible. |
+| Tip | Each battle skill or combo skill adds to the meteor count, so avoid operators with frequent combo skills, such as Kay and Arclight. |
+| Tip | To survive the ultimate, watch the black ball at the center of Triaggelos while it is airborne: the ball grows to its largest, contracts once, then explodes; bring out the protection of the Originium Sapling when it is at its largest. |
+| Tip | If you cannot dodge its attacks in phase 3, run directly away from it while it casts, and go back to attacking once it stops. |
+| Tip | A viewer noted that a slow such as Arcane's delays the ultimate, so that the Sapling's protection runs out before the explosion; the creator therefore recommends placing the Sapling at the moment the black ball contracts, which is safe even with a slow. |
 
 |  | [萧然Q](https://www.bilibili.com/video/BV1Q3kWz3EGe/) |
 | --- | --- |
@@ -127,6 +137,44 @@ sources:
 | Tip | As in a soulslike, wait for Triaggelos to commit: only when it starts charging its big attack do you go in and deal damage, hit once and back off. |
 | Tip | Tank the meteors rather than spend the Originium Sapling on them: keep it for the ultimate Triaggelos casts after three meteors, since that hit unblocked takes out the whole team and the attempt with it. |
 | Tip | By its last life the ATK gain no longer matters: drive Triaggelos into Stagger, then close with two ultimates. |
+
+### "Stroll" team
+
+|  | Throne_ICE |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Liino](/operators/liino/) + [Ember](/operators/ember/) or [Purrchena](/operators/purrchena/) or [Snowshine](/operators/snowshine/) |
+| Note | difficulty Ⅷ; Arcane in the Will form; any buffer can replace Liino, and Purrchena or Snowshine can replace Ember; in the demo Ember is level 80, the other three level 90 |
+
+#### Loop
+
+|  | Operator | Action | Keys (PC) | When and how (Throne_ICE) |
+| --- | --- | --- | --- | --- |
+| 1 | Liino | Battle skill | Number key | kept on all the time |
+| 2 | Arcane |  |  | builds two infliction stacks |
+| 3 | Typhoeus | Battle skill → Basic attack | Number key → left click | take off, fire 5 arrows, then land at once |
+| 4 | Typhoeus | Combo skill | E | only after landing |
+| 5 | Ember |  |  | switch to her and walk around avoiding attacks until the next round |
+
+|  | Throne_ICE |
+| --- | --- |
+| Tip | The core of this approach: while Typhoeus's combo skill is not ready, switch to Ember and just walk around, doing nothing but avoiding damage. |
+| Reason | Typhoeus and Arcane are the core of the damage; Liino is built for healing and Ember for HP, to leave room for error. |
+| Reason | Typhoeus is the main DPS because most others build up more Stagger than she does, which would make this approach less effortless. |
+| Tip | At the start switch to Ember and run; the first move of Triaggelos always seems to be a dash, so wait for it to finish, then switch to Typhoeus and begin the loop. |
+| Reason | Each round costs only 200 SP; about 160 comes back by itself in that time, and with the Final Strike of the fifth airborne arrow the loop pays for itself. |
+| Reason | Even with some extra combo skills for healing, a round uses six skills at most, so the ultimate of Triaggelos is put off for much longer and there are fewer chances to die to a mistake. |
+| Tip | In phase 2, after the usual skills, use both Arcane's and Typhoeus's ultimates to kill the adds faster. |
+| Tip | If the Signs run out midway, do not panic: land a Final Strike, keep casting Arcane's battle skill, and once there are as many Nature Infliction stacks as Signs missing, take off with Typhoeus to consume them and return to the loop. |
+| Reason | Since Triaggelos was never staggered, its ATK is very low in phase 3, and neither the big laser nor the small shells take more than a little HP off Ember. |
+| Tip | To finish, charge everyone's ultimate first, then bring it down with Typhoeus's usual 12-arrow burst. |
+| Tip | Despite mistakes the creator cleared with about a minute left and all four operators at nearly full HP; if your damage falls short, swap some of Liino's healing gear for charge and use more ultimates. |
+| Tip | Asked who could replace Arcane, the creator suggests trying Purrchena. |
+
+| Operator | Weapon (Throne_ICE) | Gear set | Note |
+| --- | --- | --- | --- |
+| Arcane | Type 42: Solemn Phalanx | Eternal Xiranite | Eternal Xiranite Light Armor, Eternal Xiranite Hands, Eternal Xiranite Bracing Slab, Eternal Xiranite Auxiliary Arm |
+| Liino | Bedazzling Night Debut | LYNX | LYNX Cuirass, LYNX Gauntlets, LYNX Aegis Injector, Rift Trekker Armor Slab |
+| Ember | Finishing Call | LYNX | LYNX Heavy Armor, LYNX Gloves, LYNX Connector T1 (two of them); 15,905 HP on screen |
 
 ### Arcane as the only carry
 

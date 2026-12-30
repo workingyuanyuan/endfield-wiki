@@ -1,5 +1,5 @@
 {
- "_about": "One record per guide of the community section (社群攻略): a Bilibili video, or one operator's card in an NGA forum post (the card's own date is `published`). Fields: creator (the Bilibili channel or NGA account), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy whose subtitles and frames were read; its title without the hashtags), reading date, the game version the creator played, the server (`cn`: the mainland China server), and the subject: the operator the guide is about, or a topic page of TOPIC_PAGES in pipeline/build_community.py (beginner, aic, bosses). Version: the version title among the video's Bilibili tags (公测 for 1.0); where the tags name none, and for forum cards, the version that records/versions.json gives as live on the publication date. No transcript, frame or picture is kept.",
+ "_about": "One record per guide of the community section (社群攻略): a Bilibili video, or one operator's card in an NGA forum post (the card's own date is `published`). Fields: creator (the Bilibili channel or NGA account), `with` (others the guide credits), platform, title and address as published, publication date (UTC+8), `mirror` (the creator's own upload of the same video on YouTube, the copy whose subtitles and frames were read; its title without the hashtags), reading date, the game version the creator played, the server (`cn`: the mainland China server), and the subject: the operator the guide is about, or a topic page of TOPIC_PAGES in pipeline/build_community.py (beginner, aic, bosses). Version: the version title among the video's Bilibili tags (公测 for 1.0); where the tags name none, and for forum cards, the version that records/versions.json gives as live on the publication date. No transcript, frame or picture is kept. `label` (optional): the part of `title` that the pages show in its place, where the title also addresses the viewer.",
  "sources": [
   {
    "id": "aishangxuexi-laevatain",
@@ -1488,6 +1488,108 @@
    "subject": "aic",
    "with": [
     "SSnighter"
+   ]
+  },
+  {
+   "id": "tarimu-beginner",
+   "creator": "塔里木香giao",
+   "platform": "Bilibili",
+   "title": "最性价比选择！萌新不知道玩啥就玩碎冰队",
+   "url": "https://www.bilibili.com/video/BV1rRUrz4Era/",
+   "published": "2026-12-22",
+   "read": "2026-12-29",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "beginner"
+  },
+  {
+   "id": "liehuo-beginner-2",
+   "creator": "烈火燎原fdh",
+   "platform": "Bilibili",
+   "title": "【终末地】无需抽卡！最适合萌新的队伍！1.7版本入坑免费物理队完美过渡 很适合攒资源/推主线/开荒",
+   "url": "https://www.bilibili.com/video/BV1oKmfzFEyV/",
+   "published": "2026-12-17",
+   "read": "2026-12-29",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "beginner"
+  },
+  {
+   "id": "paochuan-mimino",
+   "creator": "泡串串",
+   "platform": "Bilibili",
+   "title": "【米米诺物理队】管陈米骏懒人轮椅轴/管理员/陈千语/米米诺/骏卫/米米诺配队",
+   "url": "https://www.bilibili.com/video/BV19GmSzPEQ7/",
+   "published": "2026-12-17",
+   "read": "2026-12-29",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "mimino"
+  },
+  {
+   "id": "mixian-mimino",
+   "creator": "靡弦",
+   "platform": "Bilibili",
+   "title": "物理队米米诺一图流！又送专武级别的满潜武器！最适合入坑的版本原来是说这个？",
+   "url": "https://www.bilibili.com/video/BV1s2m2z5Evr/",
+   "published": "2026-12-16",
+   "read": "2026-12-29",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "mimino"
+  },
+  {
+   "id": "paochuan-pogranichnik",
+   "creator": "泡串串",
+   "platform": "Bilibili",
+   "title": "骏卫完美适配的拓荒套！终末地1.7版本骏卫装备推荐",
+   "url": "https://www.bilibili.com/video/BV1bhy2zCEQu/",
+   "published": "2026-11-26",
+   "read": "2026-12-30",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "pogranichnik"
+  },
+  {
+   "id": "muyu-mimino",
+   "creator": "爱画画的暮雨",
+   "platform": "Bilibili",
+   "title": "【终末地】米米诺，低星战神免费满潜，物理队新秀，配队，养成攻略，四分钟速览",
+   "url": "https://www.bilibili.com/video/BV1QRmmzoE89/",
+   "published": "2026-12-16",
+   "read": "2026-12-30",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "mimino"
+  },
+  {
+   "id": "throneice-trinity",
+   "creator": "Throne_ICE",
+   "platform": "Bilibili",
+   "title": "【轻松轮椅】全网最好抄的三位一体难度8教程，还有朋友打不过直接把视频转给他",
+   "label": "三位一体难度8教程",
+   "url": "https://www.bilibili.com/video/BV1m9kYzYEzq/",
+   "published": "2026-12-05",
+   "read": "2026-12-30",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "bosses"
+  },
+  {
+   "id": "xuelang-kay",
+   "creator": "血狼破军",
+   "platform": "Bilibili",
+   "title": "【终末地首日攻略#4】小刻攻略",
+   "url": "https://www.bilibili.com/video/BV1Auyzz1Ey2/",
+   "published": "2026-11-25",
+   "read": "2026-12-30",
+   "version": "1.7",
+   "server": "cn",
+   "subject": "kay",
+   "with": [
+    "小羊早睡不遭罪",
+    "唐傀",
+    "景景勇敢一点"
    ]
   }
  ]

@@ -6,14 +6,16 @@ aliases:
   - "ポグラニチニク攻略"
   - "포그라니치니크 공략"
   - "骏卫攻略"
-appliesTo: "Version 1.7, CN server; 3 guides by APEX_银澜, 再见261, Butterfly_Core (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-12-09, 2026-12-16, 2026-12-25)"
-lastVerified: 2026-12-25
+appliesTo: "Version 1.7, CN server; 4 guides by APEX_银澜, 再见261, 泡串串, Butterfly_Core (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-12-09, 2026-12-16, 2026-12-25, 2026-12-30)"
+lastVerified: 2026-12-30
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【银澜/终末地】1.7上半物理队攻略 (Bilibili, APEX_银澜, 2026-11-28)"
     url: https://www.bilibili.com/video/BV12z1uziEzS/
   - title: "配上新装备后，骏卫直接变成终末地 2.0 的角色！ (Bilibili, 再见261, 2026-11-26)"
     url: https://www.bilibili.com/video/BV15AymzQESE/
+  - title: "骏卫完美适配的拓荒套！终末地1.7版本骏卫装备推荐 (Bilibili, 泡串串, 2026-11-26)"
+    url: https://www.bilibili.com/video/BV1bhy2zCEQu/
   - title: "骏卫超级加强 (Bilibili, Butterfly_Core, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1QJykzvEq2/
 ---
@@ -48,6 +50,20 @@ sources:
 | Tip | If the Deep Rampart Gauntlets build falls short of an ultimate every two cycles, that is fine: cast it every 3 cycles; on single-boss stages in particular, 3 cycles often just reach the Stagger, so the rotation lines up with one ultimate per 3 cycles. |
 | Tip | If you really want Pogranichnik's own damage, go straight for kits with the main attribute. |
 | Tip | Replying to a viewer whose gear picture shows a Eternal Xiranite kit and a Frontiers kit with Physical DMG, the creator says the kit is wrong: the Frontiers kit should be the one with Arts Intensity (Frontiers Compressed Slab in the video). |
+
+|  | [泡串串](https://www.bilibili.com/video/BV1bhy2zCEQu/) |
+| --- | --- |
+| Tip | Pogranichnik wears three pieces of Frontiers, with Frontiers LITE Armor as the armor and Frontiers LITE Gloves as the gloves; both carry Will, Agility and Ultimate Gain Efficiency. |
+| Tip | The third Frontiers piece depends on how you play: if you do not care for Breach, the older Frontiers O2 Tube; if you like using Breach, the new Frontiers Compressed Slab, whose attributes fit him and which adds Arts Intensity. |
+| Tip | The last kit is Rift Trekker Silver Blade, for Agility, his secondary attribute, and Ultimate Gain Efficiency. |
+| Tip | The full loadout on screen is Frontiers LITE Armor, Frontiers LITE Gloves, Frontiers O2 Tube and Rift Trekker Silver Blade, for gear bonuses of +76.1% Ultimate Gain Efficiency and +29.9% Physical DMG. |
+| Reason | Between Rift Trekker Silver Blade and the Eternal Xiranite slab with Will, the creator picks Rift Trekker Silver Blade, because Pogranichnik casts his ultimate practically whenever it is ready, and its extra 1.4% charge can decide in a fight whether the ultimate is up. |
+| Tip | At Potential 4 Pogranichnik can do without the single charge piece, but the creator thinks it better to keep it: the faster his ultimate comes round, the better. |
+| Tip | Without Thermite Cutter, Pogranichnik can use Fortmaker. |
+| Reason | Thermite Cutter is far ahead of Fortmaker, because it has an ATK buff. |
+| Tip | There is no need to pull Never Rest for Pogranichnik: the creator considers Thermite Cutter better. |
+| Reason | In an Argent Flow Physical team too, Pogranichnik wears the loadout of the video rather than all charge pieces: with those he cannot complete three pieces of Frontiers, and the team loses that buff. |
+| Tip | In the team of Argent Flow, Mi Fu, Chen Qianyu and Pogranichnik, he wears the same gear. |
 
 | Item | Gain ([Butterfly_Core](https://www.bilibili.com/video/BV1QJykzvEq2/)) | Conditions |
 | --- | --- | --- |
@@ -114,3 +130,9 @@ sources:
 | --- | --- | --- | --- |
 | Mi Fu | Exemplar | Grizzled Edge | Grizzled Edge pieces whose main and secondary attributes fit him, plus the Swordmancer kit with Arts Intensity; weapon: his signature weapon or Exemplar |
 | Pogranichnik | Thermite Cutter | Frontiers | Frontiers LITE Armor armor and Frontiers LITE Gloves gloves for Ultimate Gain Efficiency; both kit slots Frontiers O2 Tube, for Physical DMG Bonus |
+
+## Playing tips
+
+|  | [泡串串](https://www.bilibili.com/video/BV1bhy2zCEQu/) |
+| --- | --- |
+| Tip | The new gear changes nothing in the rotation of Pogranichnik. |

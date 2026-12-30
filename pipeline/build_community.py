@@ -598,7 +598,7 @@ def main():
             fm += [f'  - {yaml_str(a)}' for a in aliases if a != title]
             fm += [f'appliesTo: {yaml_str(appl)}', f"lastVerified: {max(s['read'] for s in srcs)}", f'caveat: {yaml_str(caveat)}', 'sources:']
             for s in srcs:
-                fm += [f"  - title: {yaml_str(t['src_title'].format(title=s['title'], platform=s['platform'], creator=who(s), date=s['published']))}", f"    url: {s['url']}"]
+                fm += [f"  - title: {yaml_str(t['src_title'].format(title=s.get('label', s['title']), platform=s['platform'], creator=who(s), date=s['published']))}", f"    url: {s['url']}"]
                 if s.get('mirror'):
                     mi = s['mirror']
                     fm += [f"  - title: {yaml_str(t['src_title'].format(title=mi['title'], platform=mi['platform'], creator=who(s), date=mi['published']))}", f"    url: {mi['url']}"]
@@ -755,7 +755,7 @@ def main():
         srcs = sorted(shown_srcs.values(), key=lambda s: (rank.index(s['subject']), s['published']))
         rows = []
         for s in srcs:
-            video = f"[{s['title']}]({s['url']})"
+            video = f"[{s.get('label', s['title'])}]({s['url']})"
             if s.get('mirror'):
                 video = paren(video, f"[{s['mirror']['platform']}]({s['mirror']['url']})")
             rows.append([who(s), video, s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']), link_subj(s['subject'])])
