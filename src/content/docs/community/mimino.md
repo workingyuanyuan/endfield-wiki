@@ -1,15 +1,17 @@
 ---
 title: "Mimino guide"
-description: "Bilibili guide creators' advice on Mimino: potentials, weapons and gear, teams and rotations."
+description: "Bilibili and NGA guide creators' advice on Mimino: potentials, weapons and gear, teams and rotations."
 aliases:
   - "米米諾攻略"
   - "ミミノ攻略"
   - "미미노 공략"
   - "米米诺攻略"
-appliesTo: "Version 1.7, CN server; 13 guides by YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, APEX_银澜, 克劳德的第九艺术世界, 泡串串, 春风满马, 梦轩dada, 大毛猴猴, 巴晓白, 靡弦, 爱画画的暮雨, 一树树 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31)"
-lastVerified: 2026-12-31
+appliesTo: "Version 1.7, CN server; 14 guides by bluemushoom, 流曳, YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, APEX_银澜, 克劳德的第九艺术世界, 泡串串, 春风满马, 梦轩dada, 大毛猴猴, 巴晓白, 靡弦, 爱画画的暮雨, 一树树 (Bilibili and NGA, published 2026-12-16 to 2026-12-30; read 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01)"
+lastVerified: 2027-01-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "[攻略] (一周年完成)全角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-12-30)"
+    url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 萌新-blbl, InorI_望, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1c1U5zUEE5/
   - title: "【物理队从入门到入土#1】最强6元队！新人入坑的最佳选择！ (Bilibili, 小羊早睡不遭罪, Mr风痕, 2026-12-19)"
@@ -59,6 +61,10 @@ sources:
 
 ## Pulls and potentials
 
+| Advice ([bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467)) |
+| --- |
+| Mimino is an all-round support for Physical teams and can be the ranged controlled operator. |
+
 | Item | Gain ([YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/)) | Conditions |
 | --- | --- | --- |
 | Potential 4 (Artillery Scheduling) | the Ultimate Gain Efficiency this rotation needs drops from 172.19% to 154.97% | compared with potential 0; single target, for the video's rotation only |
@@ -85,6 +91,10 @@ sources:
 | The creator recommends raising Mimino, above all for players without Argent Flow: she supplies two support multipliers that Physical teams lacked. Whether she replaces the 6-star Pogranichnik is, for the creator, a matter of trade-offs. |
 
 ## Level and skills
+
+|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+| --- | --- |
+| Tip | Skill levels: CQB Tactics 9, Counter-Assault Tactic 12, Concentrating Fusillade 10, Direct LoS Firing 12; all talents unlocked. |
 
 |  | [YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/) |
 | --- | --- |
@@ -138,6 +148,11 @@ sources:
 | Tip | As a support, she needs the skills that give buffs, the battle skill and the ultimate, raised first and to Mastery 3; the order is ultimate ≥ battle skill > combo skill > basic attack. |
 
 ## Weapons and gear
+
+|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+| --- | --- |
+| Tip | Weapon: her signature Star of Tomorrow, with Assault first on the Essence. |
+| Tip | Preferred set: Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Pulser Labs Armor Slab; artificing order: Will on the armor and gloves, Secondary Attribute on Eternal Xiranite Bracing Slab and Ultimate Gain Efficiency on Pulser Labs Armor Slab → Ultimate Gain Efficiency on the gloves → the other stats. |
 
 |  | [YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/) |
 | --- | --- |
@@ -278,6 +293,35 @@ sources:
 |  | [一树树](https://www.bilibili.com/video/BV12smmz7E1R/) |
 | --- | --- |
 | Reason | In the creator's view Mimino greatly strengthens the early-game team built on Endministrator: it now has SP recovery, Protection, Susceptibility and healing. |
+
+### Standard Physical team
+
+|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) + [Pogranichnik](/operators/pogranichnik/) + [Mimino](/operators/mimino/) + [Chen Qianyu](/operators/chen-qianyu/) |
+| Note | Endministrator main damage dealer, Pogranichnik SP support, Mimino damage-buff support, Chen Qianyu sub damage dealer |
+
+#### Round one
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key | cast whenever ready |
+| 2 | Mimino | Battle skill move 1 | Number key | opener |
+| 3 | Chen Qianyu | Battle skill | Number key | adds Vulnerability |
+| 4 | Mimino | Combo skill | E |  |
+| 5 | Chen Qianyu | Combo skill | E | right after hers, quickly reaching three Vulnerability stacks |
+| 6 | Endministrator | Battle skill | Number key | Crush, while the Armed DEF-Zone is up; Pogranichnik's battle skill for Breach is the other choice |
+
+#### Round two
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | once the combo skills are ready again |
+| 2 | Chen Qianyu | Battle skill | Number key |  |
+| 3 |  | Combo skill | E | all of them |
+| 4 | Mimino | Ultimate | Hold number key | adds the fourth Vulnerability stack |
+| 5 | Endministrator |  |  | ultimate and battle skill, everything |
+| 6 | Chen Qianyu | Ultimate | Hold number key |  |
 
 ### Physical team with no limited operator
 

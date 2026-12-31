@@ -6,10 +6,12 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "Version 1.7, CN server; 7 guides by YZ-月咒, 唐傀, 大毛猴猴, 爱画画的暮雨, 让你爱上学习, 677不是六七七 (Bilibili, published 2026-11-23 to 2026-12-21; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22, 2026-12-23, 2026-12-31)"
-lastVerified: 2026-12-31
+appliesTo: "Version 1.7, CN server; 8 guides by 凛光暗企鹅, YZ-月咒, 唐傀, 大毛猴猴, 爱画画的暮雨, 让你爱上学习, 677不是六七七 (Bilibili, published 2026-11-23 to 2026-12-24; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22, 2026-12-23, 2026-12-31, 2027-01-01)"
+lastVerified: 2027-01-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "为什么洛茜和小葱能无限循环？洛茜队的本质是什么？【底层逻辑】 (Bilibili, 凛光暗企鹅, 2026-12-24)"
+    url: https://www.bilibili.com/video/BV1zhSHzNEJ3/
   - title: "【超级轮椅】洛茜 x 明河 x 意诀 x 洁尔佩塔| 懒人宝宝核爆轴&装备养成推荐 (Bilibili, YZ-月咒, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1wPSFz5Ey2/
   - title: "【洛茜复刻攻略】尚能饭否？最能体现终末地配队自由度的红色大运！ (Bilibili, 唐傀, 2026-12-16)"
@@ -150,6 +152,15 @@ sources:
 
 ## Teams and rotations
 
+|  | [凛光暗企鹅](https://www.bilibili.com/video/BV1zhSHzNEJ3/) |
+| --- | --- |
+| Reason | Rossi fits so many teams because she asks the least of any core main DPS: an enemy with Vulnerability and Arts Infliction of any element triggers her combo skill, and the combo skill itself adds two Vulnerability stacks. Keep supplying Infliction and it keeps triggering. |
+| Tip | However you swap, the team keeps one Infliction applier and one Vulnerability applier. Rossi's own battle skill is not usually relied on for the Vulnerability, since that throws the ultimate's charging out of step. |
+| Tip | There are two ways to handle Vulnerability: spend it for damage with Mi Fu, Da Pan or Endministrator, or keep it and bring Gilberta, whose ultimate then gives its best buff. Pogranichnik can restore SP with his combo skill when four stacks are consumed. |
+| Reason | Ardelia does not suit Rossi's teams: her combo skill needs an enemy with neither Vulnerability nor Arts Infliction at the Final Strike, the opposite of what these teams aim for. |
+| Reason | The creator advises against Wulfgard too: one more consumed Infliction stack adds only 100% to the 750% multiplier of Si's combo skill and his own damage is modest, so Liino is a better use of the slot. |
+| Reason | Ember, on the other hand, suits these teams well, and the creator has cleared many hard stages that way: her battle skill applies Vulnerability, and when Rossi is hit her combo skill adds a free Knock Down, so a whole loop costs only Si's 100 SP. Her real job is saving SP. |
+
 |  | [唐傀](https://www.bilibili.com/video/BV1pVmUzyEcb/) |
 | --- | --- |
 | Reason | Over the same 60-second burst rotation, Argent Flow, Arcane, Gilberta and Liino have an expected total of 7.87 million damage for a net 685 SP; Rossi, Si, Arcane and Gilberta expect 6 million (6.22 million if the last hit crits) for a net 630 SP. |
@@ -197,7 +208,43 @@ sources:
 | Reason | Rossi and Gilberta go together especially well, so Gilberta is all but indispensable in Rossi's mixed teams. |
 | Tip | Physical teams depend less on Gilberta: any teammate who applies Arts Infliction is enough to start Rossi. |
 
-### Rossi and Argent Flow nuke team
+### 'Lolita' trio + consumer
+
+|  | 凛光暗企鹅 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) + [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) or [Da Pan](/operators/da-pan/) |
+| Note | Perlica applies Infliction, and her combo skill causes Electrification, which triggers Gilberta's combo skill for Lift and Vulnerability; none of the three can be left out, and the fourth spends Vulnerability for more damage |
+| Tip | Leave Gilberta's battle skill unused for the whole round and let Perlica supply the Infliction; with only these three nothing spends Vulnerability, so the Arts Susceptibility of Gilberta's ultimate is always at its maximum. |
+| Tip | The weak point is unsteady Vulnerability: Gilberta's combo skill first puts a circle on the ground and then lifts, and a restless boss walks out of it, so Rossi often has to cast her battle skill twice in a row. |
+
+### Rossi–Camille–Chen Qianyu
+
+|  | 凛光暗企鹅 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Camille](/operators/camille/) or [Arcane](/operators/arcane/) + [Chen Qianyu](/operators/chen-qianyu/) or [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) or [Ember](/operators/ember/) |
+| Note | Camille's Infliction always lands and Chen Qianyu's battle skill hardly ever misses, and she fills the damage gap while ultimates recharge; Ember when survival is hard |
+
+### Rossi–Si loop
+
+|  | 凛光暗企鹅 |
+| --- | --- |
+| Members | [Rossi](/operators/rossi/) + [Si](/operators/si/) |
+| Note | their battle and combo skills form a loop on their own, with no separate Infliction applier; a special advantage in stages that limit operators or skills |
+
+#### Rotation
+
+|  | Operator | Action | Keys (PC) | When and how (凛光暗企鹅) |
+| --- | --- | --- | --- | --- |
+| 1 | Si | Battle skill | Number key | applies Infliction |
+| 2 | Rossi | Battle skill | Number key | applies Vulnerability |
+| 3 | Rossi | Combo skill | E | consumes the Infliction |
+| 4 | Si | Combo skill | E | triggered by the consumed Infliction |
+
+|  | 凛光暗企鹅 |
+| --- | --- |
+| Reason | Rossi and Camille can loop endlessly as a pair too, but as a sub-DPS he is far behind Si, whose combo skill has a very high multiplier. |
+
+### Rossi–Argent Flow nuke team
 
 |  | [YZ-月咒](https://www.bilibili.com/video/BV1wPSFz5Ey2/) |
 | --- | --- |
@@ -430,7 +477,7 @@ sources:
 | Members | [Rossi](/operators/rossi/) + [Perlica](/operators/perlica/) or [Kay](/operators/kay/) or [Si](/operators/si/) or [Camille](/operators/camille/) + [Gilberta](/operators/gilberta/) + [Endministrator](/operators/endministrator/) or [Mi Fu](/operators/mi-fu/) or [Tangtang](/operators/tangtang/) or [Arcane](/operators/arcane/) or [Si](/operators/si/) |
 | Note | the classic line-up in the creator's words; the second slot is the fast Infliction applier; the fourth can be a Vulnerability consumer such as Endministrator or Mi Fu, or a versatile pick such as Tangtang, Arcane in the Intellect form or Si |
 
-### 'Lolita' trio plus Endministrator
+### 'Lolita' trio + Endministrator
 
 |  | 爱画画的暮雨 |
 | --- | --- |
@@ -512,13 +559,13 @@ sources:
 | 1 | Gilberta | Ultimate | Hold number key | before Mi Fu consumes the Vulnerability stacks, to get the full Vulnerability boost |
 | 2 | Rossi | Ultimate | Hold number key |  |
 
-### Camille and Rossi team (no Gilberta)
+### Camille–Rossi team (no Gilberta)
 
 |  | 爱画画的暮雨 |
 | --- | --- |
 | Members | [Camille](/operators/camille/) + [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) or [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) |
 
-### Argent Flow and Rossi team (no Gilberta)
+### Argent Flow–Rossi team (no Gilberta)
 
 |  | 爱画画的暮雨 |
 | --- | --- |
@@ -532,7 +579,7 @@ sources:
 | Members | [Rossi](/operators/rossi/) + [Gilberta](/operators/gilberta/) + [Perlica](/operators/perlica/) or [Ardelia](/operators/ardelia/) or [Argent Flow](/operators/argent-flow/) |
 | Reason | Rossi and Gilberta are good teammates who benefit each other, but they still need a way to produce Arts status effects as a bridge between them. |
 
-### Easy team with Si and Arcane
+### Easy Si–Arcane team
 
 |  | [677不是六七七](https://www.bilibili.com/video/BV12WCnzbEr6/) |
 | --- | --- |
@@ -563,7 +610,7 @@ sources:
 | --- | --- |
 | Tip | Start the next charge round only with two bars of SP and all four combo skills off cooldown, shown by the grey bar under each portrait; in between, basic attack to regain SP and dodge. |
 
-### Easy team with Tangtang and Perlica
+### Easy Tangtang–Perlica team
 
 |  | 677不是六七七 |
 | --- | --- |
@@ -576,7 +623,7 @@ sources:
 | --- | --- |
 | Members | [Argent Flow](/operators/argent-flow/) + [Rossi](/operators/rossi/) + [Mi Fu](/operators/mi-fu/) + [Gilberta](/operators/gilberta/) |
 
-### Si and Rossi team
+### Si–Rossi team
 
 |  | 爱画画的暮雨 |
 | --- | --- |
@@ -590,7 +637,7 @@ sources:
 | Members | [Tangtang](/operators/tangtang/) or [Endministrator](/operators/endministrator/) + [Rossi](/operators/rossi/) + [Perlica](/operators/perlica/) + [Gilberta](/operators/gilberta/) |
 | Note | an older team in the creator's words, but still easy and effective |
 
-### Camille and Rossi double DPS team
+### Camille–Rossi double DPS
 
 |  | 爱画画的暮雨 |
 | --- | --- |

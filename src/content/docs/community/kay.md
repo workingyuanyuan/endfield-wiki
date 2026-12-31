@@ -475,7 +475,7 @@ sources:
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) |
 | Note | Argent Flow as sub-DPS; everyone's weapons and gear are the same as in the other two teams |
 
-### Kay team with one limited operator
+### Kay team, one limited operator
 
 |  | [高蒯滇](https://www.bilibili.com/video/BV1m31bz4ETf/) |
 | --- | --- |
@@ -758,7 +758,7 @@ sources:
 | Kay | Sweet Deal or JET or Raid Comet | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Compressed Slab plus Swordmancer NAV Beacon or Rift Trekker Silver Blade, chosen by how much charge you need; Mastery 3: combo skill, ultimate |
 | Liino | Bedazzling Night Debut or Golden Age | Eternal Xiranite | for the rotation with Arcane in the Will form, all charge: Eternal Xiranite Light Armor, Eternal Xiranite Hands and two Eternal Xiranite Bracing Slab T1, so her ultimate is up after two combo skills; with Arcane in the Intellect form she needs less charge and may swap one Eternal Xiranite Bracing Slab T1 for a main-attribute LYNX Slab; Mastery 3: battle skill, ultimate |
 
-### Si–Arcane–Tangtang with Kay on damage
+### Si–Arcane–Tangtang, Kay on damage
 
 |  | 唐傀 |
 | --- | --- |
@@ -969,14 +969,14 @@ sources:
 | Note | Arcane in the Intellect form |
 | Reason | An Intellect Arcane team can consider Kay too, for a combo skill with an easy trigger that serves as a source of SP. |
 
-### Typhoeus Nature team (pinned chart)
+### Typhoeus Nature team (chart)
 
 |  | 叫我棉被, 终末协约攻略组 |
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) or [Fluorite](/operators/fluorite/) + [Gilberta](/operators/gilberta/) |
 | Note | the pinned chart has Gilberta in the fourth slot, while the video has Liino or Xaihi; control Typhoeus on basic attacks, with SP mainly for Kay, Typhoeus and Arcane |
 
-### Typhoeus main DPS team
+### Typhoeus main DPS
 
 |  | 春风满马 |
 | --- | --- |
@@ -995,7 +995,7 @@ sources:
 | --- | --- | --- | --- |
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Redeemer Seal; skills: ultimate > combo skill > battle skill > basic attack |
 
-### Intellect Arcane main DPS team
+### Intellect Arcane main DPS
 
 |  | 春风满马 |
 | --- | --- |
@@ -1007,7 +1007,7 @@ sources:
 | --- | --- | --- | --- |
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | the same as in the Typhoeus main DPS team |
 
-### Typhoeus–Arcane double DPS team
+### Typhoeus–Arcane double DPS
 
 |  | 春风满马 |
 | --- | --- |

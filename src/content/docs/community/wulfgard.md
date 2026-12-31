@@ -6,11 +6,11 @@ aliases:
   - "ウルフガード攻略"
   - "울프가드 공략"
   - "狼卫攻略"
-appliesTo: "Version 1.3, CN server; 1 guide by bluemushoom, 流曳 (NGA, published 2026-06-26; read 2026-11-30)"
-lastVerified: 2026-11-30
+appliesTo: "Version 1.7, CN server; 1 guide by bluemushoom, 流曳 (NGA, published 2026-12-31; read 2027-01-01)"
+lastVerified: 2027-01-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
-  - title: "[攻略] (更新小刻)角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-06-26)"
+  - title: "[攻略] (一周年完成)全角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-12-31)"
     url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
     url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
@@ -49,12 +49,11 @@ sources:
 
 |  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
 | --- | --- |
-| Tip | Weapons in order: the signature weapon Clannibal, OBJ Velocitous, Wedge. |
+| Tip | Three weapons: Clannibal, his signature by its looks; Star of Tomorrow, marked as the actual best; and OBJ Velocitous. |
+| Tip | Star of Tomorrow: ULT Efficiency comes first on the Essence. |
 | Tip | Clannibal: Infliction comes first on the Essence. |
 | Tip | OBJ Velocitous: ULT Efficiency comes first on the Essence. |
-| Tip | Wedge: Main Attribute comes first on the Essence. |
-| Tip | First choice: Tide Fall Light Armor, Eternal Xiranite Gloves and two Redeemer Seal; Artificing goes to Ultimate Gain Efficiency on the two seals first, then Ultimate Gain Efficiency on the armor and gloves, then Intellect and Strength. |
-| Tip | Wulfgard can keep Tide Fall Light Armor; switching to Redeemer Armor does not pay: he has no use for the extra Intellect, and it adds little Ultimate Gain Efficiency. |
+| Tip | First choice: Tide Fall Light Armor, Eternal Xiranite Gloves and two Redeemer Seal; artificing goes to Ultimate Gain Efficiency on the two seals first, then Ultimate Gain Efficiency on the armor and gloves, then Intellect and Strength. |
 
 ## Teams and rotations
 
@@ -105,4 +104,4 @@ sources:
 |  | bluemushoom, 流曳 |
 | --- | --- |
 | Tip | Wulfgard must be at Potential 5 for this team. |
-| Tip | If Rossi's ultimate is not up, Mi Fu links her combo skill straight into her battle skill once Vulnerability reaches four stacks; her own ultimate fits wherever it suits. |
+| Tip | If Rossi's ultimate is not up, Mi Fu links her combo skill straight into her battle skill once Vulnerability reaches four stacks; her own ultimate can be used flexibly. |
