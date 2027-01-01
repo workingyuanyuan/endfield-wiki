@@ -79090,6 +79090,1014 @@
     "ja": "逆に{op:余烬}はよく合うといい、投稿者は多くの高難度をこの形で突破している。戦技でクラッシュを付けられ、{op:洛茜}が被弾すると連携技が無償で転倒を起こすので、ループ全体で使うのは{op:祀}のSP100だけになる。本当の役割はSPの節約である。",
     "ko": "반대로 {op:余烬}는 아주 잘 맞는다고 하며, 제작자는 여러 고난도 스테이지를 이렇게 깼다. 배틀 스킬로 방어 불능을 걸고, {op:洛茜}가 맞으면 연계 스킬이 공짜로 넘어뜨리기를 일으켜, 순환 전체에 {op:祀}의 스킬 게이지 100만 든다. 진짜 역할은 스킬 게이지 절약이다."
    }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 128,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "選裝備先看幹員的主能力和副能力：所有幹員都是圍繞這兩項設計的，每點主能力加 0.5% 攻擊力，每點副能力加 0.2%；點開能力值旁的三個點就能看到是哪兩項。",
+    "en": "Start from the operator's main and secondary attributes, which everything about an operator is built around: each point of the main attribute adds 0.5% ATK and each point of the secondary 0.2%. The three dots beside the attributes show which two they are.",
+    "ja": "装備選びはまずメイン能力とサブ能力を見る。どのオペレーターもこの2つを軸に作られており、メイン能力1につき攻撃力+0.5%、サブ能力1につき+0.2%。能力値の横の三点を開けばどの2つか分かる。",
+    "ko": "장비는 먼저 주요 능력치와 보조 능력치를 보고 고른다. 모든 오퍼레이터가 이 둘을 중심으로 만들어졌고, 주요 능력치 1마다 공격력 0.5%, 보조 능력치 1마다 0.2%가 오른다. 능력치 옆의 점 세 개를 열면 어느 둘인지 보인다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 258,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "輸出幹員要先看技能倍率，找出傷害來自哪裡：{op:陈千语}的戰技和連攜技倍率都只有 300% 左右，終結技合計約 1600%，所以堆終結技傷害；攻擊力和對應屬性的傷害加成則是通用選擇。",
+    "en": "For a damage dealer, read the skill multipliers to find where the damage comes from: {op:陈千语}'s battle and combo skills are only around 300% each while her ultimate adds up to about 1600%, so stack Ultimate DMG; ATK and the DMG bonus of her own element always work too.",
+    "ja": "アタッカーはスキル倍率を見て、どこでダメージが出ているかを確かめる。{op:陈千语}は戦技も連携技も300%ほどしかなく、必殺技は合計約1600%なので、必殺技ダメージを積む。攻撃力と自分の属性のダメージUPは誰にでも使える選択になる。",
+    "ko": "딜러는 스킬 배율을 보고 피해가 어디서 나오는지 찾는다. {op:陈千语}는 배틀 스킬과 연계 스킬이 각각 300% 정도뿐이고 궁극기는 합계 약 1600%이므로 궁극기 피해를 쌓는다. 공격력과 자기 속성의 피해 보너스는 언제나 쓸 수 있는 선택이다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 328,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "暴擊裝只給技能自帶暴擊加成的幹員，1.7 為止就是{op:洛茜}和{op:伊冯}：只靠裝備，暴擊率最多堆到 50% 左右，收益很低；這兩人 0 潛能就能堆到約 90%。",
+    "en": "Crit gear is only for operators whose own skills add crit, which in 1.7 means {op:洛茜} and {op:伊冯}: gear alone tops out at around 50% CRIT Rate, which gains little, while these two reach about 90% at potential 0.",
+    "ja": "会心装備は、スキル自体に会心の上昇が付くオペレーター、1.7では{op:洛茜}と{op:伊冯}だけに使う。装備だけでは会心率は50%前後が限度で効果が薄いが、この2人は潜在0でも約90%まで届く。",
+    "ko": "치명타 장비는 스킬 자체에 치명타 증가가 있는 오퍼레이터, 1.7 기준으로 {op:洛茜}와 {op:伊冯}에게만 쓴다. 장비만으로는 치명타 확률이 50% 안팎이 한계라 이득이 적지만, 이 둘은 잠재 0에서도 약 90%까지 올라간다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 429,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "靠猛擊或法術爆發打傷害的幹員要堆源石技藝強度；作者認為 1.7 主流的猛擊手是{op:弭弗}和{op:管理员}，法術爆發則是{op:提弗洛斯}，{op:小刻}勉強也算，而{op:明河}主要靠電磁傷害，不算在內。",
+    "en": "Operators who deal their damage through Crush or Arts Burst want Arts Intensity; in 1.7 the creator counts {op:弭弗} and {op:管理员} as the Crush dealers and {op:提弗洛斯} for Arts Burst, with {op:小刻} only loosely so, but not {op:明河}, whose damage is mainly Electric.",
+    "ja": "猛撃やアーツ爆発でダメージを出すオペレーターはアーツ強度を積む。投稿者は1.7の猛撃役を{op:弭弗}と{op:管理员}、アーツ爆発役を{op:提弗洛斯}（{op:小刻}も一応含む）とし、主に電磁ダメージで戦う{op:明河}は数えない。",
+    "ko": "강타나 아츠 폭발로 피해를 내는 오퍼레이터는 오리지늄 아츠 강도를 쌓는다. 제작자는 1.7의 강타 딜러로 {op:弭弗}와 {op:管理员}를, 아츠 폭발 딜러로 {op:提弗洛斯}를 꼽으며({op:小刻}도 넓게 보면 포함), 주로 전기 피해를 내는 {op:明河}는 넣지 않는다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 538,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "主能力配件{piece:生物辅助护板}帶的是意志和智識：{op:庄方宜}的主副能力剛好全對上，收益最大；{op:莱万汀}只對上一項也能帶；像{op:陈千语}這樣一項都對不上的，不建議帶。",
+    "en": "The main-attribute kit {piece:生物辅助护板} carries Will and Intellect: {op:庄方宜} matches both and gains the most, {op:莱万汀} matches only one and can still use it, and operators who match neither, such as {op:陈千语}, are better off without it.",
+    "ja": "メイン能力のアクセサリー{piece:生物辅助护板}には意志と知性が付く。{op:庄方宜}はメインもサブも一致して最も効果が大きく、{op:莱万汀}は片方だけの一致でも使える。{op:陈千语}のようにどちらも合わないなら勧めない。",
+    "ko": "주요 능력치 부품 {piece:生物辅助护板}에는 의지와 지능이 붙는다. {op:庄方宜}는 주요·보조 능력치가 모두 맞아 이득이 가장 크고, {op:莱万汀}는 하나만 맞아도 쓸 수 있다. {op:陈千语}처럼 하나도 맞지 않으면 추천하지 않는다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 605,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "輔助幹員要先決定要治療量還是增益，再看技能說明裡它由哪項能力提供：{op:赛希}的治療吃主能力意志，終結技的增益吃副能力智識；多數玩家要的是增益，所以堆智識和副能力。",
+    "en": "For a support, decide first whether you want healing or the buff, then read in the skill text which attribute drives it: {op:赛希}'s healing scales with Will, her main attribute, and her ultimate's buff with Intellect, her secondary. Most players want the buff, so stack Intellect and Secondary Attribute.",
+    "ja": "サポーターは、回復量が欲しいのかバフが欲しいのかを先に決め、スキル説明でどの能力に左右されるかを見る。{op:赛希}の回復はメイン能力の意志、必殺技のバフはサブ能力の知性で伸びる。多くのプレイヤーが求めるのはバフなので、知性とサブ能力を積む。",
+    "ko": "서포터는 치유량이 필요한지 버프가 필요한지 먼저 정하고, 스킬 설명에서 어느 능력치가 좌우하는지 본다. {op:赛希}의 치유는 주요 능력치인 의지, 궁극기 버프는 보조 능력치인 지능에 비례한다. 대부분의 플레이어가 원하는 것은 버프이므로 지능과 보조 능력치를 쌓는다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 678,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "增益來自終結技的輔助幹員不能只堆增益，終結技充能效率也要夠，否則爆發時終結技還沒充好；門檻要查各幹員的攻略，作者自己的{op:赛希}參考別人的攻略，取約 143%。",
+    "en": "A support whose buff comes from the ultimate cannot stack the buff alone: without enough Ultimate Gain Efficiency the ultimate is not ready when the burst comes. Look up the threshold in a guide for that operator; for {op:赛希} the creator follows another guide and aims for about 143%.",
+    "ja": "バフが必殺技から来るサポーターは、バフだけを積んではいけない。必殺チャージ効率が足りないと、火力を出す場面で必殺技がたまっていない。必要な値は各オペレーターの攻略で調べる。投稿者の{op:赛希}は他の人の攻略に従い約143%にしている。",
+    "ko": "버프가 궁극기에서 나오는 서포터는 버프만 쌓으면 안 된다. 궁극기 충전 효율이 모자라면 폭딜 때 궁극기가 준비되지 않는다. 기준치는 해당 오퍼레이터의 공략에서 찾는다. 제작자의 {op:赛希}는 다른 공략을 참고해 약 143%로 맞췄다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 751,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:梨诺}和{op:赛希}相反：增益由主能力意志提供，治療量由副能力敏捷提供，所以堆主能力，再配夠充能效率。",
+    "en": "{op:梨诺} is the reverse of {op:赛希}: her buff comes from her main attribute, Will, and her healing from her secondary, Agility, so stack the main attribute and add enough Ultimate Gain Efficiency.",
+    "ja": "{op:梨诺}は{op:赛希}と逆で、バフはメイン能力の意志、回復量はサブ能力の敏捷で伸びる。そのためメイン能力を積み、必殺チャージ効率も十分に確保する。",
+    "ko": "{op:梨诺}는 {op:赛希}와 반대다. 버프는 주요 능력치인 의지, 치유량은 보조 능력치인 민첩에서 나오므로 주요 능력치를 쌓고 궁극기 충전 효율도 충분히 챙긴다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 828,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "{op:佩丽卡}靠導電提供增益，所以堆源石技藝強度；作者估算 123 點能讓 1 級導電的 12% 增傷提高到接近 20%。{op:骏卫}的碎甲和{op:诀}的腐蝕也能這樣增強。",
+    "en": "{op:佩丽卡} supports through Electrification, so give her Arts Intensity; by the creator's estimate 123 points raise the 12% of level-1 Electrification to nearly 20%. {op:骏卫}'s Breach and the Corrosion of {op:诀} can be strengthened the same way.",
+    "ja": "{op:佩丽卡}は感電で味方を支えるので、アーツ強度を積む。投稿者の見積もりでは、123あればレベル1の感電の12%が20%近くまで上がる。{op:骏卫}の破砕や{op:诀}の腐食も同じように強化できる。",
+    "ko": "{op:佩丽卡}는 감전으로 아군을 지원하므로 오리지늄 아츠 강도를 쌓는다. 제작자의 추산으로는 123이면 1레벨 감전의 12%가 20% 가까이 오른다. {op:骏卫}의 갑옷 파괴와 {op:诀}의 부식도 같은 방법으로 강화할 수 있다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 915,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "承傷幹員要均衡：只堆治療量會被一招秒掉，只堆生命值又回不上來，所以力量和意志都要拉，也可以選帶減傷詞條的裝備；用雙手劍的幹員可帶{weapon:终点之声}，同時給力量、生命值和治療，作者說很好用。",
+    "en": "Balance a tank: with healing alone one hit kills, and with HP alone the heals cannot keep up, so raise both Strength and Will; gear with damage reduction works too. For a greatsword user, {weapon:终点之声} covers Strength, HP and healing at once, and the creator finds it very handy.",
+    "ja": "盾役はバランスよく積む。回復量だけでは一撃で倒され、HPだけでは回復が追いつかないので、筋力と意志の両方を上げる。ダメージ軽減の付いた装備もよい。両手剣を使うなら{weapon:终点之声}が筋力・HP・回復をまとめて補い、投稿者は使いやすいと言う。",
+    "ko": "탱커는 고르게 쌓는다. 치유량만 쌓으면 한 방에 쓰러지고 생명력만 쌓으면 회복이 따라가지 못하므로 힘과 의지를 모두 올린다. 피해 감소 옵션이 있는 장비도 좋다. 양손검을 쓰는 오퍼레이터라면 {weapon:终点之声}가 힘, 생명력, 치유를 한꺼번에 채워 제작자가 쓰기 좋다고 한다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 1015,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "技能能施加脆弱、增幅等效果的輔助可以穿{gear:长息}，觸發後隊友增傷 16%；效果不能重複觸發，隊裡有人穿了，其他輔助就專心堆自己的增益；沒人穿時，再比較堆增益能否勝過這 16%。",
+    "en": "A support whose skills apply effects such as Susceptibility or Amp can wear {gear:长息}, which then raises teammates' damage by 16%. It does not stack, so once one member wears it the other supports should stack their own buff; if nobody does, weigh whether stacking the buff beats that 16%.",
+    "ja": "脆弱や増幅などを付けられるサポーターは{gear:长息}を着られ、発動すると味方の与ダメージが16%上がる。重複しないので、誰かが着ていれば他のサポーターは自分のバフに専念する。誰も着ていなければ、バフを積む方がこの16%を上回るかを比べる。",
+    "ko": "취약이나 증폭 같은 효과를 거는 서포터는 {gear:长息}을 입을 수 있고, 발동하면 팀원의 피해가 16% 오른다. 중복되지 않으므로 누군가 입었다면 다른 서포터는 자기 버프를 쌓는다. 아무도 입지 않았다면 버프를 쌓는 쪽이 이 16%보다 나은지 따져 본다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 1096,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "先鋒就穿{gear:拓荒}：技能回復技力後全隊增傷 16%。{op:卡缪}還能施加脆弱和虛弱，兩套都能觸發：隊裡有其他先鋒時穿{gear:长息}，只有他一名先鋒時穿{gear:拓荒}。",
+    "en": "Put Vanguards in {gear:拓荒}: when their skills restore SP, the whole team deals 16% more. {op:卡缪} also applies Susceptibility and Weaken, so he can trigger either set: {gear:长息} when the team has another Vanguard, {gear:拓荒} when he is the only one.",
+    "ja": "先鋒には{gear:拓荒}を着せる。スキルでSPを回復するとチーム全体の与ダメージが16%上がる。{op:卡缪}は脆弱と虚弱も付けられ、どちらのセットも発動できる。ほかに先鋒がいれば{gear:长息}、彼だけなら{gear:拓荒}にする。",
+    "ko": "뱅가드에게는 {gear:拓荒}을 입힌다. 스킬로 스킬 게이지를 회복하면 팀 전체 피해가 16% 오른다. {op:卡缪}는 취약과 허약도 걸 수 있어 두 세트 모두 발동한다. 다른 뱅가드가 있으면 {gear:长息}, 그 혼자면 {gear:拓荒}을 입힌다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 1203,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "作者挑套裝的步驟：先按主能力篩選，再留下自己能觸發效果的套裝，最後看詞條合適的能不能湊滿三件。{op:陈千语}這樣篩下來剩{gear:点剑}、{gear:50式应龙}和{gear:清波}。",
+    "en": "How the creator picks a set: filter by main attribute, keep the sets whose effect the operator can trigger, then see whether three pieces with fitting stats exist. For {op:陈千语} that leaves {gear:点剑}, {gear:50式应龙} and {gear:清波}.",
+    "ja": "投稿者のセットの選び方：まずメイン能力で絞り込み、効果を自分で発動できるセットを残し、最後に合うステータスの装備が3点そろうかを見る。{op:陈千语}なら{gear:点剑}、{gear:50式应龙}、{gear:清波}が残る。",
+    "ko": "제작자가 세트를 고르는 순서: 먼저 주요 능력치로 거르고, 효과를 직접 발동할 수 있는 세트만 남긴 뒤, 옵션이 맞는 장비가 3부위 모이는지 본다. {op:陈千语}라면 {gear:点剑}, {gear:50式应龙}, {gear:清波}가 남는다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 1410,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "三套怎麼選看用途：想快點打出失衡用{gear:点剑}；傳統物理隊圍繞{op:陈千语}的連攜技轉，用縮短連攜技冷卻的{gear:清波}；只想讓她傷害更高就用{gear:50式应龙}。",
+    "en": "Which of the three depends on the job: {gear:点剑} to Stagger faster; {gear:清波} in the traditional Physical team, which revolves around {op:陈千语}'s combo skill, because it shortens that cooldown; {gear:50式应龙} simply for more damage from her.",
+    "ja": "3つは用途で選ぶ。早くブレイクさせたいなら{gear:点剑}。{op:陈千语}の連携技を軸に回る従来の物理チームなら、連携技のクールタイムを縮める{gear:清波}。彼女のダメージを上げたいだけなら{gear:50式应龙}。",
+    "ko": "셋 중 무엇을 쓸지는 용도에 달렸다. 적을 빨리 불균형에 빠뜨리려면 {gear:点剑}, {op:陈千语}의 연계 스킬을 중심으로 도는 전통적인 물리 파티라면 연계 스킬 쿨타임을 줄이는 {gear:清波}, 그녀의 피해만 올리고 싶다면 {gear:50式应龙}을 쓴다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 1448,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "湊滿三件後，第四件優先從不屬於任何套裝的獨立裝備裡挑，因為數值給得最高；{op:陈千语}可用{piece:纾难护手}，帶敏捷和終結技傷害。",
+    "en": "With three set pieces on, look for the fourth among standalone gear that belongs to no set, since its values are the highest; for {op:陈千语} that is {piece:纾难护手}, with Agility and Ultimate DMG.",
+    "ja": "3点そろえたら、4点目はどのセットにも属さない単品から優先して選ぶ。数値が最も高いからである。{op:陈千语}なら敏捷と必殺技ダメージが付く{piece:纾难护手}が使える。",
+    "ko": "3부위를 맞췄으면 네 번째는 어느 세트에도 속하지 않는 단품에서 먼저 고른다. 수치가 가장 높기 때문이다. {op:陈千语}라면 민첩과 궁극기 피해가 붙은 {piece:纾难护手}를 쓸 수 있다."
+   }
+  },
+  {
+   "source": "butterflycore-beginner",
+   "kind": "tip",
+   "at": 1504,
+   "topic": "gear",
+   "text": {
+    "zh-tw": "有上限的增益堆到剛好就好：{op:米米诺}終結技的脆弱加成在意志 600 點吃滿；作者一開始有 690 點左右，便把一個配件換成充能，讓意志剛好落在 600，其餘全給充能效率。",
+    "en": "Stack a capped buff just to its cap: the Susceptibility bonus of {op:米米诺}'s ultimate is full at 600 Will. The creator started at around 690, swapped one kit for a charge one to land right at 600, and put everything else into Ultimate Gain Efficiency.",
+    "ja": "上限のあるバフは、ちょうど上限まで積めばよい。{op:米米诺}の必殺技の脆弱の上乗せは意志600で最大になる。投稿者は最初690ほどあったので、アクセサリーを1つチャージ用に替えて600ちょうどにし、残りはすべて必殺チャージ効率に回した。",
+    "ko": "상한이 있는 버프는 딱 상한까지만 쌓으면 된다. {op:米米诺} 궁극기의 취약 추가분은 의지 600에서 최대가 된다. 제작자는 처음에 690쯤이어서 부품 하나를 충전용으로 바꿔 600에 맞추고, 나머지는 모두 궁극기 충전 효율에 썼다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "team",
+   "at": 161,
+   "key": "九条免费物理队",
+   "label": {
+    "zh-tw": "免費米米諾物理隊",
+    "en": "Free Mimino Physical team",
+    "ja": "無料ミミノ物理チーム",
+    "ko": "무료 미미노 물리 파티"
+   },
+   "members": [
+    [
+     "管理员"
+    ],
+    [
+     "陈千语"
+    ],
+    [
+     "米米诺"
+    ],
+    [
+     "骏卫"
+    ]
+   ],
+   "note": {
+    "zh-tw": "作者稱剛入坑就能組；{op:陈千语}和{op:米米诺}疊破防，{op:管理员}用猛擊吃掉，{op:骏卫}回復技力",
+    "en": "the creator says a new account can field it; {op:陈千语} and {op:米米诺} stack Vulnerability, {op:管理员} spends it with Crush, {op:骏卫} restores SP",
+    "ja": "始めたばかりでも組めると投稿者は言う。{op:陈千语}と{op:米米诺}がクラッシュを重ね、{op:管理员}が猛撃で消費し、{op:骏卫}がSPを回復する",
+    "ko": "제작자는 갓 시작해도 짤 수 있다고 한다. {op:陈千语}와 {op:米米诺}가 방어 불능을 쌓고 {op:管理员}가 강타로 소모하며 {op:骏卫}가 스킬 게이지를 회복한다"
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "at": 28,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "物理隊只要記住兩件事：誰先疊破防、誰來吃破防；破防最多 4 層，超出的就浪費了。",
+    "en": "A Physical team comes down to two questions: who stacks Vulnerability first, and who spends it. It caps at four stacks, and anything beyond is wasted.",
+    "ja": "物理チームで覚えることは2つだけ。誰が先にクラッシュを重ね、誰が消費するか。クラッシュは最大4段階で、超えた分は無駄になる。",
+    "ko": "물리 파티는 두 가지만 기억하면 된다. 누가 먼저 방어 불능을 쌓고, 누가 소모하는가. 방어 불능은 최대 4스택이며 넘치는 만큼은 낭비된다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "at": 126,
+   "topic": "build",
+   "text": {
+    "zh-tw": "猛擊是物理隊的主要輸出，傷害也跟著幹員等級走，作者建議把打猛擊的幹員練到 90 級，傷害才能到最高。",
+    "en": "Crush is a Physical team's main damage and also scales with the operator's level, so the creator advises taking your Crush dealer to level 90 to get the most out of it.",
+    "ja": "猛撃は物理チームの主な火力で、オペレーターのレベルにも左右される。投稿者は、ダメージを最大にするには猛撃役をレベル90まで育てるべきだと言う。",
+    "ko": "강타는 물리 파티의 주된 딜이며 오퍼레이터 레벨에도 좌우된다. 제작자는 피해를 최대로 내려면 강타 담당을 90레벨까지 키우라고 한다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "at": 133,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "碎甲提高敵人受到的物理傷害，但有時限，等級越高持續越久，要在時間內打出猛擊；不想打碎甲也行，作者說有{op:明河}的物理隊不靠碎甲傷害也很可觀，看怪物血量和機制選打法。",
+    "en": "Breach makes the enemy take more Physical damage but runs out, lasting longer at higher levels, so land the Crush while it holds. You can also skip it: with {op:明河} a Physical team hits hard even without Breach, the creator says, so choose by the enemy's HP and mechanics.",
+    "ja": "破砕は敵の受ける物理ダメージを上げるが時間制限があり、レベルが高いほど長く続く。その間に猛撃を当てる。破砕を使わなくてもよく、{op:明河}がいる物理チームは破砕なしでも十分な火力が出ると投稿者は言う。敵のHPとギミックに合わせて選ぶ。",
+    "ko": "갑옷 파괴는 적이 받는 물리 피해를 올리지만 시간제한이 있고 레벨이 높을수록 오래간다. 그 안에 강타를 넣는다. 쓰지 않아도 된다. 제작자는 {op:明河}가 있는 물리 파티는 갑옷 파괴 없이도 피해가 상당하다고 하며, 적의 생명력과 기믹을 보고 고르라고 한다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "reason",
+   "at": 189,
+   "topic": "team:九条免费物理队",
+   "text": {
+    "zh-tw": "{op:管理员}想打高傷害就要常常打碎源石結晶：附著結晶的敵人受到的物理傷害提高 20%，消耗結晶後自身攻擊力提高 30%，潛能還會把一半攻擊加成分給隊友。",
+    "en": "For high damage {op:管理员} should break Originium Crystals often, the creator explains: an enemy with one attached takes 20% more Physical damage, consuming it gives {op:管理员} 30% ATK, and a potential passes half of that ATK on to teammates.",
+    "ja": "投稿者の説明：{op:管理员}で高いダメージを出すには、源石結晶をこまめに砕く。結晶の付いた敵は受ける物理ダメージが20%上がり、消費すると自身の攻撃力が30%上がり、潜在でその上昇の半分が味方にも渡る。",
+    "ko": "제작자의 설명: {op:管理员}로 높은 피해를 내려면 오리지늄 결정을 자주 깨야 한다. 결정이 붙은 적은 물리 피해를 20% 더 받고, 결정을 소모하면 자신의 공격력이 30% 오르며, 잠재 능력으로 그 절반이 팀원에게도 간다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "reason",
+   "at": 206,
+   "topic": "team:九条免费物理队",
+   "text": {
+    "zh-tw": "帶{op:骏卫}是為了回復技力：猛擊或他的戰技吃掉 3 層以上破防後，連攜技能回 35 點；戰技吃掉 4 層時，本身也最多回 35 點；隊伍觸發物理異常後，他的終結技最多還能回 90 點。",
+    "en": "{op:骏卫} is there for the SP: once a Crush or his own battle skill has consumed three or more Vulnerability stacks, his combo skill restores 35; the battle skill itself also restores up to 35 when it consumes four; and after the team triggers a Physical Status his ultimate restores up to 90 more.",
+    "ja": "{op:骏卫}を入れるのはSP回復のため。猛撃か彼の戦技がクラッシュを3段階以上消費すると連携技で35回復する。戦技が4段階を消費したときは戦技自体でも最大35回復し、チームが物理異常を起こした後なら必殺技でさらに最大90回復する。",
+    "ko": "{op:骏卫}를 넣는 이유는 스킬 게이지 회복이다. 강타나 그의 배틀 스킬이 방어 불능을 3스택 이상 소모하면 연계 스킬로 35를 회복한다. 배틀 스킬이 4스택을 소모하면 그 자체로도 최대 35를 회복하고, 팀이 물리 이상을 일으킨 뒤에는 궁극기로 최대 90을 더 회복한다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "rotation",
+   "at": 254,
+   "team": "九条免费物理队",
+   "variant": {
+    "zh-tw": "第一次四層碎甲",
+    "en": "the first four-stack Breach",
+    "ja": "最初の4段階破砕",
+    "ko": "첫 4스택 갑옷 파괴"
+   },
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "战技",
+     "note": {
+      "zh-tw": "起手；手雷很容易丟空，丟空就沒有連攜技",
+      "en": "opens; the grenade misses easily, and then there is no combo skill",
+      "ja": "開幕。手榴弾は外しやすく、外すと連携技が出ない",
+      "ko": "시작. 수류탄은 빗나가기 쉽고, 빗나가면 연계 스킬이 나오지 않는다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "战技>连携技",
+     "note": {
+      "zh-tw": "同時觸發{op:米米诺}和{op:管理员}的連攜技",
+      "en": "triggers both {op:米米诺}'s and {op:管理员}'s combo skills",
+      "ja": "{op:米米诺}と{op:管理员}の連携技を同時に発動させる",
+      "ko": "{op:米米诺}와 {op:管理员}의 연계 스킬을 함께 발동시킨다"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "連攜技結束時才掛上破防",
+      "en": "Vulnerability goes on only when this combo skill ends",
+      "ja": "クラッシュが付くのは連携技が終わったとき",
+      "ko": "연계 스킬이 끝나야 방어 불능이 붙는다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "疊第四層破防，然後等隊友的連攜技冷卻好",
+      "en": "the fourth Vulnerability stack; then wait for the combo skills to come off cooldown",
+      "ja": "クラッシュを4段階目にし、味方の連携技のクールタイムを待つ",
+      "ko": "방어 불능 4스택째. 이후 팀원의 연계 스킬 쿨타임을 기다린다"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "战技",
+     "note": {
+      "zh-tw": "打出碎甲",
+      "en": "for Breach",
+      "ja": "破砕を与える",
+      "ko": "갑옷 파괴를 건다"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "战技"
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "觸發{op:管理员}的連攜技",
+      "en": "triggers {op:管理员}'s combo skill",
+      "ja": "{op:管理员}の連携技を発動させる",
+      "ko": "{op:管理员}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技>战技",
+     "note": {
+      "zh-tw": "觸發{op:陈千语}的連攜技",
+      "en": "triggers {op:陈千语}'s combo skill",
+      "ja": "{op:陈千语}の連携技を発動させる",
+      "ko": "{op:陈千语}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "觸發{op:米米诺}的連攜技",
+      "en": "triggers {op:米米诺}'s combo skill",
+      "ja": "{op:米米诺}の連携技を発動させる",
+      "ko": "{op:米米诺}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技>战技",
+     "note": {
+      "zh-tw": "再等隊友的連攜技冷卻好",
+      "en": "then wait for the combo skills again",
+      "ja": "再び味方の連携技のクールタイムを待つ",
+      "ko": "다시 팀원의 연계 스킬 쿨타임을 기다린다"
+     }
+    }
+   ]
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "rotation",
+   "at": 297,
+   "team": "九条免费物理队",
+   "variant": {
+    "zh-tw": "兩次四層猛擊",
+    "en": "two four-stack Crushes",
+    "ja": "4段階の猛撃を2回",
+    "ko": "4스택 강타 두 번"
+   },
+   "steps": [
+    {
+     "who": "米米诺",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "掛破防，觸發{op:陈千语}和{op:管理员}的連攜技",
+      "en": "applies Vulnerability and triggers {op:陈千语}'s and {op:管理员}'s combo skills",
+      "ja": "クラッシュを付け、{op:陈千语}と{op:管理员}の連携技を発動させる",
+      "ko": "방어 불능을 걸고 {op:陈千语}와 {op:管理员}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "陈千语",
+     "do": "连携技"
+    },
+    {
+     "who": "管理员",
+     "do": "连携技"
+    },
+    {
+     "who": "陈千语",
+     "do": "终结技",
+     "note": {
+      "zh-tw": "吃結晶的增傷；之後處決敵人",
+      "en": "with the crystal's damage increase on the enemy; then land a Finisher",
+      "ja": "結晶による被ダメージ上昇を受けさせて撃つ。その後に終撃",
+      "ko": "결정의 피해 증가를 받게 하고 쓴다. 이후 처형"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第一次四層猛擊",
+      "en": "the first four-stack Crush",
+      "ja": "1回目の4段階猛撃",
+      "ko": "첫 번째 4스택 강타"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "回復技力",
+      "en": "restores SP",
+      "ja": "SPを回復する",
+      "ko": "스킬 게이지 회복"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "二段战技",
+     "note": {
+      "zh-tw": "先掛破防",
+      "en": "Vulnerability first",
+      "ja": "先にクラッシュを付ける",
+      "ko": "먼저 방어 불능을 건다"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "终结技"
+    },
+    {
+     "who": "米米诺",
+     "do": "战技"
+    },
+    {
+     "who": "陈千语",
+     "do": "战技",
+     "note": {
+      "zh-tw": "觸發{op:米米诺}的連攜技",
+      "en": "triggers {op:米米诺}'s combo skill",
+      "ja": "{op:米米诺}の連携技を発動させる",
+      "ko": "{op:米米诺}의 연계 스킬을 발동시킨다"
+     }
+    },
+    {
+     "who": "米米诺",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "等它結束再繼續",
+      "en": "let it finish before going on",
+      "ja": "終わるのを待ってから次へ",
+      "ko": "끝나기를 기다렸다가 이어 간다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "连携技>终结技",
+     "note": {
+      "zh-tw": "終結技打碎結晶",
+      "en": "the ultimate breaks the crystal",
+      "ja": "必殺技で結晶を砕く",
+      "ko": "궁극기로 결정을 깨뜨린다"
+     }
+    },
+    {
+     "who": "管理员",
+     "do": "战技",
+     "note": {
+      "zh-tw": "第二次四層猛擊",
+      "en": "the second four-stack Crush",
+      "ja": "2回目の4段階猛撃",
+      "ko": "두 번째 4스택 강타"
+     }
+    },
+    {
+     "who": "骏卫",
+     "do": "连携技",
+     "note": {
+      "zh-tw": "循環結束，下一輪重複",
+      "en": "ends the loop; repeat",
+      "ja": "ここで1周。次も同じ",
+      "ko": "한 바퀴 끝. 다음도 반복"
+     }
+    }
+   ]
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "at": 327,
+   "topic": "team:九条免费物理队",
+   "text": {
+    "zh-tw": "照這個循環打，技力完全不缺，{op:米米诺}的戰技丟空一次也無妨，再丟一個就好；最難的是讓最後的終結技和猛擊打進碎甲時間內，多打幾輪就會。",
+    "en": "In this loop SP never runs short, so if {op:米米诺}'s battle skill misses once, just throw another. The hardest part is fitting the last ultimate and Crush inside the Breach, which comes with a few rounds of practice.",
+    "ja": "このループならSPはまったく不足しないので、{op:米米诺}の戦技を1回外してももう1回投げればよい。最も難しいのは最後の必殺技と猛撃を破砕の時間内に入れることで、何周か練習すれば身につく。",
+    "ko": "이 순환에서는 스킬 게이지가 전혀 모자라지 않으므로 {op:米米诺}의 배틀 스킬이 한 번 빗나가도 다시 던지면 된다. 가장 어려운 점은 마지막 궁극기와 강타를 갑옷 파괴 시간 안에 넣는 것이며, 몇 바퀴 연습하면 익힌다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "at": 341,
+   "topic": "team:九条免费物理队",
+   "text": {
+    "zh-tw": "對付血量不高的小怪或多目標，三個人的戰技加連攜技，再打一次猛擊就夠了。",
+    "en": "Against low-HP enemies or groups, three members' battle and combo skills followed by one Crush are enough.",
+    "ja": "HPの低い雑魚や複数の敵には、3人の戦技と連携技に猛撃を1回加えれば十分。",
+    "ko": "생명력이 낮은 잡몹이나 다수의 적에게는 세 명의 배틀 스킬과 연계 스킬에 강타 한 번이면 충분하다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "at": 403,
+   "topic": "team:九条免费物理队",
+   "text": {
+    "zh-tw": "記得調整連攜技的觸發順序：{op:陈千语}放最前面，{op:管理员}放最後，操作更方便。",
+    "en": "Remember to change the combo skill order: {op:陈千语} first and {op:管理员} last makes the team easier to play.",
+    "ja": "連携技の発動順を変えておく。{op:陈千语}を先頭、{op:管理员}を最後にすると操作しやすい。",
+    "ko": "연계 스킬 발동 순서를 바꿔 둔다. {op:陈千语}를 맨 앞, {op:管理员}를 맨 뒤에 두면 조작하기 편하다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "at": 350,
+   "topic": "build",
+   "text": {
+    "zh-tw": "作者的圖卡：主力輸出的技能升到專精 3，副輸出升到 9 級即可，輔助只專精必要技能。{op:管理员}的順序是連攜技＞終結技＞戰技＞普攻，{op:陈千语}和{op:骏卫}是終結技＞戰技＝連攜技＞普攻，{op:米米诺}前三項同級，最後普攻。",
+    "en": "From the creator's chart: take the main DPS's skills to Mastery 3, a sub-DPS's to level 9, and a support's only where needed. {op:管理员}: combo skill > ultimate > battle skill > basic attack; {op:陈千语} and {op:骏卫}: ultimate > battle skill = combo skill > basic attack; {op:米米诺}: those three equally, the basic attack last.",
+    "ja": "投稿者の図より：メインアタッカーのスキルは特化3、サブアタッカーはレベル9でよく、サポーターは必要なスキルだけ特化する。{op:管理员}は連携技＞必殺技＞戦技＞通常攻撃、{op:陈千语}と{op:骏卫}は必殺技＞戦技＝連携技＞通常攻撃、{op:米米诺}はこの3つが同列で通常攻撃が最後。",
+    "ko": "제작자의 표: 메인 딜러의 스킬은 마스터리 3, 서브 딜러는 9레벨이면 되고, 서포터는 필요한 스킬만 마스터리한다. {op:管理员}는 연계 스킬＞궁극기＞배틀 스킬＞일반 공격, {op:陈千语}와 {op:骏卫}는 궁극기＞배틀 스킬＝연계 스킬＞일반 공격, {op:米米诺}는 앞의 셋이 같고 일반 공격이 마지막이다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "build",
+   "at": 349,
+   "team": "九条免费物理队",
+   "operator": "管理员",
+   "weapons": [
+    "宏愿",
+    "显赫声名"
+   ],
+   "gear": [
+    "旧锋"
+   ],
+   "note": {
+    "zh-tw": "省事就直接穿四件{gear:旧锋}，不虧傷害；想換的話，護甲可換成帶物理傷害的{gear:点剑}護甲，或把一個配件換成{piece:碾骨面具}",
+    "en": "four {gear:旧锋} pieces is the easy choice and loses no damage; to vary it, swap the armor for a {gear:点剑} one with Physical DMG, or one kit for {piece:碾骨面具}",
+    "ja": "手軽に済ませるなら{gear:旧锋}4点でよく、ダメージも損しない。替えるなら、胴を物理ダメージの付く{gear:点剑}の胴に、またはアクセサリー1つを{piece:碾骨面具}にする",
+    "ko": "간단히 하려면 {gear:旧锋} 4부위면 되고 피해 손해도 없다. 바꾸려면 방어구를 물리 피해가 붙은 {gear:点剑} 방어구로, 또는 부품 하나를 {piece:碾骨面具}로 한다"
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "build",
+   "at": 361,
+   "team": "九条免费物理队",
+   "operator": "陈千语",
+   "weapons": [
+    "狼之绯",
+    "光荣记忆"
+   ],
+   "gear": [
+    "点剑",
+    "50式应龙"
+   ],
+   "note": {
+    "zh-tw": "{piece:点剑战术手甲}、{piece:点剑短刃}兩個，加充能用的{piece:50式应龙重甲·壹型}；或{gear:50式应龙}三件加{piece:纾难护手}",
+    "en": "{piece:点剑战术手甲} and two {piece:点剑短刃}, plus {piece:50式应龙重甲·壹型} for charge; or three {gear:50式应龙} pieces plus {piece:纾难护手}",
+    "ja": "{piece:点剑战术手甲}と{piece:点剑短刃}2つに、チャージ用の{piece:50式应龙重甲·壹型}。または{gear:50式应龙}3点と{piece:纾难护手}",
+    "ko": "{piece:点剑战术手甲}와 {piece:点剑短刃} 두 개에 충전용 {piece:50式应龙重甲·壹型}. 또는 {gear:50式应龙} 3부위에 {piece:纾难护手}"
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "build",
+   "at": 377,
+   "team": "九条免费物理队",
+   "operator": "米米诺",
+   "weapons": [
+    "明日之星"
+   ],
+   "gear": [
+    "长息"
+   ],
+   "note": {
+    "zh-tw": "三件充能裝加一個主詞條為意志、副詞條不限的配件：{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板·壹型}、{piece:长息加固板}；作者說意志要堆到 600 才能吃滿終結技的脆弱加成",
+    "en": "three charge pieces plus one kit whose first attribute is Will, the second being free: {piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板·壹型}, {piece:长息加固板}; the creator says it takes 600 Will to get the full Susceptibility bonus of her ultimate",
+    "ja": "チャージ装備3点と、1つ目の能力値が意志のアクセサリー1つ（2つ目は問わない）：{piece:长息轻护甲}、{piece:长息重手甲}、{piece:长息加固板·壹型}、{piece:长息加固板}。必殺技の脆弱の上乗せを最大にするには意志が600必要だと投稿者は言う",
+    "ko": "충전 장비 3부위에 첫 번째 능력치가 의지인 부품 하나(두 번째는 무관): {piece:长息轻护甲}, {piece:长息重手甲}, {piece:长息加固板·壹型}, {piece:长息加固板}. 제작자는 궁극기의 취약 추가분을 최대로 받으려면 의지가 600 필요하다고 한다"
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "build",
+   "at": 391,
+   "team": "九条免费物理队",
+   "operator": "骏卫",
+   "weapons": [
+    "热熔切割器",
+    "不知归"
+   ],
+   "gear": [
+    "拓荒"
+   ],
+   "note": {
+    "zh-tw": "{piece:拓荒减重护甲}、{piece:拓荒减重护手}、{piece:拓荒压合板}，第四件再帶一個{piece:拓荒压合板}或換成{piece:长息加固板·壹型}，也可以改堆源石技藝強度來加強碎甲",
+    "en": "{piece:拓荒减重护甲}, {piece:拓荒减重护手}, {piece:拓荒压合板}; the fourth piece is a second {piece:拓荒压合板} or {piece:长息加固板·壹型}, or use the slot for more Arts Intensity to strengthen Breach",
+    "ja": "{piece:拓荒减重护甲}、{piece:拓荒减重护手}、{piece:拓荒压合板}。4点目は{piece:拓荒压合板}をもう1つか{piece:长息加固板·壹型}。この枠でアーツ強度を積んで破砕を強めてもよい",
+    "ko": "{piece:拓荒减重护甲}, {piece:拓荒减重护手}, {piece:拓荒压合板}. 네 번째는 {piece:拓荒压合板} 하나 더 또는 {piece:长息加固板·壹型}이며, 이 자리에 오리지늄 아츠 강도를 쌓아 갑옷 파괴를 강화해도 된다"
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "reply": 327899025888,
+   "topic": "team:九条免费物理队",
+   "text": {
+    "zh-tw": "{op:骏卫}的武器，作者說低潛能時{weapon:热熔切割器}較強，滿潛時與{weapon:不知归}持平。",
+    "en": "On {op:骏卫}'s weapon, the creator says {weapon:热熔切割器} is stronger at low potential and level with {weapon:不知归} at max potential.",
+    "ja": "{op:骏卫}の武器は、潜在が低いうちは{weapon:热熔切割器}が強く、潜在最大で{weapon:不知归}と並ぶと投稿者は言う。",
+    "ko": "{op:骏卫}의 무기는 잠재가 낮을 때 {weapon:热熔切割器}가 더 강하고, 최대 잠재에서 {weapon:不知归}와 비슷해진다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "reply": 328183206112,
+   "topic": "team:九条免费物理队",
+   "text": {
+    "zh-tw": "第四個位置在{op:骏卫}和{op:余烬}之間選時，想主玩物理就選{op:骏卫}；{op:余烬}比較通用、簡單，但{op:骏卫}的潛能更有用。",
+    "en": "Choosing between {op:骏卫} and {op:余烬} for the fourth slot: take {op:骏卫} if Physical is what you mainly play. {op:余烬} is more general and simpler, but {op:骏卫}'s potentials are more useful.",
+    "ja": "4人目を{op:骏卫}と{op:余烬}で迷うなら、物理を主に遊ぶ人は{op:骏卫}。{op:余烬}のほうが汎用的で簡単だが、潜在は{op:骏卫}のほうが役に立つ。",
+    "ko": "네 번째 자리를 {op:骏卫}와 {op:余烬} 중에서 고른다면, 물리를 주로 할 사람은 {op:骏卫}를 고른다. {op:余烬}는 더 범용적이고 쉽지만 잠재 능력은 {op:骏卫} 쪽이 더 쓸모 있다."
+   }
+  },
+  {
+   "source": "jiutiao-beginner",
+   "kind": "tip",
+   "reply": 328038780880,
+   "topic": "team:九条免费物理队",
+   "text": {
+    "zh-tw": "{op:米米诺}的手雷瞄準的是丟出時敵人所在的位置，敵人稍微移動就會落空。",
+    "en": "{op:米米诺}'s grenade aims at the spot where the enemy stood when she threw it, so it misses if the enemy moves even a little.",
+    "ja": "{op:米米诺}の手榴弾は投げた時点の敵の位置を狙うので、敵が少し動いただけで外れる。",
+    "ko": "{op:米米诺}의 수류탄은 던진 순간 적이 있던 자리를 노리므로 적이 조금만 움직여도 빗나간다."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "pull",
+   "at": 259,
+   "text": {
+    "zh-tw": "有{op:洁尔佩塔}或{op:祀}的玩家，作者很推薦抽一個{op:洛茜}，再隨便搭兩名幹員就有不錯的表現；兩人都沒有的話優先級不高，除非就是喜歡她。",
+    "en": "The creator recommends one copy of {op:洛茜} to players who have {op:洁尔佩塔} or {op:祀}: add any two others and she already does well. Without either, her priority is low, unless you simply like her.",
+    "ja": "{op:洁尔佩塔}か{op:祀}を持っているなら、投稿者は{op:洛茜}を1人引くことを強く勧める。あとは適当に2人足すだけで十分に働く。どちらもいなければ優先度は低いが、好きなら引いてよい。",
+    "ko": "{op:洁尔佩塔}나 {op:祀}가 있다면 제작자는 {op:洛茜}를 한 명 뽑기를 권한다. 아무나 두 명 더 넣어도 제 몫을 한다. 둘 다 없으면 우선순위가 낮지만, 좋아한다면 뽑아도 된다."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "pull",
+   "at": 277,
+   "text": {
+    "zh-tw": "武庫配額充足的話，作者非常建議抽一把{weapon:狼之绯}：它也是{op:陈千语}的畢業武器，而兩人基本不會同隊，一把能給兩個隊伍用。",
+    "en": "With enough Arsenal Tickets the creator strongly advises one {weapon:狼之绯}: it is also {op:陈千语}'s best weapon, and since the two hardly ever share a team, one copy serves two teams.",
+    "ja": "武庫配給に余裕があれば、投稿者は{weapon:狼之绯}を1本引くことを強く勧める。{op:陈千语}の最終武器でもあり、二人が同じチームに入ることはほぼないので、1本で2チームに使える。",
+    "ko": "무기고 징표가 넉넉하면 제작자는 {weapon:狼之绯} 한 자루를 강력히 권한다. {op:陈千语}의 최종 무기이기도 하고, 둘이 같은 파티에 들어가는 일은 거의 없어 한 자루로 두 파티에 쓸 수 있다."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "pull",
+   "at": 297,
+   "text": {
+    "zh-tw": "{op:洛茜}和專武的潛能都沒有質變級的提升，作者只建議真心喜歡她的玩家補。",
+    "en": "Neither {op:洛茜}'s potentials nor her signature weapon's give a game-changing boost, so the creator suggests pulling for them only if you are a devoted fan.",
+    "ja": "{op:洛茜}の潜在も専用武器の潜在も質が変わるほどの伸びはなく、投稿者は熱心なファンにだけ重ねることを勧める。",
+    "ko": "{op:洛茜}와 전용 무기 모두 잠재 능력으로 질이 달라질 만큼 오르지 않아, 제작자는 열성 팬에게만 추가로 뽑기를 권한다."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "gain",
+   "at": 283,
+   "item": {
+    "weapon": "光荣记忆"
+   },
+   "value": {
+    "zh-tw": "約為{weapon:狼之绯}的 90%～95%",
+    "en": "about 90–95% of {weapon:狼之绯}",
+    "ja": "{weapon:狼之绯}の約90～95%",
+    "ko": "{weapon:狼之绯}의 약 90~95%"
+   },
+   "cond": {
+    "zh-tw": "滿潛的{weapon:光荣记忆}對 0 潛的{weapon:狼之绯}",
+    "en": "{weapon:光荣记忆} at max potential against {weapon:狼之绯} at potential 0",
+    "ja": "潜在最大の{weapon:光荣记忆}と潜在0の{weapon:狼之绯}の比較",
+    "ko": "최대 잠재 {weapon:光荣记忆}와 잠재 0 {weapon:狼之绯}의 비교"
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "tip",
+   "at": 81,
+   "topic": "play",
+   "text": {
+    "zh-tw": "第二段連攜技有三種踢法，都能拿到暴擊增益和充能。精準銜接消耗附著、給 2 層破防，適合大部分情況；「速踢」一亮就放，消耗附著、只給 1 層，適合法術隊和競速；「假踢」先讓隊友吃掉附著再踢，不給破防，適合隊友要用附著的隊伍，例如有{op:诀}或{op:明河}時。",
+    "en": "The second sequence of her combo skill can be kicked three ways, all of which keep the crit buff and the charge. Perfect timing consumes the Infliction for 2 Vulnerability stacks and suits most cases. A \"quick kick\", cast the moment it lights up, consumes it for only 1 stack and suits Arts teams and speedruns. A \"fake kick\" lets a teammate consume the Infliction first and gives no stack; it suits teams whose members need the Infliction, such as {op:诀} or {op:明河}.",
+    "ja": "連携技の2段目には3通りの蹴り方があり、どれでも会心バフとチャージは得られる。完璧連携は付着を消費してクラッシュ2段階、たいていの場面に合う。「速蹴り」は点灯した瞬間に撃ち、付着を消費して1段階だけ、アーツチームやタイムアタック向き。「偽蹴り」は先に味方に付着を消費させてから蹴り、クラッシュは付かない。{op:诀}や{op:明河}のように味方が付着を使うチームに合う。",
+    "ko": "연계 스킬 2단째에는 세 가지 차기가 있고, 어느 쪽이든 치명타 버프와 충전은 얻는다. 정확한 연계는 부착을 소모해 방어 불능 2스택을 주며 대부분의 상황에 맞는다. ‘빠른 차기’는 켜지자마자 써서 부착을 소모하고 1스택만 주며, 아츠 파티와 스피드런에 맞는다. ‘가짜 차기’는 팀원이 먼저 부착을 소모한 뒤 차서 방어 불능이 없고, {op:诀}나 {op:明河}처럼 팀원이 부착을 쓰는 파티에 맞는다."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "tip",
+   "at": 88,
+   "topic": "play",
+   "text": {
+    "zh-tw": "戰技要在敵人已有破防時再放，才會放出狼之珀並施加{talent:洛茜:1}；直接裸放沒有後續效果。作者還指出技能說明沒寫的一點：狼之珀命中會額外給終結技 10 點充能，排軸時別忘了。",
+    "en": "Cast the battle skill only on an enemy that already has Vulnerability, or the follow-up hit and {talent:洛茜:1} do not come. The creator also points out something the skill text leaves out: that follow-up hit adds 10 extra Ultimate Energy, worth counting when you plan a rotation.",
+    "ja": "戦技は、すでにクラッシュの付いた敵に撃つ。そうしないと追撃も{talent:洛茜:1}も出ない。投稿者はスキル説明にない点も挙げる：この追撃が当たると必殺チャージが追加で10たまるので、スキル回しを組むときに忘れないこと。",
+    "ko": "배틀 스킬은 이미 방어 불능이 있는 적에게 쓴다. 그러지 않으면 추가타도 {talent:洛茜:1}도 나오지 않는다. 제작자는 스킬 설명에 없는 점도 짚는다. 이 추가타가 맞으면 궁극기 에너지가 10 더 차므로 순서를 짤 때 잊지 말 것."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "tip",
+   "at": 120,
+   "topic": "play",
+   "text": {
+    "zh-tw": "敵人燃燒時{talent:洛茜:2}的效果會提高到 1.5 倍，但作者認為實戰收益不高，不需要刻意去觸發。",
+    "en": "{talent:洛茜:2} is 1.5 times as strong on a Combusted enemy, but the creator finds the gain small in practice and not worth going out of your way for.",
+    "ja": "敵が燃焼していると{talent:洛茜:2}の効果は1.5倍になるが、実戦での伸びは大きくなく、わざわざ狙う必要はないと投稿者は見る。",
+    "ko": "적이 연소 상태면 {talent:洛茜:2}의 효과가 1.5배가 되지만, 제작자는 실전 이득이 크지 않아 일부러 노릴 필요는 없다고 본다."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "reason",
+   "at": 136,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者認為{op:洛茜}在 1.7 的處境有些尷尬：她的法術隊是短軸爆發隊，但已有傷害更高的隊伍可選；走物理則和{op:陈千语}相性很差，很難同隊，也缺少適合物理隊的附著手。",
+    "en": "The creator finds {op:洛茜} in a slightly awkward place in 1.7: her Arts team is a short-rotation burst team, but teams with more damage are now available; on the Physical side she fits badly with {op:陈千语}, can hardly share a team with her, and lacks an Infliction applier suited to Physical teams.",
+    "ja": "投稿者は1.7の{op:洛茜}をやや微妙な立場と見る。アーツチームは短いローテーションの瞬間火力型だが、より火力の高いチームが選べる。物理で組むと{op:陈千语}との相性が悪く同じチームに入れにくいうえ、物理チームに合う付着役もいない。",
+    "ko": "제작자는 1.7의 {op:洛茜}가 조금 애매하다고 본다. 아츠 파티는 짧은 순환의 폭딜 파티인데 피해가 더 높은 파티를 고를 수 있다. 물리로 가면 {op:陈千语}와 궁합이 나빠 같은 파티에 넣기 어렵고, 물리 파티에 맞는 부착 담당도 없다."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "tip",
+   "at": 162,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "{op:洛茜}的輸出核心是終結技，很依賴隊友增益；作者認為 1.7 最好的搭檔是{op:洁尔佩塔}和{op:祀}，常用的{op:安塔尔}、{op:艾尔黛拉}受限於數值或排軸難度，明顯不如前兩人。",
+    "en": "{op:洛茜}'s damage centres on her ultimate and leans heavily on teammates' buffs. The creator's best partners for her in 1.7 are {op:洁尔佩塔} and {op:祀}; the commonly used {op:安塔尔} and {op:艾尔黛拉} are held back by their numbers or by a harder rotation and fall clearly behind.",
+    "ja": "{op:洛茜}の火力の核は必殺技で、味方のバフへの依存が大きい。投稿者が選ぶ1.7の最良の相棒は{op:洁尔佩塔}と{op:祀}。よく使われる{op:安塔尔}や{op:艾尔黛拉}は、数値やスキル回しの難しさが足かせになり、明らかに及ばない。",
+    "ko": "{op:洛茜}의 딜은 궁극기가 핵심이라 팀원의 버프에 크게 의존한다. 제작자가 꼽는 1.7 최고의 파트너는 {op:洁尔佩塔}와 {op:祀}다. 흔히 쓰는 {op:安塔尔}와 {op:艾尔黛拉}는 수치나 순서 난도 때문에 확실히 뒤처진다."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "reason",
+   "at": 188,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者認為{op:洛茜}最大的優勢是配隊相容性：能施加法術附著的幹員都能配，可以按副本換人。{op:卡缪}給脆弱和連擊增益，{op:祀}擅長轉火（切換目標），還有延後打出的範圍傷害，{op:噗切娜}則提高生存能力。",
+    "en": "The creator sees team flexibility as {op:洛茜}'s greatest strength: anyone who applies Arts Infliction works, so you can swap by stage. {op:卡缪} brings Susceptibility and Link, {op:祀} is good at switching targets and adds delayed area damage, and {op:噗切娜} makes the team sturdier.",
+    "ja": "投稿者は{op:洛茜}の最大の強みを編成の幅とする。アーツ付着を付けられるオペレーターなら誰とでも組め、ステージに合わせて入れ替えられる。{op:卡缪}は脆弱と連撃のバフ、{op:祀}は標的の切り替えやすさと遅れて出る範囲ダメージ、{op:噗切娜}は生存力を足す。",
+    "ko": "제작자는 {op:洛茜}의 가장 큰 강점을 파티 호환성으로 본다. 아츠 부착을 거는 오퍼레이터라면 누구든 맞고, 스테이지에 따라 바꿀 수 있다. {op:卡缪}는 취약과 연타 버프, {op:祀}는 수월한 대상 전환과 늦게 터지는 범위 피해, {op:噗切娜}는 생존력을 더한다."
+   }
+  },
+  {
+   "source": "xinxia-rossi",
+   "kind": "reason",
+   "at": 309,
+   "topic": "teams",
+   "text": {
+    "zh-tw": "作者的總評：1.7 的{op:洛茜}上限比不過強勢隊伍，勝在機制靈活、配隊廣，擁有的幹員越多玩法越多；就算幹員不多，她自身的強度也夠用。",
+    "en": "The creator's verdict: in 1.7 {op:洛茜}'s ceiling is below the strong teams, but her kit is flexible and fits many lineups, and the more operators you own the more ways there are to play her; even with a thin roster she is strong enough.",
+    "ja": "投稿者の総評：1.7の{op:洛茜}の上限は強いチームに及ばないが、性能が柔軟で編成の幅が広く、手持ちが多いほど遊び方も増える。手持ちが少なくても、彼女自身の強さで十分に通用する。",
+    "ko": "제작자의 총평: 1.7의 {op:洛茜}는 상한이 강한 파티에 못 미치지만, 메커니즘이 유연하고 파티 폭이 넓어 보유 오퍼레이터가 많을수록 놀 방법이 늘어난다. 보유가 적어도 자체 강도로 충분히 쓸 만하다."
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "team",
+   "at": 39,
+   "key": "提诀梨刻",
+   "stage": "indie_hard035",
+   "label": {
+    "zh-tw": "提訣梨刻自然隊",
+    "en": "Typhoeus–Arcane–Liino–Kay Nature team",
+    "ja": "{op:提弗洛斯}・{op:诀}・{op:梨诺}・{op:小刻}自然チーム",
+    "ko": "{op:提弗洛斯}·{op:诀}·{op:梨诺}·{op:小刻} 자연 파티"
+   },
+   "members": [
+    [
+     "提弗洛斯"
+    ],
+    [
+     "诀"
+    ],
+    [
+     "梨诺"
+    ],
+    [
+     "小刻"
+    ]
+   ],
+   "note": {
+    "zh-tw": "難度 Ⅷ 示範；四人皆 0 潛能加專武，武器 90 級，裝備全部精鍛滿；作者說裝備沒有特別調整，重點是處理機制，弄懂機制的話別的隊伍也能過",
+    "en": "shown clearing difficulty Ⅷ; all four at potential 0 with their signature weapons at level 90 and fully artificed gear; the creator made no special gear changes: the mechanics are what matter, and other teams can clear it too once you know them",
+    "ja": "難易度Ⅷの実演。4人とも潜在0に専用武器（Lv.90）、装備の精錬も最大。装備は特に調整しておらず、大事なのはギミックの処理で、理解していれば別のチームでもクリアできると投稿者は言う",
+    "ko": "난이도 Ⅷ 시연. 네 명 모두 잠재 0에 전용 무기(90레벨), 장비는 모두 정밀 단조 최대. 제작자는 장비를 따로 조정하지 않았고, 중요한 것은 기믹 처리이며 이해하면 다른 파티로도 깰 수 있다고 한다"
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "tip",
+   "at": 29,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "練度不太高的話，作者建議打難度 Ⅵ。",
+    "en": "If your operators are not very built up, the creator suggests difficulty Ⅵ.",
+    "ja": "育成がそれほど進んでいないなら、投稿者は難易度Ⅵを勧める。",
+    "ko": "육성이 높지 않다면 제작자는 난이도 Ⅵ를 권한다."
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "tip",
+   "at": 194,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "R 鍵的騰空支援千萬別亂用：用掉後如果剛好要打斷紅圈而它還在冷卻，可能直接暴斃。",
+    "en": "Never waste the R-key take-off: if a red circle needs interrupting while it is on cooldown, you may die on the spot.",
+    "ja": "Rキーの飛び上がりはむやみに使わない。クールタイム中に赤い円を中断する場面が来ると、そのまま倒されかねない。",
+    "ko": "R 키 도약은 함부로 쓰지 않는다. 쿨타임 중에 빨간 원을 끊어야 하는 상황이 오면 그대로 쓰러질 수 있다."
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "tip",
+   "at": 268,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "騰空後看地上的淺藍色圈，飛到{enemy:聂菲斯}旁邊再放下墜攻擊；離太遠會打空，紅圈就斷不掉。",
+    "en": "Once airborne, watch the light-blue circle on the ground and fly right up to {enemy:聂菲斯} before the Dive Attack; from too far away it misses and the red circle is not interrupted.",
+    "ja": "飛び上がったら地面の水色の円を見て、{enemy:聂菲斯}のすぐ横まで飛んでから落下攻撃を出す。遠すぎると外れ、赤い円を中断できない。",
+    "ko": "떠오르면 땅의 연한 파란색 원을 보고 {enemy:聂菲斯} 바로 옆까지 날아간 뒤 낙하 공격을 한다. 너무 멀면 빗나가 빨간 원을 끊지 못한다."
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "tip",
+   "at": 361,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第二階段一開始就是雙紅圈蓄力，要兩個技能才能打斷：第一圈用 R 鍵的下墜攻擊，第二圈用{op:诀}的戰技或連攜技。",
+    "en": "Phase 2 opens with a double red circle, which takes two skills to interrupt: the R-key Dive Attack for the first, {op:诀}'s battle or combo skill for the second.",
+    "ja": "第2段階は開始直後に二重の赤い円が来て、中断にはスキルが2つ要る。1つ目はRキーの落下攻撃、2つ目は{op:诀}の戦技か連携技で中断する。",
+    "ko": "2페이즈는 시작하자마자 이중 빨간 원이 나오며, 끊으려면 스킬 두 개가 필요하다. 첫 번째는 R 키 낙하 공격, 두 번째는 {op:诀}의 배틀 스킬이나 연계 스킬로 끊는다."
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "tip",
+   "at": 499,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第二階段平時打{enemy:聂菲斯}傷害很低，不要貪輸出；打斷紅圈讓她癱倒的那一段時間，傷害會高很多。",
+    "en": "In phase 2 {enemy:聂菲斯} normally takes little damage, so do not get greedy; damage is much higher while she is down after an interrupted red circle.",
+    "ja": "第2段階の{enemy:聂菲斯}には普段ほとんどダメージが通らないので、欲張らない。赤い円を中断して倒れている間は、ダメージがずっと高くなる。",
+    "ko": "2페이즈의 {enemy:聂菲斯}에게는 평소 피해가 거의 들어가지 않으므로 욕심내지 않는다. 빨간 원을 끊어 쓰러져 있는 동안은 피해가 훨씬 높다."
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "tip",
+   "at": 550,
+   "topic": "team:提诀梨刻",
+   "text": {
+    "zh-tw": "第二階段血量打到約三分之一時，就把主控切到{op:诀}：進入第三階段後只剩主控幹員能用，必須是能打斷紅圈的人；{op:提弗洛斯}只能靠連攜技打斷，而它冷卻太久。",
+    "en": "At about a third of her HP in phase 2, switch control to {op:诀}: in phase 3 only the controlled operator is left, and it has to be someone who can interrupt red circles; {op:提弗洛斯} can only do that with her combo skill, whose cooldown is too long.",
+    "ja": "第2段階でHPが約3分の1になったら、操作を{op:诀}に切り替える。第3段階で使えるのは操作中のオペレーターだけで、赤い円を中断できる必要がある。{op:提弗洛斯}が中断できるのは連携技だけで、クールタイムが長すぎる。",
+    "ko": "2페이즈에서 생명력이 약 3분의 1이 되면 조작을 {op:诀}로 바꾼다. 3페이즈에서는 메인 컨트롤 오퍼레이터만 쓸 수 있고, 빨간 원을 끊을 수 있어야 한다. {op:提弗洛斯}는 연계 스킬로만 끊을 수 있는데 쿨타임이 너무 길다."
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "tip",
+   "at": 611,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第三階段隊友被封印後，封印處會放出大範圍的秒殺技能：看到紫色圈就遠離那三名幹員。",
+    "en": "After your teammates are sealed in phase 3, a huge one-hit-kill attack goes off around them: when the purple circle appears, get away from the three.",
+    "ja": "第3段階で味方が封印されると、その場所に広範囲の即死攻撃が来る。紫の円が見えたら3人から離れる。",
+    "ko": "3페이즈에서 팀원이 봉인되면 그 자리에 넓은 즉사 공격이 나온다. 보라색 원이 보이면 세 명에게서 떨어진다."
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "tip",
+   "at": 670,
+   "topic": "stage:indie_hard035",
+   "text": {
+    "zh-tw": "第三階段 R 鍵支援的冷卻只要約 1 秒，打空了別急，靠近一點再放一次；遇到雙紅圈，就再加上主控幹員的戰技。",
+    "en": "In phase 3 the R-key support is back in about one second, so if you miss, stay calm, move closer and use it again; for a double red circle, add the controlled operator's battle skill.",
+    "ja": "第3段階ではRキーの支援のクールタイムが約1秒なので、外しても焦らず、近づいてもう一度使う。二重の赤い円には、操作中のオペレーターの戦技も加える。",
+    "ko": "3페이즈에서는 R 키 지원의 쿨타임이 약 1초이므로 빗나가도 당황하지 말고 더 다가가 다시 쓴다. 이중 빨간 원에는 메인 컨트롤 오퍼레이터의 배틀 스킬을 더한다."
+   }
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "build",
+   "at": 45,
+   "team": "提诀梨刻",
+   "operator": "提弗洛斯",
+   "weapons": [
+    "寒夜幽影"
+   ],
+   "gear": [
+    "险关"
+   ]
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "build",
+   "at": 48,
+   "team": "提诀梨刻",
+   "operator": "诀",
+   "weapons": [
+    "四二式·肃阵"
+   ],
+   "gear": [
+    "长息"
+   ]
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "build",
+   "at": 60,
+   "team": "提诀梨刻",
+   "operator": "梨诺",
+   "weapons": [
+    "曜夜的首演"
+   ],
+   "gear": [
+    "长息"
+   ]
+  },
+  {
+   "source": "liuqiqi-nephis",
+   "kind": "build",
+   "at": 50,
+   "team": "提诀梨刻",
+   "operator": "小刻",
+   "weapons": [
+    "甜美交易"
+   ],
+   "gear": [
+    "拓荒"
+   ]
   }
  ]
 }

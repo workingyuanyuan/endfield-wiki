@@ -11,10 +11,12 @@ aliases:
   - "影拓丰碑攻略"
   - "影拓豐碑攻略"
   - "Umbral Monument guide"
-appliesTo: "Version 1.7, CN server; 8 guides by YZ-月咒, 大毛猴猴, 让你爱上学习, Throne_ICE, 萧然Q (Bilibili, published 2026-12-02 to 2026-12-09; read 2026-12-10, 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.7, CN server; 9 guides by 677不是六七七, YZ-月咒, 大毛猴猴, 让你爱上学习, Throne_ICE, 萧然Q (Bilibili, published 2026-12-02 to 2026-12-10; read 2026-12-10, 2026-12-14, 2026-12-16, 2026-12-27, 2026-12-30, 2027-01-02)"
+lastVerified: 2027-01-02
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【终末地】影拓丰碑聂菲斯保姆级攻略丨8级难度，原理机制，提诀梨刻自然队 (Bilibili, 677不是六七七, 2026-12-10)"
+    url: https://www.bilibili.com/video/BV1ruC6z6ETF/
   - title: "【影拓丰碑·聂菲斯】难度8 祀诀汤噗  宝宝轮椅 拒绝交互 镀层攻略 (Bilibili, YZ-月咒, 2026-12-09)"
     url: https://www.bilibili.com/video/BV19VCezCEDc/
   - title: "【终末地】VIII级聂菲斯，无限定 难民配队 100%胜率 原理攻略 (Bilibili, 大毛猴猴, 2026-12-09)"
@@ -345,6 +347,16 @@ sources:
 
 ## Nefarious Revealed: Nefarith
 
+|  | [677不是六七七](https://www.bilibili.com/video/BV1ruC6z6ETF/) |
+| --- | --- |
+| Tip | If your operators are not very built up, the creator suggests difficulty Ⅵ. |
+| Tip | Never waste the R-key take-off: if a red circle needs interrupting while it is on cooldown, you may die on the spot. |
+| Tip | Once airborne, watch the light-blue circle on the ground and fly right up to Nefarith before the Dive Attack; from too far away it misses and the red circle is not interrupted. |
+| Tip | Phase 2 opens with a double red circle, which takes two skills to interrupt: the R-key Dive Attack for the first, Arcane's battle or combo skill for the second. |
+| Tip | In phase 2 Nefarith normally takes little damage, so do not get greedy; damage is much higher while she is down after an interrupted red circle. |
+| Tip | After your teammates are sealed in phase 3, a huge one-hit-kill attack goes off around them: when the purple circle appears, get away from the three. |
+| Tip | In phase 3 the R-key support is back in about one second, so if you miss, stay calm, move closer and use it again; for a double red circle, add the controlled operator's battle skill. |
+
 |  | [YZ-月咒](https://www.bilibili.com/video/BV19VCezCEDc/) |
 | --- | --- |
 | Tip | This stage is much easier than Nefarious Revealed: Triaggelos. |
@@ -418,6 +430,21 @@ sources:
 | Tip | For the controlled operator in the final phase the creator recommends operators whose own battle skill triggers their own combo skill, such as Kay, Arcane and Argent Flow; or just roll over it with Ember. |
 | Tip | Players less sure of their control should bring an extra survival slot, or taking too many hits may let Combustion kill the controlled operator. |
 | Tip | In the creator's tests every team except the Typhoeus team clears it easily as long as it brings a healer and handles every red circle, so he gives no team recommendation. |
+
+### Typhoeus–Arcane–Liino–Kay Nature team
+
+|  | 677不是六七七 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Arcane](/operators/arcane/) + [Liino](/operators/liino/) + [Kay](/operators/kay/) |
+| Note | shown clearing difficulty Ⅷ; all four at potential 0 with their signature weapons at level 90 and fully artificed gear; the creator made no special gear changes: the mechanics are what matter, and other teams can clear it too once you know them |
+| Tip | At about a third of her HP in phase 2, switch control to Arcane: in phase 3 only the controlled operator is left, and it has to be someone who can interrupt red circles; Typhoeus can only do that with her combo skill, whose cooldown is too long. |
+
+| Operator | Weapon (677不是六七七) | Gear set |
+| --- | --- | --- |
+| Typhoeus | Umbra of Frigid Eventide | Deep Rampart |
+| Arcane | Type 42: Solemn Phalanx | Eternal Xiranite |
+| Liino | Bedazzling Night Debut | Eternal Xiranite |
+| Kay | Sweet Deal | Frontiers |
 
 ### Si–Arcane–Tangtang–Purrchena team
 

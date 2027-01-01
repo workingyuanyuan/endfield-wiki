@@ -6,8 +6,8 @@ aliases:
   - "ロッシ攻略"
   - "로시 공략"
   - "洛茜攻略"
-appliesTo: "Version 1.7, CN server; 8 guides by 凛光暗企鹅, YZ-月咒, 唐傀, 大毛猴猴, 爱画画的暮雨, 让你爱上学习, 677不是六七七 (Bilibili, published 2026-11-23 to 2026-12-24; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22, 2026-12-23, 2026-12-31, 2027-01-01)"
-lastVerified: 2027-01-01
+appliesTo: "Version 1.7, CN server; 9 guides by 凛光暗企鹅, YZ-月咒, 唐傀, 大毛猴猴, 心夏麻麻可爱滴捏, 爱画画的暮雨, 让你爱上学习, 677不是六七七 (Bilibili, published 2026-11-23 to 2026-12-24; read 2026-12-09, 2026-12-14, 2026-12-15, 2026-12-18, 2026-12-22, 2026-12-23, 2026-12-31, 2027-01-01, 2027-01-02)"
+lastVerified: 2027-01-02
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "为什么洛茜和小葱能无限循环？洛茜队的本质是什么？【底层逻辑】 (Bilibili, 凛光暗企鹅, 2026-12-24)"
@@ -18,6 +18,8 @@ sources:
     url: https://www.bilibili.com/video/BV1pVmUzyEcb/
   - title: "【终末地】御姐洛茜原理攻略，详细解析+实战，看完轻松上手 (Bilibili, 大毛猴猴, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1QGmmzxE5V/
+  - title: "洛茜复刻！在高手云集的1.7版本，复刻的洛茜还值不值得抽取？【终末地】 (Bilibili, 心夏麻麻可爱滴捏, 2026-12-15)"
+    url: https://www.bilibili.com/video/BV1c4UKzfEvA/
   - title: "【终末地】洛茜复刻，附着转换，极致爆发的红色大运，是否值得抽取？ (Bilibili, 爱画画的暮雨, 2026-12-13)"
     url: https://www.bilibili.com/video/BV1egC1zLEXd/
   - title: "洁尔佩塔&洛茜复刻：物法链接，全新体系！复刻干员新装备配队与进阶教学 (Bilibili, 让你爱上学习, 2026-12-12)"
@@ -53,6 +55,12 @@ sources:
 | --- |
 | For her weapon, get Lupine Scarlet if you can. |
 | If you play Rossi, Si, Arcane, Gilberta, getting Lupine Scarlet is still recommended even with a max-potential Glorious Memory. |
+
+| Advice ([心夏麻麻可爱滴捏](https://www.bilibili.com/video/BV1c4UKzfEvA/)) |
+| --- |
+| The creator recommends one copy of Rossi to players who have Gilberta or Si: add any two others and she already does well. Without either, her priority is low, unless you simply like her. |
+| With enough Arsenal Tickets the creator strongly advises one Lupine Scarlet: it is also Chen Qianyu's best weapon, and since the two hardly ever share a team, one copy serves two teams. |
+| Neither Rossi's potentials nor her signature weapon's give a game-changing boost, so the creator suggests pulling for them only if you are a devoted fan. |
 
 | Advice ([爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/)) |
 | --- |
@@ -129,6 +137,10 @@ sources:
 | Tip | From potential 2, which adds crit rate, Rossi can wear main-stat gear and stack Attack; at low potential, take gear that secures crit rate first. |
 | Tip | Lupine Scarlet also suits Chen Qianyu as the controlled operator of a physical team; the creator calls it a solid upgrade over Glorious Memory and Rapid Ascent. |
 
+| Item | Gain ([心夏麻麻可爱滴捏](https://www.bilibili.com/video/BV1c4UKzfEvA/)) | Conditions |
+| --- | --- | --- |
+| Glorious Memory | about 90–95% of Lupine Scarlet | Glorious Memory at max potential against Lupine Scarlet at potential 0 |
+
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
 | Tip | Rossi's weapons in order: her signature Lupine Scarlet > the pass weapon Glorious Memory > the 5-star fallback Sundering Steel. |
@@ -181,6 +193,13 @@ sources:
 | Tip | Any support can supply the Arts Infliction, such as Si or Perlica, or even Argent Flow or Wulfgard; for the creator the real question in picking teammates is how to apply Vulnerability while spending little SP. |
 | Reason | The creator calls Gilberta the key teammate: once the enemy has an Arts Reaction her combo skill adds a Vulnerability stack at no SP cost, and the controlled operator's Final Strike triggers Perlica's Electrification to set that up. |
 | Reason | Without Gilberta, the creator turns to Endministrator for Vulnerability: on an enemy without Vulnerability, the battle skill's Crush adds 1 stack, and it consumes the Originium Crystals left by the combo skill, returning 50 SP if Endministrator is at potential 1 or higher; on an enemy that already has Vulnerability, Crush spends the many stacks Rossi's combo leaves. |
+
+|  | [心夏麻麻可爱滴捏](https://www.bilibili.com/video/BV1c4UKzfEvA/) |
+| --- | --- |
+| Reason | The creator finds Rossi in a slightly awkward place in 1.7: her Arts team is a short-rotation burst team, but teams with more damage are now available; on the Physical side she fits badly with Chen Qianyu, can hardly share a team with her, and lacks an Infliction applier suited to Physical teams. |
+| Tip | Rossi's damage centres on her ultimate and leans heavily on teammates' buffs. The creator's best partners for her in 1.7 are Gilberta and Si; the commonly used Antal and Ardelia are held back by their numbers or by a harder rotation and fall clearly behind. |
+| Reason | The creator sees team flexibility as Rossi's greatest strength: anyone who applies Arts Infliction works, so you can swap by stage. Camille brings Susceptibility and Link, Si is good at switching targets and adds delayed area damage, and Purrchena makes the team sturdier. |
+| Reason | The creator's verdict: in 1.7 Rossi's ceiling is below the strong teams, but her kit is flexible and fits many lineups, and the more operators you own the more ways there are to play her; even with a thin roster she is strong enough. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |
@@ -663,6 +682,12 @@ sources:
 | Tip | In combat, build the fight around Rossi's combo skill; the creator notes both sequences charge her ultimate, and the second also raises crit rate and Critical DMG. |
 | Reason | The creator says Rossi's ultimate hits hardest when the enemy has the bleed from Nicks and Scratches and is also Combusted. |
 | Tip | While charging, use the battle skill and combo skill to keep the enemy bleeding and cycle Vulnerability stacks to fill the ultimate; once full, refresh the bleed with the battle skill (which applies it only to an enemy that already has Vulnerability), cast the combo skill for its crit buff, gather every support buff, then ultimate. |
+
+|  | [心夏麻麻可爱滴捏](https://www.bilibili.com/video/BV1c4UKzfEvA/) |
+| --- | --- |
+| Tip | The second sequence of her combo skill can be kicked three ways, all of which keep the crit buff and the charge. Perfect timing consumes the Infliction for 2 Vulnerability stacks and suits most cases. A "quick kick", cast the moment it lights up, consumes it for only 1 stack and suits Arts teams and speedruns. A "fake kick" lets a teammate consume the Infliction first and gives no stack; it suits teams whose members need the Infliction, such as Arcane or Argent Flow. |
+| Tip | Cast the battle skill only on an enemy that already has Vulnerability, or the follow-up hit and Nicks and Scratches do not come. The creator also points out something the skill text leaves out: that follow-up hit adds 10 extra Ultimate Energy, worth counting when you plan a rotation. |
+| Tip | Seething Blood is 1.5 times as strong on a Combusted enemy, but the creator finds the gain small in practice and not worth going out of your way for. |
 
 |  | [爱画画的暮雨](https://www.bilibili.com/video/BV1egC1zLEXd/) |
 | --- | --- |

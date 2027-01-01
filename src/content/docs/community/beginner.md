@@ -7,12 +7,16 @@ aliases:
   - "초보자 공략"
   - "入坑攻略"
   - "Endfield beginner guide"
-appliesTo: "Version 1.7, CN server; 4 guides by 塔里木香giao, 烈火燎原fdh, 克劳德的第九艺术世界 (Bilibili, published 2026-11-29 to 2026-12-22; read 2026-12-22, 2026-12-29)"
-lastVerified: 2026-12-29
+appliesTo: "Version 1.7, CN server; 6 guides by 塔里木香giao, 九条樱子桑, Butterfly_Core, 烈火燎原fdh, 克劳德的第九艺术世界 (Bilibili, published 2026-11-29 to 2026-12-22; read 2026-12-22, 2026-12-29, 2027-01-02)"
+lastVerified: 2027-01-02
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "最性价比选择！萌新不知道玩啥就玩碎冰队 (Bilibili, 塔里木香giao, 2026-12-22)"
     url: https://www.bilibili.com/video/BV1rRUrz4Era/
+  - title: "开荒最强物理队爽玩终末地，轻易吃透战斗的底层逻辑【配队详解#5】 (Bilibili, 九条樱子桑, 2026-12-22)"
+    url: https://www.bilibili.com/video/BV1RcU6zyE9A/
+  - title: "终末地角色装备选择逻辑 (Bilibili, Butterfly_Core, 2026-12-20)"
+    url: https://www.bilibili.com/video/BV1TbUWzHEpL/
   - title: "【终末地】无需抽卡！最适合萌新的队伍！1.7版本入坑免费物理队完美过渡 很适合攒资源/推主线/开荒 (Bilibili, 烈火燎原fdh, 2026-12-17)"
     url: https://www.bilibili.com/video/BV1oKmfzFEyV/
   - title: "【终末地】从0开始 手把手带你入坑终末地 备战2.0！主线 基建 开荒阵容配队 手法 前期资源投入优先级 新手池和自选干员选择 (Bilibili, 克劳德的第九艺术世界, 2026-11-29)"
@@ -62,6 +66,11 @@ sources:
 | Tip | In the Shatter team only Endministrator needs real investment; the other three work with whatever gear you have, until you can field another team and swap this one out. |
 | Tip | To raise the Shatter damage, invest in Estella. |
 
+|  | [九条樱子桑](https://www.bilibili.com/video/BV1RcU6zyE9A/) |
+| --- | --- |
+| Tip | Crush is a Physical team's main damage and also scales with the operator's level, so the creator advises taking your Crush dealer to level 90 to get the most out of it. |
+| Tip | From the creator's chart: take the main DPS's skills to Mastery 3, a sub-DPS's to level 9, and a support's only where needed. Endministrator: combo skill > ultimate > battle skill > basic attack; Chen Qianyu and Pogranichnik: ultimate > battle skill = combo skill > basic attack; Mimino: those three equally, the basic attack last. |
+
 |  | [烈火燎原fdh](https://www.bilibili.com/video/BV1oKmfzFEyV/) |
 | --- | --- |
 | Tip | Mimino's combo skill has a long cooldown; take it to Mastery 3 to shorten it. |
@@ -77,6 +86,25 @@ sources:
 
 ## Weapons and gear
 
+|  | [Butterfly_Core](https://www.bilibili.com/video/BV1TbUWzHEpL/) |
+| --- | --- |
+| Tip | Start from the operator's main and secondary attributes, which everything about an operator is built around: each point of the main attribute adds 0.5% ATK and each point of the secondary 0.2%. The three dots beside the attributes show which two they are. |
+| Tip | For a damage dealer, read the skill multipliers to find where the damage comes from: Chen Qianyu's battle and combo skills are only around 300% each while her ultimate adds up to about 1600%, so stack Ultimate DMG; ATK and the DMG bonus of her own element always work too. |
+| Tip | Crit gear is only for operators whose own skills add crit, which in 1.7 means Rossi and Yvonne: gear alone tops out at around 50% CRIT Rate, which gains little, while these two reach about 90% at potential 0. |
+| Tip | Operators who deal their damage through Crush or Arts Burst want Arts Intensity; in 1.7 the creator counts Mi Fu and Endministrator as the Crush dealers and Typhoeus for Arts Burst, with Kay only loosely so, but not Argent Flow, whose damage is mainly Electric. |
+| Tip | The main-attribute kit LYNX Slab carries Will and Intellect: Zhuang Fangyi matches both and gains the most, Laevatain matches only one and can still use it, and operators who match neither, such as Chen Qianyu, are better off without it. |
+| Tip | For a support, decide first whether you want healing or the buff, then read in the skill text which attribute drives it: Xaihi's healing scales with Will, her main attribute, and her ultimate's buff with Intellect, her secondary. Most players want the buff, so stack Intellect and Secondary Attribute. |
+| Tip | A support whose buff comes from the ultimate cannot stack the buff alone: without enough Ultimate Gain Efficiency the ultimate is not ready when the burst comes. Look up the threshold in a guide for that operator; for Xaihi the creator follows another guide and aims for about 143%. |
+| Tip | Liino is the reverse of Xaihi: her buff comes from her main attribute, Will, and her healing from her secondary, Agility, so stack the main attribute and add enough Ultimate Gain Efficiency. |
+| Tip | Perlica supports through Electrification, so give her Arts Intensity; by the creator's estimate 123 points raise the 12% of level-1 Electrification to nearly 20%. Pogranichnik's Breach and the Corrosion of Arcane can be strengthened the same way. |
+| Tip | Balance a tank: with healing alone one hit kills, and with HP alone the heals cannot keep up, so raise both Strength and Will; gear with damage reduction works too. For a greatsword user, Finishing Call covers Strength, HP and healing at once, and the creator finds it very handy. |
+| Tip | A support whose skills apply effects such as Susceptibility or Amp can wear Eternal Xiranite, which then raises teammates' damage by 16%. It does not stack, so once one member wears it the other supports should stack their own buff; if nobody does, weigh whether stacking the buff beats that 16%. |
+| Tip | Put Vanguards in Frontiers: when their skills restore SP, the whole team deals 16% more. Camille also applies Susceptibility and Weaken, so he can trigger either set: Eternal Xiranite when the team has another Vanguard, Frontiers when he is the only one. |
+| Tip | How the creator picks a set: filter by main attribute, keep the sets whose effect the operator can trigger, then see whether three pieces with fitting stats exist. For Chen Qianyu that leaves Swordmancer, Type 50 Yinglung and Qingbo. |
+| Tip | Which of the three depends on the job: Swordmancer to Stagger faster; Qingbo in the traditional Physical team, which revolves around Chen Qianyu's combo skill, because it shortens that cooldown; Type 50 Yinglung simply for more damage from her. |
+| Tip | With three set pieces on, look for the fourth among standalone gear that belongs to no set, since its values are the highest; for Chen Qianyu that is Redeemer Gloves, with Agility and Ultimate DMG. |
+| Tip | Stack a capped buff just to its cap: the Susceptibility bonus of Mimino's ultimate is full at 600 Will. The creator started at around 690, swapped one kit for a charge one to land right at 600, and put everything else into Ultimate Gain Efficiency. |
+
 |  | [克劳德的第九艺术世界](https://www.bilibili.com/video/BV12u1LzHExi/) |
 | --- | --- |
 | Tip | With the materials and Stock Bills saved in the Valley, craft two sets of Miner Armor, Miner Gauntlets and Emergency Compression Core (two of the last per set) as stopgap gear for Endministrator and Chen Qianyu. |
@@ -86,6 +114,11 @@ sources:
 |  | [塔里木香giao](https://www.bilibili.com/video/BV1rRUrz4Era/) |
 | --- | --- |
 | Tip | Asked whether Si, Alesh, Argent Flow and Endministrator work as a team, the creator replies that they do, but will be very short of SP. |
+
+|  | [九条樱子桑](https://www.bilibili.com/video/BV1RcU6zyE9A/) |
+| --- | --- |
+| Tip | A Physical team comes down to two questions: who stacks Vulnerability first, and who spends it. It caps at four stacks, and anything beyond is wasted. |
+| Tip | Breach makes the enemy take more Physical damage but runs out, lasting longer at higher levels, so land the Crush while it holds. You can also skip it: with Argent Flow a Physical team hits hard even without Breach, the creator says, so choose by the enemy's HP and mechanics. |
 
 |  | [烈火燎原fdh](https://www.bilibili.com/video/BV1oKmfzFEyV/) |
 | --- | --- |
@@ -133,6 +166,66 @@ sources:
 | Alesh | Fortmaker | AIC Fieldwork |  |
 | Mimino | Star of Tomorrow | AIC Fieldwork | the weapon given away with her is enough |
 | Endministrator | Grand Vision or Sundering Steel | Grizzled Edge or Swordmancer | three Grizzled Edge pieces and Æthertech Gloves; before those are unlocked, three Swordmancer pieces; without the signature weapon, Sundering Steel will do |
+
+### Free Mimino Physical team
+
+|  | 九条樱子桑 |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Pogranichnik](/operators/pogranichnik/) |
+| Note | the creator says a new account can field it; Chen Qianyu and Mimino stack Vulnerability, Endministrator spends it with Crush, Pogranichnik restores SP |
+
+#### The first four-stack Breach
+
+|  | Operator | Action | Keys (PC) | When and how (九条樱子桑) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | opens; the grenade misses easily, and then there is no combo skill |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E | triggers both Mimino's and Endministrator's combo skills |
+| 3 | Mimino | Combo skill | E | Vulnerability goes on only when this combo skill ends |
+| 4 | Endministrator | Combo skill | E |  |
+| 5 | Chen Qianyu | Battle skill | Number key | the fourth Vulnerability stack; then wait for the combo skills to come off cooldown |
+| 6 | Pogranichnik | Battle skill | Number key | for Breach |
+| 7 | Mimino | Battle skill | Number key |  |
+| 8 | Pogranichnik | Combo skill | E | triggers Endministrator's combo skill |
+| 9 | Endministrator | Combo skill → Battle skill | E → number key | triggers Chen Qianyu's combo skill |
+| 10 | Chen Qianyu | Combo skill | E | triggers Mimino's combo skill |
+| 11 | Mimino | Combo skill → Battle skill | E → number key | then wait for the combo skills again |
+
+#### Two four-stack Crushes
+
+|  | Operator | Action | Keys (PC) | When and how (九条樱子桑) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Ultimate | Hold number key | applies Vulnerability and triggers Chen Qianyu's and Endministrator's combo skills |
+| 2 | Chen Qianyu | Combo skill | E |  |
+| 3 | Endministrator | Combo skill | E |  |
+| 4 | Chen Qianyu | Ultimate | Hold number key | with the crystal's damage increase on the enemy; then land a Finisher |
+| 5 | Endministrator | Battle skill | Number key | the first four-stack Crush |
+| 6 | Pogranichnik | Combo skill | E | restores SP |
+| 7 | Mimino | Battle skill move 2 | Number key | Vulnerability first |
+| 8 | Pogranichnik | Ultimate | Hold number key |  |
+| 9 | Mimino | Battle skill | Number key |  |
+| 10 | Chen Qianyu | Battle skill | Number key | triggers Mimino's combo skill |
+| 11 | Mimino | Combo skill | E | let it finish before going on |
+| 12 | Endministrator | Combo skill → Ultimate | E → hold number key | the ultimate breaks the crystal |
+| 13 | Endministrator | Battle skill | Number key | the second four-stack Crush |
+| 14 | Pogranichnik | Combo skill | E | ends the loop; repeat |
+
+|  | 九条樱子桑 |
+| --- | --- |
+| Reason | For high damage Endministrator should break Originium Crystals often, the creator explains: an enemy with one attached takes 20% more Physical damage, consuming it gives Endministrator 30% ATK, and a potential passes half of that ATK on to teammates. |
+| Reason | Pogranichnik is there for the SP: once a Crush or his own battle skill has consumed three or more Vulnerability stacks, his combo skill restores 35; the battle skill itself also restores up to 35 when it consumes four; and after the team triggers a Physical Status his ultimate restores up to 90 more. |
+| Tip | In this loop SP never runs short, so if Mimino's battle skill misses once, just throw another. The hardest part is fitting the last ultimate and Crush inside the Breach, which comes with a few rounds of practice. |
+| Tip | Against low-HP enemies or groups, three members' battle and combo skills followed by one Crush are enough. |
+| Tip | Remember to change the combo skill order: Chen Qianyu first and Endministrator last makes the team easier to play. |
+| Tip | On Pogranichnik's weapon, the creator says Thermite Cutter is stronger at low potential and level with Never Rest at max potential. |
+| Tip | Choosing between Pogranichnik and Ember for the fourth slot: take Pogranichnik if Physical is what you mainly play. Ember is more general and simpler, but Pogranichnik's potentials are more useful. |
+| Tip | Mimino's grenade aims at the spot where the enemy stood when she threw it, so it misses if the enemy moves even a little. |
+
+| Operator | Weapon (九条樱子桑) | Gear set | Note |
+| --- | --- | --- | --- |
+| Endministrator | Grand Vision or Eminent Repute | Grizzled Edge | four Grizzled Edge pieces is the easy choice and loses no damage; to vary it, swap the armor for a Swordmancer one with Physical DMG, or one kit for Bonekrusha Mask |
+| Chen Qianyu | Lupine Scarlet or Glorious Memory | Swordmancer or Type 50 Yinglung | Swordmancer TAC Gauntlets and two Swordmancer Dagger, plus Type 50 Yinglung Heavy Armor T1 for charge; or three Type 50 Yinglung pieces plus Redeemer Gloves |
+| Mimino | Star of Tomorrow | Eternal Xiranite | three charge pieces plus one kit whose first attribute is Will, the second being free: Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab T1, Eternal Xiranite Bracing Slab; the creator says it takes 600 Will to get the full Susceptibility bonus of her ultimate |
+| Pogranichnik | Thermite Cutter or Never Rest | Frontiers | Frontiers LITE Armor, Frontiers LITE Gloves, Frontiers Compressed Slab; the fourth piece is a second Frontiers Compressed Slab or Eternal Xiranite Bracing Slab T1, or use the slot for more Arts Intensity to strengthen Breach |
 
 ### Free Physical team
 
