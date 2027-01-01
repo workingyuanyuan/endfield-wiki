@@ -5,8 +5,8 @@ aliases:
   - "小刻攻略"
   - "ケーちゃん攻略"
   - "케르 공략"
-appliesTo: "Version 1.7, CN server; 13 guides by 叫我棉被, 终末协约攻略组, 高蒯滇, 靡弦, 唐傀, 小羊早睡不遭罪, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 血狼破军, 景景勇敢一点 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.7, CN server; 14 guides by 叫我棉被, 终末协约攻略组, 高蒯滇, 靡弦, 唐傀, 小羊早睡不遭罪, 让你爱上学习, 春风满马, YZ-月咒, 梦轩dada, 大毛猴猴, 猫冬MT, 血狼破军, 景景勇敢一点 (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-11-29, 2026-12-01, 2026-12-05, 2026-12-14, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-26, 2026-12-27, 2026-12-30, 2026-12-31)"
+lastVerified: 2026-12-31
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "【终末地】小刻 拒绝背轴攻略 提弗洛斯队+智诀自然队 养成作业+省心操作讲解 (Bilibili, 叫我棉被, 终末协约攻略组, 2026-11-28)"
@@ -37,6 +37,8 @@ sources:
     url: https://www.bilibili.com/video/BV1tpy6zREoj/
   - title: "【终末地首日攻略#4】小刻攻略 (Bilibili, 血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1Auyzz1Ey2/
+  - title: "【终末地】很先的锋！小刻一图流测评丨 配队/配装/技能解析 (Bilibili, 靡弦, 2026-11-25)"
+    url: https://www.bilibili.com/video/BV1RtyzzaEgE/
   - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
     url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Game8, List of Controls and Keybinds"
@@ -145,6 +147,10 @@ sources:
 | Potential 3 (Picnic Prep) | team damage 105.96%, Kay's own damage 115.72% | team of Typhoeus, Arcane, Kay and Liino, standard rotation; 100% is Kay at Potential 0 with Sweet Deal at Potential 0 |
 | Potential 5 ("Kwikker Smash") | team damage 106.22%, Kay's own damage 117.51% | team of Typhoeus, Arcane, Kay and Liino, standard rotation; 100% is Kay at Potential 0 with Sweet Deal at Potential 0 |
 
+| Item | Gain ([靡弦](https://www.bilibili.com/video/BV1RtyzzaEgE/)) | Conditions |
+| --- | --- | --- |
+| Potential 1 (Wildness Ignited) | team damage bonus of up to 21%, and it lasts longer | at three stacks of Hot Edgy Naives; 21% is for Nature damage, and by the figures on screen other Arts damage gets 10.5%; from potential 1 on, the creator says, watch the stacks |
+
 ## Level and skills
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -194,6 +200,10 @@ sources:
 |  | [血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点](https://www.bilibili.com/video/BV1Auyzz1Ey2/) |
 | --- | --- |
 | Tip | Master the combo skill and the ultimate first: that raises the SP they restore, which peaks at Mastery 3; the battle skill and basic attack add only a little damage, so level them as you see fit. |
+
+|  | [靡弦](https://www.bilibili.com/video/BV1RtyzzaEgE/) |
+| --- | --- |
+| Tip | Skill priority: combo skill ≈ ultimate > battle skill > basic attack. Combo skill and ultimate to Mastery 3, battle skill to level 9; skip the basic attack unless you control her. |
 
 ## Weapons and gear
 
@@ -310,6 +320,15 @@ sources:
 | --- | --- |
 | Tip | The all-purpose loadout is three pieces of Frontiers (Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA), with Rift Trekker Silver Blade, a single piece with charge, as the fourth. |
 
+|  | [靡弦](https://www.bilibili.com/video/BV1RtyzzaEgE/) |
+| --- | --- |
+| Tip | Recommended gear: Frontiers HVY Steel Plate, Frontiers HVY Gauntlets and Frontiers Composite RHA plus Redeemer Seal; early on, use Mordvolt Insulation in both blue and purple quality. |
+| Reason | The creator's reason: Kay's ultimate needs so much charge that even Beacon of Duty can hardly fit it into the loop, so the signature's near-permanent 9.6% ATK and 9.6% Arts DMG are felt more; Raid Comet gives the team only a 5.6% Arts bonus even at max potential, so the creator would rather share one Beacon of Duty with Camille. |
+| Tip | With resources to spare, pull the signature Sweet Deal, which beats Raid Comet; a comment by the creator says to use Beacon of Duty without it, as the gap is small. Until a damage build for Kay is worked out, use Beacon of Duty or Raid Comet purely for charge; the opening chart lists JET as another lower choice. Counting only buffs, the signature adds little to the team. |
+| Reason | The creator rates Frontiers the most versatile: it has no new kit with charge, but nothing better exists, and its set effect gives more damage bonus than Kay's talent. |
+| Tip | Asked whether Kay or Gilberta should get the only signature weapon you can afford, the creator replies that neither is really necessary: if resources are short, save them. |
+| Tip | The fourth piece need not be Redeemer Seal: a viewer suggested Rift Trekker Silver Blade as the better choice, and the creator agreed that it does the job. |
+
 ## Teams and rotations
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -371,6 +390,10 @@ sources:
 |  | [血狼破军, 小羊早睡不遭罪, 唐傀, 景景勇敢一点](https://www.bilibili.com/video/BV1Auyzz1Ey2/) |
 | --- | --- |
 | Reason | How the creator places her: Kay smooths out teams of Typhoeus or Arcane in the Intellect form, and in other Arts teams she can generally restore SP too, so she is fairly versatile; the buffs she gives are small. |
+
+|  | [靡弦](https://www.bilibili.com/video/BV1RtyzzaEgE/) |
+| --- | --- |
+| Reason | The creator sums up in a comment: until a main DPS who needs Arts Bursts appears, Kay mainly shores up Nature teams. |
 
 ### Typhoeus Nature team
 
@@ -445,14 +468,14 @@ sources:
 | Argent Flow | Lunar Calling or Complexed Industry | Pulser Labs | to pile on Arts Intensity: Pulser Labs Light Armor, Pulser Labs Light Gauntlets, Pulser Labs Armor Slab and LYNX Slab, forging Will, Arts Intensity, Cryo and Electric DMG, and Main Attribute; skills: battle skill (Mastery 3) > ultimate (Mastery 3) = combo skill (Mastery 3) > basic attack |
 | Gilberta | Delivery Guaranteed or Junction Point | Eternal Xiranite | the same as in the Typhoeus Nature team |
 
-### Typhoeus Nature team (without Arcane)
+### Typhoeus Nature team (no Arcane)
 
 |  | 叫我棉被, 终末协约攻略组 |
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Argent Flow](/operators/argent-flow/) + [Gilberta](/operators/gilberta/) |
 | Note | Argent Flow as sub-DPS; everyone's weapons and gear are the same as in the other two teams |
 
-### Kay team with one limited operator
+### Kay team, one limited operator
 
 |  | [高蒯滇](https://www.bilibili.com/video/BV1m31bz4ETf/) |
 | --- | --- |
@@ -735,7 +758,7 @@ sources:
 | Kay | Sweet Deal or JET or Raid Comet | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Compressed Slab plus Swordmancer NAV Beacon or Rift Trekker Silver Blade, chosen by how much charge you need; Mastery 3: combo skill, ultimate |
 | Liino | Bedazzling Night Debut or Golden Age | Eternal Xiranite | for the rotation with Arcane in the Will form, all charge: Eternal Xiranite Light Armor, Eternal Xiranite Hands and two Eternal Xiranite Bracing Slab T1, so her ultimate is up after two combo skills; with Arcane in the Intellect form she needs less charge and may swap one Eternal Xiranite Bracing Slab T1 for a main-attribute LYNX Slab; Mastery 3: battle skill, ultimate |
 
-### Si–Arcane–Tangtang with Kay on damage
+### Si–Arcane–Tangtang, Kay on damage
 
 |  | 唐傀 |
 | --- | --- |
@@ -946,14 +969,14 @@ sources:
 | Note | Arcane in the Intellect form |
 | Reason | An Intellect Arcane team can consider Kay too, for a combo skill with an easy trigger that serves as a source of SP. |
 
-### Typhoeus Nature team (pinned chart)
+### Typhoeus Nature team (chart)
 
 |  | 叫我棉被, 终末协约攻略组 |
 | --- | --- |
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) or [Purrchena](/operators/purrchena/) or [Fluorite](/operators/fluorite/) + [Gilberta](/operators/gilberta/) |
 | Note | the pinned chart has Gilberta in the fourth slot, while the video has Liino or Xaihi; control Typhoeus on basic attacks, with SP mainly for Kay, Typhoeus and Arcane |
 
-### Typhoeus main DPS team
+### Typhoeus main DPS
 
 |  | 春风满马 |
 | --- | --- |
@@ -972,7 +995,7 @@ sources:
 | --- | --- | --- | --- |
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Redeemer Seal; skills: ultimate > combo skill > battle skill > basic attack |
 
-### Intellect Arcane main DPS team
+### Intellect Arcane main DPS
 
 |  | 春风满马 |
 | --- | --- |
@@ -984,7 +1007,7 @@ sources:
 | --- | --- | --- | --- |
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | the same as in the Typhoeus main DPS team |
 
-### Typhoeus and Arcane double DPS team
+### Typhoeus–Arcane double DPS
 
 |  | 春风满马 |
 | --- | --- |
@@ -1014,7 +1037,7 @@ sources:
 | Members | [Yvonne](/operators/yvonne/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) + [Xaihi](/operators/xaihi/) or [Gilberta](/operators/gilberta/) |
 | Reason | Kay with Yvonne opens Yvonne's Nature route: Kay's battle skill and ultimate both apply Nature Infliction, and stacking Nature Infliction triggers her combo skill, giving the team a little support and extra SP. |
 
-### Yvonne team (without Arcane)
+### Yvonne team (no Arcane)
 
 |  | YZ-月咒 |
 | --- | --- |
@@ -1083,7 +1106,7 @@ sources:
 | Tip | For real fights the creator recommends Purrchena, Kay, Arcane and Typhoeus, a team that plays on autopilot. |
 | Tip | Play this team by using each skill as it comes up, and block hits with Purrchena's battle skill. |
 
-### Typhoeus team (without Arcane)
+### Typhoeus team (no Arcane)
 
 |  | 大毛猴猴 |
 | --- | --- |
@@ -1103,7 +1126,7 @@ sources:
 | --- | --- | --- | --- |
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty or Chimeric Justice | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA and Rift Trekker Silver Blade |
 
-### Other Arts teams (e.g. Yvonne Nature/Cryo team)
+### Other Arts teams (e.g. Yvonne)
 
 |  | 猫冬MT |
 | --- | --- |
@@ -1165,6 +1188,21 @@ sources:
 | Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Fluorite](/operators/fluorite/) or [Purrchena](/operators/purrchena/) + [Liino](/operators/liino/) or [Gilberta](/operators/gilberta/) or [Ardelia](/operators/ardelia/) or [Xaihi](/operators/xaihi/) |
 | Note | without Arcane, Typhoeus used to be quite awkward to play; now she and Kay keep the loop going by themselves; Fluorite and Purrchena are lesser substitutes for the infliction slot |
 
+### Typhoeus team
+
+|  | 靡弦 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Arcane](/operators/arcane/) + [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) |
+| Note | Typhoeus and Kay are the core; the other two can also come from Purrchena, Gilberta and Perlica |
+| Reason | Kay's biggest help is that Typhoeus no longer depends so much on Arcane's Nature Infliction; the creator's reason is that her combo skill has a very short cooldown and keeps refilling Typhoeus's Signs. |
+| Reason | This team also works with Arcane in the Intellect form and Typhoeus as two main DPS: it used to lack SP and Nature Infliction, leaving long gaps, and Kay now supplies both. |
+
+### Tangtang team
+
+|  | 靡弦 |
+| --- | --- |
+| Members | [Kay](/operators/kay/) + [Arcane](/operators/arcane/) + [Tangtang](/operators/tangtang/) + [Liino](/operators/liino/) or [Xaihi](/operators/xaihi/) |
+
 ## Playing tips
 
 |  | [叫我棉被, 终末协约攻略组](https://www.bilibili.com/video/BV1jL1TzLEyt/) |
@@ -1217,3 +1255,7 @@ sources:
 | --- | --- |
 | Tip | Her battle skill at three Hot Edgy Naive stacks forces Combustion, which can trigger the combo skills of Liino and Gilberta and so help them charge. |
 | Tip | When her weapons lie scattered about, recalling them all at once with the battle skill is a good way to get the team's damage bonus. |
+
+|  | [靡弦](https://www.bilibili.com/video/BV1RtyzzaEgE/) |
+| --- | --- |
+| Tip | The least effort: throw all three weapons with three combo skills, then recall them at once with the battle skill, which gives the full Arts DMG bonus and Combusts the enemy. |

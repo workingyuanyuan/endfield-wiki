@@ -5,10 +5,12 @@ aliases:
   - "提弗洛斯攻略"
   - "ティフォロス攻略"
   - "티프로스 공략"
-appliesTo: "Version 1.7, CN server; 3 guides by YZ-月咒, 春风满马 (Bilibili, published 2026-11-26 to 2026-11-28; read 2026-12-16, 2026-12-24)"
-lastVerified: 2026-12-24
+appliesTo: "Version 1.7, CN server; 4 guides by 凛光暗企鹅, YZ-月咒, 春风满马 (Bilibili, published 2026-11-26 to 2026-12-25; read 2026-12-16, 2026-12-24, 2027-01-01)"
+lastVerified: 2027-01-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "为什么对提弗洛斯来说， 小刻比诀更加优秀？【底层逻辑】 (Bilibili, 凛光暗企鹅, 2026-12-25)"
+    url: https://www.bilibili.com/video/BV1WBS8zYEbo/
   - title: "【无诀自然队】提弗洛斯x小刻x佩丽卡x梨诺| 懒人公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 2026-11-28)"
     url: https://www.bilibili.com/video/BV1xo1KztEmF/
   - title: "【明日方舟终末地】降龙十四箭！提诀双C队的最佳润滑！小刻懒人轴手法教学 (Bilibili, 春风满马, 2026-11-27)"
@@ -66,9 +68,27 @@ sources:
 
 ## Teams and rotations
 
+|  | [凛光暗企鹅](https://www.bilibili.com/video/BV1WBS8zYEbo/) |
+| --- | --- |
+| Reason | With just any Nature applier the team runs badly short of SP: the Infliction comes from battle skills and Typhoeus needs hers too, and once the loop breaks there is a long gap without damage. |
+| Reason | Kay's combo skill sets off a Nature Burst directly every 7 s (6 s at full potential), and as a Vanguard she also restores SP; Typhoeus's Signs are almost always overflowing, and the only bottleneck left is her own combo cooldown. Arcane's combo skill, by comparison, takes 20 s. |
+| Reason | Typhoeus is fragile and often gets hit even in the air; Kay can heal her, well with the ultimate, only moderately with the battle skill; the healing snacks drop on the ground and have to be picked up. |
+| Reason | In the creator's view Kay is the best Infliction applier for Typhoeus in version 1.7; Arcane is fine to bring, but for her buffs rather than her Infliction, since with Kay in the team Nature Infliction already overflows in ordinary stages. |
+
 |  | [春风满马](https://www.bilibili.com/video/BV1Ey1xzMEy7/) |
 | --- | --- |
 | Reason | The creator finds that Kay does her job of returning SP, adding inflictions and raising Arts DMG, but that the lift she gives a team is not dramatic; she is more of an all-round support. |
+
+### Typhoeus and Kay core team
+
+|  | 凛光暗企鹅 |
+| --- | --- |
+| Members | [Typhoeus](/operators/typhoeus/) + [Kay](/operators/kay/) + [Perlica](/operators/perlica/) + [Liino](/operators/liino/) |
+| Note | the creator's usual line-up: Perlica raises ATK with Stanza of Memorials and Liino raises it too, each as a separate multiplier |
+| Tip | Only Typhoeus and Kay are fixed; the other two slots are open: Liino, Perlica and Purrchena can all support, or take Gilberta with a Vulnerability applier; Arcane in the Will form is very good too, though Infliction then overflows. |
+| Tip | The play is simple: press Kay's combo skill whenever it lights up, and cast Typhoeus's battle skill whenever she has Hunting Arrows; basic attack while waiting for her combo skill. |
+| Tip | Endministrator and Chen Qianyu also fit, building and spending Vulnerability while Typhoeus's combo skill recharges; if SP runs short, swap Endministrator for Gilberta and keep the enemy at four Vulnerability stacks. |
+| Tip | Ardelia fits well too: Kay's combo skill causes an Arts Burst, which does not get in the way of Ardelia's combo trigger; for more buffs, have her battle skill consume the Corrosion for Arts Susceptibility. |
 
 ### Nature team without Jue
 
@@ -316,3 +336,11 @@ sources:
 | Kay | Sweet Deal or Raid Comet or Beacon of Duty | Frontiers | Frontiers HVY Steel Plate, Frontiers HVY Gauntlets, Frontiers Composite RHA (or Frontiers Analyzer) and Rift Trekker Silver Blade, cutting her combo cooldown to the minimum; at max potential the signature weapon gives about 105%–110% of the team strength with it at potential 0, the pass weapon about 90%–95% at potential 0 and max alike, Beacon of Duty if you have neither, and JET cannot meet her charge needs, though its stat effect can trigger; skill priority: combo skill = ultimate > battle skill > basic attack, combo skill to Mastery 3 first (6 s cooldown); artifice: Ultimate Gain Efficiency > Strength = Agility; the screen's label reads "charge minimum, affected by Liino at potential 1": "potential 0" 170.50%/173.71%, "potential 4" 144.93%/147.65% (own base 100% charge plus gear) |
 | Arcane | Type 42: Solemn Phalanx or Detonation Unit or Junction Point | Eternal Xiranite | Will form; Eternal Xiranite Light Armor, AIC Fieldwork Wraps, Eternal Xiranite Auxiliary Arm and Eternal Xiranite Bracing Slab, easily over 640 Will; with Eternal Xiranite Wraps instead, Will tops out at 616 but charge is higher, even overflowing, allowing frequent ultimates against groups or in free play; artifice: 640 Will is enough; weapon: the signature weapon or Detonation Unit (charge overflows; an option without the signature weapon); on screen the signature weapon at max potential is about 115% of potential 0, and Junction Point about 85% of the signature weapon at potential 0, 90% at max; skill priority: combo skill (Mastery 3) > ultimate / battle skill / basic attack; the screen's label reads "charge minimum, affected by Liino at potential 1": "potential 0" 120.52%/122.93%, "potential 4" 102.44%/104.49% |
 | Liino | Bedazzling Night Debut or Golden Age | LYNX | since Arcane wears Eternal Xiranite, Liino takes LYNX Cuirass T1, LYNX Gauntlets T1 and LYNX Slab plus Eternal Xiranite Bracing Slab T1; gear meets Ultimate Gain Efficiency first, then Will and the main attribute (artifice: Ultimate Gain Efficiency = Will = main attribute > Agility); at max potential the signature weapon gives about 110% of the team strength with it at potential 0, Golden Age about 84% at potential 0 and 85% at max; skill priority: battle skill = ultimate > combo skill > basic attack, battle skill and ultimate to Mastery 3, where the battle skill's ATK bonus and the ultimate's amplification peak; charge minimum: 172.09% at potential 0, 175.15% at potential 1, 146.28% at potential 4 |
+
+## Playing tips
+
+|  | [凛光暗企鹅](https://www.bilibili.com/video/BV1WBS8zYEbo/) |
+| --- | --- |
+| Tip | Watch the Hunting Arrows at the lower left: with four, take to the air and shoot them all for five Nature Bursts; without them, gather first instead of shooting, because the first four shots do almost nothing without arrows. |
+| Tip | The sum for Signs: one full volley is five Nature Bursts and gives 5 Signs; two Nature Infliction stacks applied beforehand supply the other 3, making the 8 that turn into four Hunting Arrows. |
+| Tip | Once all three of Kay's weapons have been thrown, one battle skill recalls them all, so there is no need to pick them up one by one. |

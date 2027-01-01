@@ -1,15 +1,17 @@
 ---
 title: "Pogranichnik guide"
-description: "Bilibili guide creators' advice on Pogranichnik: weapons and gear, teams and rotations."
+description: "Bilibili and NGA guide creators' advice on Pogranichnik: weapons and gear, teams and rotations."
 aliases:
   - "駿衛攻略"
   - "ポグラニチニク攻略"
   - "포그라니치니크 공략"
   - "骏卫攻略"
-appliesTo: "Version 1.7, CN server; 4 guides by APEX_银澜, 再见261, 泡串串, Butterfly_Core (Bilibili, published 2026-11-25 to 2026-11-28; read 2026-12-09, 2026-12-16, 2026-12-25, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.7, CN server; 5 guides by bluemushoom, 流曳, APEX_银澜, 再见261, 泡串串, Butterfly_Core (Bilibili and NGA, published 2026-11-25 to 2026-12-29; read 2026-12-09, 2026-12-16, 2026-12-25, 2026-12-30, 2027-01-01)"
+lastVerified: 2027-01-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "[攻略] (一周年完成)全角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-12-29)"
+    url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "【银澜/终末地】1.7上半物理队攻略 (Bilibili, APEX_银澜, 2026-11-28)"
     url: https://www.bilibili.com/video/BV12z1uziEzS/
   - title: "配上新装备后，骏卫直接变成终末地 2.0 的角色！ (Bilibili, 再见261, 2026-11-26)"
@@ -18,9 +20,50 @@ sources:
     url: https://www.bilibili.com/video/BV1bhy2zCEQu/
   - title: "骏卫超级加强 (Bilibili, Butterfly_Core, 2026-11-25)"
     url: https://www.bilibili.com/video/BV1QJykzvEq2/
+  - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
+    url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
+  - title: "Game8, List of Controls and Keybinds"
+    url: https://game8.co/games/Arknights-Endfield/archives/538343
+  - title: "Raison Detre, keyboard and controller settings (in Japanese, updated 2026-10-08)"
+    url: https://volx.jp/arknights-endfield-keyboard-controller-setting/
 ---
 
+## Default keys
+
+| Device | Basic attack, Final Strike | Battle skill | Combo skill | Ultimate | Dodge | Switch to operator 1–4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| PC | Hold left click | 1, 2, 3, 4 | E | Hold 1, 2, 3, 4 | Right click or Left Shift | F1, F2, F3, F4 |
+| PlayStation | Hold □ | L1 + □, △, ○, ✕ | R1 | L1 + hold □, △, ○, ✕ | ○ | L1 + D-pad left, up, right, down |
+| Xbox | Hold X | LB + X, Y, B, A | RB | LB + hold X, Y, B, A | B | LB + D-pad left, up, right, down |
+
+- The number is the operator's position in your own team, whatever order a guide names the members in. All four operators' skills are cast without switching; before a basic attack or Final Strike by an operator who is not under control, switch with F1 to F4.
+- A battle skill needs enough SP. E works while an operator's portrait is lit in the middle of the screen. An ultimate needs full Ultimate Energy.
+- The Final Strike is the last hit of the basic attack sequence and has no key of its own.
+- A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
+
+## Pulls and potentials
+
+| Advice ([bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467)) |
+| --- |
+| Pogranichnik is an SP support who shows the momentum of a whole team by himself. |
+
+## Level and skills
+
+|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+| --- | --- |
+| Tip | Skill levels: All-Out Offensive 1, The Pulverizing Front 10, Full Moon Slash 9, Shieldguard Banner, Forward 10; all talents unlocked. |
+| Tip | As a support, Pogranichnik need not be built to the maximum. |
+
 ## Weapons and gear
+
+|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+| --- | --- |
+| Tip | Weapons in order: the signature weapon Never Rest, Thermite Cutter (marked as the actual best), Fortmaker. |
+| Tip | Never Rest: Essence stat Flow first. |
+| Tip | Thermite Cutter: Essence stat Flow first. |
+| Tip | Fortmaker: Essence stat ULT Efficiency first. |
+| Tip | Preferred set: Frontiers LITE Armor, Frontiers LITE Gloves and Frontiers Compressed Slab ×2; artificing order: Arts Intensity on both kits → Ultimate Gain Efficiency on the armor and gloves → the other stats. |
+| Tip | Alternative set: Swordmancer Light Armor, Eternal Xiranite Gloves T1 and Swordmancer NAV Beacon ×2; artificing order: Arts Intensity on both kits → Ultimate Gain Efficiency on the armor and gloves → the other stats. |
 
 |  | [APEX_银澜](https://www.bilibili.com/video/BV12z1uziEzS/) |
 | --- | --- |
@@ -83,6 +126,65 @@ sources:
 | --- | --- |
 | Reason | In the old physical teams Pogranichnik was just a tool for applying Breach, so he needed little investment; he never had fitting gear and could not deal damage. |
 | Tip | Without Argent Flow, Pogranichnik still has to apply Breach; the new Frontiers pieces include a kit with Arts Intensity, which adds some Arts Intensity over before to strengthen Breach, so it is a buff for him there too. |
+
+### Endministrator–Chen Qianyu–Pogranichnik–Lifeng team
+
+|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) + [Pogranichnik](/operators/pogranichnik/) + [Lifeng](/operators/lifeng/) + [Chen Qianyu](/operators/chen-qianyu/) |
+| Note | Endministrator main DPS, Pogranichnik SP support, Lifeng and Chen Qianyu sub-DPS |
+
+#### Without Lifeng's ultimate
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Lifeng | Battle skill | Number key | opener |
+| 2 |  | Final Strike | Hold left click | the controlled operator (Endministrator or Chen Qianyu), first chain |
+| 3 |  | Combo skill | E | three combo skills in a row |
+| 4 | Endministrator | Battle skill | Number key | consuming two Vulnerability stacks is enough |
+| 5 | Endministrator | Ultimate | Hold number key | or Chen Qianyu, one of the two |
+| 6 | Pogranichnik | Combo skill | E |  |
+
+#### With Lifeng's ultimate ready
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Lifeng | Battle skill | Number key | opener |
+| 2 |  | Final Strike | Hold left click | the controlled operator, first chain |
+| 3 |  | Combo skill | E | three combo skills in a row |
+| 4 | Lifeng | Ultimate | Hold number key |  |
+| 5 | Endministrator | Battle skill | Number key | after the second hit of Lifeng's ultimate lands |
+| 6 | Endministrator | Ultimate | Hold number key | or Chen Qianyu, one of the two |
+| 7 | Pogranichnik | Combo skill | E |  |
+
+### Argent Flow Physical team
+
+|  | bluemushoom, 流曳 |
+| --- | --- |
+| Members | [Mi Fu](/operators/mi-fu/) + [Pogranichnik](/operators/pogranichnik/) + [Argent Flow](/operators/argent-flow/) + [Chen Qianyu](/operators/chen-qianyu/) |
+| Note | Mi Fu main DPS, Pogranichnik SP support, Argent Flow and Chen Qianyu sub-DPS |
+
+#### Round one
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key | cast whenever ready |
+| 2 | Argent Flow | Battle skill | Number key | opener |
+| 3 | Argent Flow | Combo skill | E |  |
+| 4 | Chen Qianyu | Combo skill | E |  |
+| 5 | Argent Flow | Battle skill | Number key | enhanced battle skill; three Vulnerability stacks now |
+| 6 | Pogranichnik | Battle skill | Number key | worth considering for Breach |
+| 7 | Chen Qianyu | Ultimate | Hold number key | can be cast here |
+| Note |  |  |  | Chen Qianyu stays on the field as the controlled operator |
+
+#### Round two
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  | once the teammates' combo skills are ready, the same opening up to three Vulnerability stacks |
+| 2 | Mi Fu | Ultimate | Hold number key | adds the fourth stack |
+| 3 | Mi Fu |  |  | two battle skill moves for damage |
+| Note |  |  |  | against groups, Argent Flow's ultimate can deliver the Crush instead |
 
 ### Endministrator and Da Pan dual-DPS team
 

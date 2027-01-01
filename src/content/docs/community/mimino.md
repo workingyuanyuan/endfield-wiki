@@ -1,15 +1,17 @@
 ---
 title: "Mimino guide"
-description: "Bilibili guide creators' advice on Mimino: potentials, weapons and gear, teams and rotations."
+description: "Bilibili and NGA guide creators' advice on Mimino: potentials, weapons and gear, teams and rotations."
 aliases:
   - "米米諾攻略"
   - "ミミノ攻略"
   - "미미노 공략"
   - "米米诺攻略"
-appliesTo: "Version 1.7, CN server; 12 guides by YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, APEX_银澜, 克劳德的第九艺术世界, 泡串串, 春风满马, 梦轩dada, 大毛猴猴, 巴晓白, 靡弦, 爱画画的暮雨 (Bilibili, published 2026-12-16 to 2026-12-19; read 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-26, 2026-12-29, 2026-12-30)"
-lastVerified: 2026-12-30
+appliesTo: "Version 1.7, CN server; 14 guides by bluemushoom, 流曳, YZ-月咒, 萌新-blbl, InorI_望, 小羊早睡不遭罪, Mr风痕, 猫冬MT, APEX_银澜, 克劳德的第九艺术世界, 泡串串, 春风满马, 梦轩dada, 大毛猴猴, 巴晓白, 靡弦, 爱画画的暮雨, 一树树 (Bilibili and NGA, published 2026-12-16 to 2026-12-30; read 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-26, 2026-12-29, 2026-12-30, 2026-12-31, 2027-01-01)"
+lastVerified: 2027-01-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "[攻略] (一周年完成)全角色养成速查+主C毕业面板+主流配队 (NGA, bluemushoom, 流曳, 2026-12-30)"
+    url: https://bbs.nga.cn/read.php?tid=46216467
   - title: "【0限定物理队】米米诺 x 陈千语 x 管理员 x 骏卫 | 434公式化连招&装备养成推荐 (Bilibili, YZ-月咒, 萌新-blbl, InorI_望, 2026-12-19)"
     url: https://www.bilibili.com/video/BV1c1U5zUEE5/
   - title: "【物理队从入门到入土#1】最强6元队！新人入坑的最佳选择！ (Bilibili, 小羊早睡不遭罪, Mr风痕, 2026-12-19)"
@@ -34,6 +36,8 @@ sources:
     url: https://www.bilibili.com/video/BV1s2m2z5Evr/
   - title: "【终末地】米米诺，低星战神免费满潜，物理队新秀，配队，养成攻略，四分钟速览 (Bilibili, 爱画画的暮雨, 2026-12-16)"
     url: https://www.bilibili.com/video/BV1QRmmzoE89/
+  - title: "【米米诺配队】白送战队—决战零抽之巅！物理白嫖战舰 (Bilibili, 一树树, 2026-12-16)"
+    url: https://www.bilibili.com/video/BV12smmz7E1R/
   - title: "rmxlinux/EndfieldData, key settings and in-game tutorials (1.7, 2026-12-16)"
     url: https://github.com/rmxlinux/EndfieldData/tree/54b0ea00fc2f4b005b2017b95047385deb9a9755/TableCfg
   - title: "Game8, List of Controls and Keybinds"
@@ -56,6 +60,10 @@ sources:
 - A red circle around an enemy calls for any skill that deals damage, which interrupts it; dodge at the moment an attack lands ([Controls](/systems/controls/)).
 
 ## Pulls and potentials
+
+| Advice ([bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467)) |
+| --- |
+| Mimino is an all-round support for Physical teams and can be the ranged controlled operator. |
 
 | Item | Gain ([YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/)) | Conditions |
 | --- | --- | --- |
@@ -83,6 +91,10 @@ sources:
 | The creator recommends raising Mimino, above all for players without Argent Flow: she supplies two support multipliers that Physical teams lacked. Whether she replaces the 6-star Pogranichnik is, for the creator, a matter of trade-offs. |
 
 ## Level and skills
+
+|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+| --- | --- |
+| Tip | Skill levels: CQB Tactics 9, Counter-Assault Tactic 12, Concentrating Fusillade 10, Direct LoS Firing 12; all talents unlocked. |
 
 |  | [YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/) |
 | --- | --- |
@@ -136,6 +148,11 @@ sources:
 | Tip | As a support, she needs the skills that give buffs, the battle skill and the ultimate, raised first and to Mastery 3; the order is ultimate ≥ battle skill > combo skill > basic attack. |
 
 ## Weapons and gear
+
+|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+| --- | --- |
+| Tip | Weapon: her signature Star of Tomorrow, with Assault first on the Essence. |
+| Tip | Preferred set: Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Pulser Labs Armor Slab; artificing order: Will on the armor and gloves, Secondary Attribute on Eternal Xiranite Bracing Slab and Ultimate Gain Efficiency on Pulser Labs Armor Slab → Ultimate Gain Efficiency on the gloves → the other stats. |
 
 |  | [YZ-月咒, 萌新-blbl, InorI_望](https://www.bilibili.com/video/BV1c1U5zUEE5/) |
 | --- | --- |
@@ -212,6 +229,13 @@ sources:
 | Tip | The all-purpose loadout is Eternal Xiranite Light Armor, Eternal Xiranite HVY Gauntlets, Eternal Xiranite Bracing Slab and Pulser Labs Armor Slab: it reaches 600 Will and keeps up charge efficiency (gear bonuses on screen: +293 Will, +67.4% Ultimate Gain Efficiency), and it fits the great majority of teams. |
 | Tip | The damage loadout is Swordmancer Light Armor, Swordmancer TAC Gauntlets, Swordmancer Micro Filter and Pulser Labs Armor Slab; the creator notes that playing her as a sub-DPS merely makes use of the high multiplier of her ultimate and is for reference only. |
 
+|  | [一树树](https://www.bilibili.com/video/BV12smmz7E1R/) |
+| --- | --- |
+| Reason | Chen Qianyu wears Type 50 Yinglung for its 15% ATK, which matters because nobody else in this team raises ATK; the rest of the set effect does next to nothing for her. |
+| Reason | On Chen Qianyu, Swordmancer is better when you need to line up the Stagger or clear small enemies, but her peak damage during Stagger is about 10% lower than with Type 50 Yinglung; choose by taste. |
+| Reason | The creator picks secondary-attribute kits over charge for Mimino: her ultimate's Physical Susceptibility scales with Will and caps at 600, and charge only has to keep pace with Chen Qianyu's ultimate, which this loadout already does. |
+| Tip | Asked whether to save spare copies of Star of Tomorrow, the creator says to max one out and pass it between operators: its buff does not stack, so a team is unlikely to carry two. |
+
 ## Teams and rotations
 
 |  | [小羊早睡不遭罪, Mr风痕](https://www.bilibili.com/video/BV1rtU7zoE8t/) |
@@ -265,6 +289,39 @@ sources:
 | Reason | One advantage of Mimino in Physical teams is her range: the controlled operator of such a team otherwise has to stay right up against the enemy; and the Protection from her battle skill gives new players more room for error. |
 | Reason | She supplies two multipliers, Physical Amp and Physical Susceptibility, which are not easily diluted; her buffs cover a wide area and trigger reliably, without the conditions of Lifeng, whose skills also miss easily. |
 | Tip | If Lifeng is already raised, there is no need to force Mimino in: her Susceptibility comes from the ultimate, while Lifeng has it on the battle skill, which is more flexible, and can also gather enemies; still, raising one more 5-star does not cost much. |
+
+|  | [一树树](https://www.bilibili.com/video/BV12smmz7E1R/) |
+| --- | --- |
+| Reason | In the creator's view Mimino greatly strengthens the early-game team built on Endministrator: it now has SP recovery, Protection, Susceptibility and healing. |
+
+### Standard Physical team
+
+|  | [bluemushoom, 流曳](https://bbs.nga.cn/read.php?tid=46216467) |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) + [Pogranichnik](/operators/pogranichnik/) + [Mimino](/operators/mimino/) + [Chen Qianyu](/operators/chen-qianyu/) |
+| Note | Endministrator main damage dealer, Pogranichnik SP support, Mimino damage-buff support, Chen Qianyu sub damage dealer |
+
+#### Round one
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Pogranichnik | Ultimate | Hold number key | cast whenever ready |
+| 2 | Mimino | Battle skill move 1 | Number key | opener |
+| 3 | Chen Qianyu | Battle skill | Number key | adds Vulnerability |
+| 4 | Mimino | Combo skill | E |  |
+| 5 | Chen Qianyu | Combo skill | E | right after hers, quickly reaching three Vulnerability stacks |
+| 6 | Endministrator | Battle skill | Number key | Crush, while the Armed DEF-Zone is up; Pogranichnik's battle skill for Breach is the other choice |
+
+#### Round two
+
+|  | Operator | Action | Keys (PC) | When and how (bluemushoom, 流曳) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | once the combo skills are ready again |
+| 2 | Chen Qianyu | Battle skill | Number key |  |
+| 3 |  | Combo skill | E | all of them |
+| 4 | Mimino | Ultimate | Hold number key | adds the fourth Vulnerability stack |
+| 5 | Endministrator |  |  | ultimate and battle skill, everything |
+| 6 | Chen Qianyu | Ultimate | Hold number key |  |
 
 ### Physical team with no limited operator
 
@@ -982,6 +1039,51 @@ sources:
 |  | 爱画画的暮雨 |
 | --- | --- |
 | Reason | Si fits this team: Mimino's combo skill can also be triggered by Solidification and by immobilizing, so Si starts both Rossi and Mimino, and when Rossi consumes the infliction, that in turn triggers Si's own combo skill. |
+
+### All-free physical team
+
+|  | 一树树 |
+| --- | --- |
+| Members | [Endministrator](/operators/endministrator/) + [Chen Qianyu](/operators/chen-qianyu/) + [Mimino](/operators/mimino/) + [Purrchena](/operators/purrchena/) or [Pogranichnik](/operators/pogranichnik/) or [Liino](/operators/liino/) or [Ember](/operators/ember/) or [Snowshine](/operators/snowshine/) |
+| Note | the last slot is flexible: Pogranichnik, Liino, Ember and Snowshine are all stronger replacements for Purrchena |
+
+#### Basic Crush round (twice)
+
+|  | Operator | Action | Keys (PC) | When and how (一树树) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | half a bar of SP; sticks the bomb to the target |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E | Lift and two Vulnerability stacks, which trigger the combo skills of Mimino and Endministrator |
+| 3 | Mimino | Combo skill | E | wait for the bomb to go off and the field to open: Vulnerability reaches three stacks |
+| 4 | Endministrator | Combo skill | E | only after the bomb has gone off; adds Originium Crystals |
+| 5 | Endministrator | Battle skill | Number key | finishes with a three-stack Crush |
+
+#### Ultimate burst round (the third)
+
+|  | Operator | Action | Keys (PC) | When and how (一树树) |
+| --- | --- | --- | --- | --- |
+| 1 | Mimino | Battle skill | Number key | half a bar of SP; sticks the bomb to the target |
+| 2 | Chen Qianyu | Battle skill → Combo skill | Number key → E | Lift and two Vulnerability stacks, which trigger the combo skills of Mimino and Endministrator |
+| 3 | Mimino | Combo skill | E | wait for the bomb to go off and the field to open: Vulnerability reaches three stacks |
+| 4 | Mimino | Ultimate | Hold number key | Physical Susceptibility plus a Lift, which brings Vulnerability to four stacks |
+| 5 | Endministrator | Combo skill | E | held back until Mimino's ultimate is done |
+| 6 | Chen Qianyu | Ultimate | Hold number key | gets the field's Amp, the Susceptibility and the crystals' bonus |
+| 7 | Endministrator | Battle skill | Number key | finishes with a four-stack Crush |
+| Note |  |  |  | then back to two basic Crush rounds; the ultimates of Endministrator and the fourth member are not part of the loop, so use them whenever ready |
+
+|  | 一树树 |
+| --- | --- |
+| Tip | Before the fight, set Mimino's combo skill to a higher priority than Endministrator's. |
+| Reason | The basic Crush round looks like three battle skills but costs only 200 SP, since those of Mimino and Endministrator each return 50 (the description corrects the 220 said in the video). SP is plentiful; what sets the pace is Mimino's combo skill cooldown. |
+| Reason | Never rush Endministrator's combo skill: the creator's reason is that Mimino's bomb would shatter the Originium Crystals early and waste their damage bonus; in the burst round the Lift of Mimino's ultimate does the same, so her ultimate goes first. |
+| Tip | While waiting for cooldowns, lean on Final Strikes to Stagger the boss early, so that the burst round deals more. |
+| Tip | Purrchena's combo skill sometimes rolls damage and upsets Endministrator's combo skill; if you would rather not think about it, swap in Snowshine, who is also a strong survival pick. |
+
+| Operator | Weapon (一树树) | Gear set | Note |
+| --- | --- | --- | --- |
+| Endministrator | — | Grizzled Edge | Æthertech Stabilizer as the fourth piece; Crush is the main damage |
+| Chen Qianyu | — | Type 50 Yinglung or Swordmancer | either set takes one armor with ultimate charge and three pieces with Ultimate DMG; the Swordmancer version uses Swordmancer Dagger for its kits |
+| Mimino | Star of Tomorrow | Eternal Xiranite | all four pieces are Eternal Xiranite; the weapon's second stat gives charge |
+| Purrchena | — | LYNX | Mimino already wears Eternal Xiranite, hence this healing set; played as a small Ember: relies on neither her ultimate nor DEF, only on the combo skill |
 
 ## Playing tips
 
